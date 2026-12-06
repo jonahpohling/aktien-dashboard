@@ -1,1 +1,19 @@
-{"rows": [{"paar": "EUR/USD", "kurs": 1.0837, "datum": "2026-12-04"}], "meta": [{"label": "Quelle", "value": "EUR/USD am 04.12.2026 nach dem US-Arbeitsmarktbericht laut FXEmpire/FinScans: 1,0837 Dollar je Euro"}, {"label": "Umrechnung", "value": "Euro-Preis = Dollar-Preis / Kurs"}]}
+{
+ "rows": [
+  {
+   "paar": "EUR/USD",
+   "kurs": 1.0837,
+   "datum": "2026-12-04"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Quelle",
+   "value": "EUR/USD am 04.12.2026 nach dem US-Arbeitsmarktbericht laut FinScans und TMGM: 1,0837 Dollar je Euro (Stand Freitag, letzter Handelstag vor dem Wochenende)"
+  },
+  {
+   "label": "Umrechnung",
+   "value": "Euro-Preis = Dollar-Preis / Kurs"
+  }
+ ]
+}

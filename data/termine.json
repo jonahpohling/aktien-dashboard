@@ -1,6 +1,26 @@
 {
  "rows": [
   {
+   "datum": "2026-12-07",
+   "zeit": "15:00–19:00",
+   "typ": "Markt",
+   "titel": "Eli Lilly: Innovation Day 2026 (Investorentag)",
+   "symbol": "LLY",
+   "hinweis": "Lilly stellt Forschung und Pipeline vor; Anleger erwarten Erklärungen zu den jüngsten Zukäufen.",
+   "quelle_titel": "Lilly to host Innovation Day 2026 (Pressemitteilung)",
+   "quelle_url": "https://www.placera.se/pressmeddelanden/lilly-to-host-innovation-day-2026-20261123"
+  },
+  {
+   "datum": "2026-12-08",
+   "zeit": "14:30",
+   "typ": "Markt",
+   "titel": "Johnson & Johnson: Enterprise Business Review (Investorentag)",
+   "symbol": "JNJ",
+   "hinweis": "Ganztägige Präsentation der Konzernstrategie nach angehobener Prognose für 2026.",
+   "quelle_titel": "Johnson & Johnson to Host Enterprise Business Review",
+   "quelle_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026"
+  },
+  {
    "datum": "2026-12-09",
    "zeit": "20:00",
    "typ": "Notenbank",
@@ -32,6 +52,16 @@
   },
   {
    "datum": "2026-12-10",
+   "zeit": "",
+   "typ": "Quartalszahlen",
+   "titel": "Siemens Energy: Jahreszahlen",
+   "symbol": "ENR",
+   "hinweis": "Termin laut Investing.com-Bericht vom 2.12.",
+   "quelle_titel": "Investing.com: Why is Siemens Energy stock climbing today?",
+   "quelle_url": "https://za.investing.com/news/stock-market-news/why-is-siemens-energy-stock-climbing-today-93CH-4605399"
+  },
+  {
+   "datum": "2026-12-10",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Inflationsdaten (CPI) für November",
@@ -42,6 +72,16 @@
   },
   {
    "datum": "2026-12-11",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA: Frist für den Bundeshaushalt (Shutdown-Gefahr)",
+   "symbol": "",
+   "hinweis": "Der Übergangshaushalt läuft aus; Streit über Mittel für den Iran-Einsatz – wichtig für Rüstungswerte.",
+   "quelle_titel": "IBTimes: Congress Faces Dec 11 Shutdown Deadline With Iran War Funding Limits Still in Dispute",
+   "quelle_url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+  },
+  {
+   "datum": "2026-12-11",
    "zeit": "nach US-Börsenschluss",
    "typ": "Markt",
    "titel": "Russell-Indizes: Neuzusammensetzung tritt in Kraft",
@@ -49,6 +89,16 @@
    "hinweis": "Betrifft vor allem Nebenwerte (Russell 2000); kann Kurse kleiner Aktien bewegen.",
    "quelle_titel": "FTSE Russell: December 2026 reconstitution",
    "quelle_url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-begins-december-2026-semi-annual-russell-us-indexes-reconstitution"
+  },
+  {
+   "datum": "2026-12-12",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "ASH-Jahreskongress (Blutkrebs) in New Orleans, bis 15.12.",
+   "symbol": "BMY",
+   "hinweis": "Neue Studiendaten u. a. von Bristol Myers Squibb (über 90 Präsentationen) und Gilead/Kite; kann Pharma- und Biotechwerte bewegen.",
+   "quelle_titel": "ASH Annual Meeting 2026 (Dec 12–15)",
+   "quelle_url": "https://nodiexpo.com/shows/ash-annual-meeting/"
   },
   {
    "datum": "2026-12-14",
@@ -101,6 +151,26 @@
    "quelle_url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
   },
   {
+   "datum": "2026-12-23",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
+   "symbol": "GILD",
+   "hinweis": "PDUFA-Termin; eine Zulassung wäre ein wichtiger Baustein für Gileads Krebsgeschäft.",
+   "quelle_titel": "Prime Therapeutics: FDA decisions expected December 2026",
+   "quelle_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+  },
+  {
+   "datum": "2027-01-06",
+   "zeit": "11:00",
+   "typ": "Konjunktur",
+   "titel": "Eurozone: Inflation (Schnellschätzung) für Dezember",
+   "symbol": "",
+   "hinweis": "Voraussichtlicher Termin laut Wirtschaftskalender; wichtig für die EZB.",
+   "quelle_titel": "Forex Fundamentals: Euro Area Inflation Rate (HICP) 6 January 2027",
+   "quelle_url": "https://forexfundamentals.com/economic-calendar/eur-cpi/2027-01-06"
+  },
+  {
    "datum": "2027-01-08",
    "zeit": "14:30",
    "typ": "Konjunktur",
@@ -124,7 +194,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "04.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "06.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }
