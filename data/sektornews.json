@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "sector": "KI",
+   "stimmung": "negativ",
+   "headline": "Tiefschlag für den KI-Handel: OpenAI verfehlt Umsatzziele, Nvidia rutscht ab",
+   "zusammenfassung": "Laut einem Bericht des Wall Street Journal stagniert OpenAIs hochgerechneter Jahresumsatz bei rund 50 Mrd. $ und liegt etwa ein Fünftel unter Plan – das weckt Zweifel an den riesigen Rechenzentrums-Zusagen und trifft Chip- und Cloud-Werte. Nvidia verlor am Freitag zeitweise mehr als 7 % und steht nach der Senatsanhörung von Jensen Huang und einem verspäteten Quartalsbericht zusätzlich unter Druck.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Tech",
+   "stimmung": "negativ",
+   "headline": "Chipwerte ziehen den Nasdaq nach unten – Microsoft kämpft mit KI-Kostenfragen",
+   "zusammenfassung": "Am 4. Dezember fiel der Nasdaq-100 um gut 2,5 %, AMD und Broadcom verloren jeweils mehr als 8 %; dazu kamen schwache US-Arbeitsmarktdaten mit 6.000 Stellen weniger im November. Microsoft gab rund 3 % nach, weil Investoren fragen, wann sich die hohen KI-Investitionen auszahlen – trotz einer um knapp 8 % erhöhten Dividende.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Green Energy",
+   "stimmung": "gemischt",
+   "headline": "Rückenwind nach den Midterms – doch die Förderung bleibt ungewiss",
+   "zusammenfassung": "Nach dem Sieg der Demokraten bei den Kongresswahlen sprangen Erneuerbare weltweit an, First Solar zeitweise um rund 9 %. Analysten warnen aber, dass gestrichene Steuergutschriften ohne Unterschrift des Präsidenten nicht zurückkommen; Stromnachfrage und Zollpolitik bleiben die wichtigeren Treiber.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Healthcare",
+   "stimmung": "positiv",
+   "headline": "Abnehm-Pille und neue Zulassung: Pharma trotzt dem Abverkauf",
+   "zusammenfassung": "Eli Lilly stieg am 4. Dezember gegen den Markt um rund 2,6 %, getragen von Phase-3-Daten zur Abnehm-Pille Orforglipron (im Schnitt 14,7 % weniger Gewicht nach 36 Wochen); J.P. Morgan hob das Kursziel auf 1.550 $. Novo Nordisk erhielt in England als erstes Mittel eine Empfehlung der Gesundheitsbehörde NICE gegen die Fettleber-Erkrankung MASH.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Cybersecurity",
+   "stimmung": "positiv",
+   "headline": "NSA-Warnung zur Quanten-Verschlüsselung löst kräftige Rally aus",
+   "zusammenfassung": "Nachdem die NSA am 2. Dezember zur sofortigen Umstellung auf Post-Quanten-Kryptografie aufgerufen hatte, stiegen Palo Alto, CrowdStrike, Zscaler und Cloudflare am Folgetag jeweils um 13 bis 14 %. Große Tech-Konzerne stellten sich hinter die Vorgabe, Analysten sehen die Branche als Gewinner der Umstellung.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Defense",
+   "stimmung": "gemischt",
+   "headline": "Bundeswehr-Auftrag hievt Rheinmetall an die DAX-Spitze – US-Rüstung unter Spardruck",
+   "zusammenfassung": "Rheinmetall stieg am Freitag um knapp 5 % auf gut 800 €, nachdem die Bundeswehr Übungsmunition bestellt hatte; Renk und Hensoldt zogen mit. Aufs Jahr gesehen liegt Hensoldt rund 28 % im Plus, Rheinmetall fast 50 % im Minus; in den USA belasten erwartete Kürzungen beim Militärbudget Werte wie RTX.",
+   "stand": "2026-12-04"
+  },
+  {
+   "sector": "Pharma",
+   "stimmung": "positiv",
+   "headline": "Pharma: KI wandert vom Labor in die Klinik, Zulassungswelle stützt die Branche",
+   "zusammenfassung": "Recursion meldete Anfang Dezember einen FDA-Fortschritt und sieht sich jetzt als klinischer Entwickler, Insilico setzt nur noch auf große KI-Lizenzdeals. Nach zehn neuen Medikamenten-Zulassungen in 16 Tagen geht Biotech mit Rückenwind in den Dezember; bis 18. Dezember soll die US-Regierung ihre BIOSECURE-Liste chinesischer Biotech-Firmen vorlegen.",
+   "stand": "2026-12-04"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Geschrieben",
+   "value": "04.12.2026, 21:55 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+  },
+  {
+   "label": "Hinweis",
+   "value": "Schlagzeile, Zusammenfassung und Stimmung sind eine Zusammenfassung von Claude, keine Zitate"
+  }
+ ]
+}

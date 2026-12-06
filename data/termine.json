@@ -1,0 +1,130 @@
+{
+ "rows": [
+  {
+   "datum": "2026-12-09",
+   "zeit": "20:00",
+   "typ": "Notenbank",
+   "titel": "US-Notenbank Fed: Zinsentscheid (Sitzung 8.–9.12.)",
+   "symbol": "",
+   "hinweis": "Als Basisfall gilt eine Zinserhöhung um 0,25 Prozentpunkte.",
+   "quelle_titel": "Federal Reserve: Kalender Dezember 2026",
+   "quelle_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "datum": "2026-12-09",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Quartalszahlen",
+   "titel": "Broadcom: Zahlen zum 4. Geschäftsquartal",
+   "symbol": "AVGO",
+   "hinweis": "",
+   "quelle_titel": "Rallies.ai: U.S. earnings week ahead",
+   "quelle_url": "https://rallies.ai/news/us-earnings-week-ahead-deafadedf1b25251"
+  },
+  {
+   "datum": "2026-12-09",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Quartalszahlen",
+   "titel": "Adobe: Quartalszahlen",
+   "symbol": "ADBE",
+   "hinweis": "",
+   "quelle_titel": "Rallies.ai: U.S. earnings week ahead",
+   "quelle_url": "https://rallies.ai/news/us-earnings-week-ahead-deafadedf1b25251"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Inflationsdaten (CPI) für November",
+   "symbol": "",
+   "hinweis": "Wichtig für die Zinserwartungen vor der Fed-Sitzung; überraschend hohe Inflation belastet meist Wachstums- und Tech-Aktien.",
+   "quelle_titel": "BLS: Schedule of Releases for the Consumer Price Index",
+   "quelle_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  {
+   "datum": "2026-12-11",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Markt",
+   "titel": "Russell-Indizes: Neuzusammensetzung tritt in Kraft",
+   "symbol": "",
+   "hinweis": "Betrifft vor allem Nebenwerte (Russell 2000); kann Kurse kleiner Aktien bewegen.",
+   "quelle_titel": "FTSE Russell: December 2026 reconstitution",
+   "quelle_url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-begins-december-2026-semi-annual-russell-us-indexes-reconstitution"
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Quartalszahlen",
+   "titel": "Oracle: Quartalszahlen",
+   "symbol": "ORCL",
+   "hinweis": "",
+   "quelle_titel": "Portfolio Terminal: Earnings calendar December 2026",
+   "quelle_url": "https://portfolio-terminal.com/earnings-calendar/december-2026"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Erzeugerpreise (PPI) für November",
+   "symbol": "",
+   "hinweis": "Frühindikator für die Verbraucherpreise.",
+   "quelle_titel": "BLS: Release-Kalender Dezember 2026",
+   "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "14:15",
+   "typ": "Notenbank",
+   "titel": "EZB: Zinsentscheid mit Pressekonferenz",
+   "symbol": "",
+   "hinweis": "",
+   "quelle_titel": "EZB: Sitzungskalender",
+   "quelle_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.es.html"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Quartalszahlen",
+   "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
+   "symbol": "MU",
+   "hinweis": "Termin laut CM Elite bestätigt.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
+  },
+  {
+   "datum": "2026-12-18",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA: BIOSECURE-Liste chinesischer Biotech-Firmen fällig",
+   "symbol": "",
+   "hinweis": "Die US-Regierung (OMB) muss bis spätestens zu diesem Tag ihre erste Liste bedenklicher Biotech-Firmen veröffentlichen; betrifft Lieferketten von Pharma- und Biotech-Konzernen.",
+   "quelle_titel": "Holland & Knight (19.11.2026)",
+   "quelle_url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
+  },
+  {
+   "datum": "2027-01-08",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Arbeitsmarktbericht (Nonfarm Payrolls) für Dezember",
+   "symbol": "",
+   "hinweis": "Neue Stellen, Arbeitslosenquote und Löhne; bewegt regelmäßig den gesamten Markt.",
+   "quelle_titel": "BLS: Schedule of Releases for the Employment Situation",
+   "quelle_url": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127"
+  },
+  {
+   "datum": "2027-01-13",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Inflationsdaten (CPI) für Dezember",
+   "symbol": "",
+   "hinweis": "",
+   "quelle_titel": "BLS: Schedule of Releases for the Consumer Price Index",
+   "quelle_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Recherchiert",
+   "value": "04.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+  }
+ ]
+}

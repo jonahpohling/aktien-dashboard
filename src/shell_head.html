@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aktien-News: Zukunftssektoren</title>
+<meta name="description" content="Tägliches Aktien-Dashboard: KI, Tech, Green Energy, Healthcare, Pharma, Cybersecurity, Defense, Robotik, Raumfahrt und Rohstoffe – Kurse in Euro, Kaufzonen, Geheimtipps und News.">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+:root{
+  --color-bg:#f6f5f2;--color-panel:#ffffff;--color-fg:#1d1d1b;--color-fg-muted:#6b6a66;--color-border-line:#e3e1dc;
+  --color-ok:#1f8a4c;--color-bad:#c8402f;--color-warn:#b7791f;
+  --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:20px;--cds-gap-xl:28px;
+  --cds-pad-sm:10px;--cds-pad-md:14px;--cds-pad-lg:20px;--cds-radius:10px;
+  --cds-font-size-caption:12.5px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:24px;--cds-font-weight-medium:600;
+  --font-anthropic-sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-anthropic-serif:Georgia,"Times New Roman",serif;
+  --cds-surface-popover:#ffffff;--cds-border:#e3e1dc;--cds-shadow-popover:0 6px 24px rgba(0,0,0,.12);--cds-text-secondary:#6b6a66;
+  --cds-chart-grid:#ecebe7;--cds-chart-axis:#cfcdc7;--cds-ease-out:cubic-bezier(.2,.8,.2,1);--cds-dur-slow:.25s;
+}
+@media (prefers-color-scheme: dark){
+  :root{--color-bg:#151513;--color-panel:#1f1f1c;--color-fg:#eeece6;--color-fg-muted:#a3a19a;--color-border-line:#34332f;
+  --color-ok:#3fbf75;--color-bad:#ef6b58;--color-warn:#e0a640;--cds-surface-popover:#262622;--cds-border:#3a3935;--cds-text-secondary:#a3a19a;--cds-chart-grid:#2c2b28;--cds-chart-axis:#4a4944}
+}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+body{font-family:var(--font-anthropic-sans);-webkit-font-smoothing:antialiased}
+.gh-main{max-width:1280px;margin:0 auto;padding:16px clamp(12px,3vw,28px) 48px}
+.dash-skeleton{opacity:.55}
+.gh-stand{font-size:12.5px;color:var(--color-fg-muted);margin:24px 0 0}
+</style>
+<script>
+window.dash = {
+  colors: ['#2a78d6', '#e0674b', '#2f9e5b', '#c9409a', '#d6a21e', '#6a6fd8', '#8a6d3b', '#18a2b8'],
+  _calcs: {}, _draws: {}, _data: {}, _ready: false,
+  data(n) { return this._data[n] || {status: 'loading', data: null}; },
+  calc(n, spec) { this._calcs[n] = spec; },
+  draw(n, fn) { if (fn) { this._draws[n] = fn; if (this._ready) this._run(n); } else this._run(n); },
+  _run(n) { const fn = this._draws[n]; if (!fn || !this._ready) return; for (const el of document.querySelectorAll('[data-draw="' + n + '"]')) { try { fn(el); } catch (e) { console.error('draw ' + n, e); } } },
+  setLink(id) { try { history.replaceState(null, '', '#' + id); } catch (e) {} },
+  async start() {
+    const names = ['aktien', 'fx', 'verlauf', 'tipps', 'profile', 'webnews', 'sektornews', 'termine', 'historie'];
+    await Promise.all(names.map(async (n) => {
+      try { const r = await fetch('data/' + n + '.json?t=' + Date.now()); if (!r.ok) throw new Error(r.status); const j = await r.json(); this._data[n] = {status: 'ok', data: Array.isArray(j) ? j : (j.rows || [])}; }
+      catch (e) { this._data[n] = {status: 'ok', data: []}; console.warn('Daten fehlen: ' + n, e); }
+    }));
+    const done = new Set(names); let pending = Object.keys(this._calcs); let guard = 0;
+    while (pending.length && guard++ < 20) {
+      pending = pending.filter((c) => {
+        const s = this._calcs[c];
+        if (!s.inputs.every((i) => done.has(i))) return true;
+        try { this._data[c] = {status: 'ok', data: s.fn(...s.inputs.map((i) => (this._data[i] && this._data[i].data) || []))}; }
+        catch (e) { console.error('calc ' + c, e); this._data[c] = {status: 'error', data: null}; }
+        done.add(c); return false;
+      });
+    }
+    this._ready = true;
+    for (const n of Object.keys(this._draws)) this._run(n);
+    for (const e of document.querySelectorAll('.dash-skeleton')) e.classList.remove('dash-skeleton');
+    try { const r = await fetch('data/stand.json?t=' + Date.now()); if (r.ok) { const s = await r.json(); const el = document.getElementById('gh-stand'); if (el && s.at) el.textContent = 'Daten zuletzt aktualisiert: ' + new Date(s.at).toLocaleString('de-DE', {timeZone: 'Europe/Berlin'}) + ' Uhr'; } } catch (e) {}
+  }
+};
+</script>
+</head>
+<body>
+<main class="gh-main">

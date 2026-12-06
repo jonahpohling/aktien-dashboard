@@ -1,0 +1,1599 @@
+<style>
+.ak-wrap{display:flex;flex-direction:column;gap:calc(var(--cds-gap-xl) * 1.25);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ak-hero{border-radius:calc(var(--cds-radius) * 2);padding:var(--cds-pad-lg) var(--cds-pad-lg) calc(var(--cds-pad-lg) * 1.2);border:1px solid var(--color-border-line);background:linear-gradient(135deg,color-mix(in srgb,var(--color-ok) 9%,var(--color-panel)) 0%,var(--color-panel) 55%,color-mix(in srgb,var(--color-warn) 7%,var(--color-panel)) 100%)}
+.ak-eyebrow{font-size:var(--cds-font-size-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-xs)}
+.ak-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title) * 1.35);line-height:1.15;margin:0}
+.ak-lede{margin:var(--cds-gap-sm) 0 0;font-size:var(--cds-font-size-body);max-width:64ch}
+.ak-lede b{font-weight:var(--cds-font-weight-medium)}
+.ak-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-sm);margin-top:var(--cds-gap-lg)}
+.ak-kpi{background:color-mix(in srgb,var(--color-bg) 55%,transparent);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-md);min-width:0;display:flex;flex-direction:column;gap:4px}
+.ak-kpi-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-kpi-val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-kpi-sub{font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;color:var(--color-fg-muted)}
+.ak-muted{color:var(--color-fg-muted)}
+.ak-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 0;max-width:82ch}
+.ak-sticky{position:sticky;top:0;z-index:3;padding:0 0 var(--cds-gap-sm);background:var(--color-bg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);border-bottom:1px solid var(--color-border-line)}
+.ak-tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--color-border-line)}
+.ak-tabs::-webkit-scrollbar{display:none}
+.ak-tab{border:0;background:none;padding:12px 16px 10px;font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg-muted);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;white-space:nowrap}
+.ak-tab:hover{color:var(--color-fg)}
+.ak-tab.is-on{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.ak-panel{display:flex;flex-direction:column;gap:calc(var(--cds-gap-xl) * 1.25)}
+.ak-panel[hidden]{display:none}
+@media print{.ak-sticky{position:static}.ak-tabs{display:none}}
+.ak-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ak-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);border-radius:999px;padding:6px 14px;font:inherit;font-size:var(--cds-font-size-caption);cursor:pointer}
+.ak-chip:hover{border-color:var(--color-fg-muted)}
+.ak-chip.is-on{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ak-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.ak-h3{display:flex;align-items:center;gap:8px;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.ak-sec-head{margin-bottom:var(--cds-gap-md)}
+.ak-sectors{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.ak-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-lg);min-width:0}
+.ak-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:var(--cds-gap-sm);min-height:150px}
+.ak-stock{display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden;padding:var(--cds-pad-md)}
+.ak-stock::before{content:'';position:absolute;left:0;top:0;right:0;height:3px;background:var(--ak-accent,var(--color-border-line))}
+.ak-stock-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ak-stock-name{font-weight:var(--cds-font-weight-medium);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-sym{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);white-space:nowrap}
+.ak-price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.ak-price{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.ak-badge{font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;border-radius:999px;padding:2px 8px;background:color-mix(in srgb,currentColor 12%,transparent);white-space:nowrap}
+.ak-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ak-stats > div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ak-stats .ak-k{color:var(--color-fg-muted)}
+.ak-good{color:var(--color-ok)}.ak-bad{color:var(--color-bad)}.ak-warn{color:var(--color-warn)}
+.ak-pill{display:inline-flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);border-radius:999px;padding:2px 10px;background:color-mix(in srgb,currentColor 13%,transparent);white-space:nowrap;align-self:flex-start}
+.ak-pill::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.ak-gauge{display:flex;flex-direction:column;gap:4px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-gauge-track{position:relative;height:6px;border-radius:3px;background:color-mix(in srgb,var(--color-fg) 8%,transparent)}
+.ak-gauge-zone{position:absolute;top:0;bottom:0;border-radius:3px;background:color-mix(in srgb,var(--color-ok) 30%,transparent)}
+.ak-gauge-dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;border:2px solid var(--color-panel)}
+.ak-gauge-mid{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.ak-more{display:flex;align-items:center;justify-content:center;min-height:120px;border:1px dashed var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);background:transparent;color:var(--color-fg-muted);font:inherit;font-size:var(--cds-font-size-caption);cursor:pointer;padding:var(--cds-pad-md);text-align:center}
+.ak-more:hover{border-color:var(--color-fg-muted);color:var(--color-fg)}
+.ak-tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--cds-gap-md);min-height:200px}
+.ak-tip-card{display:flex;flex-direction:column;gap:10px;padding:var(--cds-pad-lg);position:relative;overflow:hidden}
+.ak-tip-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ak-accent,var(--color-border-line))}
+.ak-tag{display:inline-flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);border-radius:999px;padding:2px 10px;white-space:nowrap;align-self:flex-start}
+.ak-these{margin:0;font-size:var(--cds-font-size-body);line-height:1.45}
+.ak-risk{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-risk b{color:var(--color-warn);font-weight:var(--cds-font-weight-medium)}
+.ak-signal{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:var(--cds-radius);background:color-mix(in srgb,currentColor 9%,transparent);border:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.ak-signal-k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);letter-spacing:.04em;text-transform:uppercase}
+.ak-signal strong{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.ak-signal-why{font-size:var(--cds-font-size-caption);color:var(--color-fg);line-height:1.4}
+.ak-src{display:flex;flex-direction:column;gap:4px;font-size:var(--cds-font-size-caption);margin:0;padding:var(--cds-pad-sm) 0 0;border-top:1px solid var(--color-border-line);list-style:none}
+.ak-src a{color:var(--color-fg);text-decoration:underline;text-decoration-color:var(--color-border-line);text-underline-offset:2px}
+.ak-src a:hover{text-decoration-color:currentColor}
+.ak-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-md)}
+.ak-chartbox{position:relative;min-height:330px;margin-top:var(--cds-gap-md)}
+.ak-tooltip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:2;color:var(--color-fg)}
+.ak-chartbox svg text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.ak-dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none;background:var(--color-border-line)}
+.ak-tablewrap{overflow-x:auto;margin-top:var(--cds-gap-md)}
+.ak-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ak-table th,.ak-table td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ak-table th:nth-child(-n+3),.ak-table td:nth-child(-n+3),.ak-table th:last-child,.ak-table td:last-child{text-align:left}
+.ak-table th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);border-bottom-color:var(--color-fg-muted)}
+.ak-table tbody tr:hover td{background:color-mix(in srgb,var(--color-fg) 4%,transparent)}
+.ak-table td:first-child{font-weight:var(--cds-font-weight-medium)}
+.ak-news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--cds-gap-xl);min-height:160px}
+.ak-news-group{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.ak-news-head{position:relative;padding:var(--cds-pad-lg);border-radius:calc(var(--cds-radius) * 1.5);border:1px solid var(--color-border-line);background:linear-gradient(135deg,color-mix(in srgb,var(--ak-accent) 12%,var(--color-panel)),var(--color-panel) 70%);display:flex;flex-direction:column;gap:8px}
+.ak-news-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ak-news-top .ak-h3{margin:0}
+.ak-news-headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.2;margin:0}
+.ak-news-sum{margin:0;font-size:var(--cds-font-size-body);line-height:1.5;max-width:90ch}
+.ak-news-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--cds-gap-sm)}
+.ak-news-list li{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-md);display:flex;flex-direction:column;gap:6px;min-width:0}
+.ak-news .ak-meta{display:flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);min-width:0}
+.ak-news .ak-meta span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-news a{color:var(--color-fg);font-weight:var(--cds-font-weight-medium);text-decoration:none;line-height:1.35}
+.ak-news a:hover{text-decoration:underline}
+.ak-foot{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.ak-two-top{align-items:start}
+.ak-changes,.ak-cal{list-style:none;margin:var(--cds-gap-md) 0 0;padding:0;display:flex;flex-direction:column;min-height:120px}
+.ak-changes li,.ak-cal li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--color-border-line);min-width:0}
+.ak-changes li:last-child,.ak-cal li:last-child{border-bottom:0}
+.ak-ch-ico{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);background:color-mix(in srgb,currentColor 14%,transparent)}
+.ak-ch-body{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.ak-ch-title{font-weight:var(--cds-font-weight-medium)}
+.ak-ch-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-ch-val{margin-left:auto;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-caption);white-space:nowrap}
+.ak-empty{padding:var(--cds-pad-md);border:1px dashed var(--color-border-line);border-radius:var(--cds-radius);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5}
+.ak-cal-date{flex:none;width:52px;text-align:center;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:4px 0;line-height:1.1}
+.ak-cal-date b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading)}
+.ak-cal-date span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-cal a{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ak-eur{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ak-range{display:flex;flex-direction:column;gap:4px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ak-range-track{position:relative;height:6px;border-radius:3px;background:linear-gradient(90deg,color-mix(in srgb,var(--color-bad) 25%,transparent),color-mix(in srgb,var(--color-ok) 25%,transparent))}
+.ak-range-dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--color-fg);border:2px solid var(--color-panel)}
+.ak-range-ends{display:flex;justify-content:space-between}
+.ak-spark{position:relative;height:44px}
+.ak-tools{display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap;margin-top:var(--cds-gap-md)}
+.ak-search{flex:1 1 220px;max-width:340px;font:inherit;font-size:var(--cds-font-size-body);padding:8px 12px;border-radius:999px;border:1px solid var(--color-border-line);background-color:var(--color-panel);color:var(--color-fg)}
+.ak-table th[data-sort]{cursor:pointer;user-select:none}
+.ak-table th[data-sort]:hover{color:var(--color-fg)}
+.ak-table th[aria-sort="ascending"]::after{content:' ▲';font-size:.8em}
+.ak-table th[aria-sort="descending"]::after{content:' ▼';font-size:.8em}
+.ak-table td.ak-td-eur{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.ak-table .ak-td-usd{color:var(--color-fg-muted);font-size:.85em}
+/* ---- Pep-Layer ---- */
+.ak-hero{position:relative;overflow:hidden;border:0;padding:calc(var(--cds-pad-lg) * 1.4) var(--cds-pad-lg) calc(var(--cds-pad-lg) * 1.4);background:
+  radial-gradient(ellipse 60% 90% at 0% 0%,color-mix(in srgb,var(--ak-c1,var(--color-ok)) 32%,transparent),transparent 70%),
+  radial-gradient(ellipse 55% 80% at 100% 0%,color-mix(in srgb,var(--ak-c3,var(--color-warn)) 28%,transparent),transparent 70%),
+  radial-gradient(ellipse 70% 70% at 60% 120%,color-mix(in srgb,var(--ak-c5,var(--color-bad)) 24%,transparent),transparent 70%),
+  var(--color-panel);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--color-fg) 8%,transparent)}
+.ak-eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.ak-eyebrow::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--color-ok);box-shadow:0 0 0 0 color-mix(in srgb,var(--color-ok) 60%,transparent)}
+.ak-title{font-size:calc(var(--cds-font-size-title) * 1.75);letter-spacing:-.01em}
+.ak-lede b{background:color-mix(in srgb,var(--color-ok) 18%,transparent);border-radius:6px;padding:0 5px}
+.ak-kpi{position:relative;overflow:hidden;background:color-mix(in srgb,var(--color-bg) 70%,transparent);backdrop-filter:blur(6px);border-color:color-mix(in srgb,var(--color-fg) 10%,transparent);padding:var(--cds-pad-md) var(--cds-pad-md) calc(var(--cds-pad-md) * 1.1)}
+.ak-kpi::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:var(--ak-k,var(--color-fg-muted))}
+#kpi-kaufzone{--ak-k:var(--color-ok)}#kpi-nahe{--ak-k:var(--color-warn)}#kpi-beste{--ak-k:var(--ak-c1,var(--color-ok))}#kpi-schwaechste{--ak-k:var(--color-bad)}#kpi-euro{--ak-k:var(--ak-c2,var(--color-fg-muted))}
+.ak-kpi-val{font-size:calc(var(--cds-font-size-title) * 1.2)}
+.ak-sticky{background:color-mix(in srgb,var(--color-bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:0;padding-top:6px}
+.ak-tabs{gap:4px;border-bottom:0;padding:4px;border-radius:999px;background:color-mix(in srgb,var(--color-fg) 6%,transparent);align-self:flex-start;max-width:100%}
+.ak-tab{border:0;margin:0;border-radius:999px;padding:8px 16px}
+.ak-tab.is-on{background:var(--color-fg);color:var(--color-bg)}
+.ak-chip{--ak-accent:var(--color-fg)}
+.ak-chip.is-on{background:color-mix(in srgb,var(--ak-accent) 20%,var(--color-panel));color:var(--color-fg);border-color:var(--ak-accent);box-shadow:0 0 0 1px var(--ak-accent) inset}
+.ak-chip:hover{border-color:var(--ak-accent)}
+.ak-h2{font-size:calc(var(--cds-font-size-heading) * 1.15);display:flex;align-items:center;gap:10px}
+.ak-h2::before{content:'';width:4px;height:1.1em;border-radius:2px;background:linear-gradient(var(--ak-c1,var(--color-ok)),var(--ak-c3,var(--color-warn)))}
+.ak-sector > .ak-h3{display:inline-flex;padding:4px 12px 4px 8px;border-radius:999px;background:color-mix(in srgb,var(--ak-accent,var(--color-fg)) 14%,transparent);font-size:var(--cds-font-size-body)}
+.ak-stock,.ak-tip-card{background:linear-gradient(180deg,color-mix(in srgb,var(--ak-accent) 10%,var(--color-panel)) 0%,var(--color-panel) 45%)}
+.ak-stock::before{height:4px;background:linear-gradient(90deg,var(--ak-accent),color-mix(in srgb,var(--ak-accent) 10%,transparent))}
+.ak-tip-card::before{width:4px}
+.ak-price{font-size:calc(var(--cds-font-size-title) * 1.25);letter-spacing:-.01em}
+.ak-pill{font-weight:var(--cds-font-weight-medium);background:color-mix(in srgb,currentColor 16%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,currentColor 30%,transparent) inset}
+.ak-signal{border-radius:calc(var(--cds-radius) * 1.5);border-width:0;box-shadow:0 0 0 1px color-mix(in srgb,currentColor 35%,transparent) inset;background:linear-gradient(135deg,color-mix(in srgb,currentColor 16%,transparent),color-mix(in srgb,currentColor 4%,transparent))}
+.ak-signal strong{font-size:var(--cds-font-size-heading)}
+.ak-gauge-track,.ak-range-track{height:8px;border-radius:4px}
+.ak-gauge-dot,.ak-range-dot{width:14px;height:14px;margin:-7px 0 0 -7px;box-shadow:0 1px 4px color-mix(in srgb,var(--color-fg) 30%,transparent)}
+.ak-news-head{border:0;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ak-accent) 30%,transparent);background:linear-gradient(120deg,color-mix(in srgb,var(--ak-accent) 24%,var(--color-panel)),color-mix(in srgb,var(--ak-accent) 6%,var(--color-panel)) 60%,var(--color-panel))}
+.ak-news-headline{font-size:calc(var(--cds-font-size-title) * 1.15)}
+.ak-news-list li{border-left:3px solid var(--ak-accent)}
+.ak-ch-ico{width:32px;height:32px}
+.ak-cal-date{background:color-mix(in srgb,var(--ak-c2,var(--color-fg)) 12%,transparent);border-color:color-mix(in srgb,var(--ak-c2,var(--color-fg)) 35%,transparent)}
+.ak-more{border-width:2px}
+@media (prefers-reduced-motion: no-preference){
+@keyframes ak-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes ak-pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--color-ok) 60%,transparent)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.ak-eyebrow::before{animation:ak-pulse 2.2s infinite}
+.ak-panel:not([hidden]) > *{animation:ak-up .45s var(--cds-ease-out) both}
+.ak-stock,.ak-tip-card,.ak-news-list li,.ak-kpi{transition:transform var(--cds-dur-slow) var(--cds-ease-out),box-shadow var(--cds-dur-slow) var(--cds-ease-out),border-color var(--cds-dur-slow) var(--cds-ease-out)}
+.ak-stock:hover,.ak-tip-card:hover{transform:translateY(-3px);border-color:var(--ak-accent);box-shadow:0 10px 28px -12px color-mix(in srgb,var(--ak-accent) 70%,transparent)}
+.ak-kpi:hover{transform:translateY(-2px)}
+.ak-tab{transition:background var(--cds-dur-slow) var(--cds-ease-out),color var(--cds-dur-slow) var(--cds-ease-out)}
+}
+@media (max-width:560px){
+.ak-wrap{gap:var(--cds-gap-lg)}
+.ak-panel{gap:var(--cds-gap-lg)}
+.ak-hero{padding:var(--cds-pad-md)}
+.ak-title{font-size:var(--cds-font-size-title)}
+.ak-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ak-kpi{padding:var(--cds-pad-sm)}
+.ak-kpi-val{font-size:var(--cds-font-size-heading)}
+.ak-tab{padding:10px 12px 8px;font-size:var(--cds-font-size-caption)}
+.ak-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.ak-chips::-webkit-scrollbar{display:none}
+.ak-chip{flex:none}
+.ak-card{padding:var(--cds-pad-md)}
+.ak-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
+.ak-stats{grid-template-columns:repeat(2,1fr)}
+.ak-news-headline{font-size:var(--cds-font-size-heading)}
+.ak-news-head{padding:var(--cds-pad-md)}
+.ak-cal-date{width:44px}
+}
+.ak-two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.ak-tips{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.ak-news-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+@media (prefers-reduced-motion: no-preference){
+.ak-stock,.ak-tip-card,.ak-news-list li,.ak-chip{transition:border-color var(--cds-dur-slow) var(--cds-ease-out),transform var(--cds-dur-slow) var(--cds-ease-out)}
+.ak-stock:hover,.ak-tip-card:hover,.ak-news-list li:hover{transform:translateY(-2px);border-color:var(--color-fg-muted)}
+}
+.ak-ki{font-weight:var(--cds-font-weight-medium)}
+.ak-ki-hoch{color:var(--color-ok);border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+.ak-ki-mittel{color:var(--color-warn);border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+.ak-ki-gering{color:var(--color-fg-muted)}
+.ak-sec-note{margin:-4px 0 var(--cds-gap-sm)}
+.ak-sig-leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px 16px;margin-top:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-cardtools{margin-top:0}
+.ak-cardtools[hidden]{display:none}
+.ak-select{font:inherit;font-size:var(--cds-font-size-caption);padding:7px 12px;border-radius:999px;border:1px solid var(--color-border-line);background-color:var(--color-panel);color:var(--color-fg);max-width:100%}
+.ak-sig-leg > div{display:flex;flex-direction:column;gap:3px;line-height:1.4}
+.ak-tagrow{display:flex;flex-wrap:wrap;gap:4px}
+.ak-tagrow .ak-tag{font-size:11px;padding:1px 8px}
+.ak-risk-hoch{color:var(--color-bad);border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+.ak-risk-mittel{color:var(--color-warn);border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+.ak-risk-gering{color:var(--color-ok);border-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)}
+.ak-pf{display:flex;flex-direction:column;gap:10px;margin-top:6px;padding:var(--cds-pad-sm) var(--cds-pad-md);border-radius:var(--cds-radius);background:color-mix(in srgb,var(--ak-accent,var(--color-fg)) 6%,transparent)}
+.ak-pf .ak-m-h{margin:0}
+.ak-pf-row{display:flex;flex-direction:column;gap:3px}
+.ak-pf-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ak-pf-label{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.04em}
+.ak-pf .ak-tag{font-size:11px;padding:1px 8px}
+.ak-pf a{color:var(--color-fg)}
+.ak-heads{list-style:none;margin:var(--cds-gap-sm) 0 0;padding:0;display:flex;flex-direction:column;min-height:120px}
+.ak-heads li{border-bottom:1px solid var(--color-border-line)}
+.ak-heads li:last-child{border-bottom:0}
+.ak-head-btn{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:center;width:100%;padding:10px 4px;border:0;background:none;color:var(--color-fg);font:inherit;text-align:left;cursor:pointer;border-radius:var(--cds-radius)}
+.ak-head-btn:hover{background:color-mix(in srgb,var(--color-fg) 4%,transparent)}
+.ak-head-sec{display:flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ak-head-text{font-weight:var(--cds-font-weight-medium);line-height:1.35}
+.ak-mini-link{border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);font:inherit;font-size:var(--cds-font-size-caption);padding:6px 12px;border-radius:999px;cursor:pointer}
+.ak-mini-link:hover{border-color:var(--color-fg-muted)}
+.ak-cal li.ak-cal-more{justify-content:center;border-bottom:0;padding-top:12px}
+@media (max-width:560px){.ak-head-btn{grid-template-columns:1fr auto}.ak-head-sec{grid-column:1/-1}}
+.ak-heat-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ak-heat{display:flex;flex-direction:column;gap:8px;margin-top:var(--cds-gap-md);min-height:120px}
+.ak-heat-row{display:grid;grid-template-columns:120px 1fr;gap:8px;align-items:stretch}
+.ak-heat-sec{display:flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium)}
+.ak-heat-tiles{display:flex;flex-wrap:wrap;gap:4px}
+.ak-heat-tile{flex:1 1 56px;min-width:56px;min-height:48px;border-radius:8px;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;gap:1px;cursor:pointer;border:1px solid color-mix(in srgb,var(--color-fg) 8%,transparent);font-variant-numeric:tabular-nums;color:var(--color-fg)}
+.ak-heat-tile b{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.ak-heat-tile span{font-size:var(--cds-font-size-caption)}
+.ak-heat-tile:hover,.ak-heat-tile:focus-visible{outline:2px solid var(--color-fg);outline-offset:1px}
+.ak-heat-leg{display:flex;align-items:center;gap:8px;justify-content:flex-end;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
+.ak-heat-bar{width:140px;height:8px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--color-bad) 70%,var(--color-panel)),var(--color-panel),color-mix(in srgb,var(--color-ok) 70%,var(--color-panel)))}
+.ak-treffer{margin-top:var(--cds-gap-sm);min-height:100px}
+.ak-treffer .ak-ch-body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}
+.ak-tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--cds-gap-sm)}
+.ak-tech > .ak-m-src{grid-column:1/-1;margin:0}
+.ak-tech-box{display:flex;flex-direction:column;gap:4px;padding:var(--cds-pad-sm) var(--cds-pad-md);border-radius:var(--cds-radius);background:color-mix(in srgb,var(--color-fg) 4%,transparent);font-size:var(--cds-font-size-caption)}
+.ak-tech-box .ak-k{color:var(--color-fg-muted)}
+.ak-tech-box b{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.ak-rsi-track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,var(--color-fg) 10%,transparent);margin-top:4px}
+.ak-rsi-zone{position:absolute;top:0;bottom:0;width:30%}
+.ak-rsi-lo{left:0;border-radius:4px 0 0 4px;background:color-mix(in srgb,var(--color-ok) 30%,transparent)}
+.ak-rsi-hi{right:0;border-radius:0 4px 4px 0;background:color-mix(in srgb,var(--color-bad) 30%,transparent)}
+.ak-rsi-dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--color-fg);border:2px solid var(--color-panel)}
+.ak-pc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--cds-gap-sm)}
+.ak-pc-col{padding:var(--cds-pad-sm) var(--cds-pad-md);border-radius:var(--cds-radius);border-left:3px solid currentColor;background:color-mix(in srgb,currentColor 6%,transparent)}
+.ak-pc-col ul{margin:0;padding-left:18px;color:var(--color-fg);font-size:var(--cds-font-size-body);line-height:1.45}
+.ak-pc-pro{color:var(--color-ok)}.ak-pc-con{color:var(--color-bad)}
+.ak-pc-col .ak-m-h{color:inherit}
+.ak-ask{display:flex;flex-direction:column;gap:8px;padding:var(--cds-pad-md);border-radius:calc(var(--cds-radius) * 1.5);background:linear-gradient(135deg,color-mix(in srgb,var(--ak-accent,var(--color-fg)) 12%,var(--color-panel)),var(--color-panel))}
+.ak-ask .ak-m-h{margin:0}
+.ak-ask-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ak-ask-row{display:flex;gap:8px;flex-wrap:wrap}
+.ak-ask-in{flex:1 1 240px;max-width:none}
+.ak-btn-go{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:999px;background:var(--color-fg);color:var(--color-bg);text-decoration:none;font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.ak-btn-go:hover{opacity:.9}
+@media (max-width:560px){.ak-heat-row{grid-template-columns:1fr}.ak-heat-tile{min-width:48px;min-height:42px;padding:4px 6px}}
+/* ---- Detail-Fenster ---- */
+.ak-stock,.ak-tip-card,.ak-table tbody tr[data-sym]{cursor:pointer}
+.ak-stock:focus-visible,.ak-tip-card:focus-visible{outline:2px solid var(--ak-accent,var(--color-fg));outline-offset:2px}
+.ak-modal{border:0;padding:0;border-radius:calc(var(--cds-radius) * 2);width:min(940px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--color-panel);color:var(--color-fg);box-shadow:0 30px 80px -20px rgba(0,0,0,.5);overflow:auto}
+.ak-modal::backdrop{background:rgba(10,12,20,.55);backdrop-filter:blur(3px)}
+.ak-modal-in{display:flex;flex-direction:column;gap:var(--cds-gap-md);padding:var(--cds-pad-lg);border-top:5px solid var(--ak-accent,var(--color-fg))}
+.ak-m-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ak-m-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title) * 1.3);line-height:1.15;margin:0}
+.ak-m-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
+.ak-m-close{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);font:inherit;font-size:20px;line-height:1;cursor:pointer}
+.ak-m-close:hover{border-color:var(--color-fg-muted)}
+.ak-m-top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+.ak-ranges{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:999px;background:color-mix(in srgb,var(--color-fg) 6%,transparent);align-self:flex-start}
+.ak-rbtn{border:0;background:none;color:var(--color-fg-muted);font:inherit;font-size:var(--cds-font-size-caption);padding:6px 12px;border-radius:999px;cursor:pointer}
+.ak-rbtn:hover{color:var(--color-fg)}
+.ak-rbtn.is-on{background:var(--color-fg);color:var(--color-bg)}
+.ak-m-chart{position:relative;height:min(420px,52vh);min-height:260px;border-radius:calc(var(--cds-radius) * 1.5);overflow:hidden;border:1px solid var(--color-border-line);background:var(--color-bg)}
+.ak-m-chart svg text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ak-xinfo{position:absolute;top:8px;left:62px;right:12px;z-index:2;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;color:var(--color-fg-muted);pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ak-xinfo b{color:var(--color-fg);font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.ak-m-chart svg:focus-visible{outline:2px solid var(--ak-accent,var(--color-fg));outline-offset:-2px}
+.ak-m-chart > .ak-empty{position:absolute;inset:16px;display:flex;align-items:center;justify-content:center;text-align:center;flex-wrap:wrap;gap:4px}
+.ak-m-chart a,.ak-m-src a{color:var(--color-fg)}
+a.ak-rbtn{text-decoration:none;display:inline-flex;align-items:center}
+.ak-m-src{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:-6px 0 0}
+.ak-m-src a{color:var(--color-fg-muted)}
+.ak-m-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--cds-gap-md)}
+.ak-m-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ak-m-facts > div{display:flex;flex-direction:column;gap:2px}
+.ak-m-facts .ak-k{color:var(--color-fg-muted)}
+.ak-m-facts b{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
+.ak-m-h{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 6px}
+.ak-m-text{margin:0;font-size:var(--cds-font-size-body);line-height:1.5}
+.ak-m-box{display:flex;flex-direction:column;gap:10px}
+@media (max-width:560px){
+.ak-modal{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
+.ak-modal-in{padding:var(--cds-pad-md)}
+.ak-m-chart{height:46vh}
+.ak-rbtn{padding:6px 9px}
+}
+</style>
+
+<div class="ak-wrap">
+  <div class="ak-sticky">
+    <nav class="ak-tabs" id="bereiche" aria-label="Bereiche">
+      <button class="ak-tab is-on" data-tab="uebersicht" aria-pressed="true">Übersicht</button>
+      <button class="ak-tab" data-tab="news" aria-pressed="false">News</button>
+      <button class="ak-tab" data-tab="top-aktien" aria-pressed="false">Top-Aktien</button>
+      <button class="ak-tab" data-tab="geheimtipps" aria-pressed="false">Geheimtipps</button>
+      <button class="ak-tab" data-tab="charts" aria-pressed="false">Charts</button>
+      <button class="ak-tab" data-tab="watchlist" aria-pressed="false">Watchlist</button>
+    </nav>
+    <nav class="ak-chips" id="sektorfilter" aria-label="Sektor wählen">
+      <button class="ak-chip is-on" data-sector="" aria-pressed="true">Alle Sektoren</button>
+      <button class="ak-chip" data-sector="KI" aria-pressed="false"><span class="ak-dot" data-sec="KI"></span>KI</button>
+      <button class="ak-chip" data-sector="Tech" aria-pressed="false"><span class="ak-dot" data-sec="Tech"></span>Tech</button>
+      <button class="ak-chip" data-sector="Green Energy" aria-pressed="false"><span class="ak-dot" data-sec="Green Energy"></span>Green Energy</button>
+      <button class="ak-chip" data-sector="Healthcare" aria-pressed="false"><span class="ak-dot" data-sec="Healthcare"></span>Healthcare</button>
+      <button class="ak-chip" data-sector="Pharma" aria-pressed="false"><span class="ak-dot" data-sec="Pharma"></span>Pharma</button>
+      <button class="ak-chip" data-sector="Cybersecurity" aria-pressed="false"><span class="ak-dot" data-sec="Cybersecurity"></span>Cybersecurity</button>
+      <button class="ak-chip" data-sector="Defense" aria-pressed="false"><span class="ak-dot" data-sec="Defense"></span>Defense</button>
+      <button class="ak-chip" data-sector="Robotik" aria-pressed="false"><span class="ak-dot" data-sec="Robotik"></span>Robotik</button>
+      <button class="ak-chip" data-sector="Raumfahrt" aria-pressed="false"><span class="ak-dot" data-sec="Raumfahrt"></span>Raumfahrt</button>
+      <button class="ak-chip" data-sector="Rohstoffe" aria-pressed="false"><span class="ak-dot" data-sec="Rohstoffe"></span>Rohstoffe</button>
+    </nav>
+    <div class="ak-tools ak-cardtools" id="kartenfilter" hidden>
+      <select id="kartensort" class="ak-select" aria-label="Sortieren nach">
+        <option value="mcap">Sortieren: Börsenwert (größte zuerst)</option>
+        <option value="day">Sortieren: 1 Tag (stärkste zuerst)</option>
+        <option value="y1">Sortieren: 52 Wochen (stärkste zuerst)</option>
+        <option value="ma">Sortieren: Abstand 200-Tage-Linie (niedrigster zuerst)</option>
+        <option value="fpe">Sortieren: Erwartetes KGV (günstigste zuerst)</option>
+        <option value="name">Sortieren: Name (A–Z)</option>
+      </select>
+      <nav class="ak-chips" id="signalfilter" aria-label="Nach Signal filtern">
+        <button class="ak-chip is-on" data-sig="" aria-pressed="true">Alle Signale</button>
+        <button class="ak-chip" data-sig="Einstieg denkbar" aria-pressed="false"><span class="ak-dot" style="background:var(--color-ok)"></span>Einstieg denkbar</button>
+        <button class="ak-chip" data-sig="Auf Rücksetzer warten" aria-pressed="false"><span class="ak-dot" style="background:var(--color-warn)"></span>Auf Rücksetzer warten</button>
+        <button class="ak-chip" data-sig="Nicht hinterherlaufen" aria-pressed="false"><span class="ak-dot" style="background:var(--color-warn)"></span>Nicht hinterherlaufen</button>
+        <button class="ak-chip" data-sig="Abwarten" aria-pressed="false"><span class="ak-dot" style="background:var(--color-bad)"></span>Abwarten</button>
+      </nav>
+    </div>
+  </div>
+
+  <div class="ak-panel" id="uebersicht" data-panel="uebersicht">
+  <header id="kopf" class="ak-hero">
+    <p class="ak-eyebrow">Marktüberblick · 9 Zukunftssektoren · 72 Top-Aktien · mind. 3 Geheimtipps je Sektor</p>
+    <h1 class="ak-title">Aktien-News: Zukunftssektoren</h1>
+    <p class="ak-lede">Stand <b class="dash-skeleton" data-draw="sum" data-source="summary" data-field="stand" data-row="0">—</b>: <b class="dash-skeleton" data-draw="sum" data-source="summary" data-field="in_zone" data-row="0">—</b> von <b class="dash-skeleton" data-draw="sum" data-source="summary" data-field="anzahl" data-row="0">—</b> beobachteten Aktien liegen in oder nahe ihrer Kaufzone.</p>
+    <div class="ak-kpis" id="kennzahlen">
+      <div class="ak-kpi" id="kpi-kaufzone">
+        <span class="ak-kpi-label">In Kaufzone</span>
+        <span class="ak-kpi-val ak-good dash-skeleton" data-draw="sum" data-source="summary" data-field="in_kauf" data-row="0">—</span>
+        <span class="ak-kpi-sub">höchstens 3 % über der 200-Tage-Linie</span>
+      </div>
+      <div class="ak-kpi" id="kpi-nahe">
+        <span class="ak-kpi-label">Nahe Kaufzone</span>
+        <span class="ak-kpi-val ak-warn dash-skeleton" data-draw="sum" data-source="summary" data-field="nahe" data-row="0">—</span>
+        <span class="ak-kpi-sub">3 bis 10 % darüber</span>
+      </div>
+      <div class="ak-kpi" id="kpi-beste">
+        <span class="ak-kpi-label">Stärkste Aktie · 52 Wochen</span>
+        <span class="ak-kpi-val dash-skeleton" data-draw="sum" data-source="summary" data-field="best" data-row="0">—</span>
+        <span class="ak-kpi-sub dash-skeleton" data-draw="sum" data-source="summary" data-field="best_chg" data-row="0">—</span>
+      </div>
+      <div class="ak-kpi" id="kpi-schwaechste">
+        <span class="ak-kpi-label">Schwächste Aktie · 52 Wochen</span>
+        <span class="ak-kpi-val dash-skeleton" data-draw="sum" data-source="summary" data-field="worst" data-row="0">—</span>
+        <span class="ak-kpi-sub dash-skeleton" data-draw="sum" data-source="summary" data-field="worst_chg" data-row="0">—</span>
+      </div>
+      <div class="ak-kpi" id="kpi-euro">
+        <span class="ak-kpi-label">Wechselkurs · 1 € in Dollar</span>
+        <span class="ak-kpi-val dash-skeleton" data-draw="fx" data-source="fx" data-field="kurs" data-row="0">—</span>
+        <span class="ak-kpi-sub dash-skeleton" data-draw="fx" data-source="fx" data-field="datum" data-row="0">—</span>
+      </div>
+    </div>
+  </header>
+
+  <section id="heatmap" class="ak-card">
+    <div class="ak-heat-head">
+      <h2 class="ak-h2">Heatmap</h2>
+      <div class="ak-ranges" id="heatmodus" role="group" aria-label="Was die Farbe zeigt">
+        <button class="ak-rbtn is-on" data-heat="chg_last" aria-pressed="true">1 Tag</button>
+        <button class="ak-rbtn" data-heat="chg_1m" aria-pressed="false">1 Monat</button>
+        <button class="ak-rbtn" data-heat="chg_1y" aria-pressed="false">52 Wochen</button>
+        <button class="ak-rbtn" data-heat="abstand_ma200" aria-pressed="false">Abstand 200-Tage-Linie</button>
+      </div>
+    </div>
+    <p class="ak-note">Jede Kachel ist eine Aktie, die Größe richtet sich nach dem Börsenwert, die Farbe nach der Veränderung: je grüner, desto stärker gestiegen, je röter, desto stärker gefallen. Antippen öffnet Chart und Profil.</p>
+    <div class="ak-heat dash-skeleton" data-draw="heat" data-source="heat"></div>
+  </section>
+
+  <div class="ak-two ak-two-top">
+    <section id="aenderungen" class="ak-card">
+      <h2 class="ak-h2">Seit dem letzten Update</h2>
+      <p class="ak-note">Vergleich mit dem vorherigen Tages-Schnappschuss: neu in der Kaufzone, Signalwechsel, größte Bewegungen und neue Geheimtipps.</p>
+      <ul class="ak-changes dash-skeleton" data-draw="changes" data-source="aenderungen verlauf"></ul>
+    </section>
+    <section id="termine" class="ak-card">
+      <h2 class="ak-h2">Termine der nächsten Wochen</h2>
+      <p class="ak-note">Quartalszahlen der beobachteten Firmen sowie Zins- und Marktentscheide. Zeiten in deutscher Zeit; „nach US-Börsenschluss“ heißt ab etwa 22 Uhr.</p>
+      <ul class="ak-cal dash-skeleton" data-draw="termine" data-source="termine stocks"></ul>
+    </section>
+    <section id="trefferquote" class="ak-card">
+      <h2 class="ak-h2">Wie gut waren die Signale?</h2>
+      <p class="ak-note">Wie haben sich Aktien entwickelt, nachdem sie ein bestimmtes Signal hatten? Gemessen vom Tag des Signals bis heute, aus den täglichen Schnappschüssen. Aussagekräftig erst nach einigen Wochen; vergangene Entwicklung sagt nichts über die Zukunft.</p>
+      <div class="ak-treffer dash-skeleton" data-draw="treffer" data-source="treffer verlauf"></div>
+    </section>
+  </div>
+
+  <section id="schlagzeilen" class="ak-card">
+    <div class="ak-heat-head">
+      <h2 class="ak-h2">Schlagzeilen des Tages</h2>
+      <button type="button" class="ak-mini-link" data-goto="news">Alle News →</button>
+    </div>
+    <ul class="ak-heads dash-skeleton" data-draw="heads" data-source="sektornews"></ul>
+  </section>
+  </div>
+
+    <section id="news" class="ak-panel" data-panel="news" hidden>
+      <div class="ak-sec-head">
+        <h2 class="ak-h2">Neueste Nachrichten</h2>
+        <p class="ak-note">Je Sektor eine Schlagzeile mit Stimmung, darunter die Artikel. Jeden Morgen per Websuche gesammelt, aus Finanzseiten wie Bloomberg, CNBC, Yahoo Finance, Motley Fool, Zacks, MarketBeat, finanzen.net, ARIVA und boersennews.de.</p>
+      </div>
+      <ul class="ak-news dash-skeleton" data-draw="news" data-source="webnews sektornews"></ul>
+    </section>
+
+  <section id="geheimtipps" class="ak-panel" data-panel="geheimtipps" hidden>
+    <div class="ak-sec-head">
+      <h2 class="ak-h2">Geheimtipps: Nischenwerte mit politischem Rückenwind</h2>
+      <p class="ak-note">Kleinere Werte, die von politischen Entscheidungen profitieren könnten: Rüstungsbudgets, Rohstoff-Deals des Pentagon, Atom-Förderung, Post-Quanten-Pflicht, NASA-Mondprogramme, Robotik-Aufträge und die US-Kongresswahlen. Jede These nennt ihre Quellen. Das Feld „Kaufen?“ ist eine einfache Trendregel aus dem Abstand zur 200-Tage-Linie, keine Prognose und keine Anlageberatung – politische Nachrichten, Bewertung und deine eigene Risikobereitschaft fließen nicht ein. Diese Aktien schwanken stark und sind spekulativ.</p>
+      <div class="ak-sig-leg" aria-label="Signale erklärt">
+        <div><span class="ak-pill ak-good">Einstieg denkbar</span>Kurs nahe der 200-Tage-Linie (−10 bis +3 %): vergleichsweise günstiger Bereich.</div>
+        <div><span class="ak-pill ak-warn">Auf Rücksetzer warten</span>3–10 % über der Linie: leicht erhöht, kleinen Rückgang abwarten.</div>
+        <div><span class="ak-pill ak-warn">Nicht hinterherlaufen</span>Mehr als 10 % über der Linie: schon stark gestiegen, Einstieg teuer.</div>
+        <div><span class="ak-pill ak-bad">Abwarten</span>Mehr als 10 % unter der Linie: Abwärtstrend, Boden noch unklar.</div>
+      </div>
+    </div>
+    <div class="ak-tips dash-skeleton" data-draw="tipps" data-source="tipps stocks heat signale historie verlauf profile"></div>
+  </section>
+
+  <section id="top-aktien" class="ak-panel" data-panel="top-aktien" hidden>
+    <div class="ak-sec-head">
+      <h2 class="ak-h2">Top-Aktien je Sektor</h2>
+      <p class="ak-note">Auf der Übersicht die vier größten Werte je Sektor (nach Börsenwert); wähl oben einen Sektor, um alle zu sehen. Je Aktie: Kurs in Euro (bei Dollar-Werten klein daneben der Originalkurs in Dollar), Veränderung zum vorherigen Handelstag („1 Tag“; die 52-Wochen-Veränderung steht im Fenster beim Anklicken), KGV, erwartetes KGV, Börsenwert, Lage in der 52-Wochen-Spanne und das Kaufsignal laut Faustregel. Der obere Balken zeigt den Abstand zur 200-Tage-Linie, der grüne Bereich ist die Kaufzone. Die Kurslinie wächst mit jedem täglichen Update (Beginn 04.12.2026).</p>
+      <div class="ak-sig-leg" aria-label="Signale erklärt">
+        <div><span class="ak-pill ak-good">Einstieg denkbar</span>Kurs nahe der 200-Tage-Linie (−10 bis +3 %): vergleichsweise günstiger Bereich.</div>
+        <div><span class="ak-pill ak-warn">Auf Rücksetzer warten</span>3–10 % über der Linie: leicht erhöht, kleinen Rückgang abwarten.</div>
+        <div><span class="ak-pill ak-warn">Nicht hinterherlaufen</span>Mehr als 10 % über der Linie: schon stark gestiegen, Einstieg teuer.</div>
+        <div><span class="ak-pill ak-bad">Abwarten</span>Mehr als 10 % unter der Linie: Abwärtstrend, Boden noch unklar.</div>
+      </div>
+    </div>
+    <div class="ak-sectors">
+      <div class="ak-sector" data-sec="KI"><h3 class="ak-h3"><span class="ak-dot" data-sec="KI"></span>KI</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="KI" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Tech"><h3 class="ak-h3"><span class="ak-dot" data-sec="Tech"></span>Tech</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Tech" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Green Energy"><h3 class="ak-h3"><span class="ak-dot" data-sec="Green Energy"></span>Green Energy</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Green Energy" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Healthcare"><h3 class="ak-h3"><span class="ak-dot" data-sec="Healthcare"></span>Healthcare</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Healthcare" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Pharma"><h3 class="ak-h3"><span class="ak-dot" data-sec="Pharma"></span>Pharma</h3><p class="ak-note ak-sec-note">Drei Abzeichen je Aktie: „KI“ = wie stark künstliche Intelligenz im Geschäft steckt (hoch = Kerngeschäft, mittel = eigene KI-Forschung oder große Partnerschaften, gering = nur am Rand). „Patentrisiko“ = wie viel Umsatz bis etwa 2030 durch auslaufende Patente bedroht ist. „US-Preise/Zölle“ = ob die Firma einen Preisdeal mit der US-Regierung hat (geklärt) oder Preisvorgaben und Zölle noch offen sind. Im Fenster beim Anklicken stehen Details, die Pipeline und die aktuellste Meldung aus den News.</p><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Pharma" data-source="stocks heat historie verlauf profile"></div></div>
+      <div class="ak-sector" data-sec="Cybersecurity"><h3 class="ak-h3"><span class="ak-dot" data-sec="Cybersecurity"></span>Cybersecurity</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Cybersecurity" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Defense"><h3 class="ak-h3"><span class="ak-dot" data-sec="Defense"></span>Defense</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Defense" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Robotik"><h3 class="ak-h3"><span class="ak-dot" data-sec="Robotik"></span>Robotik</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Robotik" data-source="stocks heat historie verlauf"></div></div>
+      <div class="ak-sector" data-sec="Raumfahrt"><h3 class="ak-h3"><span class="ak-dot" data-sec="Raumfahrt"></span>Raumfahrt</h3><div class="ak-grid dash-skeleton" data-draw="cards" data-sector="Raumfahrt" data-source="stocks heat historie verlauf"></div></div>
+      <p class="ak-note ak-only-tips" hidden>Für Rohstoffe gibt es nur Geheimtipps – siehe Tab „Geheimtipps“.</p>
+    </div>
+  </section>
+
+  <div class="ak-panel" id="charts" data-panel="charts" hidden>
+  <div class="ak-two">
+    <section id="performance" class="ak-card">
+      <h2 class="ak-h2">Performance über 52 Wochen</h2>
+      <p class="ak-note">Kursveränderung gegenüber vor einem Jahr. ★ = Geheimtipp.</p>
+      <div class="ak-chartbox dash-skeleton" data-draw="perfchart" data-source="stocks"></div>
+    </section>
+    <section id="kgv" class="ak-card">
+      <h2 class="ak-h2">Erwartetes KGV im Vergleich</h2>
+      <p class="ak-note">Kurs geteilt durch den für die nächsten 12 Monate erwarteten Gewinn je Aktie. Niedriger heißt günstiger bewertet. Balken über 120 sind abgeschnitten. ★ = Geheimtipp.</p>
+      <div class="ak-chartbox dash-skeleton" data-draw="kgvchart" data-source="stocks"></div>
+    </section>
+  </div>
+  </div>
+
+  <section id="watchlist" class="ak-card ak-panel" data-panel="watchlist" hidden>
+    <h2 class="ak-h2">Watchlist mit Kaufzonen</h2>
+    <p class="ak-note">Kaufzone = Kurs höchstens 3 % über der 200-Tage-Linie, „Nahe“ = bis 10 % darüber, „Unter Linie“ = mehr als 10 % darunter (Abwärtstrend). Nur Orientierung, keine Anlageberatung.</p>
+    <div class="ak-sig-leg" aria-label="Signale erklärt">
+      <div><span class="ak-pill ak-good">Einstieg denkbar</span>Kurs nahe der 200-Tage-Linie (−10 bis +3 %): vergleichsweise günstiger Bereich.</div>
+      <div><span class="ak-pill ak-warn">Auf Rücksetzer warten</span>3–10 % über der Linie: leicht erhöht, kleinen Rückgang abwarten.</div>
+      <div><span class="ak-pill ak-warn">Nicht hinterherlaufen</span>Mehr als 10 % über der Linie: schon stark gestiegen, Einstieg teuer.</div>
+      <div><span class="ak-pill ak-bad">Abwarten</span>Mehr als 10 % unter der Linie: Abwärtstrend, Boden noch unklar.</div>
+    </div>
+    <div class="ak-tools">
+      <input type="search" class="ak-search" id="aksuche" placeholder="Aktie oder Kürzel suchen …" aria-label="Aktie oder Kürzel suchen">
+      <span class="ak-note">Klick auf eine Spaltenüberschrift sortiert, ein zweiter Klick dreht die Reihenfolge um.</span>
+    </div>
+    <div class="ak-tablewrap">
+      <table class="ak-table" data-source="stocks" data-row-key="symbol">
+        <thead><tr>
+          <th data-field="name" data-sort="name">Aktie</th>
+          <th data-field="sector" data-sort="sector">Sektor</th>
+          <th data-field="kind" data-sort="kind">Art</th>
+          <th data-field="price_eur" data-sort="price_eur">Kurs (€)</th>
+          <th data-field="price" class="ak-td-usd">in $</th>
+          <th data-field="chg_1y" data-sort="chg_1y">52 Wochen</th>
+          <th data-field="abstand_hoch" data-sort="abstand_hoch">vom 52W-Hoch</th>
+          <th data-field="pe" data-sort="pe">KGV</th>
+          <th data-field="fpe" data-sort="fpe">Erw. KGV</th>
+          <th data-field="ma200_eur">200-Tage-Linie (€)</th>
+          <th data-field="abstand_ma200" data-sort="abstand_ma200">Abstand</th>
+          <th data-field="signal" data-sort="signal">Signal</th>
+        </tr></thead>
+        <tbody data-draw="watch"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="ak-foot">Kurse, KGV, 200-Tage-Linie und 52-Wochen-Spanne von stockanalysis.com, jeden Morgen per Websuche neu gesammelt (Schlusskurs des letzten Handelstags). Alle Werte werden in Euro gezeigt, umgerechnet mit dem EUR/USD-Kurs des Vortags; der Dollar-Kurs steht klein daneben. Kaufzonen und Signale sind eine einfache Faustregel zur Orientierung, keine Anlageberatung.</p>
+  <dialog class="ak-modal" id="ak-detail" aria-label="Aktie im Detail">
+    <div class="ak-modal-in" data-draw="detail" data-source="stocks heat profile tipps historie verlauf indikatoren procontra"></div>
+  </dialog>
+</div>
+
+<script>
+window.AK = {
+  sectors: ['KI','Tech','Green Energy','Healthcare','Cybersecurity','Defense','Rohstoffe','Pharma','Robotik','Raumfahrt'],
+  sel: '',
+  loc: d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['', ''], minus: '−'}),
+  color(sector) { const i = AK.sectors.indexOf(sector); const X = {'Robotik': '#0e9f8e', 'Raumfahrt': '#7c5cd6'}; if (i >= dash.colors.length && X[sector]) return X[sector]; return dash.colors[(i < 0 ? 0 : i) % dash.colors.length]; },
+  isUrl(u) { return typeof u === 'string' && /^https?:\/\//i.test(u); },
+  statusCls(s) { return s === 'In Kaufzone' ? 'ak-good' : s === 'Nahe Kaufzone' ? 'ak-warn' : s === 'Unter Linie' ? 'ak-bad' : 'ak-muted'; },
+  date(d) { return d ? d3.utcFormat('%d.%m.%Y')(new Date(String(d).slice(0, 10) + 'T00:00:00Z')) : '–'; },
+  cur(c) { return c === 'EUR' ? '€' : '$'; },
+  matches(r) { return !AK.sel || r.sector === AK.sel; }
+};
+AK.f2 = AK.loc.format(',.2f');
+AK.f1 = AK.loc.format(',.1f');
+AK.pct = (v) => v == null ? '–' : (v > 0 ? '+' : '') + AK.f1(v) + ' %';
+AK.money = (v, c) => v == null ? '–' : AK.f2(v) + ' ' + AK.cur(c);
+AK.mcap = (v, c) => v == null ? '–' : v >= 1000 ? AK.loc.format(',.2f')(v / 1000) + ' Bio. ' + AK.cur(c) : v >= 1 ? AK.loc.format(',.1f')(v) + ' Mrd. ' + AK.cur(c) : AK.loc.format(',d')(Math.round(v * 1000)) + ' Mio. ' + AK.cur(c);
+AK.kgv = (v) => v == null ? 'n. v.' : AK.f1(v);
+AK.merge = (daily, snaps) => {
+  const d = daily.map((x) => [String(x[0]).slice(0, 10), Number(x[1])]).sort((a, b) => a[0].localeCompare(b[0]));
+  const last = d.length ? d[d.length - 1][0] : '';
+  for (const [t, c] of snaps.map((x) => [String(x[0]).slice(0, 10), Number(x[1])]).filter(([t]) => t > last).sort((a, b) => a[0].localeCompare(b[0]))) {
+    if (!d.length || Math.abs(c - d[d.length - 1][1]) > 1e-9) d.push([t, c]);
+  }
+  return d;
+};
+AK.arr = (v) => { if (Array.isArray(v)) return v; if (typeof v === 'string' && v.trim().startsWith('[')) { try { const a = JSON.parse(v); return Array.isArray(a) ? a : []; } catch (e) { return []; } } return []; };
+
+AK.cardSort = 'mcap';
+AK.sigFilter = '';
+AK.dayChg = (sym) => { const hd = dash.data('heat'); const h = hd.status === 'ok' && Array.isArray(hd.data) ? hd.data.find((x) => x.symbol === sym) : null; return h ? h.chg_last : null; };
+AK.sigOk = (r) => !AK.sigFilter || r.signal === AK.sigFilter;
+AK.sortRows = (rows, get = (x) => x) => {
+  const k = AK.cardSort;
+  const val = {mcap: (r) => r.mcap_eur ?? r.mcap_mrd, day: (r) => AK.dayChg(r.symbol), y1: (r) => r.chg_1y, ma: (r) => r.abstand_ma200, fpe: (r) => r.fpe, name: (r) => r.name}[k] || ((r) => r.mcap_mrd);
+  const asc = k === 'ma' || k === 'fpe' || k === 'name';
+  return rows.slice().sort((A, B) => {
+    const x = val(get(A)), y = val(get(B));
+    if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+    return (typeof x === 'string' ? String(x).localeCompare(String(y), 'de') : x - y) * (asc ? 1 : -1);
+  });
+};
+for (const d of document.querySelectorAll('.ak-dot[data-sec]')) d.style.background = AK.color(d.getAttribute('data-sec'));
+for (const w of document.querySelectorAll('.ak-wrap')) AK.sectors.forEach((s, i) => w.style.setProperty('--ak-c' + (i + 1), AK.color(s)));
+for (const c of document.querySelectorAll('#sektorfilter .ak-chip[data-sector]:not([data-sector=""])')) c.style.setProperty('--ak-accent', AK.color(c.getAttribute('data-sector')));
+for (const s of document.querySelectorAll('.ak-sector[data-sec]')) s.style.setProperty('--ak-accent', AK.color(s.getAttribute('data-sec')));
+AK.applyFilter = () => {
+  for (const s of document.querySelectorAll('.ak-sector')) s.hidden = !!AK.sel && s.getAttribute('data-sec') !== AK.sel;
+  for (const p of document.querySelectorAll('.ak-only-tips')) p.hidden = AK.sel !== 'Rohstoffe';
+};
+for (const b of document.querySelectorAll('#sektorfilter .ak-chip')) {
+  b.addEventListener('click', () => {
+    AK.sel = b.getAttribute('data-sector') || '';
+    for (const o of document.querySelectorAll('#sektorfilter .ak-chip')) {
+      const on = o === b;
+      o.classList.toggle('is-on', on);
+      o.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    AK.applyFilter();
+    for (const n of ['cards', 'tipps', 'news', 'watch', 'kgvchart', 'perfchart', 'termine', 'heat', 'heads']) dash.draw(n);
+  });
+}
+AK.q = '';
+AK.sort = null;
+for (const inp of document.querySelectorAll('#aksuche')) inp.addEventListener('input', () => { AK.q = inp.value.trim().toLowerCase(); dash.draw('watch'); });
+for (const th of document.querySelectorAll('.ak-table th[data-sort]')) {
+  th.addEventListener('click', () => {
+    const key = th.getAttribute('data-sort');
+    const dir = AK.sort && AK.sort.key === key && AK.sort.dir === 'desc' ? 'asc' : (AK.sort && AK.sort.key === key ? 'desc' : (['name', 'sector', 'kind', 'signal'].includes(key) ? 'asc' : 'desc'));
+    AK.sort = {key, dir};
+    for (const o of document.querySelectorAll('.ak-table th[data-sort]')) {
+      if (o === th) o.setAttribute('aria-sort', dir === 'asc' ? 'ascending' : 'descending'); else o.removeAttribute('aria-sort');
+    }
+    dash.draw('watch');
+  });
+}
+AK.today = () => { try { return new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Berlin'}).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } };
+AK.openTab = (id, scroll) => {
+  let found = false;
+  for (const p of document.querySelectorAll('.ak-panel')) { const on = p.getAttribute('data-panel') === id; p.hidden = !on; if (on) found = true; }
+  if (!found) return false;
+  for (const t of document.querySelectorAll('#bereiche .ak-tab')) { const on = t.getAttribute('data-tab') === id; t.classList.toggle('is-on', on); t.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+  try { dash.setLink(id); } catch (e) {}
+  if (scroll) { const w = document.querySelector('.ak-wrap'); if (w) w.scrollIntoView({block: 'start'}); }
+  return true;
+};
+for (const t of document.querySelectorAll('#bereiche .ak-tab')) t.addEventListener('click', () => AK.openTab(t.getAttribute('data-tab'), true));
+(() => {
+  const h = (location.hash || '').slice(1);
+  if (!h) return;
+  const panel = document.getElementById(h);
+  const owner = panel && (panel.closest('.ak-panel'));
+  if (owner) AK.openTab(owner.getAttribute('data-panel'), false);
+})();
+AK.syncTools = () => {
+  const on = [...document.querySelectorAll('.ak-panel')].some((p) => !p.hidden && ['top-aktien', 'geheimtipps'].includes(p.getAttribute('data-panel')));
+  for (const t of document.querySelectorAll('#kartenfilter')) t.hidden = !on;
+};
+{ const o = AK.openTab; AK.openTab = (id, s) => { const r = o(id, s); AK.syncTools(); return r; }; }
+AK.syncTools();
+for (const s of document.querySelectorAll('#kartensort')) s.addEventListener('change', () => { AK.cardSort = s.value; dash.draw('cards'); dash.draw('tipps'); });
+for (const b of document.querySelectorAll('#signalfilter [data-sig]')) {
+  b.addEventListener('click', () => {
+    AK.sigFilter = b.getAttribute('data-sig') || '';
+    for (const o of document.querySelectorAll('#signalfilter [data-sig]')) { const on = o === b; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+    dash.draw('cards'); dash.draw('tipps');
+  });
+}
+AK.printState = null;
+window.addEventListener('beforeprint', () => { AK.printState = [...document.querySelectorAll('.ak-panel')].map((p) => [p, p.hidden]); for (const [p] of AK.printState) p.hidden = false; });
+window.addEventListener('afterprint', () => { if (AK.printState) for (const [p, h] of AK.printState) p.hidden = h; AK.printState = null; });
+</script>
+
+<script>
+dash.calc('stocks', {
+  inputs: ['aktien', 'fx'],
+  title: 'Kennzahlen, Kaufzone und Signal je Aktie',
+  fn: (aktien, fx) => {
+    const num = (v) => v == null || v === '' ? null : Number(v);
+    const rate = fx && fx[0] ? num(fx[0].kurs) : null;
+    const SIG = {'In Kaufzone': 'Einstieg denkbar', 'Nahe Kaufzone': 'Auf Rücksetzer warten', 'Über Kaufzone': 'Nicht hinterherlaufen', 'Unter Linie': 'Abwarten', 'keine Daten': 'Keine Daten'};
+    return aktien.map((a) => {
+      const price = num(a.price), ma200 = num(a.ma200), hi = num(a.high52), lo = num(a.low52), fpe = num(a.fpe);
+      const ab = price != null && ma200 ? (price / ma200 - 1) * 100 : null;
+      const status = ab == null ? 'keine Daten' : ab < -10 ? 'Unter Linie' : ab <= 3 ? 'In Kaufzone' : ab <= 10 ? 'Nahe Kaufzone' : 'Über Kaufzone';
+      const p = (v) => String(Math.round(Math.abs(v)));
+      let grund = 'Kurs oder 200-Tage-Linie fehlen, daher kein Signal.';
+      if (status === 'Unter Linie') grund = `Der Kurs liegt ${p(ab)} % unter der 200-Tage-Linie, der Abwärtstrend ist nicht gebrochen. Nach der Faustregel erst einsteigen, wenn sich der Kurs der Linie wieder nähert.`;
+      else if (status === 'In Kaufzone') grund = `Der Kurs liegt nahe an seiner 200-Tage-Linie (${ab >= 0 ? '+' : '−'}${p(ab)} %). Nach der Faustregel ist das ein vergleichsweise günstiger Einstiegsbereich.`;
+      else if (status === 'Nahe Kaufzone') grund = `Der Kurs liegt ${p(ab)} % über der 200-Tage-Linie. Nach der Faustregel lieber einen kleinen Rücksetzer Richtung Linie abwarten.`;
+      else if (status === 'Über Kaufzone') grund = `Der Kurs ist schon ${p(ab)} % über die 200-Tage-Linie gelaufen. Nach der Faustregel ist ein Einstieg jetzt teuer; besser einen Rücksetzer abwarten.`;
+      if (ab != null && fpe == null) grund += ' Zusätzlich: Es wird noch kein Gewinn erwartet, die Aktie ist hoch spekulativ.';
+      const eu = (v) => v == null ? null : a.currency === 'EUR' ? v : rate ? v / rate : null;
+      return {
+        symbol: a.symbol, name: a.name, sector: a.sector, kind: a.kind, currency: a.currency, datum: a.datum,
+        price, price_eur: eu(price),
+        chg_1y: num(a.chg_1y), pe: num(a.pe), fpe, ma200, ma200_eur: eu(ma200), mcap_mrd: num(a.mcap_mrd), mcap_eur: eu(num(a.mcap_mrd)),
+        high52: hi, low52: lo, high52_eur: eu(hi), low52_eur: eu(lo),
+        abstand_hoch: price != null && hi ? (price / hi - 1) * 100 : null,
+        pos52: price != null && hi != null && lo != null && hi > lo ? Math.max(0, Math.min(100, (price - lo) / (hi - lo) * 100)) : null,
+        rev_growth: num(a.rev_growth), margin: num(a.margin), eps: num(a.eps),
+        abstand_ma200: ab, status, signal: SIG[status], grund
+      };
+    });
+  }
+});
+
+dash.calc('summary', {
+  inputs: ['stocks'],
+  fn: (stocks) => {
+    const withChg = stocks.filter((s) => s.chg_1y != null).sort((a, b) => b.chg_1y - a.chg_1y);
+    const dates = stocks.map((s) => s.datum).filter(Boolean).sort();
+    const kauf = stocks.filter((s) => s.status === 'In Kaufzone').length;
+    const nahe = stocks.filter((s) => s.status === 'Nahe Kaufzone').length;
+    return [{
+      stand: dates.length ? dates[dates.length - 1] : null,
+      in_kauf: kauf, nahe, in_zone: kauf + nahe, anzahl: stocks.length,
+      best: withChg.length ? withChg[0].name : null, best_chg: withChg.length ? withChg[0].chg_1y : null,
+      worst: withChg.length ? withChg[withChg.length - 1].name : null, worst_chg: withChg.length ? withChg[withChg.length - 1].chg_1y : null
+    }];
+  }
+});
+
+dash.calc('signale', {
+  inputs: ['stocks', 'tipps'],
+  fn: (stocks, tipps) => tipps.map((t) => {
+    const r = stocks.find((s) => s.symbol === t.symbol) || {};
+    return {symbol: t.symbol, signal: r.signal || 'Keine Daten', grund: r.grund || 'Kurs oder 200-Tage-Linie fehlen, daher kein Signal.'};
+  })
+});
+
+dash.calc('aenderungen', {
+  inputs: ['verlauf', 'stocks'],
+  fn: (verlauf, stocks) => {
+    const dates = [...new Set(verlauf.map((v) => v.stand))].filter(Boolean).sort();
+    if (dates.length < 2) return [];
+    const d1 = dates[dates.length - 1], d0 = dates[dates.length - 2];
+    const zone = (pr, m) => { pr = Number(pr); m = Number(m); if (!pr || !m) return null; const ab = (pr / m - 1) * 100; return ab < -10 ? 'Unter Linie' : ab <= 3 ? 'In Kaufzone' : ab <= 10 ? 'Nahe Kaufzone' : 'Über Kaufzone'; };
+    const SIG = {'In Kaufzone': 'Einstieg denkbar', 'Nahe Kaufzone': 'Auf Rücksetzer warten', 'Über Kaufzone': 'Nicht hinterherlaufen', 'Unter Linie': 'Abwarten'};
+    const now = new Map(verlauf.filter((v) => v.stand === d1).map((v) => [v.symbol, v]));
+    const prev = new Map(verlauf.filter((v) => v.stand === d0).map((v) => [v.symbol, v]));
+    const names = new Map(stocks.map((s) => [s.symbol, s.name]));
+    const out = [];
+    const moves = [];
+    for (const [sym, v] of now) {
+      const name = names.get(sym) || sym;
+      const p = prev.get(sym);
+      if (!p) { if (v.kind === 'Geheimtipp') out.push({symbol: sym, name, typ: 'Neuer Geheimtipp', text: 'Neu in der Liste der Geheimtipps', wert: null, prio: 2, von: d0, bis: d1}); continue; }
+      const chg = Number(p.price) ? (Number(v.price) / Number(p.price) - 1) * 100 : null;
+      if (chg != null) moves.push({sym, name, chg});
+      const z0 = zone(p.price, p.ma200), z1 = zone(v.price, v.ma200);
+      if (z0 && z1 && z0 !== z1) out.push({symbol: sym, name, typ: z1 === 'In Kaufzone' ? 'Neu in Kaufzone' : 'Signal gewechselt', text: `${SIG[z0]} → ${SIG[z1]}`, wert: chg, prio: z1 === 'In Kaufzone' ? 0 : 1, von: d0, bis: d1});
+    }
+    for (const [sym, p] of prev) if (!now.has(sym) && p.kind === 'Geheimtipp') out.push({symbol: sym, name: names.get(sym) || sym, typ: 'Geheimtipp entfernt', text: 'Nicht mehr in der Liste der Geheimtipps', wert: null, prio: 3, von: d0, bis: d1});
+    moves.sort((a, b) => b.chg - a.chg);
+    moves.filter((m) => m.chg > 0).slice(0, 3).forEach((m) => out.push({symbol: m.sym, name: m.name, typ: 'Größter Gewinner', text: 'Kursplus seit dem letzten Update', wert: m.chg, prio: 4, von: d0, bis: d1}));
+    moves.filter((m) => m.chg < 0).slice(-3).reverse().forEach((m) => out.push({symbol: m.sym, name: m.name, typ: 'Größter Verlierer', text: 'Kursminus seit dem letzten Update', wert: m.chg, prio: 5, von: d0, bis: d1}));
+    return out.sort((a, b) => a.prio - b.prio || Math.abs(b.wert ?? 0) - Math.abs(a.wert ?? 0));
+  }
+});
+
+dash.calc('heat', {
+  inputs: ['stocks', 'verlauf', 'historie'],
+  fn: (stocks, verlauf, historie) => {
+    const dates = [...new Set(verlauf.map((v) => v.stand))].filter(Boolean).sort();
+    const d1 = dates[dates.length - 1], d0 = dates[dates.length - 2];
+    const at = (d) => new Map(verlauf.filter((v) => v.stand === d).map((v) => [v.symbol, Number(v.price)]));
+    const now = at(d1), prev = d0 ? at(d0) : new Map();
+    const arr = (v) => { if (Array.isArray(v)) return v; try { const a = JSON.parse(v); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+    const hist = new Map(historie.map((h) => [h.symbol, arr(h.d)]));
+    return stocks.map((s) => {
+      let a = now.get(s.symbol), b = prev.get(s.symbol), von = d0 || null, bis = d1 || null;
+      const d0h = hist.get(s.symbol) || [];
+      const lastH = d0h.length ? String(d0h[d0h.length - 1][0]).slice(0, 10) : '';
+      const d = d0h.map((x) => [String(x[0]).slice(0, 10), Number(x[1])]);
+      for (const v of verlauf.filter((v) => v.symbol === s.symbol && v.price != null && String(v.stand).slice(0, 10) > lastH).sort((x, y) => String(x.stand).localeCompare(String(y.stand)))) {
+        if (!d.length || Math.abs(Number(v.price) - d[d.length - 1][1]) > 1e-9) d.push([String(v.stand).slice(0, 10), Number(v.price)]);
+      }
+      if (!(a && b)) { if (d.length >= 2) { a = Number(d[d.length - 1][1]); b = Number(d[d.length - 2][1]); von = d[d.length - 2][0]; bis = d[d.length - 1][0]; } }
+      let chg_1m = null, von_1m = null;
+      if (d.length >= 2) {
+        const last = d[d.length - 1]; const target = new Date(new Date(String(last[0]).slice(0, 10) + 'T00:00:00Z') - 30 * 864e5).toISOString().slice(0, 10);
+        const base = [...d].reverse().find((x) => String(x[0]).slice(0, 10) <= target);
+        if (base && Number(base[1])) { chg_1m = (Number(last[1]) / Number(base[1]) - 1) * 100; von_1m = String(base[0]).slice(0, 10); }
+      }
+      return {symbol: s.symbol, name: s.name, sector: s.sector, kind: s.kind, chg_last: a && b ? (a / b - 1) * 100 : null, chg_1m, chg_1y: s.chg_1y, abstand_ma200: s.abstand_ma200, groesse: s.mcap_eur ?? s.mcap_mrd, von, bis, von_1m};
+    });
+  }
+});
+
+dash.calc('indikatoren', {
+  inputs: ['historie', 'verlauf'],
+  fn: (historie, verlauf) => {
+    const ema = (arr, n) => { const k = 2 / (n + 1); const out = []; let e = arr[0]; arr.forEach((v, i) => { e = i === 0 ? v : v * k + e * (1 - k); out.push(e); }); return out; };
+    const rsi = (c, n = 14) => {
+      if (c.length <= n) return null;
+      let g = 0, l = 0;
+      for (let i = 1; i <= n; i++) { const d = c[i] - c[i - 1]; if (d > 0) g += d; else l -= d; }
+      g /= n; l /= n;
+      for (let i = n + 1; i < c.length; i++) { const d = c[i] - c[i - 1]; g = (g * (n - 1) + Math.max(d, 0)) / n; l = (l * (n - 1) + Math.max(-d, 0)) / n; }
+      return l === 0 ? 100 : 100 - 100 / (1 + g / l);
+    };
+    const snaps = new Map();
+    for (const v of verlauf) { if (v.price == null) continue; if (!snaps.has(v.symbol)) snaps.set(v.symbol, []); snaps.get(v.symbol).push([String(v.stand).slice(0, 10), Number(v.price)]); }
+    const out = [];
+    for (const h of historie) {
+      const arr = (v) => { if (Array.isArray(v)) return v; try { const a = JSON.parse(v); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+      const d = arr(h.d).map(([t, c]) => [String(t).slice(0, 10), Number(c)]);
+      const last = d.length ? d[d.length - 1][0] : '';
+      const daily = d.concat((snaps.get(h.symbol) || []).filter(([t]) => t > last)).sort((a, b) => a[0].localeCompare(b[0]));
+      const weekly = arr(h.w).map(([t, c]) => [String(t).slice(0, 10), Number(c)]);
+      const use = daily.length >= 35 ? ['täglich', daily] : weekly.length >= 35 ? ['wöchentlich', weekly] : null;
+      if (!use) continue;
+      const c = use[1].map((x) => x[1]);
+      const m = ema(c, 12).map((v, i) => v - ema(c, 26)[i]);
+      const s = ema(m, 9);
+      out.push({symbol: h.symbol, basis: use[0], stand: use[1][use[1].length - 1][0], rsi: rsi(c), macd: m[m.length - 1], signal: s[s.length - 1], hist: m[m.length - 1] - s[s.length - 1], hist_vor: m[m.length - 2] - s[s.length - 2]});
+    }
+    return out;
+  }
+});
+
+dash.calc('procontra', {
+  inputs: ['stocks'],
+  fn: (stocks) => {
+    const med = (a) => { const s = a.filter((v) => v != null && v > 0).sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : null; };
+    const secMed = new Map([...new Set(stocks.map((s) => s.sector))].map((sec) => [sec, med(stocks.filter((s) => s.sector === sec).map((s) => s.fpe))]));
+    const f1 = (v) => (Math.round(v * 10) / 10).toString().replace('.', ',');
+    return stocks.map((s) => {
+      const pro = [], contra = [];
+      if (s.price == null) return {symbol: s.symbol, pro: ['Noch keine Kursdaten – folgt mit dem nächsten Update'], contra: ['Noch keine Kursdaten – folgt mit dem nächsten Update']};
+      if (s.status === 'In Kaufzone') pro.push('Kurs liegt nahe an der 200-Tage-Linie (Kaufzone)');
+      if (s.status === 'Unter Linie') contra.push(`Abwärtstrend: Kurs ${f1(Math.abs(s.abstand_ma200))} % unter der 200-Tage-Linie`);
+      if (s.status === 'Über Kaufzone') contra.push(`Kurs schon ${f1(s.abstand_ma200)} % über der 200-Tage-Linie, Einstieg teuer`);
+      const m = secMed.get(s.sector);
+      if (s.fpe == null) contra.push('Noch kein Gewinn erwartet, hoch spekulativ');
+      else if (m) {
+        if (s.fpe < 0.8 * m) pro.push(`Erwartetes KGV ${f1(s.fpe)} deutlich unter dem Sektor-Mittel (${f1(m)})`);
+        if (s.fpe > 1.3 * m) contra.push(`Erwartetes KGV ${f1(s.fpe)} deutlich über dem Sektor-Mittel (${f1(m)})`);
+      }
+      if (s.fpe != null && s.pe != null && s.fpe < 0.8 * s.pe) pro.push('Analysten erwarten deutlich steigende Gewinne (erwartetes KGV klar unter dem aktuellen)');
+      if (s.chg_1y != null && s.chg_1y > 40) pro.push(`Starker Aufwärtstrend: ${f1(s.chg_1y)} % in 52 Wochen`);
+      if (s.chg_1y != null && s.chg_1y < -20) contra.push(`Schwache Kursentwicklung: ${f1(s.chg_1y)} % in 52 Wochen`);
+      if (s.rev_growth != null && s.rev_growth > 15) pro.push(`Umsatz wächst um ${f1(s.rev_growth)} % pro Jahr`);
+      if (s.rev_growth != null && s.rev_growth < 0) contra.push(`Umsatz schrumpft (${f1(s.rev_growth)} %)`);
+      if (s.margin != null && s.margin > 20) pro.push(`Hohe Gewinnmarge (${f1(s.margin)} %)`);
+      if (s.margin != null && s.margin < 0) contra.push(`Macht Verlust (Marge ${f1(s.margin)} %)`);
+      return {symbol: s.symbol, pro, contra};
+    });
+  }
+});
+
+dash.calc('treffer', {
+  inputs: ['verlauf'],
+  fn: (verlauf) => {
+    const dates = [...new Set(verlauf.map((v) => v.stand))].filter(Boolean).sort();
+    if (dates.length < 2) return [];
+    const d1 = dates[dates.length - 1];
+    const last = new Map(verlauf.filter((v) => v.stand === d1).map((v) => [v.symbol, Number(v.price)]));
+    const SIG = (pr, m) => { if (!pr || !m) return null; const ab = (pr / m - 1) * 100; return ab < -10 ? 'Abwarten' : ab <= 3 ? 'Einstieg denkbar' : ab <= 10 ? 'Auf Rücksetzer warten' : 'Nicht hinterherlaufen'; };
+    const acc = new Map();
+    for (const v of verlauf) {
+      if (v.stand === d1) continue;
+      const s = SIG(Number(v.price), Number(v.ma200)); const pl = last.get(v.symbol);
+      if (!s || !pl || !Number(v.price)) continue;
+      const r = (pl / Number(v.price) - 1) * 100;
+      const a = acc.get(s) || {n: 0, sum: 0, plus: 0}; a.n++; a.sum += r; if (r > 0) a.plus++; acc.set(s, a);
+    }
+    return ['Einstieg denkbar', 'Auf Rücksetzer warten', 'Nicht hinterherlaufen', 'Abwarten'].filter((s) => acc.has(s)).map((s) => { const a = acc.get(s); return {signal: s, anzahl: a.n, schnitt: a.sum / a.n, anteil_plus: a.plus / a.n * 100, seit: dates[0], bis: d1}; });
+  }
+});
+</script>
+
+<script>
+AK.mk = (r, tag, field, text, cls) => { const e = document.createElement(tag); e.setAttribute('data-source', 'stocks'); e.setAttribute('data-field', field); e.setAttribute('data-where', 'symbol=' + encodeURIComponent(r.symbol)); e.textContent = text; if (cls) e.className = cls; return e; };
+AK.gauge = (r) => {
+  const g = document.createElement('div'); g.className = 'ak-gauge';
+  const lab = document.createElement('span'); lab.append('Abstand zur 200-Tage-Linie: ', AK.mk(r, 'span', 'abstand_ma200', AK.pct(r.abstand_ma200)));
+  const track = document.createElement('div'); track.className = 'ak-gauge-track';
+  const pos = (v) => 50 + Math.max(-40, Math.min(40, v)) / 40 * 50;
+  const zone = document.createElement('span'); zone.className = 'ak-gauge-zone'; zone.style.left = pos(-10) + '%'; zone.style.width = (pos(3) - pos(-10)) + '%';
+  const mid = document.createElement('span'); mid.className = 'ak-gauge-mid'; mid.style.left = '50%';
+  track.append(zone, mid);
+  if (r.abstand_ma200 != null) {
+    const dot = document.createElement('span'); dot.className = 'ak-gauge-dot'; dot.style.left = pos(r.abstand_ma200) + '%';
+    dot.style.background = r.status === 'In Kaufzone' ? 'var(--color-ok)' : r.status === 'Nahe Kaufzone' ? 'var(--color-warn)' : r.status === 'Unter Linie' ? 'var(--color-bad)' : 'var(--color-fg-muted)';
+    track.append(dot);
+  }
+  g.append(lab, track);
+  return g;
+};
+AK.sigCls = (s) => ({'Einstieg denkbar': 'ak-good', 'Auf Rücksetzer warten': 'ak-warn', 'Nicht hinterherlaufen': 'ak-warn', 'Abwarten': 'ak-bad'}[s] || 'ak-muted');
+AK.pharmaTags = (sym) => {
+  const pf = dash.data('profile');
+  const p = pf.status === 'ok' && Array.isArray(pf.data) ? pf.data.find((x) => x.symbol === sym) : null;
+  if (!p || !(p.ki_level || p.patent_level || p.preis_level)) return null;
+  const row = document.createElement('div'); row.className = 'ak-tagrow';
+  const tag = (field, label, val, cls) => { const e = document.createElement('span'); e.className = 'ak-tag ' + cls; e.textContent = label + val; return e; };
+  if (p.ki_level) row.append(tag('ki_level', 'KI: ', p.ki_level, 'ak-ki ak-ki-' + p.ki_level));
+  if (p.patent_level) row.append(tag('patent_level', 'Patentrisiko: ', p.patent_level, 'ak-risk-' + p.patent_level));
+  if (p.preis_level) row.append(tag('preis_level', 'US-Preise/Zölle: ', p.preis_level, p.preis_level === 'geklärt' ? 'ak-risk-gering' : 'ak-risk-mittel'));
+  return row;
+};
+AK.dayBadge = (r) => {
+  const hd = dash.data('heat');
+  const h = hd.status === 'ok' && Array.isArray(hd.data) ? hd.data.find((x) => x.symbol === r.symbol) : null;
+  if (h && h.chg_last != null) {
+    const e = document.createElement('span'); e.className = 'ak-badge ' + (h.chg_last >= 0 ? 'ak-good' : 'ak-bad');
+    e.textContent = AK.pct(h.chg_last) + ' · 1 Tag';
+    e.title = `Schlusskurs ${AK.date(h.bis)} gegenüber ${AK.date(h.von)}`;
+    return e;
+  }
+  const e = document.createElement('span'); e.className = 'ak-badge ak-muted'; e.textContent = '1 Tag: folgt'; e.title = 'Die Tageskurse werden gerade nachgeladen';
+  return e;
+};
+AK.eurv = (v, vUsd, c) => v != null ? AK.f2(v) + ' €' : AK.money(vUsd, c);
+AK.prices = (r) => {
+  const out = [r.price_eur != null ? AK.mk(r, 'span', 'price_eur', AK.f2(r.price_eur) + ' €', 'ak-price') : AK.mk(r, 'span', 'price', AK.money(r.price, r.currency), 'ak-price')];
+  if (r.currency !== 'EUR' && r.price != null && r.price_eur != null) out.push(AK.mk(r, 'span', 'price', AK.f2(r.price) + ' $', 'ak-eur'));
+  return out;
+};
+AK.range = (r) => {
+  const g = document.createElement('div'); g.className = 'ak-range';
+  if (r.high52 == null || r.low52 == null) return g;
+  const lab = document.createElement('span');
+  lab.append('52 Wochen: ', AK.mk(r, 'span', 'abstand_hoch', AK.pct(r.abstand_hoch)), ' vom Hoch');
+  const track = document.createElement('div'); track.className = 'ak-range-track';
+  if (r.pos52 != null) { const dot = document.createElement('span'); dot.className = 'ak-range-dot'; dot.style.left = r.pos52 + '%'; track.append(dot); }
+  const ends = document.createElement('div'); ends.className = 'ak-range-ends';
+  ends.append(
+    r.low52_eur != null ? AK.mk(r, 'span', 'low52_eur', 'Tief ' + AK.f2(r.low52_eur) + ' €') : AK.mk(r, 'span', 'low52', 'Tief ' + AK.money(r.low52, r.currency)),
+    r.high52_eur != null ? AK.mk(r, 'span', 'high52_eur', 'Hoch ' + AK.f2(r.high52_eur) + ' €') : AK.mk(r, 'span', 'high52', 'Hoch ' + AK.money(r.high52, r.currency))
+  );
+  g.append(lab, track, ends);
+  return g;
+};
+AK.spark = (r, verlauf) => {
+  const k = r.price && r.price_eur != null ? r.price_eur / r.price : 1;
+  const hd = dash.data('historie');
+  const h = hd.status === 'ok' && Array.isArray(hd.data) ? hd.data.find((x) => x.symbol === r.symbol) : null;
+  const raw = AK.merge(h ? AK.arr(h.d) : [], verlauf.filter((v) => v.symbol === r.symbol && v.price != null).map((v) => [v.stand, v.price])).slice(-30);
+  const pts = raw.map(([d, c]) => ({d: new Date(d + 'T00:00:00Z'), c: c * k})).sort((a, b) => a.d - b.d);
+  if (pts.length < 3) return null;
+  const box = document.createElement('div'); box.className = 'ak-spark';
+  box._ak = pts; box._cur = r.price_eur != null ? ' €' : ' ' + AK.cur(r.currency);
+  return box;
+};
+AK.drawSparks = (root) => {
+  const fmtD = d3.utcFormat('%d.%m.');
+  for (const box of root.querySelectorAll('.ak-spark')) {
+    const pts = box._ak; if (!pts) continue;
+    const w = Math.max(120, box.clientWidth || 200), h = 44;
+    const x = d3.scaleUtc().domain(d3.extent(pts, (p) => p.d)).range([2, w - 2]);
+    const y = d3.scaleLinear().domain(d3.extent(pts, (p) => p.c)).nice().range([h - 4, 4]);
+    const up = pts[pts.length - 1].c >= pts[0].c;
+    const col = up ? 'var(--color-ok)' : 'var(--color-bad)';
+    const svg = d3.create('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', `Kursverlauf seit ${fmtD(pts[0].d)}`).style('display', 'block');
+    svg.append('path').datum(pts).attr('fill', 'none').style('stroke', col).attr('stroke-width', 1.75).attr('stroke-linejoin', 'round').attr('d', d3.line().x((p) => x(p.d)).y((p) => y(p.c)));
+    const last = pts[pts.length - 1];
+    svg.append('circle').attr('r', 2.5).attr('cx', x(last.d)).attr('cy', y(last.c)).style('fill', col);
+    const tip = document.createElement('div'); tip.className = 'ak-tooltip'; tip.hidden = true;
+    const dot = svg.append('circle').attr('r', 3).style('fill', col).style('display', 'none');
+    svg.on('pointermove', (ev) => {
+      const [mx] = d3.pointer(ev); const i = Math.max(0, Math.min(pts.length - 1, d3.bisector((p) => p.d).center(pts, x.invert(mx))));
+      const p = pts[i]; dot.style('display', null).attr('cx', x(p.d)).attr('cy', y(p.c));
+      tip.hidden = false; tip.textContent = `${fmtD(p.d)}: ${AK.f2(p.c)}${box._cur || ''}`; tip.style.left = Math.min(Math.max(0, x(p.d) - 40), w - 100) + 'px'; tip.style.top = '-28px';
+    }).on('pointerleave', () => { tip.hidden = true; dot.style('display', 'none'); });
+    box.replaceChildren(svg.node(), tip);
+  }
+};
+
+dash.draw('fx', (el) => {
+  const f = dash.data('fx');
+  el.classList.toggle('dash-skeleton', f.status === 'loading');
+  if (f.status !== 'ok' || !Array.isArray(f.data) || !f.data[0]) { el.textContent = '—'; return; }
+  const r = f.data[0];
+  el.textContent = el.getAttribute('data-field') === 'kurs' ? AK.loc.format(',.4f')(Number(r.kurs)) + ' $' : 'Stand ' + AK.date(r.datum);
+});
+
+dash.draw('changes', (el) => {
+  const ch = dash.data('aenderungen'); const vl = dash.data('verlauf');
+  el.classList.toggle('dash-skeleton', ch.status === 'loading' || vl.status === 'loading');
+  const empty = (t) => { const li = document.createElement('li'); const d = document.createElement('div'); d.className = 'ak-empty'; d.textContent = t; li.append(d); return li; };
+  if (ch.status === 'error' || vl.status === 'error') { el.replaceChildren(empty('Der Vergleich konnte nicht geladen werden.')); return; }
+  if (ch.status !== 'ok' || vl.status !== 'ok') { el.replaceChildren(); return; }
+  const dates = [...new Set((vl.data || []).map((v) => v.stand))].filter(Boolean).sort();
+  if (dates.length < 2) { el.replaceChildren(empty(`Der erste Schnappschuss stammt vom ${AK.date(dates[0])}. Nach dem nächsten Update steht hier, was sich seitdem geändert hat.`)); return; }
+  const rows = (ch.data || []).slice(0, 12);
+  if (!rows.length) { el.replaceChildren(empty(`Keine nennenswerten Änderungen zwischen ${AK.date(dates[dates.length - 2])} und ${AK.date(dates[dates.length - 1])}.`)); return; }
+  const ICON = {'Neu in Kaufzone': ['●', 'ak-good'], 'Signal gewechselt': ['⇄', 'ak-warn'], 'Neuer Geheimtipp': ['★', 'ak-good'], 'Geheimtipp entfernt': ['✕', 'ak-muted'], 'Größter Gewinner': ['▲', 'ak-good'], 'Größter Verlierer': ['▼', 'ak-bad']};
+  el.replaceChildren(...rows.map((r) => {
+    const li = document.createElement('li');
+    const cm = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+    const [ic, cls] = ICON[r.typ] || ['•', 'ak-muted'];
+    const ico = document.createElement('span'); ico.className = 'ak-ch-ico ' + cls; ico.textContent = ic; ico.setAttribute('aria-hidden', 'true');
+    const body = document.createElement('div'); body.className = 'ak-ch-body';
+    body.append(cm('span', r.name, 'ak-ch-title'), cm('span', r.typ + ' · ' + r.text, 'ak-ch-sub'));
+    li.append(ico, body);
+    if (r.wert != null) li.append(cm('span', AK.pct(r.wert), 'ak-ch-val ' + (r.wert >= 0 ? 'ak-good' : 'ak-bad')));
+    return li;
+  }));
+});
+
+dash.draw('termine', (el) => {
+  const tm = dash.data('termine'); const st = dash.data('stocks');
+  el.classList.toggle('dash-skeleton', tm.status === 'loading');
+  const empty = (t) => { const li = document.createElement('li'); const d = document.createElement('div'); d.className = 'ak-empty'; d.textContent = t; li.append(d); return li; };
+  if (tm.status === 'error') { el.replaceChildren(empty('Die Termine konnten nicht geladen werden.')); return; }
+  if (tm.status !== 'ok' || !Array.isArray(tm.data)) { el.replaceChildren(); return; }
+  const bySym = new Map((st.status === 'ok' && Array.isArray(st.data) ? st.data : []).map((r) => [r.symbol, r]));
+  const today = AK.today();
+  const rows = tm.data.filter((t) => String(t.datum) >= today).filter((t) => !AK.sel || !t.symbol || (bySym.get(t.symbol) || {}).sector === AK.sel).sort((a, b) => String(a.datum).localeCompare(String(b.datum)));
+  if (!rows.length) { el.replaceChildren(empty('Keine anstehenden Termine für diese Auswahl.')); return; }
+  const wd = d3.utcFormat('%a'); const WD = {Mon: 'Mo', Tue: 'Di', Wed: 'Mi', Thu: 'Do', Fri: 'Fr', Sat: 'Sa', Sun: 'So'};
+  el.replaceChildren(...(AK.termAll ? rows : rows.slice(0, 3)).map((t) => {
+    const li = document.createElement('li');
+    const tmk = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+    const d = new Date(String(t.datum) + 'T00:00:00Z');
+    const box = document.createElement('div'); box.className = 'ak-cal-date';
+    const b = document.createElement('b'); b.textContent = d3.utcFormat('%d.%m.')(d);
+    const s = document.createElement('span'); s.textContent = WD[wd(d)] || '';
+    box.append(b, s);
+    const body = document.createElement('div'); body.className = 'ak-ch-body';
+    const sub = [t.typ, t.zeit].filter(Boolean).join(' · ');
+    body.append(tmk('span', t.titel, 'ak-ch-title'), tmk('span', sub, 'ak-ch-sub'));
+    const r = t.symbol ? bySym.get(t.symbol) : null;
+    if (r) { const p = document.createElement('span'); p.className = 'ak-ch-sub'; p.append(`${r.name}: `, AK.mk(r, 'span', 'signal', 'Signal ' + r.signal, AK.sigCls(r.signal))); body.append(p); }
+    if (t.hinweis) body.append(tmk('span', t.hinweis, 'ak-ch-sub'));
+    if (AK.isUrl(t.quelle_url)) { const a = document.createElement('a'); a.href = t.quelle_url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Quelle: ' + (t.quelle_titel || 'Link'); body.append(a); }
+    li.append(box, body);
+    return li;
+  }));
+  if (rows.length > 3) {
+    const li = document.createElement('li'); li.className = 'ak-cal-more';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'ak-mini-link';
+    b.setAttribute('aria-expanded', AK.termAll ? 'true' : 'false');
+    b.textContent = AK.termAll ? 'Weniger anzeigen ▲' : `Alle ${rows.length} Termine anzeigen ▼`;
+    b.addEventListener('click', () => { AK.termAll = !AK.termAll; dash.draw('termine'); });
+    li.append(b); el.append(li);
+  }
+});
+
+dash.draw('sum', (el) => {
+  const s = dash.data('summary');
+  const f = el.getAttribute('data-field');
+  el.classList.toggle('dash-skeleton', s.status === 'loading');
+  if (s.status !== 'ok' || !s.data || !s.data[0]) { el.textContent = '—'; return; }
+  const v = s.data[0][f];
+  if (/_chg$/.test(f)) {
+    el.textContent = AK.pct(v);
+    el.classList.toggle('ak-good', v != null && v >= 0);
+    el.classList.toggle('ak-bad', v != null && v < 0);
+  } else if (f === 'stand') el.textContent = AK.date(v);
+  else el.textContent = v == null ? '–' : String(v);
+});
+
+dash.draw('cards', (el) => {
+  const st = dash.data('stocks');
+  el.classList.toggle('dash-skeleton', st.status === 'loading');
+  if (st.status === 'error') { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: 'Kursdaten konnten nicht geladen werden.'})); return; }
+  if (st.status !== 'ok' || !Array.isArray(st.data)) { el.replaceChildren(); return; }
+  const vl = dash.data('verlauf'); const vrows = vl.status === 'ok' && Array.isArray(vl.data) ? vl.data : [];
+  const sec = el.getAttribute('data-sector');
+  const all = AK.sortRows(st.data.filter((r) => r.kind === 'Top' && r.sector === sec && AK.sigOk(r)));
+  const rows = AK.sel || AK.sigFilter || AK.cardSort !== 'mcap' ? all : all.slice(0, 4);
+  if (!all.length) { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: AK.sigFilter ? `Keine ${sec}-Aktie mit dem Signal „${AK.sigFilter}“.` : 'Keine Daten für diesen Sektor.'})); return; }
+  const rest = all.length - rows.length;
+  el.replaceChildren(...rows.map((r) => {
+    const card = document.createElement('article');
+    card.className = 'ak-card ak-stock'; card.id = 'aktie-' + r.symbol; card.setAttribute('data-sym', r.symbol); card.tabIndex = 0; card.title = 'Klicken für Chart und Unternehmensprofil';
+    card.style.setProperty('--ak-accent', AK.color(r.sector));
+    const top = document.createElement('div'); top.className = 'ak-stock-top';
+    const sym = document.createElement('span'); sym.className = 'ak-sym'; sym.textContent = r.symbol;
+    top.append(AK.mk(r, 'span', 'name', r.name, 'ak-stock-name'), sym);
+    const pRow = document.createElement('div'); pRow.className = 'ak-price-row';
+    pRow.append(...AK.prices(r));
+    pRow.append(AK.dayBadge(r));
+    const stats = document.createElement('div'); stats.className = 'ak-stats';
+    const stat = (label, node) => { const d = document.createElement('div'); const k = document.createElement('span'); k.className = 'ak-k'; k.textContent = label; d.append(k, node); return d; };
+    stats.append(
+      stat('KGV', AK.mk(r, 'span', 'pe', AK.kgv(r.pe))),
+      stat('Erw. KGV', AK.mk(r, 'span', 'fpe', AK.kgv(r.fpe))),
+      stat('Börsenwert', r.mcap_eur != null ? AK.mk(r, 'span', 'mcap_eur', AK.mcap(r.mcap_eur, 'EUR')) : AK.mk(r, 'span', 'mcap_mrd', AK.mcap(r.mcap_mrd, r.currency)))
+    );
+    const parts = [top, pRow];
+    const ki = AK.pharmaTags(r.symbol); if (ki) parts.push(ki);
+    const sp = AK.spark(r, vrows); if (sp) parts.push(sp);
+    parts.push(stats, AK.gauge(r), AK.range(r), AK.mk(r, 'span', 'signal', 'Signal: ' + r.signal, 'ak-pill ' + AK.sigCls(r.signal)));
+    card.append(...parts);
+    return card;
+  }));
+  AK.drawSparks(el);
+  if (rest > 0) {
+    const more = document.createElement('button');
+    more.type = 'button'; more.className = 'ak-more';
+    more.textContent = `+ ${rest} weitere ${sec}-${rest === 1 ? 'Aktie' : 'Aktien'} anzeigen`;
+    more.addEventListener('click', () => {
+      for (const c of document.querySelectorAll('#sektorfilter .ak-chip')) if (c.getAttribute('data-sector') === sec) c.click();
+      const w = document.querySelector('.ak-wrap'); if (w) w.scrollIntoView({block: 'start'});
+    });
+    el.append(more);
+  }
+});
+
+dash.draw('tipps', (el) => {
+  const tp = dash.data('tipps'); const st = dash.data('stocks');
+  el.classList.toggle('dash-skeleton', tp.status === 'loading' || st.status === 'loading');
+  if (tp.status === 'error') { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: 'Geheimtipps konnten nicht geladen werden.'})); return; }
+  if (tp.status !== 'ok' || !Array.isArray(tp.data)) { el.replaceChildren(); return; }
+  const vl = dash.data('verlauf'); const vrows = vl.status === 'ok' && Array.isArray(vl.data) ? vl.data : [];
+  const bySym = new Map((st.status === 'ok' && Array.isArray(st.data) ? st.data : []).map((r) => [r.symbol, r]));
+  const rows = AK.sortRows(tp.data.map((t) => ({t, r: bySym.get(t.symbol)})).filter(({r}) => r && AK.matches(r) && AK.sigOk(r)), (x) => x.r);
+  if (!rows.length) { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: AK.sigFilter ? `Kein Geheimtipp mit dem Signal „${AK.sigFilter}“${AK.sel ? ' in diesem Sektor' : ''}.` : 'Für diesen Sektor gibt es gerade keinen Geheimtipp.'})); return; }
+  el.replaceChildren(...rows.map(({t, r}) => {
+    const tm = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+    const card = document.createElement('article');
+    card.className = 'ak-card ak-tip-card'; card.id = 'tipp-' + t.symbol; card.setAttribute('data-sym', t.symbol); card.tabIndex = 0; card.title = 'Klicken für Chart und Unternehmensprofil';
+    card.style.setProperty('--ak-accent', AK.color(r.sector));
+    const top = document.createElement('div'); top.className = 'ak-stock-top';
+    const sym = document.createElement('span'); sym.className = 'ak-sym'; sym.textContent = r.symbol + ' · ' + r.sector;
+    top.append(AK.mk(r, 'span', 'name', r.name, 'ak-stock-name'), sym);
+    const tag = tm('span', t.thema, 'ak-tag');
+    const pRow = document.createElement('div'); pRow.className = 'ak-price-row';
+    pRow.append(...AK.prices(r));
+    pRow.append(AK.dayBadge(r));
+    pRow.append(r.mcap_eur != null ? AK.mk(r, 'span', 'mcap_eur', AK.mcap(r.mcap_eur, 'EUR'), 'ak-sym') : AK.mk(r, 'span', 'mcap_mrd', AK.mcap(r.mcap_mrd, r.currency), 'ak-sym'));
+    const these = tm('p', t.these, 'ak-these');
+    const risk = document.createElement('p'); risk.className = 'ak-risk';
+    const rb = document.createElement('b'); rb.textContent = 'Risiko: ';
+    risk.append(rb, tm('span', t.risiko));
+    const src = document.createElement('ul'); src.className = 'ak-src';
+    for (const i of [1, 2]) {
+      const title = t['quelle' + i + '_titel'], url = t['quelle' + i + '_url'];
+      if (!title) continue;
+      const li = document.createElement('li');
+      let a;
+      if (AK.isUrl(url)) { a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else a = document.createElement('span');
+      a.textContent = title;
+      li.append('Quelle: ', a); src.append(li);
+    }
+    const sgD = dash.data('signale');
+    const sgRow = (sgD.status === 'ok' && Array.isArray(sgD.data) ? sgD.data : []).find((x) => x.symbol === t.symbol);
+    const sig = document.createElement('div');
+    if (sgRow) {
+      sig.className = 'ak-signal ' + ({'Einstieg denkbar': 'ak-good', 'Auf Rücksetzer warten': 'ak-warn', 'Nicht hinterherlaufen': 'ak-warn', 'Abwarten': 'ak-bad'}[sgRow.signal] || 'ak-muted');
+      const k = document.createElement('span'); k.className = 'ak-signal-k'; k.textContent = 'Kaufen? Signal laut Faustregel';
+      sig.append(k, tm('strong', sgRow.signal), tm('span', sgRow.grund, 'ak-signal-why'));
+    } else sig.hidden = true;
+    const parts = [top, tag, pRow];
+    const ki = AK.pharmaTags(t.symbol); if (ki) parts.push(ki);
+    const sp = AK.spark(r, vrows); if (sp) parts.push(sp);
+    parts.push(sig, these, risk, AK.gauge(r), AK.range(r), src);
+    card.append(...parts);
+    return card;
+  }));
+  AK.drawSparks(el);
+});
+
+AK.barChart = (el, rows, opts) => {
+  const w = Math.max(280, el.clientWidth || 500), barH = 22, top = 4;
+  const h = top + rows.length * barH + 26;
+  const svg = d3.create('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', opts.aria).style('display', 'block');
+  el.replaceChildren(svg.node());
+  const labels = rows.map((r) => { const n = r.name.length > 18 ? r.name.slice(0, 17) + '…' : r.name; return r.kind === 'Geheimtipp' ? n + ' ★' : n; });
+  const meas = svg.append('g'); let lw = 0;
+  labels.forEach((l) => { const t = meas.append('text').text(l); lw = Math.max(lw, t.node().getComputedTextLength()); });
+  meas.remove();
+  const left = Math.min(lw + 10, w * 0.4);
+  const vals = rows.map(opts.value).filter((v) => v != null);
+  const mn = Math.min(0, d3.min(vals) ?? 0), mx = Math.max(0, Math.min(opts.cap ?? Infinity, d3.max(vals) ?? 1));
+  const x = d3.scaleLinear().domain([mn, mx || 1]).nice().range([left + (mn < 0 ? 54 : 4), w - 58]);
+  const clip = (v) => Math.max(x.domain()[0], Math.min(x.domain()[1], v));
+  const y = d3.scaleBand().domain(rows.map((r) => r.symbol)).range([top, top + rows.length * barH]).padding(0.26);
+  const bottom = top + rows.length * barH;
+  svg.append('g').selectAll('line').data(x.ticks(4)).join('line').attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', top).attr('y2', bottom).style('stroke', 'var(--cds-chart-grid)');
+  svg.append('g').attr('transform', `translate(0,${bottom})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.min(5, Math.floor((w - left) / 90)))).tickFormat(opts.tick).tickSizeOuter(0)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', top).attr('y2', bottom).style('stroke', 'var(--cds-chart-axis)');
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', left - 8).attr('y', (r) => y(r.symbol) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r, i) => labels[i]);
+  const tip = document.createElement('div'); tip.className = 'ak-tooltip'; tip.hidden = true;
+  const withV = rows.filter((r) => opts.value(r) != null);
+  svg.append('g').selectAll('rect').data(withV).join('rect')
+    .attr('x', (r) => Math.min(x(0), x(clip(opts.value(r))))).attr('y', (r) => y(r.symbol)).attr('height', y.bandwidth()).attr('width', (r) => Math.max(1, Math.abs(x(clip(opts.value(r))) - x(0)))).attr('rx', 3)
+    .style('fill', opts.fill)
+    .on('pointermove', (ev, r) => { const [px, py] = d3.pointer(ev, el); tip.hidden = false; tip.textContent = opts.tip(r); tip.style.left = Math.max(0, Math.min(px + 10, w - 260)) + 'px'; tip.style.top = (py - 32) + 'px'; })
+    .on('pointerleave', () => { tip.hidden = true; });
+  svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('x', (r) => { const v = opts.value(r); return v == null ? x(0) + 4 : v >= 0 ? x(clip(v)) + 5 : x(clip(v)) - 5; })
+    .attr('text-anchor', (r) => { const v = opts.value(r); return v != null && v < 0 ? 'end' : 'start'; })
+    .attr('y', (r) => y(r.symbol) + y.bandwidth() / 2).attr('dy', '0.35em').text((r) => opts.label(r));
+  el.append(tip);
+};
+
+dash.draw('perfchart', (el) => {
+  const st = dash.data('stocks');
+  el.classList.toggle('dash-skeleton', st.status === 'loading');
+  if (st.status === 'error') { el.textContent = 'Kursdaten konnten nicht geladen werden.'; return; }
+  if (st.status !== 'ok' || !Array.isArray(st.data)) { el.replaceChildren(); return; }
+  const rows = st.data.filter((r) => AK.matches(r) && r.chg_1y != null).slice().sort((a, b) => b.chg_1y - a.chg_1y);
+  if (!rows.length) { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: 'Keine Kursdaten für diese Auswahl.'})); return; }
+  AK.barChart(el, rows, {
+    aria: 'Balkendiagramm: Kursveränderung über 52 Wochen je Aktie',
+    value: (r) => r.chg_1y, tick: (d) => AK.loc.format(',d')(d) + ' %',
+    fill: (r) => r.chg_1y >= 0 ? 'var(--color-ok)' : 'var(--color-bad)',
+    tip: (r) => `${r.name}: ${AK.pct(r.chg_1y)} in 52 Wochen`, label: (r) => AK.pct(r.chg_1y)
+  });
+});
+
+dash.draw('kgvchart', (el) => {
+  const st = dash.data('stocks');
+  el.classList.toggle('dash-skeleton', st.status === 'loading');
+  if (st.status === 'error') { el.textContent = 'KGV-Daten konnten nicht geladen werden.'; return; }
+  if (st.status !== 'ok' || !Array.isArray(st.data)) { el.replaceChildren(); return; }
+  const rows = st.data.filter(AK.matches).slice().sort((a, b) => (a.fpe ?? 1e9) - (b.fpe ?? 1e9));
+  if (!rows.some((r) => r.fpe != null)) { el.replaceChildren(Object.assign(document.createElement('p'), {className: 'ak-muted', textContent: 'Für diese Auswahl gibt es kein erwartetes KGV (noch keine Gewinne erwartet).'})); return; }
+  AK.barChart(el, rows, {
+    aria: 'Balkendiagramm: erwartetes KGV je Aktie', cap: 120,
+    value: (r) => r.fpe, tick: AK.loc.format(',d'),
+    fill: (r) => AK.color(r.sector),
+    tip: (r) => `${r.name}: erwartetes KGV ${AK.kgv(r.fpe)} · aktuelles KGV ${AK.kgv(r.pe)}`,
+    label: (r) => r.fpe == null ? 'kein KGV' : AK.f1(r.fpe) + (r.fpe > 120 ? ' ›' : '')
+  });
+});
+
+dash.draw('watch', (el) => {
+  const st = dash.data('stocks');
+  if (st.status !== 'ok' || !Array.isArray(st.data)) { el.replaceChildren(); if (st.status === 'error') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 12; td.textContent = 'Watchlist konnte nicht geladen werden.'; tr.append(td); el.append(tr); } return; }
+  const order = {'In Kaufzone': 0, 'Nahe Kaufzone': 1, 'Über Kaufzone': 2, 'Unter Linie': 3, 'keine Daten': 4};
+  const q = AK.q || '';
+  let rows = st.data.filter(AK.matches).filter((r) => !q || String(r.name).toLowerCase().includes(q) || String(r.symbol).toLowerCase().includes(q)).slice();
+  if (AK.sort) {
+    const {key, dir} = AK.sort; const m = dir === 'asc' ? 1 : -1;
+    rows.sort((a, b) => {
+      const x = a[key], y = b[key];
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      return (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), 'de')) * m;
+    });
+  } else rows.sort((a, b) => order[a.status] - order[b.status] || (a.abstand_ma200 ?? 999) - (b.abstand_ma200 ?? 999));
+  if (!rows.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 12; td.className = 'ak-muted'; td.textContent = 'Keine Aktie passt zur Suche.'; tr.append(td); el.replaceChildren(tr); return; }
+  el.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr'); tr.setAttribute('data-sym', r.symbol);
+    const td = (t, cls) => { const c = document.createElement('td'); c.textContent = t; if (cls) c.className = cls; return c; };
+    const sgTd = document.createElement('td'); const pill = document.createElement('span'); pill.className = 'ak-pill ' + AK.sigCls(r.signal); pill.textContent = r.signal; sgTd.append(pill);
+    tr.append(
+      td(r.name), td(r.sector), td(r.kind === 'Geheimtipp' ? 'Geheimtipp' : 'Top'),
+      td(AK.eurv(r.price_eur, r.price, r.currency), 'ak-td-eur'),
+      td(r.currency === 'EUR' || r.price_eur == null ? '' : AK.f2(r.price) + ' $', 'ak-td-usd'),
+      td(AK.pct(r.chg_1y), r.chg_1y == null ? '' : r.chg_1y >= 0 ? 'ak-good' : 'ak-bad'),
+      td(AK.pct(r.abstand_hoch)),
+      td(AK.kgv(r.pe)), td(AK.kgv(r.fpe)), td(AK.eurv(r.ma200_eur, r.ma200, r.currency)), td(AK.pct(r.abstand_ma200)), sgTd
+    );
+    return tr;
+  }));
+});
+
+dash.draw('news', (el) => {
+  const n = dash.data('webnews');
+  el.classList.toggle('dash-skeleton', n.status === 'loading');
+  const msg = (t) => { const li = document.createElement('li'); li.className = 'ak-muted'; li.textContent = t; return li; };
+  if (n.status === 'error') { el.replaceChildren(msg('Nachrichten konnten nicht geladen werden.')); return; }
+  if (n.status !== 'ok' || !Array.isArray(n.data)) { el.replaceChildren(); return; }
+  const sn = dash.data('sektornews');
+  const heads = new Map((sn.status === 'ok' && Array.isArray(sn.data) ? sn.data : []).map((h) => [h.sector, h]));
+  const all = n.data.filter((r) => !AK.sel || r.sector === AK.sel).slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  if (!all.length) { el.replaceChildren(msg('Heute keine Artikel zu diesem Sektor gefunden.')); return; }
+  const groups = AK.sectors.filter((s) => all.some((r) => r.sector === s));
+  el.replaceChildren(...groups.map((sec) => {
+    const g = document.createElement('li'); g.className = 'ak-news-group'; g.id = 'news-' + sec.replace(/\s+/g, '-').toLowerCase();
+    g.style.setProperty('--ak-accent', AK.color(sec));
+    const head = document.createElement('div'); head.className = 'ak-news-head';
+    const top = document.createElement('div'); top.className = 'ak-news-top';
+    const lab = document.createElement('span'); lab.className = 'ak-h3'; const dt = document.createElement('span'); dt.className = 'ak-dot'; dt.style.background = AK.color(sec); lab.append(dt, sec);
+    top.append(lab);
+    const h = heads.get(sec);
+    const hm = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+    if (h) {
+      top.append(hm('span', 'Stimmung: ' + h.stimmung, 'ak-pill ' + (h.stimmung === 'positiv' ? 'ak-good' : h.stimmung === 'negativ' ? 'ak-bad' : 'ak-warn')));
+      head.append(top, hm('h3', h.headline, 'ak-news-headline'), hm('p', h.zusammenfassung, 'ak-news-sum'));
+    } else head.append(top);
+    const list = document.createElement('ul'); list.className = 'ak-news-list';
+    list.append(...all.filter((r) => r.sector === sec).map((r) => {
+      const li = document.createElement('li');
+      const meta = document.createElement('div'); meta.className = 'ak-meta';
+      const d = document.createElement('span'); d.className = 'ak-dot'; d.style.background = AK.color(r.sector);
+      const t = document.createElement('span'); t.textContent = [r.sector, r.source, r.date ? AK.date(r.date) : null].filter(Boolean).join(' · ');
+      meta.append(d, t);
+      let head2;
+      if (AK.isUrl(r.url)) { head2 = document.createElement('a'); head2.href = r.url; head2.target = '_blank'; head2.rel = 'noopener noreferrer'; }
+      else head2 = document.createElement('span');
+      head2.textContent = r.title;
+      li.append(meta, head2);
+      return li;
+    }));
+    g.append(head, list);
+    return g;
+  }));
+});
+</script>
+
+<script>
+AK.dRange = '12M';
+AK.detailSym = null;
+AK.RANGES = [['1D', '24 Std.'], ['5D', '1 Woche'], ['1M', '1 Monat'], ['6M', '6 Monate'], ['12M', '1 Jahr'], ['60M', '5 Jahre']];
+AK.tvLink = (tv) => 'https://de.tradingview.com/symbols/' + String(tv).replace(':', '-') + '/';
+AK.histPts = (r, rg) => {
+  const k = r.price && r.price_eur != null ? r.price_eur / r.price : 1;
+  const hd = dash.data('historie'); const vl = dash.data('verlauf');
+  const h = (hd.status === 'ok' && Array.isArray(hd.data) ? hd.data : []).find((x) => x.symbol === r.symbol) || {};
+  const snaps = (vl.status === 'ok' && Array.isArray(vl.data) ? vl.data : []).filter((v) => v.symbol === r.symbol && v.price != null).map((v) => [v.stand, v.price]);
+  const daily = new Map(AK.merge(AK.arr(h.d), snaps));
+  const weekly = new Map(AK.arr(h.w).map(([d, c]) => [String(d).slice(0, 10), Number(c)]));
+  const span = {'5D': 7, '1M': 31, '6M': 183, '12M': 366, '60M': 1830}[rg] || 366;
+  const start = new Date(Date.now() - span * 864e5).toISOString().slice(0, 10);
+  const toPts = (m) => [...m].filter(([d, c]) => d >= start && c > 0).map(([d, c]) => ({d: new Date(d + 'T00:00:00Z'), c: c * k})).sort((a, b) => a.d - b.d);
+  let pts = toPts(daily); let res = 'täglich';
+  const covers = pts.length > 1 && pts[0].d - new Date(start + 'T00:00:00Z') < 12 * 864e5;
+  if (rg !== '5D' && rg !== '1M' && !covers) {
+    const w = toPts(weekly);
+    if (w.length >= 2) { const lastW = w[w.length - 1].d; pts = w.concat(pts.filter((p) => p.d > lastW)); res = 'wöchentlich'; }
+  }
+  const partial = pts.length > 1 && pts[0].d - new Date(start + 'T00:00:00Z') > 12 * 864e5;
+  return {pts, res, partial};
+};
+AK.histChart = (box, pts, cur, rg) => {
+  const w = Math.max(280, box.clientWidth || 600), h = Math.max(220, box.clientHeight || 360);
+  const m = {t: 38, r: 14, b: 28, l: 54};
+  const x = d3.scaleUtc().domain(d3.extent(pts, (p) => p.d)).range([m.l, w - m.r]);
+  const y = d3.scaleLinear().domain(d3.extent(pts, (p) => p.c)).nice().range([h - m.b, m.t]);
+  const up = pts[pts.length - 1].c >= pts[0].c; const col = up ? 'var(--color-ok)' : 'var(--color-bad)';
+  const svg = d3.create('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Kursverlauf').style('display', 'block');
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).style('stroke', 'var(--cds-chart-grid)');
+  const yf = y.domain()[1] < 20 ? AK.loc.format(',.2f') : AK.loc.format(',.0f');
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(yf).tickSize(0)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('text').attr('dx', '-6'));
+  const fx = rg === '5D' || rg === '1M' ? d3.utcFormat('%d.%m.') : rg === '60M' ? d3.utcFormat('%Y') : d3.utcFormat('%m/%y');
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.min(7, Math.floor((w - m.l) / 90)))).tickFormat(fx).tickSizeOuter(0)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+  const gid = 'akg' + Math.random().toString(36).slice(2, 8);
+  const grad = svg.append('defs').append('linearGradient').attr('id', gid).attr('x1', 0).attr('x2', 0).attr('y1', 0).attr('y2', 1);
+  grad.append('stop').attr('offset', '0%').style('stop-color', col).style('stop-opacity', 0.3);
+  grad.append('stop').attr('offset', '100%').style('stop-color', col).style('stop-opacity', 0);
+  svg.append('path').datum(pts).attr('fill', `url(#${gid})`).attr('d', d3.area().x((p) => x(p.d)).y0(h - m.b).y1((p) => y(p.c)));
+  svg.append('path').datum(pts).attr('fill', 'none').style('stroke', col).attr('stroke-width', 2).attr('stroke-linejoin', 'round').attr('d', d3.line().x((p) => x(p.d)).y((p) => y(p.c)));
+  const vline = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--color-fg)').style('stroke-opacity', 0.55).attr('stroke-width', 1.5);
+  const hline = svg.append('line').attr('x1', m.l).attr('x2', w - m.r).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '3 4');
+  const dot = svg.append('circle').attr('r', 5.5).style('fill', col).style('stroke', 'var(--color-panel)').attr('stroke-width', 2.5);
+  const knob = svg.append('rect').attr('width', 14).attr('height', 22).attr('rx', 7).attr('y', h - m.b - 11).style('fill', 'var(--color-fg)').style('cursor', 'ew-resize');
+  const info = document.createElement('div'); info.className = 'ak-xinfo';
+  const fd = rg === '5D' || rg === '1M' ? d3.utcFormat('%a, %d.%m.%Y') : d3.utcFormat('%d.%m.%Y');
+  const WD = {Mon: 'Mo', Tue: 'Di', Wed: 'Mi', Thu: 'Do', Fri: 'Fr', Sat: 'Sa', Sun: 'So'};
+  let cur_i = pts.length - 1;
+  const show = (i) => {
+    cur_i = Math.max(0, Math.min(pts.length - 1, i));
+    const p = pts[cur_i]; const px = x(p.d), py = y(p.c);
+    vline.attr('x1', px).attr('x2', px); hline.attr('y1', py).attr('y2', py);
+    dot.attr('cx', px).attr('cy', py); knob.attr('x', px - 7);
+    const ch = (p.c / pts[0].c - 1) * 100;
+    const dTxt = fd(p.d).replace(/^(\w{3})/, (s) => WD[s] || s);
+    info.replaceChildren();
+    const b = document.createElement('b'); b.textContent = AK.f2(p.c) + cur;
+    const c = document.createElement('span'); c.className = ch >= 0 ? 'ak-good' : 'ak-bad'; c.textContent = AK.pct(ch) + ' seit ' + d3.utcFormat('%d.%m.%Y')(pts[0].d);
+    info.append(dTxt, ' · ', b, ' · ', c);
+    svg.attr('aria-valuetext', `${dTxt}: ${AK.f2(p.c)}${cur}`);
+  };
+  const at = (ev) => { const [mx] = d3.pointer(ev, svg.node()); return d3.bisector((p) => p.d).center(pts, x.invert(Math.max(m.l, Math.min(w - m.r, mx)))); };
+  let drag = false;
+  svg.attr('tabindex', 0).attr('role', 'slider').attr('aria-label', 'Zeitpunkt im Kursverlauf wählen (Pfeiltasten)').style('touch-action', 'pan-y').style('cursor', 'crosshair').style('outline', 'none');
+  svg.on('pointerdown', (ev) => { drag = true; try { svg.node().setPointerCapture(ev.pointerId); } catch (e) {} show(at(ev)); })
+    .on('pointermove', (ev) => { if (drag || ev.pointerType === 'mouse') show(at(ev)); })
+    .on('pointerup pointercancel', () => { drag = false; })
+    .on('keydown', (ev) => {
+      const step = ev.shiftKey ? 10 : 1;
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); show(cur_i - step); }
+      else if (ev.key === 'ArrowRight') { ev.preventDefault(); show(cur_i + step); }
+      else if (ev.key === 'Home') { ev.preventDefault(); show(0); }
+      else if (ev.key === 'End') { ev.preventDefault(); show(pts.length - 1); }
+    });
+  show(pts.length - 1);
+  box.replaceChildren(info, svg.node());
+};
+AK.openDetail = (sym) => {
+  AK.detailSym = sym; AK.dRange = '12M';
+  for (const d of document.querySelectorAll('#ak-detail')) { if (!d.open) { try { d.showModal(); } catch (e) { d.setAttribute('open', ''); } } }
+  dash.draw('detail');
+};
+document.addEventListener('click', (ev) => {
+  const t = ev.target;
+  if (!(t instanceof Element) || t.closest('a, button, input, select, th, dialog')) return;
+  const el = t.closest('[data-sym]');
+  if (el) AK.openDetail(el.getAttribute('data-sym'));
+});
+document.addEventListener('keydown', (ev) => {
+  if (ev.key !== 'Enter' && ev.key !== ' ') return;
+  const t = ev.target;
+  if (!(t instanceof Element) || !t.matches('[data-sym]')) return;
+  ev.preventDefault(); AK.openDetail(t.getAttribute('data-sym'));
+});
+for (const d of document.querySelectorAll('#ak-detail')) {
+  d.addEventListener('click', (ev) => { if (ev.target === d) d.close(); });
+  d.addEventListener('close', () => { AK.detailSym = null; dash.draw('detail'); });
+}
+
+AK.heatMode = 'chg_last';
+for (const b of document.querySelectorAll('#heatmodus [data-heat]')) {
+  b.addEventListener('click', () => {
+    AK.heatMode = b.getAttribute('data-heat');
+    for (const o of document.querySelectorAll('#heatmodus [data-heat]')) { const on = o === b; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+    dash.draw('heat');
+  });
+}
+dash.draw('heat', (el) => {
+  const hd = dash.data('heat');
+  el.classList.toggle('dash-skeleton', hd.status === 'loading');
+  const note = (t) => { const p = document.createElement('p'); p.className = 'ak-empty'; p.textContent = t; return p; };
+  if (hd.status === 'error') { el.replaceChildren(note('Die Heatmap konnte nicht geladen werden.')); return; }
+  if (hd.status !== 'ok' || !Array.isArray(hd.data)) { el.replaceChildren(); return; }
+  let mode = AK.heatMode;
+  const parts = [];
+  const missing = (mode === 'chg_last' || mode === 'chg_1m') ? hd.data.filter((r) => r[mode] == null).length : 0;
+  if (missing === hd.data.length && missing) {
+    parts.push(note(`Für „${mode === 'chg_last' ? '1 Tag' : '1 Monat'}“ fehlen noch die Tageskurse. Bis dahin zeigt die Farbe die Veränderung über 52 Wochen.`));
+    mode = 'chg_1y';
+  } else if (missing) parts.push(note(`Für ${missing} Aktien fehlen noch Tageskurse (grau).`));
+  const lim = {chg_last: 5, chg_1m: 20, chg_1y: 60, abstand_ma200: 25}[mode];
+  const rows = hd.data.filter((r) => !AK.sel || r.sector === AK.sel);
+  const maxG = d3.max(rows, (r) => r.groesse || 0) || 1;
+  const fill = (v) => { if (v == null) return 'var(--color-panel)'; const k = Math.round(12 + 58 * Math.min(1, Math.abs(v) / lim)); return `color-mix(in srgb, ${v >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'} ${k}%, var(--color-panel))`; };
+  for (const sec of AK.sectors) {
+    const list = rows.filter((r) => r.sector === sec).sort((a, b) => (b.groesse || 0) - (a.groesse || 0));
+    if (!list.length) continue;
+    const row = document.createElement('div'); row.className = 'ak-heat-row';
+    const lab = document.createElement('div'); lab.className = 'ak-heat-sec';
+    const dt = document.createElement('span'); dt.className = 'ak-dot'; dt.style.background = AK.color(sec); lab.append(dt, sec);
+    const tiles = document.createElement('div'); tiles.className = 'ak-heat-tiles';
+    for (const r of list) {
+      const v = r[mode];
+      const t = document.createElement('div'); t.className = 'ak-heat-tile'; t.setAttribute('data-sym', r.symbol); t.tabIndex = 0;
+      t.style.flexGrow = String(1 + 5 * Math.sqrt((r.groesse || 0) / maxG));
+      t.style.background = fill(v);
+      t.title = `${r.name}: ${AK.pct(v)}`;
+      const s = document.createElement('b'); s.textContent = r.symbol + (r.kind === 'Geheimtipp' ? ' ★' : '');
+      const p = document.createElement('span'); p.textContent = AK.pct(v);
+      t.append(s, p); tiles.append(t);
+    }
+    row.append(lab, tiles); parts.push(row);
+  }
+  const leg = document.createElement('div'); leg.className = 'ak-heat-leg';
+  leg.append(`−${lim} %`, Object.assign(document.createElement('span'), {className: 'ak-heat-bar'}), `+${lim} %`);
+  parts.push(leg);
+  el.replaceChildren(...parts);
+});
+
+dash.draw('treffer', (el) => {
+  const tr = dash.data('treffer'); const vl = dash.data('verlauf');
+  el.classList.toggle('dash-skeleton', tr.status === 'loading');
+  const empty = (t) => { const d = document.createElement('div'); d.className = 'ak-empty'; d.textContent = t; return d; };
+  if (tr.status === 'error') { el.replaceChildren(empty('Die Auswertung konnte nicht geladen werden.')); return; }
+  if (tr.status !== 'ok' || !Array.isArray(tr.data)) { el.replaceChildren(); return; }
+  if (!tr.data.length) {
+    const dates = [...new Set((vl.status === 'ok' && Array.isArray(vl.data) ? vl.data : []).map((v) => v.stand))].filter(Boolean).sort();
+    el.replaceChildren(empty(`Die Auswertung startet mit dem nächsten Morgen-Update. Erster Schnappschuss: ${AK.date(dates[0])}.`));
+    return;
+  }
+  const tm = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+  const list = document.createElement('ul'); list.className = 'ak-changes';
+  for (const r of tr.data) {
+    const li = document.createElement('li');
+    const body = document.createElement('div'); body.className = 'ak-ch-body';
+    const pill = document.createElement('span'); pill.className = 'ak-pill ' + AK.sigCls(r.signal); pill.textContent = r.signal;
+    body.append(pill, tm('span', `${r.anzahl} Signal-Tage · davon ${Math.round(r.anteil_plus)} % im Plus`, 'ak-ch-sub'));
+    li.append(body, tm('span', AK.pct(r.schnitt), 'ak-ch-val ' + (r.schnitt >= 0 ? 'ak-good' : 'ak-bad')));
+    list.append(li);
+  }
+  const f = document.createElement('p'); f.className = 'ak-note'; f.textContent = `Zeitraum ${AK.date(tr.data[0].seit)} bis ${AK.date(tr.data[0].bis)}. Ø = durchschnittliche Kursveränderung vom Signal-Tag bis heute.`;
+  el.replaceChildren(list, f);
+});
+
+for (const b of document.querySelectorAll('[data-goto]')) b.addEventListener('click', () => AK.openTab(b.getAttribute('data-goto'), true));
+dash.draw('heads', (el) => {
+  const sn = dash.data('sektornews');
+  el.classList.toggle('dash-skeleton', sn.status === 'loading');
+  if (sn.status !== 'ok' || !Array.isArray(sn.data)) { el.replaceChildren(); return; }
+  const rows = AK.sectors.map((s) => sn.data.find((h) => h.sector === s)).filter(Boolean).filter((h) => !AK.sel || h.sector === AK.sel);
+  el.replaceChildren(...rows.map((h) => {
+    const li = document.createElement('li');
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'ak-head-btn';
+    const hm = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+    const sec = document.createElement('span'); sec.className = 'ak-head-sec'; const dt = document.createElement('span'); dt.className = 'ak-dot'; dt.style.background = AK.color(h.sector); sec.append(dt, h.sector);
+    btn.append(sec, hm('span', h.headline, 'ak-head-text'), hm('span', h.stimmung, 'ak-pill ' + (h.stimmung === 'positiv' ? 'ak-good' : h.stimmung === 'negativ' ? 'ak-bad' : 'ak-warn')));
+    btn.addEventListener('click', () => { AK.openTab('news', false); const g = document.getElementById('news-' + h.sector.replace(/\s+/g, '-').toLowerCase()); if (g) g.scrollIntoView({block: 'start', behavior: 'smooth'}); });
+    li.append(btn);
+    return li;
+  }));
+});
+
+dash.draw('detail', (el) => {
+  const sym = AK.detailSym;
+  if (!sym) { el.replaceChildren(); return; }
+  const rowsOf = (d) => d.status === 'ok' && Array.isArray(d.data) ? d.data : [];
+  const st = dash.data('stocks');
+  const r = rowsOf(st).find((x) => x.symbol === sym);
+  const p = rowsOf(dash.data('profile')).find((x) => x.symbol === sym);
+  const tip = rowsOf(dash.data('tipps')).find((x) => x.symbol === sym);
+  const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const close = mk('button', 'ak-m-close', '×'); close.type = 'button'; close.setAttribute('aria-label', 'Schließen');
+  close.addEventListener('click', () => { const d = el.closest('dialog'); if (d) d.close(); });
+  if (!r) { el.replaceChildren(close, mk('p', 'ak-muted', st.status === 'loading' ? 'Lädt …' : 'Keine Daten zu dieser Aktie.')); return; }
+  el.style.setProperty('--ak-accent', AK.color(r.sector));
+
+  const head = mk('div', 'ak-m-head');
+  const left = mk('div');
+  left.append(mk('h2', 'ak-m-title', r.name), mk('div', 'ak-m-sub', [r.symbol, r.sector, r.kind === 'Geheimtipp' ? 'Geheimtipp' : null, p && p.sitz].filter(Boolean).join(' · ')));
+  head.append(left, close);
+
+  const top = mk('div', 'ak-m-top');
+  top.append(...AK.prices(r), AK.dayBadge(r));
+  if (r.chg_1y != null) top.append(mk('span', 'ak-badge ' + (r.chg_1y >= 0 ? 'ak-good' : 'ak-bad'), AK.pct(r.chg_1y) + ' · 52 W'));
+  top.append(mk('span', 'ak-pill ' + AK.sigCls(r.signal), 'Signal: ' + r.signal));
+
+  const tvA = (text, cls) => { const a = mk('a', cls, text); a.href = p && p.tv ? AK.tvLink(p.tv) : 'https://de.tradingview.com/'; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+  const ranges = mk('div', 'ak-ranges'); ranges.setAttribute('role', 'group'); ranges.setAttribute('aria-label', 'Zeitraum');
+  for (const [k, label] of AK.RANGES) {
+    if (k === '1D') { const a = tvA('24 Std. ↗', 'ak-rbtn'); a.title = 'Intraday-Chart bei TradingView (neuer Tab)'; ranges.append(a); continue; }
+    const b = mk('button', 'ak-rbtn' + (k === AK.dRange ? ' is-on' : ''), label); b.type = 'button';
+    b.setAttribute('aria-pressed', k === AK.dRange ? 'true' : 'false');
+    b.addEventListener('click', () => { AK.dRange = k; dash.draw('detail'); });
+    ranges.append(b);
+  }
+
+  const chart = mk('div', 'ak-m-chart');
+  const note = mk('p', 'ak-m-src');
+  const {pts, res, partial} = AK.histPts(r, AK.dRange);
+  const rgLabel = (AK.RANGES.find(([k]) => k === AK.dRange) || [, ''])[1];
+  const minPts = AK.dRange === '5D' ? 3 : 6;
+  if (pts.length >= minPts) {
+    const chg = (pts[pts.length - 1].c / pts[0].c - 1) * 100;
+    note.append(mk('b', chg >= 0 ? 'ak-good' : 'ak-bad', AK.pct(chg)), partial ? ` seit ${AK.date(pts[0].d.toISOString())} (für ${rgLabel} liegen noch nicht alle Kurse vor) · ` : ` in ${rgLabel} · `, `${res}e Schlusskurse${r.price_eur != null && r.currency !== 'EUR' ? ', in Euro zum aktuellen Wechselkurs' : ''} · `, tvA('Live-Chart bei TradingView ↗'));
+    requestAnimationFrame(() => AK.histChart(chart, pts, r.price_eur != null ? ' €' : ' ' + AK.cur(r.currency), AK.dRange));
+  } else {
+    const e = mk('div', 'ak-empty');
+    e.append(`Für ${rgLabel} liegen noch nicht genug Kurse vor (bisher ${pts.length} ${pts.length === 1 ? 'Kurs' : 'Kurse'}). Längere Zeiträume werden in den nächsten Tagen nachgeladen. Bis dahin: `, tvA('Chart bei TradingView öffnen ↗'));
+    chart.append(e);
+  }
+
+  const grid = mk('div', 'ak-m-grid');
+  const about = mk('div', 'ak-m-box');
+  about.append(mk('h3', 'ak-m-h', 'Über das Unternehmen'));
+  about.append(mk('p', 'ak-m-text', p ? p.profil : 'Für diese Aktie ist noch kein Kurzprofil hinterlegt.'));
+  if (p && (p.ki || p.patent || p.preis || p.pipeline || p.news)) {
+    const box = mk('div', 'ak-pf');
+    box.append(mk('h3', 'ak-m-h', 'Pharma-Faktoren'));
+    const row = (label, level, text, cls) => {
+      if (!text) return;
+      const d = mk('div', 'ak-pf-row');
+      const hd = mk('div', 'ak-pf-head'); hd.append(mk('span', 'ak-pf-label', label)); if (level) hd.append(mk('span', 'ak-tag ' + cls, level));
+      d.append(hd, mk('p', 'ak-m-text', text)); box.append(d);
+    };
+    row('Rolle von KI', p.ki_level, p.ki, 'ak-ki ak-ki-' + p.ki_level);
+    row('Patentabläufe', p.patent_level ? 'Risiko ' + p.patent_level : null, p.patent, 'ak-risk-' + p.patent_level);
+    row('US-Preise & Zölle', p.preis_level, p.preis, p.preis_level === 'geklärt' ? 'ak-risk-gering' : 'ak-risk-mittel');
+    row('Pipeline', null, p.pipeline, '');
+    if (p.news) {
+      const d = mk('div', 'ak-pf-row');
+      const hd = mk('div', 'ak-pf-head'); hd.append(mk('span', 'ak-pf-label', 'Aktuell' + (p.news_datum ? ' · ' + AK.date(p.news_datum) : '')));
+      const tx = mk('p', 'ak-m-text', p.news + ' ');
+      if (typeof p.news_url === 'string' && /^https:\/\//.test(p.news_url)) { const a = mk('a', null, 'Quelle ↗'); a.href = p.news_url; a.target = '_blank'; a.rel = 'noopener noreferrer'; tx.append(a); }
+      d.append(hd, tx); box.append(d);
+    }
+    about.append(box);
+  }
+  if (tip) {
+    about.append(mk('h3', 'ak-m-h', 'Warum Geheimtipp: ' + tip.thema), mk('p', 'ak-m-text', tip.these));
+    const rk = mk('p', 'ak-risk'); rk.append(mk('b', null, 'Risiko: '), tip.risiko); about.append(rk);
+  }
+  const facts = mk('div', 'ak-m-box');
+  facts.append(mk('h3', 'ak-m-h', 'Kennzahlen'));
+  const fg = mk('div', 'ak-m-facts');
+  const fact = (label, text) => { const d = mk('div'); d.append(mk('span', 'ak-k', label), mk('b', null, text)); return d; };
+  fg.append(
+    fact('KGV', AK.kgv(r.pe)),
+    fact('Erwartetes KGV', AK.kgv(r.fpe)),
+    fact('Börsenwert', r.mcap_eur != null ? AK.mcap(r.mcap_eur, 'EUR') : AK.mcap(r.mcap_mrd, r.currency)),
+    fact('200-Tage-Linie', AK.eurv(r.ma200_eur, r.ma200, r.currency)),
+    fact('52-Wochen-Hoch', AK.eurv(r.high52_eur, r.high52, r.currency)),
+    fact('52-Wochen-Tief', AK.eurv(r.low52_eur, r.low52, r.currency)),
+    fact('Umsatzwachstum (Jahr)', AK.pct(r.rev_growth)),
+    fact('Gewinnmarge', r.margin == null ? '–' : AK.f1(r.margin) + ' %'),
+    fact('Gewinn je Aktie (12 Monate)', AK.money(r.eps, r.currency))
+  );
+  facts.append(fg, AK.gauge(r), AK.range(r), mk('p', 'ak-m-text ak-muted', r.grund));
+  grid.append(about, facts);
+
+  const tech = mk('div', 'ak-tech');
+  const ind = rowsOf(dash.data('indikatoren')).find((x) => x.symbol === sym);
+  if (ind && ind.rsi != null) {
+    const rz = ind.rsi >= 70 ? ['überkauft', 'ak-bad'] : ind.rsi <= 30 ? ['überverkauft', 'ak-good'] : ['neutral', 'ak-muted'];
+    const rBox = mk('div', 'ak-tech-box');
+    const bar = mk('div', 'ak-rsi-track'); const dotR = mk('span', 'ak-rsi-dot'); dotR.style.left = Math.max(0, Math.min(100, ind.rsi)) + '%'; bar.append(mk('span', 'ak-rsi-zone ak-rsi-lo'), mk('span', 'ak-rsi-zone ak-rsi-hi'), dotR);
+    rBox.append(mk('span', 'ak-k', 'RSI (14)'), mk('b', rz[1], AK.f1(ind.rsi)), mk('span', 'ak-k', rz[0] + ' · unter 30 überverkauft, über 70 überkauft'), bar);
+    const up = ind.hist >= 0; const cross = (ind.hist_vor != null) && ((ind.hist >= 0) !== (ind.hist_vor >= 0));
+    const mBox = mk('div', 'ak-tech-box');
+    mBox.append(mk('span', 'ak-k', 'MACD (12/26/9)'), mk('b', up ? 'ak-good' : 'ak-bad', up ? 'Aufwärts-Momentum' : 'Abwärts-Momentum'),
+      mk('span', 'ak-k', (cross ? (up ? 'MACD hat die Signallinie gerade nach oben gekreuzt. ' : 'MACD hat die Signallinie gerade nach unten gekreuzt. ') : '') + 'MACD ' + AK.f2(ind.macd) + ' · Signal ' + AK.f2(ind.signal)));
+    tech.append(rBox, mBox, mk('p', 'ak-m-src', `Berechnet aus ${ind.basis}en Schlusskursen bis ${AK.date(ind.stand)}. Technische Indikatoren beschreiben die Kursbewegung, nicht den Wert der Firma.`));
+  } else tech.append(mk('p', 'ak-m-src', 'RSI und MACD erscheinen hier, sobald genug historische Kurse vorliegen.'));
+
+  const pcRow = rowsOf(dash.data('procontra')).find((x) => x.symbol === sym);
+  const pc = mk('div', 'ak-pc');
+  const col = (title, items, cls) => { const b = mk('div', 'ak-pc-col ' + cls); b.append(mk('h3', 'ak-m-h', title)); const ul = mk('ul'); for (const t of (items && items.length ? items : ['Kein Punkt laut Kennzahlen'])) ul.append(mk('li', null, t)); b.append(ul); return b; };
+  pc.append(col('Pro laut Kennzahlen', pcRow && pcRow.pro, 'ak-pc-pro'), col('Contra laut Kennzahlen', pcRow && pcRow.contra, 'ak-pc-con'));
+
+  const ask = mk('div', 'ak-ask');
+  ask.append(mk('h3', 'ak-m-h', 'Frag Claude zu ' + r.name));
+  const inp = document.createElement('input'); inp.type = 'text'; inp.className = 'ak-search ak-ask-in'; inp.placeholder = 'z. B. Wie abhängig ist die Firma von einem einzigen Produkt?'; inp.setAttribute('aria-label', 'Deine Frage an Claude');
+  const go = mk('a', 'ak-btn-go', 'In Claude fragen ↗'); go.target = '_blank'; go.rel = 'noopener noreferrer';
+  const prompt = (q) => [
+    `Ich schaue mir die Aktie ${r.name} (${r.symbol}, Sektor ${r.sector}) an. Daten aus meinem Dashboard, Stand ${AK.date(r.datum)}:`,
+    `Kurs ${AK.money(r.price, r.currency)}${r.price_eur != null && r.currency !== 'EUR' ? ' (≈ ' + AK.f2(r.price_eur) + ' €)' : ''}, 52 Wochen ${AK.pct(r.chg_1y)}, KGV ${AK.kgv(r.pe)}, erwartetes KGV ${AK.kgv(r.fpe)}, Abstand zur 200-Tage-Linie ${AK.pct(r.abstand_ma200)}, Signal laut Faustregel: ${r.signal}.`,
+    p ? `Kurzprofil: ${p.profil}` : '',
+    tip ? `Geheimtipp-These: ${tip.these}` : '',
+    '', `Meine Frage: ${q || 'Was spricht aktuell für und gegen diese Aktie?'}`,
+    '', 'Bitte antworte auf Deutsch, kurz und verständlich, mit Pro- und Contra-Argumenten und einem Fazit. Prüfe bei Bedarf aktuelle Nachrichten per Websuche. Keine Anlageberatung.'
+  ].join('\n');
+  const upd = () => { go.href = 'https://claude.ai/new?q=' + encodeURIComponent(prompt(inp.value.trim())); };
+  inp.addEventListener('input', upd); upd();
+  const chips = mk('div', 'ak-ask-chips');
+  for (const q of ['Was spricht für und gegen die Aktie?', 'Was sind die größten Risiken?', 'Wie steht sie im Vergleich zur Konkurrenz?', 'Welche Termine und Nachrichten sind wichtig?']) {
+    const c = mk('button', 'ak-chip', q); c.type = 'button'; c.addEventListener('click', () => { inp.value = q; upd(); inp.focus(); }); chips.append(c);
+  }
+  const row = mk('div', 'ak-ask-row'); row.append(inp, go);
+  ask.append(chips, row, mk('p', 'ak-m-src', 'Öffnet einen neuen Claude-Chat, in dem deine Frage und die aktuellen Kennzahlen dieser Aktie schon eingetragen sind.'));
+
+  el.replaceChildren(head, top, ranges, chart, note, tech, grid, pc, ask);
+});
+</script>
