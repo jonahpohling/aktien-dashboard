@@ -136,9 +136,14 @@ def swing(serie, art, weite=2):
     return out
 
 
-def technik(row, hist, heute):
+def technik(row, hist, heute, snaps=None):
     P = row.get("price")
     dser = [x for x in (hist.get("d") or []) if x[1] and x[1] > 0]
+    # Tagesschlüsse aus dem täglichen Schnappschuss (verlauf.json, stand = Kursdatum) anhängen
+    if snaps:
+        last = dser[-1][0] if dser else ""
+        extra = sorted({s_[0]: s_[1] for s_ in snaps if s_[0] > last and s_[1] and s_[1] > 0}.items())
+        dser = dser + [list(x) for x in extra]
     wser = [x for x in (hist.get("w") or []) if x[1] and x[1] > 0]
     # aktuellen Kurs als letzten Tagesschluss ergänzen
     if P and row.get("datum") and (not dser or dser[-1][0] < row["datum"]):
@@ -318,6 +323,10 @@ def basis(data, heute):
     akt = load(os.path.join(data, "aktien.json"))["rows"]
     hist = {r["symbol"]: r for r in load(os.path.join(data, "historie.json"), {"rows": []})["rows"]}
     term = load(os.path.join(data, "termine.json"), {"rows": []})["rows"]
+    snaps = {}
+    for v in load(os.path.join(data, "verlauf.json"), {"rows": []})["rows"]:
+        if v.get("stand") and v.get("price"):
+            snaps.setdefault(v["symbol"], []).append([v["stand"], v["price"]])
     fx = (load(os.path.join(data, "fx.json"), {"rows": [{}]})["rows"] or [{}])[0]
     # Sektor-Mediane und Sektor-Performance
     sek = {}
@@ -327,7 +336,7 @@ def basis(data, heute):
     techs = {}
     for r in akt:
         h = hist.get(r["symbol"], {})
-        t = technik(r, h, heute)
+        t = technik(r, h, heute, snaps.get(r["symbol"]))
         techs[r["symbol"]] = t
     for r in akt:
         s = r["symbol"]; t = techs[s]
