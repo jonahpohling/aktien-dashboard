@@ -1,0 +1,129 @@
+{
+ "rows": [
+  {
+   "stand": "2026-12-08",
+   "symbol": "NVDA",
+   "urteil": "widersprochen",
+   "pruefscore": 42,
+   "kauflimit": null,
+   "tp1": 168.5,
+   "invalidierung": 112.5,
+   "p": {
+    "tail": 15,
+    "bear": 30,
+    "base": 40,
+    "bull": 15
+   },
+   "ziele": {
+    "tail": 60,
+    "bear": 90,
+    "base": 170,
+    "bull": 270
+   },
+   "kurs": 130.87,
+   "kurs_datum": "2026-12-07",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2026-12-08",
+   "symbol": "LLY",
+   "urteil": "bestaetigt",
+   "pruefscore": 74,
+   "kauflimit": 1154.5,
+   "tp1": 1419.5,
+   "invalidierung": 1098.5,
+   "p": {
+    "bear": 25,
+    "base": 50,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 960,
+    "base": 1430,
+    "bull": 1920
+   },
+   "kurs": 1428.54,
+   "kurs_datum": "2026-12-07",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2026-12-08",
+   "symbol": "RHM",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 847.0,
+   "invalidierung": 642.0,
+   "p": {
+    "bear": 30,
+    "base": 45,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 470,
+    "base": 885,
+    "bull": 1275
+   },
+   "kurs": 778.1,
+   "kurs_datum": "2026-12-07",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2026-12-08",
+   "symbol": "MU",
+   "urteil": "widersprochen",
+   "pruefscore": 47,
+   "kauflimit": null,
+   "tp1": 764.0,
+   "invalidierung": 521.0,
+   "p": {
+    "bear": 35,
+    "base": 40,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 360,
+    "base": 770,
+    "bull": 1250
+   },
+   "kurs": 678.12,
+   "kurs_datum": "2026-12-07",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2026-12-08",
+   "symbol": "QBTS",
+   "urteil": "widersprochen",
+   "pruefscore": 29,
+   "kauflimit": null,
+   "tp1": 8.93,
+   "invalidierung": 5.67,
+   "p": {
+    "tail": 15,
+    "bear": 33,
+    "base": 40,
+    "bull": 12
+   },
+   "ziele": {
+    "tail": 2.0,
+    "bear": 4.5,
+    "base": 9.0,
+    "bull": 22
+   },
+   "kurs": 9.86,
+   "kurs_datum": "2026-12-07",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Inhalt",
+   "value": "Ein Schnappschuss je Tag und Aktie: Urteil, Score, Limits, Szenario-Wahrscheinlichkeiten, Kurs – Grundlage der Erfolgsmessung"
+  }
+ ]
+}

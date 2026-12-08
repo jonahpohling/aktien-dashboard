@@ -1,0 +1,198 @@
+{
+ "symbol": "RHM",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Kauf knapp widersprochen: zwei Prognosesenkungen, sinkende Kursziele; die Arminius-Abstimmung am 9.12. kann das Bild drehen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Kurs 32 % unter der fallenden 200-Tage-Linie; erstes höheres Tagestief (765 € am 3.12. über 693 € am 20.11.) – zarte Stabilisierung, aber 3 Monate 27 Prozentpunkte schwächer als der Defense-Sektor.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Forward-KGV 18 liegt leicht unter dem Sektor-Median (20); auf das Ergebnis 2027 rund 16–17. Für diese Bewertung reicht moderates Wachstum, aber die Ziele wurden zweimal gesenkt.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-minus-49-prozent-seit-jahresbeginn-prognose-zweimal"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Auftragsbestand 78 Mrd. € (Vorjahr 56,7 Mrd. €); Umsatz 2026 nur noch ~13,2 Mrd. €, operative Marge ~18,5 %. Cash-Conversion-Ziel gestrichen, Cashflow-Ausblick gesenkt (verspätete Arminius-Anzahlung).",
+   "quellen": [
+    "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut",
+    "https://simplefx.com/trading-news/rheinmetall-slips-back-after-capital-markets-day-reset-rattles-investors"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Prognose 2026 zweimal gesenkt, Umsatzziel 2030 von ~45 auf 33–37 Mrd. €; Kursziele gesenkt (JPMorgan 930 €, UBS 1.050 €, Deutsche Bank 1.350 €). Positiv: Vorstand kaufte eigene Aktien, neue Bundeswehr-Aufträge.",
+   "quellen": [
+    "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
+    "https://www.boerse-global.de/rheinmetall-aktie-jpmorgan-kappt-das-kursziel-auf-930-euro/847928"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 7,
+   "begruendung": "Deutsche Verteidigungsausgaben sollen 2027 um rund 30 % auf 140 Mrd. € steigen; kein Kriegsende in Sicht. Gegenwind: EZB erhöht am 17.12., Branchenkollegen laufen besser.",
+   "quellen": [
+    "https://www.boersen-zeitung.de/unternehmen-branchen/rheinmetall-biegt-mit-neuer-prognose-fuer-2030-auf-glaubwuerdigeren-pfad-ab"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Bundestag soll am 9.12. über Arminius (Boxer, rund 12,4 Mrd. € Festvolumen) entscheiden – binäres Ereignis morgen; der Minister betonte zuletzt „Gründlichkeit vor Tempo“.",
+   "quellen": [
+    "https://www.kapitalmarktexperten.de/rheinmetall-aktie-124-milliarden-arminius-am-9-dezember/",
+    "https://www.stock-world.de/rheinmetall-aktie-arminius-poker/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Kennzahlen konsistent; Kernfakten durch Reuters/CNBC/Bloomberg (Tier 2) bestätigt, viele Details nur aus Tier-3-Portalen.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Rheinmetall bleibt Kernlieferant für Munition und Landsysteme in Europa, mit Kapazitätsvorsprung. Der Burggraben ist politisch (Beschaffung im Inland), das macht die Firma aber abhängig von Haushalts- und Vergabeentscheidungen. Die Glaubwürdigkeit des Managements hat 2026 gelitten.",
+ "pre_mortem": [
+  "Arminius wird erneut verschoben oder gekürzt",
+  "Weitere Prognosesenkung im März 2027; Munitionsaufträge verzögern sich",
+  "Waffenstillstand in der Ukraine senkt die Dringlichkeit der Beschaffung"
+ ],
+ "bull_bedingungen": [
+  "Bundestag gibt Arminius frei",
+  "Prognose 2027 wird ohne weitere Abstriche erreicht",
+  "Munitionsabrufe ziehen an"
+ ],
+ "gegenthese": "Mit 78 Mrd. € Auftragsbestand und einem KGV von rund 16 auf 2027 ist viel Pessimismus eingepreist; eine Arminius-Freigabe könnte einen Kurssprung auslösen.",
+ "kill_kriterien": [
+  "Arminius-Freigabe am 9.12. → volle Neubewertung",
+  "Schlusskurs über 853 € (Hoch 20 Tage)",
+  "Schlusskurs unter 692 € (52-Wochen-Tief)",
+  "dritte Prognosesenkung"
+ ],
+ "bias_check": "Gefahr, die Story „Aufrüstung Europas“ höher zu gewichten als die konkreten Verzögerungen; bewusst auf die gesenkten Ziele abgestellt.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-09",
+  "typ": "Politik",
+  "kurz": "Arminius-Abstimmung",
+  "titel": "Bundestag entscheidet über Arminius (Boxer)",
+  "binaer": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 470,
+   "annahmen": {
+    "umsatz_2028_mrd": 17,
+    "marge_pct": 16,
+    "eps_2028": 36,
+    "multiple": "KGV 13",
+    "eurusd": 1.08
+   },
+   "ausloeser": "Arminius verschoben, weitere Prognosesenkung.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 885,
+   "annahmen": {
+    "umsatz_2028_mrd": 20,
+    "marge_pct": 18.5,
+    "eps_2028": 52,
+    "multiple": "KGV 17",
+    "eurusd": 1.08
+   },
+   "ausloeser": "Arminius kommt mit Verzögerung, Ziele 2027 werden erreicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 1275,
+   "annahmen": {
+    "umsatz_2028_mrd": 23,
+    "marge_pct": 20,
+    "eps_2028": 58,
+    "multiple": "KGV 22",
+    "eurusd": 1.08
+   },
+   "ausloeser": "Arminius-Freigabe, Munitionsabrufe ziehen an, Vertrauen kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra (Heimatbörse), Tradegate; Spread meist unter 0,1 %",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut",
+   "titel": "Reuters: zweite Prognosesenkung",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatzprognose 2026 auf ~13,2 Mrd. € gesenkt, Margenziel auf ~18,5 %.",
+   "gegenargument": "Auftragsbestand wächst weiter, die Verschiebung betrifft das Timing, nicht die Nachfrage."
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
+   "titel": "Kapitalmarkttag: Ziele 2030 gesenkt",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatzziel 2030 auf 33–37 Mrd. € gesenkt (zuvor ~45 Mrd. €).",
+   "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein (Börsen-Zeitung)."
+  },
+  {
+   "url": "https://www.kapitalmarktexperten.de/rheinmetall-aktie-124-milliarden-arminius-am-9-dezember/",
+   "titel": "Arminius am 9. Dezember",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "Bundestag soll am 9.12. über Arminius mit rund 12,4 Mrd. € Festvolumen abstimmen.",
+   "gegenargument": "Termin und Volumen nicht über eine Primärquelle (Bundestag) bestätigt; der Minister bremste zuletzt."
+  },
+  {
+   "url": "https://www.boerse-global.de/rheinmetall-aktie-jpmorgan-kappt-das-kursziel-auf-930-euro/847928",
+   "titel": "JPMorgan kappt Kursziel auf 930 €",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan senkte das Ziel von 1.150 auf 930 € (Neutral).",
+   "gegenargument": "Andere Häuser sehen weiter 1.050–1.350 €."
+  },
+  {
+   "url": "https://www.boerse-global.de/rheinmetall-aktie-124-milliarden-fuer-boxer-radpanzer-angepeilt/827711",
+   "titel": "Vorstand kaufte eigene Aktien",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Vorstand kaufte eigene Aktien.",
+   "gegenargument": "Betrag und Datum aus dieser Quelle nicht prüfbar (Directors’ Dealings nicht gelesen)."
+  }
+ ],
+ "negativ_suche": [
+  "Rheinmetall guidance cut November 2026",
+  "Rheinmetall Kursziel gesenkt",
+  "Arminius Verzögerung Pistorius"
+ ],
+ "selbstkritik": "Der Score liegt knapp unter 50 – das Urteil ist nicht robust und hängt stark am Ereignis morgen. Der Arminius-Termin stammt nur aus Tier-3-Quellen."
+}

@@ -1,0 +1,30 @@
+  <section id="pruefstand" class="ak-panel" data-panel="pruefstand" hidden>
+    <div class="ak-card">
+      <div class="pst-head" style="justify-content:space-between">
+        <h2 class="ak-h2" style="margin:0">Prüfstand</h2>
+        <button type="button" class="pst-cfgbtn" data-pst-cfg>⚙ Einsatz, Gebühren, Steuer</button>
+      </div>
+      <p class="ak-note">Der Prüfstand nimmt jedes Signal der Faustregel auseinander: Er prüft Datenqualität und Quellen, sucht gezielt nach Gegenargumenten (Red-Team), bewertet Trend, Bewertung, Bilanz, Nachrichtenlage, Makro und Termine (0–100 Punkte) und leitet daraus Kauf- und Verkaufsmarken mit Chance-Risiko-Verhältnis sowie Szenarien mit Gewinn nach Steuern ab. Das Urteil bezieht sich auf die Frage „Jetzt kaufen?“.</p>
+      <p class="pst-hinweis">Einschätzung von Claude auf Basis öffentlich verfügbarer Informationen. Keine Anlageberatung, keine Garantie. Limits vor jeder Order mit aktuellem Kurs im Depot prüfen. Steuerangaben nur grob für Privatanleger mit deutschem Depot, keine Steuerberatung.</p>
+      <div data-draw="pst-uebersicht" data-source="pruefstand pruefstand_verlauf stocks fx historie verlauf"></div>
+    </div>
+  </section>
+  <dialog class="pst-cfg" id="pst-cfg" aria-label="Einstellungen für die Netto-Rechnung">
+    <form method="dialog">
+      <h3>Einsatz, Gebühren und Steuer</h3>
+      <p class="pst-k" style="margin:0">Gilt für alle Netto-Werte (Gewinn nach Steuern). Wird nur in diesem Browser gespeichert. Vorgabe: comdirect, Handel über Xetra/Tradegate in Euro.</p>
+      <label>Einsatz je Position (€)<input type="number" min="100" step="50" data-cfg="einsatz"></label>
+      <label>Ordergebühr: Grundentgelt (€)<input type="number" min="0" step="0.1" data-cfg="grund"></label>
+      <label>Ordergebühr: Provision (% vom Volumen)<input type="number" min="0" step="0.01" data-cfg="prozent"></label>
+      <label>Ordergebühr: mindestens (€)<input type="number" min="0" step="0.1" data-cfg="min"></label>
+      <label>Ordergebühr: höchstens (€)<input type="number" min="0" step="0.1" data-cfg="max"></label>
+      <label>Börsenplatzentgelt (% vom Volumen)<input type="number" min="0" step="0.0005" data-cfg="boerse_prozent"></label>
+      <label>Börsenplatzentgelt: mindestens (€)<input type="number" min="0" step="0.1" data-cfg="boerse_min"></label>
+      <label>Währungstausch-Aufschlag bei Dollar-Handel (%)<input type="number" min="0" step="0.05" data-cfg="fx_aufschlag"></label>
+      <label>Kirchensteuer<select data-cfg="kist"><option value="0">keine</option><option value="8">8 % (BY, BW)</option><option value="9">9 %</option></select></label>
+      <label>Sparerpauschbetrag noch frei (€)<input type="number" min="0" step="1" data-cfg="freibetrag"></label>
+      <p class="pst-k" style="margin:0">Steuer: 25 % Abgeltungsteuer + 5,5 % Soli = 26,375 % (mit Kirchensteuer rund 27,8 bzw. 28,0 %). Verluste sind nur mit Aktiengewinnen verrechenbar. Gewinn und Verlust werden in Euro ermittelt, Wechselkursbewegungen zählen also mit.</p>
+      <div class="pst-row-btn"><button type="button" class="pst-cfgbtn" data-cfg-reset>Vorgaben</button><button class="pst-cfgbtn" value="ok">Fertig</button></div>
+    </form>
+  </dialog>
+  <div hidden data-draw="pst-hook" data-source="pruefstand webnews stocks"></div>

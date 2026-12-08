@@ -38,7 +38,7 @@ window.dash = {
   _run(n) { const fn = this._draws[n]; if (!fn || !this._ready) return; for (const el of document.querySelectorAll('[data-draw="' + n + '"]')) { try { fn(el); } catch (e) { console.error('draw ' + n, e); } } },
   setLink(id) { try { history.replaceState(null, '', '#' + id); } catch (e) {} },
   async start() {
-    const names = ['aktien', 'fx', 'verlauf', 'tipps', 'profile', 'webnews', 'sektornews', 'termine', 'historie'];
+    const names = ['aktien', 'fx', 'verlauf', 'tipps', 'profile', 'webnews', 'sektornews', 'termine', 'historie', 'pruefstand', 'pruefstand_verlauf'];
     await Promise.all(names.map(async (n) => {
       try { const r = await fetch('data/' + n + '.json?t=' + Date.now()); if (!r.ok) throw new Error(r.status); const j = await r.json(); this._data[n] = {status: 'ok', data: Array.isArray(j) ? j : (j.rows || [])}; }
       catch (e) { this._data[n] = {status: 'ok', data: []}; console.warn('Daten fehlen: ' + n, e); }

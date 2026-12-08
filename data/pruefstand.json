@@ -1,0 +1,1401 @@
+{
+ "rows": [
+  {
+   "symbol": "NVDA",
+   "stand": "2026-12-08",
+   "stand_voll": "2026-12-08",
+   "analyse_tiefe": "voll",
+   "kurs": 130.87,
+   "kurs_datum": "2026-12-07",
+   "waehrung": "USD",
+   "datencheck": {
+    "status": "ok",
+    "hinweise": []
+   },
+   "urteil": "widersprochen",
+   "urteil_kurz": "Kauf klar widersprochen: verspäteter Quartalsbericht, Schwächen in den Finanzkontrollen und SEC-Prüfung – erst Klarheit abwarten.",
+   "pruefscore": 42,
+   "signal_alt": "Abwarten",
+   "teilscores": {
+    "p1_trend": {
+     "punkte": 1,
+     "begruendung": "Kurs 35 % unter der fallenden 200-Tage-Linie, tiefere Tiefs (Schluss 130,87 $ unter dem Zwischentief von 149 $), 3 Monate 16 Prozentpunkte schwächer als der KI-Sektor; die Schwankung (79 % p. a.) liegt weit über dem Jahresmittel (48 %).",
+     "quellen": [],
+     "max": 15
+    },
+    "p2_bewertung": {
+     "punkte": 14,
+     "begruendung": "KGV 14 und Forward-KGV 9 liegen weit unter dem Sektor-Median (40 bzw. 18) bei über 90 % Umsatzwachstum. Billig – aber nur, wenn die berichteten Zahlen und die Exportpraxis Bestand haben.",
+     "quellen": [
+      "https://www.tikr.com/blog/is-summit-insights-wrong-to-give-up-on-nvidia-wall-street-still-sees-251"
+     ],
+     "max": 20
+    },
+    "p3_qualitaet_bilanz": {
+     "punkte": 12,
+     "begruendung": "Operativ stark (Gewinnmarge 63 %, Rekordumsatz im Q3), aber das Unternehmen meldet selbst wesentliche Schwächen der internen Kontrollen („tone at the top“); das Testat zu den Kontrollen des Vorjahres gilt nicht mehr als verlässlich.",
+     "quellen": [
+      "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+      "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/"
+     ],
+     "max": 20
+    },
+    "p4_revisionen_news": {
+     "punkte": 2,
+     "begruendung": "Seit 11.11. rund zehn Herabstufungen mit Kurszielsenkungen um 30–60 %, zuletzt Citi auf 190 $; SEC-Prüfung der Bilanzierung (Reuters), Sammelklage, Untersuchung des kalifornischen Generalstaatsanwalts. Die Gewinnschätzungen selbst sind noch nicht gefallen – der einzige Lichtblick.",
+     "quellen": [
+      "https://www.webull.com/news/15933830706414592",
+      "https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/"
+     ],
+     "max": 10
+    },
+    "p5_makro_sektor": {
+     "punkte": 3,
+     "begruendung": "Fed erhöht voraussichtlich am 9.12. erneut, KI-Werte unter Druck (OpenAI verfehlt Umsatzziel), Exportkontrollen nach China im Fokus des Kongresses; der Euro ist schwach (1,08), ein Euro-Anstieg würde die Euro-Rendite schmälern.",
+     "quellen": [
+      "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html"
+     ],
+     "max": 10
+    },
+    "p6_ereignisrisiko": {
+     "punkte": 1,
+     "begruendung": "10-Q muss bis 9.12. vorliegen; parallel Fed-Entscheid, laufende Board-Untersuchung, mögliche weitere Anhörungen. Binäres Ereignis in 1 Handelstag.",
+     "quellen": [
+      "https://fourweekmba.com/ai-nvidia-delays-10-q-discloses-material-weaknesses-in-controls/"
+     ],
+     "max": 10
+    },
+    "p7_datenlage": {
+     "punkte": 9,
+     "begruendung": "Kurs- und Kennzahlen konsistent; die Kernfakten (12b-25, Kontrollschwächen) stammen aus dem SEC-Formular, aber nur über Sekundärquellen gelesen. Viele Artikel sind Tier 3/4.",
+     "quellen": [],
+     "max": 15
+    }
+   },
+   "ko_kriterien": [
+    "Verspätete Pflichtveröffentlichung (10-Q, Formular 12b-25 vom 4.12.2026) und ungeklärte Bilanzierungsfragen (SEC-Prüfung laut Reuters)",
+    "Fallendes Messer: >10 % unter fallender 200-Tage-Linie, sinkende Schätzungen, kein höheres Tief"
+   ],
+   "langfrist": "Der technische Vorsprung (CUDA-Ökosystem, Netzwerk, Systeme) ist weiter breit; der Burggraben schrumpft aber durch eigene Chips der Hyperscaler (TPU, Trainium) und mögliche Exportauflagen. Entscheidend ist, ob Governance und Exportpraxis sauber aufgearbeitet werden – sonst bleibt ein dauerhafter Bewertungsabschlag.",
+   "pre_mortem": [
+    "10-Q zeigt nachträgliche Korrekturen oder Exportverstöße; Strafen und Lieferauflagen für Asien",
+    "KI-Investitionen der Hyperscaler werden 2027 gekürzt (OpenAI-Umsatz verfehlt), Umsatz fällt erstmals",
+    "Führungswechsel mit monatelanger Unsicherheit, weitere Herabstufungen"
+   ],
+   "bull_bedingungen": [
+    "10-Q fristgerecht ohne Korrektur der Zahlen",
+    "SEC- und Board-Untersuchung ohne wesentliche Strafen",
+    "KI-Investitionen der Großkunden bleiben 2027 hoch",
+    "Exporte nach China werden nicht weiter beschränkt"
+   ],
+   "gegenthese": "Bei einem Forward-KGV von 9 ist schon ein Skandal-Szenario eingepreist; findet das 10-Q keine Fehler in den Zahlen, könnte die Aktie schnell um 30–50 % zurücklaufen.",
+   "kill_kriterien": [
+    "10-Q bis 9.12. ohne Korrektur früherer Zahlen eingereicht → Neubewertung (Urteil kann kippen)",
+    "Schlusskurs über 179 $ (Hoch der letzten 20 Tage) bei sinkender Schwankung",
+    "Bericht über Restatement oder Exportverstöße → Abwärtsszenario",
+    "Schlusskurs unter 124 $ (52-Wochen-Tief)"
+   ],
+   "bias_check": "Gefahr der Ankerwirkung am Rekordhoch von 239 $ („ist doch schon halbiert“) und der starken KI-Story; das Urteil stützt sich bewusst auf die Governance-Fakten, nicht auf den Kursrückgang.",
+   "naechstes_ereignis": {
+    "datum": "2026-12-09",
+    "typ": "Pflichtmeldung",
+    "kurz": "10-Q-Frist",
+    "titel": "Frist für den verspäteten Quartalsbericht (10-Q)",
+    "binaer": true,
+    "tage": 1
+   },
+   "warnchips": [
+    "10-Q-Frist in 1 Handelstag",
+    "Fallendes Messer"
+   ],
+   "risikoklasse": "wachstum",
+   "revisionen": "negativ",
+   "verwaesserungsrisiko": false,
+   "limits": {
+    "kauflimit_usd": null,
+    "kauflimit_eur": null,
+    "kauflimit_grund": "K.-o.-Kriterium: Verspätete Pflichtveröffentlichung (10-Q, Formular 12b-25 vom 4.12.2026) und ungeklärte Bilanzierungsfragen (SEC-Prüfung laut Reuters); Fallendes Messer: >10 % unter fallender 200-Tage-Linie, sinkende Schätzungen, kein höheres Tief",
+    "tranche_2_usd": null,
+    "tranche_2_eur": null,
+    "tp1_usd": 168.5,
+    "tp1_eur": 155.49,
+    "tp2_usd": null,
+    "tp2_eur": null,
+    "invalidierung_usd": 112.5,
+    "invalidierung_eur": 103.81,
+    "crv": null,
+    "ausfuehrungswahrscheinlichkeit_kauf": null,
+    "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+    "gueltig_bis": "2027-01-07",
+    "nur_fuer_bestand": true,
+    "nur_halbe_tranche": false,
+    "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 %",
+    "herleitung": null,
+    "waehrung": "USD"
+   },
+   "limit_historie": [],
+   "szenarien": [
+    {
+     "name": "tail",
+     "wahrscheinlichkeit": 15,
+     "kursziel": 60,
+     "annahmen": {
+      "umsatz_wachstum": "−20 %",
+      "eps": 7.5,
+      "multiple": "KGV 8",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Restatement plus Exportverstöße: Strafen, Lieferstopps, Führungschaos.",
+     "schaetzung": true,
+     "kursziel_usd": 60,
+     "kursziel_eur": 55.37
+    },
+    {
+     "name": "bear",
+     "wahrscheinlichkeit": 30,
+     "kursziel": 90,
+     "annahmen": {
+      "umsatz_wachstum": "+5 %",
+      "eps": 10,
+      "multiple": "KGV 9",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Untersuchungen ziehen sich, KI-Investitionen werden gekürzt, Margen sinken.",
+     "schaetzung": true,
+     "kursziel_usd": 90,
+     "kursziel_eur": 83.05
+    },
+    {
+     "name": "base",
+     "wahrscheinlichkeit": 40,
+     "kursziel": 170,
+     "annahmen": {
+      "umsatz_wachstum": "+25 %",
+      "eps": 13,
+      "multiple": "KGV 13",
+      "eurusd": 1.08
+     },
+     "ausloeser": "10-Q ohne Korrekturen, Untersuchungen mit überschaubaren Folgen, Bewertungsabschlag bleibt teilweise.",
+     "schaetzung": true,
+     "kursziel_usd": 170,
+     "kursziel_eur": 156.87
+    },
+    {
+     "name": "bull",
+     "wahrscheinlichkeit": 15,
+     "kursziel": 270,
+     "annahmen": {
+      "umsatz_wachstum": "+40 %",
+      "eps": 15,
+      "multiple": "KGV 18",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Vollständige Entlastung, KI-Nachfrage bleibt hoch, Bewertung normalisiert sich.",
+     "schaetzung": true,
+     "kursziel_usd": 270,
+     "kursziel_eur": 249.15
+    }
+   ],
+   "fair_value_gewichtet": 144.5,
+   "fair_value_gewichtet_usd": 144.5,
+   "kalibrierung": {
+    "jahresvola_pct": 79.2,
+    "spanne_in_sigma": 0.95,
+    "ok": true,
+    "hinweis": null
+   },
+   "kalibrierung_begruendung": null,
+   "dividende": null,
+   "technik": {
+    "sigma_d": 0.04992,
+    "vola_jahr_pct": 79.2,
+    "vola_1j_mittel_pct": 47.7,
+    "ma50": 192.83,
+    "ma200": 201.48,
+    "ma200_richtung": "fallend",
+    "ma200_steigung_pct": -1.91,
+    "abstand_ma200_pct": -35.05,
+    "hoehere_tiefs_d": false,
+    "hoehere_tiefs_w": false,
+    "perf_3m_pct": -42.02,
+    "perf_6m_pct": -36.04,
+    "rs_3m_vs_sektor_pp": -15.8,
+    "rs_6m_vs_sektor_pp": -8.3
+   },
+   "quellenbewertung": [
+    {
+     "url": "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/",
+     "titel": "Nvidia Delays Its 10-Q and Says Its Financial Controls Failed",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 7,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "teilweise",
+     "kernaussage": "Nvidia hat am 4.12. per 12b-25 die Fristverlängerung bis 9.12. beantragt und wesentliche Kontrollschwächen gemeldet.",
+     "gegenargument": "Laut Nvidia wurden frühere Abschlüsse dadurch nicht falsch; eine Kontrollschwäche beweist keinen Bilanzfehler."
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/",
+     "titel": "SEC prüft laut Reuters die Bilanzierung",
+     "quelle_tier": 4,
+     "aussage_typ": "bericht_unbestaetigt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Reuters berichtete am 20.11., die SEC prüfe Nvidias Bilanzierung; die Aktie fiel 14 %.",
+     "gegenargument": "Die SEC hat nichts bestätigt; der Inhalt der Prüfung ist unbekannt."
+    },
+    {
+     "url": "https://www.webull.com/news/15933830706414592",
+     "titel": "Zehn Herabstufungen nach Huangs Rücktritt",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Zehn Häuser stuften zwischen 11. und 13.11. ab und halbierten teils ihre Kursziele.",
+     "gegenargument": "Die Mehrheit der Analysten empfiehlt weiter den Kauf; Herabstufungen kamen nach dem Kurssturz."
+    },
+    {
+     "url": "https://www.thecoinrepublic.com/2026/12/07/nvidia-stock-price-extends-fall-as-analyst-cuts-nvda-target-to-190-heres-all/",
+     "titel": "Citi senkt Kursziel auf 190 $",
+     "quelle_tier": 4,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 4,
+     "konfidenz": "D",
+     "relevanz": "gering",
+     "eingepreist": "ja",
+     "kernaussage": "Citi senkte am 7.12. das Kursziel von 240 auf 190 $ und bleibt bei Kaufen.",
+     "gegenargument": "Kursziel liegt weiter 45 % über dem Kurs – Analysten reagieren dem Kurs hinterher."
+    },
+    {
+     "url": "https://www.tikr.com/blog/is-summit-insights-wrong-to-give-up-on-nvidia-wall-street-still-sees-251",
+     "titel": "Schätzungen gestiegen, Bewertung auf Fünfjahrestief",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Die Gewinnschätzungen für das Jahr bis Januar 2028 stiegen in 90 Tagen um 23 %.",
+     "gegenargument": "Schätzungen hinken Governance-Risiken oft hinterher."
+    }
+   ],
+   "tipp_pruefung": null,
+   "negativ_suche": [
+    "Nvidia 12b-25 material weakness",
+    "Nvidia SEC probe accounting",
+    "Nvidia downgrade December 2026",
+    "Nvidia lawsuit class action"
+   ],
+   "selbstkritik": "Die Szenario-Gewinne sind grobe eigene Annahmen; den Analystenkonsens für FY2028 kenne ich nur indirekt. Das K.-o. hängt am 10-Q – das Urteil kann sich schon am 10.12. ändern."
+  },
+  {
+   "symbol": "LLY",
+   "stand": "2026-12-08",
+   "stand_voll": "2026-12-08",
+   "analyse_tiefe": "voll",
+   "kurs": 1428.54,
+   "kurs_datum": "2026-12-07",
+   "waehrung": "USD",
+   "datencheck": {
+    "status": "ok",
+    "hinweise": []
+   },
+   "urteil": "bestaetigt",
+   "urteil_kurz": "Als Qualitätswert bestätigt, aber nicht hinterherlaufen: Kauf nur deutlich tiefer (Kauflimit rund 19 % unter Kurs).",
+   "pruefscore": 74,
+   "signal_alt": "Nicht hinterherlaufen",
+   "teilscores": {
+    "p1_trend": {
+     "punkte": 13,
+     "begruendung": "Kurs 26 % über der steigenden 200-Tage-Linie, höhere Tiefs, 3 Monate 20 Prozentpunkte stärker als der Sektor; Schwankung normal (30 %). Abzug: weit von der 200-Tage-Linie entfernt.",
+     "quellen": [],
+     "max": 15
+    },
+    "p2_bewertung": {
+     "punkte": 9,
+     "begruendung": "KGV 46 (belastet durch Sonderaufwand für zugekaufte Forschung), Forward-KGV 30 über dem Sektor-Median (26). Bei 40 % Umsatzwachstum vertretbar, aber Erfolg ist weitgehend eingepreist.",
+     "quellen": [
+      "https://news.futunn.com/en/post/1004431553/morgan-stanley-eli-lilly-and-co-s-innovation-day-may"
+     ],
+     "max": 20
+    },
+    "p3_qualitaet_bilanz": {
+     "punkte": 17,
+     "begruendung": "Umsatz Q3 +39 % auf 24,4 Mrd. $, Prognose 2026 auf 91–92 Mrd. $ angehoben; hohe Margen und Cashflow. Abzug: Abhängigkeit von Mounjaro/Zepbound und sehr hohe Investitionen in Fabriken.",
+     "quellen": [
+      "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm"
+     ],
+     "max": 20
+    },
+    "p4_revisionen_news": {
+     "punkte": 8,
+     "begruendung": "Prognose im Oktober angehoben; Innovation Day (7.12.): Dividende +15 %, Rückkaufprogramm 30 Mrd. $; Morgan Stanley Ziel 1.596 $ (Overweight).",
+     "quellen": [
+      "https://www.briefs.co/news/eli-lilly-s-innovation-day-pushes-monthly-obesity-shot-and-w/"
+     ],
+     "max": 10
+    },
+    "p5_makro_sektor": {
+     "punkte": 6,
+     "begruendung": "Preisabkommen mit der US-Regierung steht (Planungssicherheit), dafür fielen die US-Preise im Q2 um 9 %; Trulicity und Verzenio ab 2028 mit staatlich festgelegten Preisen. Steigende Zinsen belasten hoch bewertete Werte.",
+     "quellen": [
+      "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000081/lly-20260630.htm",
+      "https://getfinn.us/companies/lly/"
+     ],
+     "max": 10
+    },
+    "p6_ereignisrisiko": {
+     "punkte": 8,
+     "begruendung": "Investorentag ist vorbei; nächste Zahlen voraussichtlich Anfang Februar 2027. Studiendaten (Retatrutide, Brenipatide) erst 2027/28.",
+     "quellen": [],
+     "max": 10
+    },
+    "p7_datenlage": {
+     "punkte": 13,
+     "begruendung": "Kernzahlen direkt aus SEC-Formularen (Tier 1), Kennzahlen konsistent.",
+     "quellen": [],
+     "max": 15
+    }
+   },
+   "ko_kriterien": [],
+   "langfrist": "Lilly hat mit Tirzepatid und Orforglipron den breitesten Abnehm-Baukasten und vier weitere Inkretin-Wirkstoffe in Phase 3. Der Burggraben (Herstellkapazität, Studiendaten, Breite der Pipeline) wird eher breiter; das Risiko liegt im Preisdruck und darin, dass eine Wirkstoffklasse fast alles trägt.",
+   "pre_mortem": [
+    "Preisdruck in den USA stärker als erwartet, Volumen gleicht nicht aus",
+    "Konkurrenz (Novo, neue Pillen) nimmt Marktanteile",
+    "Bewertungsabschlag für Pharma durch Zinsen und Politik"
+   ],
+   "bull_bedingungen": [
+    "Orforglipron-Absatz zieht 2027 deutlich an",
+    "Retatrutide-Zulassungsantrag im Q1 2027 ohne Rückschlag",
+    "keine neuen US-Preiseingriffe"
+   ],
+   "gegenthese": "Bei einem Forward-KGV von 30 reicht schon eine Wachstumsdelle oder stärkerer Preisdruck, um die Aktie um ein Drittel fallen zu lassen – wie Novo Nordisk 2025 gezeigt hat.",
+   "kill_kriterien": [
+    "Prognose 2027 (Februar) mit Umsatzwachstum unter 15 %",
+    "US-Nettopreise fallen um mehr als 15 % im Jahresvergleich",
+    "Schlusskurs unter 1.347 $ (Tief vom 20.11.) → kurzfristiger Trend gebrochen"
+   ],
+   "bias_check": "Recency: Die Aktie lief +41 % in 12 Monaten; das Urteil stützt sich auf die Fundamentaldaten, das Limit bewusst auf die Bewertungsgrenze.",
+   "naechstes_ereignis": {
+    "datum": "2027-02-04",
+    "typ": "Quartalszahlen",
+    "kurz": "Zahlen (voraussichtlich)",
+    "titel": "Q4-Zahlen, Termin geschätzt",
+    "schaetzung": true,
+    "tage": 42
+   },
+   "warnchips": [],
+   "risikoklasse": "qualitaet",
+   "revisionen": "positiv",
+   "verwaesserungsrisiko": false,
+   "limits": {
+    "kauflimit_usd": 1154.5,
+    "kauflimit_eur": 1065.33,
+    "kauflimit_grund": null,
+    "tranche_2_usd": null,
+    "tranche_2_eur": null,
+    "tp1_usd": 1419.5,
+    "tp1_eur": 1309.86,
+    "tp2_usd": 1905.5,
+    "tp2_eur": 1758.33,
+    "invalidierung_usd": 1098.5,
+    "invalidierung_eur": 1013.66,
+    "crv": 4.73,
+    "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
+    "erwartete_haltedauer": "ca. 9–12 Monate bis TP1 (nach Ausführung)",
+    "gueltig_bis": "2027-01-07",
+    "nur_fuer_bestand": false,
+    "nur_halbe_tranche": false,
+    "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 %",
+    "herleitung": "Kauflimit 1.154,50: knapp über Wochen-Tief vom 31.07.2026 (1.145,79). Bewertungsgrenze 1.251,25 (Base-Ziel 1.430,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 1,89 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 31.07.2026 (1.145,79) abzüglich 1·σ·√5. ",
+    "waehrung": "USD"
+   },
+   "limit_historie": [
+    {
+     "datum": "2026-12-08",
+     "alt": {},
+     "neu": {
+      "kauflimit_usd": 1154.5,
+      "kauflimit_eur": 1065.33,
+      "tp1_usd": 1419.5,
+      "tp1_eur": 1309.86,
+      "tp2_usd": 1905.5,
+      "tp2_eur": 1758.33,
+      "invalidierung_usd": 1098.5,
+      "invalidierung_eur": 1013.66
+     },
+     "grund": "Erstes Limit"
+    }
+   ],
+   "szenarien": [
+    {
+     "name": "bear",
+     "wahrscheinlichkeit": 25,
+     "kursziel": 960,
+     "annahmen": {
+      "eps_ntm": 48,
+      "multiple": "KGV 20",
+      "umsatz_wachstum": "+12 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Preisdruck und Konkurrenz bremsen das Wachstum stark.",
+     "schaetzung": true,
+     "kursziel_usd": 960,
+     "kursziel_eur": 885.85
+    },
+    {
+     "name": "base",
+     "wahrscheinlichkeit": 50,
+     "kursziel": 1430,
+     "annahmen": {
+      "eps_ntm": 55,
+      "multiple": "KGV 26",
+      "umsatz_wachstum": "+25 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Wachstum normalisiert sich, Bewertung sinkt leicht.",
+     "schaetzung": true,
+     "quelle": "Vergleich: Morgan Stanley erwartet 57 $ Gewinn je Aktie (4Q27–3Q28)",
+     "kursziel_usd": 1430,
+     "kursziel_eur": 1319.55
+    },
+    {
+     "name": "bull",
+     "wahrscheinlichkeit": 25,
+     "kursziel": 1920,
+     "annahmen": {
+      "eps_ntm": 60,
+      "multiple": "KGV 32",
+      "umsatz_wachstum": "+35 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Orforglipron und Retatrutide treiben ein weiteres starkes Jahr.",
+     "schaetzung": true,
+     "kursziel_usd": 1920,
+     "kursziel_eur": 1771.71
+    }
+   ],
+   "fair_value_gewichtet": 1435.0,
+   "fair_value_gewichtet_usd": 1435.0,
+   "kalibrierung": {
+    "jahresvola_pct": 30.0,
+    "spanne_in_sigma": 1.16,
+    "ok": true,
+    "hinweis": null
+   },
+   "kalibrierung_begruendung": null,
+   "dividende": {
+    "hinweis": "Dividende am 7.12.2026 um 15 % erhöht; Rendite unter 1 %, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) wird angerechnet."
+   },
+   "technik": {
+    "sigma_d": 0.01887,
+    "vola_jahr_pct": 30.0,
+    "vola_1j_mittel_pct": 31.1,
+    "ma50": 1315.18,
+    "ma200": 1136.26,
+    "ma200_richtung": "steigend",
+    "ma200_steigung_pct": 3.33,
+    "abstand_ma200_pct": 25.72,
+    "hoehere_tiefs_d": true,
+    "hoehere_tiefs_w": true,
+    "perf_3m_pct": 27.1,
+    "perf_6m_pct": 26.42,
+    "rs_3m_vs_sektor_pp": 20.3,
+    "rs_6m_vs_sektor_pp": 3.0
+   },
+   "quellenbewertung": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+     "titel": "Lilly Q3 2026 (8-K)",
+     "quelle_tier": 1,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 9,
+     "konfidenz": "A",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Umsatz Q3 +39 % auf 24,4 Mrd. $, Prognose 2026 auf 91–92 Mrd. $ angehoben.",
+     "gegenargument": "Q3 enthielt rund 0,9 Mrd. $ Sondereffekte (Meilensteine, Rabattanpassungen)."
+    },
+    {
+     "url": "https://www.briefs.co/news/eli-lilly-s-innovation-day-pushes-monthly-obesity-shot-and-w/",
+     "titel": "Innovation Day: Dividende +15 %, Rückkauf 30 Mrd. $",
+     "quelle_tier": 3,
+     "aussage_typ": "unternehmensaussage",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Dividende +15 %, Rückkaufprogramm 30 Mrd. $, keine neuen Finanzziele.",
+     "gegenargument": "Rückkäufe auf Rekordniveau steigern den Wert wenig."
+    },
+    {
+     "url": "https://news.futunn.com/en/post/1004431553/morgan-stanley-eli-lilly-and-co-s-innovation-day-may",
+     "titel": "Morgan Stanley: Ziel 1.596 $",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Ziel 1.596 $ auf den 28-fachen Gewinn von 57 $ (4Q27–3Q28).",
+     "gegenargument": "Analystenhaus mit möglichen Bankbeziehungen; Multiple über dem eigenen Base-Fall."
+    },
+    {
+     "url": "https://getfinn.us/companies/lly/",
+     "titel": "US-Preise im Q2 −9 %",
+     "quelle_tier": 4,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 4,
+     "konfidenz": "D",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Die zugrunde liegenden US-Preise fielen im Q2 um 9 %.",
+     "gegenargument": "Das Volumen wuchs deutlich stärker."
+    }
+   ],
+   "tipp_pruefung": null,
+   "negativ_suche": [
+    "Eli Lilly GLP-1 price cuts risk",
+    "Eli Lilly Medicare negotiation Trulicity Verzenio",
+    "Lilly downgrade"
+   ],
+   "selbstkritik": "Das Kauflimit liegt weit unter dem Kurs und wird sehr wahrscheinlich nicht ausgeführt – gewollt (Sicherheitsmarge), aber praktisch wenig nützlich. Der Termin der Q4-Zahlen ist geschätzt."
+  },
+  {
+   "symbol": "RHM",
+   "stand": "2026-12-08",
+   "stand_voll": "2026-12-08",
+   "analyse_tiefe": "voll",
+   "kurs": 778.1,
+   "kurs_datum": "2026-12-07",
+   "waehrung": "EUR",
+   "datencheck": {
+    "status": "ok",
+    "hinweise": [
+     "Implizites Gewinnwachstum laut KGV/Forward-KGV +132 % – Sondereffekt oder Zyklus prüfen.",
+     "200-Tage-Linie: gemeldet 1150.13, eigene 40 Wochen (Näherung) 1114.59 (3.2 % Abweichung)."
+    ]
+   },
+   "urteil": "widersprochen",
+   "urteil_kurz": "Kauf knapp widersprochen: zwei Prognosesenkungen, sinkende Kursziele; die Arminius-Abstimmung am 9.12. kann das Bild drehen.",
+   "pruefscore": 49,
+   "signal_alt": "Abwarten",
+   "teilscores": {
+    "p1_trend": {
+     "punkte": 4,
+     "begruendung": "Kurs 32 % unter der fallenden 200-Tage-Linie; erstes höheres Tagestief (765 € am 3.12. über 693 € am 20.11.) – zarte Stabilisierung, aber 3 Monate 27 Prozentpunkte schwächer als der Defense-Sektor.",
+     "quellen": [],
+     "max": 15
+    },
+    "p2_bewertung": {
+     "punkte": 12,
+     "begruendung": "Forward-KGV 18 liegt leicht unter dem Sektor-Median (20); auf das Ergebnis 2027 rund 16–17. Für diese Bewertung reicht moderates Wachstum, aber die Ziele wurden zweimal gesenkt.",
+     "quellen": [
+      "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-minus-49-prozent-seit-jahresbeginn-prognose-zweimal"
+     ],
+     "max": 20
+    },
+    "p3_qualitaet_bilanz": {
+     "punkte": 11,
+     "begruendung": "Auftragsbestand 78 Mrd. € (Vorjahr 56,7 Mrd. €); Umsatz 2026 nur noch ~13,2 Mrd. €, operative Marge ~18,5 %. Cash-Conversion-Ziel gestrichen, Cashflow-Ausblick gesenkt (verspätete Arminius-Anzahlung).",
+     "quellen": [
+      "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut",
+      "https://simplefx.com/trading-news/rheinmetall-slips-back-after-capital-markets-day-reset-rattles-investors"
+     ],
+     "max": 20
+    },
+    "p4_revisionen_news": {
+     "punkte": 3,
+     "begruendung": "Prognose 2026 zweimal gesenkt, Umsatzziel 2030 von ~45 auf 33–37 Mrd. €; Kursziele gesenkt (JPMorgan 930 €, UBS 1.050 €, Deutsche Bank 1.350 €). Positiv: Vorstand kaufte eigene Aktien, neue Bundeswehr-Aufträge.",
+     "quellen": [
+      "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
+      "https://www.boerse-global.de/rheinmetall-aktie-jpmorgan-kappt-das-kursziel-auf-930-euro/847928"
+     ],
+     "max": 10
+    },
+    "p5_makro_sektor": {
+     "punkte": 7,
+     "begruendung": "Deutsche Verteidigungsausgaben sollen 2027 um rund 30 % auf 140 Mrd. € steigen; kein Kriegsende in Sicht. Gegenwind: EZB erhöht am 17.12., Branchenkollegen laufen besser.",
+     "quellen": [
+      "https://www.boersen-zeitung.de/unternehmen-branchen/rheinmetall-biegt-mit-neuer-prognose-fuer-2030-auf-glaubwuerdigeren-pfad-ab"
+     ],
+     "max": 10
+    },
+    "p6_ereignisrisiko": {
+     "punkte": 3,
+     "begruendung": "Bundestag soll am 9.12. über Arminius (Boxer, rund 12,4 Mrd. € Festvolumen) entscheiden – binäres Ereignis morgen; der Minister betonte zuletzt „Gründlichkeit vor Tempo“.",
+     "quellen": [
+      "https://www.kapitalmarktexperten.de/rheinmetall-aktie-124-milliarden-arminius-am-9-dezember/",
+      "https://www.stock-world.de/rheinmetall-aktie-arminius-poker/"
+     ],
+     "max": 10
+    },
+    "p7_datenlage": {
+     "punkte": 9,
+     "begruendung": "Kennzahlen konsistent; Kernfakten durch Reuters/CNBC/Bloomberg (Tier 2) bestätigt, viele Details nur aus Tier-3-Portalen.",
+     "quellen": [],
+     "max": 15
+    }
+   },
+   "ko_kriterien": [],
+   "langfrist": "Rheinmetall bleibt Kernlieferant für Munition und Landsysteme in Europa, mit Kapazitätsvorsprung. Der Burggraben ist politisch (Beschaffung im Inland), das macht die Firma aber abhängig von Haushalts- und Vergabeentscheidungen. Die Glaubwürdigkeit des Managements hat 2026 gelitten.",
+   "pre_mortem": [
+    "Arminius wird erneut verschoben oder gekürzt",
+    "Weitere Prognosesenkung im März 2027; Munitionsaufträge verzögern sich",
+    "Waffenstillstand in der Ukraine senkt die Dringlichkeit der Beschaffung"
+   ],
+   "bull_bedingungen": [
+    "Bundestag gibt Arminius frei",
+    "Prognose 2027 wird ohne weitere Abstriche erreicht",
+    "Munitionsabrufe ziehen an"
+   ],
+   "gegenthese": "Mit 78 Mrd. € Auftragsbestand und einem KGV von rund 16 auf 2027 ist viel Pessimismus eingepreist; eine Arminius-Freigabe könnte einen Kurssprung auslösen.",
+   "kill_kriterien": [
+    "Arminius-Freigabe am 9.12. → volle Neubewertung",
+    "Schlusskurs über 853 € (Hoch 20 Tage)",
+    "Schlusskurs unter 692 € (52-Wochen-Tief)",
+    "dritte Prognosesenkung"
+   ],
+   "bias_check": "Gefahr, die Story „Aufrüstung Europas“ höher zu gewichten als die konkreten Verzögerungen; bewusst auf die gesenkten Ziele abgestellt.",
+   "naechstes_ereignis": {
+    "datum": "2026-12-09",
+    "typ": "Politik",
+    "kurz": "Arminius-Abstimmung",
+    "titel": "Bundestag entscheidet über Arminius (Boxer)",
+    "binaer": true,
+    "tage": 1
+   },
+   "warnchips": [
+    "Arminius-Abstimmung in 1 Handelstag"
+   ],
+   "risikoklasse": "wachstum",
+   "revisionen": "negativ",
+   "verwaesserungsrisiko": false,
+   "limits": {
+    "kauflimit_usd": null,
+    "kauflimit_eur": null,
+    "kauflimit_grund": "Urteil „widersprochen“: kein Kauflimit.",
+    "tranche_2_usd": null,
+    "tranche_2_eur": null,
+    "tp1_usd": null,
+    "tp1_eur": 847.0,
+    "tp2_usd": null,
+    "tp2_eur": 1265.5,
+    "invalidierung_usd": null,
+    "invalidierung_eur": 642.0,
+    "crv": null,
+    "ausfuehrungswahrscheinlichkeit_kauf": null,
+    "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+    "gueltig_bis": "2027-01-07",
+    "nur_fuer_bestand": true,
+    "nur_halbe_tranche": false,
+    "handelbarkeit": "Xetra (Heimatbörse), Tradegate; Spread meist unter 0,1 %",
+    "herleitung": null,
+    "waehrung": "EUR"
+   },
+   "limit_historie": [],
+   "szenarien": [
+    {
+     "name": "bear",
+     "wahrscheinlichkeit": 30,
+     "kursziel": 470,
+     "annahmen": {
+      "umsatz_2028_mrd": 17,
+      "marge_pct": 16,
+      "eps_2028": 36,
+      "multiple": "KGV 13",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Arminius verschoben, weitere Prognosesenkung.",
+     "schaetzung": true,
+     "kursziel_eur": 470,
+     "kursziel_usd": null
+    },
+    {
+     "name": "base",
+     "wahrscheinlichkeit": 45,
+     "kursziel": 885,
+     "annahmen": {
+      "umsatz_2028_mrd": 20,
+      "marge_pct": 18.5,
+      "eps_2028": 52,
+      "multiple": "KGV 17",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Arminius kommt mit Verzögerung, Ziele 2027 werden erreicht.",
+     "schaetzung": true,
+     "kursziel_eur": 885,
+     "kursziel_usd": null
+    },
+    {
+     "name": "bull",
+     "wahrscheinlichkeit": 25,
+     "kursziel": 1275,
+     "annahmen": {
+      "umsatz_2028_mrd": 23,
+      "marge_pct": 20,
+      "eps_2028": 58,
+      "multiple": "KGV 22",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Arminius-Freigabe, Munitionsabrufe ziehen an, Vertrauen kehrt zurück.",
+     "schaetzung": true,
+     "kursziel_eur": 1275,
+     "kursziel_usd": null
+    }
+   ],
+   "fair_value_gewichtet": 858.0,
+   "fair_value_gewichtet_usd": null,
+   "kalibrierung": {
+    "jahresvola_pct": 54.5,
+    "spanne_in_sigma": 0.92,
+    "ok": true,
+    "hinweis": null
+   },
+   "kalibrierung_begruendung": null,
+   "dividende": null,
+   "technik": {
+    "sigma_d": 0.03432,
+    "vola_jahr_pct": 54.5,
+    "vola_1j_mittel_pct": 60.9,
+    "ma50": 893.72,
+    "ma200": 1150.13,
+    "ma200_richtung": "fallend",
+    "ma200_steigung_pct": -7.23,
+    "abstand_ma200_pct": -32.35,
+    "hoehere_tiefs_d": true,
+    "hoehere_tiefs_w": false,
+    "perf_3m_pct": -23.14,
+    "perf_6m_pct": -35.3,
+    "rs_3m_vs_sektor_pp": -27.0,
+    "rs_6m_vs_sektor_pp": -42.6
+   },
+   "quellenbewertung": [
+    {
+     "url": "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut",
+     "titel": "Reuters: zweite Prognosesenkung",
+     "quelle_tier": 2,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 9,
+     "konfidenz": "A",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Umsatzprognose 2026 auf ~13,2 Mrd. € gesenkt, Margenziel auf ~18,5 %.",
+     "gegenargument": "Auftragsbestand wächst weiter, die Verschiebung betrifft das Timing, nicht die Nachfrage."
+    },
+    {
+     "url": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
+     "titel": "Kapitalmarkttag: Ziele 2030 gesenkt",
+     "quelle_tier": 2,
+     "aussage_typ": "unternehmensaussage",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Umsatzziel 2030 auf 33–37 Mrd. € gesenkt (zuvor ~45 Mrd. €).",
+     "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein (Börsen-Zeitung)."
+    },
+    {
+     "url": "https://www.kapitalmarktexperten.de/rheinmetall-aktie-124-milliarden-arminius-am-9-dezember/",
+     "titel": "Arminius am 9. Dezember",
+     "quelle_tier": 3,
+     "aussage_typ": "bericht_unbestaetigt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "hoch",
+     "eingepreist": "nein",
+     "kernaussage": "Bundestag soll am 9.12. über Arminius mit rund 12,4 Mrd. € Festvolumen abstimmen.",
+     "gegenargument": "Termin und Volumen nicht über eine Primärquelle (Bundestag) bestätigt; der Minister bremste zuletzt."
+    },
+    {
+     "url": "https://www.boerse-global.de/rheinmetall-aktie-jpmorgan-kappt-das-kursziel-auf-930-euro/847928",
+     "titel": "JPMorgan kappt Kursziel auf 930 €",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "JPMorgan senkte das Ziel von 1.150 auf 930 € (Neutral).",
+     "gegenargument": "Andere Häuser sehen weiter 1.050–1.350 €."
+    },
+    {
+     "url": "https://www.boerse-global.de/rheinmetall-aktie-124-milliarden-fuer-boxer-radpanzer-angepeilt/827711",
+     "titel": "Vorstand kaufte eigene Aktien",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Der Vorstand kaufte eigene Aktien.",
+     "gegenargument": "Betrag und Datum aus dieser Quelle nicht prüfbar (Directors’ Dealings nicht gelesen)."
+    }
+   ],
+   "tipp_pruefung": null,
+   "negativ_suche": [
+    "Rheinmetall guidance cut November 2026",
+    "Rheinmetall Kursziel gesenkt",
+    "Arminius Verzögerung Pistorius"
+   ],
+   "selbstkritik": "Der Score liegt knapp unter 50 – das Urteil ist nicht robust und hängt stark am Ereignis morgen. Der Arminius-Termin stammt nur aus Tier-3-Quellen."
+  },
+  {
+   "symbol": "MU",
+   "stand": "2026-12-08",
+   "stand_voll": "2026-12-08",
+   "analyse_tiefe": "voll",
+   "kurs": 678.12,
+   "kurs_datum": "2026-12-07",
+   "waehrung": "USD",
+   "datencheck": {
+    "status": "ok",
+    "hinweise": [
+     "Implizites Gewinnwachstum laut KGV/Forward-KGV +136 % – Sondereffekt oder Zyklus prüfen."
+    ]
+   },
+   "urteil": "widersprochen",
+   "urteil_kurz": "Kauf widersprochen: Spitzengewinne im Speicher-Zyklus, das niedrige KGV ist eine Zyklus-Falle; Zahlen am 17.12. abwarten.",
+   "pruefscore": 47,
+   "signal_alt": "Abwarten",
+   "teilscores": {
+    "p1_trend": {
+     "punkte": 5,
+     "begruendung": "Kurs 14 % unter der 200-Tage-Linie, die aber noch steigt (+3 % in 4 Wochen) – kein fallendes Messer. 50-Tage-Linie (847 $) und 200-Tage-Linie liegen über dem Kurs; Schwankung 94 % p. a. über dem Jahresmittel (81 %).",
+     "quellen": [],
+     "max": 15
+    },
+    "p2_bewertung": {
+     "punkte": 7,
+     "begruendung": "KGV 9 und Forward-KGV 3,9 wirken extrem billig, spiegeln aber eine Bruttomarge von 87 % – weit über früheren Zyklen. Klassische Zyklus-Falle: Die Börse rechnet mit dem Gewinnrückgang ab 2027/28.",
+     "quellen": [
+      "https://blockwest.co/research/memory-shortage-tracker-dram-nand-prices-micron-sandisk-december-2026/"
+     ],
+     "max": 20
+    },
+    "p3_qualitaet_bilanz": {
+     "punkte": 15,
+     "begruendung": "Sehr hoher Cashflow und Gewinnmarge 64 %; Rückkaufprogramm über 35 Mrd. $; kein Verwässerungsrisiko. Abzug für die Abhängigkeit von Speicherpreisen und hohe Investitionen.",
+     "quellen": [
+      "https://news.jkn.co.kr/editions/english/post/1150389"
+     ],
+     "max": 20
+    },
+    "p4_revisionen_news": {
+     "punkte": 3,
+     "begruendung": "Bernstein (7.12.) und BNP Paribas (November) stuften ab; Bernstein sieht den Preisgipfel bei NAND in 6, bei DRAM in 12 Monaten. Gewinnschätzungen wurden im November leicht gesenkt, liegen aber über dem Niveau vom Sommer.",
+     "quellen": [
+      "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+      "https://finance.yahoo.com/markets/stocks/articles/why-hard-write-off-micron-210000375.html"
+     ],
+     "max": 10
+    },
+    "p5_makro_sektor": {
+     "punkte": 4,
+     "begruendung": "Zinserhöhungen von Fed und EZB, KI-Ausverkauf; TrendForce erwartet langsamer steigende Vertragspreise (DRAM +10–15 % im Q4 nach +90 % im Q1). Neue Kapazitäten ab 2028.",
+     "quellen": [
+      "https://blockwest.co/research/memory-shortage-tracker-dram-nand-prices-micron-sandisk-december-2026/"
+     ],
+     "max": 10
+    },
+    "p6_ereignisrisiko": {
+     "punkte": 3,
+     "begruendung": "Quartalszahlen am 17.12. (7 Handelstage); der Ausblick auf das 2. Geschäftsquartal entscheidet, ob die Preise noch steigen.",
+     "quellen": [
+      "https://www.fool.com/investing/2026/11/25/micron-reports-in-december-here-s-the-1-number-i-ll-be-watching/"
+     ],
+     "max": 10
+    },
+    "p7_datenlage": {
+     "punkte": 10,
+     "begruendung": "Kennzahlen konsistent; Kernaussagen aus CNBC (Tier 2) und dem SEC-Jahresbericht (Tier 1).",
+     "quellen": [],
+     "max": 15
+    }
+   },
+   "ko_kriterien": [],
+   "langfrist": "HBM für KI-Beschleuniger hat Micron strategisch aufgewertet, Speicher bleibt aber ein Zyklusgeschäft mit drei großen Anbietern. Über 5 Jahre zählt die Durchschnittsmarge über den Zyklus, nicht die heutige Spitzenmarge.",
+   "pre_mortem": [
+    "Ausblick am 17.12. zeigt stagnierende Preise; Schätzungen für 2027/28 werden halbiert",
+    "Samsung und SK Hynix bauen schneller aus, HBM-Preise fallen",
+    "KI-Investitionen werden gekürzt, Lagerbestände bei Kunden steigen"
+   ],
+   "bull_bedingungen": [
+    "Speicherpreise steigen bis 2028 weiter (wie vom CEO erwartet)",
+    "HBM-Anteil wächst ohne Preisdruck",
+    "keine Überkapazität durch die Konkurrenz"
+   ],
+   "gegenthese": "Der CEO erwartet für 2027 und 2028 sogar knappere Verhältnisse als 2026; bei einem Forward-KGV unter 4 reicht schon ein langsamer Abschwung, um die Aktie deutlich steigen zu lassen.",
+   "kill_kriterien": [
+    "Ausblick am 17.12. mit Umsatz deutlich über 61,5 Mrd. $ und steigender Marge → Neubewertung",
+    "Schlusskurs über 812 $ (Hoch 20 Tage)",
+    "Schlusskurs unter 594 $ (Tief vom 20.11.) → Abwärtstrend bestätigt"
+   ],
+   "bias_check": "Recency-Gefahr: 2026 lief die Aktie +155 %, das „billige“ KGV verleitet. Bewusst gegen die Story gewichtet.",
+   "naechstes_ereignis": {
+    "datum": "2026-12-17",
+    "typ": "Quartalszahlen",
+    "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
+    "tage": 7
+   },
+   "warnchips": [
+    "Zahlen in 7 Handelstagen"
+   ],
+   "risikoklasse": "wachstum",
+   "revisionen": "gemischt",
+   "verwaesserungsrisiko": false,
+   "limits": {
+    "kauflimit_usd": null,
+    "kauflimit_eur": null,
+    "kauflimit_grund": "Urteil „widersprochen“: kein Kauflimit.",
+    "tranche_2_usd": null,
+    "tranche_2_eur": null,
+    "tp1_usd": 764.0,
+    "tp1_eur": 704.99,
+    "tp2_usd": 1240.5,
+    "tp2_eur": 1144.69,
+    "invalidierung_usd": 521.0,
+    "invalidierung_eur": 480.76,
+    "crv": null,
+    "ausfuehrungswahrscheinlichkeit_kauf": null,
+    "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+    "gueltig_bis": "2026-12-16",
+    "nur_fuer_bestand": true,
+    "nur_halbe_tranche": false,
+    "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 %",
+    "herleitung": null,
+    "waehrung": "USD"
+   },
+   "limit_historie": [],
+   "szenarien": [
+    {
+     "name": "bear",
+     "wahrscheinlichkeit": 35,
+     "kursziel": 360,
+     "annahmen": {
+      "eps_2028": 60,
+      "multiple": "KGV 6",
+      "marge": "Bruttomarge ~45 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Preise drehen 2027, Gewinne normalisieren sich schnell.",
+     "schaetzung": true,
+     "kursziel_usd": 360,
+     "kursziel_eur": 332.2
+    },
+    {
+     "name": "base",
+     "wahrscheinlichkeit": 40,
+     "kursziel": 770,
+     "annahmen": {
+      "eps_2028": 110,
+      "multiple": "KGV 7",
+      "marge": "Bruttomarge ~60 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Preisgipfel Ende 2027, sanfter Abschwung.",
+     "schaetzung": true,
+     "kursziel_usd": 770,
+     "kursziel_eur": 710.53
+    },
+    {
+     "name": "bull",
+     "wahrscheinlichkeit": 25,
+     "kursziel": 1250,
+     "annahmen": {
+      "eps_2028": 175,
+      "multiple": "KGV 7,1",
+      "marge": "Bruttomarge >80 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Knappheit hält bis 2028 an.",
+     "schaetzung": true,
+     "kursziel_usd": 1250,
+     "kursziel_eur": 1153.46
+    }
+   ],
+   "fair_value_gewichtet": 746.5,
+   "fair_value_gewichtet_usd": 746.5,
+   "kalibrierung": {
+    "jahresvola_pct": 93.6,
+    "spanne_in_sigma": 0.66,
+    "ok": false,
+    "hinweis": "Szenarien enger als die historische Schwankung"
+   },
+   "kalibrierung_begruendung": "Die 60-Tage-Schwankung (94 %) ist durch den Kurssturz seit Oktober überhöht; die Szenarien bilden die Spanne der Gewinnannahmen ab (Gewinn je Aktie 60–175 $). Bewusst enger als ±1 σ.",
+   "dividende": null,
+   "technik": {
+    "sigma_d": 0.05896,
+    "vola_jahr_pct": 93.6,
+    "vola_1j_mittel_pct": 81.4,
+    "ma50": 847.21,
+    "ma200": 786.74,
+    "ma200_richtung": "steigend",
+    "ma200_steigung_pct": 3.31,
+    "abstand_ma200_pct": -13.81,
+    "hoehere_tiefs_d": true,
+    "hoehere_tiefs_w": false,
+    "perf_3m_pct": -32.21,
+    "perf_6m_pct": -40.18,
+    "rs_3m_vs_sektor_pp": -5.9,
+    "rs_6m_vs_sektor_pp": -12.5
+   },
+   "quellenbewertung": [
+    {
+     "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+     "titel": "Bernstein stuft Micron ab",
+     "quelle_tier": 2,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Bernstein stuft auf Market Perform ab und senkt das Ziel von 1.300 auf 760 $; Preisgipfel in 6–12 Monaten erwartet.",
+     "gegenargument": "Bernstein bleibt bei Samsung und SK Hynix positiv – Teil der Sorge ist Micron-spezifisch (Produktmix)."
+    },
+    {
+     "url": "https://blockwest.co/research/memory-shortage-tracker-dram-nand-prices-micron-sandisk-december-2026/",
+     "titel": "Speicher-Tracker Dezember 2026",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "hoch",
+     "eingepreist": "teilweise",
+     "kernaussage": "Micron peilt 61,5 Mrd. $ Quartalsumsatz an, Bruttomarge 87 %; TrendForce sieht die Preisanstiege abflachen.",
+     "gegenargument": "Abflachende Anstiege sind noch keine fallenden Preise."
+    },
+    {
+     "url": "https://www.fxleaders.com/news/2026/12/02/micron-ceo-signals-memory-demand-through-2028-but-mu-stock-needs-to-break-750-resistance-to-resume-uptrend/",
+     "titel": "CEO: Knappheit bis 2028",
+     "quelle_tier": 4,
+     "aussage_typ": "unternehmensaussage",
+     "qualitaet_punkte": 4,
+     "konfidenz": "D",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Der CEO erwartet bis 2028 knappes Angebot.",
+     "gegenargument": "Eigennützige Aussage des Managements vor den Zahlen."
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/11/25/micron-reports-in-december-here-s-the-1-number-i-ll-be-watching/",
+     "titel": "Worauf es bei den Zahlen ankommt",
+     "quelle_tier": 4,
+     "aussage_typ": "meinung_spekulation",
+     "qualitaet_punkte": 4,
+     "konfidenz": "D",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Der Ausblick auf das 2. Quartal zeigt, ob die Preise noch steigen.",
+     "gegenargument": "Ein schwacher Ausblick kann bereits eingepreist sein."
+    }
+   ],
+   "tipp_pruefung": null,
+   "negativ_suche": [
+    "Micron downgrade memory cycle peak",
+    "Micron memory prices peak",
+    "Micron estimates cut"
+   ],
+   "selbstkritik": "Der Gewinn 2028 ist reine Annahme; der Zyklus kann länger laufen. Die Scores reagieren stark auf den aktuellen Abwärtstrend."
+  },
+  {
+   "symbol": "QBTS",
+   "stand": "2026-12-08",
+   "stand_voll": "2026-12-08",
+   "analyse_tiefe": "voll",
+   "kurs": 9.86,
+   "kurs_datum": "2026-12-07",
+   "waehrung": "USD",
+   "datencheck": {
+    "status": "eingeschraenkt",
+    "hinweise": [
+     "Lücken: margin, fpe, pe (pe fehlt meist bei Verlust)"
+    ]
+   },
+   "urteil": "widersprochen",
+   "urteil_kurz": "Geheimtipp-These widersprochen: Bewertung beim rund 80-fachen Umsatz, sinkende Marge, Verwässerung – die Verschlüsselungs-Story trägt nicht.",
+   "pruefscore": 29,
+   "signal_alt": "Abwarten",
+   "teilscores": {
+    "p1_trend": {
+     "punkte": 1,
+     "begruendung": "Kurs 44 % unter der fallenden 200-Tage-Linie, tiefere Tiefs, 3 Monate 33 Prozentpunkte schwächer als der Tech-Sektor. Erholung seit 20.11. (6,52 → 9,86 $) ohne Trendwende.",
+     "quellen": [],
+     "max": 15
+    },
+    "p2_bewertung": {
+     "punkte": 3,
+     "begruendung": "Börsenwert 3,75 Mrd. $ bei ~42 Mio. $ erwartetem Umsatz 2026 – EV/Umsatz grob 75–80. Kein Gewinn absehbar; weit über dem, was selbst schnell wachsende Software erreicht.",
+     "quellen": [
+      "https://www.foreignpolicyjournal.com/2026/10/21/d-wave-quantum-nyse-qbts-bets-its-2026-on-a-single-quarter-as-street-targets-loom-far-above-current-price/"
+     ],
+     "max": 20
+    },
+    "p3_qualitaet_bilanz": {
+     "punkte": 7,
+     "begruendung": "Liquidität ~503 Mio. $ nach Q3, Cash-Verbrauch rund 150 Mio. $ im Jahr → Reichweite über 3 Jahre (kein K.-o.). Aber Bruttomarge fiel auf 53 % (Vorjahr 71 %), Buchungen −19 %, Verwässerung durch Aktien-Deals (CHIPS-Beteiligung, Übernahme).",
+     "quellen": [
+      "https://247wallst.com/investing/2026/11/11/d-wave-quantum-crashed-60-in-2026-but-this-major-investment-bank-expects-shares-to-quadruple/",
+      "https://www.marketbeat.com/articles/d-wave-quantum-has-long-term-potential-but-is-now-the-time-to-buy/"
+     ],
+     "max": 20
+    },
+    "p4_revisionen_news": {
+     "punkte": 3,
+     "begruendung": "Q3 mit Verlust je Aktie unter Erwartung; Sammelklage seit Oktober; hohe Short-Quote laut MarketBeat. Einzelne Analysten sehen weiter 33 $.",
+     "quellen": [
+      "https://247wallst.com/investing/2026/11/11/d-wave-quantum-crashed-60-in-2026-but-this-major-investment-bank-expects-shares-to-quadruple/"
+     ],
+     "max": 10
+    },
+    "p5_makro_sektor": {
+     "punkte": 3,
+     "begruendung": "Steigende Zinsen belasten Werte, deren Gewinne weit in der Zukunft liegen; Quantenwerte nach dem Hype ungeliebt. Rückenwind: US-Regierung beteiligt sich über CHIPS.",
+     "quellen": [
+      "https://www.newscase.com/d-waves-washington-windfall-comes-with-a-dilution-sting-and-a-dual-platform-gamble/"
+     ],
+     "max": 10
+    },
+    "p6_ereignisrisiko": {
+     "punkte": 4,
+     "begruendung": "Nächste Zahlen voraussichtlich März 2027; der Q4-Umsatz hängt an einem großen Systemverkauf (~20 Mio. $) – verschiebt er sich, sinkt der Jahresumsatz deutlich.",
+     "quellen": [
+      "https://www.tikr.com/blog/d-wave-says-most-of-its-2026-revenue-will-come-in-q4-heres-what-the-stock-needs-to-see"
+     ],
+     "max": 10
+    },
+    "p7_datenlage": {
+     "punkte": 8,
+     "begruendung": "Bilanzdaten über 8-K (Tier 1) und Portale; die Geheimtipp-These selbst beruht nur auf zwei Motley-Fool-Artikeln (Tier 4).",
+     "quellen": [],
+     "max": 15
+    }
+   },
+   "ko_kriterien": [
+    "Fallendes Messer: >10 % unter fallender 200-Tage-Linie, sinkende Schätzungen, kein höheres Tief"
+   ],
+   "langfrist": "D-Wave ist mit Annealing-Rechnern ein Nischenanbieter für Optimierung; die Konkurrenz mit Gate-Modell-Rechnern (IBM, Google, Start-ups) wächst. Ein dauerhafter Burggraben ist nicht erkennbar; die Firma muss beweisen, dass Kunden wiederkehrend zahlen.",
+   "pre_mortem": [
+    "Großer Systemverkauf rutscht ins nächste Jahr, Umsatz 2026 verfehlt",
+    "Neue Kapitalerhöhung über ein ATM-Programm",
+    "Quanten-Stimmung kippt weiter, Zinsen steigen"
+   ],
+   "bull_bedingungen": [
+    "großer Systemverkauf im Q4 verbucht",
+    "Bruttomarge zurück über 65 %",
+    "neue Staats- und Industrieaufträge",
+    "kein neues ATM-Programm"
+   ],
+   "gegenthese": "Mit über 500 Mio. $ Liquidität hat D-Wave für Jahre Luft; nach −70 % vom Hoch reicht schon eine bessere Buchungslage für einen Kurssprung, zumal die Short-Quote hoch ist.",
+   "kill_kriterien": [
+    "Q4-Umsatz über 30 Mio. $ mit steigender Marge → Neubewertung",
+    "neues ATM- oder Kapitalerhöhungsprogramm über 10 % → noch negativer",
+    "Schlusskurs unter 6,52 $ (Tief vom 20.11.)"
+   ],
+   "bias_check": "Der Kurssprung nach der Verschlüsselungs-Warnung (3.12.) ist Story-getrieben; Bestätigungsfehler bei der Tipp-These vermieden, da selbst die Quelle die Relevanz bezweifelt.",
+   "naechstes_ereignis": null,
+   "warnchips": [
+    "These unbestätigt",
+    "Verwässerungsrisiko",
+    "Fallendes Messer"
+   ],
+   "risikoklasse": "spekulativ",
+   "revisionen": "negativ",
+   "verwaesserungsrisiko": true,
+   "limits": {
+    "kauflimit_usd": null,
+    "kauflimit_eur": null,
+    "kauflimit_grund": "K.-o.-Kriterium: Fallendes Messer: >10 % unter fallender 200-Tage-Linie, sinkende Schätzungen, kein höheres Tief",
+    "tranche_2_usd": null,
+    "tranche_2_eur": null,
+    "tp1_usd": 8.93,
+    "tp1_eur": 8.24,
+    "tp2_usd": null,
+    "tp2_eur": null,
+    "invalidierung_usd": 5.67,
+    "invalidierung_eur": 5.23,
+    "crv": null,
+    "ausfuehrungswahrscheinlichkeit_kauf": null,
+    "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+    "gueltig_bis": "2027-01-07",
+    "nur_fuer_bestand": true,
+    "nur_halbe_tranche": false,
+    "handelbarkeit": "Tradegate, L&S; Spread oft über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern",
+    "herleitung": null,
+    "waehrung": "USD"
+   },
+   "limit_historie": [],
+   "szenarien": [
+    {
+     "name": "tail",
+     "wahrscheinlichkeit": 15,
+     "kursziel": 2.0,
+     "annahmen": {
+      "umsatz_mio": 30,
+      "multiple": "EV/Umsatz 15",
+      "verwaesserung": "+25 % Aktien",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Hype vorbei, große Verwässerung, Umsatz stagniert.",
+     "schaetzung": true,
+     "kursziel_usd": 2.0,
+     "kursziel_eur": 1.85
+    },
+    {
+     "name": "bear",
+     "wahrscheinlichkeit": 33,
+     "kursziel": 4.5,
+     "annahmen": {
+      "umsatz_mio": 45,
+      "multiple": "EV/Umsatz 30",
+      "verwaesserung": "+10 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Umsatz wächst langsam, Marge bleibt schwach.",
+     "schaetzung": true,
+     "kursziel_usd": 4.5,
+     "kursziel_eur": 4.15
+    },
+    {
+     "name": "base",
+     "wahrscheinlichkeit": 40,
+     "kursziel": 9.0,
+     "annahmen": {
+      "umsatz_mio": 70,
+      "multiple": "EV/Umsatz 45",
+      "verwaesserung": "+8 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Umsatz verdoppelt sich grob, Bewertung bleibt hoch.",
+     "schaetzung": true,
+     "kursziel_usd": 9.0,
+     "kursziel_eur": 8.3
+    },
+    {
+     "name": "bull",
+     "wahrscheinlichkeit": 12,
+     "kursziel": 22,
+     "annahmen": {
+      "umsatz_mio": 120,
+      "multiple": "EV/Umsatz 65",
+      "verwaesserung": "+5 %",
+      "eurusd": 1.08
+     },
+     "ausloeser": "Durchbruch bei Aufträgen, neue Quanten-Euphorie.",
+     "schaetzung": true,
+     "kursziel_usd": 22,
+     "kursziel_eur": 20.3
+    }
+   ],
+   "fair_value_gewichtet": 8.03,
+   "fair_value_gewichtet_usd": 8.03,
+   "kalibrierung": {
+    "jahresvola_pct": 99.4,
+    "spanne_in_sigma": 1.21,
+    "ok": true,
+    "hinweis": null
+   },
+   "kalibrierung_begruendung": null,
+   "dividende": null,
+   "technik": {
+    "sigma_d": 0.06261,
+    "vola_jahr_pct": 99.4,
+    "vola_1j_mittel_pct": 97.9,
+    "ma50": 11.28,
+    "ma200": 17.64,
+    "ma200_richtung": "fallend",
+    "ma200_steigung_pct": -5.91,
+    "abstand_ma200_pct": -44.1,
+    "hoehere_tiefs_d": false,
+    "hoehere_tiefs_w": false,
+    "perf_3m_pct": -44.2,
+    "perf_6m_pct": -57.81,
+    "rs_3m_vs_sektor_pp": -32.7,
+    "rs_6m_vs_sektor_pp": -51.3
+   },
+   "quellenbewertung": [
+    {
+     "url": "https://www.stocktitan.net/sec-filings/QBTS/8-k-d-wave-quantum-inc-reports-material-event-84e480b002b1.html",
+     "titel": "8-K zum Q2 2026",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Liquidität 546 Mio. $ zum 30.6., Rückgang vor allem durch die Übernahme.",
+     "gegenargument": "Stand Juni; seither weiterer Verbrauch (Q3: ~503 Mio. $)."
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/11/11/d-wave-quantum-crashed-60-in-2026-but-this-major-investment-bank-expects-shares-to-quadruple/",
+     "titel": "D-Wave −60 % in 2026",
+     "quelle_tier": 4,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Q3: Umsatz 4,5 Mio. $, Bruttomarge 53 % (Vorjahr 71 %), Buchungen −19 %.",
+     "gegenargument": "Einzelquartale schwanken bei Systemverkäufen sehr stark."
+    },
+    {
+     "url": "https://fool.com/investing/2026/12/03/why-d-wave-quantum-stock-popped-today",
+     "titel": "Kurssprung nach Verschlüsselungs-Warnung",
+     "quelle_tier": 4,
+     "aussage_typ": "meinung_spekulation",
+     "qualitaet_punkte": 3,
+     "konfidenz": "D",
+     "relevanz": "gering",
+     "eingepreist": "ja",
+     "kernaussage": "Kurssprung am 3.12. wegen einer Warnung zur Verschlüsselung.",
+     "gegenargument": "D-Waves Annealer sind dafür nicht gebaut – die Meldung betrifft das Geschäft kaum."
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/04/d-wave-stock-jumped-on-ai-encryption-fears-here-s-why-i-m-not-buying/",
+     "titel": "Warum der Autor nicht kauft",
+     "quelle_tier": 4,
+     "aussage_typ": "meinung_spekulation",
+     "qualitaet_punkte": 3,
+     "konfidenz": "D",
+     "relevanz": "gering",
+     "eingepreist": "ja",
+     "kernaussage": "Der Autor hält den Sprung für Stimmung ohne Bezug zum Geschäft.",
+     "gegenargument": "Meinungsbeitrag ohne eigene Daten."
+    }
+   ],
+   "tipp_pruefung": {
+    "these_status": "unbestaetigt",
+    "kommentar": "Die These (Rückenwind durch die Verschlüsselungs-Warnung) stützt sich nur auf zwei Motley-Fool-Beiträge (Tier 4); einer davon widerspricht ihr selbst. Keine Tier-1/2-Bestätigung gefunden."
+   },
+   "negativ_suche": [
+    "D-Wave dilution offering 2026",
+    "D-Wave class action lawsuit",
+    "D-Wave short interest"
+   ],
+   "selbstkritik": "Umsatz- und Multiple-Annahmen sind grobe Schätzungen; bei Quantenwerten sind Kursbewegungen kaum fundamental erklärbar."
+  }
+ ],
+ "meta": [
+  {
+   "label": "Erstellt",
+   "value": "2026-12-08 13:29 UTC"
+  },
+  {
+   "label": "Methode",
+   "value": "Prüfstand v1: Datencheck, Quellenbewertung, Red-Team-Prüfung, Limits, Szenarien"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1.0837 (2026-12-04)"
+  },
+  {
+   "label": "Hinweis",
+   "value": "Bewertungen, Limits und Szenarien sind Einschätzungen von Claude auf Basis der genannten Quellen und Annahmen, keine Anlageberatung und keine Garantie."
+  }
+ ]
+}
