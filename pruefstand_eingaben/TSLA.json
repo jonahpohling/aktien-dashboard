@@ -1,0 +1,209 @@
+{
+ "symbol": "TSLA",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Der Kurs liegt nach der geplatzten SpaceX-Fusion zwar unter der 200-Tage-Linie, ist mit dem rund 170-fachen erwarteten Gewinn aber weiter sehr teuer, und das Autogeschäft schrumpft.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 364,70 $ (08.12.) liegt 4,2 % unter der 200-Tage-Linie (380,76 $) und unter der 50-Tage-Linie (382,34 $); die Fusions-Rally (345,82 $ am 20.11. auf 424,76 $ am 03.12.) ist fast vollständig ausgepreist. Kein höheres Tief bei den Tagesschlüssen; Richtung der 200-Tage-Linie mangels Historie (nur 52 Tageskurse, keine Wochenkurse) nicht bestimmbar. Jahres-Schwankung aus 51 Renditen rund 60 %.",
+   "quellen": [
+    "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "KGV rund 400 auf den Gewinn der letzten 12 Monate (GAAP-EPS 0,91 $), Forward-KGV rund 171 – der Sektor-Median im Dashboard liegt bei 33 bzw. 26. Börsenwert 1,44 Bio. $ bei rund 112 Mrd. $ Jahresumsatz (Q3 28,05 Mrd. $ × 4, Näherung) und 2,6 % operativer Marge im Q3. Der Kurs setzt einen großen Erfolg bei Robotaxi und Optimus voraus, für den es noch keine nennenswerten Umsätze gibt.",
+   "quellen": [
+    "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Bilanz sehr stark: 45,4 Mrd. $ Cash und Anlagen (Q3). Aber Umsatz Q3 flach zum Vorjahr, Auslieferungen −2,1 %, operativer Gewinn −56 %, GAAP-Nettogewinn −43 %, Erlöse aus CO2-Zertifikaten −73 %. Free Cashflow Q3 +1,53 Mrd. $ nach −1,09 Mrd. $ im Q2; Investitionen 2026 rund 20 Mrd. $. Aktienbasierte Vergütung 1,17 Mrd. $ im Q3 (inkl. CEO-Paket 2025).",
+   "quellen": [
+    "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+    "https://www.money365.market/articles/tesla-q3-2026-earnings-analysis"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Baird stufte am 07.12. von Outperform auf Neutral ab und senkte das Kursziel von 475 $ auf 375 $; Durchschnittsziel laut Portal rund 423 $ bei 46 Analysten (26 Kauf, 17 Halten, 2 Verkauf). Die Übernahmefantasie, die den Kurs seit Ende November trug, ist weggefallen. NHTSA prüft vorläufig Robotaxis wegen Tempoverstößen in Schulzonen (rund 1.000 Fahrzeuge).",
+   "quellen": [
+    "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/",
+    "https://news.bgov.com/artificial-intelligence/tesla-faces-us-probe-over-claim-robotaxis-speed-in-school-zones"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Sektorstimmung Robotik laut Dashboard negativ; Nasdaq zuletzt schwach (KI-Ausverkauf Anfang Dezember). Als Wert mit Gewinnen weit in der Zukunft stark zinsabhängig. Wachsender Wettbewerb bei E-Autos (v. a. China). Für Euro-Anleger zusätzlich Dollarrisiko: Euro +10 % kostet rund 9 % Rendite.",
+   "quellen": [
+    "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten 7 Tagen; Q4-Auslieferungen Anfang Januar und Q4-Zahlen voraussichtlich Ende Januar (Termin nicht bestätigt). Zweiseitiges Ereignisrisiko: Laut Dan Ives (Yorkville Ives) ist eine spätere Fusion nicht ausgeschlossen – neue Gerüchte könnten den Kurs sprunghaft heben, ein endgültiges Aus weiter drücken.",
+   "quellen": [
+    "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Fusionsende über 8-K beider Firmen belegt (über Presse, Tier 2/3); Quartalsdaten über Electrek (Tier 3) aus dem Aktionärsbrief. Technik eingeschränkt: nur 52 Tageskurse, keine Wochenkurse, daher keine eigene 200-Tage-Linie und keine 3-/6-Monats-Stärke. Analystenkonsens nur über Portale.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Tesla hat Skalenvorteile bei Batterien und Fertigung, eine große Software-Flotte (1,74 Mio. FSD-Abos) und ein wachsendes Speichergeschäft. Der Burggraben im Autogeschäft wird aber schmaler (Preisdruck, chinesische Konkurrenz). Der Börsenwert hängt fast ganz an Robotaxi und Optimus – beides ist in fünf Jahren möglich, aber zeitlich und regulatorisch unsicher; Musks Zeitpläne wurden in der Vergangenheit oft verfehlt.",
+ "pre_mortem": [
+  "Robotaxi-Ausbau stockt (NHTSA-Prüfungen, Unfälle) und Optimus bleibt ohne nennenswerten Umsatz – das Bewertungsmultiple bricht ein.",
+  "Autoumsatz und Marge sinken weiter, Q4- und Q1-Zahlen enttäuschen, Investitionen von rund 20 Mrd. $ drücken den Free Cashflow ins Minus.",
+  "Technologiewerte fallen breit (KI-Ernüchterung, steigende Zinsen); ohne Fusionsfantasie fehlt die Stütze."
+ ],
+ "bull_bedingungen": [
+  "Robotaxi wächst sichtbar in mehrere Städte ohne regulatorischen Stopp",
+  "Optimus erreicht erste zahlende Kunden in nennenswerter Stückzahl",
+  "Autogeschäft stabilisiert sich (Auslieferungen und Marge steigen wieder)",
+  "Neue Fusionsgespräche mit SpaceX oder anderer Bewertungs-Katalysator"
+ ],
+ "gegenthese": "Tesla ist mit über 45 Mrd. $ Cash finanziell unangreifbar und hat bei Robotaxi und humanoiden Robotern einen Vorsprung, den der Markt nach dem Fusions-Aus kurzfristig unterschätzt. Laut Analysten ist eine Fusion mit SpaceX später weiter möglich, was den Kurs schnell zurück über 400 $ bringen könnte.",
+ "kill_kriterien": [
+  "Schlusskurs wieder über 424,76 $ (Hoch vom 03.12.) mit steigenden Gewinnschätzungen → Urteil überprüfen",
+  "Offizielle Wiederaufnahme der Fusionsgespräche mit konkreten Bedingungen → neu bewerten",
+  "Schlusskurs unter 345,82 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
+  "Q4-Zahlen mit erneut sinkendem Umsatz und negativem Free Cashflow → noch negativer"
+ ],
+ "bias_check": "Die Abwärtsbewegung nach der Fusionsnachricht verleitet zu Kaufreflexen („10 % billiger“); das ändert aber nichts an der Bewertung von rund 170-fachem Forward-Gewinn. Gegenrichtung geprüft: Die Story um Robotaxi und Optimus kann das Urteil nicht tragen, solange keine Umsätze sichtbar sind.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-27",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen, Termin geschätzt (Auslieferungen Anfang Januar)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 190,
+   "annahmen": {
+    "eps_2027": 1.6,
+    "multiple": "KGV 120",
+    "umsatz_wachstum": "0 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Robotaxi verzögert sich, Autogeschäft schrumpft weiter, Bewertungsprämie schmilzt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 345,
+   "annahmen": {
+    "eps_2027": 2.1,
+    "multiple": "KGV 165",
+    "umsatz_wachstum": "+8 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Langsamer Fortschritt bei Robotaxi und Optimus, Autos stabil; die hohe Bewertung bleibt etwa gleich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 600,
+   "annahmen": {
+    "eps_2027": 2.6,
+    "multiple": "KGV 230",
+    "umsatz_wachstum": "+15 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Robotaxi wächst deutlich, Optimus-Bestellungen starten, Fusionsfantasie kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra, Tradegate, L&S; sehr liquide, Spread meist unter 0,1 %",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/",
+   "titel": "SpaceX, Tesla end merger talks after failing to agree on valuation (AP)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Beide Firmen meldeten am 07.12. per SEC-Pflichtmitteilung das Ende der Fusionsgespräche, weil man sich über Preis und Bedingungen nicht einigen konnte.",
+   "gegenargument": "Ein Analyst hält eine spätere Einigung weiter für möglich; das Aus muss nicht endgültig sein."
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "titel": "Tesla stock crashes as SpaceX merger talks end",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Der Kurssturz löscht fast die gesamte Fusions-Rally seit dem 20.11.; Teslas operative Marge der letzten vier Quartale liegt bei 3,5 %.",
+   "gegenargument": "Electrek ist Tesla gegenüber oft kritisch eingestellt; die Zahlen selbst sind aber nachprüfbar."
+  },
+  {
+   "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+   "titel": "Tesla Q3 2026 financial results",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3: Umsatz 28,05 Mrd. $ flach, operative Marge 2,6 %, Free Cashflow 1,53 Mrd. $, Cash 45,4 Mrd. $, Auslieferungen −2,1 %.",
+   "gegenargument": "Bereinigter Gewinn je Aktie lag über den Erwartungen und die Bruttomarge stieg – das Bild ist nicht nur negativ."
+  },
+  {
+   "url": "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/",
+   "titel": "Baird downgrades Tesla to neutral with $375 price target",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Baird senkte am 07.12. Einstufung und Kursziel (475 → 375 $); Konsens laut Portal rund 423 $.",
+   "gegenargument": "Einzelne Herabstufung am Tag des Kurssturzes läuft dem Kurs eher hinterher."
+  },
+  {
+   "url": "https://www.money365.market/articles/tesla-q3-2026-earnings-analysis",
+   "titel": "Tesla Q3 2026 Earnings: Capex Outlook Back to $20B",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Investitionen 2026 laut 10-Q über 20 Mrd. $; Optimus-Produktion in Fremont angelaufen, aber nach Musk mit flacher, holpriger Anlaufkurve.",
+   "gegenargument": "Unbekanntes Portal; die Kernzahl sollte direkt im 10-Q geprüft werden."
+  },
+  {
+   "url": "https://news.bgov.com/artificial-intelligence/tesla-faces-us-probe-over-claim-robotaxis-speed-in-school-zones",
+   "titel": "Tesla Faces US Probe Over Claim Robotaxis Speed in School Zones (Bloomberg)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "NHTSA hat im Oktober eine vorläufige Prüfung zu rund 1.000 Robotaxis wegen Tempoverstößen in Schulzonen eröffnet.",
+   "gegenargument": "Vorprüfungen enden oft ohne Rückruf; die Flotte ist noch klein."
+  }
+ ],
+ "negativ_suche": [
+  "Tesla downgrade price target cut December 2026",
+  "Tesla NHTSA investigation lawsuit recall robotaxi"
+ ],
+ "dividende": null,
+ "selbstkritik": "Gewinn- und Multiple-Annahmen für 2027 sind grobe Schätzungen; die Tesla-Bewertung folgt seit Jahren eher Erzählungen als Kennzahlen, daher kann das Bull-Szenario schneller eintreten, als die Zahlen nahelegen. Die Technik ist wegen fehlender Wochenkurse nur eingeschränkt belastbar."
+}

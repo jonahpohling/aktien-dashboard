@@ -1,0 +1,278 @@
+{
+ "symbol": "BMY",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Billig bewertet, aber mit gutem Grund: Patentabläufe ab 2027 und zwei offene Studienentscheidungen zum Blutverdünner Milvexian – nur mit deutlichem Abschlag und kleiner Position kaufen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Kurs 2,6 % über der 200-Tage-Linie (deren Richtung ist mangels Tageshistorie nicht sicher bestimmbar; im Dashboard-Verlauf leicht steigend) und über der 50-Tage-Linie, höhere Tagestiefs seit 19.11. Abzug: Kurssturz von 4 % am 8.12. ohne klare Einzelnachricht, Kurs nur knapp über der 50-Tage-Linie (61,34 $).",
+   "quellen": [
+    "https://www.gurufocus.com/news/9245864/bristolmyers-squibb-co-bmy-shares-fall-40-gf-value-says-still-overvalued",
+    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Forward-KGV 9,6 deutlich unter dem Pharma-Median im Dashboard (14,7); das niedrige Multiple spiegelt aber den erwarteten Gewinnrückgang durch Patentabläufe (Eliquis Europa ab 2027 mit 1,5–2 Mrd. $ Umsatzrückgang, Eliquis/Opdivo USA 2028). Klassischer Fall, in dem ein niedriges KGV kein Schnäppchen sein muss.",
+   "quellen": [
+    "https://finviz.com/news/411707/bristol-myers-squibb-reports-7-rise-in-q3-revenue-to-1307-billion-and-raises-2026-sales-outlook",
+    "https://www.webull.com/news/15946637722698752"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Q3: Umsatz +7 % auf 13,07 Mrd. $, Wachstumsportfolio +12 % auf 7,7 Mrd. $, operativer Cashflow 4,2 Mrd. $ im Quartal. Abzüge: bereinigte Bruttomarge von 72,9 % auf 68,4 % gefallen, Opdivo −6 %, Nettoschulden rund 30 Mrd. $ (Schulden ca. 42,9 Mrd. $, Cash ca. 13 Mrd. $), Dividende verbraucht gut ein Drittel des operativen Cashflows (2025: 5,0 von 14,2 Mrd. $). Keine Verwässerung erkennbar.",
+   "quellen": [
+    "https://finviz.com/news/411707/bristol-myers-squibb-reports-7-rise-in-q3-revenue-to-1307-billion-and-raises-2026-sales-outlook",
+    "https://last10k.com/sec-filings/bmy/0000014272-26-000024.htm",
+    "https://247wallst.com/investing/2026/12/08/pfizer-now-yields-nearly-6-these-3-pharma-dividend-stocks-face-a-big-test-in-2027/",
+    "https://www.webull.com/news/15946637722698752"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Umsatzprognose 2026 im Oktober angehoben (49,75–50,25 Mrd. $), bereinigtes EPS 6,35–6,55 $ aber in der Mitte leicht unter dem damaligen Konsens (6,49 $) wegen Sonderaufwand für zugekaufte Forschung. Leerink stufte am 5.10. ab; Forschungschef verlässt das Unternehmen (8-K vom 4.12.). Sotyktu-Studie bei Lupus (POETYK SLE-2) verfehlt laut Portalbericht ihr Ziel. Insgesamt gemischt.",
+   "quellen": [
+    "https://finviz.com/news/411707/bristol-myers-squibb-reports-7-rise-in-q3-revenue-to-1307-billion-and-raises-2026-sales-outlook",
+    "https://www.quiverquant.com/news/Bristol+Myers+Squibb+Falls+as+Analyst+Downgrade+Appears+to+Pressure+Shares",
+    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Preisdeal mit der US-Regierung (MFN) gibt Planungssicherheit und drei Jahre Zollschutz; geplante US-Beschränkungen für China-Biotech-Beteiligungen (Regeln bis März) betreffen auch BMS. Wenig zinssensitiv; Dollar-Risiko für Euro-Anleger (Euro +10 % kostet rund 9 % Rendite).",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/big-pharma-warns-of-impact-from-proposed-us-curbs-on-china-biotech-deals-5073278"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "ASH-Kongress 12.–15.12.: wichtigste Daten (EXCALIBER, Zenbexus halbierte das Progressionsrisiko, HR 0,49) sind seit 8.10. bekannt und weitgehend eingepreist. Binär und zeitlich offen: LIBREXIA-STROKE (Milvexian, Studienabschluss laut Registereintrag Nov. 2026, Ergebnis bis Jahresende erwartet) – kann jederzeit kommen; LIBREXIA-AF im Q1 2027; Cobenfy-ADEPT-Daten über 2027 verteilt. Konkurrent Bayer (Asundexian) wurde am 9.11. für Schlaganfall zugelassen. Daher nur halbe Tranche ratsam.",
+   "quellen": [
+    "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx",
+    "https://www.ajmc.com/view/iberdomide-regimen-cuts-rrmm-progression-risk-by-51-trial-finds",
+    "https://lifesciencedaily.news/factor-xia-inhibitor-asundexian-vs-milvexian/",
+    "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays",
+    "https://www.fiercepharma.com/pharma/bms-ph-3-alzheimers-agitation-teaser-builds-confidence-cobenfy-expansion-plan"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Kernzahlen aus Unternehmensmeldung und 10-Q (über Sekundärseiten, da Originale nicht abrufbar), Schulden nur aus Tier-3-Quelle; Grund des Kursrutsches vom 8.12. ungeklärt; Analystenkonsens nur aus KI-generiertem Portal (Ø-Ziel 64,81 $). Nur 52 Tageskurse.",
+   "quellen": [
+    "https://last10k.com/sec-filings/bmy/0000014272-26-000024.htm",
+    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "BMS muss bis 2028 die beiden größten Umsatzträger (Eliquis, Opdivo) ersetzen. Das Wachstumsportfolio wächst zweistellig und hat acht Mittel mit über 1 Mrd. $ Jahresumsatz, ist aber noch kleiner als der Altbestand. Ob der Burggraben hält, hängt an wenigen großen Wetten (Milvexian, Cobenfy, Zelltherapien, Myelom-Pillen); bisherige Rückschläge (Milvexian ACS 2025, Cobenfy-Zusatztherapie) zeigen, dass das Risiko real ist.",
+ "pre_mortem": [
+  "Milvexian scheitert auch in Schlaganfall- oder Vorhofflimmer-Studie – der größte Hoffnungsträger gegen den Eliquis-Patentablauf fällt weg",
+  "Cobenfy-Alzheimer-Studien (ADEPT) verfehlen 2027 ihr Ziel, Prognose 2027 zeigt deutlich fallende Gewinne",
+  "Weiterer Margendruck und Abschreibungen auf Zukäufe, Markt bewertet BMS mit KGV 7–8"
+ ],
+ "bull_bedingungen": [
+  "LIBREXIA-STROKE oder -AF positiv",
+  "Prognose 2027 mit stabilem bereinigtem EPS trotz Eliquis-Europa-Patentablauf",
+  "Cobenfy-ADEPT-Daten positiv"
+ ],
+ "gegenthese": "BMS ist kein Schnäppchen, sondern ein Unternehmen vor einem Gewinnloch: 2028 laufen die Patente der beiden größten Mittel in den USA aus, und die Pipeline hat zuletzt mehrfach enttäuscht. Ein KGV von unter 10 ist bei schrumpfenden Gewinnen fair, nicht billig.",
+ "kill_kriterien": [
+  "Negative Topline-Daten von LIBREXIA-STROKE oder LIBREXIA-AF",
+  "Prognose 2027 (vorauss. Anfang Februar) mit bereinigtem EPS unter 6,00 $ (eigene Schwelle, Schätzung)",
+  "Schlusskurs unter 58,34 $ (Tief vom 19.11.) – kurzfristige Erholung gebrochen",
+  "Dividendenkürzung oder neue Großübernahme auf Kredit"
+ ],
+ "bias_check": "Gefahr des Value-Fallen-Denkens: das niedrige KGV wirkt verlockend, die Patentabläufe sind aber bekannt. Der Kursrutsch vom 8.12. ist ungeklärt; ich habe ihn weder als Kaufgelegenheit noch als Warnsignal überbewertet.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 42,
+   "annahmen": {
+    "eps_ntm": 5.25,
+    "multiple": "KGV 8",
+    "umsatz_wachstum": "−5 %",
+    "eurusd": 1.09,
+    "hinweis": "KGV-Ansatz: Nettoschulden (~30 Mrd. $) über Zinsaufwand im EPS enthalten; keine Verwässerung erwartet"
+   },
+   "ausloeser": "Milvexian scheitert, Prognose 2027 zeigt deutlichen Gewinnrückgang.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 62,
+   "annahmen": {
+    "eps_ntm": 6.2,
+    "multiple": "KGV 10",
+    "umsatz_wachstum": "−2 bis 0 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Eliquis-Europa-Rückgang wird vom Wachstumsportfolio weitgehend ausgeglichen, Studienlage gemischt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 78,
+   "annahmen": {
+    "eps_ntm": 6.8,
+    "multiple": "KGV 11,5",
+    "umsatz_wachstum": "+3 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Milvexian positiv in mindestens einer Indikation, Prognose 2027 über Erwartung.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,63 $ (2,52 $ p. a., Rendite rund 4 %, laut 24/7 Wall St. vom 8.12.2026); 17 Erhöhungen in Folge. Eine neue Erhöhung für 2027 war bei Recherche nicht belegt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar; Dividende in den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/411707/bristol-myers-squibb-reports-7-rise-in-q3-revenue-to-1307-billion-and-raises-2026-sales-outlook",
+   "titel": "BMS Q3 2026: Umsatz +7 %, Prognose angehoben",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 13,07 Mrd. $ (+7 %), Wachstumsportfolio +12 %, Umsatzprognose 2026 angehoben, bereinigtes EPS 6,35–6,55 $.",
+   "gegenargument": "Eliquis +25 % ist ein auslaufender Treiber; Bruttomarge sinkt deutlich."
+  },
+  {
+   "url": "https://last10k.com/sec-filings/bmy/0000014272-26-000024.htm",
+   "titel": "BMS 10-Q Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Eliquis +25 %, Cobenfy +33 %, Opdivo −6 % im dritten Quartal.",
+   "gegenargument": "Nur Prozentwerte abrufbar, Bilanz hinter Bezahlschranke."
+  },
+  {
+   "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx",
+   "titel": "BMS auf dem ASH 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "92 Präsentationen, darunter Phase-3-Daten zu Iberdomid (EXCALIBER) und Mezigdomid (SUCCESSOR-2) am 12./13.12.",
+   "gegenargument": "Kongressdaten sind meist vorab bekannt und selten kursbewegend."
+  },
+  {
+   "url": "https://www.ajmc.com/view/iberdomide-regimen-cuts-rrmm-progression-risk-by-51-trial-finds",
+   "titel": "EXCALIBER: Iberdomid halbiert Progressionsrisiko",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Medianes progressionsfreies Überleben 42 vs. 20 Monate (HR 0,49); beschleunigte Zulassung seit 13.8.2026.",
+   "gegenargument": "Myelom-Markt ist stark umkämpft (CAR-T, bispezifische Antikörper)."
+  },
+  {
+   "url": "https://lifesciencedaily.news/factor-xia-inhibitor-asundexian-vs-milvexian/",
+   "titel": "Asundexian zugelassen, Milvexian-Daten ausstehend",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bayers Faktor-XIa-Hemmer ist seit 9.11. für Schlaganfall zugelassen; LIBREXIA-STROKE abgeschlossen, Ergebnis offen; LIBREXIA-AF im Q1 2027.",
+   "gegenargument": "Zulassung von Asundexian bestätigt das Wirkprinzip, was auch für Milvexian spricht."
+  },
+  {
+   "url": "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays",
+   "titel": "Verzögerungen bei Cobenfy und Milvexian",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "ADEPT-Daten zu Cobenfy auf 2027 verschoben, LIBREXIA-AF verzögert.",
+   "gegenargument": "Verzögerungen sind keine Fehlschläge."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/bms-ph-3-alzheimers-agitation-teaser-builds-confidence-cobenfy-expansion-plan",
+   "titel": "Offene ADEPT-Daten zu Cobenfy",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nur offene Daten ohne Placebo gezeigt; verblindete Ergebnisse kommen 2027.",
+   "gegenargument": "Ohne Placebo-Vergleich ist die Wirksamkeit nicht belegt."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/08/pfizer-now-yields-nearly-6-these-3-pharma-dividend-stocks-face-a-big-test-in-2027/",
+   "titel": "Drei Pharma-Dividendenwerte vor dem Test 2027",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schulden ca. 42,9 Mrd. $, Cash ca. 13 Mrd. $, Dividende 2,52 $ p. a., Eliquis-Rückgang 1,5–2 Mrd. $ in 2027.",
+   "gegenargument": "Bilanzzahlen nicht mit Stichtag angegeben."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Bristol+Myers+Squibb+Falls+as+Analyst+Downgrade+Appears+to+Pressure+Shares",
+   "titel": "Leerink stuft auf Market Perform ab",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Leerink zweifelt am 5.10. an späten Pipeline-Kandidaten.",
+   "gegenargument": "Zwei Monate alt, KI-generierte Zusammenfassung."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208",
+   "titel": "BMY schließt 8.12. 4 % tiefer",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein konkreter Auslöser; genannt werden Umbau der Forschungsleitung (8-K 4.12.), Put-Käufe vor Milvexian-Daten und Sotyktu-Fehlschlag.",
+   "gegenargument": "Sammlung bekannter Risiken, kein Beleg für den Tagesauslöser."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9245864/bristolmyers-squibb-co-bmy-shares-fall-40-gf-value-says-still-overvalued",
+   "titel": "BMY −4,0 % auf 62,08 $",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Schlusskurs 8.12.: 62,08 $ (−4,0 %), 10 % unter dem 52-Wochen-Hoch.",
+   "gegenargument": "Nennt keinen Grund."
+  }
+ ],
+ "negativ_suche": [
+  "Bristol Myers Squibb downgrade December 2026",
+  "Bristol Myers Squibb lawsuit 2026 Celgene CVR",
+  "Bristol Myers Squibb stock falls December 8 2026",
+  "milvexian LIBREXIA results"
+ ],
+ "selbstkritik": "Der Grund für den Kursrutsch am 8.12. bleibt offen; das 8-K zum Abgang des Forschungschefs habe ich nicht im Original gelesen. Ein wiederaufgenommenes Celgene-CVR-Verfahren (Milliardenstreitwert) taucht in Suchergebnissen auf, konnte aber nicht abgerufen und datiert werden. Bilanzzahlen nur aus Sekundärquelle."
+}

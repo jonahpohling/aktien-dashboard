@@ -1,0 +1,245 @@
+{
+ "symbol": "RKLB",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Rocket Lab wächst stark und hat viel Geld, doch der Kurs liegt rund 26 % unter der 200-Tage-Linie, die Neutron-Rakete ist erneut verschoben und die Bewertung beträgt noch etwa das 30-fache des Umsatzes.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 57,14 $ (08.12.) liegt 25,6 % unter der 200-Tage-Linie (76,75 $) und knapp unter der 50-Tage-Linie (58,10 $); 50-Tage- unter 200-Tage-Linie (Death Cross). Tiefere Tagestiefs (52,07 → 45,99 → 45,42 $), seit dem 20.11. aber Erholung um rund 26 %. Rund 62 % unter dem Hoch vom Mai (151 $). Jahres-Schwankung aus 51 Renditen rund 93 %.",
+   "quellen": [
+    "https://finviz.com/news/420301/rocket-lab-stock-up-on-record-revenue-bear-notes"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "begruendung": "Börsenwert rund 36 Mrd. $, abzüglich 4,7 Mrd. $ Cash etwa 32 Mrd. $ Unternehmenswert bei rund 0,98 Mrd. $ Umsatz 2026 (9 Monate 702 Mio. $ plus Q4-Prognose 270–290 Mio. $) – rund 32-fach; auf den Umsatzkonsens 2027 (1,33 Mrd. $) etwa 24-fach. Kein Gewinn absehbar: Konsens-EPS 2027 nur 0,04 $ (vor einem Jahr 0,16 $), Forward-KGV rund 830.",
+   "quellen": [
+    "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+    "https://www.tikr.com/ja/blog/stifels-132-target-says-rocket-labs-58-slide-went-too-far"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Q3: Umsatz 267,8 Mio. $ (+73 %, beschleunigt nach +62 % im Q2), GAAP-Bruttomarge 33,6 %, operativer Verlust 79,2 Mio. $; 9-Monats-Free-Cashflow rund −211 Mio. $. Bilanz stark: rund 4,70 Mrd. $ Cash und Wertpapiere, Wandelanleihen fast vollständig getilgt – Reichweite weit über 12 Monate. Aber hohe Verwässerung: verwässerte Aktienzahl 652 Mio. nach 529 Mio. ein Jahr zuvor (+23 %), allein im Q3 36,8 Mio. neue Aktien über ein ATM-Programm (~2,4 Mrd. $). Für die Iridium-Übernahme sinkt der Kurs unter die Collar-Untergrenze (67,50 $), sodass die maximale Aktienzahl fällig würde.",
+   "quellen": [
+    "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+    "https://www.trefis.com/stock/rklb/articles/624974/what-has-sent-rocket-lab-stock-lower-since-may/2026-11-13",
+    "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Nach den Q3-Zahlen senkten drei Häuser ihre Kursziele (Piper Sandler 83 → 58 $), andere hoben (Clear Street 110 $, Stifel 132 $ Kauf); Konsensziel rund 102 $ bei 22 Analysten (Stand 11.11.). Gewinnschätzungen 2027 klar gesunken (0,16 → 0,04 $). Positiv: Rekord-Auftragsbestand 3,57 Mrd. $ (+52 % zum Q2). Die Sammelklage zur Neutron-Verzögerung wurde im April abgewiesen. Short-Interest nicht gefunden (Lücke).",
+   "quellen": [
+    "https://finviz.com/news/420301/rocket-lab-stock-up-on-record-revenue-bear-notes",
+    "https://www.tikr.com/ja/blog/stifels-132-target-says-rocket-labs-58-slide-went-too-far",
+    "https://news.bloomberglaw.com/securities-law/rocket-lab-defeats-investor-lawsuit-over-delayed-neutron-launch"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Rückenwind aus US-Verteidigungs- und Weltraumbudgets (Satellitenbau für die Space Development Agency) und knappen Startkapazitäten; Raumfahrtwerte zuletzt mit Erholungsrally, Sektorstimmung im Dashboard gemischt. Als Verlustunternehmen stark zinsabhängig; Dollarrisiko für Euro-Anleger.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Keine Zahlen in den nächsten 7 Tagen; Q4-Zahlen voraussichtlich Februar 2027. Binäre Risiken ohne festen Termin: Erstflug der Neutron-Rakete „nicht vor 2027“ (zuvor Tankriss im Januar, Hohlräume im Tankdom im Oktober) und Abschluss der Iridium-Übernahme (behördliche Genehmigungen, geplant Mitte 2027).",
+   "quellen": [
+    "https://tech-insider.org/rocket-lab-64-percent-collapse-neutron-2027-space-infrastructure-2026/",
+    "https://www.trefis.com/stock/rklb/articles/624974/what-has-sent-rocket-lab-stock-lower-since-may/2026-11-13"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Kernzahlen direkt aus der Quartalsmitteilung auf der Investor-Relations-Seite (Tier 1) und der Übernahme-Pressemitteilung; Analystenkonsens nur über Portale. Technik eingeschränkt (52 Tageskurse, keine Wochenkurse, keine eigene 200-Tage-Linie). Offen: genaue Zahl der Iridium-Aktien und damit die Verwässerung durch die Übernahme, Short-Interest. Die Meldung vom 08.12. (Space-Force-Starts) konnte nicht im Original gelesen werden.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Rocket Lab ist nach SpaceX der zweitwichtigste westliche Kleinstart-Anbieter und baut sich mit Satellitenbau und der geplanten Iridium-Übernahme zu einem integrierten Raumfahrtkonzern aus. Der Burggraben hängt stark daran, dass Neutron funktioniert und SpaceX bei mittleren Lasten Konkurrenz macht – nach mehreren Verschiebungen ist das offen. Das Management hat Wachstum geliefert, finanziert es aber laufend über neue Aktien.",
+ "pre_mortem": [
+  "Neutron-Erstflug scheitert oder rutscht weit ins Jahr 2027/2028, Kunden wandern ab.",
+  "Iridium-Übernahme wird zum Höchst-Aktientausch vollzogen und belastet Bilanz und Integration; weitere Kapitalerhöhungen folgen.",
+  "Raumfahrt-Euphorie kippt, die Bewertung fällt Richtung 10-facher Umsatz."
+ ],
+ "bull_bedingungen": [
+  "Erfolgreicher Neutron-Erstflug im ersten Halbjahr 2027",
+  "Umsatz 2027 deutlich über dem Konsens von 1,33 Mrd. $ bei steigender Marge",
+  "Iridium-Abschluss ohne zusätzliche Verwässerung über das Collar hinaus",
+  "Weitere große Verteidigungsaufträge"
+ ],
+ "gegenthese": "Rocket Lab hat einen Rekord-Auftragsbestand von 3,57 Mrd. $, wächst um über 70 % und hat 4,7 Mrd. $ Cash, also keine Finanzierungsnot. Nach −62 % vom Hoch könnte ein gelungener Neutron-Start die Aktie schnell neu bewerten.",
+ "kill_kriterien": [
+  "Schlusskurs unter 45,42 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
+  "Erfolgreicher Neutron-Erstflug → Urteil neu prüfen",
+  "Schlusskurs über 66,15 $ (Hoch vom 11.11.) und dann über der 200-Tage-Linie (76,75 $) → Trendwende",
+  "Neue Kapitalerhöhung über 5 % der Aktien → noch negativer"
+ ],
+ "bias_check": "Die Raumfahrt-Story und der Rekord-Auftragsbestand wirken überzeugend; der Bestand umfasst aber mehrjährige Verträge und sagt wenig über Gewinne. Die Erholung seit dem 20.11. ist kurz und kein Trendwechsel.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-25",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen, Termin geschätzt (laut Quelle Februar 2027)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 16,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.15,
+    "multiple": "EV/Umsatz 6",
+    "netto_cash_mrd": 4.4,
+    "aktien_mio": 700,
+    "verwaesserung": "Iridium neutral bewertet, +3 % Vergütung",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Neutron-Fehlschlag, Weltraum-Hype vorbei, Bewertung auf Rüstungs-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 28,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.25,
+    "multiple": "EV/Umsatz 12",
+    "netto_cash_mrd": 4.4,
+    "aktien_mio": 690,
+    "verwaesserung": "Iridium neutral bewertet, +2 % Vergütung",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Neutron weiter verzögert, Umsatz leicht unter Konsens.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 38,
+   "kursziel": 52,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.33,
+    "multiple": "EV/Umsatz 24",
+    "netto_cash_mrd": 4.4,
+    "aktien_mio": 690,
+    "verwaesserung": "Iridium neutral bewertet, +2 % Vergütung",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Umsatz wie erwartet, Neutron fliegt 2027, Bewertung etwa wie heute.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 90,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.45,
+    "multiple": "EV/Umsatz 40",
+    "netto_cash_mrd": 4.4,
+    "aktien_mio": 690,
+    "verwaesserung": "Iridium neutral bewertet, +2 % Vergütung",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Neutron-Erstflug gelingt im ersten Halbjahr, neue Großaufträge, Raumfahrt-Euphorie kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Tradegate, L&S, Xetra; liquide, Spread meist 0,1–0,3 % – bevorzugt zu US-Handelszeiten (15:30–22:00) ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+   "titel": "Rocket Lab Announces Third Quarter 2026 Financial Results",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 267,8 Mio. $, Nettoverlust 79,7 Mio. $, 4,70 Mrd. $ Cash und Wertpapiere, 639 Mio. Stammaktien; Q4-Prognose 270–290 Mio. $; Neutron nicht vor 2027.",
+   "gegenargument": "Die Prognose stammt vom Management; der Weg zur Profitabilität bleibt lang."
+  },
+  {
+   "url": "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0",
+   "titel": "Rocket Lab to Acquire Iridium (Pressemitteilung 29.06.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Kauf von Iridium für rund 8 Mrd. $ Unternehmenswert, je Aktie 27 $ in bar plus Rocket-Lab-Aktien mit Collar 67,50–112,50 $; Abschluss Mitte 2027.",
+   "gegenargument": "Beim aktuellen Kurs unter 67,50 $ wird die Höchstzahl an Aktien fällig – die Verwässerung ist größer als bei Ankündigung."
+  },
+  {
+   "url": "https://www.trefis.com/stock/rklb/articles/624974/what-has-sent-rocket-lab-stock-lower-since-may/2026-11-13",
+   "titel": "What Has Sent Rocket Lab Stock Lower Since May?",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Verwässerte Aktienzahl +23 % in 12 Monaten, 36,8 Mio. neue Aktien im Q3; Kursverfall seit Mai nur zum kleinen Teil durch Neutron erklärbar.",
+   "gegenargument": "Die Verwässerung finanzierte Wachstum und die Übernahme, nicht laufende Verluste."
+  },
+  {
+   "url": "https://www.tikr.com/ja/blog/stifels-132-target-says-rocket-labs-58-slide-went-too-far",
+   "titel": "Stifel's $132 target says Rocket Lab's 58% slide went too far",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Stifel bleibt bei Kauf (132 $), Konsens rund 102 $; Konsens-EPS 2027 nur 0,04 $, Umsatz 2027 1,33 Mrd. $.",
+   "gegenargument": "Das Stifel-Ziel setzt ein Umsatzmultiple nahe dem Höchststand voraus."
+  },
+  {
+   "url": "https://finviz.com/news/420301/rocket-lab-stock-up-on-record-revenue-bear-notes",
+   "titel": "Rocket Lab Stock Up on Record Revenue, Bear Notes (Schaeffer's)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Drei Kurszielsenkungen nach den Q3-Zahlen, darunter Piper Sandler auf 58 $; Clear Street erhöht auf 110 $.",
+   "gegenargument": "Gemischte Analystenreaktion, kein einheitliches Signal."
+  },
+  {
+   "url": "https://tech-insider.org/rocket-lab-64-percent-collapse-neutron-2027-space-infrastructure-2026/",
+   "titel": "Rocket Lab: Neutron 2027",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Neutron-Erstflug nach Tankproblemen auf 2027 verschoben, Startpreis auf 70 Mio. $ erhöht.",
+   "gegenargument": "Unbekannte Seite, Überschrift nicht vom Text gedeckt; nur als Warnsignal genutzt, Fakten über Tier 1 bestätigt."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/securities-law/rocket-lab-defeats-investor-lawsuit-over-delayed-neutron-launch",
+   "titel": "Rocket Lab Defeats Investor Lawsuit Over Delayed Neutron Launch (Bloomberg Law)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Die Sammelklage wegen der Neutron-Verzögerung wurde im April 2026 endgültig abgewiesen.",
+   "gegenargument": "Die erneute Verschiebung im Oktober könnte neue Klagen auslösen."
+  }
+ ],
+ "negativ_suche": [
+  "Rocket Lab short seller downgrade lawsuit 2026",
+  "Rocket Lab ATM offering dilution shares outstanding",
+  "Rocket Lab Neutron delay"
+ ],
+ "dividende": null,
+ "selbstkritik": "Die Iridium-Übernahme ist in den Szenarien vereinfacht als wertneutral behandelt; tatsächlich hängt die Verwässerung von der unbekannten Iridium-Aktienzahl und dem Kurs vor Abschluss ab. Die Space-Force-Meldung vom 08.12. konnte nicht im Original gelesen werden."
+}

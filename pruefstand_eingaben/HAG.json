@@ -1,0 +1,59 @@
+{
+ "symbol": "HAG",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Geschäft und Rüstungsetat laufen gut, aber mit Forward-KGV 38 ist die Aktie fast doppelt so teuer wie der Sektor und notiert schon beim mittleren Analystenziel – bessere Kurse abwarten.",
+ "teilscores": {
+  "p1_trend": {"punkte": 12, "begruendung": "Kurs 13,7 % über der steigenden 200-Tage-Linie und über der 50-Tage-Linie, 3 Monate 14 Pp. besser als der Defense-Sektor, Volatilität (44 %) unter dem 1-Jahres-Mittel (59 %). Abzug: kein höheres Wochentief (75,12 € am 20.11. unter 75,86 €), Kurs direkt unter dem Widerstand 92–96,70 €.", "quellen": []},
+  "p2_bewertung": {"punkte": 5, "begruendung": "KGV 66, Forward-KGV 37,9 gegenüber Sektor-Median 19,7. Grob gerechnet: Börsenwert 10,5 Mrd. € plus geschätzt ~0,8 Mrd. € Nettoschulden bei ~525 Mio. € EBITDA 2026 ergibt EV/EBITDA rund 21 – das setzt mehrere Jahre >15 % Wachstum mit steigender Marge voraus. Konsens-Kursziel 94,50 € (14 Häuser) liegt nur ~4 % über dem Kurs; LBBW 85 €, Jefferies 96 €, JPMorgan 100 €.", "quellen": ["https://www.boerse-express.com/news/articles/hensoldt-aktie-100-euro-969627", "https://www.boerse-express.com/news/articles/hensoldt-aktie-lbbw-senkt-kursziel-960688"]},
+  "p3_qualitaet_bilanz": {"punkte": 14, "begruendung": "9M 2026: Umsatz 1,86 Mrd. € (+21 %), bereinigte EBITDA-Marge 15,1 % (Q3 20,6 %), Auftragseingang 3,56 Mrd. € (+77 %), Auftragsbestand 10,37 Mrd. € (≈3,7 Jahresumsätze). Schwächen: bereinigter Free Cashflow 9M −104 Mio. € (Jahresziel ~50 % Cash-Conversion), Ziel-Verschuldung ~1,5× EBITDA (Nettoschulden nicht direkt verifiziert), starke Abhängigkeit vom deutschen Staatshaushalt. F126-Aus kostet nur einen Restauftrag von <200 Mio. €.", "quellen": ["https://www.boersen-zeitung.de/unternehmen-branchen/hensoldt-erhoeht-prognose-nach-starkem-quartalsergebnis", "https://www.hensoldt.net/news/hensoldt-raises-adjusted-free-cash-flow-guidance-for-2026-and-confirms-net-leverage-target", "https://esut.de/2026/07/meldungen/72401/folgen-fuer-hensoldt-aus-der-beendigung-des-f126-programms/"]},
+  "p4_revisionen_news": {"punkte": 6, "begruendung": "Prognose am 5.11. angehoben (Umsatz ~2,8 Mrd. €, Marge oberes Ende 18,5–19 %). Gleichzeitig Kursziele gesenkt (LBBW 100→85 €, Jefferies 98→96 € am 10.11.); 9 Kaufen, 4 Halten, 1 Verkaufen. Widersprüchliche Angaben zum Jefferies-Rating (Hold seit August vs. Buy laut Börsen-Zeitung/Portal). Short-Quote nur alt bekannt (3,28 % im April).", "quellen": ["https://www.boersen-zeitung.de/unternehmen-branchen/hensoldt-erhoeht-prognose-nach-starkem-quartalsergebnis", "https://www.boerse-express.com/news/articles/hensoldt-aktie-steckt-geld-in-start-up-sky-spy-969710", "https://www.boerse-express.com/news/articles/hensoldt-aktie-jefferies-stuft-auf-hold-ab-935973"]},
+  "p5_makro_sektor": {"punkte": 8, "begruendung": "Bundestag beschloss am 27.11. den Verteidigungsetat 2027: 139,4 Mrd. € (2026: 108,2 Mrd. €, +29 %), Beschaffung knapp 60 Mrd. € nach 45 Mrd. €. Zusätzlich berichtetes Weltraumpaket ~6,7 Mrd. € (noch ohne Beschluss). Risiken: überfüllter Sektor-Trade, Waffenstillstands-Nachrichten, EZB-Zinserhöhung am 17.12.", "quellen": ["https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878", "https://aktiencheck.de/artikel/hensoldt-aktie-tecdax-gewinner-der-woche-kw49-2026"]},
+  "p6_ereignisrisiko": {"punkte": 8, "begruendung": "Keine Zahlen in den nächsten Wochen (Jahreszahlen voraussichtlich März 2027, Datum nicht verifiziert). Offene Ereignisse: Haushaltsausschuss-Vorlagen (Weltraumpaket), Waffenstillstandsgespräche – beide können den Sektor ±10 % bewegen.", "quellen": []},
+  "p7_datenlage": {"punkte": 10, "begruendung": "Kennzahlen konsistent (KGV aus Kurs/EPS stimmt). Haushalt aus BMVg (Tier 1), Zahlen aus Börsen-Zeitung und Hensoldt-IR (Tier 1/2). Analystenziele nur aus Tier-3/4-Portalen und teils widersprüchlich; Nettoschulden, aktuelle Short-Quote und Aktienanzahl-Entwicklung offen.", "quellen": []}
+ },
+ "ko_kriterien": [],
+ "langfrist": "Hensoldt ist Europas führender Spezialist für Radar, Optronik und elektronische Kampfführung, mit starker Stellung bei deutschen Programmen (Eurofighter-Radar, TRS-4D, Satellitensensorik). Der Burggraben aus Zulassungen und nationaler Beschaffung wird mit steigenden Etats breiter. Gegen das Modell spricht die Abhängigkeit von einem Hauptkunden (Bund) und Programmen, die politisch gestoppt werden können (F126).",
+ "pre_mortem": [
+  "Waffenstillstand in der Ukraine lässt die Bewertungsprämie des Sektors zusammenfallen (Multiple halbiert sich)",
+  "Verzögerungen bei Auftragsvergaben und Lieferketten drücken Cashflow und Marge 2027",
+  "Sektor-Rotation: Anleger tauschen den teuren Wert gegen günstigere Rüstungsaktien wie Rheinmetall"
+ ],
+ "bull_bedingungen": [
+  "Weltraumpaket und weitere Sensorik-Aufträge werden 2027 beschlossen",
+  "Marge steigt 2027 über 20 %, Free Cashflow wird deutlich positiv",
+  "Bewertungsprämie gegenüber dem Sektor bleibt bestehen"
+ ],
+ "gegenthese": "Mit 10,4 Mrd. € Auftragsbestand und einem um 29 % steigenden Wehretat ist das Wachstum für Jahre gesichert; Qualitätswerte mit sichtbarem Wachstum sehen immer teuer aus. Die Aktie hat 2026 alle anderen deutschen Rüstungswerte geschlagen.",
+ "kill_kriterien": [
+  "Schlusskurs über 96,70 € (52-Wochen-Hoch) mit Folgekauf → Ausbruch, Bewertung neu prüfen",
+  "Schlusskurs unter 75 € (Tiefs 20.11./25.9.) → Aufwärtstrend gebrochen",
+  "Waffenstillstandsabkommen in der Ukraine",
+  "Prognosesenkung oder negativer Free Cashflow im Gesamtjahr 2026"
+ ],
+ "bias_check": "Starke Story (Aufrüstung, Weltraum) und gute Kursentwicklung 2026 (Recency) verleiten zum Kauf; bewusst gegen die Bewertung und das fast erreichte Analystenziel gewichtet.",
+ "szenarien": [
+  {"name": "bear", "wahrscheinlichkeit": 27, "kursziel": 53.5, "annahmen": {"umsatz_2027_mrd": 3.0, "ebitda_marge_pct": 18, "ebitda_mio": 540, "multiple": "EV/EBITDA 13", "nettoschulden_mrd": 0.8, "aktien_mio": 116, "eurusd": 1.0865}, "ausloeser": "Waffenstillstand oder Auftragsverzögerungen, Sektorprämie verschwindet.", "schaetzung": true},
+  {"name": "base", "wahrscheinlichkeit": 50, "kursziel": 88, "annahmen": {"umsatz_2027_mrd": 3.3, "ebitda_marge_pct": 19.5, "ebitda_mio": 644, "multiple": "EV/EBITDA 17", "nettoschulden_mrd": 0.75, "aktien_mio": 116, "eurusd": 1.0865}, "ausloeser": "Wachstum ~18 %, Bewertung normalisiert sich leicht.", "schaetzung": true},
+  {"name": "bull", "wahrscheinlichkeit": 23, "kursziel": 130, "annahmen": {"umsatz_2027_mrd": 3.5, "ebitda_marge_pct": 20.5, "ebitda_mio": 718, "multiple": "EV/EBITDA 22", "nettoschulden_mrd": 0.7, "aktien_mio": 116, "eurusd": 1.0865}, "ausloeser": "Weltraumpaket und Großaufträge, Marge über 20 %, Prämie bleibt.", "schaetzung": true}
+ ],
+ "handelbarkeit": "Xetra (Heimatbörse, MDAX/TecDAX), Tradegate, L&S; Spread typischerweise um 0,1–0,2 % (Schätzung)",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (Bewertung lässt kaum Sicherheitsmarge)",
+ "quellenbewertung": [
+  {"url": "https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878", "titel": "BMVg: Verteidigungsetat 2027 beschlossen", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Verteidigungsausgaben 2027 rund 139,4 Mrd. € nach 108,2 Mrd. € 2026, Beschaffung knapp 60 Mrd. €.", "gegenargument": "Mehr Geld heißt nicht automatisch schnellere Vergabe; die Prämie im Kurs nimmt das Wachstum vorweg."},
+  {"url": "https://www.boersen-zeitung.de/unternehmen-branchen/hensoldt-erhoeht-prognose-nach-starkem-quartalsergebnis", "titel": "Börsen-Zeitung: Hensoldt erhöht Prognose (5.11.2026)", "quelle_tier": 2, "aussage_typ": "fakt", "qualitaet_punkte": 8, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "9M-Umsatz +21 %, Auftragseingang +77 %, Prognose auf ~2,8 Mrd. € Umsatz angehoben; Aktie fiel trotzdem leicht.", "gegenargument": "Free Cashflow 9M noch negativ; der Markt honorierte die Anhebung nicht."},
+  {"url": "https://www.hensoldt.net/news/hensoldt-raises-adjusted-free-cash-flow-guidance-for-2026-and-confirms-net-leverage-target", "titel": "Hensoldt IR: FCF-Ziel angehoben, Verschuldungsziel bestätigt (1.6.2026)", "quelle_tier": 1, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Cash-Conversion-Ziel 2026 auf ~50 % angehoben, Nettoverschuldung ~1,5× EBITDA angestrebt.", "gegenargument": "Ziel hängt an Anzahlungen des Bundes; 9M-Cashflow liegt noch im Minus."},
+  {"url": "https://esut.de/2026/07/meldungen/72401/folgen-fuer-hensoldt-aus-der-beendigung-des-f126-programms/", "titel": "ESUT: Folgen des F126-Aus für Hensoldt", "quelle_tier": 2, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "gering", "eingepreist": "ja", "kernaussage": "Das F126-Aus betrifft einen Radarauftrag von gut 200 Mio. €, ohne Wirkung auf die Prognose.", "gegenargument": "Zeigt, dass politische Programmstopps jederzeit Aufträge kosten können."},
+  {"url": "https://aktiencheck.de/artikel/hensoldt-aktie-tecdax-gewinner-der-woche-kw49-2026", "titel": "Hensoldt TecDAX-Gewinner KW49", "quelle_tier": 3, "aussage_typ": "bericht_unbestaetigt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "+10,5 % in der Woche, getragen von Rheinmetall-Erholung und einem berichteten 6,7-Mrd.-€-Weltraumpaket.", "gegenargument": "Weltraumpaket nur aus Medienberichten, nicht beschlossen; Hensoldts Anteil unklar."},
+  {"url": "https://www.boerse-express.com/news/articles/hensoldt-aktie-lbbw-senkt-kursziel-960688", "titel": "LBBW senkt Kursziel auf 85 € (8.11.2026)", "quelle_tier": 4, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "LBBW senkt das Ziel von 100 auf 85 € wegen vorsichtigerer Bewertung; Konsens 94,50 €.", "gegenargument": "Operative Entwicklung wird ausdrücklich positiv gesehen."},
+  {"url": "https://www.boerse-express.com/news/articles/hensoldt-aktie-steckt-geld-in-start-up-sky-spy-969710", "titel": "Hensoldt steigt bei Sky Spy ein (7.12.2026)", "quelle_tier": 4, "aussage_typ": "fakt", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "gering", "eingepreist": "ja", "kernaussage": "Kleine Beteiligung an einem Signalaufklärungs-Start-up (Runde 6,7 Mio. $); Jefferies senkte am 10.11. auf 96 €.", "gegenargument": "Finanziell unbedeutend."}
+ ],
+ "negativ_suche": [
+  "Hensoldt Aktie Kursziel gesenkt Underweight Verkaufen Analyst 2026",
+  "Hensoldt Stornierung Fregatte Eurofighter Auftrag storniert 2026",
+  "Hensoldt short seller Leerverkauf Position Bundesanzeiger 2026"
+ ],
+ "tipp_pruefung": {"these_status": "bestaetigt", "kommentar": "Die Fakten der These stimmen: Verteidigungsetat 2026 laut BMVg 108,2 Mrd. € (Tier 1), Hensoldt im Jahresvergleich +33 % gegenüber Rheinmetall −50 % und Renk −32 % (Dashboard-Daten). Aber: Der Anstieg am 4.12. folgte einem Rheinmetall-Auftrag, nicht einem eigenen; die Tipp-Quellen (finanzen.at, ms-aktuell) sind Tier 3/4. Die These belegt gute Geschäfte, nicht einen günstigen Einstieg – das im Tipp genannte Risiko (KGV ~67) ist der Kernpunkt."},
+ "selbstkritik": "Nettoschulden (0,7–0,8 Mrd. €) sind aus dem Verschuldungsziel geschätzt, nicht aus der Bilanz gelesen. Analystenmeinungen stammen aus Portalen mit widersprüchlichen Angaben. Bewertungsurteil reagiert empfindlich auf das angesetzte Multiple."
+}

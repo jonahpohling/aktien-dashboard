@@ -1,0 +1,226 @@
+{
+ "symbol": "AVGO",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Broadcom wächst stark und ist nicht teuer, aber heute Abend kommen die Zahlen (Optionen erwarten rund ±10 %), der Kurs liegt unter der 200-Tage-Linie und das KI-Geschäft hängt an wenigen, teils fremdfinanzierten Kunden – höchstens kleine Position nach den Zahlen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Kurs 15 % unter der seitwärts laufenden 200-Tage-Linie und unter der 50-Tage-Linie, tiefere Tiefs in Tages- und Wochenkursen; Schwankung (64 % p. a.) über dem Jahresmittel (48 %). Einziger Pluspunkt: 3 und 6 Monate 14–16 Prozentpunkte besser als der KI-Sektor im Dashboard.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Forward-KGV 18 (genau Sektor-Median) bei +86 % Umsatzwachstum im Q3 und Management-Ziel von rund 115 Mrd. $ KI-Umsatz im GJ 2027; laut TIKR lag das Forward-KGV schon Mitte November unter dem Fünfjahresschnitt von 24. Abzug: Bruttomarge sinkt (78 % → 75 % → Guidance 73 %), weil kundenspezifische KI-Chips speicherlastig sind; das hohe Wachstum ist an wenige Abnehmer gebunden.",
+   "quellen": [
+    "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly",
+    "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 (8-K vom 2.9.): Umsatz 29,6 Mrd. $, Free Cashflow 13,7 Mrd. $ im Quartal, Schulden rund 59 Mrd. $ bei 24 Mrd. $ Cash (Nettoverschuldung ca. 35 Mrd. $, gemessen am Cashflow gering); verwässerte Aktienzahl GAAP 4,89 Mrd. nach 4,86 Mrd. (+0,6 %). Abzüge: Top-5-Kunden rund 55 % des Umsatzes (10-Q), Broadcom bürgt für bis zu ca. 29 Mrd. $ an Anthropic-Leasingverpflichtungen und kann Anthropic bis zu 42 Mrd. $ leihen – das macht das Unternehmen zum Finanzierer seiner eigenen Kunden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm",
+    "https://valueaddvc.com/blog/broadcom-earnings-december-9-2026-q4-preview-ai-revenue",
+    "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Rothschild Redburn stufte am 13.11. auf Neutral ab (Kursziel 595 → 398 $), TD Cowen senkte am 16.11. auf 425 $ (Kaufen bleibt); Ming-Chi Kuo berichtete am 20.11. (unbestätigt) von rund 20 % weniger TPU-8i-Stückzahlen bei Google für 2027, die Aktie fiel an dem Tag 12 %. Die Konsensschätzung für Q4 wurde nur leicht auf die Guidance gesenkt (35,2 → 34,9 Mrd. $). Short-Interest und Insiderdaten nicht gefunden.",
+   "quellen": [
+    "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2297737-20261205",
+    "https://www.fool.com/investing/2026/11/16/why-broadcom-stock-got-mashed-on-monday/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Fed-Entscheid heute (Basisfall laut termine.json: Zinserhöhung), US-Inflationsdaten morgen; KI-Werte unter Druck nach dem WSJ-Bericht über stagnierende OpenAI-Umsätze (OpenAI ist ein Broadcom-Kunde). Euro bei 1,09 – ein stärkerer Euro schmälert die Euro-Rendite.",
+   "quellen": [
+    "https://www.tikr.com/blog/oracle-sinks-7-as-openais-revenue-stalls-at-50-billion-nearly-20-below-target"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 2,
+   "begruendung": "Quartalszahlen heute nach US-Börsenschluss (binär); Optionen preisen etwa ±10 % ein. Reaktionen auf die letzten vier Zahlen: −11,4 %, +4,8 %, −12,6 %, −2,7 % – dreimal Minus trotz geschlagener Erwartungen.",
+   "quellen": [
+    "https://www.techi.com/broadcom-adobe-earnings-options-implied-moves-december-9/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Kernzahlen direkt aus dem 8-K (Tier 1); Kunden- und Bürgschaftsangaben nur über Sekundärquellen aus 10-Q/8-K. Kurs 312,04 $ vom 08.12. nicht gegen historie.json prüfbar (Tageskurse enden am 03.12. mit 344,08 $; Rückgang laut Optionsspanne der Quelle plausibel). Lücken: Short-Interest, Konsens-EPS für das GJ 2027.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Broadcom ist neben Nvidia der wichtigste Entwickler von KI-Chips (kundenspezifische Beschleuniger für Google, Meta, OpenAI, Anthropic) und hat mit Netzwerkchips und VMware zwei weitere stabile Standbeine. Der Burggraben (Design-Know-how, Netzwerktechnik) ist breit, wird aber durch die Abhängigkeit von wenigen Kunden geschwächt, die zudem mit Konkurrenten wie MediaTek arbeiten und deren Finanzierung Broadcom teilweise selbst absichert. In fünf Jahren hängt alles daran, ob die großen KI-Labore profitabel werden.",
+ "pre_mortem": [
+  "KI-Kunden (OpenAI, Anthropic) bekommen ihre Finanzierung nicht zusammen, Bestellungen werden gestreckt, die Bürgschaften werden fällig",
+  "Google verlagert Volumen zu MediaTek-Designs, Q1-Guidance enttäuscht, Margen sinken unter 70 %",
+  "Breiter Abverkauf von KI-Werten nach Zinserhöhungen; Bewertung fällt auf KGV 13–14"
+ ],
+ "bull_bedingungen": [
+  "Q4-KI-Umsatz ≥ 21,7 Mrd. $ und Guidance für Q1 über den Erwartungen",
+  "Bestätigung des Ziels von rund 115 Mrd. $ KI-Umsatz im GJ 2027 ohne weitere Margenerosion",
+  "Finanzierung der KI-Labore bleibt gesichert (keine Bürgschaftsfälle)"
+ ],
+ "gegenthese": "Bei einem Forward-KGV von 18 und einem Wachstum von fast 90 % ist schon viel Skepsis eingepreist; bestätigt Broadcom heute die Ziele für 2027, könnte die Aktie schnell zur 200-Tage-Linie um 365 $ zurücklaufen. Die Analysten-Kursziele (Schnitt laut Yahoo rund 519 $) liegen weit über dem Kurs.",
+ "kill_kriterien": [
+  "Q4-KI-Umsatz unter 21,7 Mrd. $ oder Q1-Guidance unter dem Konsens → Abwärtsszenario",
+  "Bruttomargen-Guidance unter 70 % oder Bestätigung der Google-Kürzung → Urteil Richtung widersprochen",
+  "Schlusskurs unter 278 $ (52-Wochen-Tief)",
+  "Schlusskurs über 367 $ (200-Tage-Linie) nach den Zahlen → Neubewertung nach oben möglich"
+ ],
+ "bias_check": "Gefahr der Ankerwirkung am Hoch von 495 $ und der starken KI-Wachstumsstory; bewusst gegengewichtet mit Kundenkonzentration, Bürgschaften und der schwachen Kursreaktion auf die letzten Zahlen. Kein Recency-Bias zum Positiven, da die Aktie seit Juni fällt.",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,65 $ (8-K vom 2.9.2026), Rendite unter 1 %; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) wird angerechnet."
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 168,
+   "annahmen": {
+    "umsatz_gj2027_mrd": 130,
+    "ki_umsatz_mrd": 80,
+    "eps": 12,
+    "multiple": "KGV 14",
+    "nettoschulden_je_aktie": "ca. 7 $ (im Multiple enthalten)",
+    "verwaesserung": "0–1 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "KI-Kunden strecken Bestellungen (Finanzierung, Google-Kürzung), Margen fallen, Bewertung sinkt auf Halbleiter-Zyklus-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 340,
+   "annahmen": {
+    "umsatz_gj2027_mrd": 160,
+    "ki_umsatz_mrd": 105,
+    "eps": 17,
+    "multiple": "KGV 20",
+    "nettoschulden_je_aktie": "ca. 7 $ (im Multiple enthalten)",
+    "verwaesserung": "ca. 1 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Zahlen im Rahmen, KI-Ziel 2027 leicht unterschritten, Skepsis bleibt, Bewertung leicht über heutigem Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 560,
+   "annahmen": {
+    "umsatz_gj2027_mrd": 170,
+    "ki_umsatz_mrd": 118,
+    "eps": 20,
+    "multiple": "KGV 28",
+    "nettoschulden_je_aktie": "ca. 7 $ (im Multiple enthalten)",
+    "verwaesserung": "ca. 1 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "KI-Ziel 2027 bestätigt und übertroffen, KI-Labore sichern Finanzierung, Bewertung kehrt Richtung Fünfjahresschnitt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 %",
+ "erwartete_haltedauer": "6–12 Monate bis TP1 (grobe Schätzung); vor heutigen Zahlen kein voller Einstieg",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm",
+   "titel": "Broadcom 8-K: Ergebnisse Q3 GJ 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 29,6 Mrd. $ (+86 %), Free Cashflow 13,7 Mrd. $, Guidance Q4 rund 34,8 Mrd. $ bei 66 % operativer Marge; Aktienzahl kaum verändert.",
+   "gegenargument": "Vergangenheitszahlen sagen wenig darüber, ob die KI-Kunden ihre Bestellungen 2027 finanzieren können."
+  },
+  {
+   "url": "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours",
+   "titel": "Earnings Whispers: Broadcom must prove its 21.7 billion AI quarter",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsens für Q4: EPS 3,82 $, Umsatz 34,86 Mrd. $; Bruttomarge soll auf rund 73 % sinken, die Stimmung ist deutlich negativer als vor den letzten Zahlen.",
+   "gegenargument": "Negative Stimmung vor Zahlen ist oft ein Kontraindikator; die Margenverschiebung ist seit September bekannt."
+  },
+  {
+   "url": "https://valueaddvc.com/blog/broadcom-earnings-december-9-2026-q4-preview-ai-revenue",
+   "titel": "Value Add VC: Broadcom Q4 Preview",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut 10-Q stehen die fünf größten Kunden für rund 55 % des Umsatzes, der feste Auftragsbestand beträgt rund 179 Mrd. $ und Broadcom bürgt für bis zu ca. 29 Mrd. $ Leasingpflichten eines Kunden.",
+   "gegenargument": "Blog-Zusammenfassung; die Zahlen sind aus Pflichtmeldungen zitiert, aber nicht von mir im Original geprüft."
+  },
+  {
+   "url": "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly",
+   "titel": "Redburn stuft Broadcom ab, Kursziel 398 $",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Redburn hält das KI-Wachstum für abhängig davon, dass Anthropic und OpenAI sich bald selbst finanzieren, und senkte am 13.11. auf Neutral.",
+   "gegenargument": "Die Bürgschaften sind öffentlich bekannt; Anthropic ist inzwischen börsennotiert und hat damit Zugang zu Eigenkapital."
+  },
+  {
+   "url": "https://www.mitrade.com/insights/news/live-news/article-8-2297737-20261205",
+   "titel": "Broadcom Earnings Preview: Options price a 10% move – Google order fears",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Analyst Ming-Chi Kuo meldete am 20.11., Google kürze die TPU-8i-Planung für 2027 um rund 1 Mio. Stück zugunsten eines MediaTek-Designs; weder Google noch Broadcom bestätigten das.",
+   "gegenargument": "Einzelquelle ohne Bestätigung; Kuo ist vor allem für Apple-Lieferketten bekannt."
+  },
+  {
+   "url": "https://www.techi.com/broadcom-adobe-earnings-options-implied-moves-december-9/",
+   "titel": "Broadcom and Adobe: options-implied moves for Dec. 9",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Optionen preisen für Broadcom rund ±10 % bis zum 11.12. ein; die letzten vier Zahlen brachten −11,4 %, +4,8 %, −12,6 % und −2,7 %.",
+   "gegenargument": "Implizite Bewegungen überschätzen die tatsächliche Reaktion oft."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/11/16/why-broadcom-stock-got-mashed-on-monday/",
+   "titel": "Why Broadcom stock got mashed on Monday",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "TD Cowen senkte den fairen Wert von 475 auf 425 $, bleibt aber bei Kaufen; der Kursrückgang lag vor allem an Umschichtungen.",
+   "gegenargument": "Der Artikel widerspricht sich bei der Höhe des Kursrückgangs; geringe Belastbarkeit."
+  }
+ ],
+ "negativ_suche": [
+  "Broadcom downgrade OR price target cut OR lawsuit December 2026",
+  "Broadcom Anthropic backstop Redburn downgrade",
+  "Broadcom Google TPU order cut Kuo"
+ ],
+ "selbstkritik": "Die Szenario-Gewinne (EPS 12/17/20) sind eigene Ableitungen aus Management-Zielen und dem Forward-KGV, kein recherchierter Konsens für das GJ 2027. Das Urteil liegt genau an der Grenze 50 und kann sich heute Abend mit den Zahlen in beide Richtungen ändern; Short-Interest und Insiderdaten fehlen."
+}

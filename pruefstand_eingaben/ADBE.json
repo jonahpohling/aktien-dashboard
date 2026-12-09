@@ -1,0 +1,188 @@
+{
+ "symbol": "ADBE",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Adobe ist sehr günstig bewertet und verdient viel Geld, aber das Wachstum bremst, der Chef ist neu und heute Abend kommen Zahlen samt Ausblick für 2027 – erst die Zahlen abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Kurs knapp 10 % unter der fallenden 200-Tage-Linie und unter der 50-Tage-Linie, tiefere Tiefs (Wochen-Tief 217,71 $ am 20.11. unter 235,47 $ im September). Schwankung mit 36 % p. a. unter dem Jahresmittel (45 %), über 3 und 6 Monate leicht besser als der Tech-Sektor im Dashboard.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 16,
+   "begruendung": "Forward-KGV 8,2 gegenüber Sektor-Median 20,5 und einem Zehnjahresschnitt von rund 30 (TIKR); Konsens-EPS GJ 2027 rund 27,4 $ (+12 %). Free Cashflow GJ 2025 9,85 Mrd. $ – über 10 % des Börsenwerts. Abzug, weil ein so niedriges Multiple eine Wertfalle sein kann, wenn KI-Werkzeuge das Kerngeschäft dauerhaft aushöhlen.",
+   "quellen": [
+    "https://www.tikr.com/pt/blog/adobe-adbe-stock-citi-sell-downgrade-hard-reset-pe-ratio"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Q3 (8-K vom 10.9.): Umsatz 6,76 Mrd. $ (+13 %), operativer Cashflow 2,52 Mrd. $, Cash plus kurzfristige Anlagen 5,6 Mrd. $ bei 6,4 Mrd. $ Schulden (praktisch schuldenfrei netto); Aktienzahl durch Rückkäufe 395 Mio. nach 424 Mio. ein Jahr zuvor (−7 %). Abzug: Wachstum des wiederkehrenden Umsatzes (ARR) sinkt auf rund 10 %, Neugeschäft beim ARR rund 36 % unter Vorjahr, Auftragsbestand (RPO) wächst nur noch 8 %.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000147/adbeex991q326.htm",
+    "https://finviz.com/news/428867/adobes-fourth-quarter-tests-whether-ai-momentum-can-offset-slowing-arr-and-rpo"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Drei Abstufungen in drei Wochen: Wells Fargo auf Verkaufen, HSBC auf Halten (Mitte Oktober), Citi am 4.11. auf Verkaufen mit Kursziel 207 $ (Gefahr eines „Hard Reset“ beim Ausblick 2027, ARR-Wachstum nur 5,3 %); laut Earnings Whispers am 7.12. vorsichtiger Ausblick von Jefferies. Positiv: Jahresziel für 2026 zweimal angehoben. Short-Interest und Insiderdaten nicht gefunden.",
+   "quellen": [
+    "https://www.tikr.com/pt/blog/adobe-adbe-stock-citi-sell-downgrade-hard-reset-pe-ratio",
+    "https://finviz.com/news/428867/adobes-fourth-quarter-tests-whether-ai-momentum-can-offset-slowing-arr-and-rpo"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Software-Aktien leiden unter der Sorge, KI-Werkzeuge machten Lizenzen überflüssig; Sektorstimmung im Dashboard zuletzt positiv (Software-Erholung am 8.12.). Fed-Entscheid heute, Inflationsdaten morgen; Adobe ist wegen der niedrigen Bewertung weniger zinssensitiv als typische Wachstumswerte. Euro-Risiko wie bei allen US-Werten.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 2,
+   "begruendung": "Zahlen heute nach US-Börsenschluss mit dem ersten Ausblick auf 2027 unter dem neuen CEO Anil Chakravarthy (seit 1.12.) und einem Interims-Finanzchef – ein klassischer Anlass für einen „Kitchen-Sink“-Ausblick. Optionen preisen rund ±10 % ein; letzte vier Reaktionen +1,4 %, −6,8 %, −7,6 %, +2,1 %.",
+   "quellen": [
+    "https://www.techi.com/broadcom-adobe-earnings-options-implied-moves-december-9/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Kernzahlen direkt aus dem 8-K (Tier 1), Kennzahlen im Dashboard konsistent (KGV 12,3 = Kurs/EPS). Kurs 220,58 $ vom 08.12. nicht gegen historie.json prüfbar (Tageskurse enden am 03.12. mit 217,81 $). Lücken: Short-Interest, aktuelle Schätzungsrevisionen nach Ende Oktober.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Adobe hat mit Photoshop, Premiere und Acrobat starke Positionen bei Profis und Unternehmen, und die hohen Wechselkosten (Dateiformate, Arbeitsabläufe) schützen das Geschäft. Der Burggraben wird aber am unteren Ende schmaler, weil KI-Werkzeuge einfache Kreativarbeit billig machen; Adobe reagiert mit Firefly und kostenlosen Angeboten, was das Wachstum pro Nutzer drückt. Die Kapitalrückgabe über Rückkäufe ist konsequent; ob der neue CEO das Wachstum stabilisiert, ist offen.",
+ "pre_mortem": [
+  "Ausblick 2027 mit Umsatzwachstum im mittleren einstelligen Bereich und sinkender Marge (KI-Rechenkosten), Analysten senken die Gewinne",
+  "KI-Konkurrenz zieht Kunden am unteren Ende schneller ab als erwartet, ARR-Wachstum fällt Richtung 5 %",
+  "Neue Führung findet keine Richtung, weitere Abgänge im Management"
+ ],
+ "bull_bedingungen": [
+  "Ausblick 2027 mit Umsatzwachstum von mindestens 9–10 %",
+  "Stabilisierung des Neugeschäfts beim ARR",
+  "Neuer CEO überzeugt mit klarer KI-Strategie und hält die Margen"
+ ],
+ "gegenthese": "Mit einem Forward-KGV von 8 und einer Free-Cashflow-Rendite um 10 % preist der Markt bereits einen Niedergang ein, obwohl Umsatz und Gewinn weiter wachsen und die Aktienzahl jährlich um rund 7 % sinkt. Schon ein „nicht schlechter als befürchtet“-Ausblick könnte eine deutliche Erholung auslösen.",
+ "kill_kriterien": [
+  "Ausblick 2027 mit Umsatzwachstum unter 8 % oder sinkender Gewinnprognose → Abwärtsszenario",
+  "Schlusskurs unter 190 $ (52-Wochen-Tief)",
+  "Schlusskurs über 245 $ (200-Tage-Linie) nach den Zahlen → Neubewertung nach oben möglich",
+  "Weitere Abgänge im Top-Management oder Aussetzen des Rückkaufprogramms"
+ ],
+ "bias_check": "Gefahr der Wertfalle („so billig war Adobe nie“) – niedrige KGVs können dauerhaft bleiben, wenn das Geschäftsmodell schrumpft. Gegengewicht: drei Abstufungen in kurzer Zeit und die sinkenden ARR-Kennzahlen sind im Urteil voll berücksichtigt.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 168,
+   "annahmen": {
+    "umsatzwachstum_2027": "+5 %",
+    "eps": 24,
+    "multiple": "KGV 7",
+    "aktienanzahl": "−5 % durch Rückkäufe (im EPS enthalten)",
+    "eurusd": 1.09
+   },
+   "ausloeser": "„Hard Reset“-Ausblick: Wachstum halbiert sich, KI-Kosten drücken die Marge, Bewertung bleibt auf Tiefniveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 252,
+   "annahmen": {
+    "umsatzwachstum_2027": "+8 %",
+    "eps": 26.5,
+    "multiple": "KGV 9,5",
+    "aktienanzahl": "−6 % durch Rückkäufe (im EPS enthalten)",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Vorsichtiger, aber nicht dramatischer Ausblick; Rückkäufe tragen das Gewinnwachstum, leichte Erholung der Bewertung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 364,
+   "annahmen": {
+    "umsatzwachstum_2027": "+10 %",
+    "eps": 28,
+    "multiple": "KGV 13",
+    "aktienanzahl": "−6 % durch Rückkäufe (im EPS enthalten)",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Ausblick über Konsens, Firefly und KI-Abos überzeugen, Markt sieht Adobe als KI-Gewinner – Bewertung steigt, bleibt aber unter dem langjährigen Schnitt.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 %",
+ "erwartete_haltedauer": "6–12 Monate bis TP1 (grobe Schätzung); vor heutigen Zahlen kein voller Einstieg",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000147/adbeex991q326.htm",
+   "titel": "Adobe 8-K: Ergebnisse Q3 GJ 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 6,76 Mrd. $ (+13 %), Q4-Ziel 6,80–6,85 Mrd. $ und 6,30–6,35 $ bereinigtes EPS, Jahresziel angehoben; Aktienzahl durch Rückkäufe um rund 7 % gesunken.",
+   "gegenargument": "Das ARR-Wachstum von 10,2 % liegt deutlich unter dem Umsatzwachstum und deutet auf eine weitere Abschwächung hin."
+  },
+  {
+   "url": "https://finviz.com/news/428867/adobes-fourth-quarter-tests-whether-ai-momentum-can-offset-slowing-arr-and-rpo",
+   "titel": "Earnings Whispers: Adobe's fourth quarter tests AI momentum",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Das Neugeschäft beim ARR liegt rund 36 % unter Vorjahr, das RPO-Wachstum fiel auf 8 %; neuer CEO seit 1.12. mit Interims-Finanzchef.",
+   "gegenargument": "KI-ARR wächst über 150 % und Firefly weiter zweistellig pro Quartal; die schwachen Kennzahlen sind bekannt und im KGV von 8 enthalten."
+  },
+  {
+   "url": "https://www.tikr.com/pt/blog/adobe-adbe-stock-citi-sell-downgrade-hard-reset-pe-ratio",
+   "titel": "Citi stuft Adobe auf Verkaufen ab (Kursziel 207 $)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Citi erwartet für 2027 nur 5,3 % ARR-Wachstum und sieht das Risiko eines Neustarts beim Ausblick; es war die dritte Abstufung in drei Wochen.",
+   "gegenargument": "Die Aktie ist seit der Abstufung schon um rund 10 % gefallen; der Konsens erwartet weiter 12 % Gewinnwachstum."
+  },
+  {
+   "url": "https://www.techi.com/broadcom-adobe-earnings-options-implied-moves-december-9/",
+   "titel": "Broadcom and Adobe: options-implied moves for Dec. 9",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Optionen preisen für Adobe rund ±10 % bis zum 11.12. ein; zwei der letzten vier Zahlen brachten Kursverluste von rund 7 %.",
+   "gegenargument": "Bei einem KGV von 8 ist das Abwärtspotenzial nach den Zahlen womöglich kleiner als die Optionen nahelegen."
+  },
+  {
+   "url": "https://finance.yahoo.com/news/jefferies-cautious-adobe-adbe-updates-092929958.html",
+   "titel": "Jefferies cautious on Adobe",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Jefferies stufte im Januar 2026 auf Halten ab, weil günstige KI-Alternativen das untere Kundensegment angreifen.",
+   "gegenargument": "Fast ein Jahr alt; die Einschätzung ist längst im Kurs."
+  }
+ ],
+ "negativ_suche": [
+  "Adobe downgrade Jefferies cautious 2027 outlook December 2026",
+  "Adobe lawsuit OR short seller OR guidance cut 2026",
+  "Adobe Citi sell hard reset"
+ ],
+ "selbstkritik": "Die Szenarien hängen fast nur am Bewertungsmultiple (KGV 7 bis 13); EPS-Annahmen sind aus dem Konsens abgeleitet, der vor dem heutigen Ausblick steht. Klagen (Abo-Praktiken, KI-Training) habe ich nur in Suchergebnissen gesehen und nicht bewertet. Das Urteil ist wahrscheinlich morgen nach dem Ausblick neu zu fassen."
+}

@@ -2,14 +2,14 @@
  "rows": [
   {
    "paar": "EUR/USD",
-   "kurs": 1.0837,
-   "datum": "2026-12-04"
+   "kurs": 1.0865,
+   "datum": "2026-12-07"
   }
  ],
  "meta": [
   {
    "label": "Quelle",
-   "value": "EUR/USD am 04.12.2026 nach dem US-Arbeitsmarktbericht laut FinScans und TMGM: 1,0837 Dollar je Euro (Stand Freitag, letzter Handelstag vor dem Wochenende)"
+   "value": "EZB-Referenzkurs vom 07.12.2026 (ca. 14:15 Uhr), laut dpa-AFX-Meldung bei finanzen.net/onvista"
   },
   {
    "label": "Umrechnung",

@@ -1,1 +1,77 @@
-{"rows":[{"sector":"KI","stimmung":"negativ","headline":"Chipwerte unter Druck: OpenAI-Zweifel treffen Nvidia, Micron bleibt Jahressieger","zusammenfassung":"Berichte, wonach OpenAI seine internen Umsatzziele um rund 20 % verfehlt (Jahresrate etwa 50 Mrd. $), lösten am 4.12. einen Ausverkauf bei Nvidia, AMD und Micron aus. Nvidia ist mit rund einem Viertel Minus der schwächste Chipwert 2026, während Micron dank knapper Speicherchips seinen Kurs mehr als verdoppelt hat.","stand":"2026-12-06"},{"sector":"Tech","stimmung":"negativ","headline":"Oracle fällt unter 100 Dollar – Sorge um Abhängigkeit von OpenAI","zusammenfassung":"Oracle verlor am 4.12. rund 9,5 % und schloss erstmals seit 2023 unter 100 $, weil der OpenAI-Vertrag über rund 300 Mrd. $ nach dem Umsatzbericht wackliger wirkt; die Renditen der Oracle-Anleihen stiegen auf Rekordniveau. Auch die übrigen KI-Großinvestoren gerieten unter Druck, die Quartalszahlen von Oracle folgen am 14.12.","stand":"2026-12-06"},{"sector":"Green Energy","stimmung":"gemischt","headline":"Solar zwischen Zollschutz und Preisdruck, Siemens Energy mit Rückenwind","zusammenfassung":"First Solar verbucht neue Aufträge zu rund 0,36 $ je Watt und damit unter der seit 4.12. geltenden Importpreisschwelle von 0,38 $; zudem besteht ein Großteil des Gewinns aus noch nicht kassierten Steuergutschriften. Positiv: Rothschild Redburn stufte Siemens Energy am 4.12. auf Kaufen hoch, und schnellere Netzgenehmigungen in den USA stützen GE Vernova.","stand":"2026-12-06"},{"sector":"Healthcare","stimmung":"positiv","headline":"Lilly vor Innovationstag im Höhenflug, Novo bekommt Zulassung für stärkere Ozempic-Pille","zusammenfassung":"Eli Lilly liegt 2026 rund 29 % im Plus und stellt am 7.12. seine Forschungsstrategie vor; der Umsatz stieg im 3. Quartal um 39 % auf 24,4 Mrd. $. Die FDA ließ am 3.12. eine 25-mg-Dosis der Ozempic-Tablette von Novo Nordisk zu, die Aktie bleibt aber rund 72 % unter ihrem Rekord.","stand":"2026-12-06"},{"sector":"Pharma","stimmung":"positiv","headline":"AstraZeneca mit starken Tagrisso-Daten, Bayer bei Analysten gefragt","zusammenfassung":"Fünf-Jahres-Daten zeigen, dass Tagrisso plus Chemotherapie das Sterberisiko bei Lungenkrebs um 28 % senkt, zudem prüft die FDA eine neue Tagrisso-Kombination im beschleunigten Verfahren. Bayer nähert sich nach einem Plus von rund 78 % binnen eines Jahres dem Jahreshoch, nachdem die Bank of America den Konzern neben AstraZeneca zum Favoriten für 2027 erklärte.","stand":"2026-12-06"},{"sector":"Cybersecurity","stimmung":"positiv","headline":"NSA-Warnung zur Quanten-Verschlüsselung entfacht Rally bei Cyberwerten","zusammenfassung":"Nach dem Aufruf der NSA zum schnelleren Umstieg auf quantensichere Verschlüsselung stiegen Cloudflare (rund 13 %), CrowdStrike und Palo Alto am 3.12. zweistellig; sechs Sicherheitsfirmen gewannen zusammen etwa 118 Mrd. $ an Börsenwert. Palo Alto schloss auf einem Rekord und liegt 31 % über dem Stand vom 24.11.","stand":"2026-12-06"},{"sector":"Defense","stimmung":"gemischt","headline":"Rheinmetall erholt sich mit Bundeswehrauftrag, Trump wirbt für 1,5-Billionen-Etat","zusammenfassung":"Ein Munitionsauftrag der Bundeswehr ließ Rheinmetall am 4.12. um 4,1 % steigen, auch Hensoldt und Renk legten zu – seit Jahresbeginn liegt Rheinmetall aber fast 50 % im Minus. In den USA fordert Trump für 2027 rund 1,5 Billionen $ für Verteidigung, die Zustimmung des Kongresses steht aus und am 11.12. droht eine Haushaltsfrist.","stand":"2026-12-06"},{"sector":"Robotik","stimmung":"gemischt","headline":"Musk wirbt auf Hauptversammlung für Optimus, Teradyne schwankt stark","zusammenfassung":"Auf Teslas Hauptversammlung am 3.12. stellte Musk Roboter und autonomes Fahren in den Mittelpunkt; eine Optimus-Fertigung in größerer Stückzahl peilt er erst für Ende 2027 an, zu einer möglichen Fusion mit SpaceX gab es keine Details. Teradyne beendete die Woche mit rund 5,7 % Plus bei 235,60 $, gab aber nach einem Zwischenhoch von gut 260 $ am Freitag mit dem Chip-Ausverkauf deutlich nach.","stand":"2026-12-06"},{"sector":"Raumfahrt","stimmung":"gemischt","headline":"Raumfahrtwerte nach Wochenrally mit Rücksetzer, Rocket Lab mit Rekord-Auftragsbestand","zusammenfassung":"Kleinere Raumfahrtaktien wie Rocket Lab und AST SpaceMobile legten bis zum 3.12. eine Woche lang zu, bevor der Technologie-Ausverkauf am 4.12. einen Teil der Gewinne wieder kostete. Rocket Lab meldete zuletzt rund 268 Mio. $ Quartalsumsatz (+73 %) und einen Auftragsbestand von etwa 3,6 Mrd. $, die Verschiebung der Neutron-Rakete auf 2027 bleibt aber ein Risiko.","stand":"2026-12-06"}],"meta":[{"label":"Geschrieben","value":"06.12.2026, 07:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"},{"label":"Hinweis","value":"Schlagzeile, Zusammenfassung und Stimmung sind eine Zusammenfassung von Claude, keine Zitate"}]}
+{
+ "rows": [
+  {
+   "sector": "KI",
+   "stimmung": "negativ",
+   "headline": "Chipwerte unter Druck: Nvidia verliert vierten Tag in Folge, Micron abgestuft",
+   "zusammenfassung": "Nvidia fiel am 7.12. um mehr als 5 %, nachdem der Konzern seinen Quartalsbericht bei der Börsenaufsicht verschoben hatte und Citigroup das Kursziel von 240 auf 190 $ senkte; Micron verlor nach einer Abstufung durch Bernstein (Kursziel 760 statt 1.300 $) rund 6 %. Am 8.12. erholte sich der Gesamtmarkt zwar, die Chipwerte blieben aber schwach.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Tech",
+   "stimmung": "positiv",
+   "headline": "Software-Erholung: Microsoft springt nach KI-Sicherheitsvorschlag um 4 %",
+   "zusammenfassung": "Am 8.12. erholten sich die US-Börsen nach zwei Verlusttagen, der Nasdaq stieg um 0,84 % auf 24.026 Punkte. Microsoft legte knapp 4 % zu, nachdem der Konzern dem Kongress ein Rahmenwerk zur KI-Sicherheit vorgeschlagen hatte, während Oracle weiter unter Berichten über stockende OpenAI-Umsätze leidet.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Green Energy",
+   "stimmung": "gemischt",
+   "headline": "Stromwerte zwischen Abstufungen und langfristigen Rechenzentrums-Verträgen",
+   "zusammenfassung": "GE Vernova fiel am 4.12. um 6,7 %, nachdem Rothschild & Co Redburn wegen drohender Überkapazitäten bei Gasturbinen das Kursziel mehr als halbiert hatte. Vistra liegt rund 40 % unter dem Hoch, verweist aber auf einen 20-jährigen Atomstromvertrag mit Meta über 2,6 GW und eine bedingte Kreditgarantie des Energieministeriums über 4,2 Mrd. $.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Healthcare",
+   "stimmung": "positiv",
+   "headline": "Lillys Retatrutid schlägt Zepbound – Novos Pille gewinnt an Boden",
+   "zusammenfassung": "In der Phase-3-Studie TRIUMPH-5 verloren Patienten mit Lillys Retatrutid nach 80 Wochen im Schnitt 25,7 % ihres Gewichts gegenüber 20,3 % mit Zepbound, allerdings brachen doppelt so viele die Behandlung wegen Nebenwirkungen ab. Bei Novo Nordisk wächst die Wegovy-Pille (3. Quartal: 5,4 Mrd. DKK), während die Spritzenversion leicht schrumpft.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Pharma",
+   "stimmung": "gemischt",
+   "headline": "Pharmakonzerne warnen vor US-Beschränkungen für China-Biotech-Geschäfte",
+   "zusammenfassung": "Pfizer, J&J, Bristol Myers Squibb und Novartis kritisierten am 8.12. Pläne des US-Finanzministeriums, Beteiligungen und Gemeinschaftsfirmen mit chinesischen Biotechs zu verbieten; Lizenzgeschäfte blieben erlaubt, die endgültigen Regeln sollen bis März stehen. Zugleich wächst die Rolle von KI: Gilead nutzt künftig die Antikörper-Design-Plattform von Chai Discovery in der gesamten frühen Forschung.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Cybersecurity",
+   "stimmung": "positiv",
+   "headline": "NSA-Warnung zur Quanten-Verschlüsselung treibt Sicherheitswerte weiter an",
+   "zusammenfassung": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung und einem gemeinsamen Appell von acht Techkonzernen stiegen Cybersecurity-Aktien am 3.12. um 11 bis 15 %. Palo Alto, Cloudflare, Zscaler und CrowdStrike liegen seit dem 27.11. jeweils rund 24 bis 27 % im Plus, am 7.12. legten Fortinet und Palo Alto vorbörslich weitere 3 bis 4 % zu.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Defense",
+   "stimmung": "gemischt",
+   "headline": "Trump fordert 1,5 Billionen Dollar für Rüstung – Kongress ringt um Haushalt",
+   "zusammenfassung": "Trump verlangte am 4.12. einen Verteidigungsetat von rund 1,5 Bio. $, darunter 64,5 Mrd. $ für Munition, 65,8 Mrd. $ für Schiffbau und 53,6 Mrd. $ für Drohnen; der geteilte Kongress muss bis zum 11.12. eine Finanzierung beschließen. Lockheed Martin profitiert bereits von einem Rekordauftragsbestand von 292 Mrd. $.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Robotik",
+   "stimmung": "negativ",
+   "headline": "Tesla stürzt nach geplatzter SpaceX-Fusion um gut 10 % ab",
+   "zusammenfassung": "Tesla und SpaceX haben am 8.12. ihre Fusionsgespräche wegen Uneinigkeit über Bewertung und Bedingungen beendet; die Tesla-Aktie fiel um 10,4 % auf 364,70 $. Damit wächst der Druck, die Robotik-Pläne zu belegen: Musk hatte am 4.12. angekündigt, dass Optimus in etwa einem Jahr bestellbar sein und eine Fremont-Linie einmal eine Million Roboter pro Jahr bauen soll.",
+   "stand": "2026-12-09"
+  },
+  {
+   "sector": "Raumfahrt",
+   "stimmung": "gemischt",
+   "headline": "Space Force lässt Rocket-Lab-Satelliten von SpaceX starten – Rocket Lab steigt 4 %",
+   "zusammenfassung": "Die US Space Force beauftragte am 7.12. SpaceX, von Rocket Lab gebaute Satelliten der Tranche 2 im ersten Quartal 2028 zu starten; Rocket Lab stieg am 8.12. um 4 % auf rund 57 $ bei einem Rekordauftragsbestand von 3,57 Mrd. $. SpaceX selbst geriet nach dem Ende der Fusionsgespräche mit Tesla unter Druck.",
+   "stand": "2026-12-09"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Geschrieben",
+   "value": "09.12.2026, 06:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+  },
+  {
+   "label": "Hinweis",
+   "value": "Schlagzeile, Zusammenfassung und Stimmung sind eine Zusammenfassung von Claude, keine Zitate"
+  }
+ ]
+}

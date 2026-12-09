@@ -1,14 +1,14 @@
 {
  "rows": [
   {
-   "datum": "2026-12-07",
-   "zeit": "15:00–19:00",
+   "datum": "2026-12-08",
+   "zeit": "",
    "typ": "Markt",
-   "titel": "Eli Lilly: Innovation Day 2026 (Investorentag)",
-   "symbol": "LLY",
-   "hinweis": "Lilly stellt Forschung und Pipeline vor; Anleger erwarten Erklärungen zu den jüngsten Zukäufen.",
-   "quelle_titel": "Lilly to host Innovation Day 2026 (Pressemitteilung)",
-   "quelle_url": "https://www.placera.se/pressmeddelanden/lilly-to-host-innovation-day-2026-20261123"
+   "titel": "SpaceX: Ende der Haltefrist (Lock-up) für Altaktionäre",
+   "symbol": "SPCX",
+   "hinweis": "Laut Bericht könnten Aktien im Wert von rund 105 Mrd. $ frei handelbar werden; möglicher Verkaufsdruck.",
+   "quelle_titel": "Yahoo Finance: SpaceX-Tesla merger just fell apart (07.12.2026)",
+   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-3-5-trillion-164514467.html"
   },
   {
    "datum": "2026-12-08",
@@ -26,7 +26,7 @@
    "typ": "Notenbank",
    "titel": "US-Notenbank Fed: Zinsentscheid (Sitzung 8.–9.12.)",
    "symbol": "",
-   "hinweis": "Als Basisfall gilt eine Zinserhöhung um 0,25 Prozentpunkte.",
+   "hinweis": "Als Basisfall gilt eine Zinserhöhung um 0,25 Prozentpunkte; wichtig für Tech- und Wachstumswerte.",
    "quelle_titel": "Federal Reserve: Kalender Dezember 2026",
    "quelle_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   },
@@ -67,8 +67,18 @@
    "titel": "USA: Inflationsdaten (CPI) für November",
    "symbol": "",
    "hinweis": "Wichtig für die Zinserwartungen vor der Fed-Sitzung; überraschend hohe Inflation belastet meist Wachstums- und Tech-Aktien.",
-   "quelle_titel": "BLS: Schedule of Releases for the Consumer Price Index",
-   "quelle_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   "quelle_titel": "BLS: Release Schedule December 2026",
+   "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Quartalszahlen",
+   "titel": "Planet Labs: Zahlen zum 3. Geschäftsquartal 2027",
+   "symbol": "PL",
+   "hinweis": "Termin von Planet angekündigt; Satellitenbilder-Anbieter mit Fokus auf Regierungs- und Verteidigungsaufträge.",
+   "quelle_titel": "Finviz: Planet to Announce Fiscal Third Quarter 2027 Results on Thursday, December 10, 2026",
+   "quelle_url": "https://finviz.com/news/420187/planet-to-announce-fiscal-third-quarter-2027-results-on-thursday-december-10-2026"
   },
   {
    "datum": "2026-12-11",
@@ -76,7 +86,7 @@
    "typ": "Politik",
    "titel": "USA: Frist für den Bundeshaushalt (Shutdown-Gefahr)",
    "symbol": "",
-   "hinweis": "Der Übergangshaushalt läuft aus; Streit über Mittel für den Iran-Einsatz – wichtig für Rüstungswerte.",
+   "hinweis": "Der Übergangshaushalt läuft aus; Streit über Mittel für den Iran-Einsatz – wichtig für Rüstungswerte. Streit um Grenzen für Iran-Kriegsfinanzierung; Trump fordert rund 1,5 Bio. $ Verteidigungsetat.",
    "quelle_titel": "IBTimes: Congress Faces Dec 11 Shutdown Deadline With Iran War Funding Limits Still in Dispute",
    "quelle_url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
   },
@@ -112,12 +122,22 @@
   },
   {
    "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Quartalszahlen",
+   "titel": "Pfizer: Prognose für das Geschäftsjahr 2027 (Telefonkonferenz mit Analysten)",
+   "symbol": "PFE",
+   "hinweis": "Jahresausblick; im Fokus Patentabläufe und Preisdeal mit der US-Regierung.",
+   "quelle_titel": "Pfizer: Webcast of December 15 Conference Call to Provide Full-Year 2027 Guidance",
+   "quelle_url": "https://pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15"
+  },
+  {
+   "datum": "2026-12-15",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Erzeugerpreise (PPI) für November",
    "symbol": "",
    "hinweis": "Frühindikator für die Verbraucherpreise.",
-   "quelle_titel": "BLS: Release-Kalender Dezember 2026",
+   "quelle_titel": "BLS: Release Schedule December 2026",
    "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   },
   {
@@ -126,9 +146,9 @@
    "typ": "Notenbank",
    "titel": "EZB: Zinsentscheid mit Pressekonferenz",
    "symbol": "",
-   "hinweis": "",
-   "quelle_titel": "EZB: Sitzungskalender",
-   "quelle_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.es.html"
+   "hinweis": "Erwartet wird eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 %; Pressekonferenz ab 14:45 Uhr.",
+   "quelle_titel": "cryptoticker.io: EZB-Zinserhöhung am 17. Dezember",
+   "quelle_url": "https://cryptoticker.io/de/ezb-zinserhoehung-dezember-krypto/"
   },
   {
    "datum": "2026-12-17",
@@ -149,6 +169,16 @@
    "hinweis": "Die US-Regierung (OMB) muss bis spätestens zu diesem Tag ihre erste Liste bedenklicher Biotech-Firmen veröffentlichen; betrifft Lieferketten von Pharma- und Biotech-Konzernen.",
    "quelle_titel": "Holland & Knight (19.11.2026)",
    "quelle_url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
+  },
+  {
+   "datum": "2026-12-21",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "Novo Nordisk: Marktstart der Wegovy-Pille in Dänemark",
+   "symbol": "NVO",
+   "hinweis": "Weiterer Baustein für die orale Abnehmpille außerhalb der USA.",
+   "quelle_titel": "Investing.com: Novo Nordisk to launch Wegovy pill in Denmark on Dec. 21",
+   "quelle_url": "https://www.investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067"
   },
   {
    "datum": "2026-12-23",
@@ -177,8 +207,8 @@
    "titel": "USA: Arbeitsmarktbericht (Nonfarm Payrolls) für Dezember",
    "symbol": "",
    "hinweis": "Neue Stellen, Arbeitslosenquote und Löhne; bewegt regelmäßig den gesamten Markt.",
-   "quelle_titel": "BLS: Schedule of Releases for the Employment Situation",
-   "quelle_url": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127"
+   "quelle_titel": "BLS: Release Schedule January 2027",
+   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   },
   {
    "datum": "2027-01-13",
@@ -187,14 +217,24 @@
    "titel": "USA: Inflationsdaten (CPI) für Dezember",
    "symbol": "",
    "hinweis": "",
-   "quelle_titel": "BLS: Schedule of Releases for the Consumer Price Index",
-   "quelle_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   "quelle_titel": "BLS: Release Schedule January 2027",
+   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "datum": "2027-01-14",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Erzeugerpreise (PPI) für Dezember",
+   "symbol": "",
+   "hinweis": "",
+   "quelle_titel": "BLS: Release Schedule January 2027",
+   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "06.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "09.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

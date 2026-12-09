@@ -1,0 +1,271 @@
+{
+ "symbol": "SPCX",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: SpaceX wächst rasant, verbrennt aber für KI-Rechenzentren riesige Summen, seit dem 09.12. drängen weitere Altaktionärs-Aktien auf den Markt, und die Kurshistorie ist für eine verlässliche Einschätzung noch zu kurz.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 135,13 $ (08.12., +5,4 % am Lock-up-Tag) – praktisch auf dem Ausgabepreis von 135 $ und rund 36 % unter dem Rekordschluss von 211,39 $ (16.06.). Unter der 50-Tage-Linie (144,16 $); eine 200-Tage-Linie gibt es seit dem Börsengang im Juni noch nicht. Tagestiefs ohne klares höheres Tief (123,62 / 137,36 / 125,81 $). Nur 52 Tageskurse, keine Wochenkurse.",
+   "quellen": [
+    "https://www.mitrade.com/insights/news/live-news/article-8-2298508-20261207"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "begruendung": "Börsenwert rund 1,84 Bio. $. Auf den Umsatz 2026 (Konsens 49,1 Mrd. $) etwa 37-fach, auf den Konsens 2027 (181,7 Mrd. $, Jahreszuordnung im Portal nicht eindeutig) rund 10-fach; Forward-KGV 43,5. Das Management nennt für Q1 2027 33–37 Mrd. $ Umsatz – aufs Jahr gerechnet rund 140 Mrd. $, also deutlich unter dem 2027-Konsens. Der Kurs setzt ein enormes, ununterbrochenes KI-Wachstum voraus.",
+   "quellen": [
+    "https://stockanalysis.com/stocks/spcx/forecast/",
+    "https://quartr.com/events/space-exploration-technologies-corp-spcx-q3-2026_FTWx6T8u"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "begruendung": "Q3: Umsatz 14,58 Mrd. $ (+161 %), operativer Gewinn 2,79 Mrd. $, Nettogewinn 4,40 Mrd. $ – davon aber Sondereffekte (u. a. 561 Mio. $ Buchgewinn, 449 Mio. $ Steuereffekt, 873 Mio. $ Zinserträge); nach 9 Monaten Nettoverlust 413 Mio. $. Investitionen Q3 19,6 Mrd. $, Q4 erwartet 35–40 Mrd. $; 9 Monate operativer Cashflow 13,1 Mrd. $ gegenüber 84,6 Mrd. $ Investitionsabfluss – Free Cashflow tief negativ, gedeckt durch rund 90 Mrd. $ Cash aus dem Börsengang und ein Leasing über bis zu 51,3 Mrd. $ (~8,3 % Zins). Klumpenrisiko: 19,5 % des Q2-Umsatzes mit einem KI-Kunden, kündbar mit 90 Tagen Frist. Nettoverschuldung nicht belastbar ermittelt (Lücke).",
+   "quellen": [
+    "https://quartr.com/events/space-exploration-technologies-corp-spcx-q3-2026_FTWx6T8u",
+    "https://cryptobriefing.com/spacex-q3-profit-ai-revenue-beat/",
+    "https://www.nasdaq.com/articles/spacex-faces-key-price-warning-analyst-flags-45-downside-risk"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "41 Analysten, überwiegend Kauf, Durchschnittsziel 255 $ (Stand 04.12.; Bernstein 268 $, UBS 230 $, JPMorgan 500 $), aber Spanne 70–800 $ und zwei starke Verkaufsempfehlungen (u. a. Phillip Securities 75 $ wegen Kundenkonzentration und Investitionen). Fusionsgespräche mit Tesla am 07.12. beendet. Schätzungsrichtung der letzten 30/90 Tage nicht belegt. Short-Interest nicht gefunden (Lücke).",
+   "quellen": [
+    "https://stockanalysis.com/stocks/spcx/forecast/",
+    "https://www.nasdaq.com/articles/spacex-faces-key-price-warning-analyst-flags-45-downside-risk",
+    "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Über die Hälfte des Umsatzes kommt inzwischen aus KI; Zeichen nachlassender KI-Umsätze (WSJ-Bericht zu OpenAI am 04.12.) drückten den Kurs bereits um rund 5 %. Raumfahrt-Sektor laut Dashboard gemischt. Hohe Zins- und Dollarabhängigkeit; für Euro-Anleger zusätzliches Währungsrisiko.",
+   "quellen": [
+    "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Lock-up-Ende nach Börsenschluss am 08.12.: bis zu 797,6 Mio. Aktien (~6 % der Aktien, rund 105 Mrd. $) handelbar ab 09.12. – mehr als acht durchschnittliche Tagesumsätze; bei der Freigabe am 22.10. fiel der Kurs am selben Tag um rund 9 %. Weitere Freigaben 17.05.2027 (176 Mio.) und 12.06.2027 (bis 6,4 Mrd. Musk-Aktien) laut Sekundärquelle. Q4-Zahlen voraussichtlich Ende Januar/Februar (Termin unbekannt).",
+   "quellen": [
+    "https://valueaddvc.com/pulse/spacex-lock-up-expiry-797-million-shares-december-8-2026",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2298508-20261207"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Erst seit Juni 2026 börsennotiert: nur 52 Tageskurse, keine 200-Tage-Linie, keine 1-Jahres-Vergleiche; σ aus 51 Renditen wird von Lock-up- und Fusions-Sprüngen verzerrt. Quartalszahlen nur über Sekundärquellen (Axios Tier 2, Quartr Tier 3), Lock-up-Plan nur aus Zusammenfassungen des Prospekts, Nettoverschuldung und Short-Interest offen. KGV fehlt (Verlust über 12 Monate).",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "SpaceX hat bei Raketenstarts und Satelliten-Internet (Starlink, 13,6 Mio. Kunden) einen echten, breiter werdenden Burggraben durch Wiederverwendbarkeit und Größe. Das Wachstum kommt aber inzwischen vor allem aus KI-Rechenzentren, wo es keinen erkennbaren Vorteil gegenüber Hyperscalern gibt und ein großer Teil an wenigen Kunden hängt. Ob die gigantischen Investitionen (Q4 allein 35–40 Mrd. $) sich verzinsen, ist in fünf Jahren die entscheidende Frage.",
+ "pre_mortem": [
+  "KI-Nachfrage kühlt ab oder der große KI-Kunde kündigt – Umsatzprognose für 2027 bricht weg, während die Investitionen bereits ausgegeben sind.",
+  "Freigegebene Altaktionärs-Aktien (Dezember, Mai, Juni 2027 mit Musks Paket) drücken den Kurs dauerhaft.",
+  "Neue Kapitalaufnahme oder teure Schulden, weil der Free Cashflow tief negativ bleibt."
+ ],
+ "bull_bedingungen": [
+  "Q1-2027-Umsatz am oberen Ende von 33–37 Mrd. $ und 2027 nahe dem Analystenkonsens",
+  "KI-Kunden verlängern und verbreitern ihre Verträge",
+  "Investitionen beginnen sich in Cashflow zu verwandeln, ohne neue Kapitalerhöhung",
+  "Lock-up-Freigaben werden ohne großen Verkaufsdruck aufgenommen"
+ ],
+ "gegenthese": "SpaceX ist bereits operativ profitabel, wächst um über 150 % und hat rund 90 Mrd. $ Cash; auf den Umsatzkonsens 2027 liegt die Bewertung nur beim etwa 10-fachen Umsatz. Bei der ersten großen Freigabe im August stieg der Kurs sogar, und am 08.12. legte er um 5 % zu – der Verkaufsdruck könnte überschätzt sein.",
+ "kill_kriterien": [
+  "Schlusskurs unter 123,62 $ (Tief vom 05.11.) → Lock-up-Druck setzt sich durch",
+  "Schlusskurs über 144 $ (50-Tage-Linie) über mehrere Tage nach Lock-up-Ende → Neubewertung",
+  "Q4-Zahlen bestätigen Q1-Prognose von 33–37 Mrd. $ und Cashflow verbessert sich → Urteil überprüfen",
+  "Verlust oder Kürzung des großen KI-Kunden bzw. neue Kapitalerhöhung → noch negativer"
+ ],
+ "bias_check": "Die Bekanntheit von SpaceX und die Erfolge bei Raketen erzeugen eine starke Story, die leicht über die Bewertung und den Cash-Abfluss hinwegtäuscht. Der Kursanstieg am Lock-up-Tag ist ein einzelner Datenpunkt und kein Beleg, dass das Angebot verdaut ist.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen, Termin geschätzt; danach Lock-up-Freigaben 17.05. und 12.06.2027",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 40,
+   "annahmen": {
+    "umsatz_2027_mrd": 110,
+    "multiple": "EV/Umsatz 5",
+    "nettoverschuldung": "~0 (Cash durch Investitionen aufgebraucht)",
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "KI-Großkunde springt ab, Rechenzentren unterausgelastet, Finanzierung wird teuer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 68,
+   "annahmen": {
+    "umsatz_2027_mrd": 135,
+    "multiple": "EV/Umsatz 7",
+    "nettoverschuldung": "~0",
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Umsatz wächst, bleibt aber klar unter dem Konsens; Markt preist die Investitionen als Fehlallokation.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 133,
+   "annahmen": {
+    "umsatz_2027_mrd": 160,
+    "multiple": "EV/Umsatz 11,5",
+    "nettoverschuldung": "~0",
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Umsatz etwas unter Konsens, Bewertung bleibt hoch; Kurs pendelt um den Ausgabepreis.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 214,
+   "annahmen": {
+    "umsatz_2027_mrd": 185,
+    "multiple": "EV/Umsatz 16",
+    "nettoverschuldung": "~0",
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Konsens wird übertroffen, KI und Starlink wachsen weiter, Kurs zurück an die Hochs nach dem Börsengang.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Tradegate, L&S (seit Juni 2026); hohe Umsätze, Spread meist gering – zu US-Handelszeiten (15:30–22:00) ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/",
+   "titel": "SpaceX, Tesla end merger talks after failing to agree on valuation (AP)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "SpaceX beendet laut Pflichtmitteilung die Prüfung einer Fusion mit Tesla und setzt auf die eigenständige Strategie.",
+   "gegenargument": "Für SpaceX ist das eher neutral; der Kurs stieg am Folgetag sogar."
+  },
+  {
+   "url": "https://cryptobriefing.com/spacex-q3-profit-ai-revenue-beat/",
+   "titel": "SpaceX posts $4.4B quarterly profit as AI revenue overtakes rockets",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 14,58 Mrd. $, davon 7,56 Mrd. $ KI; rund 90 Mrd. $ Cash; Investitionen 19,6 Mrd. $.",
+   "gegenargument": "Der Quartalsgewinn enthält Sondereffekte; nach neun Monaten bleibt ein Verlust."
+  },
+  {
+   "url": "https://axios.com/2026/10/20/spacex-earnings-ai-elon-musk",
+   "titel": "SpaceX earnings soar past expectations as AI business surges",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3 übertraf in allen drei Sparten die Erwartungen; S&P Global erwartet Investitionen von 194 Mrd. $ im Jahr 2028.",
+   "gegenargument": "Steigende Investitionen in diesem Ausmaß machen Erfolg zur Bedingung – jeder Nachfrage-Dämpfer trifft hart."
+  },
+  {
+   "url": "https://quartr.com/events/space-exploration-technologies-corp-spcx-q3-2026_FTWx6T8u",
+   "titel": "SpaceX (SPCX) Q3 2026 earnings summary (Quartr)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Prognose Q1 2027: 33–37 Mrd. $ Umsatz; Q4-Investitionen 35–40 Mrd. $; Quartalsgewinn mit Sondereffekten, 9-Monats-Nettoverlust 413 Mio. $.",
+   "gegenargument": "Managementprognose und eigennützig; ein so steiler Umsatzsprung hängt an wenigen KI-Verträgen."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/spcx/forecast/",
+   "titel": "SPCX Stock Forecast (stockanalysis.com)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "41 Analysten, Konsens Kauf, Durchschnittsziel 255 $ (Spanne 70–800 $), Stand 04.12.",
+   "gegenargument": "Viele Kursziele stammen von Banken aus dem Börsengang-Konsortium (Interessenkonflikt)."
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/spacex-faces-key-price-warning-analyst-flags-45-downside-risk",
+   "titel": "SpaceX Faces Key Price Warning as Analyst Flags 45% Downside Risk",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Phillip Securities (24.08.) sieht 75 $: Investitionen 2,4-fach Quartalsumsatz, 19,5 % Umsatz mit einem KI-Kunden, 90 Tage Kündigungsfrist.",
+   "gegenargument": "Stand August; seitdem stark gestiegene Umsätze und erster operativer Gewinn."
+  },
+  {
+   "url": "https://valueaddvc.com/pulse/spacex-lock-up-expiry-797-million-shares-december-8-2026",
+   "titel": "SpaceX Lock-Up Ends Dec. 8: Up To 797.6M Shares",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bis zu 797,6 Mio. Aktien werden nach dem 08.12. frei; weitere Freigaben im Mai und Juni 2027, dann auch Musks Aktien.",
+   "gegenargument": "Freigegeben heißt nicht verkauft; bei früheren Freigaben stieg der Kurs teils."
+  },
+  {
+   "url": "https://www.mitrade.com/insights/news/live-news/article-8-2298508-20261207",
+   "titel": "Motley Fool via Mitrade: SpaceX lock-up Dec. 8",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bei der Freigabe von 1,3 Mrd. Aktien am 22.10. fiel der Kurs am selben Tag um rund 9 %; Freigabe entspricht über acht Tagesumsätzen.",
+   "gegenargument": "Die Bewertungsmeinung des Autors (Kauf um 94 $) ist eine Einzelmeinung."
+  },
+  {
+   "url": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today",
+   "titel": "Why SpaceX Stock Is Down Today",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kursrückgang am 04.12. vor allem wegen Sorgen um KI-Umsätze nach einem WSJ-Bericht über OpenAI.",
+   "gegenargument": "Tagesbewegung im schwachen Gesamtmarkt; nur als Warnsignal verwendet."
+  }
+ ],
+ "negativ_suche": [
+  "SpaceX stock downgrade price target cut lawsuit short seller December 2026",
+  "SpaceX lock-up expiration December 2026"
+ ],
+ "dividende": null,
+ "kalibrierung_begruendung": null,
+ "selbstkritik": "Die Datenlage ist die schwächste der drei geprüften Werte: sechs Monate Kurshistorie, keine Primärquelle direkt gelesen, Nettoverschuldung offen. Die Szenarien hängen fast vollständig am Umsatz 2027, für den es nur eine Managementprognose für ein Quartal und einen unklar zugeordneten Konsens gibt."
+}
