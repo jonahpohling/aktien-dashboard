@@ -3,14 +3,13 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Billig bewertet, aber mit gutem Grund: Patentabläufe ab 2027 und zwei offene Studienentscheidungen zum Blutverdünner Milvexian – nur mit deutlichem Abschlag und kleiner Position kaufen.",
+ "urteil_kurz": "Günstig bewertet, aber vor einer Ja/Nein-Studienentscheidung zum Blutverdünner Milvexian (bis Jahresende erwartet), Patentabläufen ab 2027 und einem Finanzchef-Wechsel – höchstens eine kleine Position mit deutlichem Abschlag.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 8,
-   "begruendung": "Kurs 2,6 % über der 200-Tage-Linie (deren Richtung ist mangels Tageshistorie nicht sicher bestimmbar; im Dashboard-Verlauf leicht steigend) und über der 50-Tage-Linie, höhere Tagestiefs seit 19.11. Abzug: Kurssturz von 4 % am 8.12. ohne klare Einzelnachricht, Kurs nur knapp über der 50-Tage-Linie (61,34 $).",
+   "punkte": 7,
+   "begruendung": "Kurs 3,0 % über einer seitwärts laufenden 200-Tage-Linie und knapp über der 50-Tage-Linie (61,33 $), höhere Tagestiefs seit 19.11. (58,34 $). Abzüge: keine höheren Wochentiefs, 3-Monats-Rückstand von 16,9 Prozentpunkten zum Pharma-Durchschnitt im Dashboard, Volatilität 32,4 % gegenüber 25,2 % im Jahresmittel, Kursrutsch von 4 % am 8.12. ohne geklärten Auslöser.",
    "quellen": [
-    "https://www.gurufocus.com/news/9245864/bristolmyers-squibb-co-bmy-shares-fall-40-gf-value-says-still-overvalued",
-    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+    "https://www.gurufocus.com/news/9245864/bristolmyers-squibb-co-bmy-shares-fall-40-gf-value-says-still-overvalued"
    ]
   },
   "p2_bewertung": {
@@ -32,12 +31,13 @@
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 4,
-   "begruendung": "Umsatzprognose 2026 im Oktober angehoben (49,75–50,25 Mrd. $), bereinigtes EPS 6,35–6,55 $ aber in der Mitte leicht unter dem damaligen Konsens (6,49 $) wegen Sonderaufwand für zugekaufte Forschung. Leerink stufte am 5.10. ab; Forschungschef verlässt das Unternehmen (8-K vom 4.12.). Sotyktu-Studie bei Lupus (POETYK SLE-2) verfehlt laut Portalbericht ihr Ziel. Insgesamt gemischt.",
+   "punkte": 3,
+   "begruendung": "Umsatzprognose 2026 im Oktober angehoben und am 23.11. bestätigt. Belastend: Finanzchef Elkins geht zum 1.3.2027 (Mitteilung vom 23.11.), die Forschung wird zum 1.1.2027 unter neuer Leitung zusammengelegt, Leerink stufte im Oktober ab. Die Celgene-CVR-Klage (Streitwert über 6 Mrd. $) läuft seit dem Berufungsurteil vom August wieder. Lupus-Studie zu Sotyktu laut Portalbericht verfehlt.",
    "quellen": [
-    "https://finviz.com/news/411707/bristol-myers-squibb-reports-7-rise-in-q3-revenue-to-1307-billion-and-raises-2026-sales-outlook",
-    "https://www.quiverquant.com/news/Bristol+Myers+Squibb+Falls+as+Analyst+Downgrade+Appears+to+Pressure+Shares",
-    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+    "https://finviz.com/news/426478/bristol-myers-squibb-announces-planned-chief-financial-officer-transition",
+    "https://finviz.com/news/421539/bristol-myers-squibb-announces-evolution-of-research-development-organization",
+    "https://www.fiercepharma.com/pharma/its-bms-vs-celgene-investors-again-after-us-appeals-court-ruling",
+    "https://www.quiverquant.com/news/Bristol+Myers+Squibb+Falls+as+Analyst+Downgrade+Appears+to+Pressure+Shares"
    ]
   },
   "p5_makro_sektor": {
@@ -48,31 +48,31 @@
    ]
   },
   "p6_ereignisrisiko": {
-   "punkte": 4,
-   "begruendung": "ASH-Kongress 12.–15.12.: wichtigste Daten (EXCALIBER, Zenbexus halbierte das Progressionsrisiko, HR 0,49) sind seit 8.10. bekannt und weitgehend eingepreist. Binär und zeitlich offen: LIBREXIA-STROKE (Milvexian, Studienabschluss laut Registereintrag Nov. 2026, Ergebnis bis Jahresende erwartet) – kann jederzeit kommen; LIBREXIA-AF im Q1 2027; Cobenfy-ADEPT-Daten über 2027 verteilt. Konkurrent Bayer (Asundexian) wurde am 9.11. für Schlaganfall zugelassen. Daher nur halbe Tranche ratsam.",
+   "punkte": 3,
+   "begruendung": "ASH 12.–15.12. (rund 90 Präsentationen; Kerndaten wie EXCALIBER seit Oktober bekannt, daher meist eingepreist). Entscheidend ist ein binäres Ereignis ohne festes Datum: LIBREXIA-STROKE (Milvexian) soll laut BMS bis Jahresende Ergebnisse liefern (BioSpace, 30.7.); das J&J-Studienportal führt die Studie teils als abgeschlossen. Dazu mögliche Zwischenanalyse ADEPT-1 (Cobenfy) noch 2026. Konkurrent Asundexian (Bayer) ist bereits für Schlaganfall zugelassen. Nur halbe Tranche ratsam.",
    "quellen": [
-    "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx",
-    "https://www.ajmc.com/view/iberdomide-regimen-cuts-rrmm-progression-risk-by-51-trial-finds",
-    "https://lifesciencedaily.news/factor-xia-inhibitor-asundexian-vs-milvexian/",
     "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays",
-    "https://www.fiercepharma.com/pharma/bms-ph-3-alzheimers-agitation-teaser-builds-confidence-cobenfy-expansion-plan"
+    "https://www.jnjmedicalconnect.com/products/milvexian/medical-content/librexia-clinical-trial-program",
+    "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx",
+    "https://lifesciencedaily.news/factor-xia-inhibitor-asundexian-vs-milvexian/"
    ]
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Kernzahlen aus Unternehmensmeldung und 10-Q (über Sekundärseiten, da Originale nicht abrufbar), Schulden nur aus Tier-3-Quelle; Grund des Kursrutsches vom 8.12. ungeklärt; Analystenkonsens nur aus KI-generiertem Portal (Ø-Ziel 64,81 $). Nur 52 Tageskurse.",
+   "begruendung": "Studienzeitplan heute über BioSpace (Tier 2) und J&J-Portal (Tier 1, aber widersprüchlich) belegt, Finanzchef-Wechsel über Pressemitteilung. Bilanzzahlen weiterhin nur aus Sekundärquelle, Grund des Kursrutsches vom 8.12. ungeklärt, BMS-ASH-Mitteilung heute nicht erneut abrufbar (Angaben aus der Vorprüfung vom 9.12.). Nur 53 Tageskurse.",
    "quellen": [
-    "https://last10k.com/sec-filings/bmy/0000014272-26-000024.htm",
-    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+    "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays",
+    "https://www.jnjmedicalconnect.com/products/milvexian/medical-content/librexia-clinical-trial-program",
+    "https://finviz.com/news/426478/bristol-myers-squibb-announces-planned-chief-financial-officer-transition"
    ]
   }
  },
  "ko_kriterien": [],
  "langfrist": "BMS muss bis 2028 die beiden größten Umsatzträger (Eliquis, Opdivo) ersetzen. Das Wachstumsportfolio wächst zweistellig und hat acht Mittel mit über 1 Mrd. $ Jahresumsatz, ist aber noch kleiner als der Altbestand. Ob der Burggraben hält, hängt an wenigen großen Wetten (Milvexian, Cobenfy, Zelltherapien, Myelom-Pillen); bisherige Rückschläge (Milvexian ACS 2025, Cobenfy-Zusatztherapie) zeigen, dass das Risiko real ist.",
  "pre_mortem": [
-  "Milvexian scheitert auch in Schlaganfall- oder Vorhofflimmer-Studie – der größte Hoffnungsträger gegen den Eliquis-Patentablauf fällt weg",
-  "Cobenfy-Alzheimer-Studien (ADEPT) verfehlen 2027 ihr Ziel, Prognose 2027 zeigt deutlich fallende Gewinne",
-  "Weiterer Margendruck und Abschreibungen auf Zukäufe, Markt bewertet BMS mit KGV 7–8"
+  "LIBREXIA-STROKE verfehlt das Ziel oder zeigt kein Plus gegenüber dem bereits zugelassenen Asundexian – der wichtigste Ersatz für Eliquis fällt weg",
+  "Prognose 2027 (Anfang Februar, erstmals mit neuem Finanzchef-Team) zeigt deutlich fallende Gewinne, der Markt bewertet BMS mit KGV 7–8",
+  "Celgene-CVR-Klage endet mit einer Milliardenzahlung, zusätzlich Margendruck durch Preisregeln"
  ],
  "bull_bedingungen": [
   "LIBREXIA-STROKE oder -AF positiv",
@@ -81,58 +81,62 @@
  ],
  "gegenthese": "BMS ist kein Schnäppchen, sondern ein Unternehmen vor einem Gewinnloch: 2028 laufen die Patente der beiden größten Mittel in den USA aus, und die Pipeline hat zuletzt mehrfach enttäuscht. Ein KGV von unter 10 ist bei schrumpfenden Gewinnen fair, nicht billig.",
  "kill_kriterien": [
-  "Negative Topline-Daten von LIBREXIA-STROKE oder LIBREXIA-AF",
+  "Negative Topline-Daten von LIBREXIA-STROKE (erwartet bis Jahresende) oder LIBREXIA-AF",
   "Prognose 2027 (vorauss. Anfang Februar) mit bereinigtem EPS unter 6,00 $ (eigene Schwelle, Schätzung)",
   "Schlusskurs unter 58,34 $ (Tief vom 19.11.) – kurzfristige Erholung gebrochen",
-  "Dividendenkürzung oder neue Großübernahme auf Kredit"
+  "Dividendenkürzung, Gerichtsentscheid gegen BMS in der CVR-Klage oder neue Großübernahme auf Kredit"
  ],
- "bias_check": "Gefahr des Value-Fallen-Denkens: das niedrige KGV wirkt verlockend, die Patentabläufe sind aber bekannt. Der Kursrutsch vom 8.12. ist ungeklärt; ich habe ihn weder als Kaufgelegenheit noch als Warnsignal überbewertet.",
+ "bias_check": "Value-Fallen-Gefahr: niedriges KGV und 4 % Dividende wirken verlockend, die Gewinnlücke ab 2027/28 ist aber bekannt. Ich habe den ASH-Kongress nicht als Kurstreiber gewertet, weil die wichtigsten Daten vorab veröffentlicht waren; der Finanzchef-Abgang wiegt als weiches Warnsignal, nicht als Beweis.",
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 27,
+   "wahrscheinlichkeit": 26,
    "kursziel": 42,
    "annahmen": {
     "eps_ntm": 5.25,
     "multiple": "KGV 8",
     "umsatz_wachstum": "−5 %",
     "eurusd": 1.09,
-    "hinweis": "KGV-Ansatz: Nettoschulden (~30 Mrd. $) über Zinsaufwand im EPS enthalten; keine Verwässerung erwartet"
+    "verwaesserung": "keine erwartet",
+    "hinweis": "KGV-Ansatz; Nettoschulden (~30 Mrd. $) über Zinsaufwand im EPS enthalten"
    },
-   "ausloeser": "Milvexian scheitert, Prognose 2027 zeigt deutlichen Gewinnrückgang.",
+   "ausloeser": "Milvexian scheitert im Schlaganfall, Prognose 2027 zeigt deutlichen Gewinnrückgang.",
    "schaetzung": true
   },
   {
    "name": "base",
    "wahrscheinlichkeit": 50,
-   "kursziel": 62,
+   "kursziel": 61,
    "annahmen": {
-    "eps_ntm": 6.2,
+    "eps_ntm": 6.1,
     "multiple": "KGV 10",
     "umsatz_wachstum": "−2 bis 0 %",
-    "eurusd": 1.09
+    "eurusd": 1.09,
+    "verwaesserung": "keine erwartet",
+    "hinweis": "EPS 2026 laut Guidance 6,35–6,55 $; 2027 leicht darunter wegen Eliquis Europa (Schätzung)"
    },
-   "ausloeser": "Eliquis-Europa-Rückgang wird vom Wachstumsportfolio weitgehend ausgeglichen, Studienlage gemischt.",
+   "ausloeser": "Wachstumsportfolio gleicht Eliquis-Europa weitgehend aus, Studienlage gemischt.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 23,
-   "kursziel": 78,
+   "wahrscheinlichkeit": 24,
+   "kursziel": 77,
    "annahmen": {
-    "eps_ntm": 6.8,
+    "eps_ntm": 6.7,
     "multiple": "KGV 11,5",
     "umsatz_wachstum": "+3 %",
-    "eurusd": 1.09
+    "eurusd": 1.09,
+    "verwaesserung": "keine erwartet"
    },
-   "ausloeser": "Milvexian positiv in mindestens einer Indikation, Prognose 2027 über Erwartung.",
+   "ausloeser": "LIBREXIA-STROKE positiv, Prognose 2027 über Erwartung.",
    "schaetzung": true
   }
  ],
  "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln",
  "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
  "dividende": {
-  "hinweis": "Quartalsdividende 0,63 $ (2,52 $ p. a., Rendite rund 4 %, laut 24/7 Wall St. vom 8.12.2026); 17 Erhöhungen in Folge. Eine neue Erhöhung für 2027 war bei Recherche nicht belegt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar; Dividende in den Szenarien nicht enthalten."
+  "hinweis": "Quartalsdividende 0,63 $ (2,52 $ p. a., Rendite rund 4 %). Die letzte Erhöhung wurde am 10.12.2025 gemeldet; eine Erhöhung für 2027 war bei Recherche am 10.12.2026 noch nicht belegt – eine ausbleibende Erhöhung wäre ein Warnsignal. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar; Dividende in den Szenarien nicht enthalten."
  },
  "quellenbewertung": [
   {
@@ -169,7 +173,7 @@
    "relevanz": "mittel",
    "eingepreist": "teilweise",
    "kernaussage": "92 Präsentationen, darunter Phase-3-Daten zu Iberdomid (EXCALIBER) und Mezigdomid (SUCCESSOR-2) am 12./13.12.",
-   "gegenargument": "Kongressdaten sind meist vorab bekannt und selten kursbewegend."
+   "gegenargument": "Kongressdaten sind meist vorab bekannt; Seite heute nicht erneut abrufbar (Stand Vorprüfung 9.12.)."
   },
   {
    "url": "https://www.ajmc.com/view/iberdomide-regimen-cuts-rrmm-progression-risk-by-51-trial-finds",
@@ -244,18 +248,6 @@
    "gegenargument": "Zwei Monate alt, KI-generierte Zusammenfassung."
   },
   {
-   "url": "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208",
-   "titel": "BMY schließt 8.12. 4 % tiefer",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 3,
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Kein konkreter Auslöser; genannt werden Umbau der Forschungsleitung (8-K 4.12.), Put-Käufe vor Milvexian-Daten und Sotyktu-Fehlschlag.",
-   "gegenargument": "Sammlung bekannter Risiken, kein Beleg für den Tagesauslöser."
-  },
-  {
    "url": "https://www.gurufocus.com/news/9245864/bristolmyers-squibb-co-bmy-shares-fall-40-gf-value-says-still-overvalued",
    "titel": "BMY −4,0 % auf 62,08 $",
    "quelle_tier": 3,
@@ -266,13 +258,69 @@
    "eingepreist": "ja",
    "kernaussage": "Schlusskurs 8.12.: 62,08 $ (−4,0 %), 10 % unter dem 52-Wochen-Hoch.",
    "gegenargument": "Nennt keinen Grund."
+  },
+  {
+   "url": "https://www.biospace.com/business/bms-big-beat-clouded-by-cobenfy-heart-disease-data-delays",
+   "titel": "BioSpace: Verzögerungen bei Cobenfy, LIBREXIA-STROKE bis Jahresende",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "BMS erwartet LIBREXIA-STROKE-Ergebnisse bis Ende 2026, LIBREXIA-AF verschoben, ADEPT-Daten ab Anfang 2027.",
+   "gegenargument": "Stand Juli; Zeitpläne bei BMS wurden zuletzt mehrfach verschoben."
+  },
+  {
+   "url": "https://www.jnjmedicalconnect.com/products/milvexian/medical-content/librexia-clinical-trial-program",
+   "titel": "J&J Medical Connect: Status LIBREXIA-Programm",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "LIBREXIA-STROKE (12.523 Patienten) teils als abgeschlossen geführt, Ergebnisse noch nicht verfügbar; LIBREXIA-AF läuft.",
+   "gegenargument": "Seite widerspricht sich selbst (laufend vs. abgeschlossen), kein Datum."
+  },
+  {
+   "url": "https://finviz.com/news/426478/bristol-myers-squibb-announces-planned-chief-financial-officer-transition",
+   "titel": "BMS: Finanzchef Elkins geht zum 1.3.2027",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Elkins verlässt BMS für eine Aufgabe außerhalb der Pharmabranche, Nachfolger wird intern Kevin Dillon; Jahresprognose 2026 bestätigt.",
+   "gegenargument": "Geplanter Übergang mit internem Nachfolger, kein Hinweis auf Bilanzprobleme."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/its-bms-vs-celgene-investors-again-after-us-appeals-court-ruling",
+   "titel": "Fierce Pharma: Celgene-CVR-Klage wiederbelebt",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Berufungsgericht hob im August 2026 die Abweisung auf; es geht um über 6 Mrd. $ für ehemalige Celgene-Aktionäre.",
+   "gegenargument": "Ausgang und Zeitplan offen; selbst ein Vergleich wäre über Jahre verkraftbar."
   }
  ],
  "negativ_suche": [
-  "Bristol Myers Squibb downgrade December 2026",
-  "Bristol Myers Squibb lawsuit 2026 Celgene CVR",
-  "Bristol Myers Squibb stock falls December 8 2026",
-  "milvexian LIBREXIA results"
+  "Bristol Myers Squibb downgrade OR price target cut December 2026",
+  "Bristol Myers Squibb Celgene CVR lawsuit 2026 ruling",
+  "Bristol Myers shares December 8 2026 fall reason",
+  "Librexia STROKE topline milvexian December 2026"
  ],
- "selbstkritik": "Der Grund für den Kursrutsch am 8.12. bleibt offen; das 8-K zum Abgang des Forschungschefs habe ich nicht im Original gelesen. Ein wiederaufgenommenes Celgene-CVR-Verfahren (Milliardenstreitwert) taucht in Suchergebnissen auf, konnte aber nicht abgerufen und datiert werden. Bilanzzahlen nur aus Sekundärquelle."
+ "selbstkritik": "Der genaue Termin der Milvexian-Daten ist unbekannt; das Skript kann ein Ereignis 'jederzeit bis Jahresende' nur mit einem Platzhalterdatum abbilden (31.12., als Schätzung markiert). Grund des Kursrutsches am 8.12. weiter offen, BMS-ASH-Mitteilung und Bilanz nicht im Original gelesen. Ob die übliche Dezember-Dividendenerhöhung kommt, ist noch nicht bekannt.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-31",
+  "typ": "Studiendaten",
+  "kurz": "Milvexian-Daten",
+  "titel": "LIBREXIA-STROKE (Milvexian) Topline – laut BMS bis Jahresende erwartet, genauer Tag offen",
+  "binaer": true,
+  "schaetzung": true
+ }
 }

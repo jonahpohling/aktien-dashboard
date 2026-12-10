@@ -133,12 +133,12 @@
   {
    "symbol": "TKMS",
    "thema": "Marine-Aufrüstung",
-   "these": "Der Bundestag hat den Bau von Fregatten für rund 6,3 Mrd. € freigegeben, und Kanada hat TKMS – mit Rückendeckung der Bundesregierung – für bis zu zwölf U-Boote ausgewählt. Der Auftragsbestand liegt bei über 20 Mrd. €.",
-   "risiko": "Kanada-Vertrag noch in Verhandlungen; hohes KGV (~67).",
+   "these": "Nach dem Aus für die F126 hat das Beschaffungsamt der Bundeswehr bei TKMS vier weitere MEKO-A-200-Fregatten bestellt; das Programm umfasst damit acht Schiffe, der Auftragswert liegt laut NDR bei rund 11,6 Mrd. €. Dazu kommt die Auswahl durch Kanada für bis zu zwölf U-Boote.",
+   "risiko": "Kanada-Vertrag noch in Verhandlungen; große Schiffbauprogramme bergen Termin- und Kostenrisiken, die Bewertung ist hoch.",
    "quelle1_titel": "Börse Express: TKMS – Auftragswelle trifft Skepsis",
    "quelle1_url": "https://www.boerse-express.com/news/articles/tkms-aktie-auftragswelle-trifft-skepsis-930782",
-   "quelle2_titel": "Der Aktionär (dpa-AFX): Kanada bestellt ein Dutzend U-Boote bei TKMS",
-   "quelle2_url": "https://www.deraktionaer.de/nachricht/roundup-kanada-bestellt-ein-dutzend-u-boote-bei-deutscher-werft-tkms-536081.html"
+   "quelle2_titel": "Finanztrends: TKMS – Bund bestellt vier Fregatten nach",
+   "quelle2_url": "https://www.finanztrends.de/news/tkms-aktie-bund-bestellt-vier-fregatten-nach/"
   },
   {
    "symbol": "GFS",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und hat rund 465 Mio. $ eingesammelt. Am 3.12. wurde bekannt, dass die US Air Force den Roboter Digit über einen 18-monatigen Millionenauftrag (mit Asylon) für Flugzeuginspektionen testet.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und hat rund 465 Mio. $ eingesammelt; die US Air Force testet den Roboter Digit bei Flugzeuginspektionen. Am 7.12. kündigte die Firma für den 16.12. eine Telefonkonferenz zu Geschäftsentwicklung und Strategie an.",
    "risiko": "Junges, noch verlustreiches Unternehmen; der Markt für humanoide Roboter ist unerprobt und umkämpft, Aktien früherer Eigentümer sind nur 180 Tage gesperrt.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "The Robot Report: U.S. Air Force to test Agility's Digit humanoid in aircraft inspections (03.12.2026)",
-   "quelle2_url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+   "quelle2_titel": "Quiver Quantitative: Agility Robotics Announces Dec. 16 Conference Call to Provide Business Update (07.12.2026)",
+   "quelle2_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
   },
   {
    "symbol": "OUST",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "09.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "10.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

@@ -1,34 +1,14 @@
 {
  "rows": [
   {
-   "datum": "2026-12-08",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "SpaceX: Ende der Haltefrist (Lock-up) für Altaktionäre",
-   "symbol": "SPCX",
-   "hinweis": "Laut Bericht könnten Aktien im Wert von rund 105 Mrd. $ frei handelbar werden; möglicher Verkaufsdruck.",
-   "quelle_titel": "Yahoo Finance: SpaceX-Tesla merger just fell apart (07.12.2026)",
-   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-3-5-trillion-164514467.html"
-  },
-  {
-   "datum": "2026-12-08",
-   "zeit": "14:30",
-   "typ": "Markt",
-   "titel": "Johnson & Johnson: Enterprise Business Review (Investorentag)",
-   "symbol": "JNJ",
-   "hinweis": "Ganztägige Präsentation der Konzernstrategie nach angehobener Prognose für 2026.",
-   "quelle_titel": "Johnson & Johnson to Host Enterprise Business Review",
-   "quelle_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026"
-  },
-  {
    "datum": "2026-12-09",
    "zeit": "20:00",
    "typ": "Notenbank",
    "titel": "US-Notenbank Fed: Zinsentscheid (Sitzung 8.–9.12.)",
    "symbol": "",
-   "hinweis": "Als Basisfall gilt eine Zinserhöhung um 0,25 Prozentpunkte; wichtig für Tech- und Wachstumswerte.",
-   "quelle_titel": "Federal Reserve: Kalender Dezember 2026",
-   "quelle_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   "hinweis": "Ergebnis: Leitzins um 0,25 Prozentpunkte auf 4,00–4,25 % angehoben; die Projektionen deuten auf zwei weitere Erhöhungen 2027 hin.",
+   "quelle_titel": "Motley Fool: Stock Market Today, Dec. 9 – Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
   },
   {
    "datum": "2026-12-09",
@@ -141,6 +121,36 @@
    "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   },
   {
+   "datum": "2026-12-16",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "Bundestag: Haushaltsausschuss berät weitere 25-Mio.-Euro-Vorlagen der Bundeswehr",
+   "symbol": "",
+   "hinweis": "Voraussichtlich; auf der Liste u. a. Munition (Patriot GEM-T, Taurus Neo), Sonarbojen und Patriot-Trägerfahrzeuge. Reservetermine 10. und 17.12.",
+   "quelle_titel": "ESUT: Endspurt für Beschaffungen 2026 eingeläutet",
+   "quelle_url": "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "22:30",
+   "typ": "Markt",
+   "titel": "Agility Robotics: Telefonkonferenz zum Geschäftsverlauf",
+   "symbol": "AGLT",
+   "hinweis": "Update zu kommerzieller Entwicklung, Strategie und Betrieb; Webcast auf der Investor-Relations-Seite.",
+   "quelle_titel": "Quiver Quantitative: Agility Robotics Announces Dec. 16 Conference Call to Provide Business Update",
+   "quelle_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Markt",
+   "titel": "Nike, Lennar, FedEx: Quartalszahlen (Konjunktur-Signal)",
+   "symbol": "",
+   "hinweis": "Keine beobachteten Werte, aber Stimmungsindikator für Konsum und Bau; FedEx-Zeit nicht bestätigt.",
+   "quelle_titel": "Stockti: Earnings Calendar Dec 14–18, 2026",
+   "quelle_url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
+  },
+  {
    "datum": "2026-12-17",
    "zeit": "14:15",
    "typ": "Notenbank",
@@ -234,7 +244,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "09.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "10.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

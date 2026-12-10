@@ -469,10 +469,10 @@
    "patent": "Bis 2030 überschaubar, das Augenmittel Eylea leidet aber schon unter Biosimilars; laut Leerink größere Abläufe nach 2030.",
    "preis_level": "geklärt",
    "preis": "Gehört zu den 17 großen Herstellern, die laut US-Regierung alle einen Preisdeal (Most Favored Nation) unterschrieben haben; damit vorerst Schutz vor Pharma-Zöllen.",
-   "pipeline": "Dupixent (Entzündungen, mit Sanofi) wächst weiter; Pipeline in Krebs, Fettleibigkeit und Genmedizin.",
-   "news": null,
-   "news_url": null,
-   "news_datum": null
+   "pipeline": "Dupixent (Entzündungen, mit Sanofi) wächst weiter; Hoffnungen ruhen auf Fettleibigkeit (Olatorepatid) und Genmedizin, während Fianlimab im Melanom in Phase 3 scheiterte.",
+   "news": "Der LAG-3-Hemmer Fianlimab hat am 8.12. eine Phase-3-Studie beim Melanom verfehlt, ein Rückschlag für die Krebssparte; die Aktie gab nach.",
+   "news_url": "https://ad-hoc-news.de/boerse/news/corporate-news/regeneron-stock-fianlimab-misses-phase-3-melanoma-trial/70657869",
+   "news_datum": "2026-12-08"
   },
   {
    "symbol": "BMY",
@@ -550,9 +550,9 @@
    "preis_level": null,
    "preis": "Indirekt betroffen: Erstattung von Gentests hängt von US-Gesundheitspolitik ab.",
    "pipeline": "Ausbau von Datenlizenzen für Pharmafirmen und KI-Diagnostik; Übernahme von Personalis.",
-   "news": "AstraZeneca verlängert die Onkologie-Kooperation mit Tempus um fünf Jahre bis Ende 2031 und erhält erweiterten Zugriff auf Datenplattform, Rechenleistung und anonymisierte Patientendaten.",
-   "news_url": "https://finance.yahoo.com/healthcare/articles/tempus-announces-five-extension-strategic-133000580.html",
-   "news_datum": "2026-11-25"
+   "news": "Am 8.12. startete Tempus mit Arc ein neues Onkologie-Datenangebot: Behandlungsverläufe von Krebspatienten plus KI-Vorhersagen, das Pharmafirmen bei Entwicklungsentscheidungen helfen soll.",
+   "news_url": "https://tempus.com/news/tempus-announces-new-strategic-collaboration-with-recursion-to-advance-therapeutic-development",
+   "news_datum": "2026-12-08"
   },
   {
    "symbol": "HUT",

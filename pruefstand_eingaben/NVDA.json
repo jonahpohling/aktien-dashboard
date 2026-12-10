@@ -1,0 +1,235 @@
+{
+ "symbol": "NVDA",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Kauf weiter widersprochen: Der Quartalsbericht kam fristgerecht und ohne Korrektur alter Zahlen, aber Kontrollschwächen, Ermittlungen von SEC, Justiz- und Handelsministerium sowie mögliche Exportstrafen bleiben offen, und der Kurs fällt weiter.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Kurs 132,82 $ liegt 34 % unter der fallenden 200-Tage-Linie (Steigung −1,9 %) und weit unter der 50-Tage-Linie (189 $); tiefere Tiefs in Tages- und Wochenkursen, 3 Monate −42 % und 19 Prozentpunkte schwächer als der KI-Sektor. Die Schwankung (83,5 % p. a.) liegt fast doppelt so hoch wie das Jahresmittel (47,7 %). Der Anstieg um 2,3 % am 9.12. ist noch kein Stabilisierungszeichen.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "KGV 14,3 und Forward-KGV 9,0 (Daten) liegen weit unter dem Sektor-Median (40 bzw. 18) bei rund 93 % Umsatzwachstum; Ausblick Q4 130 Mrd. $ Umsatz ±3 % bei 71–72 % Bruttomarge. Billig, solange Exportstrafen und Lieferauflagen die Gewinne nicht spürbar treffen – das ist bisher nicht bezifferbar.",
+   "quellen": [
+    "https://sec-api.io/insights/nvidia-nvda-q3-fy2027-earnings-revenue-115-8bn-data-center-107-6bn-q4-outlook-130-0bn-sec-filing-analysis",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Laut 10-Q: Q3-Umsatz 115,8 Mrd. $, Nettogewinn 65,3 Mrd. $, operativer Cashflow 9 Monate 122,7 Mrd. $; Barmittel und Wertpapiere rund 97,7 Mrd. $ gegen 32,4 Mrd. $ langfristige Schulden; Rückkäufe 61,2 Mrd. $ in 9 Monaten, Aktienanzahl sinkt leicht. Dagegen: Offenlegungskontrollen „nicht wirksam“, vier wesentliche Kontrollschwächen (u. a. „tone at the top“, nicht gemeldete Beziehungen, Hinweisgeber-System); auf das PwC-Testat zu den Kontrollen des Geschäftsjahrs 2026 darf man sich nicht mehr verlassen. Keine Korrektur früherer Abschlüsse. Drei Direktkunden mit 14/11/11 % Umsatzanteil.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Am 7.12. senkten UBS (170 $), Citi (190 $, warnt vor 6–7 % weniger Umsatz und rund 10 % weniger Gewinn 2028 wegen schärferer Exportregeln) und Baird (154 $) ihre Kursziele. Der 10-Q nennt eine bisher unbekannte Grand-Jury-Vorladung zu Megaspeed und neue Sammel- und Aktionärsklagen. Positiv: Bericht fristgerecht innerhalb der Verlängerung, nachbörslich +1–2 %.",
+   "quellen": [
+    "https://fool.com/investing/2026/12/07/why-nvidia-stock-dropped-on-monday",
+    "https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Fed hob am 9.12. auf 4,00–4,25 % an und signalisiert zwei weitere Schritte 2027 (termine.json); die USA verschärfen Exportregeln für KI-Chips nach Südostasien, H200-Lieferungen nach China sind eingestellt. KI-Sektor laut Dashboard „gemischt“. Euro-Anleger tragen zusätzlich das Dollar-Risiko (EUR/USD 1,088).",
+   "quellen": [
+    "https://fool.com/investing/2026/12/07/why-nvidia-stock-dropped-on-monday",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Das binäre Ereignis (10-Q-Frist 9.12.) ist ohne Korrektur alter Zahlen erledigt. Offen bleiben die Board-Untersuchung, behördliche Ermittlungen mit nicht schätzbaren, laut Unternehmen „möglicherweise wesentlichen“ Exportstrafen und weitere Anhörungen im Kongress – jederzeit kursbewegend, aber ohne festen Termin. Nächste Zahlen voraussichtlich Ende Februar 2027 (Schätzung).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Kernfakten diesmal direkt aus dem 10-Q bei der SEC gelesen (Tier 1), Kurs- und Kennzahlen konsistent. Abzug: nur 54 Tageskurse, Analystenaktionen nur über Tier-3/4-Seiten, CNBC-Artikel nicht abrufbar, Höhe möglicher Strafen unbekannt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte behördliche Ermittlungen (SEC, Justizministerium mit Grand-Jury-Vorladung, Handelsministerium, Bundesstaaten) zu Exportkontrollen, Offenlegung und Board-Entscheidungen; Exportstrafen laut 10-Q „reasonably possible and could be material“, nicht bezifferbar; Offenlegungskontrollen nicht wirksam"
+ ],
+ "langfrist": "Der technische Vorsprung (CUDA-Software, Netzwerk, Komplettsysteme) ist weiter breit, und die Bilanz ist sehr stark. Der Burggraben wird aber schmaler durch eigene Chips der Hyperscaler und strengere Exportregeln; China-Umsatz ist praktisch weggefallen. Ob ein dauerhafter Governance-Abschlag bleibt, hängt davon ab, wie sauber Board, neuer Compliance-Chef und Behörden die Megaspeed-Affäre aufarbeiten.",
+ "pre_mortem": [
+  "Handels- und Justizministerium verhängen hohe Strafen und Lieferauflagen für Asien; Umsatz mit großen Kunden in Taiwan/Südostasien bricht ein",
+  "KI-Investitionen der Hyperscaler werden 2027 gekürzt (OpenAI verfehlt Umsatzziele), der Umsatz fällt erstmals seit Jahren",
+  "Board-Untersuchung findet weitere Verstöße, erneuter Führungswechsel, weitere Kontrollschwächen im Jahresabschluss"
+ ],
+ "bull_bedingungen": [
+  "Ermittlungen enden mit überschaubaren Strafen ohne Lieferstopps",
+  "KI-Investitionen der Großkunden bleiben 2027 hoch",
+  "Kontrollschwächen werden bis zum Jahresabschluss behoben",
+  "keine weitere Verschärfung der Exportregeln"
+ ],
+ "gegenthese": "Der 10-Q hat das schlimmste Szenario – korrigierte Zahlen – ausgeschlossen, und bei einem Forward-KGV von 9 und fast 100 Mrd. $ Barmitteln ist viel Skandal eingepreist. Laufen die Ermittlungen auf Strafen in einer Größenordnung von wenigen Milliarden hinaus, könnte die Aktie schnell um 30–50 % steigen.",
+ "kill_kriterien": [
+  "Schlusskurs über 173,73 $ (Hoch der letzten 20 Tage) bei sinkender Schwankung → Trendbewertung neu prüfen",
+  "Vergleich mit Handels- und Justizministerium ohne Lieferauflagen und mit bezifferter, verkraftbarer Strafe → K.-o. entfällt, Urteil kann kippen",
+  "Schlusskurs unter 124,50 $ (52-Wochen-Tief) → Abwärtsszenario",
+  "Meldung über Korrektur früherer Abschlüsse, Rücktritt des Prüfers oder neue Kontrollschwächen → Tail-Szenario"
+ ],
+ "bias_check": "Gefahr, den fristgerecht eingereichten 10-Q als Entwarnung zu überschätzen (Erleichterungs-Effekt) und am Rekordhoch von 243 $ zu ankern. Das Urteil stützt sich auf die Fakten im 10-Q selbst: nicht wirksame Kontrollen und nicht bezifferte Strafrisiken.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (geschätzt)",
+  "titel": "Q4-Zahlen Geschäftsjahr 2027, Termin geschätzt",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 56,
+   "annahmen": {
+    "umsatz_wachstum": "−20 %",
+    "eps": 7.0,
+    "multiple": "KGV 8",
+    "aktienanzahl": "24,0 Mrd., Rückkäufe ausgesetzt",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Hohe Exportstrafen mit Lieferstopps, weitere Kontrollschwächen oder Korrektur von Zahlen, Führungschaos.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 90,
+   "annahmen": {
+    "umsatz_wachstum": "+5 %",
+    "eps": 10,
+    "multiple": "KGV 9",
+    "aktienanzahl": "ca. −1 % durch Rückkäufe",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Ermittlungen ziehen sich, KI-Investitionen werden gekürzt, Margen sinken.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 156,
+   "annahmen": {
+    "umsatz_wachstum": "+25 %",
+    "eps": 13,
+    "multiple": "KGV 12",
+    "aktienanzahl": "ca. −1,5 % durch Rückkäufe",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Ermittlungen mit überschaubaren Folgen, KI-Nachfrage hält, Governance-Abschlag bleibt teilweise.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 270,
+   "annahmen": {
+    "umsatz_wachstum": "+40 %",
+    "eps": 15,
+    "multiple": "KGV 18",
+    "aktienanzahl": "ca. −2 % durch Rückkäufe",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Weitgehende Entlastung, Kontrollschwächen behoben, KI-Nachfrage bleibt hoch, Bewertung normalisiert sich.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": {
+  "hinweis": "0,25 $ je Quartal laut 10-Q (Rendite unter 1 %), in den Szenarien nicht berücksichtigt; US-Quellensteuer 15 % (mit W-8BEN) anrechenbar."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+   "titel": "NVIDIA Form 10-Q, Quartal bis 25.10.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Bericht kam innerhalb der Verlängerung, ohne Korrektur alter Zahlen, aber mit nicht wirksamen Offenlegungskontrollen, vier Kontrollschwächen, Ermittlungen mehrerer Behörden und nicht bezifferbaren, möglicherweise wesentlichen Exportstrafen.",
+   "gegenargument": "Das Unternehmen schreibt selbst, dass die Abschlüsse trotz der Schwächen in allen wesentlichen Punkten zutreffend sind; Kontrollschwächen bedeuten keine falschen Zahlen."
+  },
+  {
+   "url": "https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/",
+   "titel": "10-Q zeigt neue Grand-Jury-Vorladung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut Bericht nennt der 10-Q eine bisher unbekannte Vorladung einer Grand Jury des Justizministeriums zu Megaspeed; nachbörslich stieg die Aktie um rund 2 %.",
+   "gegenargument": "Die Vorladung selbst habe ich im 10-Q-Auszug nicht gefunden; Ermittlungen des Justizministeriums waren bereits bekannt."
+  },
+  {
+   "url": "https://news.lavx.hu/article/nvidia-files-delayed-quarterly-report-amid-federal-investigations",
+   "titel": "Nvidia reicht verspäteten Quartalsbericht ein",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Zusammenfassung des CNBC-Berichts: 10-Q am 9.12. eingereicht, keine Korrektur alter Zahlen, Ermittlungen von SEC, Justiz und Handelsministerium.",
+   "gegenargument": "Unbekannte Seite, die eine fremde Meldung umschreibt; die Fakten selbst sind über den 10-Q bestätigt."
+  },
+  {
+   "url": "https://sec-api.io/insights/nvidia-nvda-q3-fy2027-earnings-revenue-115-8bn-data-center-107-6bn-q4-outlook-130-0bn-sec-filing-analysis",
+   "titel": "Q3-Zahlen und Q4-Ausblick aus dem 8-K",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nvidia erwartet für Q4 130 Mrd. $ Umsatz (±3 %, mit Zusatzwoche) bei 71–72 % Bruttomarge.",
+   "gegenargument": "Der Ausblick stammt vom 17.11., also vor den neuen Exportregeln für Südostasien und dem Ende der H200-Lieferungen nach China."
+  },
+  {
+   "url": "https://fool.com/investing/2026/12/07/why-nvidia-stock-dropped-on-monday",
+   "titel": "Warum Nvidia am Montag fiel",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "UBS, Citi und Baird senkten am 7.12. ihre Kursziele auf 170, 190 bzw. 154 $; Citi sieht 2028 rund 10 % weniger Gewinn wegen schärferer Exportregeln.",
+   "gegenargument": "Alle drei Ziele liegen über dem aktuellen Kurs; Analysten laufen dem Kurs hinterher."
+  },
+  {
+   "url": "https://www.pbs.org/newshour/economy/taiwan-charges-9-over-illegal-ai-server-exports-to-china-including-nvidia-and-super-micro-staffers",
+   "titel": "Taiwan klagt neun Personen wegen illegaler KI-Server-Exporte an",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Im August klagte Taiwan neun Personen an, darunter einen Nvidia-Manager, weil 74 Server mit B300-Chips nach China gelangten.",
+   "gegenargument": "Älter (August 2026) und Einzelfall eines Mitarbeiters; sagt nichts über die Höhe möglicher Strafen gegen das Unternehmen."
+  }
+ ],
+ "negativ_suche": [
+  "Nvidia downgrade price target cut analyst December 2026",
+  "Nvidia export control violation fine Taiwan deliveries Megaspeed penalty risk",
+  "Nvidia 10-Q Megaspeed SEC DOJ Commerce investigation material weakness",
+  "Nvidia lawsuit class action (10-Q, Rechtsstreitigkeiten)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Die Szenario-Gewinne (EPS 7–15 $) sind eigene Grobannahmen, den Analystenkonsens nach dem 10-Q kenne ich nicht. Das K.-o. hängt an nicht bezifferten Strafrisiken – wird ein Vergleich gemeldet, muss das Urteil sofort neu geprüft werden. Kurs vom 10.12. (nach dem 10-Q) ist in den Daten noch nicht enthalten."
+}

@@ -1,0 +1,276 @@
+{
+ "symbol": "TEM",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Die gemeldeten Pharma-Deals stimmen, tragen aber wenig Umsatz; bei hoher Bewertung, 1,35 Mrd. $ Wandelschulden, hoher Aktienvergütung und rund einem Drittel leerverkaufter Aktien jetzt nicht kaufen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Kurs 7,6 % über der 200-Tage-Linie (Richtung mangels Wochenhistorie nicht bestimmbar), aber unter der 50-Tage-Linie (68,68 $); höhere Tagestiefs seit dem Tief vom 20.11. (54,04 $). Im Jahresvergleich −19 %, sechs Verlusttage in Folge mit −25 % bis 17.11. ohne Firmennachricht, Volatilität 84 %.",
+   "quellen": [
+    "https://www.trefis.com/articles/626094/tempus-ai-stock-extends-a-6-day-losing-streak-to-a-25-loss/2026-11-18"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Börsenwert rund 11,35 Mrd. $ plus Nettoschulden ~0,5 Mrd. $ bei Umsatzprognose 2026 von 1,60 Mrd. $: EV/Umsatz rund 7,4 bei 23–25 % Wachstum und bereinigter EBITDA-Marge von ~4 % (65 Mio. $). Rule of 40 nur ~29. Ohne positiven GAAP-Gewinn kein KGV; Bewertung setzt anhaltend starkes Datengeschäft voraus.",
+   "quellen": [
+    "https://www.earningswhispers.com/article/TEM/2611028645",
+    "https://grafa.com/en/news/united-states/tempus-ai-q3-2026-revenue-rises-23-percent-raises-guidance"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Q3: Umsatz 411,5 Mio. $ (+23 %; das Dashboard-Jahreswachstum von 36,6 % enthält noch Übernahmeeffekte), Bruttogewinn +27 %, bereinigtes EBITDA 25,6 Mio. $. Abzüge: Nettoverlust 14,9 Mio. $ nur dank 42,8 Mio. $ Buchgewinnen auf Wertpapiere, Aktienvergütung 50,8 Mio. $ im Quartal (~12 % des Umsatzes), Wandelanleihen 1,17 Mrd. $ plus Wandel-Schuldschein 176 Mio. $ gegenüber 854 Mio. $ Cash und Wertpapieren.",
+   "quellen": [
+    "https://www.earningswhispers.com/article/TEM/2611028645"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Umsatzprognose am 2.11. angehoben, Daten-Buchungen über 550 Mio. $ seit Jahresbeginn; AstraZeneca-Verlängerung bringt laut SEC-Anlage 200 Mio. $ über fünf Jahre (40 Mio. $ p. a., mind. 32 Mio. $) – rund 2,5 % des Umsatzes. Arc (8.12.) ohne Finanzangaben. Dagegen: Short-Quote 33,9 % des Streubesitzes (Stichtag 30.6., neuere Zahl nicht gefunden), Schätzungen nach Q1 deutlich gesenkt (Zacks, Juni).",
+   "quellen": [
+    "https://www.earningswhispers.com/article/TEM/2611028645",
+    "https://oncodaily.com/industry/astrazeneca-tempus-ai-635706",
+    "https://www.tempus.com/news/tempus-announces-new-strategic-collaboration-with-recursion-to-advance-therapeutic-development/",
+    "https://www.quiverquant.com/news/Tempus+AI+Stock+Short+Interest+Falls+to+33.94%25",
+    "https://www.nasdaq.com/articles/why-tempus-tem-down-112-last-earnings-report"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Datenlizenzen hängen an Pharma-Forschungsbudgets, die durch Patentabläufe und US-Preisregeln unter Druck stehen (Sektorstimmung gemischt); Diagnostik-Umsatz hängt an Medicare-Erstattung. Langlaufender Verlustwert, daher zins- und stimmungssensitiv; Dollar-Risiko für Euro-Anleger.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten Wochen; Q4-Zahlen voraussichtlich Ende Februar 2027 (Schätzung nach Vorjahrestermin 24.2.2026). Kein bekanntes binäres Ereignis, aber hohe Ereignisschwankung (−25 % in sechs Tagen ohne Nachricht) und hohe Short-Quote können Bewegungen in beide Richtungen verstärken.",
+   "quellen": [
+    "https://www.trefis.com/articles/626094/tempus-ai-stock-extends-a-6-day-losing-streak-to-a-25-loss/2026-11-18"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Q3-Zahlen über Abschriften der Pressemitteilung (Tier 3), AZ-Volumen nur über Sekundärbericht zur SEC-Anlage (Original nicht gelesen), Short-Quote fünf Monate alt, keine Wochenhistorie im Dashboard (MA200-Richtung unbekannt), stockanalysis- und finviz-Seiten heute nicht abrufbar; Aktienanzahl (~182 Mio.) nur aus Börsenwert/Kurs abgeleitet.",
+   "quellen": [
+    "https://www.earningswhispers.com/article/TEM/2611028645",
+    "https://oncodaily.com/industry/astrazeneca-tempus-ai-635706",
+    "https://www.quiverquant.com/news/Tempus+AI+Stock+Short+Interest+Falls+to+33.94%25"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Tempus besitzt einen der größten verknüpften Datensätze aus Gen- und Klinikdaten in der Onkologie; mehr Tests liefern mehr Daten, was Lizenzen an Pharma wertvoller macht (Netzwerkeffekt). Der Burggraben ist aber nicht exklusiv: Foundation Medicine (Roche), Guardant, Flatiron und Pharma-eigene Datensätze konkurrieren, und KI-Modelle werden billiger. Ob das Datengeschäft hohe Margen dauerhaft liefert, ist noch nicht bewiesen; das Diagnostikgeschäft ist margenschwach und erstattungsabhängig.",
+ "pre_mortem": [
+  "Wachstum des Datengeschäfts fällt unter 20 %, weil Pharmakunden Budgets kürzen – das Bewertungsmultiple halbiert sich",
+  "Wandelanleihen und hohe Aktienvergütung verwässern weiter, eine neue Kapitalmaßnahme kommt",
+  "Neuer Short-Report oder Erstattungskürzung bei Tests trifft eine stark leerverkaufte, volatile Aktie"
+ ],
+ "bull_bedingungen": [
+  "Daten- und Anwendungsumsatz wächst weiter über 30 % mit neuen Großverträgen",
+  "bereinigtes EBITDA steigt 2027 deutlich und Free Cashflow wird positiv",
+  "KI-Gesundheitswerte werden wieder hoch bewertet (Short-Eindeckung)"
+ ],
+ "gegenthese": "Tempus ist im Kern ein Labor-Diagnostiker mit 75 % Testumsatz, der wie ein KI-Softwareunternehmen bewertet wird; die bereinigten Gewinne entstehen erst nach Abzug hoher Aktienvergütung. Die gefeierten Pharma-Deals sind gemessen am Umsatz klein und werden als Stimmungsnachrichten überbewertet.",
+ "kill_kriterien": [
+  "Schlusskurs unter 54,04 $ (Tief vom 20.11.) – Erholung gescheitert, Ziel Richtung 52-Wochen-Tief 40,77 $",
+  "Ausblick 2027 (Ende Februar) mit Umsatzwachstum unter 18 % oder gesenktem EBITDA-Ziel",
+  "Neue Kapitalerhöhung oder Wandelanleihe über 10 % des Börsenwerts",
+  "Positiv-Kipp: Free Cashflow positiv und Datengeschäft > 35 % Wachstum über zwei Quartale"
+ ],
+ "bias_check": "Die KI-Story und die Namen AstraZeneca/BMS wirken stark (Story-Bias). Ich habe die tatsächlichen Beträge gesucht und gefunden, dass sie klein sind. Gleichzeitig nicht zu viel in die alte Short-Quote gelegt, da sie fünf Monate alt ist.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-23",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen 2026, Termin geschätzt (Vorjahr 24.2.)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 19,
+   "annahmen": {
+    "umsatz_mrd_2027": 1.75,
+    "multiple": "EV/Umsatz 2,5",
+    "nettoschulden_mrd": 0.6,
+    "aktien_mio": 195,
+    "verwaesserung": "~7 % (Aktienvergütung, teilweise Wandlung)",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Datengeschäft bricht ein, Erstattungskürzung oder Short-Report, Bewertung fällt auf Diagnostik-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 40,
+   "annahmen": {
+    "umsatz_mrd_2027": 1.85,
+    "multiple": "EV/Umsatz 4,5",
+    "nettoschulden_mrd": 0.55,
+    "aktien_mio": 192,
+    "verwaesserung": "~5 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Wachstum sinkt auf ~15 %, Multiple nähert sich anderen Diagnostik-Werten.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 64,
+   "annahmen": {
+    "umsatz_mrd_2027": 1.95,
+    "multiple": "EV/Umsatz 6,5",
+    "nettoschulden_mrd": 0.5,
+    "aktien_mio": 190,
+    "verwaesserung": "~4 % (Aktienvergütung)",
+    "eurusd": 1.09,
+    "hinweis": "Umsatzprognose 2026 1,60 Mrd. $; 2027 +22 % (Schätzung); heute EV/Umsatz 2026 ~7,4"
+   },
+   "ausloeser": "Wachstum ~22 %, leicht steigende Profitabilität, Multiple sinkt etwas.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 100,
+   "annahmen": {
+    "umsatz_mrd_2027": 2.05,
+    "multiple": "EV/Umsatz 9,5",
+    "nettoschulden_mrd": 0.4,
+    "aktien_mio": 190,
+    "verwaesserung": "~4 %",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Datengeschäft beschleunigt mit neuen Großverträgen, KI-Gesundheit wieder gefragt, Leerverkäufer decken ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Tradegate, L&S, Frankfurt (WKN-Kürzel F3M laut stockanalysis-Suchtreffer; nicht einzeln geprüft); Spread meist 0,3–0,8 % (Schätzung) – möglichst zu US-Handelszeiten ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.earningswhispers.com/article/TEM/2611028645",
+   "titel": "Tempus Q3 2026: Umsatz +23 %, Prognose angehoben",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 411,5 Mio. $, Daten +33 %, bereinigtes EBITDA 25,6 Mio. $, Cash 854 Mio. $, Wandelanleihen 1,17 Mrd. $ plus 176 Mio. $ Wandel-Schuldschein.",
+   "gegenargument": "Verlust wird durch Buchgewinne auf Wertpapiere geschönt; Aktienvergütung bleibt hoch."
+  },
+  {
+   "url": "https://grafa.com/en/news/united-states/tempus-ai-q3-2026-revenue-rises-23-percent-raises-guidance",
+   "titel": "Grafa: Tempus Q3 schlägt Erwartungen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Jahresprognose auf 1,60–1,605 Mrd. $ angehoben, EBITDA-Ziel ~65 Mio. $ unverändert.",
+   "gegenargument": "Kaum über dem Konsens (409 Mio. $); nur bereinigte Größen."
+  },
+  {
+   "url": "https://www.tempus.com/news/pr/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astra-zeneca/",
+   "titel": "Tempus: AstraZeneca verlängert Onkologie-Kooperation bis 2031",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Fünfjährige Verlängerung ab 1.1.2027 mit Datenzugang, Lens-Plattform, Studienvermittlung und Tests.",
+   "gegenargument": "Mitteilung nennt keinen Betrag; Verlängerung bestehender Kunden ist kein Neugeschäft."
+  },
+  {
+   "url": "https://oncodaily.com/industry/astrazeneca-tempus-ai-635706",
+   "titel": "OncoDaily: 200 Mio. $ laut SEC-Anlage",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "AstraZeneca verpflichtet sich zu 200 Mio. $ über fünf Jahre (Ziel 40 Mio. $, mindestens 32 Mio. $ pro Jahr), mit Kündigungsrecht.",
+   "gegenargument": "Gemessen am Jahresumsatz von 1,6 Mrd. $ nur rund 2,5 %; SEC-Original nicht selbst gelesen."
+  },
+  {
+   "url": "https://www.tempus.com/news/tempus-announces-new-strategic-collaboration-with-recursion-to-advance-therapeutic-development/",
+   "titel": "Tempus startet Onkologie-Datenangebot Arc (8.12.)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Neues Produkt mit Längsschnitt-Klinikdaten und KI-Vorhersagen für die Medikamentenentwicklung.",
+   "gegenargument": "Keine Preise, Kunden oder Umsatzziele; Produktstart ist kein Umsatz."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Tempus+AI+Stock+Short+Interest+Falls+to+33.94%25",
+   "titel": "Short-Quote 33,9 % (Stichtag 30.6.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Rund ein Drittel des Streubesitzes leerverkauft, knapp 5 Tage zur Deckung.",
+   "gegenargument": "Fünf Monate alt; hohe Short-Quote kann auch Short-Squeezes auslösen."
+  },
+  {
+   "url": "https://www.trefis.com/articles/626094/tempus-ai-stock-extends-a-6-day-losing-streak-to-a-25-loss/2026-11-18",
+   "titel": "Trefis: Sechs Verlusttage, −25 % (bis 17.11.)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Verlust von rund 3,8 Mrd. $ Börsenwert in sechs Tagen ohne konkrete Firmennachricht.",
+   "gegenargument": "Seitdem teilweise aufgeholt (62,25 $ am 9.12.)."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/securities-law/tempus-investor-drops-lawsuit-levying-short-seller-accusations",
+   "titel": "Bloomberg Law: Sammelklage nach Short-Report zurückgezogen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Die Anlegerklage wegen angeblich überzeichneter KI-Fähigkeiten wurde im November 2025 vom Kläger fallengelassen.",
+   "gegenargument": "Die Vorwürfe des Short-Sellers (Spruce Point, 2025) sind damit nicht inhaltlich widerlegt."
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/why-tempus-tem-down-112-last-earnings-report",
+   "titel": "Zacks: Schätzungen nach Q1 deutlich gesenkt (Juni 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Konsensschätzung nach den Q1-Zahlen um rund 50 % gesenkt, Rang 'Halten'.",
+   "gegenargument": "Veraltet; nach Q3 hob Tempus die Prognose an."
+  }
+ ],
+ "negativ_suche": [
+  "Tempus AI short seller OR downgrade OR lawsuit OR dilution 2026",
+  "Why Tempus AI stock fell November 2026",
+  "\"Tempus AI\" short interest November 2026 percent of float"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These sind über Tier-1-Quellen belegt: AstraZeneca-Verlängerung bis 2031 (Tempus-Mitteilung 25.11.; Volumen 200 Mio. $ über fünf Jahre laut Bericht zur SEC-Anlage) und die BMS-Datenkooperation (im Q3-Bericht erwähnt). Daraus folgt aber kein Kaufargument: der AZ-Vertrag macht rund 2,5 % des Umsatzes aus, Arc hat keine Finanzangaben, und die im Risiko genannten Punkte (Verluste nach Aktienvergütung, hohe Bewertung, starke Schwankung) bestätigen sich."
+ },
+ "selbstkritik": "Q3-Zahlen und AZ-Volumen nicht im SEC-Original gelesen (Seiten gesperrt), Short-Quote veraltet, Aktienanzahl nur abgeleitet, Termin der Q4-Zahlen geschätzt. Ohne Wochenhistorie fehlt die Trendrichtung der 200-Tage-Linie. Die Dashboard-Meldung zu Arc verlinkt eine URL mit 'recursion' im Pfad, der Inhalt ist aber die Arc-Mitteilung."
+}

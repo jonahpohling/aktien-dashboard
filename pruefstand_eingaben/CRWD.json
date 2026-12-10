@@ -1,0 +1,279 @@
+{
+ "symbol": "CRWD",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Starkes Geschäft, aber sehr teuer und durch die Zscaler-Übernahme per Aktientausch kommen rund 19 % neue Aktien hinzu – jetzt nicht kaufen, nur bei einem deutlichen Rücksetzer in Tranchen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 10,
+   "begruendung": "Kurs 33,6 % über der steigenden 200-Tage-Linie und knapp über der 50-Tage-Linie (243,92 $), Golden Cross intakt, höhere Tagestiefs. Abzüge: keine höheren Wochentiefs, 3-Monats-Rückstand von 9,7 Prozentpunkten zum Sektor im Dashboard, Volatilität steigt (69,8 % gegenüber 62,5 % im Jahresmittel) mit Ereignistagen von −9 % (Deal, 23.11.), +13,5 % (Post-Quanten, 3.12.) und −8 % (7.12.).",
+   "quellen": [
+    "https://www.marketbeat.com/articles/crowdstrikes-44b-zscaler-bet-why-wall-street-sold-the-news/",
+    "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "Börsenwert rund 254 Mrd. $ bei erwartetem Jahresumsatz 6,08 Mrd. $ (Guidance GJ27): EV/Umsatz rund 40, Forward-KGV 160–173, Free-Cashflow-Rendite unter 1 %. Die Rule of 40 (Umsatzwachstum plus FCF-Marge) ist mit 28 + 30 = 58 stark, rechtfertigt aber nicht jedes Multiple. Der Konsens-Kursziel-Schnitt (251 $ laut stockanalysis am 6.12., 242 $ laut MarketBeat) liegt praktisch auf Kursniveau. Positiv: CrowdStrike bezahlt Zscaler (rund 52-faches Forward-KGV) mit eigener, viel teurerer Aktie – je Aktie steigt der Umsatzanteil.",
+   "quellen": [
+    "https://stockanalysis.com/stocks/crwd/statistics",
+    "https://www.marketbeat.com/articles/crowdstrikes-44b-zscaler-bet-why-wall-street-sold-the-news/",
+    "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 GJ27 (bis 31.10.): Umsatz 1,58 Mrd. $ (+28 %), ARR 6,26 Mrd. $ (+27 %), Rekord-Netto-Neu-ARR 419 Mio. $, Free Cashflow 474 Mio. $ (30 % Marge), Nettoliquidität rund 4,5 Mrd. $. Abzüge: GAAP-EPS nur 0,02 $ gegenüber bereinigt 0,34 $ (hohe aktienbasierte Vergütung), Aktienanzahl +3,8 % zum Vorjahr, Deal bringt rund 16 % Verwässerung (Altaktionäre halten danach 84,1 %) und das größte Integrationsprojekt der Firmengeschichte.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+    "https://stockanalysis.com/stocks/crwd/statistics"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Am 23.11. Ausblick für das Netto-Neu-ARR-Wachstum um 10,6 Prozentpunkte auf 45 % angehoben; am 7.12. hoben Piper Sandler, Wedbush und Mizuho ihre Kursziele auf je 300 $. Dagegen: CEO Kurtz verkaufte am 3.12. Aktien für 5 Mio. $ (ob nach 10b5-1-Plan, unklar), Insider verkauften im Jahr zusammen rund 140 Mio. $. Short-Quote niedrig (2,2 % des Streubesitzes, 2,4 Tage zur Deckung; Stichtag nicht angegeben).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM",
+    "https://www.webull.com/news/16046612891829248",
+    "https://stockanalysis.com/stocks/crwd/statistics"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Rückenwind durch den NSA-Aufruf zu quantensicherer Verschlüsselung und KI-Sicherheit, Sektorstimmung positiv – aber erkennbar überfüllt (Fortinet +130 % seit Jahresbeginn, Sektor fiel am 7.12. um 7–8 %). Langlaufender Wachstumswert, daher zinssensitiv. Kartellrecht: USA laut Forrester eher unkritisch, EU/UK und Investitionsprüfungen können die Frist verlängern oder Zusagen zur Offenheit für Konkurrenzprodukte erzwingen. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.forrester.com/blogs/crowdstrike-and-zscaler-the-pre-black-friday-43-billion-deal/",
+    "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten Wochen; Q4-Zahlen voraussichtlich Anfang März 2027 (Schätzung nach Vorjahresmuster). Deal-Prozess läuft bis zum zweiten Halbjahr GJ28 (ca. Aug. 2027–Jan. 2028): S-4, Zscaler-Abstimmung (34 % per Stimmbindung zugesagt), Behördenfreigaben. Hohe Ereignis-Schwankung (drei Tage mit 8–14 % in drei Wochen) spricht für Tranchen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+    "https://www.forrester.com/blogs/crowdstrike-and-zscaler-the-pre-black-friday-43-billion-deal/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Deal- und Quartalszahlen direkt aus den 8-K-Anlagen (Tier 1). Bilanz- und Short-Daten nur aus stockanalysis (Tier 3, Stand 6.12.), Insider-Verkauf nur aus Sekundärquelle (Form 4 nicht gelesen), Grund des Rückgangs am 7.12. nicht geklärt (Yahoo-Artikel nicht abrufbar). 4:1-Aktiensplit 2026 (8-K vom 3.6.) – Kennzahlen im Dashboard sind splitbereinigt. Nur 54 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://stockanalysis.com/stocks/crwd/statistics",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000022/crwd-20260603.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "CrowdStrike hat mit dem Falcon-Agenten einen breiten Burggraben aus Wechselkosten und Datenvorteil; Zscaler bringt das fehlende Netzwerk-/SASE-Standbein und rund 8.000 Neukunden. Der Plattform-Trend (Kunden bündeln Anbieter) spricht dafür, Palo Alto und Microsoft greifen aber denselben Markt an. Risiko: eine fehlerhafte Aktualisierung könnte künftig Endgerät und Netzwerkzugang gleichzeitig treffen (vgl. Ausfall Juli 2024); das Management hat noch nie eine Übernahme dieser Größe integriert.",
+ "pre_mortem": [
+  "Wachstum des Netto-Neu-ARR enttäuscht bei den Q4-Zahlen, der Markt zieht das Multiple von ~40-fachem auf ~15-fachen Umsatz zusammen wie bei anderen Software-Werten nach Wachstumsdellen",
+  "Integration Zscaler stockt (Kundenabwanderung zu Palo Alto in der Übergangsphase, Auflagen von EU/UK), Synergien von 1 Mrd. $ Umsatz werden angezweifelt",
+  "Sektorweite Gewinnmitnahmen nach dem Post-Quanten-Hype bei steigenden Zinsen"
+ ],
+ "bull_bedingungen": [
+  "Netto-Neu-ARR-Wachstum bleibt bei ~45 % und Q4-Ausblick für GJ28 übertrifft den Konsens",
+  "Kartellfreigaben ohne harte Auflagen bis Mitte 2027",
+  "Bewertungsmultiple bleibt trotz langsameren Gesamtwachstums der kombinierten Firma auf heutigem Niveau"
+ ],
+ "gegenthese": "Bei einem 40-fachen Umsatz ist ein perfekter Verlauf schon bezahlt; die kombinierte Firma wächst langsamer als CrowdStrike allein und ist zwei Jahre lang mit Integration beschäftigt. Insider verkaufen laufend, und der Konsens sieht auf Kursniveau kaum Aufwärtspotenzial.",
+ "kill_kriterien": [
+  "Schlusskurs unter 206,74 $ (Wochentief vom 11.09.) – Aufwärtsstruktur gebrochen",
+  "Senkung des Netto-Neu-ARR- oder Umsatzausblicks bei den Q4-Zahlen (voraussichtlich Anfang März 2027)",
+  "Vertiefte Kartellprüfung in EU oder UK mit Auflagen, die Bündelung in Falcon Flex einschränken, oder Abbruch des Deals",
+  "Neuer großflächiger Ausfall durch ein fehlerhaftes Update"
+ ],
+ "bias_check": "Recency-Gefahr: die Aktie hat sich in einem Jahr fast verdoppelt (+91 %) und der Post-Quanten-Rummel ist frisch. Die Kurszielanhebungen kamen aus dem Hype-Umfeld (Tier 3). Ich habe das Qualitätsprofil hoch, die Bewertung aber bewusst niedrig gewichtet; der Deal ist per Aktie eher umsatzsteigernd, deshalb nicht als reines Verwässerungsnegativ gezählt.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen GJ2027, Termin geschätzt (Vorjahresmuster Anfang März)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 126,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 12.4,
+    "multiple": "EV/Umsatz 12",
+    "netto_cash_mrd": 6,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % Aktien durch Deal (1,135 CRWD je ZS-Aktie, Altaktionäre 84,1 %), dazu ~3 % Vergütung",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Wachstumsdelle bei den Q4-Zahlen plus Integrationssorgen: Multiple fällt auf Niveau reifer Sicherheitsanbieter.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 267,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 13.1,
+    "multiple": "EV/Umsatz 24,5",
+    "netto_cash_mrd": 7,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % durch Deal eingerechnet",
+    "eurusd": 1.09,
+    "hinweis": "CRWD ~9,0 Mrd. $ + ZS ~4,1 Mrd. $ Umsatz der nächsten 12 Monate Ende 2027 (Schätzung); heute EV/Umsatz-NTM ~34"
+   },
+   "ausloeser": "Wachstum läuft wie angekündigt, Deal kommt durch, Multiple sinkt mit dem langsameren Gesamtwachstum.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 388,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 13.8,
+    "multiple": "EV/Umsatz 34",
+    "netto_cash_mrd": 8,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % durch Deal eingerechnet",
+    "eurusd": 1.09
+   },
+   "ausloeser": "Post-Quanten- und KI-Sicherheitswelle hält an, Synergien zeigen sich früh, Multiple bleibt auf heutigem Niveau.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": "Spanne Bear–Bull entspricht rund 0,8 Jahres-σ. Die gemessene Volatilität (69,8 % aus nur 53 Tagesrenditen) ist durch drei Sonder-Ereignistage (Deal −9 %, Post-Quanten +13,5 %, −8 %) aufgebläht; das Einjahresmittel liegt bei 62,5 %. Ein noch tieferer Bear-Fall (EV/Umsatz < 12) läge unter dem Niveau profitabler Sicherheitsanbieter, ein höherer Bull über dem heutigen Multiple trotz langsameren Wachstums – beides halte ich für weniger plausibel als die gewählten Eckpunkte.",
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps meist unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+   "titel": "8-K: CrowdStrike übernimmt Zscaler für 43,9 Mrd. $ in Aktien",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "1,135 CRWD-Aktien je Zscaler-Aktie (34 % Prämie zum 20.11.), Altaktionäre halten danach 84,1 %, Abschluss im zweiten Halbjahr GJ28, Synergieziele 1 Mrd. $ Umsatz und 500 Mio. $ Kosten.",
+   "gegenargument": "Synergieziele sind Unternehmensaussagen; Abbruchgebühren und Kartellrisiko werden in der Mitteilung nicht beziffert."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+   "titel": "8-K: Q3 GJ27 – Umsatz +28 %, Rekord-Netto-Neu-ARR",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,58 Mrd. $, ARR 6,26 Mrd. $ (+27 %), FCF-Marge 30 %, Jahresausblick Umsatz 6,08 Mrd. $ und bereinigtes EPS 1,28 $.",
+   "gegenargument": "GAAP-Gewinn fast null; die bereinigten Zahlen klammern hohe Aktienvergütung aus."
+  },
+  {
+   "url": "https://www.marketbeat.com/articles/crowdstrikes-44b-zscaler-bet-why-wall-street-sold-the-news/",
+   "titel": "MarketBeat: Warum die Wall Street den Deal verkaufte",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursabschlag vorbörslich über 7 % wegen Verwässerung, Integrationsrisiko und langer Abschlussfrist; Konsens-Kursziel 242 $.",
+   "gegenargument": "Kursreaktion ist inzwischen mehr als aufgeholt; Konsenszahl ohne Datum."
+  },
+  {
+   "url": "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall",
+   "titel": "TIKR: Teure Aktie als Währung für günstigeren Zukauf",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "CrowdStrike zahlt rund das 52-fache Forward-KGV von Zscaler mit eigener Aktie zum ~150-fachen; Zscaler-Aktionäre erhalten 16 % der Firma für rund 40 % des gemeinsamen ARR.",
+   "gegenargument": "Artikel enthält eine Korrektur zu den Kursangaben; Zahlen nicht alle belegt."
+  },
+  {
+   "url": "https://www.forrester.com/blogs/crowdstrike-and-zscaler-the-pre-black-friday-43-billion-deal/",
+   "titel": "Forrester: Kartell- und Integrationsrisiken des Deals",
+   "quelle_tier": 2,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "US-Freigabe wahrscheinlich, EU/UK kritischer; eher Interoperabilitäts-Auflagen als ein Verbot; Integrationsrisiko bei Rechenzentren und Kundenvertrauen.",
+   "gegenargument": "Analysehaus mit Kundeninteressen auf der Käuferseite, keine juristische Prognose."
+  },
+  {
+   "url": "https://www.csoonline.com/article/4252013/crowdstrike-buys-missing-network-piece-in-43-9b-zscaler-deal.html",
+   "titel": "CSO Online: Analystenstimmen zum Zscaler-Kauf",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "IDC und Greyhound sehen begrenzten Mehrwert gegenüber der bestehenden Partnerschaft und warnen vor gemeinsamen Ausfallpunkten.",
+   "gegenargument": "Sicht von IT-Einkäufern, nicht von Investoren."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM",
+   "titel": "Stocktwits: Kurszielanhebungen auf 300 $ (7.12.)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Piper Sandler, Wedbush und Mizuho heben ihre Ziele auf je 300 $ wegen Post-Quanten-Nachfrage und Zscaler-Integration.",
+   "gegenargument": "Anhebungen nach starkem Kursanstieg folgen oft dem Kurs; die Aktie fiel am selben Tag um rund 7–8 %."
+  },
+  {
+   "url": "https://www.webull.com/news/16046612891829248",
+   "titel": "CEO Kurtz verkauft Aktien für 5 Mio. $ (3.12.)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurtz verkaufte am 3.12. Aktien für 5 Mio. $; sieben Insider verkauften im Jahr zusammen rund 140 Mio. $.",
+   "gegenargument": "Ein Großteil der Verkäufe lief über vorab festgelegte Pläne; im Verhältnis zum Besitz klein."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/crwd/statistics",
+   "titel": "stockanalysis: Kennzahlen CRWD (Stand 6.12.)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "1,03 Mrd. Aktien (+3,8 %), Nettoliquidität 4,5 Mrd. $, FCF 1,8 Mrd. $ (12 Monate), Short-Quote 2,2 %, Konsensziel 251 $.",
+   "gegenargument": "Datenportal, Stichtag der Short-Daten nicht angegeben."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000022/crwd-20260603.htm",
+   "titel": "8-K vom 3.6.2026: 4:1-Aktiensplit (nur Suchtreffer)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "CrowdStrike kündigte 2026 einen Aktiensplit 4:1 an; ältere Kursziele (z. B. 700 $) sind nicht mit heutigen Kursen vergleichbar.",
+   "gegenargument": "Dokument selbst nicht gelesen, nur Titel mehrerer übereinstimmender Suchtreffer."
+  }
+ ],
+ "negativ_suche": [
+  "CrowdStrike lawsuit OR short seller OR insider selling December 2026",
+  "CrowdStrike stock Zscaler deal analysts downgrade dilution antitrust reaction",
+  "CrowdStrike Zscaler merger antitrust HSR second request FTC regulatory review",
+  "CrowdStrike short interest days to cover November 2026"
+ ],
+ "selbstkritik": "Die Ursache des Rückgangs am 7.12. konnte ich nicht direkt lesen (Yahoo-Artikel gesperrt). Der Abschlusstermin der Q4-Zahlen ist geschätzt. Der kombinierte Umsatz und die Nettoliquidität nach dem Deal sind eigene Schätzungen; Zscaler-Bilanz (inkl. Wandelanleihen) nicht geprüft. Szenarien liegen etwas enger als 0,9 σ (begründet). Ob Abbruchgebühren vereinbart sind, blieb offen (S-4 noch nicht gelesen)."
+}

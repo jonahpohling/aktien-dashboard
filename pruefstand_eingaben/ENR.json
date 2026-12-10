@@ -3,55 +3,250 @@
  "risikoklasse": "wachstum",
  "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Rekordjahr und Aktienrückkäufe, aber Kurs 16 % unter fallender 200-Tage-Linie, Gewinnziel 2027 unter den Erwartungen und mehrere gesenkte Kursziele.",
+ "urteil_kurz": "Jetzt nicht kaufen: Rekordjahr und hohe Rückkäufe, aber der Kurs liegt 14 % unter der fallenden 200-Tage-Linie ohne höheres Tief, und die meisten Kursziele wurden zuletzt gesenkt.",
  "teilscores": {
-  "p1_trend": {"punkte": 3, "begruendung": "Kurs 126,48 € liegt 15,9 % unter der fallenden 200-Tage-Linie (150,41 €) und unter der 50-Tage-Linie (129,93 €); Wochentiefs fallen (147 → 140 → 118 €), das jüngste Tagestief (112,46 € am 25.11.) lag unter dem vorherigen. Die Volatilität (62 % p. a.) ist im Abwärtstrend deutlich über dem 1-Jahres-Mittel (42 %) – Warnsignal. Relative Stärke zum Sektor über 3 Monate +7 Pp. ist der einzige Lichtblick.", "quellen": []},
-  "p2_bewertung": {"punkte": 11, "begruendung": "Forward-KGV 19,7 entspricht genau dem Sektor-Median; bei 14–16 % Umsatzwachstum und Margenausbau bis 2030 (Ziel 20–22 %) nicht teuer. Zyklus-Falle: Barclays (Underweight, 7.7.) und GLJ sehen den Gasturbinen-Auftragszyklus nahe dem Hoch – dann wäre das heutige KGV zu hoch, nicht zu niedrig.", "quellen": ["https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html", "https://en.ilsole24ore.com/art/siemens-energy-heavyweight-in-frankfurt-barclays-multiples-set-to-fall-AJISMXB"]},
-  "p3_qualitaet_bilanz": {"punkte": 15, "begruendung": "GJ 2026: Umsatz 44,2 Mrd. € (+15,5 %), Ergebnis vor Sondereffekten 5,49 Mrd. € (Marge 12,4 %), Free Cashflow vor Steuern 8,8 Mrd. €, Auftragsbestand 164 Mrd. €, Gamesa bei Break-even. 3,1 Mrd. € Rückkäufe 2026, bis zu 9 Mrd. € bis 2030 – Aktienanzahl sinkt. Lücke: Nettoliquidität nicht verifiziert; Gamesa-Marge (0,1 %) bleibt dünn.", "quellen": ["https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"]},
-  "p4_revisionen_news": {"punkte": 4, "begruendung": "Nettogewinnziel GJ 2027 ~5 Mrd. € liegt rund 10 % unter dem Konsens (~5,5 Mrd. €), Q4-Auftragseingang (14,82 Mrd. €) verfehlte die Schätzung. Kursziele überwiegend gesenkt (Goldman 212→200 €, Redburn 190→165 €, Baader 200→196 €); dagegen JPMorgan 245→250 €, Hochstufungen durch Oddo und Redburn. Insider-Transaktionen nicht geprüft.", "quellen": ["https://www.kapitalmarktexperten.de/siemens-energy-aktie-rekordjahr-vorsichtiger-gewinnausblick/", "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus", "https://www.boerse-express.com/news/articles/siemens-energy-aktie-der-ganz-grosse-tag-969695"]},
-  "p5_makro_sektor": {"punkte": 5, "begruendung": "Langfristige Stromnachfrage intakt, aber der Markt preist KI-Skepsis (begrenzte Preismacht bei Rechenzentrums-Ausrüstung laut Barclays) und Überkapazitätssorgen bei Gasturbinen (Redburn halbierte am 4.12. das Ziel für GE Vernova, Sektor gemischt). Fed (9.12.) und EZB (17.12.) erwartet mit Zinserhöhungen; Handel in EUR, aber erheblicher Dollar-Umsatzanteil.", "quellen": ["https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus", "https://www.wallstreet-online.de/nachricht/21377055-aktie-halbierung-schock-prognose-konkurrent-siemens-energy"]},
-  "p6_ereignisrisiko": {"punkte": 7, "begruendung": "Am 10.12. erscheint laut WpHG-Vorabbekanntmachung nur der formale Geschäftsbericht 2026; die Kennzahlen sind seit 11.11. bekannt, Überraschungspotenzial daher gering. Der Termin in termine.json ist als „Jahreszahlen“ irreführend. Nächste echte Zahlen (Q1 GJ 2027) vermutlich Februar 2027, Datum nicht verifiziert.", "quellen": ["https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Pre-announcement-of-a-financial-report-according-to-articles-114---117-WpHG-425962bf-2a75-4a35-9f71-1ed6888af6d4"]},
-  "p7_datenlage": {"punkte": 10, "begruendung": "Kennzahlen konsistent (KGV aus Kurs/EPS stimmt); Kernzahlen aus der IR-Mitteilung (Tier 1) und der Börsen-Zeitung (Tier 2). Kursziele überwiegend aus Tier-3-Portalen; Nettoliquidität nicht gefunden; die Quelle des Termins (Investing.com) war nicht abrufbar.", "quellen": []}
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 9.12.: 128,70 €, 14,3 % unter der fallenden 200-Tage-Linie (150,22 €; Steigung −2,4 %) und knapp unter der 50-Tage-Linie (129,65 €). Wochentiefs fallen (147,44 → 140,20 → 118,10 €), das letzte Tagestief (112,46 € am 25.11.) lag unter dem vorherigen (113,84 €). Erholung bis 133,38 € (3.12.) wieder abgegeben. Volatilität 62 % p. a. gegenüber 42 % im 1-Jahres-Mittel – Warnsignal. Einziger Lichtblick: 3 Monate +8 Pp. besser als der Sektor.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Forward-KGV 20,1 entspricht dem Sektor-Median (20,0). Auf den Nettogewinn-Ausblick GJ 2027 (~5 Mrd. €) und den Börsenwert (110 Mrd. €) ergibt sich ein KGV von rund 22 – bei 14–16 % Wachstum und Margenziel 20–22 % bis 2030 nicht teuer, aber auch nicht billig. Zyklus-Falle: Barclays (Underweight) sieht den Gasturbinen-Auftragszyklus nahe dem Hoch.",
+   "quellen": [
+    "https://oilprice.com/Company-News/Siemens-Energy-Targets-22-Margin-as-Annual-Profit-Jumps-145.html",
+    "https://en.ilsole24ore.com/art/siemens-energy-heavyweight-in-frankfurt-barclays-multiples-set-to-fall-AJISMXB"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "GJ 2026: Umsatz 44,2 Mrd. € (+15,5 % vergleichbar), Nettogewinn 4,13 Mrd. € (+145 %), Free Cashflow vor Steuern 8,8 Mrd. €, Auftragseingang 68,1 Mrd. €, Auftragsbestand 164 Mrd. € (davon ~71 Mrd. € Service); ~85 % des Umsatzes 2027 sind laut Bericht schon durch Aufträge gedeckt. 3,1 Mrd. € Rückkäufe 2026, bis zu 9 Mrd. € bis 2030 – Aktienanzahl sinkt. Lücken: Nettoliquidität nicht verifiziert (IR-Seite heute nicht abrufbar), Gamesa nur bei Break-even.",
+   "quellen": [
+    "https://oilprice.com/Company-News/Siemens-Energy-Targets-22-Margin-as-Annual-Profit-Jumps-145.html",
+    "https://www.boersennews.de/nachrichten/artikel/boersennews/siemens-energy-steigt-fast-4-prozent-hohe-erwartungen-und-risiken/5378733/",
+    "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Gewinnziel GJ 2027 (~5 Mrd. €) lag im November rund 10 % unter dem Konsens. Seither Kursziele überwiegend gesenkt: Redburn 190→165 € (4.12.), Citi 185→162 € (2.12., aber hochgestuft auf Kaufen), Metzler 205→195 €; DZ Bank Halten mit fairem Wert 157 € (19.11.). Gegenläufig: Bank of America 220→250 € (1.12., nimmt eigene Senkung vom 12.11. zurück). Eine gemessene EPS-Revisionsreihe fehlt; Insider-Transaktionen nicht geprüft.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/siemens-energy-aktie-prognose-geschaeftsbericht-am-10-dezember-ki-angst-und",
+    "https://aktiencheck.de/artikel/siemens-energy-aktie-prognose-bank-of-america-hebt-das-kursziel-auf-250-euro",
+    "https://www.boersennews.de/nachrichten/artikel/boersennews/siemens-energy-steigt-fast-4-prozent-hohe-erwartungen-und-risiken/5378733/",
+    "https://www.kapitalmarktexperten.de/siemens-energy-aktie-rekordjahr-vorsichtiger-gewinnausblick/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Strombedarf (Rechenzentren, Netze) langfristig intakt, GE Vernova meldet starke Aufträge. Gegenwind: KI-Skepsis bei Rechenzentrums-Ausrüstern, Sorge vor Gasturbinen-Überkapazitäten, chinesische Konkurrenz im Wind. EZB entscheidet am 17.12.; Handel in EUR, aber erheblicher Dollar-Umsatzanteil. Umbenennung in Omterra (Lizenz mit Siemens bis 2030, Gebühren bis 1,2 % des Umsatzes) ohne erkennbaren Bewertungseffekt.",
+   "quellen": [
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+    "https://www.boersen-zeitung.de/unternehmen-branchen/aus-siemens-energy-wird-omterra"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "begruendung": "Heute (10.12.) erscheint laut WpHG-Vorabbekanntmachung nur der formale Geschäftsbericht; die Eckzahlen sind seit 11.11. bekannt, Überraschungspotenzial gering (Details zu Segmenten und Risiken möglich). Der Eintrag „Jahreszahlen“ in termine.json ist daher irreführend. Nächste Quartalszahlen (Q1 GJ 2027) voraussichtlich Februar 2027, Datum unbestätigt.",
+   "quellen": [
+    "https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Pre-announcement-of-a-financial-report-according-to-articles-114---117-WpHG-425962bf-2a75-4a35-9f71-1ed6888af6d4",
+    "https://aktiencheck.de/artikel/siemens-energy-aktie-prognose-geschaeftsbericht-am-10-dezember-ki-angst-und"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Kennzahlen konsistent (KGV aus Kurs/EPS stimmt). Kernzahlen aus Tier-1 (WpHG-Mitteilung, IR-Mitteilung aus der Vorprüfung) und Tier-2 (Börsen-Zeitung); Kursziele nur aus Tier-3-Portalen. Die IR-Seite leitet inzwischen auf omterra.com um und war heute nicht abrufbar; Nettoliquidität und Short-Interest nicht gefunden; Termin-Quelle (Investing.com) nicht abrufbar. Nur 54 Tageskurse.",
+   "quellen": []
+  }
  },
- "ko_kriterien": ["Fallendes Messer: Kurs 15,9 % unter fallender 200-Tage-Linie, tiefere Tiefs, Gewinnziel 2027 unter Konsens (negative Revisionen)"],
- "langfrist": "Siemens Energy ist einer von drei großen Gasturbinen-Herstellern weltweit und stark im Netzgeschäft – ein Oligopol mit hohen Eintrittsbarrieren und 164 Mrd. € Auftragsbestand. Das Management hat 2025/26 die Ziele erfüllt und Gamesa stabilisiert. Gegen das Modell spricht die Zyklik: Wenn der Gaskraftwerks- und Rechenzentrumsboom abflacht, sinken Preise und Margen, und Gamesa bleibt ein Risiko.",
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 14,3 % unter fallender 200-Tage-Linie, kein höheres Tief, Gewinnziel 2027 unter Konsens und überwiegend gesenkte Kursziele (negative Revisionen)"
+ ],
+ "langfrist": "Siemens Energy (künftig Omterra) ist einer von drei großen Gasturbinen-Herstellern und stark im Netzgeschäft – ein Oligopol mit hohen Eintrittsbarrieren und 164 Mrd. € Auftragsbestand, davon ein großer, stabiler Serviceanteil. Das Management hat 2025/26 die Ziele erfüllt, Gamesa stabilisiert und schüttet viel aus. Dagegen spricht die Zyklik: Flacht der Gaskraftwerks- und Rechenzentrumsboom ab, sinken Preise und Margen; Gamesa bleibt ein Risiko, im Wind wächst die chinesische Konkurrenz.",
  "pre_mortem": [
-  "Gasturbinen-Auftragszyklus kippt (Überkapazitäten, Preisdruck), Analysten senken Margenerwartungen deutlich",
-  "KI-Rechenzentrums-Investitionen werden gekürzt, Bewertung der ganzen Strom-Ausrüster-Gruppe sinkt (wie bei GE Vernova)",
-  "Neue Qualitäts- oder Kostenprobleme bei Siemens Gamesa"
+  "Gasturbinen-Auftragszyklus kippt (Überkapazitäten, Preisdruck), Analysten senken die Margenerwartungen deutlich",
+  "KI-Rechenzentrums-Investitionen werden gekürzt, die ganze Gruppe der Strom-Ausrüster wird niedriger bewertet",
+  "Neue Qualitäts- oder Kostenprobleme bei Gamesa oder Projektverluste im Netzgeschäft"
  ],
  "bull_bedingungen": [
-  "Auftragseingang zieht im ersten Halbjahr GJ 2027 wieder über 15 Mrd. € je Quartal an",
-  "Margenpfad in Richtung 14–16 % bestätigt, Gamesa bleibt positiv",
-  "Stimmung zu KI-Strombedarf dreht wieder positiv"
+  "Auftragseingang zieht im ersten Halbjahr GJ 2027 wieder auf über 15 Mrd. € je Quartal an",
+  "Margenpfad Richtung 14–16 % bestätigt, Gamesa bleibt positiv",
+  "Stimmung zum KI-Strombedarf dreht wieder positiv"
  ],
- "gegenthese": "Mit 164 Mrd. € Auftragsbestand, 8,8 Mrd. € Free Cashflow und bis zu 9 Mrd. € Rückkäufen ist ein Forward-KGV von knapp 20 günstig; die Kursschwäche ist Stimmung, nicht Fundament. Das mittlere Analystenziel liegt bei rund 190 €.",
+ "gegenthese": "Mit 164 Mrd. € Auftragsbestand, 8,8 Mrd. € Free Cashflow, einer verdreifachten Dividende und bis zu 9 Mrd. € Rückkäufen ist ein Forward-KGV um 20 günstig; die Kursschwäche ist Stimmung, nicht Fundament. Der Analystenkonsens liegt bei rund 191 €, fast 50 % über dem Kurs.",
  "kill_kriterien": [
   "Schlusskurs über 150 € (200-Tage-Linie) mit höherem Tief → Trendwende, neu prüfen",
+  "Schlusskurs über 133,40 € (Hoch 20 Tage) und anschließend höheres Tagestief über 118 € → Fallendes-Messer-Kriterium entfällt, neu prüfen",
   "Schlusskurs unter 110,90 € (52-Wochen-Tief) → Abwärtstrend bestätigt",
   "Auftragseingang Q1 GJ 2027 erneut unter Erwartung oder Senkung des Ausblicks 2027"
  ],
- "bias_check": "Gefahr, Rekordzahlen und Rückkäufe höher zu gewichten als den klaren Abwärtstrend; die Analystenziele (~190 €) stammen großteils aus der Zeit vor dem Kursrutsch und sind träge.",
+ "bias_check": "Gefahr, Rekordzahlen, Dividende und Rückkäufe höher zu gewichten als den klaren Abwärtstrend; der Konsens (~191 €) ist träge und stammt teils aus der Zeit vor dem Kursrutsch. Umgekehrt nicht von der Volatilität zu sehr abschrecken lassen: Das Urteil hängt am K.-o.-Kriterium, nicht an der Fundamentalqualität.",
  "szenarien": [
-  {"name": "bear", "wahrscheinlichkeit": 30, "kursziel": 71, "annahmen": {"nettogewinn_gj2028_mrd": 4.8, "aktien_mio": 840, "eps_gj2028": 5.7, "multiple": "KGV 12,5 (Zyklus-Hoch eingepreist)", "nettoliquiditaet": "nicht berücksichtigt (Lücke)", "eurusd": 1.0865}, "ausloeser": "Gasturbinen-Zyklus kippt, Preisdruck, Gewinne stagnieren.", "schaetzung": true},
-  {"name": "base", "wahrscheinlichkeit": 48, "kursziel": 142.5, "annahmen": {"nettogewinn_gj2028_mrd": 6.3, "aktien_mio": 840, "eps_gj2028": 7.5, "multiple": "KGV 19", "nettoliquiditaet": "nicht berücksichtigt (Lücke)", "eurusd": 1.0865}, "ausloeser": "Ausblick 2027 wird erreicht, Auftragseingang stabil, Rückkäufe laufen.", "schaetzung": true},
-  {"name": "bull", "wahrscheinlichkeit": 22, "kursziel": 225, "annahmen": {"nettogewinn_gj2028_mrd": 7.5, "aktien_mio": 830, "eps_gj2028": 9.0, "multiple": "KGV 25", "nettoliquiditaet": "nicht berücksichtigt (Lücke)", "eurusd": 1.0865}, "ausloeser": "Margen steigen schneller Richtung 20 %, KI-Strombedarf wieder gefragt.", "schaetzung": true}
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 72,
+   "annahmen": {
+    "nettogewinn_gj2028_mrd": 4.8,
+    "aktien_mio": 830,
+    "eps_gj2028": 5.78,
+    "multiple": "KGV 12,5 (Zyklus-Hoch eingepreist)",
+    "aktien_herleitung": "heute ~855 Mio. (Börsenwert 110,08 Mrd. € / 128,70 €), minus Rückkäufe",
+    "nettoliquiditaet": "nicht berücksichtigt (Lücke)",
+    "eurusd": 1.0879
+   },
+   "ausloeser": "Gasturbinen-Zyklus kippt, Preisdruck, Gewinne stagnieren auf dem Niveau des Ausblicks 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 144,
+   "annahmen": {
+    "nettogewinn_gj2028_mrd": 6.3,
+    "aktien_mio": 830,
+    "eps_gj2028": 7.59,
+    "multiple": "KGV 19",
+    "nettoliquiditaet": "nicht berücksichtigt (Lücke)",
+    "eurusd": 1.0879
+   },
+   "ausloeser": "Ausblick 2027 (~5 Mrd. € Nettogewinn) wird erreicht, Auftragseingang stabil, Rückkäufe laufen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 229,
+   "annahmen": {
+    "nettogewinn_gj2028_mrd": 7.5,
+    "aktien_mio": 820,
+    "eps_gj2028": 9.15,
+    "multiple": "KGV 25",
+    "nettoliquiditaet": "nicht berücksichtigt (Lücke)",
+    "eurusd": 1.0879
+   },
+   "ausloeser": "Margen steigen schneller Richtung 20 %, KI-Strombedarf wieder gefragt, Aufträge ziehen an.",
+   "schaetzung": true
+  }
  ],
  "handelbarkeit": "Xetra (Heimatbörse, DAX), Tradegate, L&S; Spread meist unter 0,1 %",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": {"hinweis": "Vorgeschlagen 2,30 € je Aktie für GJ 2026 (Vorjahr 0,70 €), rund 1,8 % Rendite; Hauptversammlungstermin nicht geprüft. In den Szenarien nicht berücksichtigt."},
+ "dividende": {
+  "hinweis": "Vorgeschlagen 2,30 € je Aktie für GJ 2026 (Vorjahr 0,70 €), rund 1,8 % Rendite; Zahlung nach der Hauptversammlung (Termin nicht geprüft). In den Szenarien nicht berücksichtigt."
+ },
  "quellenbewertung": [
-  {"url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html", "titel": "Earnings Release Q4 GJ 2026 (11.11.2026)", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Rekordjahr mit 44,2 Mrd. € Umsatz, 12,4 % Marge, 8,8 Mrd. € Free Cashflow; Ausblick 2027 mit 14–16 % Wachstum und rund 5 Mrd. € Nettogewinn.", "gegenargument": "Der Gewinnausblick lag unter den Erwartungen; der Kurs fiel trotz Rekordzahlen weiter."},
-  {"url": "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus", "titel": "Börsen-Zeitung: KI-Skepsis bremst Siemens Energy aus (19.11.2026)", "quelle_tier": 2, "aussage_typ": "fakt", "qualitaet_punkte": 8, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Trotz Rekordzahlen drückt die Skepsis gegenüber KI-Rechenzentren den Kurs; Q4-Aufträge und Gewinnziel 2027 leicht unter Erwartung; mittleres Kursziel ~193 €.", "gegenargument": "Der CEO betont, das Rechenzentrumsgeschäft sei nur ein Teil des Konzerns."},
-  {"url": "https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Pre-announcement-of-a-financial-report-according-to-articles-114---117-WpHG-425962bf-2a75-4a35-9f71-1ed6888af6d4", "titel": "WpHG-Vorabbekanntmachung: Jahresfinanzbericht am 10.12.2026", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "gering", "eingepreist": "ja", "kernaussage": "Am 10.12. wird nur der formale Jahres- und Konzernbericht veröffentlicht, die Zahlen sind seit 11.11. bekannt.", "gegenargument": "Der Bericht kann Details (z. B. Risiken, Rückstellungen) enthalten, die neu sind."},
-  {"url": "https://www.kapitalmarktexperten.de/siemens-energy-aktie-rekordjahr-vorsichtiger-gewinnausblick/", "titel": "Rekordjahr, vorsichtiger Gewinnausblick (11.11.2026)", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Q4-Auftragseingang 14,82 Mrd. € verfehlte die Schätzung; Gewinnziel ~5 Mrd. € gegenüber ~5,5 Mrd. € Konsens.", "gegenargument": "Konservative Ziele sind bei Siemens Energy zuletzt übertroffen worden."},
-  {"url": "https://en.ilsole24ore.com/art/siemens-energy-heavyweight-in-frankfurt-barclays-multiples-set-to-fall-AJISMXB", "titel": "Barclays: Underweight, Multiples sollen fallen (7.7.2026)", "quelle_tier": 2, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Barclays sieht Gewinne nahe dem Zyklus-Hoch und erwartet den Höhepunkt der Gasaufträge 2026 (Ziel 130 €).", "gegenargument": "Der Auftragsbestand deckt mehrere Jahre ab, ein Auftragsrückgang trifft den Umsatz erst verzögert."},
-  {"url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-der-ganz-grosse-tag-969695", "titel": "Siemens Energy Aktie: Der ganz große Tag (6.12.2026)", "quelle_tier": 4, "aussage_typ": "meinung_spekulation", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "gering", "eingepreist": "ja", "kernaussage": "Kündigt den 10.12. als großen Zahlentag an und nennt Kurszielsenkungen von Redburn (190→165 €) und Baader (200→196 €).", "gegenargument": "Die Zahlen sind seit 11.11. bekannt; der Artikel überzeichnet den Termin (nur als Warnsignal für Fehlinformation genutzt)."},
-  {"url": "https://www.wallstreet-online.de/nachricht/21377055-aktie-halbierung-schock-prognose-konkurrent-siemens-energy", "titel": "GLJ Research: GE Vernova vor Halbierung (14.9.2026)", "quelle_tier": 3, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Ein Short-orientierter Analyst sieht bei GE Vernova überzogene Margenerwartungen für 2027; Siemens Energy fiel zeitweise 8 % mit.", "gegenargument": "Einzelstimme mit bekannt bärischer Haltung; nur als Warnsignal gewertet."}
+  {
+   "url": "https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Pre-announcement-of-a-financial-report-according-to-articles-114---117-WpHG-425962bf-2a75-4a35-9f71-1ed6888af6d4",
+   "titel": "WpHG-Vorabbekanntmachung: Jahresfinanzbericht am 10.12.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Am 10.12. erscheint der formale Jahres- und Konzernbericht; die Geschäftszahlen selbst sind seit dem 11.11. bekannt.",
+   "gegenargument": "Der Bericht kann Details zu Risiken, Rückstellungen oder Segmenten enthalten, die neu sind."
+  },
+  {
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+   "titel": "Earnings Release Q4 GJ 2026 (11.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Rekordjahr mit 44,2 Mrd. € Umsatz und 8,8 Mrd. € Free Cashflow; Ausblick 2027 mit 14–16 % Wachstum und rund 5 Mrd. € Nettogewinn (in der Vorprüfung gelesen, heute wegen Umleitung auf omterra.com nicht erneut abrufbar).",
+   "gegenargument": "Das Gewinnziel lag unter den Erwartungen; der Kurs fiel trotz Rekordzahlen weiter."
+  },
+  {
+   "url": "https://oilprice.com/Company-News/Siemens-Energy-Targets-22-Margin-as-Annual-Profit-Jumps-145.html",
+   "titel": "Siemens Energy Targets 22% Margin as Annual Profit Jumps 145% (12.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt die Kernzahlen: Nettogewinn 4,13 Mrd. €, Auftragseingang 68,1 Mrd. €, Ausblick 2027 mit ~10 Mrd. € Free Cashflow.",
+   "gegenargument": "Gibt nur die Unternehmensmitteilung wieder, keine eigene Einordnung der Erwartungen."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+   "titel": "Börsen-Zeitung: KI-Skepsis bremst Siemens Energy aus (19.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Trotz Rekordzahlen drückt die Skepsis gegenüber KI-Rechenzentren den Kurs; Aufträge und Gewinnziel leicht unter Erwartung.",
+   "gegenargument": "Rechenzentren machen nur ~15 Mrd. € des Auftragsbestands aus."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/aus-siemens-energy-wird-omterra",
+   "titel": "Börsen-Zeitung: Aus Siemens Energy wird Omterra",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Siemens Energy und Gamesa werden schrittweise unter dem Namen Omterra zusammengeführt; die Markenlizenz mit Siemens läuft bis 2030.",
+   "gegenargument": "Ob die Lizenzgebühren (bis 1,2 % des Umsatzes) wegfallen, ist offen – ein möglicher, aber unbelegter Ergebnishebel."
+  },
+  {
+   "url": "https://www.boersennews.de/nachrichten/artikel/boersennews/siemens-energy-steigt-fast-4-prozent-hohe-erwartungen-und-risiken/5378733/",
+   "titel": "Siemens Energy steigt fast 4 Prozent (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi stuft auf Kaufen hoch, senkt aber das Ziel auf 162 €; rund 85 % des Umsatzes 2027 sind durch Aufträge gedeckt.",
+   "gegenargument": "Der Anstieg auf 133 € wurde bis zum 9.12. wieder abgegeben; Kurstabelle und Text im Artikel widersprechen sich."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/siemens-energy-aktie-prognose-geschaeftsbericht-am-10-dezember-ki-angst-und",
+   "titel": "Geschäftsbericht am 10. Dezember, Kursziele bis 250 € (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Übersicht der Kursziele (DZ Bank 157 € bis BofA/JPMorgan 250 €, Konsens ~191 €); dritte Rückkauf-Tranche läuft bis 31.3.2027.",
+   "gegenargument": "Viele Ziele ohne Datum; Portalseite mit eigenem Interesse an Klicks."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/siemens-energy-aktie-prognose-bank-of-america-hebt-das-kursziel-auf-250-euro",
+   "titel": "Bank of America hebt auf 250 €, Metzler senkt auf 195 € (1.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "BofA nimmt die Zielsenkung vom 12.11. zurück (bessere US-Windlage), Metzler senkt.",
+   "gegenargument": "Die Anhebung macht nur eine frühere Senkung rückgängig, netto keine Verbesserung seit Oktober."
+  },
+  {
+   "url": "https://en.ilsole24ore.com/art/siemens-energy-heavyweight-in-frankfurt-barclays-multiples-set-to-fall-AJISMXB",
+   "titel": "Barclays: Underweight, Multiples sollen fallen (7.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Barclays sieht die Gewinne nahe dem Zyklus-Hoch und erwartet den Höhepunkt der Gasaufträge 2026.",
+   "gegenargument": "Älter als fünf Monate; der Auftragsbestand trägt den Umsatz noch mehrere Jahre."
+  }
  ],
  "negativ_suche": [
-  "Siemens Energy downgrade gas turbine overcapacity Kursziel gesenkt",
-  "Siemens Energy shares fall Reuters November 2026 orders guidance"
+  "Siemens Energy short interest Leerverkäufer OR lawsuit OR Klage Gamesa 2026",
+  "Siemens Energy Aktie Kursziel Dezember 2026 (gesenkt)"
  ],
- "selbstkritik": "Die Einstufung der Revisionen als „negativ“ stützt sich auf Gewinnziel unter Konsens und gesenkte Kursziele, nicht auf eine gemessene EPS-Revisionsreihe; Nettoliquidität fehlt. Der Termin 10.12. ist in termine.json falsch als Jahreszahlen bezeichnet – die halbe-Tranche-Regel greift dadurch unnötig, ist aber wegen K.-o. ohnehin irrelevant."
+ "selbstkritik": "Die Einstufung der Revisionen als „negativ“ stützt sich auf das Gewinnziel unter Konsens und überwiegend gesenkte Kursziele, nicht auf eine gemessene EPS-Revisionsreihe – sie entscheidet über das K.-o. Die Negativsuche lieferte nur alte Sammelklage-Berichte (2023), kein aktuelles Short-Interest. Nettoliquidität bleibt eine Lücke, deshalb sind die Szenarien reine KGV-Rechnungen. Der heutige Termin ist kein Zahlentag."
 }
