@@ -13,12 +13,12 @@
   {
    "symbol": "R3NK",
    "thema": "Bundeswehr-Etat",
-   "these": "Der Panzergetriebe-Hersteller hat 2026 rund 30 % verloren und notiert unter seiner 200-Tage-Linie. Als Zulieferer für Kettenfahrzeuge könnte er von weiteren Beschaffungen der Bundeswehr profitieren; am 4.12. zog die Aktie mit Rheinmetall an.",
+   "these": "Der Panzergetriebe-Hersteller hat 2026 rund 30 % verloren und notiert unter seiner 200-Tage-Linie. Am 16.12. berät der Haushaltsausschuss 14 weitere Bundeswehr-Vorlagen über je mehr als 25 Mio. €; als Zulieferer für Kettenfahrzeuge könnte Renk von neuen Bestellungen profitieren.",
    "risiko": "Abwärtstrend noch nicht gebrochen; Erholung ist eine Wette auf neue Aufträge.",
    "quelle1_titel": "finanzen.at: Rheinmetall erholt sich – RENK und HENSOLDT im Plus (04.12.2026)",
    "quelle1_url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-aktie-erholt-sich-weiter-rueckenwind-durch-bundeswehrauftrag-renk-und-hensoldt-im-plus-1036824429",
-   "quelle2_titel": "4investors: Rheinmetall – neuer Munitionsauftrag der Bundeswehr",
-   "quelle2_url": "https://www.4investors.de/nachrichten/boerse.php?sektion=stock&ID=193792"
+   "quelle2_titel": "aktiencheck.de: Bundeswehr-Beschaffung – 14 Vorlagen über je 25 Millionen Euro stehen vor dem Jahresende an (11.12.2026)",
+   "quelle2_url": "https://aktiencheck.de/artikel/bundeswehr-beschaffung-haushaltsausschuss-16-dezember-25-millionen-vorlagen"
   },
   {
    "symbol": "MP",
@@ -143,12 +143,12 @@
   {
    "symbol": "GFS",
    "thema": "US-Chipförderung",
-   "these": "Das US-Handelsministerium will GlobalFoundries über das CHIPS-Gesetz bis zu 300 Mio. $ für Forschung an optischen Chip-Verbindungen geben. Washington beteiligt sich zunehmend direkt an Chipfirmen.",
-   "risiko": "Förderung erst als Absichtserklärung; Aktie deutlich unter der 200-Tage-Linie, Börsenwert ~21 Mrd. $ (kein Kleinstwert).",
+   "these": "Das US-Handelsministerium hat am 9.12.2026 die CHIPS-Förderung über bis zu 300 Mio. $ für GlobalFoundries endgültig unterzeichnet; damit entsteht ein US-Zentrum für optische Chip-Verbindungen (Co-Packaged Optics), die KI-Rechenzentren deutlich energiesparender machen sollen.",
+   "risiko": "Die Förderung fließt in Forschung, nicht direkt in den Umsatz; Börsenwert ~21 Mrd. $ (kein Kleinstwert) und Chipwerte leiden aktuell unter der Sorge um die Finanzierung des KI-Ausbaus.",
    "quelle1_titel": "NIST: Commerce announces letters of intent with 7 companies for $874 million",
    "quelle1_url": "https://nist.gov/news-events/news/2026/07/department-commerce-announces-letters-intent-7-companies-874-million",
-   "quelle2_titel": "TechCrunch: What does it mean when Uncle Sam is one of your biggest shareholders?",
-   "quelle2_url": "https://techcrunch.com/2025/12/01/what-does-it-mean-when-uncle-sam-is-one-of-your-biggest-shareholders-chip-startup-xlight-is-about-to-find-out"
+   "quelle2_titel": "NIST: Department of Commerce Announces Finalization of CHIPS R&D Award with GlobalFoundries",
+   "quelle2_url": "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries"
   },
   {
    "symbol": "RXRX",
@@ -193,12 +193,12 @@
   {
    "symbol": "IONQ",
    "thema": "Quanten-Sicherheit (NSA-Warnung)",
-   "these": "NSA, CISA und das Weiße Haus haben Anfang Dezember vor der Verwundbarkeit heutiger Verschlüsselung gewarnt; am 7.12. kündigten zudem OpenAI und Anthropic an, bis Mitte 2027 auf quantensichere Verschlüsselung umzustellen. IonQ legte daraufhin vorbörslich rund 6 % zu und gilt als bekanntester reiner Quantenwert.",
-   "risiko": "Kursrallye beruht auf Stimmung, nicht auf neuen Umsätzen; Aktie hat sich vom 52-Wochen-Hoch mehr als halbiert und schwankt extrem.",
+   "these": "NSA, CISA und das Weiße Haus haben Anfang Dezember vor der Verwundbarkeit heutiger Verschlüsselung gewarnt, was die Quantenwerte antrieb. Am 11.12. startete Canaccord die Bewertung mit Kaufen und Kursziel 50 $; IonQ meldete zuletzt ein Umsatzplus von 336 % im 3. Quartal.",
+   "risiko": "Die Aktie fiel trotzdem in einer Woche um 17 %, weil Anleger Gewinne mitnahmen und steigende Zinsen unprofitable Wachstumswerte belasten; eine Kapitalerhöhung über 2 Mrd. $ verwässert die Anteile.",
    "quelle1_titel": "GuruFocus: IonQ jumps 12% as federal encryption warning lifts quantum names",
    "quelle1_url": "https://www.gurufocus.com/news/9238110/ionq-stocks-jump-1228-as-federal-encryption-warning-lifts-quantum-names",
-   "quelle2_titel": "TipRanks: Quantum Stocks Rally as OpenAI and Anthropic Race to Adopt Quantum-Safe Encryption by 2027 (07.12.2026)",
-   "quelle2_url": "https://www.tipranks.com/news/quantum-stocks-rally-as-openai-and-anthropic-race-to-adopt-quantum-safe-encryption-by-2027"
+   "quelle2_titel": "24/7 Wall St.: IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord (11.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/"
   },
   {
    "symbol": "QBTS",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und hat rund 465 Mio. $ eingesammelt; die US Air Force testet den Roboter Digit bei Flugzeuginspektionen. Am 7.12. kündigte die Firma für den 16.12. eine Telefonkonferenz zu Geschäftsentwicklung und Strategie an.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und nennt feste mehrjährige Bestellungen von über 300 Mio. $ für den Roboter Digit. Am 11.12. stieg die Aktie um rund 14 % auf 10,42 $; am 16.12. folgt eine Telefonkonferenz zur Geschäftsentwicklung.",
    "risiko": "Junges, noch verlustreiches Unternehmen; der Markt für humanoide Roboter ist unerprobt und umkämpft, Aktien früherer Eigentümer sind nur 180 Tage gesperrt.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "Quiver Quantitative: Agility Robotics Announces Dec. 16 Conference Call to Provide Business Update (07.12.2026)",
-   "quelle2_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+   "quelle2_titel": "Wisevoter: Agility Robotics Shares Rise 14% to $10.42 (11.12.2026)",
+   "quelle2_url": "https://wisevoter.com/world/us/2026/12/11/agility-robotics-shares-rise-friday"
   },
   {
    "symbol": "OUST",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "10.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "12.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

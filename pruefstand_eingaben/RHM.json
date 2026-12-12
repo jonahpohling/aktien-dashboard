@@ -3,66 +3,62 @@
  "risikoklasse": "wachstum",
  "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Der Boxer-Großauftrag kam am 9.12. nicht und rutscht ins Jahr 2027, die Ziele wurden zweimal gesenkt – erstes höheres Tief, aber noch keine Trendwende.",
+ "urteil_kurz": "Jetzt nicht kaufen: Rheinmetall ist mit rund −50 % der schwächste DAX-Wert 2026 und notiert 28 % unter der fallenden 200-Tage-Linie; der Haushaltsausschuss am 16.12. bringt kleinere Aufträge, aber nicht den entscheidenden Boxer-Großauftrag.",
  "teilscores": {
   "p1_trend": {
    "punkte": 4,
-   "begruendung": "Schluss 9.12.: 789,60 €, 30,8 % unter der fallenden 200-Tage-Linie (1.141 €) und unter der 50-Tage-Linie (887 €). Erstes höheres Tagestief (765,40 € am 3.12. über 693,40 € am 20.11.) – zarte Stabilisierung; Wochentiefs fallen weiter. 3 Monate 25 Pp., 6 Monate 43 Pp. schwächer als der Defense-Sektor.",
+   "begruendung": "Schluss 11.12.: 811 €, 28,4 % unter der fallenden 200-Tage-Linie (1.133 €; Steigung −7,3 %) und unter der 50-Tage-Linie (881 €). Positiv: höheres Tagestief (765 € am 3.12. über 692 € am 20.11.), Kurs am oberen Rand der 20-Tage-Spanne (814 €). Wochentiefs fallen weiter. 3 Monate 23 Pp., 6 Monate 42 Pp. schwächer als der Defense-Sektor; Volatilität 56 % p. a. (1-Jahres-Mittel 61 %).",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 11,
-   "begruendung": "Forward-KGV 18,3 leicht unter dem Sektor-Median (19,8). Das hohe ausgewiesene KGV (42,5) und das implizite Gewinnwachstum von +132 % zeigen, wie stark der Kurs am Hochlauf 2027/28 hängt – genau dieser verschiebt sich (Arminius frühestens Februar 2027, Großserie ab 2028).",
+   "begruendung": "Forward-KGV 18,8 leicht unter dem Sektor-Median (19,9); Bloomberg-Konsens EPS 2027 45,85 € → KGV 2027 rund 17,7 beim Kurs 811 €. Das ausgewiesene KGV (43,7) und das implizite Gewinnwachstum von +132 % zeigen, wie stark der Kurs am Hochlauf 2027/28 hängt – genau dieser verschiebt sich (Arminius frühestens 1. Quartal 2027).",
    "quellen": [
-    "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/",
-    "https://en.defence-ua.com/industries/germanys_record_1800_boxer_order_drops_25b_to_225b_after_options_trimmed_contract_slips_to_february_2027-20306.html"
+    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit"
    ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 10,
-   "begruendung": "Auftragsbestand 78 Mrd. € (54 Mrd. € fest); Prognose 2026 ~13,2 Mrd. € Umsatz, operative Marge ~18,5 % bestätigt. Schwäche Cashflow: Cash-Conversion-Ziel gestrichen, Arminius-Anzahlung verschiebt sich; Rheinmetall bestellt laut CFO schon Komponenten vor Vertragsunterzeichnung (Vorleistung). Die Bundeswehr kritisierte im August Verzögerungen bei Skyranger 30 und Schwerem Waffenträger (Rheinmetall widerspricht).",
+   "begruendung": "Q3: Umsatz +32 % auf 3,1 Mrd. €, operatives Ergebnis +62 % auf 553 Mio. €. Auftragsbestand 78 Mrd. € (54 Mrd. € fest). Prognose 2026 zweimal gesenkt (Umsatz ~13,2 Mrd. €, Marge ~18,5 %). Schwäche Cashflow: Cash-Conversion-Ziel gestrichen, Vorleistungen für Arminius vor Vertragsunterzeichnung. Keine Verwässerung erkennbar. Lücke: Nettoverschuldung nicht aktualisiert.",
    "quellen": [
-    "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/",
-    "https://aktiencheck.de/artikel/rheinmetall-aktie-kapitalmarkttag-ziele-2030-arminius-2027-2026-12-04",
-    "https://www.boerse-online.de/dpa-afx/capital-ausruestung-fuer-das-heer-kommt-spaeter-546388.html",
-    "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut"
+    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Prognose 2026 zweimal gesenkt, Umsatzziel 2030 von ~45 auf 33–37 Mrd. € (Konsens lag bei ~36,8). Kursziele gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 €; Bernstein 950 €). Neu negativ: Die für 9.12. erwartete Arminius-Beratung fand nicht statt; laut Hartpunkt-Bericht schrumpft das Gesamtpaket von ~25 auf ~22,5 Mrd. € (Optionen gestrichen), Vertrag frühestens Februar 2027. Kleiner positiver Punkt: Rahmenvertrag 30-mm-Übungsmunition (hoher zweistelliger Mio.-Betrag).",
+   "begruendung": "Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 € Neutral, DZ Bank fairer Wert 1.205→1.066 €, UBS 1.100→1.050 €, MPCM 1.500→1.100 €); Bloomberg-Konsens 1.161 €, 21 Kaufen/7 Halten. Umsatzziel 2030 von ~45 auf 33–37 Mrd. € gekappt. Neu: Der Haushaltsausschuss billigte am 9.12. sieben Vorlagen (Patriot, GBU-31, Manövermunition u. a.) – Arminius war nicht dabei. Leicht positiv: CEO Papperger kaufte im November Aktien für rund 700.000 € (nur Portal, nicht im Directors-Dealings-Register geprüft).",
    "quellen": [
-    "https://aktiencheck.de/artikel/rheinmetall-aktie-arminius-rutscht-ins-jahr-2027-was-traegt-die-aktie-bis-dahin",
-    "https://en.defence-ua.com/industries/germanys_record_1800_boxer_order_drops_25b_to_225b_after_options_trimmed_contract_slips_to_february_2027-20306.html",
-    "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
-    "https://behoerden-spiegel.de/2026/12/09/rheinmetall-liefert-uebungsmunition"
+    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele",
+    "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 7,
-   "begruendung": "Deutscher Verteidigungsetat soll 2027 auf rund 140 Mrd. € steigen, über 80 25-Mio.-Vorlagen 2026 beschlossen; die Nachfrage ist politisch gesichert. Gegenwind: Beschaffung verzögert sich durch Preisprüfungen, Hensoldt/TKMS laufen besser, EZB entscheidet am 17.12.; ein Waffenstillstand in der Ukraine bleibt ein Bewertungsrisiko.",
+   "begruendung": "Deutsche Verteidigungsausgaben sollen von 108 Mrd. € (2026) auf 157 Mrd. € (2027) steigen – die Nachfrage ist politisch gesichert. Gegenwind: Beschaffung verzögert sich durch Preisprüfungen, Ukraine-Verhandlungen belasten die Branche immer wieder, Fed-Zinserhöhung vom 9.12., EZB am 17.12.",
    "quellen": [
-    "https://www.boersen-zeitung.de/unternehmen-branchen/rheinmetall-biegt-mit-neuer-prognose-fuer-2030-auf-glaubwuerdigeren-pfad-ab"
+    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit"
    ]
   },
   "p6_ereignisrisiko": {
    "punkte": 6,
-   "begruendung": "Das binäre Ereignis vom 9.12. ist entschieden – als Verschiebung ins 1. Quartal 2027. Am 16.12. berät der Haushaltsausschuss weitere 25-Mio.-Vorlagen (u. a. Patriot- und Taurus-Neo-Munition; ein großer Rheinmetall-Posten ist nicht belegt). Jahreszahlen laut Portal am 11.03.2027 (Tier 3, unbestätigt). Das Arminius-Timing bleibt ein offenes Risiko.",
+   "begruendung": "Haushaltsausschuss am 16.12. (in 3 Handelstagen), laut Tagesordnung (58. Sitzung) 17 Beschaffungsvorlagen. Für Rheinmetall wahrscheinlich relevant (Zuordnung von mir, Volumen nicht veröffentlicht): geschützte Transportfahrzeuge 15 t und Wechselladersysteme (Lkw-Sparte RMMV), Kampfpanzer Leopard 2 A8 (Rheinmetall liefert Kanone/Munition, Hauptauftragnehmer KNDS), Suchzündermunition SMart 155 (GIWS, Gemeinschaftsfirma mit Diehl), evtl. Drohnenabwehr C-sUAS. Arminius/Boxer steht nicht auf der Tagesordnung. Kein binäres Ereignis; Jahreszahlen laut Portal am 11.03.2027 (unbestätigt).",
    "quellen": [
-    "https://aktiencheck.de/artikel/rheinmetall-aktie-arminius-rutscht-ins-jahr-2027-was-traegt-die-aktie-bis-dahin",
-    "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/"
+    "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+    "https://www.bundestag.de/resource/blob/1244554/to_45-sitzung_16-12-2026.pdf"
    ]
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Kennzahlen konsistent; Prognose und CMD-Ziele über Reuters/CNBC (Tier 2) bestätigt. Arminius-Verschiebung nur über Unternehmensaussage (CFO via defence-industry.eu) und den Fachdienst Hartpunkt (via Defense Express) – keine Bundestag- oder BMVg-Primärquelle gefunden. Short-Interest nicht gefunden; nur 54 Tageskurse.",
+   "begruendung": "Tagesordnungen von Haushalts- und Verteidigungsausschuss (Tier 1) gelesen, Prognose und Kursziele über Börsen-Zeitung (Tier 2) bestätigt. Aber: Volumen und Auftragnehmer der Vorlagen sind nicht veröffentlicht, die Rheinmetall-Zuordnung ist eine Schlussfolgerung. Arminius-Verschiebung weiter nur über Unternehmensaussage/Fachdienst. Handelsblatt-Artikel (11.12.) nicht abrufbar; Short-Interest nicht gefunden; nur 56 Tageskurse.",
    "quellen": []
   }
  },
  "ko_kriterien": [],
- "langfrist": "Rheinmetall bleibt Kernlieferant für Munition und Landsysteme in Europa mit Kapazitätsvorsprung. Der Burggraben ist politisch (Beschaffung im Inland), macht die Firma aber abhängig von Haushalts- und Vergabeentscheidungen und deren Preisprüfungen. Die Glaubwürdigkeit des Managements hat 2026 durch zwei Prognosesenkungen und gekappte 2030-Ziele gelitten; die neuen Ziele gelten als realistischer.",
+ "langfrist": "Rheinmetall bleibt Kernlieferant für Munition, Lkw und Landsysteme in Europa mit Kapazitätsvorsprung; der deutsche Wehretat soll bis 2030 stark steigen. Der Burggraben ist politisch und macht die Firma abhängig von Vergabeentscheidungen und Preisprüfungen. Die Glaubwürdigkeit des Managements hat 2026 durch zwei Prognosesenkungen und gekappte 2030-Ziele gelitten; die neuen Ziele gelten als realistischer.",
  "pre_mortem": [
-  "Arminius verzögert sich über das 1. Quartal 2027 hinaus oder wird weiter gekürzt; die 2027er Ziele fallen erneut",
+  "Arminius verzögert sich über das 1. Quartal 2027 hinaus oder wird weiter gekürzt; die Ziele 2027 fallen erneut",
   "Weitere Prognosesenkung bei den Jahreszahlen im März 2027; Munitionsabrufe bleiben schwach, Cashflow negativ",
   "Waffenstillstand in der Ukraine senkt die Dringlichkeit und die Bewertungsmultiples der ganzen Branche"
  ],
@@ -71,49 +67,49 @@
   "Prognose 2026/2027 ohne weitere Abstriche erreicht, Cashflow dreht positiv",
   "Munitionsabrufe ziehen an"
  ],
- "gegenthese": "Mit 78 Mrd. € Auftragsbestand und einem KGV von rund 18 auf die erwarteten Gewinne ist viel Pessimismus eingepreist; die Arminius-Verschiebung betrifft das Timing, nicht die Nachfrage. Das erste höhere Tief und der Durchschnitt der Kursziele (~1.150 €) deuten auf eine Bodenbildung.",
+ "gegenthese": "Mit 78 Mrd. € Auftragsbestand, einem KGV um 18 auf die Gewinne 2027 und einem CEO, der selbst kauft, ist nach −50 % viel Pessimismus eingepreist; die Verzögerungen betreffen das Timing, nicht die Nachfrage. Das höhere Tagestief und laufende Bundestagsfreigaben (16.12.) sprechen für eine Bodenbildung.",
  "kill_kriterien": [
   "Bundestag gibt Arminius frei → volle Neubewertung",
-  "Schlusskurs über 853 € mit Bestätigung (Rückeroberung der 50-Tage-Linie bei ~887 €) → Trend neu prüfen",
+  "Schlusskurs über 853 € mit Rückeroberung der 50-Tage-Linie (~881 €) → Trend neu prüfen",
   "Schlusskurs unter 765 € (höheres Tief vom 3.12.) → Stabilisierung gescheitert",
   "Schlusskurs unter 692 € (52-Wochen-Tief) oder dritte Prognosesenkung"
  ],
- "bias_check": "Gefahr, die Story „Aufrüstung Europas“ höher zu gewichten als die konkreten Verzögerungen. Umgekehrt: Die Verschiebung war seit dem 5.11. angekündigt und ist wohl weitgehend eingepreist (Kurs stieg am 9.12. sogar) – die schlechtere Note in P4 bewertet die neue Information (kleineres Paket), nicht nur die alte.",
+ "bias_check": "Gefahr, die Story „Aufrüstung Europas“ und die lange Liste vom 16.12. höher zu gewichten als die konkreten Verzögerungen – keine der Vorlagen hat die Größenordnung von Arminius. Umgekehrt: Nach −50 % nicht reflexhaft negativ bleiben; das Urteil liegt knapp unter der Grenze und hängt vor allem an Trend und Revisionen.",
  "naechstes_ereignis": {
   "datum": "2026-12-16",
   "typ": "Politik",
   "kurz": "Haushaltsausschuss",
-  "titel": "Haushaltsausschuss berät weitere 25-Mio.-Vorlagen (Rheinmetall-Anteil unbelegt)",
+  "titel": "Haushaltsausschuss: 17 Bundeswehr-Vorlagen, u. a. Leopard 2 A8, Lkw 15 t, Wechsellader, SMart 155 – kein Arminius",
   "binaer": false
  },
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 32,
+   "wahrscheinlichkeit": 31,
    "kursziel": 455,
    "annahmen": {
     "umsatz_2028_mrd": 17,
     "marge_pct": 16,
     "eps_2028": 35,
     "multiple": "KGV 13",
-    "aktien_mio": "~46,7 (Börsenwert 36,85 Mrd. € / 789,60 €), keine Verwässerung erwartet",
-    "eurusd": 1.0879
+    "aktien_mio": "~46,7 (Börsenwert 37,84 Mrd. € / 811 €), keine Verwässerung erwartet",
+    "eurusd": 1.082
    },
    "ausloeser": "Arminius rutscht weiter oder wird gekürzt, dritte Prognosesenkung, Branche verliert Bewertungsprämie.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 45,
+   "wahrscheinlichkeit": 46,
    "kursziel": 884,
    "annahmen": {
     "umsatz_2028_mrd": 20,
     "marge_pct": 18.5,
     "eps_2028": 52,
     "multiple": "KGV 17",
-    "eurusd": 1.0879
+    "eurusd": 1.082
    },
-   "ausloeser": "Arminius kommt im 1. Halbjahr 2027, die Ziele 2026/27 werden erreicht.",
+   "ausloeser": "Arminius kommt im 1. Halbjahr 2027, die Ziele 2026/27 werden erreicht, laufende Bundestagsfreigaben füllen den Bestand.",
    "schaetzung": true
   },
   {
@@ -125,7 +121,7 @@
     "marge_pct": 20,
     "eps_2028": 58,
     "multiple": "KGV 22",
-    "eurusd": 1.0879
+    "eurusd": 1.082
    },
    "ausloeser": "Schnelle Arminius-Freigabe, Munitionsabrufe ziehen an, Vertrauen kehrt zurück.",
    "schaetzung": true
@@ -134,9 +130,57 @@
  "handelbarkeit": "Xetra (Heimatbörse, DAX), Tradegate, L&S; Spread meist unter 0,1 %",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "dividende": {
-  "hinweis": "Dividende für 2026 nicht geprüft; Hauptversammlung laut Portal am 11.05.2027. Bei Kurs um 790 € für das Urteil unwesentlich."
+  "hinweis": "Dividende für 2026 nicht geprüft; Hauptversammlung laut Portal am 11.05.2027. Beim Kurs um 811 € für das Urteil unwesentlich."
  },
  "quellenbewertung": [
+  {
+   "url": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+   "titel": "Bundestag: Tagesordnung 58. Sitzung Haushaltsausschuss, 16.12.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "17 Bundeswehr-Vorlagen über 25 Mio. €, darunter Leopard 2 A8 (Abruf aus Rahmenvereinbarung), Transportfahrzeuge 15 t, Wechselladersysteme, SMart 155, Panzerabwehrminen, Taurus Neo, EXTRA-S, C-sUAS; kein Boxer/Arminius.",
+   "gegenargument": "Volumen und Auftragnehmer stehen nicht in der Tagesordnung; der Rheinmetall-Anteil ist abgeleitet und gemessen an 78 Mrd. € Bestand vermutlich klein."
+  },
+  {
+   "url": "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114",
+   "titel": "BMVg: Haushaltsausschuss billigt sieben Vorhaben (9.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Am 9.12. wurden Patriot-Flugkörper, GBU-31, Bahntransport, Heron TP, Tiger, Manövermunition 5,56 mm und EAM gebilligt – Arminius nicht.",
+   "gegenargument": "Manövermunition könnte teilweise Rheinmetall betreffen, ist aber unwesentlich."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
+   "titel": "Börsen-Zeitung: Rheinmetall kämpft um die Glaubwürdigkeit (10.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Aktie halbiert, schwächster DAX-Wert; zwei Prognosesenkungen, 2030-Ziel 33–37 Mrd. €; Bloomberg-Konsens 1.161 €, EPS 2027 45,85 €.",
+   "gegenargument": "Ein Konsensziel 43 % über dem Kurs zeigt, wie viel Erholung Analysten für möglich halten – Konsensziele hinken aber Kursrutschen hinterher."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele",
+   "titel": "Rheinmetall Aktienanalyse der Woche KW49 (6.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele nach dem Kapitalmarkttag zwischen 930 € (JPMorgan) und 1.350 € (Deutsche Bank); CFO erwartet Arminius-Zustimmung im 1. Quartal 2027; CEO-Aktienkauf ~700.000 € im November.",
+   "gegenargument": "Portal ohne Primärbeleg für den Insiderkauf; Kursziele mehrheitlich gesenkt."
+  },
   {
    "url": "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/",
    "titel": "Preisprüfung kann Boxer-Freigabe bis Anfang 2027 verzögern (7.11.2026)",
@@ -146,44 +190,8 @@
    "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "ja",
-   "kernaussage": "Der Finanzvorstand rechnet mit der Bundestag-Freigabe erst im 1. Quartal 2027; ohne Unterzeichnung 2026 wird das Auftragsbestandsziel von 100 Mrd. € verfehlt.",
-   "gegenargument": "Unternehmensaussage; der Konzern könnte die Verzögerung auch zur Senkung der Erwartungen nutzen – sie ist aber seit einem Monat bekannt."
-  },
-  {
-   "url": "https://en.defence-ua.com/industries/germanys_record_1800_boxer_order_drops_25b_to_225b_after_options_trimmed_contract_slips_to_february_2027-20306.html",
-   "titel": "Boxer-Paket schrumpft auf 22,5 Mrd. €, Vertrag frühestens Februar 2027 (3.11.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "bericht_unbestaetigt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise",
-   "kernaussage": "Laut Fachdienst Hartpunkt sinkt das Paket um rund 2,5 Mrd. € (Optionen und Dienstleistungen gestrichen), die Stückzahl von ~1.800 bleibt.",
-   "gegenargument": "Zweitverwertung eines Berichts; Rheinmetalls Anteil (ARTEC 50/50 mit KNDS) bleibt offen, die Kürzung trifft eher Zusatzleistungen."
-  },
-  {
-   "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-arminius-rutscht-ins-jahr-2027-was-traegt-die-aktie-bis-dahin",
-   "titel": "Arminius rutscht ins Jahr 2027 (9.12.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Die Beratung am 9.12. wurde verschoben; Kursziele nach dem Kapitalmarkttag zwischen 930 € (JPMorgan) und 1.350 € (Deutsche Bank).",
-   "gegenargument": "Nennt keine Agentur- oder Primärquelle für die Verschiebung."
-  },
-  {
-   "url": "https://live.euronext.com/en/financial-news/rheinmetall-shares-slide-investors-question-growth-outlook-after-second-guidance-cut",
-   "titel": "Reuters: zweite Prognosesenkung",
-   "quelle_tier": 2,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 9,
-   "konfidenz": "A",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Umsatzprognose 2026 auf ~13,2 Mrd. € und Margenziel auf ~18,5 % gesenkt.",
-   "gegenargument": "Der Auftragsbestand wächst weiter; es geht um Timing, nicht um Nachfrage."
+   "kernaussage": "Der Finanzvorstand rechnet mit der Bundestag-Freigabe erst im 1. Quartal 2027.",
+   "gegenargument": "Unternehmensaussage; seit über einem Monat bekannt."
   },
   {
    "url": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
@@ -195,37 +203,12 @@
    "relevanz": "hoch",
    "eingepreist": "ja",
    "kernaussage": "Umsatzziel 2030 auf 33–37 Mrd. € gesenkt (zuvor ~45 Mrd. €).",
-   "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein (Börsen-Zeitung)."
-  },
-  {
-   "url": "https://www.boerse-online.de/dpa-afx/capital-ausruestung-fuer-das-heer-kommt-spaeter-546388.html",
-   "titel": "dpa-AFX/Capital: Ausrüstung für das Heer kommt später (20.8.2026)",
-   "quelle_tier": 2,
-   "aussage_typ": "bericht_unbestaetigt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Interne Bundeswehr-Unterlagen kritisieren Verzögerungen bei Skyranger 30 und dem Schweren Waffenträger.",
-   "gegenargument": "Rheinmetall widerspricht und nennt Kundenwünsche als Ursache; Bericht ist fast vier Monate alt."
-  },
-  {
-   "url": "https://behoerden-spiegel.de/2026/12/09/rheinmetall-liefert-uebungsmunition",
-   "titel": "Behörden Spiegel: Rheinmetall liefert Übungsmunition (9.12.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "Rahmenvertrag über 30-mm-Übungsmunition im hohen zweistelligen Millionenbereich.",
-   "gegenargument": "Gemessen an ~13 Mrd. € Jahresumsatz unwesentlich."
+   "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein."
   }
  ],
  "negativ_suche": [
-  "Rheinmetall downgrade OR \"price target cut\" OR lawsuit December 2026",
-  "Arminius Boxer Vertrag verschiebt sich 2027 Haushaltsausschuss Pistorius",
-  "Reuters Rheinmetall Boxer contract delay 2027 price review"
+  "Rheinmetall Leerverkauf OR Herabstufung OR \"sell\" Rating Dezember 2026 Ukraine Waffenstillstand Rüstungsaktien",
+  "Rheinmetall Aktie 11. Dezember 2026 schwächster DAX-Wert Handelsblatt Kursziel"
  ],
- "selbstkritik": "Der Score liegt mit 49 genau an der Grenze; ein Punkt mehr in P6 (Ereignis erledigt) hätte „eingeschränkt“ ergeben – das Urteil ist nicht robust. Die Verschiebung ist nur über Unternehmensaussage und Fachdienst belegt, eine Bundestag-Primärquelle fehlt. Rheinmetalls Anteil am geschrumpften Boxer-Paket ist unbekannt. Short-Interest nicht gefunden."
+ "selbstkritik": "Score 49 wie bei der letzten Prüfung – das Urteil ist nicht robust, ein Punkt mehr ergäbe „eingeschränkt“. Neu ist vor allem Klarheit: Die Tagesordnung vom 16.12. ist belegt (17 statt der genannten 14 Vorlagen), enthält aber keinen Großauftrag in Arminius-Größe; Volumen und Rheinmetall-Anteil sind unbekannt, die Zuordnung (RMMV-Lkw, Leopard-Kanone, SMart 155) ist meine Schlussfolgerung. Der Handelsblatt-Artikel aus den Webnews war nicht abrufbar, der Insiderkauf ist nicht im Register geprüft, Short-Interest fehlt."
 }

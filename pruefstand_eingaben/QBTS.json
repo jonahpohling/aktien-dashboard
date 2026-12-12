@@ -1,0 +1,257 @@
+{
+ "symbol": "QBTS",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: D-Wave hat genug Geld für Jahre, aber der Umsatz liegt 2026 bisher rund halb so hoch wie im Vorjahr, die Aktie ist trotz −14 % beim etwa 75-Fachen des erwarteten Jahresumsatzes bewertet, und der Preis der angekündigten Davidson-Übernahme ist unbekannt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 8,64 $ (11.12.) liegt 50 % unter der fallenden 200-Tage-Linie (17,44 $, Steigung −5,9 %) und unter der 50-Tage-Linie (10,71 $); Death Cross, keine höheren Tiefs. Die Erholung vom Tief 6,52 $ (20.11.) auf 10,64 $ (3.12.) ist zur Hälfte wieder weg. 3 Monate −49 %, 28 Prozentpunkte schwächer als der Sektor; Volatilität 99 % p. a.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 2,
+   "begruendung": "Rund 369 Mio. Aktien × 8,64 $ ≈ 3,2 Mrd. $ minus ~0,46 Mrd. $ Liquidität (Schätzung nach 503 Mio. $ am 30.9.) → Unternehmenswert ~2,7 Mrd. $. Umsatz 9 Monate 2026 nur 10,4 Mio. $; Konsens 2026 37,1 Mio. $ setzt ~27 Mio. $ im Q4 voraus → EV/Umsatz ~75 auf die Prognose, über 200 auf den Umsatz der letzten 12 Monate. Kein Gewinn absehbar (bereinigtes EBITDA 9M −107,5 Mio. $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+    "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day",
+    "https://massive.com/quote/qbts.md"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "begruendung": "Liquidität 503,4 Mio. $ am 30.9., operativer Mittelabfluss 109 Mio. $ in 9 Monaten → Cash-Reichweite rund 3 Jahre (kein K.-o.). 2026 bisher keine ATM-Verkäufe (2025: 537 Mio. $), CHIPS-Act-Mittel bis 100 Mio. $ gegen Staatsbeteiligung. Dagegen: Umsatz 9M −52 % (Dashboard TTM −45 %), Bruttomarge Q3 52,9 % nach 71,4 %, Betriebskosten +84 %; Aktienzahl seit 2022 etwa verdreifacht; Kaufpreis und Bezahlung (Cash/Aktien) der Davidson-Übernahme nicht offengelegt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+    "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/",
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Sammelklage (Klasse 27.2.–25.8.2026) wegen angeblich geschönter Angaben zur Umsatzrealisierung des 20-Mio.-$-FAU-Systems, Frist für Hauptkläger 15.12. Leerverkauft: 93,6 Mio. Aktien (~25 % der Aktien, Stand 30.11., 5,2 Tage zur Deckung). Q3-Buchungen −19 %; Auftragsbestand 38,3 Mio. $ ist positiv. Davidson-Übernahme (8.12.: >100 Mio. $ Umsatz, EBITDA-positiv) bewegte den Kurs nicht. Schätzungen tendenziell sinkend (Zacks Rang 5 im März; keine neuere Revisionshistorie gefunden).",
+   "quellen": [
+    "https://www.webull.com/news/16030307208487936",
+    "https://massive.com/quote/qbts.md",
+    "https://quantumcomputingreport.com/d-wave-agrees-to-acquire-defense-engineering-contractor-davidson-technologies-to-expand-u-s-national-security-business/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Der Rückgang seit 9.12. ist überwiegend Marktbewegung: Am 10.12. fielen D-Wave −7 %, IonQ −6 %, Rigetti −5 % bei −3 % im Nasdaq nach der Fed-Zinserhöhung. Quantenwerte sind stimmungsgetrieben und zinsempfindlich; die Verschlüsselungs-Rally vom 3.12. ist verpufft. Rückenwind: US-Staatsbeteiligung (CHIPS), Davidson öffnet Verteidigungsaufträge. Dollar-Risiko.",
+   "quellen": [
+    "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Q4-Zahlen voraussichtlich März 2027 (Schätzung): Der Jahresumsatz hängt an der Verbuchung des FAU-Systems (~20 Mio. $) – genau der Punkt der Sammelklage. Davidson-Abschluss im Q1 2027 mit offenem Preis (mögliche Aktienausgabe). Keine Zahlen in ≤ 5 Handelstagen.",
+   "quellen": [
+    "https://www.webull.com/news/16030307208487936",
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Q3-Zahlen und Davidson-Vertrag direkt aus der 8-K (Tier 1); Klage über Kanzlei-Mitteilung (Tier 1/3). Lücken: Davidson-Kaufpreis, aktuelle Short-Quote in % des Streubesitzes, Schätzungsrevisionen der letzten 30/90 Tage; stockanalysis heute nicht abrufbar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 50 % unter fallender 200-Tage-Linie, sinkende Schätzungen, kein höheres Tief"
+ ],
+ "langfrist": "D-Wave ist mit Annealing-Rechnern ein Nischenanbieter für Optimierung und baut parallel Gate-Modell-Technik (Quantum Circuits) auf; gegen IBM, Google und gut finanzierte Start-ups ist kein dauerhafter Burggraben erkennbar. Mit Davidson kauft D-Wave Umsatz eines Verteidigungsdienstleisters zu – das verbessert die Zahlen optisch, sagt aber nichts über die Nachfrage nach Quantenrechnern. Das Management hat Wachstum bisher vor allem mit Aktienausgaben finanziert.",
+ "pre_mortem": [
+  "FAU-Systemverkauf rutscht erneut, Q4-Umsatz weit unter 27 Mio. $, Klage gewinnt an Gewicht",
+  "Davidson wird größtenteils mit neuen Aktien bezahlt, dazu neues ATM-Programm",
+  "Quanten-Stimmung kippt weiter bei steigenden Zinsen; hohe Short-Quote drückt den Kurs Richtung 52-Wochen-Tief 6,08 $"
+ ],
+ "bull_bedingungen": [
+  "Q4-Umsatz über 25 Mio. $ mit Bruttomarge über 60 %",
+  "Davidson-Kauf überwiegend in bar zu vernünftigem Preis",
+  "neue Staats- und Industrieaufträge im Quantengeschäft",
+  "kein neues ATM-Programm"
+ ],
+ "gegenthese": "Mit rund 0,5 Mrd. $ Liquidität, Staatsbeteiligung und einem EBITDA-positiven Verteidigungszukauf hat D-Wave Jahre Luft und künftig über 100 Mio. $ Umsatz; nach −73 % vom Hoch und ~25 % Leerverkaufsquote kann schon ein sauber verbuchtes Q4 eine Eindeckungsrally auslösen.",
+ "kill_kriterien": [
+  "Q4-Umsatz über 25 Mio. $ mit steigender Marge → Neubewertung",
+  "Davidson-Kaufpreis in Aktien über 10 % der Aktienzahl oder neues ATM-Programm → noch negativer",
+  "Schlusskurs unter 6,52 $ (Tief vom 20.11.)",
+  "Positiv-Kipp: Schlusskurs über 10,71 $ (50-Tage-Linie) mit höherem Tief"
+ ],
+ "bias_check": "Der Kursrückgang lädt zum Schnäppchen-Denken ein (52-Wochen-Hoch 32,39 $). Die Davidson-Schlagzeile (>100 Mio. $ Umsatz) wirkt stark, ist aber zugekauft und ohne Preis. Bewusst nicht von der Story leiten lassen; die alte K.-o.-Lage (fallendes Messer) besteht unverändert.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 1.5,
+   "annahmen": {
+    "umsatz_quanten_mio": 20,
+    "multiple_quanten": "EV/Umsatz 12",
+    "davidson": "100 Mio. $ Umsatz × 1,0",
+    "cash_mio": 300,
+    "aktien_mio": 430,
+    "verwaesserung": "+17 % (Davidson in Aktien, ATM)",
+    "rechnung": "20×12 + 100 + 300 = 640 Mio. $ / 430 Mio.",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Quanten-Hype vorbei, Umsatz stagniert, Davidson teuer in Aktien bezahlt, neue Kapitalerhöhung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 3.8,
+   "annahmen": {
+    "umsatz_quanten_mio": 35,
+    "multiple_quanten": "EV/Umsatz 30",
+    "davidson": "Wert 150 Mio. $",
+    "cash_mio": 350,
+    "aktien_mio": 410,
+    "verwaesserung": "+11 %",
+    "rechnung": "35×30 + 150 + 350 = 1,55 Mrd. $ / 410 Mio.",
+    "eurusd": 1.082
+   },
+   "ausloeser": "FAU-Verbuchung verzögert, Marge bleibt schwach, Davidson teils in Aktien.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 7.1,
+   "annahmen": {
+    "umsatz_quanten_mio": 50,
+    "multiple_quanten": "EV/Umsatz 45",
+    "davidson": "Wert 200 Mio. $",
+    "cash_mio": 380,
+    "aktien_mio": 400,
+    "verwaesserung": "+8 %",
+    "rechnung": "50×45 + 200 + 380 = 2,83 Mrd. $ / 400 Mio.",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Quantenumsatz wächst moderat, Davidson integriert, Bewertung sinkt etwas.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 13,
+   "kursziel": 16,
+   "annahmen": {
+    "umsatz_quanten_mio": 80,
+    "multiple_quanten": "EV/Umsatz 70",
+    "davidson": "Wert 250 Mio. $",
+    "cash_mio": 400,
+    "aktien_mio": 395,
+    "verwaesserung": "+7 %",
+    "rechnung": "80×70 + 250 + 400 = 6,25 Mrd. $ / 395 Mio.",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Starkes Q4, Verteidigungsaufträge über Davidson, neue Quanten-Euphorie und Short-Eindeckung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Tradegate, L&S; Spread oft über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+   "titel": "D-Wave: Q3-Zahlen 2026 (8-K, 10.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 4,5 Mio. $ (+21 %), 9M-Umsatz 10,4 Mio. $ nach 21,8 Mio. $, Bruttomarge 52,9 %, Liquidität 503 Mio. $, 2026 keine ATM-Verkäufe.",
+   "gegenargument": "Einzelquartale schwanken mit Systemverkäufen; Auftragsbestand 38 Mio. $ kann 2027 Umsatz bringen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm",
+   "titel": "8-K: Kaufvertrag Davidson Technologies (4.12., veröffentlicht 8.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "D-Wave kauft alle Anteile an Davidson, Abschluss im Q1 2027; laut Mitteilung über 100 Mio. $ Umsatz 2026 und positives EBITDA.",
+   "gegenargument": "Kaufpreis und Bezahlung fehlen – ohne sie lässt sich weder Verwässerung noch Wertbeitrag beurteilen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day",
+   "titel": "TIKR: D-Wave −7 % am 10.12. im Marktabverkauf",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursrückgang ohne Firmennachricht im breiten Ausverkauf; Konsens 2026 37,1 Mio. $ Umsatz verlangt ~27 Mio. $ im Q4.",
+   "gegenargument": "Erklärt nur den 10.12.; für den weiteren Rückgang am 11.12. fand sich keine Ursache."
+  },
+  {
+   "url": "https://www.webull.com/news/16030307208487936",
+   "titel": "Pomerantz: Sammelklage gegen D-Wave (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Klage (N.D. Cal., 26-cv-12155) wirft vor, D-Wave habe Dauer bis zur Umsatzrealisierung, u. a. beim 20-Mio.-$-FAU-System, untertrieben.",
+   "gegenargument": "Kanzleien reichen nach Kursrückgängen routinemäßig Klagen ein; Ausgang offen."
+  },
+  {
+   "url": "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/",
+   "titel": "Quantum Computing Report: Q3, Auftragsbestand 38,3 Mio. $, CHIPS-Vertrag",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Auftragsbestand auf 38,3 Mio. $ gestiegen, davon ~59 % in 12 Monaten; Handelsministerium erhält Minderheitsbeteiligung für bis zu 100 Mio. $.",
+   "gegenargument": "Der Großteil des Bestands ist das eine FAU-System; Staatsgeld kommt nur gegen Meilensteine."
+  },
+  {
+   "url": "https://massive.com/quote/qbts.md",
+   "titel": "Short-Interest D-Wave (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "93,6 Mio. Aktien leerverkauft bei 368,8 Mio. ausstehenden Aktien, 5,2 Tage zur Deckung.",
+   "gegenargument": "Hohe Short-Quote kann auch Eindeckungsrallys auslösen."
+  },
+  {
+   "url": "https://quantumcomputingreport.com/d-wave-agrees-to-acquire-defense-engineering-contractor-davidson-technologies-to-expand-u-s-national-security-business/",
+   "titel": "D-Wave kauft Rüstungsdienstleister Davidson",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Zukauf soll das bereinigte EBITDA verbessern und Zugang zu US-Sicherheitsaufträgen öffnen.",
+   "gegenargument": "Gibt nur die Unternehmensmitteilung wieder; Dienstleistungsumsatz hat niedrige Margen und keinen Quantenbezug."
+  }
+ ],
+ "negativ_suche": [
+  "D-Wave Quantum stock falls December 10 2026",
+  "D-Wave QBTS at-the-market offering OR dilution OR \"short seller\" OR lawsuit December 2026",
+  "D-Wave Quantum short interest percent of float November 2026"
+ ],
+ "tipp_pruefung": {
+  "these_status": "widerlegt",
+  "kommentar": "Die These (Rückenwind durch die Verschlüsselungs-Warnung) stützt sich nur auf zwei Motley-Fool-Beiträge (Tier 4), einer davon widerspricht ihr. Der Sprung vom 3.12. (10,64 $) ist mit 8,64 $ am 11.12. vollständig abgegeben; Annealer sind für Verschlüsselung nicht relevant. Dass die Aktie ‚günstiger als im Hoch‘ ist, macht sie bei EV/Umsatz ~75 nicht günstig."
+ },
+ "selbstkritik": "Szenarien enthalten Annahmen zu einem Davidson-Kaufpreis, den niemand kennt; das ist die größte Unsicherheit. Ursache des Rückgangs am 11.12. nicht gefunden. stockanalysis-Statistikseite war nicht abrufbar."
+}

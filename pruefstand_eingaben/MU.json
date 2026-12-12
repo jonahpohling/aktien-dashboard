@@ -3,41 +3,44 @@
  "risikoklasse": "wachstum",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Kauf widersprochen: Der Sprung um 11 % folgte einem lange bekannten Termin (Ende der Rückkaufsperre), die Speicherpreise flachen ab, und die Zahlen am 17.12. kommen in 5 Handelstagen – abwarten.",
+ "urteil_kurz": "Kauf widersprochen: Micron wirkt mit einem KGV um 4 billig, verdient aber gerade Rekordmargen im Speicherzyklus, die Analysten streiten über den Preisgipfel, und die Zahlen am 17.12. kommen in 4 Handelstagen – abwarten.",
  "teilscores": {
   "p1_trend": {
    "punkte": 6,
-   "begruendung": "Kurs 739 $ liegt 6,4 % unter der noch steigenden 200-Tage-Linie (+3,3 %) und 11 % unter der 50-Tage-Linie (833 $); in Tageskursen ein höheres Tief (601 $ nach 594 $), in Wochenkursen weiter tiefere Tiefe. Schwankung 99,7 % p. a. über dem Jahresmittel (81,6 %). Kein fallendes Messer, aber auch kein bestätigter Aufwärtstrend.",
-   "quellen": []
+   "begruendung": "Schluss 11.12. 756,75 $: 4,5 % unter der noch steigenden 200-Tage-Linie (793 $, Steigung +3,3 %) und 7,6 % unter der 50-Tage-Linie (819 $); in Tageskursen ein höheres Tief (601 $ nach 594,50 $), in Wochenkursen weiter tiefere Tiefs. Die letzten Tage zeigen die Nervosität: 9.12. +11 %, 10.12. −4 % (nach einer Eröffnung im Plus), 11.12. +6,6 %. Schwankung 99 % p. a. über dem Jahresmittel (82 %). Kein fallendes Messer, aber auch kein bestätigter Aufwärtstrend.",
+   "quellen": [
+    "https://www.tradingkey.com/news/market-movers/262344038-market-movers-mu-20261210"
+   ]
   },
   "p2_bewertung": {
    "punkte": 7,
-   "begruendung": "KGV 9,9 und Forward-KGV 4,2 (Daten) wirken extrem billig, beruhen aber auf einer Bruttomarge von 87 % im Q4 und geplant ~86 % im Q1 – weit über früheren Zyklen. Klassische Zyklus-Falle: TrendForce erwartet abflachende DRAM-Preise ab Mitte 2027 und fallende ab 2028, NAND-Vertragspreise fielen im November erstmals seit 23 Monaten.",
+   "begruendung": "KGV 10,2 und Forward-KGV 4,3 (Dashboard); Konsens-EPS GJ 2027 rund 175 $ und GJ 2028 rund 205 $ (TIKR, 9.12.) – der Konsens unterstellt also weiter steigende Quartalsgewinne über die Q1-Prognose (38,15 $ × 4 ≈ 153 $) hinaus. Klassische Zyklus-Falle: Die Gewinne beruhen auf Bruttomargen von 86–87 %, weit über früheren Zyklen (Ende 2023 noch rund 0 %). TrendForce erwartet abflachende DRAM-Preise ab Mitte 2027 und fallende ab 2028; Bernstein sieht den NAND-Gipfel in rund 6, den DRAM-Gipfel in rund 12 Monaten.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it",
     "https://trendforce.com/presscenter/news/20261127-13327.html",
-    "https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/"
+    "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/"
    ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 16,
-   "begruendung": "Laut 8-K: Geschäftsjahr 2026 Umsatz 133,2 Mrd. $, bereinigter freier Cashflow 62,3 Mrd. $ (davon 33,2 Mrd. $ im Q4); Barmittel 73,5 Mrd. $ gegen 5,2 Mrd. $ Schulden. Rückkaufprogramm 35,16 Mrd. $ (rund 4–5 % der Aktien) ab 9.12. nutzbar, kein Verwässerungsrisiko. Abzug: Investitionen steigen (rund 25 Mrd. $ allein im 1. Halbjahr), und Rückkäufe folgten früher den Speicherpreisen (2023/24 fast null).",
+   "begruendung": "Laut 8-K: GJ 2026 Umsatz 133,2 Mrd. $, bereinigter freier Cashflow 62,3 Mrd. $ (33,2 Mrd. $ im Q4); Barmittel 73,5 Mrd. $ gegen 5,2 Mrd. $ Schulden. Rückkaufprogramm 35,16 Mrd. $ ab 9.12. nutzbar, kein Verwässerungsrisiko. Positiv: Großteil der HBM-Mengen 2027 zu deutlich höheren Preisen vertraglich gesichert, Mindestumsatz aus Verträgen rund 134 Mrd. $ (Stand 3.9., TIKR). Abzug: Investitionen steigen deutlich, die Verträge wurden noch nie in einem Jahr fallender Preise getestet, und Rückkäufe folgten früher den Speicherpreisen.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-    "https://www.fool.com/investing/2026/12/09/micron-s-expanded-buyback-can-start-on-dec-9-here-s-what-i-think-of-the-stock-now/"
+    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 3,
-   "begruendung": "Bernstein stufte am 7.12. ab (Ziel 760 $), RBC und Stifel senkten ihre Ziele von 1.500 auf 1.000 $ (Kaufempfehlung bleibt). Der Konsens für das Q1 (EPS 38,27 $, Umsatz 61,8 Mrd. $) liegt knapp über der Mitte der eigenen Prognose. Die neue Nachricht – Rückkäufe ab 9.12. – war seit Oktober bekannt.",
+   "begruendung": "Analysten gespalten: Goldman Sachs stufte am 3.12. auf Kaufen hoch (Ziel 1.100 statt 1.250 $, Knappheit bis Ende 2027), Bernstein am 7.12. auf Market Perform herab (Ziel 760 statt 1.300 $), Stifel und RBC senkten auf 1.000 $. Konsens für das Q1 (EPS rund 38 $, Umsatz rund 62 Mrd. $) liegt knapp über der eigenen Prognose. Die einzige neue Nachricht seit der letzten Prüfung ist die Kursbewegung im Sog der Broadcom-Zahlen; keine neuen Preisdaten von TrendForce gefunden.",
    "quellen": [
-    "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html",
+    "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/",
+    "https://cryptobriefing.com/micron-stock-47-percent-below-high-earnings/",
     "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Fed hob am 9.12. an und signalisiert zwei weitere Schritte, die EZB dürfte am 17.12. folgen (termine.json). TrendForce sieht nachlassende Bestellungen chinesischer Cloud-Anbieter, strengere Exportregeln und wachsendes Angebot ab 2027; NAND (rund 26 % des Umsatzes) wird bereits billiger. Sektorstimmung KI „gemischt“; Dollar-Risiko für Euro-Anleger.",
+   "begruendung": "Fed hob am 9.12. an (4,00–4,25 %), US-Inflation 3,7 %, EZB dürfte am 17.12. folgen. KI-Chipwerte erholten sich am 11.12. (Halbleiterindex +4,2 %, sektornews.json), blieben auf Wochensicht aber im Minus. TrendForce sieht nachlassende Bestellungen chinesischer Cloud-Anbieter und wachsendes Angebot ab 2027; NAND (rund ein Viertel des Umsatzes) wird bereits billiger. Dollar-Risiko für Euro-Anleger (EUR/USD 1,082).",
    "quellen": [
     "https://trendforce.com/presscenter/news/20261127-13327.html",
     "https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/"
@@ -45,19 +48,21 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 5 Handelstagen; entscheidend ist der Ausblick auf das Q2 und die Preisentwicklung bei DRAM und NAND. Bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % nach den Zahlen plausibel (eigene Einschätzung, keine Optionsdaten gefunden).",
-   "quellen": []
+   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 4 Handelstagen; am selben Tag EZB-Entscheid. Entscheidend sind der Ausblick auf das Q2 und die Bruttomarge (Prognose 86,25 % nach 87 %). Keine aktuellen Optionsdaten gefunden; bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % plausibel (eigene Einschätzung).",
+   "quellen": [
+    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it"
+   ]
   },
   "p7_datenlage": {
    "punkte": 11,
-   "begruendung": "Bilanz- und Cashflow-Zahlen direkt aus dem 8-K (Tier 1), Preisausblick von TrendForce (Branchenquelle), Analystenaktionen über Tier-2/3-Seiten. Abzug: nur 54 Tageskurse; Konsens-Kursziel von 1.500 $ (Yahoo) passt nicht zu den genannten Einzelzielen und ist unklar.",
+   "begruendung": "Bilanz- und Cashflow-Zahlen direkt aus dem 8-K (Tier 1), Preisausblick von TrendForce (Branchenquelle), Analystenaktionen und Konsens über Tier-2/3-Seiten, die sich decken. Abzug: Konsens-Kursziele widersprüchlich (Tradingkey nennt 1.539 $ Durchschnitt, Einzelziele liegen bei 760–1.100 $); keine Optionsdaten; nur 56 Tageskurse.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
    ]
   }
  },
  "ko_kriterien": [],
- "langfrist": "HBM für KI-Beschleuniger hat Micron strategisch aufgewertet, und die Bilanz ist so stark wie nie. Speicher bleibt aber ein Zyklusgeschäft mit drei großen Anbietern; über 5 Jahre zählt die Durchschnittsmarge über den Zyklus, nicht die heutige Spitzenmarge von über 85 %. Wie viel der Rückkauf am Ende bringt, hängt davon ab, ob er im Hoch oder im Abschwung ausgeführt wird.",
+ "langfrist": "HBM für KI-Beschleuniger hat Micron strategisch aufgewertet, und die Bilanz ist so stark wie nie. Speicher bleibt aber ein Zyklusgeschäft mit drei großen Anbietern; über 5 Jahre zählt die Durchschnittsmarge über den Zyklus, nicht die heutige Spitzenmarge von über 85 %. Wie viel der Rückkauf bringt, hängt davon ab, ob er im Hoch oder im Abschwung ausgeführt wird.",
  "pre_mortem": [
   "Ausblick am 17.12. zeigt flachere Preise; Schätzungen für 2027/28 fallen deutlich, der Markt preist den Abschwung vor",
   "Samsung, SK Hynix und chinesische Anbieter bauen schneller aus; DRAM-Preise drehen schon Ende 2027 (TrendForce-Negativszenario)",
@@ -69,14 +74,14 @@
   "keine Überkapazität durch die Konkurrenz",
   "Rückkauf wird zügig und vollständig ausgeführt"
  ],
- "gegenthese": "Micron verdient pro Quartal über 30 Mrd. $ freien Cashflow und kauft ab jetzt eigene Aktien zurück; selbst bei halbierten Gewinnen läge das KGV noch unter 10. Der Präsident sieht keinen Zeitpunkt, an dem Speicher wieder ins Gleichgewicht kommt.",
+ "gegenthese": "Micron verdient pro Quartal über 30 Mrd. $ freien Cashflow, hat HBM für 2027 großteils zu höheren Preisen verkauft und kauft ab jetzt eigene Aktien zurück; selbst bei halbierten Gewinnen läge das KGV unter 10. Goldman Sachs erwartet Knappheit bis Ende 2027, und der Konsens rechnet für das GJ 2028 noch mit höheren Gewinnen als 2027.",
  "kill_kriterien": [
-  "Ausblick am 17.12. mit Umsatz deutlich über 61,5 Mrd. $ und stabiler Bruttomarge über 85 % → Neubewertung",
-  "Schlusskurs über 811 $ (Hoch der letzten 20 Tage) und über der 200-Tage-Linie (790 $)",
+  "Ausblick am 17.12. mit Umsatz deutlich über 62 Mrd. $ und Bruttomarge über 85 % → Neubewertung",
+  "Schlusskurs über 793 $ (200-Tage-Linie) und über 819 $ (50-Tage-Linie)",
   "Schlusskurs unter 594 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
   "TrendForce oder DRAMeXchange melden fallende DRAM-Vertragspreise → Abwärtsszenario"
  ],
- "bias_check": "Recency-Gefahr: +11 % an einem Tag und +199 % in einem Jahr. Der Auslöser (Ende der Rückkaufsperre) war seit Oktober bekannt; bewusst gegen die Story gewichtet. Umgekehrt nicht von der Bernstein-Herabstufung zu sehr leiten lassen.",
+ "bias_check": "Recency-Gefahr: starke Tagesschwankungen (+11 %, −4 %, +6,6 %) und +187 % in einem Jahr. Das sehr niedrige KGV lockt, ist aber bei Zyklikern ein Warnsignal. Umgekehrt nicht von der Bernstein-Herabstufung zu sehr leiten lassen – Goldman sieht es entgegengesetzt. Ohne neue Fakten bleibt der Score unverändert.",
  "naechstes_ereignis": null,
  "szenarien": [
   {
@@ -88,7 +93,7 @@
     "multiple": "KGV 10 (auf gedrückte Gewinne)",
     "marge": "Bruttomarge ~40 %",
     "aktienanzahl": "ca. −2 % durch Rückkäufe",
-    "eurusd": 1.09
+    "eurusd": 1.082
    },
    "ausloeser": "DRAM-Preise drehen Ende 2027, der Markt preist den Abschwung 2028/29 ein.",
    "schaetzung": true
@@ -102,7 +107,7 @@
     "multiple": "KGV 6,5",
     "marge": "Bruttomarge ~60 %",
     "aktienanzahl": "ca. −4 % durch Rückkäufe",
-    "eurusd": 1.09
+    "eurusd": 1.082
    },
    "ausloeser": "Preisgipfel Mitte bis Ende 2027 (TrendForce-Basisszenario), sanfter Abschwung, Rückkauf wird ausgeführt.",
    "schaetzung": true
@@ -116,13 +121,13 @@
     "multiple": "KGV 7",
     "marge": "Bruttomarge >80 %",
     "aktienanzahl": "ca. −5 % durch Rückkäufe",
-    "eurusd": 1.09
+    "eurusd": 1.082
    },
-   "ausloeser": "Knappheit hält bis 2028 an, HBM-Preise steigen weiter.",
+   "ausloeser": "Knappheit hält bis 2028 an, HBM-Preise steigen weiter (Konsens GJ 2028 rund 205 $ EPS).",
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": "Halbe Spanne ln(1260/290)/2 = 0,73 entspricht 0,74 σ der 60-Tage-Schwankung (99,7 %), aber 0,90 σ des 1-Jahres-Mittels (81,6 %). Die 60-Tage-Schwankung ist durch den Kurssturz im November und den 11-%-Sprung am 9.12. überhöht; die Szenarien bilden die Spanne der Gewinnannahmen ab.",
+ "kalibrierung_begruendung": "Halbe Spanne ln(1260/290)/2 = 0,73 entspricht 0,74 σ der 60-Tage-Schwankung (99,3 %), aber 0,90 σ des 1-Jahres-Mittels (81,6 %). Die 60-Tage-Schwankung ist durch den Kurssturz im November und die Tagessprünge im Dezember überhöht; ein Bear-Ziel unter dem 52-Wochen-Tief (221,69 $) wäre bei rund 70 Mrd. $ Nettocash und vertraglich gesicherten Mindestumsätzen nicht aus Annahmen herleitbar.",
  "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "quellenbewertung": [
@@ -136,7 +141,19 @@
    "relevanz": "hoch",
    "eingepreist": "ja",
    "kernaussage": "Q4-Umsatz 54,2 Mrd. $ bei 87 % Bruttomarge, freier Cashflow 33,2 Mrd. $, Barmittel 73,5 Mrd. $; Prognose Q1 61,5 Mrd. $ Umsatz und rund 38 $ Gewinn je Aktie.",
-   "gegenargument": "Spitzenmargen im Speicherzyklus sind kein Dauerzustand; die Zahlen sind über zwei Monate alt."
+   "gegenargument": "Spitzenmargen im Speicherzyklus sind kein Dauerzustand; die Zahlen sind über zwei Monate alt und werden am 17.12. ersetzt."
+  },
+  {
+   "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it",
+   "titel": "TIKR: Micron's December 17 report has to prove it (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Q1-Prognose 61,5 Mrd. $ Umsatz, 86,25 % Bruttomarge, 38,15 $ EPS; Konsens-EPS GJ 2027 rund 175 $, GJ 2028 rund 205 $; HBM 2027 großteils zu höheren Preisen vertraglich gesichert, Mindestumsatz aus Verträgen rund 134 Mrd. $.",
+   "gegenargument": "Der Konsens setzt weiter steigende Quartalsgewinne voraus, obwohl Branchenbeobachter den Preisgipfel 2027 erwarten."
   },
   {
    "url": "https://trendforce.com/presscenter/news/20261127-13327.html",
@@ -147,63 +164,51 @@
    "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "teilweise",
-   "kernaussage": "Basisszenario: Preisanstiege werden 2027 kleiner, Seitwärts im 2. Halbjahr 2027, Rückgang ab 2028; Negativszenario: Rückgang schon ab dem 4. Quartal 2027.",
-   "gegenargument": "Prognosen von Marktforschern lagen in diesem Zyklus mehrfach zu vorsichtig; HBM ist nicht Teil der Aussage."
+   "kernaussage": "Basisszenario: Preisanstiege werden 2027 kleiner, seitwärts im 2. Halbjahr 2027, Rückgang ab 2028; Negativszenario: Rückgang schon ab dem 4. Quartal 2027.",
+   "gegenargument": "Marktforscher lagen in diesem Zyklus mehrfach zu vorsichtig; HBM ist nicht Teil der Aussage."
   },
   {
-   "url": "https://www.fool.com/investing/2026/12/09/micron-s-expanded-buyback-can-start-on-dec-9-here-s-what-i-think-of-the-stock-now/",
-   "titel": "Microns Rückkauf kann am 9.12. starten",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
+   "url": "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/",
+   "titel": "Micron splits Wall Street as Bernstein and Goldman Sachs take opposite sides (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
    "konfidenz": "C",
    "relevanz": "hoch",
    "eingepreist": "ja",
-   "kernaussage": "Das Programm über 35,16 Mrd. $ wurde am 8.10. beschlossen und ist an Bedingungen zum freien Cashflow gebunden; Rückkäufe fielen in früheren Abschwüngen fast auf null.",
-   "gegenargument": "Ein Rückkaufprogramm ist keine Pflicht; dass die Sperre am 9.12. endet, war seit Wochen bekannt."
+   "kernaussage": "Goldman stufte am 3.12. auf Kaufen hoch (Ziel 1.100 $), Bernstein am 7.12. auf Market Perform herab (Ziel 760 $) und erwartet Normalisierung bis 2028.",
+   "gegenargument": "Beide Einschätzungen sind über eine Woche alt und im Kurs; sie zeigen vor allem die Unsicherheit über den Zeitpunkt des Gipfels."
   },
   {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html",
-   "titel": "Micron steigt – was Analysten vor den Zahlen sehen",
-   "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
+   "url": "https://cryptobriefing.com/micron-stock-47-percent-below-high-earnings/",
+   "titel": "Micron sits 47 % below its 52-week high (9.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
    "qualitaet_punkte": 5,
    "konfidenz": "C",
    "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Konsens für Q1: 38,27 $ je Aktie und 61,8 Mrd. $ Umsatz; RBC und Stifel senkten ihre Ziele auf 1.000 $, Bernstein auf 760 $.",
-   "gegenargument": "Das genannte mittlere Kursziel von 1.500 $ passt nicht zu den Einzelzielen und ist vermutlich veraltet."
-  },
-  {
-   "url": "https://247wallst.com/investing/2026/12/03/is-the-memory-chip-boom-over-nand-prices-just-cracked/",
-   "titel": "NAND-Preise brechen ein",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Der NAND-Vertragspreis fiel im November um 8 % (erstmals seit 23 Monaten), TrendForce erwartet für das Q1 2027 0–5 % niedrigere NAND-Preise; DRAM erreichte noch Rekorde.",
-   "gegenargument": "NAND ist bei Micron nur rund ein Viertel des Umsatzes; DRAM und HBM tragen den Gewinn."
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
-   "titel": "Bernstein stuft Micron ab",
-   "quelle_tier": 2,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 8,
-   "konfidenz": "B",
-   "relevanz": "hoch",
    "eingepreist": "ja",
-   "kernaussage": "Bernstein stufte am 7.12. auf Market Perform ab und senkte das Ziel von 1.300 auf 760 $; Preisgipfel bei NAND in etwa 6, bei DRAM in etwa 12 Monaten erwartet (Bewertung aus der Prüfung vom 8.12. übernommen).",
-   "gegenargument": "Bernstein bleibt bei Samsung und SK Hynix positiv; ein Teil der Sorge betrifft den Produktmix von Micron."
+   "kernaussage": "Schluss 8.12. 665,15 $, 47 % unter dem Hoch von 1.255 $; Konsens Q1 rund 62 Mrd. $ und 38 $ EPS; Sprung am 9.12. durch das Ende der Rückkaufsperre.",
+   "gegenargument": "Die zitierte These, der Markt preise einen Gewinneinbruch ein, stammt aus einem Seeking-Alpha-Beitrag (Meinung)."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/market-movers/262344038-market-movers-mu-20261210",
+   "titel": "Tradingkey: Micron opens up 4.57 % (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Eröffnung am 10.12. +4,6 % mit Verweis auf knappe DRAM-Versorgung; durchschnittliches Kursziel 1.539 $.",
+   "gegenargument": "Teilweise KI-generiert; der Tag endete laut Dashboard mit −4 %, das Durchschnittsziel passt nicht zu den aktuellen Einzelzielen."
   }
  ],
  "negativ_suche": [
-  "Micron downgrade memory peak NAND prices fall December 2026",
-  "TrendForce DRAM contract prices 1Q27 forecast (Abwärtsrisiko)",
-  "Micron estimates cut price target cut"
+  "Micron downgrade OR \"price target cut\" OR \"DRAM prices\" December 10 2026",
+  "Micron options implied move Q1 fiscal 2027 earnings",
+  "TrendForce December 2026 DRAM contract prices HBM4 price 1Q27"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Die Gewinne 2028/29 sind reine Annahmen; der Zyklus kann länger laufen als TrendForce erwartet. Keine Optionsdaten zur erwarteten Bewegung nach den Zahlen gefunden. Die Szenarien sind gemessen an der 60-Tage-Schwankung enger als vorgegeben (begründet)."
+ "selbstkritik": "Seit der letzten Prüfung keine neuen Fundamentaldaten; der Kurs hat sich nur im Sog der Broadcom-Zahlen erholt. Keine aktuellen Optionsdaten und keine Dezember-Preisdaten von TrendForce gefunden; der Webnews-Artikel von fool.com (Micron +7 % am 11.12.) war nicht abrufbar. Die Gewinne 2028/29 sind Annahmen; die Szenarien sind gemessen an der 60-Tage-Schwankung enger als vorgegeben (begründet)."
 }

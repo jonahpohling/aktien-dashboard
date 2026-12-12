@@ -1,0 +1,238 @@
+{
+ "symbol": "META",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nur eingeschränkt: Metas Werbegeschäft wächst stark (+26 %), aber die Rechenzentren verschlingen inzwischen mehr Geld als das Geschäft einbringt, Meta finanziert das mit Schulden, Mietverpflichtungen und neuen Aktien, und die Gewinnschätzungen sinken – höchstens eine kleine Position zu tieferen Kursen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 11.12.: 687,34 $ (+3,4 %), 9,6 % über der 200-Tage-Linie (627 $, Wochen-Näherung, leicht fallend −0,6 %) und über der 50-Tage-Linie (654,50 $); 50er über 200er, höhere Tiefs in Tages- und Wochenkursen; +11,5 % in 3 und +21 % in 6 Monaten, 32 bzw. 16 Prozentpunkte besser als der Tech-Sektor im Dashboard. Abzug: 200-Tage-Linie noch nicht steigend, Kurs 12 % unter dem 52-Wochen-Hoch (779,82 $), Volatilität 44 % p. a. – hoch für einen Megakonzern. Dashboard-Signal „Nahe Kaufzone“.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "KGV 23,4 (inkl. 9,9-Mrd.-$-Rechtsrückstellung), Forward-KGV 21,2 laut Dashboard bzw. ~20 auf den Konsens-EPS 2027 von 33,74 $ (Stand 1.12., Tier-3-Quelle) – etwa auf Sektor-Median (20,4). Das KGV schmeichelt aber: Der Free Cashflow ist negativ (Q3 −2,1 Mrd. $; S&P erwartet −22 Mrd. $ 2026 und −71 Mrd. $ 2027, Analysten laut TIKR rund −49 Mrd. $ 2027). Ein Anleger kauft also heute Gewinne, die vollständig in neue Rechenzentren fließen, und deren Rendite noch unbewiesen ist. Konsens-Kursziel 842,54 $ (63 Analysten).",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/",
+    "https://ppc.land/meta-faces-s-p-downgrade-as-2027-ai-capex-forecast-tops-225bn/",
+    "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "begruendung": "Stark: Q3-Umsatz 64,6 Mrd. $ (+26 %), operative Marge ohne Rechtsrückstellung rund 35 % (eigene Rechnung: 12,99 + 9,89 Mrd. $ / 64,6 Mrd. $). Schwach: Investitionen 34,9 Mrd. $ im Q3 über dem operativen Cashflow (32,8 Mrd. $); 2026 135–145 Mrd. $, 2027 laut Konsens ~210 Mrd. $, JPMorgan 255 Mrd. $, S&P über 225 Mrd. $. Langfristige Schulden 80,9 Mrd. $ (Ende 2025: 58,7) bei 82,5 Mrd. $ Cash; dazu 355,7 Mrd. $ unterschriebene, noch nicht begonnene Mietverträge und 454,5 Mrd. $ weitere feste Verpflichtungen (10-Q, über Sekundärquellen). Außerbilanziell: Hyperion-Gemeinschaftsunternehmen in Louisiana (~27 Mrd. $, mit Blue Owl) und El Paso (~14 Mrd. $, mit BlackRock), maximales Verlustrisiko 68,4 Mrd. $, davon 41,5 Mrd. $ Restwertgarantien. S&P hat am 30.10. den Ausblick für das AA−-Rating auf negativ gesenkt. Verwässerung: Ende Oktober 25 Mrd. $ neue Aktien plus 12,5 Mrd. $ Pflichtwandel-Vorzugsaktien, geplant 60 Mrd. $ ATM über die neuen Class-C-Aktien (derzeit gestoppt) – zusammen grob 5 % der Aktien (eigene Rechnung, Schätzung). Keine Aktienrückkäufe im Q3. Rechtsvergleich mit 52 Bundesstaaten: bis 18,6 Mrd. $ Zahlungen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm",
+    "https://ppc.land/meta-faces-s-p-downgrade-as-2027-ai-capex-forecast-tops-225bn/",
+    "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow",
+    "https://news.bloomberglaw.com/ip-law/meta-seeks-up-to-95-billion-in-equity-to-fund-ai-spending"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Negativ: In den 30 Tagen bis 1.12. standen 40 Senkungen der EPS-Schätzung 2026 nur 7 Anhebungen gegenüber; JPMorgan senkte das Ziel 940→775 $, Morgan Stanley 820→720 $ (beide Übergewichten) wegen der Kosten 2027. Q3-GAAP-EPS 3,83 $ verfehlte 5,70 $ (Rechtsrückstellung), schon Q2 verfehlte den Konsens. Positiv: Q4-Umsatzprognose 73–76 Mrd. $, Meta erwartet „starkes Wachstum“ 2027; Start des KI-Agenten Muse in der EU (+4 % am 7.12.); Grund für +3,4 % am 11.12. nicht verlässlich gefunden (Dashboard: starke Werbeerlöse, unbelegt). Short-Quote nicht geprüft.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/",
+    "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow",
+    "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+    "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Fed hat am 9.12. die Zinsen erhöht, die Woche bis 11.12. war von Zweifeln an der KI-Finanzierung geprägt – genau Metas Thema, weil Meta jetzt auf Anleihe-, Aktien- und Mietmärkte angewiesen ist; Credit-Default-Swaps laut JPMorgan rund doppelt so teuer wie bei Microsoft/Alphabet. EU: seit der DMA-Zusage (8.12.2025) müssen EU-Nutzer weniger personalisierte Werbung wählen können – Wirkung auf den EU-Umsatz 2026 nicht recherchiert. Euro-Anleger: Euro +10 % ≈ −9 % Rendite in EUR.",
+   "quellen": [
+    "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow",
+    "https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen; Q4-Zahlen mit dem Budget 2027 Ende Januar 2027 (Datum nicht bestätigt) – das ist das eigentliche Ereignis (Investitionsplan 2027). Weitere Termine: geplantes Inkrafttreten der Class-C-Satzung am 19.1.2027 (Ausgabe derzeit gestoppt; käme die Sonderdividende, halbierte sich der Kurs der A-Aktie rechnerisch wie bei einem Split), Delaware-Prozess der Aktionäre voraussichtlich 19.–23.4.2027, US-Jugendschutzprozesse in den kommenden Monaten.",
+   "quellen": [
+    "https://stockanalysis.com/news/meta-pauses-class-c-shares-lawsuit/",
+    "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm",
+    "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Q3-Zahlen und Ausblick aus dem 8-K (Tier 1); Eigenkapitalaufnahme über Bloomberg Law (Tier 2) bestätigt; S&P-Aussagen und 10-Q-Verpflichtungen nur über Sekundärquellen (PPC Land, TIKR). Lücken: Konsens-EPS 2026 und Revisionen nach dem 1.12. nicht gefunden; exakte Aktienanzahl nach der Emission offen (Dashboard: ~2,56 Mrd. aus Börsenwert/Kurs); Grund für den Anstieg am 11.12. offen; Dividendenhöhe 2026 nicht geprüft; EU-Lage 2026 dünn. Nur 56 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm",
+    "https://news.bloomberglaw.com/ip-law/meta-seeks-up-to-95-billion-in-equity-to-fund-ai-spending"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Meta hat mit Facebook, Instagram und WhatsApp über drei Milliarden Nutzer und eines der profitabelsten Werbegeschäfte der Welt; KI verbessert bereits Werbe-Treffsicherheit und Umsatzwachstum. Der Burggraben ist intakt, aber das Geschäftsmodell wandelt sich von einem kapitalarmen Gelddrucker zu einem kapitalintensiven Rechenzentrumsbetreiber mit hunderten Milliarden an Verpflichtungen; ob die Rendite auf diese Investitionen reicht, entscheidet sich 2027–2029. Kapitalallokation in der Kritik: neue Aktien statt Rückkäufe, nicht stimmberechtigte Aktien, Reality Labs mit weiter ~15 Mrd. $ Verlust 2027.",
+ "pre_mortem": [
+  "Investitionsplan 2027 deutlich über 225 Mrd. $ ohne sichtbare KI-Erlöse, Free Cashflow stark negativ, S&P senkt das Rating",
+  "Werbemarkt kühlt in einer Rezession bei steigenden Zinsen ab, Gewinnschätzungen fallen zweistellig",
+  "Weitere Aktienausgaben (ATM 60 Mrd. $) und Rechtskosten (Jugendschutz, EU) belasten Gewinn je Aktie"
+ ],
+ "bull_bedingungen": [
+  "Umsatzwachstum bleibt 2027 über 20 % dank KI-Werbung",
+  "Investitionen 2027 bleiben nahe Konsens (~210 Mrd. $) und der Markt akzeptiert sie",
+  "Keine weitere große Aktienausgabe 2027"
+ ],
+ "gegenthese": "Meta wächst mit 26 % schneller als fast jeder Megakonzern, verdient ohne Sonderposten rund 35 % operative Marge und kostet nur rund 20 Mal den erwarteten Gewinn 2027 – das ist für diese Qualität günstig. Die Investitionen sichern die Führungsrolle in KI-Werbung und Agenten, und 63 Analysten sehen im Schnitt über 20 % Kurspotenzial.",
+ "kill_kriterien": [
+  "Investitionsprognose 2027 über 250 Mrd. $ bei den Q4-Zahlen (Ende Januar) ohne angehobene Umsatzerwartung",
+  "Rating-Herabstufung durch S&P oder Moody's",
+  "Schlusskurs unter 607 $ (Wochen-Tief vom 1.5. und unter der 200-Tage-Linie) → Trend gebrochen",
+  "Start des 60-Mrd.-$-ATM-Programms oder neue Eigenkapitalaufnahme"
+ ],
+ "bias_check": "Bekannter Qualitätsname, Kursstärke der letzten Wochen und hoher Konsens (Ziel 842 $) erzeugen Halo- und Recency-Effekt. Bewusst gegen die Story geprüft: negativer Free Cashflow, Verschuldung über Mietverträge und Gemeinschaftsunternehmen, Verwässerung, sinkende Schätzungen.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 415,
+   "annahmen": {
+    "eps_2027": 27.7,
+    "multiple": "KGV 15",
+    "umsatz_2027_mrd": "~300 (Schätzung)",
+    "verwaesserung": "+4 % (ATM und Pflichtwandelanleihe)",
+    "eurusd": 1.082,
+    "rechnung": "27,7 × 15 = 415 $ (vor einer möglichen Class-C-Sonderdividende)"
+   },
+   "ausloeser": "Capex-Schock 2027, Werbung kühlt ab, Rating-Herabstufung, KI-Finanzierungskrise.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 695,
+   "annahmen": {
+    "eps_2027": 33.0,
+    "multiple": "KGV 21",
+    "umsatz_2027_mrd": "~320 (Schätzung)",
+    "verwaesserung": "+2 %",
+    "eurusd": 1.082,
+    "rechnung": "33,0 × 21 = 693 ≈ 695 $"
+   },
+   "ausloeser": "Wachstum ~20 %, Investitionen nahe Konsens, Bewertung bleibt etwa bei heute.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 950,
+   "annahmen": {
+    "eps_2027": 38.0,
+    "multiple": "KGV 25",
+    "umsatz_2027_mrd": "~340 (Schätzung)",
+    "verwaesserung": "+1 %",
+    "eurusd": 1.082,
+    "rechnung": "38 × 25 = 950 $"
+   },
+   "ausloeser": "KI-Werbung und Agenten treiben Umsatz über 25 %, Investitionen werden belohnt, keine neue Aktienausgabe.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, Lang & Schwarz (ISIN US30303M1027); Spread sehr eng (Schätzung unter 0,1 %), am liquidesten 15:30–22:00 Uhr. Achtung: Kommt die Class-C-Sonderdividende, halbiert sich der Kurs der A-Aktie rechnerisch – Limits müssten dann angepasst werden.",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "dividende": {
+  "hinweis": "Meta zahlt eine kleine Quartalsdividende (Rendite deutlich unter 1 %, Betrag 2026 nicht geprüft); US-Quellensteuer 15 % mit W-8BEN, anrechenbar.",
+  "schaetzung": true
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm",
+   "titel": "Meta: Ergebnisse Q3 2026 (8-K, 21.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 64,6 Mrd. $ (+26 %), operativer Gewinn −37 % wegen 9,9-Mrd.-$-Rechtsrückstellung, Free Cashflow −2,1 Mrd. $, Schulden 80,9 Mrd. $, Capex 2026 135–145 Mrd. $, keine Rückkäufe, neue Class-C-Aktien.",
+   "gegenargument": "Ohne Sonderposten ist das Werbegeschäft so stark wie nie; der negative Free Cashflow ist bewusste Investition."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/ip-law/meta-seeks-up-to-95-billion-in-equity-to-fund-ai-spending",
+   "titel": "Bloomberg Law: Meta erhöht Eigenkapitalaufnahme auf fast 98 Mrd. $ (27.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "25 Mrd. $ Stammaktien und 12,5 Mrd. $ Vorzugsaktien verkauft, bis zu 60 Mrd. $ ATM geplant, für KI-Infrastruktur.",
+   "gegenargument": "Gemessen am Börsenwert von ~1,7 Bio. $ ist die Verwässerung mit grob 5 % begrenzt; das ATM ist derzeit gestoppt."
+  },
+  {
+   "url": "https://ppc.land/meta-faces-s-p-downgrade-as-2027-ai-capex-forecast-tops-225bn/",
+   "titel": "PPC Land: S&P senkt Ausblick, Capex 2027 über 225 Mrd. $ (Nov. 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "S&P: Ausblick negativ (AA−), freier Cashflow −22 Mrd. $ (2026), −71 Mrd. $ (2027); 355,7 Mrd. $ noch nicht begonnene Mietverträge, 41,5 Mrd. $ Restwertgarantien für Gemeinschaftsunternehmen.",
+   "gegenargument": "Sekundärbericht über S&P und das 10-Q; AA− bleibt ein sehr gutes Rating und die Verschuldung ist absolut noch niedrig."
+  },
+  {
+   "url": "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow",
+   "titel": "TIKR: JPMorgan sieht Capex 2027 bei 255 Mrd. $ (30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "JPMorgan senkt Ziel 940→775 $ (Übergewichten), Capex 2027 255 vs. Konsens ~210 Mrd. $; Free Cashflow 2027 rund −49 Mrd. $; Class C bis zum Prozess im April 2027 pausiert.",
+   "gegenargument": "JPMorgan bleibt trotz allem bei Kaufen – die Bank sieht Kosten als vorübergehende Last, nicht als These-Bruch."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/",
+   "titel": "24/7 Wall St.: Analysten sehen 50 % Potenzial (1.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsensziel 842,54 $, EPS 2027 33,74 $; 40 Senkungen vs. 7 Anhebungen der EPS-Schätzung 2026 in 30 Tagen.",
+   "gegenargument": "Konsensziele hinken dem Kurs hinterher; die Revisionsrichtung ist aussagekräftiger als das Ziel."
+  },
+  {
+   "url": "https://stockanalysis.com/news/meta-pauses-class-c-shares-lawsuit/",
+   "titel": "Meta stoppt Class-C-Aktien wegen Aktionärsklage (18.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Meta gibt bis zum Urteil keine Class-C-Aktien aus; Prozess in Delaware 19.–23.4.2027 vorgeschlagen; bei Nichtigkeit müssten auch die Pflichtwandel-Vorzugsaktien rückabgewickelt werden.",
+   "gegenargument": "Der Stopp verringert kurzfristig die Verwässerung; ein Sieg der Kläger stärkt die Aktionärsrechte."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+   "titel": "24/7 Wall St.: Meta +4 % trotz schwacher Nasdaq (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Start des KI-Agenten Muse in der EU trieb die Aktie am 7.12. auf 650,60 $; Morgan Stanley bleibt bei 720 $.",
+   "gegenargument": "Kein Umsatzbeitrag genannt; ein Produktstart ist kein Ertrag."
+  }
+ ],
+ "negativ_suche": [
+  "Meta Class C stock paused shareholder lawsuit trial April 2027 Delaware",
+  "Meta faces S&P downgrade 2027 capex free cash flow negative",
+  "Meta $25 billion common stock offering mandatory convertible preferred October 2026 dilution",
+  "Meta EU Digital Markets Act fine less personalized ads 2026"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste volle Prüfung: Konsens-EPS 2026 und aktuelle Revisionen nach dem 1.12. fehlen, die S&P- und 10-Q-Angaben habe ich nur über Sekundärquellen gesehen, und der Grund für das Plus am 11.12. bleibt offen (tradingkey-Artikel aus den Dashboard-News nicht gefunden). Die Szenarien rechnen mit der heutigen A-Aktie; eine Class-C-Sonderdividende würde alle Kursmarken halbieren. Das Gewicht des negativen Free Cashflows gegenüber dem starken Werbegeschäft ist eine Ermessensfrage."
+}

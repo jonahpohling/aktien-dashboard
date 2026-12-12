@@ -1,66 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-09",
-   "zeit": "20:00",
-   "typ": "Notenbank",
-   "titel": "US-Notenbank Fed: Zinsentscheid (Sitzung 8.–9.12.)",
-   "symbol": "",
-   "hinweis": "Ergebnis: Leitzins um 0,25 Prozentpunkte auf 4,00–4,25 % angehoben; die Projektionen deuten auf zwei weitere Erhöhungen 2027 hin.",
-   "quelle_titel": "Motley Fool: Stock Market Today, Dec. 9 – Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
-   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
-  },
-  {
-   "datum": "2026-12-09",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Quartalszahlen",
-   "titel": "Broadcom: Zahlen zum 4. Geschäftsquartal",
-   "symbol": "AVGO",
-   "hinweis": "",
-   "quelle_titel": "Rallies.ai: U.S. earnings week ahead",
-   "quelle_url": "https://rallies.ai/news/us-earnings-week-ahead-deafadedf1b25251"
-  },
-  {
-   "datum": "2026-12-09",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Quartalszahlen",
-   "titel": "Adobe: Quartalszahlen",
-   "symbol": "ADBE",
-   "hinweis": "",
-   "quelle_titel": "Rallies.ai: U.S. earnings week ahead",
-   "quelle_url": "https://rallies.ai/news/us-earnings-week-ahead-deafadedf1b25251"
-  },
-  {
-   "datum": "2026-12-10",
-   "zeit": "",
-   "typ": "Quartalszahlen",
-   "titel": "Siemens Energy: Jahreszahlen",
-   "symbol": "ENR",
-   "hinweis": "Termin laut Investing.com-Bericht vom 2.12.",
-   "quelle_titel": "Investing.com: Why is Siemens Energy stock climbing today?",
-   "quelle_url": "https://za.investing.com/news/stock-market-news/why-is-siemens-energy-stock-climbing-today-93CH-4605399"
-  },
-  {
-   "datum": "2026-12-10",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: Inflationsdaten (CPI) für November",
-   "symbol": "",
-   "hinweis": "Wichtig für die Zinserwartungen vor der Fed-Sitzung; überraschend hohe Inflation belastet meist Wachstums- und Tech-Aktien.",
-   "quelle_titel": "BLS: Release Schedule December 2026",
-   "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "datum": "2026-12-10",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Quartalszahlen",
-   "titel": "Planet Labs: Zahlen zum 3. Geschäftsquartal 2027",
-   "symbol": "PL",
-   "hinweis": "Termin von Planet angekündigt; Satellitenbilder-Anbieter mit Fokus auf Regierungs- und Verteidigungsaufträge.",
-   "quelle_titel": "Finviz: Planet to Announce Fiscal Third Quarter 2027 Results on Thursday, December 10, 2026",
-   "quelle_url": "https://finviz.com/news/420187/planet-to-announce-fiscal-third-quarter-2027-results-on-thursday-december-10-2026"
-  },
-  {
    "datum": "2026-12-11",
    "zeit": "",
    "typ": "Politik",
@@ -92,13 +32,13 @@
   },
   {
    "datum": "2026-12-14",
-   "zeit": "nach US-Börsenschluss",
+   "zeit": "22:00",
    "typ": "Quartalszahlen",
    "titel": "Oracle: Quartalszahlen",
    "symbol": "ORCL",
-   "hinweis": "",
-   "quelle_titel": "Portfolio Terminal: Earnings calendar December 2026",
-   "quelle_url": "https://portfolio-terminal.com/earnings-calendar/december-2026"
+   "hinweis": "Zahlen zum 2. Geschäftsquartal; Aktie seit Jahresbeginn mehr als halbiert.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
   },
   {
    "datum": "2026-12-15",
@@ -126,7 +66,7 @@
    "typ": "Politik",
    "titel": "Bundestag: Haushaltsausschuss berät weitere 25-Mio.-Euro-Vorlagen der Bundeswehr",
    "symbol": "",
-   "hinweis": "Voraussichtlich; auf der Liste u. a. Munition (Patriot GEM-T, Taurus Neo), Sonarbojen und Patriot-Trägerfahrzeuge. Reservetermine 10. und 17.12.",
+   "hinweis": "Voraussichtlich; 14 Vorlagen über je mehr als 25 Mio. € liegen vor, u. a. Munition (Patriot GEM-T, Taurus Neo), Sonarbojen und Patriot-Trägerfahrzeuge. Reservetermin 17.12.",
    "quelle_titel": "ESUT: Endspurt für Beschaffungen 2026 eingeläutet",
    "quelle_url": "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/"
   },
@@ -144,11 +84,41 @@
    "datum": "2026-12-16",
    "zeit": "nach US-Börsenschluss",
    "typ": "Markt",
-   "titel": "Nike, Lennar, FedEx: Quartalszahlen (Konjunktur-Signal)",
+   "titel": "Lennar: Quartalszahlen (Konjunktur-Signal)",
    "symbol": "",
-   "hinweis": "Keine beobachteten Werte, aber Stimmungsindikator für Konsum und Bau; FedEx-Zeit nicht bestätigt.",
-   "quelle_titel": "Stockti: Earnings Calendar Dec 14–18, 2026",
-   "quelle_url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
+   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau; Zeit geschätzt.",
+   "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
+   "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "08:00",
+   "typ": "Quartalszahlen",
+   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
+   "symbol": "",
+   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "10:00",
+   "typ": "Konjunktur",
+   "titel": "Deutschland: ifo-Geschäftsklima für Dezember",
+   "symbol": "",
+   "hinweis": "Wichtigster Stimmungsindikator für die deutsche Wirtschaft.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "11:00",
+   "typ": "Konjunktur",
+   "titel": "Eurozone: Inflation für November (endgültige Daten)",
+   "symbol": "",
+   "hinweis": "Bestätigung der Schnellschätzung kurz vor dem EZB-Zinsentscheid am selben Tag.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
   },
   {
    "datum": "2026-12-17",
@@ -162,13 +132,23 @@
   },
   {
    "datum": "2026-12-17",
-   "zeit": "nach US-Börsenschluss",
+   "zeit": "22:00",
    "typ": "Quartalszahlen",
    "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
    "symbol": "MU",
    "hinweis": "Termin laut CM Elite bestätigt.",
    "quelle_titel": "CM Elite: Earnings calendar",
    "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Markt",
+   "titel": "Nike: Quartalszahlen (Konjunktur-Signal)",
+   "symbol": "",
+   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Zeit geschätzt.",
+   "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
+   "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
   },
   {
    "datum": "2026-12-18",
@@ -199,6 +179,26 @@
    "hinweis": "PDUFA-Termin; eine Zulassung wäre ein wichtiger Baustein für Gileads Krebsgeschäft.",
    "quelle_titel": "Prime Therapeutics: FDA decisions expected December 2026",
    "quelle_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: PCE-Preisindex für November",
+   "symbol": "",
+   "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+  },
+  {
+   "datum": "2026-12-30",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
+   "symbol": "ASTS",
+   "hinweis": "Voraussichtlich; Starttermine können sich kurzfristig verschieben.",
+   "quelle_titel": "Advanced Television: Dec 30th for AST SpaceMobile launch",
+   "quelle_url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
   },
   {
    "datum": "2027-01-06",
@@ -244,7 +244,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "10.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "12.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

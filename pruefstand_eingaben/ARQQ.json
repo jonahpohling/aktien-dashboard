@@ -3,63 +3,280 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: Arqit macht rund 1 Mio. $ Jahresumsatz bei gut 300 Mio. $ Börsenwert, finanziert sich über neue Aktien, Insider verkauften beim Kurssprung am 3.12., und am 17.12. kommen die geprüften Jahreszahlen.",
+ "urteil_kurz": "Signal ‚Einstieg denkbar‘ widersprochen: Arqit setzt rund 1 Mio. $ im Jahr um, wird mit fast 300 Mio. $ bewertet, braucht voraussichtlich 2027 neues Geld über Aktienverkäufe, und am Donnerstag (17.12.) kommen die geprüften Jahreszahlen.",
  "teilscores": {
-  "p1_trend": {"punkte": 3, "begruendung": "Schluss 18,08 $ (9.12.) liegt 3 % über einer fallenden 200-Tage-Linie (40-Wochen-Näherung 17,46 $, Steigung −0,6 %); tiefere Wochentiefs (20,04 → 14,02 → 10,97 $). Der Sprung auf bis zu ~30 $ am 3.12. (Quanten-Rally) ist großteils wieder abgegeben (Wochenschluss 4.12.: 23,92 $). 3 Monate −15 %, 41 Prozentpunkte schwächer als der Sektor. Volatilität 155 % p. a. (aus Wochenkursen genähert).", "quellen": ["https://finviz.com/news/400397/arqit-quantum-inc-announces-select-preliminary-financial-results-for-the-second-half-and-full-fiscal-year-2026"]},
-  "p2_bewertung": {"punkte": 1, "begruendung": "Börsenwert laut Daten 0,315 Mrd. $ (basiert auf 17,4 Mio. Aktien vom Mai; mit geschätzt ~19 Mio. Aktien eher ~0,35 Mrd. $) minus ~51 Mio. $ Cash → Unternehmenswert ~0,27–0,30 Mrd. $ bei 0,98–1,0 Mio. $ Umsatz im GJ bis 30.9.2026: EV/Umsatz rund 270–300. Kein Weg zur Profitabilität erkennbar.", "quellen": ["https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm", "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm"]},
-  "p3_qualitaet_bilanz": {"punkte": 4, "begruendung": "Cash rund 51 Mio. $ (30.9.) bei Betriebskosten von ~2,6 Mio. $ im Monat (H1) → Reichweite grob 18–20 Monate, kein K.-o. Aber: Cash stieg von 28,9 Mio. $ (31.3.) auf 51 Mio. $ trotz Verlust – das spricht für Aktienverkäufe über das ATM-Programm (bis 125 Mio. $, seit Januar 2026); rechnerisch ~37 Mio. $ Zufluss, also grob 2 Mio. neue Aktien (Schätzung). 17,40 Mio. Aktien am 19.5.2026 plus 6,58 Mio. Aktien aus ausübbaren Optionsscheinen laut Prospekt. Umsatz im H2 unter Vorjahr, ein Nahost-Kunde fiel weg.", "quellen": ["https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm", "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926064890/arqq-20260331xex99d1.htm", "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm", "https://www.stocktitan.net/sec-filings/ARQQ/424b5-arqit-quantum-inc-prospectus-supplement-debt-securities-3be074600946.html"]},
-  "p4_revisionen_news": {"punkte": 2, "begruendung": "Positiv: SEC-Untersuchung zum SPAC-Börsengang am 24.11. ohne Maßnahmen beendet; NATO-Konsortialvertrag (1 Jahr + 2 Optionen, Betrag offen); Partnerprogramm mit Beratungsfirmen (1.12.). Negativ: Direktor Lefebvre (über Heritage Assets) verkaufte am 3.12. 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $ – Insider nutzten den Kurssprung zum Verkauf (kleine Mengen, aber klares Signal). Keine Revisionshistorie, kein Short-Interest gefunden.", "quellen": ["https://www.stocktitan.net/sec-filings/ARQQ", "https://finviz.com/news/426969/sec-investigation-of-arqit-discontinued-without-enforcement-action"]},
-  "p5_makro_sektor": {"punkte": 5, "begruendung": "Der Umstieg auf quantensichere Verschlüsselung ist real (NSA/CISA, Ziel um 2031), aber die Behörden sehen keine akute Bedrohung, und die Umstellung erfolgt meist über frei verfügbare NIST-Standards in Produkten großer Anbieter. Quantenwerte sind ein stimmungsgetriebener, überfüllter Handel; Euro-Anleger tragen zusätzlich Dollarrisiko.", "quellen": ["https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"]},
-  "p6_ereignisrisiko": {"punkte": 3, "begruendung": "Telefonkonferenz zu den Jahreszahlen GJ26 am Donnerstag, 17.12.2026, 11:00 ET (Überschrift einer Unternehmensmeldung in der Finviz-Newsliste; Originalmeldung nicht geöffnet) – 5 Handelstage. Das Unternehmen warnt selbst, dass die vorläufigen Zahlen sich nach der Prüfung noch wesentlich ändern können; nach Kurssprüngen nutzte Arqit bisher das ATM-Programm.", "quellen": ["https://finviz.com/news/400397/arqit-quantum-inc-announces-select-preliminary-financial-results-for-the-second-half-and-full-fiscal-year-2026", "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm"]},
-  "p7_datenlage": {"punkte": 7, "begruendung": "Umsatz, Cash und Aktienanzahl (Mai) aus Tier-1-Dokumenten, aber vorläufig/ungeprüft; Verlust, operativer Cashflow und aktuelle Aktienanzahl fehlen; nur 5 Tageskurse (σ aus Wochenkursen genähert); Termin 17.12. nur über Portal-Überschrift; Tipp-These stützt sich auf Tier-3/4-Quellen.", "quellen": ["https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm"]}
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 16,23 $ (11.12.) liegt 7,5 % unter der leicht fallenden 200-Tage-Linie (17,54 $, Steigung −0,6 %) und knapp unter der 50-Tage-Linie (16,43 $); keine höheren Tiefs. Seit dem Spitzenschluss 26,05 $ (3.12.) sechs Verlusttage in Folge (−38 %). 3 Monate −0,4 %, 18 Prozentpunkte schwächer als der Sektor; Volatilität 160 % p. a., deutlich über dem Jahresmittel (130 %). Das Signal ‚Einstieg denkbar‘ ergibt sich nur aus dem Abstand zur Linie, nicht aus einer Trendwende.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 1,
+   "begruendung": "Börsenwert laut Dashboard 0,282 Mrd. $ (≈17,4 Mio. Aktien) minus geschätzt ~44 Mio. $ Cash → Unternehmenswert rund 0,24 Mrd. $ bei 0,98–1,0 Mio. $ Umsatz im GJ bis 30.9.2026: EV/Umsatz rund 240. Umsatz im zweiten Halbjahr (0,36–0,38 Mio. $) unter Vorjahr und unter H1; kein Weg zur Profitabilität erkennbar.",
+   "quellen": [
+    "https://quantumcomputingreport.com/arqit-quantum-inc-reports-select-preliminary-fy-2026-financial-results-annual-revenue-tops-975k-nato-contract-win-and-cash-position-reaches-51m/",
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 3,
+   "begruendung": "Cash ~51 Mio. $ am 30.9. bei Betriebskosten ~2,6 Mio. $ im Monat (H1) → heute geschätzt ~44 Mio. $ und Reichweite rund 17 Monate (Schätzung, knapp über der K.-o.-Grenze von 12 Monaten, kein gesichertes Wachstum). Der Cash-Anstieg von 28,9 auf 51 Mio. $ im Halbjahr trotz Verlust deutet auf ~37 Mio. $ Aktienverkäufe über das ATM-Programm (bis 125 Mio. $) hin; aktuelle Aktienzahl unbekannt (17,40 Mio. im Mai plus 6,58 Mio. aus Optionsscheinen möglich). Ein Nahost-Kunde fiel weg.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926064890/arqq-20260331xex99d1.htm",
+    "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm",
+    "https://www.stocktitan.net/sec-filings/ARQQ/424b5-arqit-quantum-inc-prospectus-supplement-debt-securities-3be074600946.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Positiv: SEC-Untersuchung zum SPAC-Börsengang am 24.11. ohne Maßnahmen beendet; NATO-Konsortialvertrag (1 Jahr + 2 Optionen, Betrag offen); Beraterpartnerprogramm (1.12.). Negativ: Direktor Lefebvre (Heritage Assets) verkaufte am 3.12. 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $; Short-Quote laut Finimize Mitte November knapp 30 % des Streubesitzes. Keine Großaufträge mit Betrag, keine Schätzungshistorie gefunden.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/ARQQ",
+    "https://finimize.com/content/arqq-asset-snapshot",
+    "https://www.itiger.com/news/2688716467"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Der Umstieg auf quantensichere Verschlüsselung hat echte Fristen (UK NCSC Pläne bis 2028, EU/NIST bis 2030), wird aber großteils über frei verfügbare NIST-Standards in Produkten großer Anbieter umgesetzt. Quantenwerte sind stimmungsgetrieben; nach der Fed-Zinserhöhung wurden spekulative Verlustwerte verkauft. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+    "https://www.itiger.com/news/2688716467"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 2,
+   "begruendung": "Geprüfte Jahreszahlen GJ26 mit Telefonkonferenz am Donnerstag, 17.12.2026, 11:00 ET – bestätigt durch Unternehmensmitteilung (GlobeNewswire, 4.12.); das sind 4 Handelstage. Risiko: Verlust und Cash-Verbrauch werden erstmals vollständig sichtbar, mögliche Hinweise zur Fortführung oder neuer Aktienverkauf direkt nach den Zahlen.",
+   "quellen": [
+    "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Umsatz, Cash und Aktienzahl (Mai) aus Tier-1-Dokumenten, aber vorläufig/ungeprüft; Verlust, operativer Cashflow, ATM-Nutzung und aktuelle Aktienzahl fehlen; Short-Quote nur über Tier-3/4. Termin 17.12. jetzt über die Originalmitteilung bestätigt. Tipp-These stützt sich auf Tier-3/4-Quellen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm",
+    "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et"
+   ]
+  }
  },
  "ko_kriterien": [],
- "langfrist": "Arqit verkauft Software für symmetrischen, quantensicheren Schlüsselaustausch und ein Analyse-Tool für Verschlüsselungs-Inventuren. Der Markt wächst sicher, aber die Standards (NIST-PQC) sind frei verfügbar und werden von Konzernen in eigene Produkte eingebaut; ein Burggraben ist nicht erkennbar. Seit dem SPAC-Börsengang 2021 hat das Management die eigenen Umsatzerwartungen weit verfehlt (Kurs bereinigt um den 1:25-Reverse-Split von über 500 $ auf 18 $).",
+ "langfrist": "Arqit verkauft Software für symmetrischen, quantensicheren Schlüsselaustausch und ein Analyse-Werkzeug für Verschlüsselungs-Inventuren (jetzt auch über Beraterpartner). Der Markt wächst, aber die Standards sind frei verfügbar und werden von Konzernen in eigene Produkte eingebaut; ein Burggraben ist nicht erkennbar. Seit dem SPAC-Börsengang 2021 hat das Management die eigenen Umsatzerwartungen weit verfehlt (bereinigt um den 1:25-Reverse-Split von über 500 $ auf 16 $).",
  "pre_mortem": [
-  "Weitere ATM-Verkäufe verwässern die Anteile um 30 % oder mehr",
-  "Geprüfte Jahreszahlen zeigen höheren Verlust, der Ausblick bleibt bei 1–3 Mio. $ Umsatz",
-  "Die Post-Quanten-Euphorie verfliegt, Kurs fällt zurück auf 10–11 $ (Tief vom November)"
+  "Nach den Jahreszahlen verkauft Arqit über das ATM-Programm massiv Aktien, Verwässerung 30 % oder mehr",
+  "Geprüfter Abschluss zeigt höheren Cash-Verbrauch, Reichweite unter 12 Monate, Umsatzausblick bleibt bei 1–3 Mio. $",
+  "Post-Quanten-Euphorie verfliegt, Kurs fällt zurück auf 9–11 $ (Tiefs vom November)"
  ],
  "bull_bedingungen": [
-  "Mehrere neue Großaufträge (Regierung/NATO) mit Umsatz im Millionenbereich",
+  "Mehrere neue Aufträge (Regierung/NATO) mit Umsatz im Millionenbereich",
   "Umsatz GJ27 über 5 Mio. $",
   "Kein weiterer großer Aktienverkauf",
   "Anhaltende Post-Quanten-Stimmung"
  ],
- "gegenthese": "Bei nur rund 19 Mio. Aktien und einem großen Thema kann schon ein einzelner Staatsauftrag den Kurs vervielfachen; die Cash-Reichweite von rund anderthalb Jahren nimmt den Insolvenzdruck. Die beendete SEC-Untersuchung entfernt ein altes Risiko, und die Insiderverkäufe waren mengenmäßig klein.",
+ "gegenthese": "Bei nur rund 17–19 Mio. Aktien, ~30 % Leerverkaufsquote und einem Thema mit festen Behördenfristen kann schon ein einzelner Staatsauftrag oder eine starke Telefonkonferenz den Kurs vervielfachen. Mit rund 44 Mio. $ Cash ist kurzfristig kein Insolvenzdruck da, und die SEC-Altlast ist erledigt.",
  "kill_kriterien": [
-  "Jahreszahlen am 17.12. mit Umsatzausblick über 5 Mio. $ für GJ27 → Neubewertung",
-  "Meldung über Aktienverkäufe > 10 % der Aktien → noch negativer",
+  "Jahreszahlen am 17.12. mit Umsatzausblick über 5 Mio. $ für GJ27 oder Auftrag mit Betrag > 5 Mio. $ → Neubewertung",
+  "Aktienverkäufe > 10 % der Aktien oder neue Kapitalerhöhung → noch negativer",
   "Schlusskurs unter 14,02 $ (Wochentief Oktober)",
   "Cash-Reichweite unter 12 Monate oder Going-Concern-Hinweis im Jahresabschluss → K.-o."
  ],
- "bias_check": "Die Story (Quanten-Bedrohung, NSA) ist stark und aktuell – klassischer Recency- und Story-Effekt. Bewusst gegengeprüft, ob Arqit wirtschaftlich profitiert: kein Beleg; die Insiderverkäufe beim Spike sprechen eher dagegen.",
- "naechstes_ereignis": {"datum": "2026-12-17", "typ": "Quartalszahlen", "kurz": "Jahreszahlen", "titel": "Geprüfte Zahlen GJ 2026 mit Telefonkonferenz, 11:00 ET (Termin laut Unternehmensmeldung in Finviz-Liste)"},
+ "bias_check": "Der Signalwechsel auf ‚Einstieg denkbar‘ entsteht nur, weil der Kurs nach dem Spike wieder in die Nähe der 200-Tage-Linie gefallen ist – kein fundamentales Ereignis. Story-Effekt (NSA, NIST) bewusst gegen die Umsatzrealität geprüft: kein Beleg für wirtschaftlichen Nutzen.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-17",
+  "typ": "Quartalszahlen",
+  "kurz": "Jahreszahlen",
+  "titel": "Geprüfte Zahlen GJ 2026 mit Telefonkonferenz, 11:00 ET (Unternehmensmitteilung 4.12.2026)",
+  "binaer": false
+ },
  "szenarien": [
-  {"name": "tail", "wahrscheinlichkeit": 20, "kursziel": 1.6, "annahmen": {"umsatz_mio": 1.5, "multiple": "EV/Umsatz 20", "cash_mio": 15, "aktien_mio": 28, "verwaesserung": "+45 % ggü. ~19 Mio. (Schätzung)", "rechnung": "1,5×20 + 15 = 45 Mio. $ / 28 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Umsatz stagniert, Cash schmilzt, große Kapitalerhöhung zu tiefen Kursen.", "schaetzung": true},
-  {"name": "bear", "wahrscheinlichkeit": 35, "kursziel": 5.9, "annahmen": {"umsatz_mio": 2.5, "multiple": "EV/Umsatz 40", "cash_mio": 30, "aktien_mio": 22, "verwaesserung": "+16 %", "rechnung": "2,5×40 + 30 = 130 Mio. $ / 22 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Umsatz wächst langsam, Hype verfliegt, weitere ATM-Verkäufe.", "schaetzung": true},
-  {"name": "base", "wahrscheinlichkeit": 32, "kursziel": 12.4, "annahmen": {"umsatz_mio": 4, "multiple": "EV/Umsatz 60", "cash_mio": 40, "aktien_mio": 22.5, "verwaesserung": "+18 %", "rechnung": "4×60 + 40 = 280 Mio. $ / 22,5 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Einige neue Verträge, Bewertung bleibt sehr hoch, aber Kurs sinkt.", "schaetzung": true},
-  {"name": "bull", "wahrscheinlichkeit": 13, "kursziel": 32.5, "annahmen": {"umsatz_mio": 8, "multiple": "EV/Umsatz 90", "cash_mio": 60, "aktien_mio": 24, "verwaesserung": "+26 %", "rechnung": "8×90 + 60 = 780 Mio. $ / 24 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Durchbruch bei Staatsaufträgen, neue Post-Quanten-Euphorie.", "schaetzung": true}
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 1.2,
+   "annahmen": {
+    "umsatz_mio": 1.0,
+    "multiple": "EV/Umsatz 20",
+    "cash_mio": 12,
+    "aktien_mio": 26,
+    "verwaesserung": "+45 % ggü. ~18 Mio. (Schätzung)",
+    "rechnung": "1,0×20 + 12 = 32 Mio. $ / 26 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Umsatz stagniert, Cash schmilzt, große Kapitalerhöhung zu tiefen Kursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 4.8,
+   "annahmen": {
+    "umsatz_mio": 2,
+    "multiple": "EV/Umsatz 40",
+    "cash_mio": 25,
+    "aktien_mio": 22,
+    "verwaesserung": "+22 %",
+    "rechnung": "2×40 + 25 = 105 Mio. $ / 22 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Umsatz wächst langsam, Hype verfliegt, weitere ATM-Verkäufe.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 11.7,
+   "annahmen": {
+    "umsatz_mio": 3.5,
+    "multiple": "EV/Umsatz 60",
+    "cash_mio": 35,
+    "aktien_mio": 21,
+    "verwaesserung": "+17 %",
+    "rechnung": "3,5×60 + 35 = 245 Mio. $ / 21 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Einige neue Verträge (NATO, Partnerprogramm), Bewertung bleibt sehr hoch, aber Verwässerung drückt den Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 13,
+   "kursziel": 31.5,
+   "annahmen": {
+    "umsatz_mio": 8,
+    "multiple": "EV/Umsatz 80",
+    "cash_mio": 55,
+    "aktien_mio": 22,
+    "verwaesserung": "+22 % (Kapitalaufnahme zu hohen Kursen)",
+    "rechnung": "8×80 + 55 = 695 Mio. $ / 22 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Durchbruch bei Staatsaufträgen, neue Post-Quanten-Euphorie, Short-Eindeckung.",
+   "schaetzung": true
+  }
  ],
  "kalibrierung_begruendung": null,
  "handelbarkeit": "Deutsche Handelsplätze (Tradegate, L&S) nicht geprüft; Spread vermutlich deutlich über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "dividende": null,
  "quellenbewertung": [
-  {"url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm", "titel": "Arqit: vorläufige Zahlen GJ 2026 (6-K, 8.10.2026)", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Jahresumsatz nur 0,98–1,0 Mio. $, H2 unter Vorjahr, Cash rund 51 Mio. $, Nahost-Kunde weggefallen; volle Zahlen im Dezember.", "gegenargument": "Vorläufig und ungeprüft; Verlust und Cashflow fehlen."},
-  {"url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926064890/arqq-20260331xex99d1.htm", "titel": "Arqit: Halbjahreszahlen H1 GJ26 (6-K)", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "H1-Umsatz 0,62 Mio. $, Cash 28,9 Mio. $ am 31.3., Betriebskosten ~2,6 Mio. $ im Monat.", "gegenargument": "Älter; der Cash-Anstieg seither deutet auf Kapitalbeschaffung hin, die dort nicht steht."},
-  {"url": "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm", "titel": "Prospektnachtrag 424B3 (21.5.2026)", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 8, "konfidenz": "B", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "17,40 Mio. Aktien am 19.5.2026, dazu 6,58 Mio. Aktien aus ausübbaren Optionsscheinen; Wiederverkauf von bis zu 4,7 Mio. Aktien durch Altaktionäre registriert.", "gegenargument": "Stand Mai; seither vermutlich weitere Aktien aus dem ATM-Programm."},
-  {"url": "https://www.stocktitan.net/sec-filings/ARQQ", "titel": "Form-4-Meldungen: Insiderverkäufe am 3.12.2026", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "mittel", "eingepreist": "teilweise", "kernaussage": "Direktor Lefebvre verkaufte 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $ am Tag des Kurssprungs.", "gegenargument": "Kleine Mengen im Verhältnis zum Bestand (Lefebvre hält weiter ~8,9 Mio. Aktien indirekt)."},
-  {"url": "https://www.stocktitan.net/sec-filings/ARQQ/424b5-arqit-quantum-inc-prospectus-supplement-debt-securities-3be074600946.html", "titel": "Prospektnachtrag: ATM-Programm bis 125 Mio. $ (26.1.2026)", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "teilweise", "kernaussage": "Arqit darf über Cantor und H.C. Wainwright laufend Aktien bis 125 Mio. $ verkaufen – mehr als ein Drittel des Börsenwerts.", "gegenargument": "Die bisherige Nutzung steht dort nicht; das Programm muss nicht ausgeschöpft werden."},
-  {"url": "https://finviz.com/news/400397/arqit-quantum-inc-announces-select-preliminary-financial-results-for-the-second-half-and-full-fiscal-year-2026", "titel": "Finviz-Newsliste: Telefonkonferenz GJ26 am 17.12.2026", "quelle_tier": 3, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "unklar", "kernaussage": "Arqit setzt die Telefonkonferenz zu den Jahreszahlen auf Donnerstag, 17.12.2026, 11:00 ET.", "gegenargument": "Nur Überschrift gesehen, Originalmeldung nicht geöffnet."},
-  {"url": "https://finviz.com/news/426969/sec-investigation-of-arqit-discontinued-without-enforcement-action", "titel": "SEC stellt Untersuchung gegen Arqit ein (24.11.2026)", "quelle_tier": 3, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Die SEC-Prüfung zum SPAC-Zusammenschluss endete ohne Empfehlung für Maßnahmen.", "gegenargument": "Entfernt ein Altrisiko, ändert aber nichts am schwachen Umsatz; Kurs fiel am Tag sogar."},
-  {"url": "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount", "titel": "Techkonzerne unterstützen US-Aufruf zur Verschlüsselungs-Umstellung (AP, 3.12.2026)", "quelle_tier": 2, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "NSA, CISA und acht Konzerne drängen auf NIST-Post-Quanten-Standards bis etwa 2031; keine akute, breite Bedrohung.", "gegenargument": "Arqit wird nicht genannt; die Umsetzung übernehmen vor allem große Plattformen."}
+  {
+   "url": "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et",
+   "titel": "Arqit setzt Telefonkonferenz GJ26 auf 17.12.2026, 11:00 ET (GlobeNewswire, 4.12.)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Jahreszahlen für das am 30.9. beendete Geschäftsjahr und Konferenz am Donnerstag, 17.12., mit CEO Leaver und CFO Russell.",
+   "gegenargument": "Ob die Zahlen vor- oder nachbörslich kommen, steht nicht in der Mitteilung."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm",
+   "titel": "Arqit: vorläufige Zahlen GJ 2026 (6-K, 8.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Jahresumsatz nur 0,98–1,0 Mio. $, H2 unter Vorjahr, Cash rund 51 Mio. $, Nahost-Kunde weggefallen.",
+   "gegenargument": "Vorläufig und ungeprüft; Verlust und Cashflow fehlen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926064890/arqq-20260331xex99d1.htm",
+   "titel": "Arqit: Halbjahreszahlen H1 GJ26 (6-K)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "H1-Umsatz 0,62 Mio. $, Cash 28,9 Mio. $ am 31.3., Betriebskosten ~2,6 Mio. $ im Monat.",
+   "gegenargument": "Älter; der Cash-Anstieg seither deutet auf Kapitalbeschaffung hin, die dort nicht steht."
+  },
+  {
+   "url": "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm",
+   "titel": "Prospektnachtrag 424B3 (21.5.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "17,40 Mio. Aktien am 19.5.2026, dazu 6,58 Mio. Aktien aus ausübbaren Optionsscheinen; Wiederverkauf von bis zu 4,7 Mio. Aktien durch Altaktionäre registriert.",
+   "gegenargument": "Stand Mai; seither vermutlich weitere Aktien aus dem ATM-Programm."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/ARQQ/424b5-arqit-quantum-inc-prospectus-supplement-debt-securities-3be074600946.html",
+   "titel": "Prospektnachtrag: ATM-Programm bis 125 Mio. $ (26.1.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Arqit darf über Cantor und H.C. Wainwright laufend Aktien bis 125 Mio. $ verkaufen – fast die Hälfte des heutigen Börsenwerts.",
+   "gegenargument": "Bisherige Nutzung nicht offengelegt; das Programm muss nicht ausgeschöpft werden."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/ARQQ",
+   "titel": "Form-4-Meldungen: Insiderverkäufe am 3.12.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Direktor Lefebvre verkaufte 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $ am Tag des Kurssprungs.",
+   "gegenargument": "Kleine Mengen im Verhältnis zum Bestand (Lefebvre hält weiter ~8,9 Mio. Aktien indirekt)."
+  },
+  {
+   "url": "https://finimize.com/content/arqq-asset-snapshot",
+   "titel": "Finimize: Arqits Hoffnungen eilen den Umsätzen voraus (Stand 4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bewertung beim rund 400-Fachen des Umsatzes (bei 27 $), Short-Quote Mitte November knapp 30 % des Streubesitzes, Kapitalbedarf wahrscheinlich.",
+   "gegenargument": "Short-Quote ohne Primärbeleg; bei hoher Short-Quote sind auch Eindeckungsrallys möglich."
+  },
+  {
+   "url": "https://www.itiger.com/news/2688716467",
+   "titel": "Arqit startet Partnerprogramm mit Cyber-Beratern (GlobeNewswire, 1.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Drei Beratungsfirmen vertreiben Arqits Verschlüsselungs-Analyse als sechswöchige Bestandsaufnahme; Fristen von FINMA, NCSC, EU/NIST werden genannt.",
+   "gegenargument": "Kleine Partner, keine Umsatzangaben; Vertriebsprogramm ist kein Auftrag."
+  },
+  {
+   "url": "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+   "titel": "Techkonzerne unterstützen US-Aufruf zur Verschlüsselungs-Umstellung (AP, 3.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "NSA, CISA und acht Konzerne drängen auf NIST-Post-Quanten-Standards bis etwa 2031; keine akute, breite Bedrohung.",
+   "gegenargument": "Arqit wird nicht genannt; die Umsetzung übernehmen vor allem große Plattformen."
+  }
  ],
  "negativ_suche": [
-  "Arqit short seller OR lawsuit OR dilution OR offering ARQQ stock falls December 2026",
-  "Arqit Quantum shares outstanding ATM sales Cantor H.C. Wainwright 6-K",
-  "ARQQ Form 4 insider sales December 2026 (SEC-Filing-Liste)"
+  "Arqit offering OR \"at-the-market\" OR dilution OR \"short seller\" 2026 ARQQ shares outstanding",
+  "Arqit 6-K December 2026 Form 144 insider sale Heritage Assets",
+  "Arqit ARQQ stock news December 2026"
  ],
- "tipp_pruefung": {"these_status": "unbestaetigt", "kommentar": "Der Aufruf von NSA und acht Techkonzernen am 2./3.12. ist über AP/PBS (Tier 2) bestätigt. Dass Arqit davon wirtschaftlich profitiert, belegt keine Tier-1/2-Quelle; die Tipp-Quellen (Finviz/Equity Insider, Pomegra) sind Tier 3/4 bzw. Promotion. Insider verkauften am Tag des Kurssprungs, der Gewinn ist großteils wieder weg, und der Umsatz liegt bei rund 1 Mio. $ im Jahr."},
- "selbstkritik": "Szenarien beruhen auf groben Annahmen zu Umsatz und Verwässerung; die aktuelle Aktienanzahl ist nur geschätzt (~19 Mio.). σ aus Wochenkursen (155 %) macht die Spanne extrem breit. Den Termin 17.12. habe ich nur als Überschrift gesehen, die ATM-Nutzung seit März nicht direkt belegt."
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Der Aufruf von NSA und acht Techkonzernen am 2./3.12. ist über AP/PBS (Tier 2) bestätigt. Dass Arqit wirtschaftlich profitiert, belegt keine Tier-1/2-Quelle; der Kurssprung vom 3.12. (26,05 $) ist mit 16,23 $ weitgehend abgegeben, Insider verkauften am Spitzentag, und der Umsatz liegt bei rund 1 Mio. $ im Jahr."
+ },
+ "selbstkritik": "Aktuelle Aktienzahl und ATM-Nutzung seit März nicht direkt belegt; Cash heute nur fortgeschrieben (~44 Mio. $). Die Short-Quote stammt aus einer Tier-3-Zusammenfassung. Der 424B5-Eintrag bei quantisnow war nicht abrufbar. Nach dem 17.12. muss die Prüfung mit den geprüften Zahlen neu laufen."
 }

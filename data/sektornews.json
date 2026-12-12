@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "gemischt",
-   "headline": "Micron springt nach Ende der Rückkaufsperre, Nvidia fällt fünften Tag in Folge",
-   "zusammenfassung": "Micron legte am 9.12. um rund 11 % auf 739 $ zu, weil eine an die CHIPS-Förderung gekoppelte Sperre für Aktienrückkäufe auslief und der Konzern nun ein Programm von über 35 Mrd. $ nutzen kann; Zahlen folgen am 17.12. Zuvor hatten Sorgen um China-Exporte und Nvidias verspäteter Geschäftsbericht den Halbleiterindex am 7.12. um 4,9 % gedrückt.",
-   "stand": "2026-12-10"
+   "stimmung": "positiv",
+   "headline": "Broadcom-Zahlen holen Chipwerte aus dem Tief – Micron und Nvidia erholen sich",
+   "zusammenfassung": "Broadcom stieg am 11.12. um 8,7 % auf 350,80 $, nachdem der Umsatz im 4. Quartal um 97 % auf 35,4 Mrd. $ zulegte und die Prognose für das nächste Quartal auf 38,7 Mrd. $ angehoben wurde. Der Halbleiterindex gewann 4,2 %, Micron rund 7 %; auf Wochensicht bleiben die Chipwerte nach dem Ausverkauf vom 10.12. aber im Minus.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Tech",
    "stimmung": "gemischt",
-   "headline": "Software erholt sich, Microsoft mit Kurssprung – Fed erhöht Zinsen",
-   "zusammenfassung": "Am 8.12. führten Software- und Sicherheitswerte die Erholung an, Microsoft stieg um rund 4 %, die Indizes schlossen 0,5 bis 0,8 % höher. Am 9.12. hob die Fed den Leitzins wie erwartet um 0,25 Punkte auf 4,00–4,25 % an und signalisierte zwei weitere Schritte 2027, die Börsen blieben nahezu unverändert.",
-   "stand": "2026-12-10"
+   "headline": "Nasdaq erholt sich am Freitag, Woche endet dennoch mit Verlusten",
+   "zusammenfassung": "Am 11.12. stieg der Nasdaq um 1,1 % und der S&P 500 um 0,3 % auf 7.066 Punkte, Meta legte dank starker Werbeerlöse um 3,4 % zu. Auf Wochensicht verloren S&P 500 (-3,2 %), Nasdaq (-2,5 %) und Dow (-3,5 %) nach Fed-Zinserhöhung und Zweifeln an der KI-Finanzierung deutlich.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Green Energy",
    "stimmung": "gemischt",
-   "headline": "KI-Strombedarf trägt GE Vernova, Texas-Politik bremst Vistra",
-   "zusammenfassung": "GE Vernova punktet mit einem Auftragsbestand von rund 197 Mrd. $ und um 96 % gestiegenen Bestellungen, Analysten sehen dort stabilere Nachfrage als bei Brennstoffzellen-Anbietern. TD Cowen nannte Vistra am 7.12. einen Favoriten für 2027 (Ziel 218 $), die Aktie liegt aber 28 % unter dem Januar-Hoch, weil schwache Strompreise und ein drohendes Rechenzentrums-Moratorium in Texas belasten.",
-   "stand": "2026-12-10"
+   "headline": "Siemens Energy rutscht ab, Analysten setzen weiter auf volle Auftragsbücher",
+   "zusammenfassung": "Siemens Energy fiel am 11.12. im frühen Handel um 3,3 % auf rund 121 €, die Deutsche Bank bestätigte aber ihr Kursziel von 210 € und erwartet 2027 Aufträge von mindestens 80 Mrd. €. GE Vernova liegt rund 41 % unter dem Jahreshoch, rechnet aber bis Ende 2026 mit 130 Gigawatt Gaskraftwerksleistung unter Vertrag (Jahresbeginn: 83 GW).",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Healthcare",
    "stimmung": "positiv",
-   "headline": "Lilly übertrumpft eigenen Bestseller und kündigt 30-Mrd.-Rückkauf an",
-   "zusammenfassung": "Retatrutid senkte das Gewicht in einer Phase-3-Studie nach 80 Wochen um 25,7 % gegenüber 20,3 % mit Zepbound; Lilly erhöhte zudem die Dividende um 15 % und beschloss Aktienrückkäufe über 30 Mrd. $. Konzernchef Ricks sieht den Abnehmmarkt erst am Anfang und rechnet für 2026 mit 91–92 Mrd. $ Umsatz nach 65 Mrd. $ im Vorjahr.",
-   "stand": "2026-12-10"
+   "headline": "Neue Abnehm-Daten und Zulassungen stützen die Gesundheitsriesen",
+   "zusammenfassung": "Lillys Nachfolgemittel Retatrutide schlug in der direkten Phase-3-Studie TRIUMPH-5 den eigenen Bestseller Zepbound beim Gewichtsverlust, Novo Nordisk erhielt die US-Zulassung für eine 25-mg-Ozempic-Tablette gegen Typ-2-Diabetes. J&J meldete zudem positive Phase-2b-Daten für einen Antikörper gegen Neurodermitis; Lilly schloss am 11.12. bei 1.374,86 $ nahe dem Rekord.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Pharma",
-   "stimmung": "gemischt",
-   "headline": "Pharma vor ASH-Kongress und Pfizer-Ausblick zwischen Hoffnung und Patentdruck",
-   "zusammenfassung": "AstraZeneca zeigt auf dem Blutkrebs-Kongress ASH (12.–15.12.) über 65 Studienbeiträge, Tempus startete am 8.12. das KI-gestützte Onkologie-Datenangebot Arc. Vor Pfizers Ausblick am 15.12. erwartet Guggenheim, dass Patentabläufe und Preisdruck die Margen 2027 belasten, teils ausgeglichen durch 2,5 Mrd. $ zusätzliche Einsparungen auch dank KI.",
-   "stand": "2026-12-10"
+   "stimmung": "positiv",
+   "headline": "HSBC stuft Pharma-Riesen hoch, Bayer erhält EU-Empfehlung",
+   "zusammenfassung": "HSBC hob AstraZeneca, Pfizer und Novartis am 10.12. auf Kaufen und erhöhte etwa das Novartis-Ziel von 110 auf 155 Franken, weil Anleger nach dem KI-Ausverkauf defensive Werte suchen; zugleich warnt die Bank vor Bewertungen nahe Zehnjahreshochs. Bayer bekam am 11.12. eine positive CHMP-Empfehlung für ein Kontrastmittel mit 60 % weniger Gadolinium, und die Schweiz prüft höhere Preise für neue Medikamente als Antwort auf den US-Preisdruck.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Cybersecurity",
-   "stimmung": "positiv",
-   "headline": "Post-Quanten-Pflicht treibt Cyberwerte – Fortinet seit Jahresbeginn +130 %",
-   "zusammenfassung": "Nach dem NSA-Aufruf zu quantensicherer Verschlüsselung und der Unterstützung durch Apple, Google und Microsoft stiegen Cloudflare, Palo Alto und CrowdStrike am 3.12. um 7 bis 10 %, Fortinet legte am 8.12. weitere 9,6 % zu. Zwischendurch gaben CrowdStrike (-8 %) und Zscaler (-7 %) am 7.12. Gewinne ab; CrowdStrike will Zscaler per Aktientausch übernehmen.",
-   "stand": "2026-12-10"
+   "stimmung": "gemischt",
+   "headline": "Rekord-Bedrohungslage trifft auf Bewertungssorgen – Sicherheitswerte schwanken",
+   "zusammenfassung": "Palo-Alto-Chef Nikesh Arora warnt vor einer nie dagewesenen Bedrohungslage nach Angriffen in Großbritannien, Südkorea und Australien, Mizuho erwartet ab 2027 einen mehrjährigen Investitionszyklus. Dennoch gaben Palo Alto (-4,9 %), CrowdStrike (-6,2 %) und Okta (-7,4 %) zeitweise nach, auch weil Michael Burry gegen die hoch bewerteten Branchenführer wettet.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "Pentagon pocht auf 1,5 Billionen Dollar, Bundeswehr im Beschaffungs-Endspurt",
-   "zusammenfassung": "Verteidigungsminister Hegseth nannte die beantragten 1,5 Billionen $ für 2027 ein Minimum, während die Haushaltsfrist am 11.12. näher rückt; Lockheed, Northrop und L3Harris sitzen auf Rekord-Auftragsbeständen. In Berlin liegen Haushalts- und Verteidigungsausschuss weitere 25-Mio.-Vorlagen vor, unter anderem für Patriot- und Taurus-Neo-Munition; über 80 Vorlagen wurden 2026 bereits beschlossen.",
-   "stand": "2026-12-10"
+   "headline": "Rheinmetall schwächster DAX-Wert, Bundestag berät neue Bundeswehr-Aufträge",
+   "zusammenfassung": "Rheinmetall hat 2026 rund 50 % verloren und ist damit der schwächste DAX-Wert, obwohl der Umsatz in neun Monaten auf 8,4 Mrd. € stieg und die Marge auf 14,1 % kletterte. Am 16.12. berät der Haushaltsausschuss 14 weitere Vorlagen über je mehr als 25 Mio. €; US-Rüstungswerte hatten zuvor binnen einer Woche fast 7 % zugelegt.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Musk sieht Optimus als 80-%-Geschäft – Tesla-Aktie fällt dennoch",
-   "zusammenfassung": "Auf der Hauptversammlung am 3./4.12. stellte Musk in Aussicht, dass humanoide Roboter langfristig rund 80 % des Umsatzes ausmachen und Kunden in etwa einem Jahr einen Optimus bekommen könnten; eine Linie für eine Million Einheiten jährlich wird hochgefahren. Umsatz mit Optimus gibt es noch nicht, und die Aktie verlor in der Woche bis 8.12. rund 14 %.",
-   "stand": "2026-12-10"
+   "headline": "Agility springt vor Geschäftsupdate, Wells Fargo sieht Optimus bei Tesla eingepreist",
+   "zusammenfassung": "Agility Robotics stieg am 11.12. um 14 % auf 10,42 $ und verweist auf feste Mehrjahresbestellungen von über 300 Mio. $ für den Roboter Digit; am 16.12. folgt ein Geschäftsupdate. Wells Fargo startete Tesla dagegen mit Equal Weight und Kursziel 345 $, weil die Hoffnungen auf den humanoiden Roboter Optimus bereits im Kurs stecken.",
+   "stand": "2026-12-12"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "positiv",
-   "headline": "Rocket Lab gewinnt NASA-Auftrag für Weltraumwetter-Mission",
-   "zusammenfassung": "Rocket Lab erhielt am 8.12. einen NASA-Auftrag über bis zu 36,8 Mio. $ für Bau und Betrieb einer Sonde der Geospace-Dynamics-Constellation-Mission, Start frühestens Ende 2027 mit einer Electron. Die Raumfahrtwerte hatten sich bereits Anfang Dezember eine Woche lang erholt, AST SpaceMobile und Rocket Lab legten am 3.12. um 4 bis 5 % zu.",
-   "stand": "2026-12-10"
+   "stimmung": "negativ",
+   "headline": "Planet Labs bricht trotz Rekordauftrag ein – Startkapazität bleibt knapp",
+   "zusammenfassung": "Planet Labs fiel am 11.12. zeitweise um 14 %, weil die Umsatzprognose für das 4. Quartal (113–118 Mio. $) unter den Erwartungen lag, obwohl die Firma einen europäischen Verteidigungsauftrag über 450 Mio. € meldete; Needham und Citi senkten ihre Kursziele. Berenberg nennt Rocket Lab wegen der bis 2028 ausgebuchten Falcon 9 einen Top-Wert für 2027 und sieht AST SpaceMobile, seit Jahresbeginn über 62 % im Minus, wegen der Abhängigkeit von Blue Origins New Glenn am stärksten gefährdet.",
+   "stand": "2026-12-12"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "10.12.2026, 06:10 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "12.12.2026, 05:51 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

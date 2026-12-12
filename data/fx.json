@@ -2,14 +2,14 @@
  "rows": [
   {
    "paar": "EUR/USD",
-   "kurs": 1.0879,
-   "datum": "2026-12-10"
+   "kurs": 1.082,
+   "datum": "2026-12-11"
   }
  ],
  "meta": [
   {
    "label": "Quelle",
-   "value": "Alpha Vantage, Echtzeit-Devisenkurs vom 10.12.2026, 05:46 Uhr (Berlin)"
+   "value": "EZB-Referenzkurs vom 11.12.2026 (14:15 Uhr MEZ), ecb.europa.eu; abgerufen am 12.12.2026 um 06:20 Uhr (Berlin)"
   },
   {
    "label": "Umrechnung",

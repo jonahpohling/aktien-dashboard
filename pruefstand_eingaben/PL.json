@@ -1,63 +1,253 @@
 {
  "symbol": "PL",
  "risikoklasse": "spekulativ",
- "revisionen": "negativ",
+ "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Heute nicht kaufen: Planet legt am Abend (nach 22 Uhr deutscher Zeit) Quartalszahlen vor, der Kurs liegt rund 53 % unter der 200-Tage-Linie, das Wachstum bremst und ein großes Aktienverkaufsprogramm kann neue Aktien bringen – erst die Zahlen abwarten.",
+ "urteil_kurz": "Nicht kaufen: Planet hat das Quartal zwar besser als erwartet abgeschlossen, aber für das laufende Quartal weniger Umsatz angekündigt als erwartet, verbrennt wieder Geld und der Kurs liegt rund 52 % unter einer fallenden 200-Tage-Linie – der Rekordauftrag aus Europa wirkt erst ab 2027.",
  "teilscores": {
-  "p1_trend": {"punkte": 3, "begruendung": "Schluss 11,82 $ (9.12., nach +9 % ohne gefundene Unternehmensnachricht) liegt 53 % unter der 200-Tage-Linie (25,06 $) und unter der 50-Tage-Linie (13,57 $); seit dem Hoch vom 28.5. (51,40 $) rund −77 %. Einziges Stabilisierungszeichen: leicht höhere Tagestiefs (10,53 → 10,61 → 10,75 $). Richtung der 200-Tage-Linie mangels Wochendaten nicht berechnet, nach dem Verlauf aber klar fallend. Volatilität 83 % p. a. (Tagesschlusskurse).", "quellen": ["https://www.trefis.com/stock/pl/articles/628294/the-dates-that-matter-most-for-planet-labs-stock/2026-11-24", "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"]},
-  "p2_bewertung": {"punkte": 8, "begruendung": "Börsenwert 4,3 Mrd. $ (Daten) minus rund 0,42 Mrd. $ Nettoliquidität (865 Mio. $ Cash/Anlagen minus 448 Mio. $ Wandelanleihen, Stand 31.7.) ergibt einen Unternehmenswert von rund 3,9 Mrd. $, etwa 9× die Jahresprognose 430–441 Mio. $. Wachstum ~45 % im GJ27 plus knapp positives bereinigtes EBITDA (3–10 Mio. $) erfüllt die Rule of 40 (Wachstum + Marge ≥ 40 %) knapp; bei bremsendem Wachstum (Q3-Prognose ~+27 %) ist das keine Schnäppchenbewertung.", "quellen": ["https://s29.q4cdn.com/903184914/files/doc_earnings/2027/q2/earnings-result/PL-Q2-27-Press-Release.pdf", "https://news.ifyouspent.com/en/news/planet-labs-earnings-what-to-watch-december-2026"]},
-  "p3_qualitaet_bilanz": {"punkte": 10, "begruendung": "Bilanz solide: 865 Mio. $ Liquidität (31.7.), Free Cashflow im Halbjahr +21 Mio. $, Cash-Reichweite kein Thema. Dagegen: Investitionen steigen auf 100–115 Mio. $, Aktienanzahl laut Daten rund 364 Mio. (Börsenwert/Kurs), deutlich mehr als vor einem Jahr; aus dem ATM-Programm (laufender Aktienverkauf über die Börse) über 1,5 Mrd. $ wurden im Q2 rund 120 Mio. $ zu durchschnittlich 31,95 $ genutzt – der Rest (rechnerisch ~1,38 Mrd. $) entspräche beim heutigen Kurs gut 110 Mio. neuen Aktien (~30 %). Auftragsbestand (RPO) wuchs nur noch 9 %, Net Dollar Retention fiel auf 109 %; hohe Abhängigkeit von Regierungs- und Verteidigungskunden.", "quellen": ["https://s29.q4cdn.com/903184914/files/doc_earnings/2027/q2/earnings-result/PL-Q2-27-Press-Release.pdf", "https://news.ifyouspent.com/en/news/planet-labs-earnings-what-to-watch-december-2026", "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39"]},
-  "p4_revisionen_news": {"punkte": 3, "begruendung": "Konsens für Q3 laut Finviz (2.12.) 103,7 Mio. $ Umsatz und −0,02 $ bereinigtes EPS, also mitten in der eigenen Prognose 101–105 Mio. $; Mitte November fünf EPS-Senkungen in 30 Tagen, Morgan Stanley 35→19 $, Needham 53→40 $. Die Jahresprognose 430–441 Mio. $ verlangt ein Q4 von rund 115–130 Mio. $ – das ist die eigentliche Messlatte heute Abend. Aktuelle Short-Quote nicht gefunden (Benzinga-Zahl ist von 11/2025 und damit veraltet), Insiderdaten nicht geprüft.", "quellen": ["https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39", "https://www.webull.com/news/15939422329171968"]},
-  "p5_makro_sektor": {"punkte": 5, "begruendung": "Rückenwind: Verteidigungs- und Geheimdienstnachfrage, europäische Aufträge (deutsche Ausschreibung mit Höchstwert 25 Mio. €, geplantes Werk in Berlin). Gegenwind: Rotation in SpaceX nach dessen Börsengang, schwacher Raumfahrt-Sektor, Zinsumfeld belastet lang laufende Wachstumswerte; Euro-Anleger tragen Dollarrisiko (Euro +10 % ≈ −9 % Rendite in EUR).", "quellen": ["https://www.trefis.com/articles/624561/what-is-driving-the-fall-in-planet-labs-stock/2026-11-12", "https://news.ifyouspent.com/en/news/planet-labs-earnings-what-to-watch-december-2026"]},
-  "p6_ereignisrisiko": {"punkte": 1, "begruendung": "Q3-Zahlen heute (10.12.) nach US-Börsenschluss, Telefonkonferenz 17 Uhr ET (23 Uhr MEZ). Nach den Q1-Zahlen fiel die Aktie über 20 % an einem Tag, nach Ankündigung des ATM-Programms −22 %; im letzten Jahr 20 Tage mit −7 % oder mehr. Implizite Bewegung aus Optionen nicht gefunden. Ein Einstieg vor den Zahlen ist ein Münzwurf mit zweistelliger Fallhöhe.", "quellen": ["https://finviz.com/news/420187/planet-to-announce-fiscal-third-quarter-2027-results-on-thursday-december-10-2026", "https://www.trefis.com/stock/pl/articles/631853/what-just-happened-to-planet-labs-stock/2026-12-07"]},
-  "p7_datenlage": {"punkte": 9, "begruendung": "Kernzahlen aus der Q2-Pressemitteilung (Tier 1), Konsens und Ausblick aus Tier-3-Portalen. Lücken und Widersprüche: Dashboard-Werte EPS −1,08 $ und Marge −95 % passen nicht zum berichteten Q2-Verlust von 9,4 Mio. $ (−0,03 $/Aktie) – Kennzahlen unsicher; keine Wochenhistorie (Richtung 200-Tage-Linie nicht berechnet); ATM-Nutzung seit 31.7. offen; aktuelle Short-Quote fehlt; Grund für +9 % am 9.12. nicht gefunden. Alle Bewertungen sind in wenigen Stunden durch die Q3-Zahlen überholt.", "quellen": ["https://s29.q4cdn.com/903184914/files/doc_earnings/2027/q2/earnings-result/PL-Q2-27-Press-Release.pdf"]}
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 11.12.: 11,85 $, 52 % unter der fallenden 200-Tage-Linie (24,93 $, Wochen-Näherung) und unter der 50-Tage-Linie (13,40 $); −28 % in 3 und −58 % in 6 Monaten, 15 Prozentpunkte schwächer als der Sektor. Nach den Zahlen vorbörslich bis 10,29–10,65 $ (−14 bis −17 %), Schluss aber nur rund −4 % unter dem Vortag (12,36 $) – Käufer sind unterhalb 11 $ aufgetaucht, die Tagestiefs steigen leicht. Volatilität 83 % p. a.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why",
+    "https://blockonomi.com/planet-labs-pl-stock-why-a-strong-quarter-was-not-enough-for-investors/",
+    "https://247wallst.com/investing/2026/12/11/planet-labs-stock-plunges-17-despite-beating-estimates/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Börsenwert 4,35 Mrd. $ minus rund 0,32 Mrd. $ Nettoliquidität (784,6 Mio. $ Cash/kurzfristige Anlagen minus 460 Mio. $ Wandelanleihe 2030) = Unternehmenswert ~4,0 Mrd. $, rund 9× die neue Jahresprognose 430–435 Mio. $ (eigene Rechnung). Wachstum im Q3 +32 %, Prognose für Q4 nur rund +6 bis +10 % gegenüber dem Q3-Niveau; laut Blockonomi rund 90× erwartetes EBITDA der nächsten 12 Monate. Für ein Unternehmen mit bremsendem Wachstum und negativem Free Cashflow kein Schnäppchen; der 450-Mio.-€-Auftrag rechtfertigt mehr erst, wenn er Umsatz wird.",
+   "quellen": [
+    "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter",
+    "https://www.panabee.com/news/planet-labs-earnings-q3-2027",
+    "https://blockonomi.com/planet-labs-pl-stock-why-a-strong-quarter-was-not-enough-for-investors/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "begruendung": "Q3 (bis 31.10.): Umsatz 107,1 Mio. $ (+32 %), bereinigtes EBITDA 9,3 Mio. $, Nettoverlust 16,8 Mio. $ (−0,05 $), Net Dollar Retention 115 %. Aber: Free Cashflow nach 9 Monaten −51 Mio. $ (Vorjahr +55 Mio. $), im Q3 allein laut Drittanbieter operativer Cashflow −41 Mio. $ bei 28 Mio. $ Investitionen; Liquidität fiel von 865 auf 785 Mio. $. Auftragsbestand 778 Mio. $ (−14 % seit 31.1.), RPO 715 Mio. $ (−16 %); der nach Quartalsende unterschriebene 450,8-Mio.-€-Mehrjahresvertrag (Kunde ungenannt, Laufzeit offen) soll den Bestand über 1 Mrd. $ heben. Verwässerung: Aktienanzahl ~367 Mio. (Börsenwert/Kurs), das 1,5-Mrd.-$-ATM-Programm besteht weiter, Nutzung im Q3 nicht gefunden; Management sagt, Vorauszahlungen aus dem Großauftrag finanzieren die Flotte ohne neue Aktien oder Schulden. Wandelanleihe 460 Mio. $ fällig 2030; Umwandlungsbedingung zum 31.10. nicht erfüllt. Cash-Reichweite kein Thema. Insider: 12 Verkäufe, 0 Käufe in 6 Monaten (CEO 200.000 Aktien).",
+   "quellen": [
+    "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter",
+    "https://www.panabee.com/news/planet-labs-earnings-q3-2027",
+    "https://www.quiverquant.com/news/Planet+Labs+PBC+%28PL%29+Releases+Q3+2027+Earnings%3A+Revenue+Growth+but+EPS+Miss",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Q3 schlug den Konsens (Umsatz 107,1 vs. 104,2 Mio. $, bereinigtes EPS +0,01 vs. −0,02/−0,03 $), aber die Q4-Prognose 113–118 Mio. $ liegt rund 6 % unter dem Konsens (123,5 Mio. $) und die Jahresspanne wurde auf 430–435 Mio. $ eingeengt (Konsens 437,6). Positiv: EBITDA-Jahresprognose von 3–10 auf 23–28 Mio. $ angehoben, Bruttomarge höher. Kursziele 11.12.: Needham 40→24 $ (Kaufen), Citi auf 27 $ (Kaufen, altes Ziel nicht gefunden), Cantor bleibt bei 40 $. Umsatzschätzungen sinken, Ergebnisschätzungen dürften steigen – daher „gemischt“. Short-Quote nicht gefunden.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why",
+    "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64090483/planet-labs-analyst-slashes-price-target-despite-solid-q3-record-contract-win",
+    "https://blockonomi.com/planet-labs-pl-stock-why-a-strong-quarter-was-not-enough-for-investors/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Rückenwind: Rekordauftrag eines europäischen Verteidigungs- und Geheimdienstkunden, 64 % des Umsatzes aus Verteidigung/Geheimdienst. Gegenwind: Fed hat am 9.12. die Zinsen erhöht (lang laufende Wachstumswerte leiden), US-Verteidigungsbudget nach den Zwischenwahlen unsicherer, Raumfahrtsektor schwach. Euro-Anleger tragen Dollarrisiko (Euro +10 % ≈ −9 % Rendite in EUR).",
+   "quellen": [
+    "https://www.panabee.com/news/planet-labs-earnings-q3-2027"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Das binäre Ereignis (Q3-Zahlen) ist vorbei; nächste Zahlen voraussichtlich März 2027 (Termin nicht bestätigt). Restrisiken: mögliche ATM-Verkäufe nach dem Kursrutsch, Bekanntgabe der Vertragsdetails (fest oder Optionen), weitere Zielsenkungen. Reaktionen auf Zahlen und Kapitalmaßnahmen waren zuletzt regelmäßig zweistellig (−20 % nach Q1, −22 % nach ATM-Ankündigung, vorbörslich −17 % jetzt).",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/11/planet-labs-stock-plunges-17-despite-beating-estimates/",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Kernzahlen Q3 aus Pressemitteilungs-Zusammenfassungen (Quiver, Panabee) übereinstimmend, Konsens und Zielsenkungen aus Benzinga/Blockonomi. Lücken: Original-Pressemitteilung und 10-Q nicht direkt gelesen; ATM-Nutzung im Q3 und aktuelle Aktienanzahl offen; Citis altes Kursziel und der genaue Q3-Cashflow nur über Drittanbieter; Laufzeit und Festanteil des 450-Mio.-€-Auftrags unbekannt; 247wallst-Artikel aus den Dashboard-News konnte nicht geladen werden. Dashboard-EPS −0,91 $ und Marge −79 % passen nicht zum Q3-Verlust von −0,05 $ (vermutlich alte Jahreswerte inkl. Sondereffekte).",
+   "quellen": [
+    "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter",
+    "https://www.panabee.com/news/planet-labs-earnings-q3-2027"
+   ]
+  }
  },
  "ko_kriterien": [],
- "langfrist": "Planet betreibt die größte Flotte von Erdbeobachtungssatelliten mit nahezu täglicher Abdeckung und einem entsprechend großen Bildarchiv; neue Pelican-Satelliten und Satelliten-Dienstleistungen für Staaten (Pipeline laut Management ~1 Mrd. $ kurzfristig, 4 Mrd. $ identifiziert) können das Modell stärken. Dagegen stehen staatliche Großkunden mit Budgetrisiko, steigender Kapitalbedarf für die Flotte, Konkurrenz durch günstigere Anbieter und eigene Militärsatelliten sowie ein Management, das Kursstärke zuletzt für Aktienverkäufe genutzt hat.",
+ "langfrist": "Planet hat die größte Flotte von Erdbeobachtungssatelliten und wandelt sich zum Lieferanten ganzer Satellitenkapazität für Staaten; der Rekordauftrag aus Europa zeigt, dass dieses Modell Käufer findet. Dagegen stehen hohe Investitionen in die Pelican-Flotte, wieder negativer Free Cashflow, starke Abhängigkeit von Verteidigungsbudgets und eine Vorgeschichte großer Aktienverkäufe; ob die Umsatzdelle im Q4 nur Zeitverschiebung ist, muss das nächste Jahr zeigen.",
  "pre_mortem": [
-  "Q3 oder der Ausblick enttäuscht (Jahresprognose gesenkt, Q4 unter 115 Mio. $), Wachstum fällt Richtung 20 %",
-  "Planet verkauft über das ATM-Programm massiv Aktien zu niedrigen Kursen, Aktienanzahl +20–30 %",
-  "Große Regierungsaufträge (USA/EU) verzögern sich, RPO und Net Dollar Retention sinken weiter"
+  "Der Großauftrag verzögert sich oder wird in Optionen aufgeteilt, das Wachstum fällt im GJ 2028 unter 20 %",
+  "Planet verkauft nach dem Kursrutsch Aktien über das ATM-Programm, Aktienanzahl +10–20 %",
+  "US-Verteidigungsbudgets werden gekürzt, Free Cashflow bleibt deutlich negativ"
  ],
  "bull_bedingungen": [
-  "Q3 über Prognose und Jahresziel 430–441 Mio. $ bestätigt oder angehoben",
-  "Neuer großer Satelliten-Dienstleistungsvertrag mit einem Staat",
-  "Keine oder nur geringe weitere ATM-Verkäufe",
-  "Raumfahrt-Sektor erholt sich nach dem SpaceX-Börsengang"
+  "Q4 trifft mindestens die Prognose und der Ausblick für GJ 2028 liegt über 25 % Wachstum",
+  "Vorauszahlungen aus dem Europa-Auftrag finanzieren die Flotte ohne neue Aktien",
+  "Free Cashflow dreht 2027 wieder ins Plus",
+  "Weitere staatliche Großaufträge (USA/EU)"
  ],
- "gegenthese": "Nach fast 80 % Kursverlust kostet Planet rund 9× Umsatz bei ~45 % Wachstum, positivem Free Cashflow und über 0,4 Mrd. $ Nettoliquidität; die Q3-Delle ist eine bekannte Zeitverschiebung (vorgezogene Pelican-Übergabe). Ein solider Bericht mit bestätigter Jahresprognose könnte eine kräftige Erholung auslösen, zumal der Kurs bereits höhere Tiefs zeigt.",
+ "gegenthese": "Die Q4-Delle ist laut Finanzchefin eine Frage des Zeitpunkts, nicht der Nachfrage; mit dem größten Auftrag der Firmengeschichte steigt der Auftragsbestand über 1 Mrd. $ und das EBITDA-Ziel wurde fast verdreifacht. Nach rund 77 % Kursverlust vom Hoch kann schon eine stabile Q4-Zahl eine kräftige Erholung auslösen, zumal Käufer am 11.12. den Absturz unter 11 $ abgefangen haben.",
  "kill_kriterien": [
-  "Q3-Zahlen über Prognose plus angehobene Jahresprognose am 10.12. → sofort neue volle Prüfung",
-  "Schlusskurs über 14,35 $ (höchster Schluss der letzten 20 Tage) → erste Trendstabilisierung",
   "Schlusskurs unter 9,70 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
-  "Gemeldete ATM-Verkäufe von mehr als 10 % der Aktien oder neue Wandelanleihe"
+  "Gemeldete ATM-Verkäufe von mehr als 5 % der Aktien bis zu den Q4-Zahlen",
+  "Schlusskurs über 13,85 $ (Hoch der letzten 20 Tage) plus Ausblick GJ 2028 ≥ 25 % Wachstum → neue volle Prüfung",
+  "Q4-Umsatz unter 113 Mio. $ oder neue Prognosesenkung"
  ],
- "bias_check": "Ankereffekt: Abstand zum Hoch (51 $) und alte Kursziele lassen den Kurs billig wirken; der Sprung vom 9.12. kann Recency erzeugen. Bewusst auf bremsendes Wachstum, Verwässerung und das heutige Ereignis abgestellt.",
+ "bias_check": "Ankereffekt: Abstand zum Mai-Hoch (51 $) und Analystenziele von 24–40 $ lassen den Kurs billig wirken; der Großauftrag ist eine starke Story. Bewusst auf Q4-Prognose, negativen Free Cashflow, sinkenden Auftragsbestand vor dem Deal und offene Verwässerung abgestellt.",
  "szenarien": [
-  {"name": "tail", "wahrscheinlichkeit": 12, "kursziel": 3.3, "annahmen": {"umsatz_gj2028_mio": 470, "multiple": "EV/Umsatz 2,5", "nettoliquiditaet_mio": 300, "aktien_mio": 450, "verwaesserung": "+24 % ggü. ~364 Mio. (ATM zu tiefen Kursen)", "rechnung": "470×2,5 + 300 = 1.475 Mio. $ / 450 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Prognose gesenkt, Wachstum bricht ein, massive Aktienverkäufe.", "schaetzung": true},
-  {"name": "bear", "wahrscheinlichkeit": 28, "kursziel": 6.6, "annahmen": {"umsatz_gj2028_mio": 510, "multiple": "EV/Umsatz 4,5", "nettoliquiditaet_mio": 350, "aktien_mio": 400, "verwaesserung": "+10 %", "rechnung": "510×4,5 + 350 = 2.645 Mio. $ / 400 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Wachstum fällt auf ~20 %, Bewertung sinkt weiter, moderate ATM-Nutzung.", "schaetzung": true},
-  {"name": "base", "wahrscheinlichkeit": 38, "kursziel": 12.0, "annahmen": {"umsatz_gj2028_mio": 560, "multiple": "EV/Umsatz 7,4", "nettoliquiditaet_mio": 400, "aktien_mio": 380, "verwaesserung": "+4 %", "rechnung": "560×7,4 + 400 = 4.544 Mio. $ / 380 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Jahresprognose erreicht, ~28 % Wachstum im GJ28, Bewertung stabil.", "schaetzung": true},
-  {"name": "bull", "wahrscheinlichkeit": 22, "kursziel": 19.5, "annahmen": {"umsatz_gj2028_mio": 620, "multiple": "EV/Umsatz 11", "nettoliquiditaet_mio": 500, "aktien_mio": 375, "verwaesserung": "+3 %", "rechnung": "620×11 + 500 = 7.320 Mio. $ / 375 Mio. Aktien", "eurusd": 1.0879}, "ausloeser": "Starke Zahlen, große Staatsaufträge, Wachstum >40 %, Sektor wieder gefragt.", "schaetzung": true}
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 3.2,
+   "annahmen": {
+    "umsatz_gj2028_mio": 470,
+    "multiple": "EV/Umsatz 2,5",
+    "nettoliquiditaet_mio": 250,
+    "aktien_mio": 440,
+    "verwaesserung": "+20 % ggü. ~367 Mio. (ATM zu tiefen Kursen)",
+    "rechnung": "470×2,5 + 250 = 1.425 Mio. $ / 440 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Auftrag verzögert, Wachstum bricht ein, massive Aktienverkäufe.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 6.5,
+   "annahmen": {
+    "umsatz_gj2028_mio": 500,
+    "multiple": "EV/Umsatz 4,5",
+    "nettoliquiditaet_mio": 300,
+    "aktien_mio": 395,
+    "verwaesserung": "+8 %",
+    "rechnung": "500×4,5 + 300 = 2.550 Mio. $ / 395 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Wachstum ~16 %, Free Cashflow bleibt negativ, moderate ATM-Nutzung.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 11.1,
+   "annahmen": {
+    "umsatz_gj2028_mio": 545,
+    "multiple": "EV/Umsatz 7,0",
+    "nettoliquiditaet_mio": 330,
+    "aktien_mio": 375,
+    "verwaesserung": "+2 %",
+    "rechnung": "545×7,0 + 330 = 4.145 Mio. $ / 375 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Q4 im Rahmen, GJ 2028 ~26 % Wachstum dank Europa-Auftrag, Bewertung leicht unter heute.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 18.1,
+   "annahmen": {
+    "umsatz_gj2028_mio": 600,
+    "multiple": "EV/Umsatz 10,5",
+    "nettoliquiditaet_mio": 450,
+    "aktien_mio": 372,
+    "verwaesserung": "+1 % (nur Mitarbeiteraktien)",
+    "rechnung": "600×10,5 + 450 = 6.750 Mio. $ / 372 Mio. Aktien",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Wachstum ~39 %, Vorauszahlungen, neue Staatsaufträge, Sektor wieder gefragt.",
+   "schaetzung": true
+  }
  ],
  "kalibrierung_begruendung": null,
- "handelbarkeit": "In Deutschland handelbar (u. a. Tradegate, Stuttgart, Frankfurt; ISIN US72703X1063, WKN A3C84C); Spread außerhalb der US-Handelszeiten oft über 1 % (Schätzung) – Order nur 15:30–22:00 Uhr, nicht über Nacht vor den Zahlen",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit vor den Zahlen)",
+ "handelbarkeit": "In Deutschland handelbar (u. a. Tradegate, Stuttgart, Frankfurt; ISIN US72703X1063, WKN A3C84C); Spread außerhalb der US-Handelszeiten oft über 1 % (Schätzung) – Order nur 15:30–22:00 Uhr",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "dividende": null,
  "quellenbewertung": [
-  {"url": "https://s29.q4cdn.com/903184914/files/doc_earnings/2027/q2/earnings-result/PL-Q2-27-Press-Release.pdf", "titel": "Planet: Ergebnisse Q2 GJ 2027 (3.9.2026)", "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja", "kernaussage": "Umsatz 116,1 Mio. $ (+58 %), Q2-Verlust 9,4 Mio. $, 865 Mio. $ Liquidität gegen 448 Mio. $ Wandelanleihen; Q3-Prognose 101–105 Mio. $ mit EBITDA-Verlust, Jahr 430–441 Mio. $.", "gegenargument": "Q2 war durch eine vorgezogene Satellitenübergabe aufgebläht, danach bremst das Wachstum deutlich."},
-  {"url": "https://finviz.com/news/420187/planet-to-announce-fiscal-third-quarter-2027-results-on-thursday-december-10-2026", "titel": "Planet kündigt Q3-Zahlen für den 10.12.2026 an", "quelle_tier": 3, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "unklar", "kernaussage": "Planet berichtet am 10.12. nach Börsenschluss über das am 31.10. beendete Quartal.", "gegenargument": "Nur ein Termin – über den Inhalt sagt die Meldung nichts."},
-  {"url": "https://finviz.com/news/429351/planet-labs-must-prove-its-record-quarter-was-no-fluke-as-stock-sinks-39", "titel": "Planet muss beweisen, dass das Rekordquartal kein Zufall war (2.12.2026)", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "hoch", "eingepreist": "teilweise", "kernaussage": "Konsens Q3 103,7 Mio. $ und −0,02 $ EPS; RPO nur noch +9 %, Net Dollar Retention 109 %; Jahresprognose verlangt Q4 von 115–130 Mio. $.", "gegenargument": "Konsens liegt mitten in der Prognose – eine Erfüllung wäre keine Überraschung, eine Enttäuschung aber teuer."},
-  {"url": "https://news.ifyouspent.com/en/news/planet-labs-earnings-what-to-watch-december-2026", "titel": "Vorschau auf die Planet-Zahlen (Dezember 2026)", "quelle_tier": 4, "aussage_typ": "fakt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Im Q2 wurden rund 120 Mio. $ über das ATM-Programm zu durchschnittlich 31,95 $ je Aktie eingenommen; RPO 753 Mio. $.", "gegenargument": "Monetarisierte Seite; die ATM-Zahl sollte im 10-Q selbst geprüft werden."},
-  {"url": "https://www.trefis.com/articles/624561/what-is-driving-the-fall-in-planet-labs-stock/2026-11-12", "titel": "Trefis: Was den Kursrutsch treibt (12.11.2026)", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja", "kernaussage": "Rund −65 % von Mai bis November durch Verwässerung, schwächere Q3-Prognose, Rotation in SpaceX und schwachen Sektor.", "gegenargument": "Die Bewertung hat sich mehr als halbiert, viel Negatives ist eingepreist."},
-  {"url": "https://www.trefis.com/stock/pl/articles/628294/the-dates-that-matter-most-for-planet-labs-stock/2026-11-24", "titel": "Trefis: Die wichtigsten Termine für die Planet-Aktie (24.11.2026)", "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "gering", "eingepreist": "ja", "kernaussage": "Tiefster Schluss am 20.11., rund −79 % vom Mai-Hoch; Investitionsprognose auf ~108 Mio. $ angehoben.", "gegenargument": "Reine Rückschau, keine neue Information."},
-  {"url": "https://www.webull.com/news/15939422329171968", "titel": "Analystenziele nach 70 % Kursverlust (17.11.2026)", "quelle_tier": 4, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "mittel", "eingepreist": "teilweise", "kernaussage": "Morgan Stanley senkte auf 19 $, Needham auf 40 $; fünf EPS-Senkungen in 30 Tagen.", "gegenargument": "Der Artikel wertet das als Kaufgelegenheit; nur die Senkungen werden hier als Warnsignal genutzt."}
+  {
+   "url": "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter",
+   "titel": "Planet: Umsatz +32 % auf 107,1 Mio. $ im Q3 GJ 2027 (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 107,1 Mio. $, Verlust 16,8 Mio. $, Cash 784,6 Mio. $, Auftragsbestand 778 Mio. $, Q4-Prognose 113–118 Mio. $, Jahr 430–435 Mio. $, 450-Mio.-€-Auftrag nach Quartalsende.",
+   "gegenargument": "Zusammenfassung der Pressemitteilung, nicht das Original; der Auftrag ist ohne Laufzeit und Festanteil angegeben."
+  },
+  {
+   "url": "https://www.panabee.com/news/planet-labs-earnings-q3-2027",
+   "titel": "Panabee: Planet hebt EBITDA-Prognose, Q3-Umsatz +32 % (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Free Cashflow nach 9 Monaten −51 Mio. $, RPO −16 %, Wandelanleihe 460 Mio. $ (2030), EBITDA-Prognose 23–28 Mio. $; Auftrag 450,8 Mio. € mit festen Zahlungsterminen.",
+   "gegenargument": "Bereinigter Free Cashflow (ohne Rechtsstreit-Zahlungen) ist mit −35 Mio. $ etwas besser."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why",
+   "titel": "Benzinga: Planet fällt auf 52-Wochen-Tief (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Vorbörslich −14 % auf 10,65 $, weil Q4-Prognose (113–118 Mio. $) unter dem Konsens von 123,5 Mio. $ liegt; Needham senkt Ziel 40→24 $.",
+   "gegenargument": "Der Schlusskurs lag mit 11,85 $ nur rund 4 % unter dem Vortag – der Ausverkauf wurde großteils aufgefangen."
+  },
+  {
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64090483/planet-labs-analyst-slashes-price-target-despite-solid-q3-record-contract-win",
+   "titel": "Benzinga: Analyst senkt Kursziel trotz solidem Q3 und Rekordauftrag (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Needham bleibt bei Kaufen, Ziel 24 $; Q3 übertraf Umsatz- und Ergebnisschätzungen, EBITDA- und Margenprognose über Konsens.",
+   "gegenargument": "Auch das gesenkte Ziel liegt doppelt so hoch wie der Kurs – Analysten liefen dem Kurs seit Monaten hinterher."
+  },
+  {
+   "url": "https://blockonomi.com/planet-labs-pl-stock-why-a-strong-quarter-was-not-enough-for-investors/",
+   "titel": "Blockonomi: Warum ein starkes Quartal nicht reichte (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi senkt auf 27 $ (Kaufen), Cantor bleibt bei 40 $; Bewertung rund 90× EBITDA der nächsten 12 Monate; Auftrag soll Bestand über 1 Mrd. $ heben.",
+   "gegenargument": "Krypto-Nachrichtenseite; Zahlen nur übernommen, wo sie mit Benzinga/Quiver übereinstimmen."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Planet+Labs+PBC+%28PL%29+Releases+Q3+2027+Earnings%3A+Revenue+Growth+but+EPS+Miss",
+   "titel": "Quiver: Planet Q3 2027 – Umsatzwachstum, aber EPS verfehlt (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "GAAP-EPS −0,05 $ vs. −0,03 $ erwartet; operativer Cashflow im Q3 −41,3 Mio. $; 12 Insiderverkäufe, kein Kauf in 6 Monaten.",
+   "gegenargument": "Daten eines ungenannten Drittanbieters; bereinigt lag das EPS über dem Konsens."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/11/planet-labs-stock-plunges-17-despite-beating-estimates/",
+   "titel": "24/7 Wall St.: Planet stürzt 17 % trotz übertroffener Schätzungen (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nachbörslich −16,75 % auf 10,29 $; Finanzchefin nennt die Q4-Schwäche eine Frage des Zeitpunkts, kaum Umsatz aus dem Auftrag in diesem Geschäftsjahr.",
+   "gegenargument": "„Nur Timing“ ist eine eigennützige Managementaussage, die erst das GJ 2028 belegen kann."
+  }
  ],
  "negativ_suche": [
-  "Planet Labs short interest December 2026 OR class action lawsuit OR downgrade Planet Labs PL November 2026",
-  "Planet Labs 10-Q at-the-market shares sold ATM proceeds Planet Labs PBC",
-  "Planet Labs stock jumps December 9 2026 why"
+  "Planet Labs class action lawsuit OR short seller OR downgrade December 2026",
+  "Planet Labs ATM program sold shares third quarter fiscal 2027 dilution",
+  "Planet Labs Needham Citi price target cut December 11 2026"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Die Prüfung ist nur bis heute Abend haltbar; Umsatzannahmen GJ28 sind Schätzungen, die tatsächliche ATM-Nutzung seit 31.7. ist unbekannt und bestimmt die Szenarien stark. Grund für den Kurssprung am 9.12. und die aktuelle Short-Quote nicht gefunden; Richtung der 200-Tage-Linie nur abgeleitet."
+ "selbstkritik": "Die ATM-Nutzung im Q3 und die aktuelle Aktienanzahl sind offen und bestimmen Bear/Tail stark; das 10-Q habe ich nicht gelesen. Umsatz GJ 2028 und Multiples sind Schätzungen. Der Q3-Cashflow stammt aus einer Drittquelle. Der Artikel aus den Dashboard-News (247wallst, −14 %, Needham/Citi) konnte nicht geladen werden; die Fakten sind über Benzinga/Blockonomi abgedeckt."
 }

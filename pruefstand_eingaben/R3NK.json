@@ -1,0 +1,227 @@
+{
+ "symbol": "R3NK",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens kleine Position zu besseren Kursen: Renk ist mit Forward-KGV unter 20 und 7,6 Mrd. € Auftragsbestand vernünftig bewertet, aber der Kurs liegt 17 % unter der fallenden 200-Tage-Linie, Analysten kürzen ihre Schätzungen, und der Haushaltsausschuss am 16.12. bringt Renk nur indirekt kleine Mengen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 11.12.: 37,41 €, 17,0 % unter der fallenden 200-Tage-Linie (45,05 €; Steigung −4,8 %), aber über der 50-Tage-Linie (35,26 €). Höheres Tagestief nach dem 52-Wochen-Tief (30,47 €/30,54 € um den 20.11.), Wochentiefs fallen noch. Widerstand direkt über dem Kurs (38,07–38,33 €). 3 Monate 15 Pp., 6 Monate 28 Pp. schwächer als der Defense-Sektor. Volatilität 43 % p. a. unter dem 1-Jahres-Mittel (54 %) – Beruhigung.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Forward-KGV 19,6 entspricht dem Sektor-Median (19,9). Das ausgewiesene KGV von 53 ist durch Kaufpreis-Abschreibungen und Sondereffekte verzerrt (9M-Nettogewinn nur 25,6 Mio. € bei 158,8 Mio. € bereinigtem EBIT). Unternehmenswert ~4,1 Mrd. € (Börsenwert 3,74 Mrd. € + Nettoverschuldung 0,40 Mrd. €) zu bereinigtem EBIT-Ziel 2026 von 240–255 Mio. € ≈ 16–17×. Rückrechnung: Erreicht Renk 2030 die Ziele (2,8–3,2 Mrd. € Umsatz, >20 % Marge), wäre der Kurs günstig – das Risiko liegt im Erreichen.",
+   "quellen": [
+    "https://quartr.com/events/renk-group-ag-r3nk-q3-2026_FLuPu14d",
+    "https://www.deraktionaer.de/artikel/aktien/renk-jpmorgan-senkt-daumen-vorstand-kontert-20464932.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "9M 2026: Umsatz 982 Mio. € (+5,8 %, Q3 +12 %), bereinigtes EBIT 158,8 Mio. € (Marge 16,2 %, Q3 17,6 %), Auftragseingang 1,66 Mrd. € (+34 %), Auftragsbestand Rekord 7,6 Mrd. € (gut 5 Jahresumsätze). Free Cashflow 9M 53 Mio. €, Nettoverschuldung 397 Mio. € (moderat). Schwächen: berichtetes Ergebnis stark gefallen (EBIT 77,7 statt 95,5 Mio. €), Industriesparten schwach, ~75 % des Umsatzes hängen an Antrieben für bemannte Kettenfahrzeuge, Israel-Umsatz (80–100 Mio. €) hängt an einer Exportgenehmigung. Keine Kapitalerhöhung oder Wandelanleihe gefunden; Rückkäufe in Aussicht gestellt.",
+   "quellen": [
+    "https://quartr.com/events/renk-group-ag-r3nk-q3-2026_FLuPu14d",
+    "https://www.deraktionaer.de/artikel/aktien/renk-jpmorgan-senkt-daumen-vorstand-kontert-20464932.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Schätzungen sinken: JPMorgan stufte am 8.12. von Kaufen auf Halten ab (Ziel 50→43 €, erwartet schwächere Nachfrage nach bemannten Panzerfahrzeugen, Schätzungen bis 2030 gekürzt); Berenberg senkte Ende November das Ziel von 72 auf 40 € und Schätzungen bis 2030 um bis zu 9 % (Kaufen). Gegenläufig: MPCM bestätigt Kaufen mit 63 € (9.12.); der Vorstand bestätigte am 8.12. die Ziele 2030 und nannte erstmals Ziele für 2035 (>4 Mrd. € organischer Umsatz). Prognose 2026 unverändert. Short-Interest laut Portal im September über 6 % (unbelegt, nicht aktuell).",
+   "quellen": [
+    "https://www.deraktionaer.de/artikel/aktien/renk-jpmorgan-senkt-daumen-vorstand-kontert-20464932.html",
+    "https://www.kapitalmarktexperten.de/renk-aktie-mcwhirter-kappt-prognosen-um-bis-zu-9/",
+    "https://aktiencheck.de/artikel/renk-aktie-2-neue-ziele-bis-2035"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Deutscher Wehretat soll von 108 Mrd. € (2026) auf 157 Mrd. € (2027) steigen, Leopard-2-Bestellungen in mehreren NATO-Ländern; Renk ist Weltmarktführer für Getriebe schwerer Kettenfahrzeuge. Gegenwind: Ukraine-Verhandlungen belasten Rüstungswerte wiederholt, die Branche hat 2026 ihre Bewertungsprämie verloren, JPMorgan sieht eine strukturell schwächere Nachfrage nach bemannten Kampffahrzeugen (Drohnen). Fed-Zinserhöhung, EZB am 17.12.",
+   "quellen": [
+    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
+    "https://www.deraktionaer.de/artikel/aktien/renk-jpmorgan-senkt-daumen-vorstand-kontert-20464932.html"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "begruendung": "Haushaltsausschuss am 16.12. (in 3 Handelstagen) mit Abruf Kampfpanzer Leopard 2 A8 aus einer Rahmenvereinbarung – Renk liefert die Getriebe über KNDS, die Menge ist unbekannt. Kein binäres Ereignis für Renk. Jahreszahlen 2026 voraussichtlich März 2027 (Datum nicht geprüft); Risiko Israel-Exportgenehmigung für das Q4-Ziel.",
+   "quellen": [
+    "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+    "https://defence-industry.eu/renk-and-knds-extend-contract-for-leopard-2-transmissions-with-deliveries-from-2029/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Tagesordnung (Tier 1) und Börsen-Zeitung zur KNDS-Platzierung (Tier 2) gelesen; Quartalszahlen nur über eine KI-Zusammenfassung (Quartr, Tier 3) statt der IR-Mitteilung, Kursziele über Portale. Kennzahlen im Dashboard konsistent (Börsenwert 3,74 Mrd. € / 37,41 € = 100 Mio. Aktien); 100 Tageskurse. Lücken: aktuelle Netto-Leerverkaufspositionen (Bundesanzeiger) nicht geprüft, Renk-Anteil am Leopard-2-A8-Abruf unbekannt.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Renk hat bei Getrieben für schwere Kettenfahrzeuge (Leopard 2, K2, Panzerhaubitze) eine nahezu monopolartige Stellung im Westen, dazu ein wachsendes Service- und Ersatzteilgeschäft (Ziel bis 2 Mrd. € bis 2035) – ein echter Burggraben mit Wechselkosten. Der Auftragsbestand von 7,6 Mrd. € deckt mehrere Jahre. Dagegen spricht die Konzentration auf bemannte Kettenfahrzeuge: Verschiebt sich die Beschaffung Richtung Drohnen und leichterer Systeme oder endet der Ukraine-Krieg, schrumpft das Wachstum, und das Management hat 2026 bei Umsatzwachstum (+6 % in 9 Monaten) und berichtetem Gewinn enttäuscht.",
+ "pre_mortem": [
+  "Waffenstillstand in der Ukraine und gekürzte Panzerbestellungen; Analysten senken die Ziele 2030 weiter, die Branche wird neu bewertet",
+  "Renk verfehlt die Prognose 2026 (z. B. ohne Israel-Exportgenehmigung) und gibt für 2027 einen schwachen Ausblick",
+  "Großaktionär KNDS (rund 10 %, Haltefrist seit etwa November abgelaufen) platziert den Rest vor oder nach dem eigenen Börsengang mit Abschlag"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2026 erreicht (bereinigtes EBIT oben in der Spanne 240–255 Mio. €) und Ausblick 2027 mit zweistelligem Wachstum",
+  "Sichtbare neue Panzer-Großaufträge (Leopard 2 A8 in Deutschland und Europa) fließen in den Auftragseingang",
+  "Stimmung für europäische Rüstungswerte dreht, Kurs bricht über die 200-Tage-Linie"
+ ],
+ "gegenthese": "Ein Quasi-Monopolist mit 7,6 Mrd. € Auftragsbestand, Margenziel über 20 % und Forward-KGV unter 20 ist nach −33 % in einem Jahr günstig; Analysten wie MPCM sehen 63 €. Der Leopard-2-A8-Abruf am 16.12. und weitere NATO-Panzerbestellungen füllen die Bücher über Jahre.",
+ "kill_kriterien": [
+  "Schlusskurs unter 34 € (Wochentief Oktober) und anschließend unter 30,50 € (52-Wochen-Tief) → Bodenbildung gescheitert",
+  "Schlusskurs über 45 € (200-Tage-Linie) mit höherem Wochentief → Trendwende, neu prüfen",
+  "Senkung der Prognose 2026 oder schwacher Ausblick 2027 bei den Jahreszahlen",
+  "Neue Platzierung von KNDS oder Kapitalerhöhung > 5 %"
+ ],
+ "bias_check": "Gefahr, die Geheimtipp-Story („Profiteur neuer Bundeswehr-Vorlagen“) zu übernehmen: Der Bezug ist real (Leopard-2-Getriebe), aber der Umfang ist klein und schon über einen KNDS-Rahmenvertrag teilweise vergeben. Auch die Erholung vom 52-Wochen-Tief (+22 %) kann Recency erzeugen. Umgekehrt nicht nur wegen der Branchenschwäche abwerten – die Bewertung ist vernünftig.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 22,
+   "annahmen": {
+    "eps_bereinigt_2028": 1.7,
+    "multiple": "KGV 13 (Branche ohne Prämie)",
+    "aktien_mio": 100,
+    "nettoverschuldung_mrd": "~0,4 (im KGV-Ansatz implizit)",
+    "verwaesserung": "keine erwartet",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Ukraine-Waffenstillstand, Panzerbestellungen gestreckt, Prognose verfehlt, KNDS platziert Restanteil.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 42,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.55,
+    "ebit_marge_bereinigt_pct": 18,
+    "eps_bereinigt_2028": 2.2,
+    "multiple": "KGV 19 (Sektor-Median)",
+    "aktien_mio": 100,
+    "verwaesserung": "keine erwartet",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Prognose 2026 erreicht, Wachstum 2027 um 10 %, Margen steigen langsam Richtung 2030-Ziel.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 62,
+   "annahmen": {
+    "eps_bereinigt_2028": 2.5,
+    "multiple": "KGV 25",
+    "aktien_mio": 99,
+    "verwaesserung": "leicht sinkende Aktienzahl durch Rückkäufe",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Neue Panzer-Großaufträge in Europa, Margen > 20 % früher als geplant, Rüstungswerte erhalten Prämie zurück.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra (Heimatbörse, MDAX), Tradegate, L&S; Spread meist um 0,1–0,2 % (Schätzung)",
+ "erwartete_haltedauer": "6–12 Monate bis zum Base-Ziel (Schätzung)",
+ "dividende": {
+  "hinweis": "Dividendenrendite laut Portal rund 1,6 % (nicht in Primärquelle geprüft); in den Szenarien nicht berücksichtigt."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+   "titel": "Bundestag: Tagesordnung 58. Sitzung Haushaltsausschuss, 16.12.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Unter 17 Beschaffungsvorlagen ist eine Bestellung Kampfpanzer Leopard 2 A8 aus einer Rahmenvereinbarung; Renk ist als Getriebelieferant indirekt betroffen.",
+   "gegenargument": "Stückzahl und Volumen sind nicht genannt; Renks Anteil (Getriebe) dürfte gemessen am Bestand von 7,6 Mrd. € klein sein."
+  },
+  {
+   "url": "https://defence-industry.eu/renk-and-knds-extend-contract-for-leopard-2-transmissions-with-deliveries-from-2029/",
+   "titel": "Renk und KNDS verlängern Leopard-2-Getriebevertrag (14.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "KNDS bestellte Leopard-2-Getriebe für rund 130 Mio. € mit Lieferung 2029–2032 – neue Leopard-Bestellungen sind teilweise schon abgedeckt.",
+   "gegenargument": "Weitere Abrufe können zusätzliche Getriebeaufträge auslösen."
+  },
+  {
+   "url": "https://quartr.com/events/renk-group-ag-r3nk-q3-2026_FLuPu14d",
+   "titel": "Quartr: Renk Q3 2026 Zusammenfassung (5.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "9M-Umsatz +5,8 %, bereinigte EBIT-Marge 16,2 %, Auftragsbestand 7,6 Mrd. €, Nettoverschuldung 397 Mio. €, Prognose 2026 bestätigt.",
+   "gegenargument": "KI-generierte Zusammenfassung, nicht mit der IR-Mitteilung abgeglichen."
+  },
+  {
+   "url": "https://www.deraktionaer.de/artikel/aktien/renk-jpmorgan-senkt-daumen-vorstand-kontert-20464932.html",
+   "titel": "Der Aktionär: JPMorgan senkt Daumen, Vorstand kontert (8.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan stuft auf Halten ab (Ziel 43 €), der Vorstand bestätigt die Ziele 2030 und nennt Ziele 2035 sowie mögliche Rückkäufe.",
+   "gegenargument": "Börsenbrief mit offengelegtem Interessenkonflikt (Herausgeber hält Renk-Positionen); Vorstandsziele sind eigennützig."
+  },
+  {
+   "url": "https://www.kapitalmarktexperten.de/renk-aktie-mcwhirter-kappt-prognosen-um-bis-zu-9/",
+   "titel": "Berenberg senkt Ziel auf 40 € (27.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Berenberg kürzt die Ergebnisschätzungen bis 2030 um bis zu 9 % und halbiert fast das Kursziel (72→40 €), bleibt bei Kaufen.",
+   "gegenargument": "Teil der Kürzung ist technisch (Verkauf Gleitlager, Kauf David Brown Defence), nicht nur schwächere Nachfrage."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/panzerbauer-knds-trennt-sich-von-aktienpaket-an-zulieferer-renk-2",
+   "titel": "Börsen-Zeitung: KNDS trennt sich von Aktienpaket an Renk (19.5.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "KNDS verkaufte 5,8 Mio. Aktien (5,8 %) zu 44,95 € und hält noch rund 10 %; laut dpa-AFX galt eine Haltefrist von 180 Tagen.",
+   "gegenargument": "KNDS will den Rest nach eigener Aussage vorerst halten; ein strategischer Großaktionär ist auch ein Stabilitätsanker."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/renk-aktie-2-neue-ziele-bis-2035",
+   "titel": "MPCM bestätigt Kaufen mit 63 € (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "MPCM sieht die Anlagethese durch die Ziele bis 2035 bestätigt (Kurs 38,01 € am 10.12.).",
+   "gegenargument": "Einzelne, optimistischste Stimme; fließt nicht positiv ins Urteil ein."
+  }
+ ],
+ "negativ_suche": [
+  "Renk Aktie Kapitalerhöhung OR Wandelanleihe OR Gewinnwarnung OR Herabstufung November Dezember 2026",
+  "Renk KNDS Anteil Platzierung Aktien 2026 Triton Ausstieg Aktionärsstruktur"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teilweise richtig, aber übertrieben: Die Tagesordnung des Haushaltsausschusses (16.12., Tier 1) enthält tatsächlich einen Abruf Kampfpanzer Leopard 2 A8, für den Renk die Getriebe liefert – die anderen Vorlagen (Lkw, Raketen, Satelliten, Munition) betreffen Renk nicht. Menge und Volumen sind unbekannt, KNDS hat Getriebe schon im Oktober für ~130 Mio. € (Lieferung ab 2029) bestellt, und gegenüber 7,6 Mrd. € Auftragsbestand ist der Effekt klein. Die These stützt sich auf Tier-3-Portale; eine Tier-1/2-Bestätigung eines Renk-Auftrags gibt es nicht. Angaben „14 Vorlagen“ und „rund 30 % Verlust“ sind ungenau (Tagesordnung: 17 Vorlagen; 1 Jahr −33 %)."
+ },
+ "selbstkritik": "Erstprüfung: Quartalszahlen nur über eine KI-Zusammenfassung, nicht über die Renk-Mitteilung – Restunsicherheit bei Details. Die Einstufung „negativ“ beruht auf zwei Zielsenkungen und einer Abstufung, nicht auf einer gemessenen Revisionsreihe. Ob KNDS den Restanteil von ~10 % jetzt verkaufen darf, ist aus der 180-Tage-Frist abgeleitet, nicht bestätigt. Leerverkaufspositionen nicht im Bundesanzeiger geprüft."
+}

@@ -1,0 +1,249 @@
+{
+ "symbol": "JNJ",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Solider Konzern mit klarem Wachstumsplan, nach dem Rücksetzer etwas günstiger, aber mit rund 23-mal Gewinn 2027 nicht billig und der Kurs fällt noch – nur kleine Position oder tiefere Kurse abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "begruendung": "Schluss 11.12.: 258,48 $, 2,3 % über der steigenden 200-Tage-Linie (252,56 $), aber 3,3 % unter der 50-Tage-Linie (267,37 $); seit dem Investorentag (267,84 $ am 8.12.) −3,5 %, davon −3,1 % am 10.12. bei einem Sektor von −2,2 %. Keine höheren Tiefs in Wochen- oder Tageskursen, 3 Monate −2,2 %, 6 Monate 7,4 Prozentpunkte schwächer als der Sektor. Volatilität 27,2 % über dem Jahresmittel (23,4 %). Langfristtrend intakt, kurzfristig Abwärtsbewegung ohne Stabilisierungszeichen.",
+   "quellen": [
+    "https://www.tradingkey.com/news/market-movers/262344584-market-movers-jnj-20261210",
+    "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "KGV rund 23,5 auf die Mitte der EPS-Prognose 2027 (10,90–11,10 $), rund 18,9 auf das Mindestziel 2028 (13,70 $). Forward-KGV 24,1 entspricht dem Healthcare-Median im Dashboard (24,1), für 5–6 % Umsatzwachstum 2027 aber anspruchsvoll; historisch lag J&J eher bei KGV 15–16. Nach dem Rücksetzer etwas günstiger als am 9.12. (1 Punkt mehr). Kursziele: Citi 303 $ (Kaufen), RBC 280 $ (Outperform), beide 8.12.",
+   "quellen": [
+    "https://6ix.com/news/johnson-and-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-08-les-previsions-de-johnson-johnson-jugees-prudentes-par-citi-et-conformes-par-rbc-capital.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 16,
+   "begruendung": "Free Cashflow 2026 ca. 21 Mrd. $, 2028 ca. 26 Mrd. $ geplant; Nettoverschuldung zum 27.9. rund 27 Mrd. $ (Schulden 44,7 Mrd. $, Cash/Wertpapiere 17,2 Mrd. $), bei diesem Cashflow gering. Abzüge: operative Marge 2026 −280 Basispunkte durch Zukäufe, 2027 1,43 $ je Aktie Belastung durch Zukäufe und bis zu 3 Mrd. $ Talkum-Zahlung, Free Cashflow 2027 nur flach. Neu bestätigt: Phase-2b-Erfolg des Neurodermitis-Antikörpers JNJ-7528 (30.11.) stärkt die Immunologie-Pipeline.",
+   "quellen": [
+    "https://6ix.com/news/johnson-and-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+    "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+    "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Investorentag 8.12.: EPS-Ziel 2027 (10,90–11,10 $) rund 5 % unter dem LSEG-Konsens (11,55 $), 2028 (≥13,70 $) knapp darunter – kurzfristig sinkende Schätzungen wahrscheinlich; RBC: Ziele bieten nicht den erhofften Zusatzschub. Positiv: Umsatzwachstum 2026–29 7–9 % p. a. als Untergrenze, Citi nennt die Ziele ‚vorsichtig‘, Phase-2b-Daten JNJ-7528 positiv (aber ohne Zahlen, Phase 3 noch nicht terminiert; ein anderes Neurodermitis-Mittel war Ende 2025 gescheitert). Short-Interest und gemessene Revisionen nicht gefunden.",
+   "quellen": [
+    "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/",
+    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-08-les-previsions-de-johnson-johnson-jugees-prudentes-par-citi-et-conformes-par-rbc-capital.html",
+    "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis",
+    "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-the-phase-2b-duplex-ad-study"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "MFN-Preisdeal mit der US-Regierung seit 9.1.2026 inkl. Zollaufschub. Defensive Pharmawerte sind nach dem KI-Ausverkauf gefragt, HSBC warnt aber vor Sektorbewertungen nahe Zehnjahreshochs – J&J ist nach +25 % im Jahr eher voll positioniert. Stärkerer Dollar kostet 2027 laut Prognose 0,25 $ je Aktie; für Euro-Anleger Währungsrisiko (EUR/USD 1,082, EZB-Erhöhung am 17.12. erwartet). BIOSECURE-Liste am 18.12.",
+   "quellen": [
+    "https://www.fiercepharma.com/pharma/jj-strikes-mfn-deal-trump-reveals-plan-build-2-us-manufacturing-sites",
+    "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen; Q4-Zahlen voraussichtlich um den 20.1.2027 (Termin geschätzt). Laufende Risiken: Talkum-Vergleich über 5,5 Mrd. $ (Juli 2026) braucht 95 % Zustimmung der Eierstockkrebs-Klägerinnen, Ergebnis noch nicht gemeldet; Einzelurteile wie 1,5 Mrd. $ (Baltimore, Dezember 2025) zeigen das Restrisiko bei Mesotheliom-Fällen. Milvexian-Daten (Partner BMS) bis Jahresende – für J&J nur Teilaspekt. Orthopädie-Abspaltung Mitte 2027.",
+   "quellen": [
+    "https://fortune.com/2026/07/29/jj-talc-settlement-no-evidence-5-5-billion/",
+    "https://finance.yahoo.com/news/j-j-faces-record-1-115023804.html",
+    "https://www.trefis.com/stock/jnj/articles/632117/which-dates-could-move-johnson-johnson-stock-most/2026-12-08"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Zahlen aus 10-Q (Tier 1), Investorentag-Text, Reuters mit Konsensvergleich (Tier 2), J&J-Pressemitteilung zu JNJ-7528 (Tier 1) – konsistent. Lücken: aktueller Stand der Talkum-Zustimmung, genaue Ursache des Rückgangs am 10.12. (nur Tier-4-Deutung), Short-Interest, Q4-Termin. Kalkine-Artikel aus den Dashboard-News nicht abrufbar. Nur 56 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+    "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "J&J hat mit vielen Milliarden-Produkten und einer breiten Immunologie- und Krebs-Pipeline (Tremfya, Icotyde, Inlexzo, neu JNJ-7528) einen breiten, eher wachsenden Burggraben; der Stelara-Patentablauf wurde verkraftet. Die Medizintechnik wächst langsamer, die Orthopädie wird 2027 abgespalten, und ab etwa 2030 droht der Tremfya-Patentablauf. Risiken: Talkum-Klagen, Preispolitik und Langfristziele, die über dem Analystenkonsens liegen – das Management muss liefern.",
+ "pre_mortem": [
+  "Talkum-Vergleich scheitert an der 95-%-Schwelle, neue Milliardenurteile und erneute Rückstellungen",
+  "Icotyde/Tremfya wachsen langsamer als geplant, die Ziele 2028/29 werden kassiert – Bewertung fällt Richtung historisches KGV von 15–16",
+  "Breite Rotation aus defensiven Pharmawerten zurück in Technologie nach starkem Pharma-Jahr"
+ ],
+ "bull_bedingungen": [
+  "Q4-Zahlen und Bestätigung der 2027-Ziele ohne weitere Abstriche",
+  "Talkum-Vergleich erreicht die nötige Zustimmung",
+  "Starker Start von Icotyde und Inlexzo"
+ ],
+ "gegenthese": "Nach +25 % in einem Jahr zahlt man rund 23-mal den Gewinn 2027 für 5–6 % Umsatzwachstum und eine Prognose, die unter den Erwartungen lag. Das Versprechen zweistelligen Wachstums gilt erst für 2029, und der Markt hat seit dem Investorentag bereits 3,5 % abgezogen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 252 $ (200-Tage-Linie) bzw. unter 250,59 $ (Wochentief Juli)",
+  "Senkung der Ziele 2027 oder 2028 bei den Q4-Zahlen",
+  "Talkum-Vergleich verfehlt die 95-%-Zustimmung oder neue Rückstellung > 3 Mrd. $",
+  "Negative Milvexian-Daten (Partnerschaft mit BMS) nur als Warnsignal, nicht allein ausschlaggebend"
+ ],
+ "bias_check": "Zwei Gefahren: Recency nach dem starken Jahr und Anker-Effekt durch den Investorentag (‚Wachstum bis 2032‘). Umgekehrt könnte der Rücksetzer als Schnäppchen wirken – er ist es aber nur relativ zum Hoch, nicht zur Historie. Die Neurodermitis-Daten habe ich nur leicht gewichtet, weil keine Zahlen veröffentlicht sind und sie schon 12 Tage alt sind.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-20",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-Zahlen 2026, Termin geschätzt (laut Trefis Januar 2027)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 195,
+   "annahmen": {
+    "eps_2028": 13.0,
+    "multiple": "KGV 15 (historisches Niveau)",
+    "umsatz_wachstum": "+4 %",
+    "eurusd": 1.082,
+    "hinweis": "KGV-Ansatz auf EPS 2028 (Bewertung in 12 Monaten); Nettoschulden über Zinsen im EPS; Orthopädie-Abspaltung wertneutral angenommen (Aktionäre erhalten Anteile)"
+   },
+   "ausloeser": "Talkum-Rückschlag oder schwächere Neueinführungen, Markt bewertet J&J wieder wie vor dem Lauf.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 51,
+   "kursziel": 267,
+   "annahmen": {
+    "eps_2028": 13.7,
+    "multiple": "KGV 19,5",
+    "umsatz_wachstum": "+5–6 %",
+    "eurusd": 1.082,
+    "hinweis": "EPS 2028 = Mindestziel laut Investorentag 8.12.2026"
+   },
+   "ausloeser": "Ziele werden bestätigt, Bewertung bleibt etwa auf dem Niveau vor dem Rücksetzer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 326,
+   "annahmen": {
+    "eps_2028": 14.2,
+    "multiple": "KGV 23",
+    "umsatz_wachstum": "+7 %",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Neueinführungen übertreffen Erwartungen, Markt preist zweistelliges Wachstum ab 2029 voll ein.",
+   "schaetzung": true
+  }
+ ],
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln",
+ "erwartete_haltedauer": "ca. 9–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Dividende 5,36 $ p. a. (ca. 2,1 % beim aktuellen Kurs), 64 Erhöhungen in Folge (laut 247wallst, 9.12.); in den Szenarien nicht enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. Bei der Orthopädie-Abspaltung (Mitte 2027) erhalten Aktionäre Anteile – steuerliche Behandlung in Deutschland vorab prüfen."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/",
+   "titel": "Reuters: Gewinnausblick 2027 verfehlt Erwartungen (8.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "EPS-Ziel 2027 unter LSEG-Konsens (11,55 $), 2028 knapp darunter; schnelleres Umsatzwachstum ab 2029.",
+   "gegenargument": "Die Belastung stammt aus Zukäufen, die künftiges Wachstum kaufen."
+  },
+  {
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-08-les-previsions-de-johnson-johnson-jugees-prudentes-par-citi-et-conformes-par-rbc-capital.html",
+   "titel": "Citi und RBC zum J&J-Ausblick (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi hält die Ziele für vorsichtig (Kaufen, 303 $), RBC für im Rahmen, ohne Zusatzschub (Outperform, 280 $).",
+   "gegenargument": "Analystenmeinungen am Tag des Investorentags; die Aktie fiel danach trotzdem."
+  },
+  {
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis",
+   "titel": "J&J: JNJ-7528 erreicht Phase-2b-Ziel bei Neurodermitis (30.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Der bispezifische Antikörper erreichte in READY-AD das Hauptziel (EASI-75 nach 12 Wochen) und soll in Phase 3 gehen.",
+   "gegenargument": "Keine Zahlen veröffentlicht, Markt mit Dupixent und Co. stark besetzt; ein anderes J&J-Mittel scheiterte Ende 2025."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+   "titel": "J&J 10-Q Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Cash 16,9 Mrd. $, Schulden 44,7 Mrd. $, 2,41 Mrd. Aktien.",
+   "gegenargument": "Zukäufe nach dem Stichtag erhöhen die Nettoschulden."
+  },
+  {
+   "url": "https://fortune.com/2026/07/29/jj-talc-settlement-no-evidence-5-5-billion/",
+   "titel": "Fortune: Talkum-Vergleich über 5,5 Mrd. $ (29.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Vergleich für Eierstockkrebs-Klagen gilt nur bei mindestens 95 % Teilnahme; bis zu 3 Mrd. $ 2027, Rest ab 2028.",
+   "gegenargument": "Stand Juli; ob die Schwelle erreicht wird, ist weiter nicht gemeldet."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/",
+   "titel": "247wallst: J&J hebt Wachstumsziel bis 2032 (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatzwachstum 7–9 % bis 2029, 6,5–8,5 % bis 2032; Schluss am 8.12. 267,84 $; Dividende 5,36 $.",
+   "gegenargument": "Wiedergabe von Unternehmenszielen ohne eigene Prüfung."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/market-movers/262344584-market-movers-jnj-20261210",
+   "titel": "TradingKey: JNJ −3,1 % am 10.12.",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Teils KI-generierter Text: JNJ −3,1 % bei Sektor −2,2 %, Ursachen pauschal (Preisdruck, Talkum, Prognose).",
+   "gegenargument": "Kein konkreter Auslöser belegt; nur als Warnsignal für den Kursverlauf genutzt."
+  },
+  {
+   "url": "https://finance.yahoo.com/news/j-j-faces-record-1-115023804.html",
+   "titel": "Rekordurteil 1,5 Mrd. $ im Talkum-Fall (Dezember 2025)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Eine Jury in Baltimore sprach einer Mesotheliom-Klägerin rund 1,6 Mrd. $ zu; J&J geht in Berufung, über 67.000 ähnliche Klagen.",
+   "gegenargument": "Ein Jahr alt; Großurteile werden in Berufung oft stark reduziert."
+  }
+ ],
+ "negativ_suche": [
+  "Johnson & Johnson talc verdict jury December 2026",
+  "J&J talc settlement claimant approval 95% status November December 2026",
+  "Johnson & Johnson shares fall why December 10 2026"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Den aktuellen Stand der Talkum-Zustimmung konnte ich nicht finden. Die Ursache des Rückgangs am 10.12. ist nur durch eine Tier-4-Quelle gedeutet. Q4-Termin geschätzt. Die Szenarien sind gegenüber dem 9.12. fundamental unverändert; der niedrigere Kurs verbessert nur das Chance-Risiko-Verhältnis. Ob ‚Einstieg denkbar‘ ein guter Zeitpunkt ist, hängt vor allem daran, ob die 200-Tage-Linie bei 252 $ hält."
+}
