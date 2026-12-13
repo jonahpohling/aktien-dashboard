@@ -27,11 +27,13 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 € Neutral, DZ Bank fairer Wert 1.205→1.066 €, UBS 1.100→1.050 €, MPCM 1.500→1.100 €); Bloomberg-Konsens 1.161 €, 21 Kaufen/7 Halten. Umsatzziel 2030 von ~45 auf 33–37 Mrd. € gekappt. Neu: Der Haushaltsausschuss billigte am 9.12. sieben Vorlagen (Patriot, GBU-31, Manövermunition u. a.) – Arminius war nicht dabei. Leicht positiv: CEO Papperger kaufte im November Aktien für rund 700.000 € (nur Portal, nicht im Directors-Dealings-Register geprüft).",
+   "begruendung": "Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 € Neutral, DZ Bank fairer Wert 1.205→1.066 €, UBS 1.100→1.050 €, MPCM 1.500→1.100 €); Bloomberg-Konsens 1.161 €, 21 Kaufen/7 Halten. Umsatzziel 2030 von ~45 auf 33–37 Mrd. € gekappt. Neu: Der Haushaltsausschuss billigte am 9.12. sieben Vorlagen (Patriot, GBU-31, Manövermunition u. a.) – Arminius war nicht dabei. Leicht positiv: CEO Papperger kaufte im November Aktien für rund 700.000 € (nur Portal, nicht im Directors-Dealings-Register geprüft). Aktualisierung 13.12.: Nachgetragen: Das BAAINBw rief am 7.12. 16 geschützte Sanitätseinrichtungen (NATO Role 2B) aus einem Rahmenvertrag ab, laut Rheinmetall „höherer dreistelliger Millionen-Euro-Betrag“, Lieferung 2029–2034 (Rheinmetall-Pressemitteilung). Gemessen am Auftragsbestand von 78 Mrd. € unter 1 % und kein Ersatz für Arminius. Wochenbilanz Xetra +1,35 % (811 € nach 800,20 €). Keine neuen Analystenaktionen am Wochenende gefunden. Punkte unverändert.",
    "quellen": [
     "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
     "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele",
-    "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114"
+    "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114",
+    "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-07-bundeswehr-beauftragt-mobile-sanitaetseinrichtungen-bei-rheinmetall",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-bundeswehr-bestellt-16-sanitaetssysteme/70667383"
    ]
   },
   "p5_makro_sektor": {
@@ -204,11 +206,37 @@
    "eingepreist": "ja",
    "kernaussage": "Umsatzziel 2030 auf 33–37 Mrd. € gesenkt (zuvor ~45 Mrd. €).",
    "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein."
+  },
+  {
+   "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-07-bundeswehr-beauftragt-mobile-sanitaetseinrichtungen-bei-rheinmetall",
+   "titel": "Rheinmetall: Bundeswehr beauftragt mobile Sanitätseinrichtungen (7.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Abruf von 16 Role-2B-Sanitätseinrichtungen aus einem Rahmenvertrag, Volumen im höheren dreistelligen Millionenbereich, Lieferung 2029–2034.",
+   "gegenargument": "Kein genauer Betrag, Umsatz erst ab 2029; für den Auftragsbestand von 78 Mrd. € unwesentlich."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-bundeswehr-bestellt-16-sanitaetssysteme/70667383",
+   "titel": "ad-hoc-news: Rheinmetall-Aktie – Bundeswehr bestellt 16 Sanitätssysteme (12.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Wiedergabe der Rheinmetall-Meldung plus Kursdaten (L&S 807,55 € am 12.12.).",
+   "gegenargument": "SEO-Nachrichtenseite ohne eigene Recherche; nur zur Datierung genutzt."
   }
  ],
  "negativ_suche": [
   "Rheinmetall Leerverkauf OR Herabstufung OR \"sell\" Rating Dezember 2026 Ukraine Waffenstillstand Rüstungsaktien",
-  "Rheinmetall Aktie 11. Dezember 2026 schwächster DAX-Wert Handelsblatt Kursziel"
+  "Rheinmetall Aktie 11. Dezember 2026 schwächster DAX-Wert Handelsblatt Kursziel",
+  "Rheinmetall Kursziel gesenkt OR Abstufung OR Ukraine Waffenstillstand Dezember 2026",
+  "Rheinmetall Aktie Wochenende 12. Dezember 2026 Nachrichten"
  ],
- "selbstkritik": "Score 49 wie bei der letzten Prüfung – das Urteil ist nicht robust, ein Punkt mehr ergäbe „eingeschränkt“. Neu ist vor allem Klarheit: Die Tagesordnung vom 16.12. ist belegt (17 statt der genannten 14 Vorlagen), enthält aber keinen Großauftrag in Arminius-Größe; Volumen und Rheinmetall-Anteil sind unbekannt, die Zuordnung (RMMV-Lkw, Leopard-Kanone, SMart 155) ist meine Schlussfolgerung. Der Handelsblatt-Artikel aus den Webnews war nicht abrufbar, der Insiderkauf ist nicht im Register geprüft, Short-Interest fehlt."
+ "selbstkritik": "Score 49 wie bei der letzten Prüfung – das Urteil ist nicht robust, ein Punkt mehr ergäbe „eingeschränkt“. Neu ist vor allem Klarheit: Die Tagesordnung vom 16.12. ist belegt (17 statt der genannten 14 Vorlagen), enthält aber keinen Großauftrag in Arminius-Größe; Volumen und Rheinmetall-Anteil sind unbekannt, die Zuordnung (RMMV-Lkw, Leopard-Kanone, SMart 155) ist meine Schlussfolgerung. Der Handelsblatt-Artikel aus den Webnews war nicht abrufbar, der Insiderkauf ist nicht im Register geprüft, Short-Interest fehlt. Aktualisierung 13.12.: Neu ist nur der Sanitäts-Abruf vom 7.12. (Tier 1, aber unter 1 % des Auftragsbestands); keine neuen Kursziele, keine Ukraine-Wende am Wochenende gefunden. Scores unverändert (49) – weiterhin einen Punkt unter „eingeschränkt“; ich habe den kleinen Auftrag bewusst nicht als Anlass genommen, die Schwelle zu überspringen."
 }

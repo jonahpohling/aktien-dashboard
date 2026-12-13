@@ -1,26 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-11",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA: Frist für den Bundeshaushalt (Shutdown-Gefahr)",
-   "symbol": "",
-   "hinweis": "Der Übergangshaushalt läuft aus; Streit über Mittel für den Iran-Einsatz – wichtig für Rüstungswerte. Streit um Grenzen für Iran-Kriegsfinanzierung; Trump fordert rund 1,5 Bio. $ Verteidigungsetat.",
-   "quelle_titel": "IBTimes: Congress Faces Dec 11 Shutdown Deadline With Iran War Funding Limits Still in Dispute",
-   "quelle_url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
-  },
-  {
-   "datum": "2026-12-11",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Markt",
-   "titel": "Russell-Indizes: Neuzusammensetzung tritt in Kraft",
-   "symbol": "",
-   "hinweis": "Betrifft vor allem Nebenwerte (Russell 2000); kann Kurse kleiner Aktien bewegen.",
-   "quelle_titel": "FTSE Russell: December 2026 reconstitution",
-   "quelle_url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-begins-december-2026-semi-annual-russell-us-indexes-reconstitution"
-  },
-  {
    "datum": "2026-12-12",
    "zeit": "",
    "typ": "Markt",
@@ -29,6 +9,26 @@
    "hinweis": "Neue Studiendaten u. a. von Bristol Myers Squibb (über 90 Präsentationen) und Gilead/Kite; kann Pharma- und Biotechwerte bewegen.",
    "quelle_titel": "ASH Annual Meeting 2026 (Dec 12–15)",
    "quelle_url": "https://nodiexpo.com/shows/ash-annual-meeting/"
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "",
+   "typ": "Konjunktur",
+   "titel": "Deutschland: ifo-Konjunkturprognose (Winter)",
+   "symbol": "",
+   "hinweis": "Neue Wachstums- und Inflationsprognose des ifo-Instituts; Uhrzeit laut Quellen 10:30 Uhr bzw. offen.",
+   "quelle_titel": "finanzen.net: Tagesvorschau 12. bis 14. Dezember",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-samstag-12-bis-montag-14-dezember-vorlaeufige-fassung-16113991"
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA: Ausschuss des Weißen Hauses zu Fed-Gouverneurin Lisa Cook",
+   "symbol": "",
+   "hinweis": "Kann die Debatte um die Unabhängigkeit der US-Notenbank neu anfachen.",
+   "quelle_titel": "finanzen.net: Tagesvorschau 12. bis 14. Dezember",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-samstag-12-bis-montag-14-dezember-vorlaeufige-fassung-16113991"
   },
   {
    "datum": "2026-12-14",
@@ -52,6 +52,16 @@
   },
   {
    "datum": "2026-12-15",
+   "zeit": "11:00",
+   "typ": "Konjunktur",
+   "titel": "Deutschland: ZEW-Konjunkturerwartungen für Dezember",
+   "symbol": "",
+   "hinweis": "Stimmung von Finanzexperten; laut Quelle um 11:05 Uhr.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
+  },
+  {
+   "datum": "2026-12-15",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Erzeugerpreise (PPI) für November",
@@ -59,6 +69,16 @@
    "hinweis": "Frühindikator für die Verbraucherpreise.",
    "quelle_titel": "BLS: Release Schedule December 2026",
    "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "nach US-Börsenschluss",
+   "typ": "Markt",
+   "titel": "Heico: Quartalszahlen (Rüstung/Luftfahrt)",
+   "symbol": "",
+   "hinweis": "Kein beobachteter Wert, aber Signal für die Luftfahrt- und Rüstungszulieferer.",
+   "quelle_titel": "Stockti: Earnings Calendar Dec 14–18, 2026",
+   "quelle_url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
   },
   {
    "datum": "2026-12-16",
@@ -69,6 +89,26 @@
    "hinweis": "Voraussichtlich; 14 Vorlagen über je mehr als 25 Mio. € liegen vor, u. a. Munition (Patriot GEM-T, Taurus Neo), Sonarbojen und Patriot-Trägerfahrzeuge. Reservetermin 17.12.",
    "quelle_titel": "ESUT: Endspurt für Beschaffungen 2026 eingeläutet",
    "quelle_url": "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "",
+   "typ": "Konjunktur",
+   "titel": "Eurozone/USA: Einkaufsmanagerindizes (Schnellschätzung) für Dezember",
+   "symbol": "",
+   "hinweis": "Erste Stimmungsdaten aus Industrie und Dienstleistungen für Dezember.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Einzelhandelsumsatz für November",
+   "symbol": "",
+   "hinweis": "Wichtiger Hinweis auf den US-Konsum; Zeit voraussichtlich (übliche Veröffentlichung 8:30 Uhr New York).",
+   "quelle_titel": "Finviz: The Week Ahead – Inflation Data, Final Triple Witching of 2026",
+   "quelle_url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
   },
   {
    "datum": "2026-12-16",
@@ -89,6 +129,16 @@
    "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau; Zeit geschätzt.",
    "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
    "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "",
+   "typ": "Notenbank",
+   "titel": "Bank of England: Zinsentscheid",
+   "symbol": "",
+   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
   },
   {
    "datum": "2026-12-17",
@@ -146,7 +196,7 @@
    "typ": "Markt",
    "titel": "Nike: Quartalszahlen (Konjunktur-Signal)",
    "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Zeit geschätzt.",
+   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Zeit geschätzt. Datum voraussichtlich: TheStreet nennt den 17.12., Stockti den 16.12.",
    "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
    "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
   },
@@ -159,6 +209,26 @@
    "hinweis": "Die US-Regierung (OMB) muss bis spätestens zu diesem Tag ihre erste Liste bedenklicher Biotech-Firmen veröffentlichen; betrifft Lieferketten von Pharma- und Biotech-Konzernen.",
    "quelle_titel": "Holland & Knight (19.11.2026)",
    "quelle_url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
+  },
+  {
+   "datum": "2026-12-18",
+   "zeit": "",
+   "typ": "Notenbank",
+   "titel": "Bank of Japan: Zinsentscheid",
+   "symbol": "",
+   "hinweis": "Ein Zinsschritt in Japan kann den Yen und weltweit Technologiewerte bewegen; Uhrzeit nicht genannt.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
+  },
+  {
+   "datum": "2026-12-18",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "Großer Verfallstag (Hexensabbat) an den Terminbörsen",
+   "symbol": "",
+   "hinweis": "Letzter großer Verfall des Jahres; oft hohe Umsätze und Schwankungen.",
+   "quelle_titel": "Finviz: The Week Ahead – Inflation Data, Final Triple Witching of 2026",
+   "quelle_url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
   },
   {
    "datum": "2026-12-21",
@@ -244,7 +314,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "12.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "13.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

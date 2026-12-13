@@ -1,0 +1,309 @@
+{
+ "symbol": "HUT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Der neue 7,2-Mrd.-$-Mietvertrag ist echt, aber das Geld fließt erst ab Mitte 2027, der Mieter ist unbekannt, Bitcoin hat sich halbiert und die Aktie steht rund 32 % unter ihrer 200-Tage-Linie ohne Bodenbildung.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 11.12.: 55,92 $, 32,3 % unter der 200-Tage-Linie (82,55 $; laut Basis zuletzt seitwärts, +0,03 %, nach monatelangem Hoch) und unter der 50-Tage-Linie (64,07 $), die unter der 200-Tage-Linie liegt. Tiefere Tiefs in Wochenkursen (91,45 → 79,42 → 45,95 $), auch täglich kein höheres Tief bestätigt. 3 Monate −38,6 %, 6 Monate −53,0 %, 16–20 Prozentpunkte schwächer als der KI-Sektor. Volatilität 124 % gegenüber 81 % im Jahresmittel – stark steigende Schwankung im Abwärtstrend. Der Sprung nach dem Mietvertrag (1.12.) ist bereits wieder abgegeben.",
+   "quellen": [
+    "https://theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Kein KGV (Verlust auf 12 Monate, EPS −4,50 $; Q3 2026 nur dank Bitcoin-Buchgewinnen positiv). Bewertung über Verträge: vertraglich gesicherte Basismieten 35,4 Mrd. $ mit durchschnittlich 2,2 Mrd. $ Netto-Betriebsergebnis (NOI) pro Jahr – aber erst nach Fertigstellung 2027/28. Grob: Börsenwert 6,7 Mrd. $ + Projektschulden 7,5 Mrd. $ (+ weitere Finanzierung für Beacon Point Phase 2 und den neuen Standort, Höhe offen) ≈ 9–10-faches künftiges NOI (eigene Rechnung, Schätzung). Günstig nur, wenn Bau, Mieter und Finanzierung wie geplant laufen; der Satz ‚Vertrag größer als Börsenwert‘ vergleicht 18 Jahre Mieteinnahmen mit dem heutigen Eigenkapital und ist irreführend.",
+   "quellen": [
+    "https://finviz.com/news/428530/hut-8-signs-72-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-354-billion",
+    "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+    "https://finviz.com/news/360708/hut-8-closes-425-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data-center-project",
+    "https://finviz.com/news/349710/hut-8-closes-325-billion-of-investment-grade-senior-secured-notes-in-landmark-financing-for-river-bend-data-center-project"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "begruendung": "Q3 2026: Umsatz 71,1 Mio. $ (Vorjahr 83,5 Mio. $), bereinigtes EBITDA ohne Bitcoin-Bewertung 33 Mio. $, Zinsaufwand 105,5 Mio. $ im Quartal. Finanzierung: Projektanleihen River Bend 3,25 Mrd. $ (6,19 %, BBB−) und Beacon Point 4,25 Mrd. $ (6,13 %, Baa2), beide ohne Rückgriff auf die Muttergesellschaft; Liquidität rund 6,6 Mrd. $ größtenteils zweckgebunden; Kreditlinie 1,07 Mrd. $ ungenutzt. Verwässerung: ATM-Programm über 1,0 Mrd. $ (2026 bis Q3: 2,1 Mio. Aktien für 121 Mio. $ verkauft), gleichzeitig 3,3 Mio. Aktien für 250 Mio. $ zurückgekauft (finanziert durch Bitcoin-Verkäufe); Coatue-Wandelanleihe im 10-Q erwähnt, Betrag nicht geprüft. Kosten: bis zu 460 Mio. $ in bar an die 80-%-Tochter American Bitcoin für die Räumung der Mining-Standorte. Hohe Mieterkonzentration (wenige, ungenannte Mieter).",
+   "quellen": [
+    "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+    "https://finviz.com/news/349710/hut-8-closes-325-billion-of-investment-grade-senior-secured-notes-in-landmark-financing-for-river-bend-data-center-project",
+    "https://finviz.com/news/360708/hut-8-closes-425-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data-center-project",
+    "https://fourweekmba.com/ai-hut-8-sold-121m-of-stock-at-57-53-it-now-trades-16-lower/",
+    "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/?.tsrc=rss",
+    "https://last10k.com/sec-filings/hut/0001193125-26-446146.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Q3-Umsatz verfehlte die Erwartungen; Kursziele gesenkt (KBW 92 → 81 $, Jefferies auf 81 $, Mitte November). Short-Interest 18,7 % des Streubesitzes (12.11.), höchster Stand seit mindestens einem Jahr; anhaltende Insiderverkäufe, keine Insiderkäufe in 12 Monaten (laut Investing.com). Positiv: neuer 18-Jahres-Mietvertrag (1.12.), Aktienrückkaufrahmen auf 1,0 Mrd. $ erhöht (2.11.), Vergleich der Aktionärsklage (500.000 $; Anhörung 14.1.).",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/why-is-hut-8-stock-sliding-today-93CH-5026220",
+    "https://finviz.com/news/428530/hut-8-signs-72-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-354-billion",
+    "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+    "https://www.bisnow.com/news/national/data-center/hut-8-lands-7-b-data-center-lease-deepens-trump-family-ties-settles-lawsuit"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 2,
+   "begruendung": "Bitcoin am 11.12. bei rund 46.700 $, −50 % zum Vorjahr und −63 % vom Rekord – belastet Mining-Rest, Bitcoin-Bestand und die Finanzierung der Rückkäufe. Zweifel an KI-Investitionen und mögliche Zinserhöhung der Fed (laut Bericht vom 13.11.) treffen kapitalintensive, lang laufende Projekte doppelt. Euro-Anleger tragen zusätzlich Dollar-Risiko. Politisches Reputationsrisiko durch die Trump-Familie bei American Bitcoin.",
+   "quellen": [
+    "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+    "https://www.investing.com/news/stock-market-news/why-is-hut-8-stock-sliding-today-93CH-5026220",
+    "https://www.bisnow.com/news/national/data-center/hut-8-lands-7-b-data-center-lease-deepens-trump-family-ties-settles-lawsuit"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten Wochen (Q4 voraussichtlich Ende Februar/Anfang März 2027, Schätzung). Ausführungsrisiko 2027: erste Halle River Bend Q2 2027, neuer Standort Q2 2027, Beacon Point Phase 1 Q3 2027 – Bauverzögerungen wären kursrelevant. Gerichtstermin zum Klagevergleich am 14.1. (gering). Bitcoin-Kurs als ständiger Treiber.",
+   "quellen": [
+    "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+    "https://www.bisnow.com/news/national/data-center/hut-8-lands-7-b-data-center-lease-deepens-trump-family-ties-settles-lawsuit"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Mietvertrag, Finanzierungen und Q3-Zahlen über Pressemitteilungen (Tier 1) plus unabhängige Berichte (The Block, Bisnow) belegt. Lücken: Mieter und Kreditabsicherung des neuen Vertrags ungenannt, Baukosten und Finanzierung des neuen Standorts offen, Gesamtverschuldung, Aktienzahl und Coatue-Wandelanleihe nicht aus dem 10-Q selbst gelesen, keine Konsensschätzungen.",
+   "quellen": [
+    "https://finviz.com/news/428530/hut-8-signs-72-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-354-billion",
+    "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+    "https://last10k.com/sec-filings/hut/0001193125-26-446146.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Hut 8 tauscht das schwankende Bitcoin-Mining gegen langfristige Mietverträge mit KI-Firmen; mit gesicherten Stromanschlüssen (rund 1,5 GW unter Vertrag, über 7 GW in der Pipeline) besitzt die Firma einen knappen Rohstoff. Gelingt der Bau, entsteht ein infrastrukturähnliches Geschäft mit planbaren Mieten über 15–18 Jahre. Dagegen stehen hohe Schulden auf Projektebene, Abhängigkeit von wenigen KI-Labors, deren Finanzierung selbst an der KI-Euphorie hängt, und die Frage, ob Mieter nach Jahren noch zu diesen Preisen verlängern.",
+ "pre_mortem": [
+  "Ein KI-Mieter gerät in Finanzierungsprobleme oder verhandelt nach (KI-Investitionsflaute), die Märkte zweifeln an den Verträgen insgesamt",
+  "Bauverzögerungen und Kostenüberschreitungen 2027 erfordern Eigenkapital (ATM) oder teure Zusatzfinanzierung",
+  "Bitcoin fällt weiter, Bestand und Mining-Erlöse brechen ein, Rückkäufe enden, Short-Seller treiben den Kurs"
+ ],
+ "bull_bedingungen": [
+  "Planmäßige Fertigstellung River Bend und neuer Standort im Q2 2027 mit Mietbeginn",
+  "Nennung eines erstklassigen Mieters bzw. Garantiegebers für den neuen Vertrag",
+  "Weitere Verträge aus der Pipeline ohne Kapitalerhöhung",
+  "Stabilisierung von Bitcoin und der KI-Stimmung"
+ ],
+ "gegenthese": "Die Mietverträge sind beeindruckend, aber sie sind Versprechen über 15–18 Jahre an wenige KI-Labors, die ihrerseits von Investoren-Geld leben; bis Mitte 2027 verdient Hut 8 kaum etwas und trägt Zinsen von über 100 Mio. $ je Quartal. Der Markt bewertet die Verträge mit einem hohen Abschlag, und solange der Abwärtstrend mit tieferen Tiefs anhält, gibt es keinen Grund, das vorwegzunehmen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 45,95 $ (Tief vom 20.11.) – Abwärtstrend setzt sich fort",
+  "Neue Kapitalerhöhung bzw. ATM-Verkäufe über 5 % der Aktien",
+  "Verzögerung der Fertigstellung River Bend über Q3 2027 hinaus",
+  "Mieterausfall oder Nachverhandlung eines KI-Mietvertrags"
+ ],
+ "bias_check": "Die große Vertragssumme (Ankereffekt) und die KI-Story verleiten dazu, die Aktie für ‚billig‘ zu halten. Ich habe die Mietsumme mit Schulden und Zeitverzug verrechnet und die Tier-4-Quelle zum ATM nur für Zahlen genutzt, die sie dem 10-Q zuschreibt. Gegen Pessimismus-Bias: die Projektfinanzierung ohne Rückgriff und mit Investment-Grade-Rating ist ein echter Pluspunkt.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026",
+  "titel": "Q4/Gesamtjahr 2026 – Datum nicht bestätigt (Schätzung)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 14,
+   "annahmen": {
+    "umsatz": "Vertrags-NOI 2,2 Mrd. $/Jahr (nach Fertigstellung)",
+    "marge": "NOI-Basis",
+    "eps": "negativ",
+    "multiple": "EV/NOI 7,0",
+    "aktienanzahl": "125 Mio. (+4 % Verwässerung)",
+    "nettoverschuldung": "Projektschulden ~14 Mrd. $ bei Vollausbau, übrige Vermögenswerte 0,3 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "2,2 × 7,0 = 15,4 − 14,0 + 0,3 = 1,7 Mrd. $ / 125 Mio. ≈ 14 $"
+   },
+   "ausloeser": "KI-Investitionsflaute, Zweifel an Mieterbonität, Bauprobleme und Bitcoin-Crash; Markt bewertet Verträge nur knapp über den Schulden.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 41,
+   "annahmen": {
+    "umsatz": "Vertrags-NOI 2,2 Mrd. $/Jahr",
+    "marge": "NOI-Basis",
+    "eps": "negativ",
+    "multiple": "EV/NOI 8,5",
+    "aktienanzahl": "122 Mio. (+2 %)",
+    "nettoverschuldung": "~14 Mrd. $; übrige Vermögenswerte 0,3 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "2,2 × 8,5 = 18,7 − 14,0 + 0,3 = 5,0 Mrd. $ / 122 Mio. ≈ 41 $"
+   },
+   "ausloeser": "Bau leicht verspätet, Bitcoin schwach, keine neuen Verträge.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 70,
+   "annahmen": {
+    "umsatz": "Vertrags-NOI 2,2 Mrd. $/Jahr",
+    "marge": "NOI-Basis",
+    "eps": "um null",
+    "multiple": "EV/NOI 10",
+    "aktienanzahl": "120 Mio. (Rückkäufe ≈ ATM)",
+    "nettoverschuldung": "~14 Mrd. $; übrige Vermögenswerte 0,4 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "2,2 × 10 = 22,0 − 14,0 + 0,4 = 8,4 Mrd. $ / 120 Mio. ≈ 70 $"
+   },
+   "ausloeser": "Erste Hallen 2027 planmäßig übergeben, Mieten beginnen, Bewertung nähert sich Infrastruktur.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 140,
+   "annahmen": {
+    "umsatz": "Vertrags-NOI 2,2 Mrd. $/Jahr plus Pipeline",
+    "marge": "NOI-Basis",
+    "eps": "positiv",
+    "multiple": "EV/NOI 12,5 plus 2,8 Mrd. $ Pipelinewert",
+    "aktienanzahl": "120 Mio.",
+    "nettoverschuldung": "~14 Mrd. $; übrige Vermögenswerte 0,5 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "2,2 × 12,5 = 27,5 − 14,0 + 0,5 + 2,8 = 16,8 Mrd. $ / 120 Mio. ≈ 140 $"
+   },
+   "ausloeser": "Pünktliche Fertigstellung, weitere Großverträge ohne Kapitalerhöhung, Erholung von Bitcoin und KI-Stimmung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq/TSX; in Deutschland meist über Tradegate und L&S handelbar (nicht einzeln geprüft); bei dieser Volatilität Spread außerhalb der US-Handelszeit oft > 1 % – Order nur 15:30–22:00 Uhr.",
+ "erwartete_haltedauer": "12 Monate oder länger (Mieten fließen erst ab Mitte 2027)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/428530/hut-8-signs-72-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-354-billion",
+   "titel": "Hut 8: 7,2-Mrd.-$-Mietvertrag über 18 Jahre (Pressemitteilung via Finviz, 1.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "18 Jahre Basislaufzeit, Triple-Net, +3 % pro Jahr, rund 200 MW Netzanschluss, Fertigstellung Q2 2027, ~400 Mio. $ NOI im Schnitt; keine Aktienausgabe geplant.",
+   "gegenargument": "Mieter und Absicherung ungenannt; Baukosten und Finanzierung offen; Kurs hat den Sprung bereits abgegeben."
+  },
+  {
+   "url": "https://theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+   "titel": "The Block: Hut 8 signs 18-year, $7.2 billion lease (1.12.2026; Tipp-Quelle)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt Vertrag und Kurssprung von rund 12 %.",
+   "gegenargument": "Gibt im Kern die Pressemitteilung wieder, keine eigene Prüfung des Mieters."
+  },
+  {
+   "url": "https://www.bisnow.com/news/national/data-center/hut-8-lands-7-b-data-center-lease-deepens-trump-family-ties-settles-lawsuit",
+   "titel": "Bisnow: Hut 8 lands $7.2B lease, deepens Trump ties, settles lawsuit (1.12.2026; Tipp-Quelle)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Projektfinanzierung geplant; Hut 8 übernimmt vier Standorte von American Bitcoin (80 % Beteiligung); Aktionärsklage für 500.000 $ verglichen.",
+   "gegenargument": "Fachmedium für Immobilien; Angaben zu Finanzierung bleiben vage."
+  },
+  {
+   "url": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/?.tsrc=rss",
+   "titel": "Cryptonews: American Bitcoin erhält bis zu 460 Mio. $ von Hut 8 (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "25 Mio. $ fest, bis 435 Mio. $ je nach Räumung, über 36 Monate in bar; erster Standort Vega (Amarillo, ~200 MW), ~243 Mio. $.",
+   "gegenargument": "Zahlung fließt teils an eine eigene Tochter zurück (konzernintern), Nettoabfluss für Hut-8-Aktionäre kleiner."
+  },
+  {
+   "url": "https://www.morningstar.com/news/pr-newswire/20261104fl88378/hut-8-reports-third-quarter-2026-results",
+   "titel": "Hut 8: Ergebnisse Q3 2026 (4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 71 Mio. $, Gewinn nur dank Bitcoin-Bewertung, Zinsen 105,5 Mio. $, Liquidität 6,6 Mrd. $, Rückkäufe 250 Mio. $, Projekte ohne Rückgriff finanziert.",
+   "gegenargument": "Liquidität großenteils zweckgebunden; Gewinn hängt am Bitcoin-Kurs, der seitdem stark gefallen ist."
+  },
+  {
+   "url": "https://finviz.com/news/349710/hut-8-closes-325-billion-of-investment-grade-senior-secured-notes-in-landmark-financing-for-river-bend-data-center-project",
+   "titel": "Hut 8: 3,25 Mrd. $ Anleihen River Bend (30.4.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Voll amortisierende Projektanleihe 6,19 % bis 2042, BBB−, ohne Rückgriff auf Hut 8, keine Verwässerung.",
+   "gegenargument": "Ohne Rückgriff schützt die Mutter, aber bei Problemen gehen die Projekterträge zuerst an die Gläubiger."
+  },
+  {
+   "url": "https://finviz.com/news/360708/hut-8-closes-425-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data-center-project",
+   "titel": "Hut 8: 4,25 Mrd. $ Anleihen Beacon Point (9.6.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "6,13 % bis 2042, Baa2, Mieter mit Rating AA− oder besser, ohne Rückgriff.",
+   "gegenargument": "Hohe Fixkosten über 16 Jahre; Bauverzug belastet direkt."
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/why-is-hut-8-stock-sliding-today-93CH-5026220",
+   "titel": "Investing.com: Why is Hut 8 stock sliding today? (13.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele gesenkt (KBW 81 $, Jefferies 81 $), Short-Interest 18,7 %, Insiderverkäufe.",
+   "gegenargument": "Kursziele liegen weiterhin deutlich über dem Kurs; hohes Short-Interest kann Erholungen verstärken."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-hut-8-sold-121m-of-stock-at-57-53-it-now-trades-16-lower/",
+   "titel": "FourWeekMBA: Hut 8 Sold $121M of Stock at $57.53 (ca. 24.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut 10-Q 2,1 Mio. Aktien über das 1-Mrd.-$-ATM-Programm verkauft, gleichzeitig mehr Aktien zurückgekauft.",
+   "gegenargument": "Sekundäre Blog-Quelle; nur als Warnsignal für vorhandene Verwässerungskapazität genutzt."
+  },
+  {
+   "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+   "titel": "Fortune: Bitcoin-Preis 11.12.2026",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bitcoin rund 46.700 $, −50 % zum Vorjahr.",
+   "gegenargument": "Hut 8 verlagert sich weg vom Mining; Bitcoin wirkt künftig weniger auf das Kerngeschäft."
+  }
+ ],
+ "negativ_suche": [
+  "Hut 8 stock plunge November 2026 why short seller OR downgrade OR dilution OR offering",
+  "Hut 8 at-the-market equity program 2026 sold shares Coatue convertible note conversion",
+  "Hut 8 American Bitcoin site exit $460 million December 2026 8-K stock or cash"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These stimmen: Mietvertrag über 7,2 Mrd. $, 18 Jahre, mit einem ungenannten Entwickler großer KI-Modelle (Pressemitteilung 1.12., bestätigt von The Block und Bisnow), Vertragswert aller KI-Verträge 35,4 Mrd. $. Einschränkungen: ‚mehr als der Börsenwert‘ vergleicht 18 Jahre Bruttomieten mit dem Eigenkapital und ignoriert Bau- und Schuldenlast; Mieter, Garantie und Baukosten sind nicht offengelegt; für den Standort (Vega) zahlt Hut 8 bis zu 460 Mio. $ an die eigene Tochter American Bitcoin. Die These ist also bestätigt, macht die Aktie aber nicht kaufenswert."
+ },
+ "selbstkritik": "Die Szenarien beruhen auf einer eigenen Annahme zur Gesamt-Projektverschuldung (~14 Mrd. $ bei Vollausbau), weil Finanzierung von Beacon Point Phase 2 und neuem Standort nicht offengelegt sind; kleine Änderungen am EV/NOI-Multiple bewegen das Kursziel stark. Aktienzahl (~120 Mio.) nur aus Börsenwert/Kurs abgeleitet, Coatue-Wandelanleihe nicht quantifiziert. Die Basis führt die 200-Tage-Linie als ‚seitwärts‘, die Kurslage ist trotzdem klar Abwärtstrend; das Skript setzt deshalb kein ‚Fallendes Messer‘."
+}

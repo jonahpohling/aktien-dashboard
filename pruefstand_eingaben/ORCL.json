@@ -31,11 +31,13 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Seit der letzten Prüfung keine neuen Unternehmensmeldungen gefunden. Lage unverändert: Kreditausfall-Swaps auf Rekord, Anleihegläubiger- und Aktionärsklage laufen, OpenAI liegt laut WSJ rund 20 % unter dem internen Umsatzziel (Jahresumsatz bei rund 50 Mrd. $ stagniert). Kursziele überwiegend gesenkt (Morgan Stanley 180 $, Citi 270 $), Truist neu mit Kaufen und 150 $; Jefferies sieht die Stimmung „nahe maximal negativ“ (finviz). EPS-Konsens GJ 2027 stabil bei rund 8,13 $ – Revisionen „gemischt“. Short-Interest zuletzt nur aus September bekannt (1,7 %, Koyfin).",
+   "begruendung": "Seit der letzten Prüfung keine neuen Unternehmensmeldungen gefunden. Lage unverändert: Kreditausfall-Swaps auf Rekord, Anleihegläubiger- und Aktionärsklage laufen, OpenAI liegt laut WSJ rund 20 % unter dem internen Umsatzziel (Jahresumsatz bei rund 50 Mrd. $ stagniert). Kursziele überwiegend gesenkt (Morgan Stanley 180 $, Citi 270 $), Truist neu mit Kaufen und 150 $; Jefferies sieht die Stimmung „nahe maximal negativ“ (finviz). EPS-Konsens GJ 2027 stabil bei rund 8,13 $ – Revisionen „gemischt“. Short-Interest zuletzt nur aus September bekannt (1,7 %, Koyfin). Aktualisierung 13.12.: Nachgetragen RBC senkte am 8.12. auf 100 $ (vorher 165 $, Sector Perform) – damit liegt ein großes Haus praktisch auf Kursniveau (finviz/Schaeffer's, 8.12.). Truist (9.12., Kaufen, 150 $) sieht die Aktie als „zu billig“, nennt OpenAI aber selbst das Hauptrisiko. Laut einem WSJ-Bericht vom 11.12. abends (nur über 24/7 Wall St. gelesen, Konfidenz D, nur Warnsignal) gaben drei Großkunden für OpenAIs neues Modell rund 95 % weniger aus als für das Vorgängermodell, OpenAIs Geschäftskundensparte lag 42 % unter dem internen Quartalsziel. Punkte unverändert.",
    "quellen": [
     "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
     "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
-    "https://www.mitrade.com/insights/news/live-news/article-8-2299361-20261207"
+    "https://www.mitrade.com/insights/news/live-news/article-8-2299361-20261207",
+    "https://finviz.com/news/431321/oracle-stock-dinged-by-double-price-target-cuts",
+    "https://invezz.com/news/2026/12/09/oracle-stock-rises-as-this-analyst-says-shares-are-too-cheap-to-ignore/"
    ]
   },
   "p5_makro_sektor": {
@@ -45,11 +47,12 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 1,
-   "begruendung": "Quartalszahlen am Montag, 14.12., nach US-Börsenschluss (1 Handelstag). Optionen preisen rund ±15 % (CNBC via TIKR, implizite Volatilität 93, größte erwartete Bewegung seit 2011) bis ±17,4 % (Mitrade, Stand 4.12.) ein; der Median der letzten zwei Jahre lag unter 9 %. Konsens Q2: Umsatz 21,31–21,33 Mrd. $ (+33 %), bereinigtes EPS 1,88–1,89 $ (Oracle-Spanne 1,85–1,93 $). Im Fokus: Investitionen, Free Cashflow, neue Finanzierung, Auftragsbestand und OpenAI.",
+   "begruendung": "Quartalszahlen am Montag, 14.12., nach US-Börsenschluss (1 Handelstag). Optionen preisen rund ±15 % (CNBC via TIKR, implizite Volatilität 93, größte erwartete Bewegung seit 2011) bis ±17,4 % (Mitrade, Stand 4.12.) ein; der Median der letzten zwei Jahre lag unter 9 %. Konsens Q2: Umsatz 21,31–21,33 Mrd. $ (+33 %), bereinigtes EPS 1,88–1,89 $ (Oracle-Spanne 1,85–1,93 $). Im Fokus: Investitionen, Free Cashflow, neue Finanzierung, Auftragsbestand und OpenAI. Aktualisierung 13.12.: Konsens laut FMP (10.12.) unverändert 1,89 $ EPS und 21,30 Mrd. $ Umsatz; nach 9 der letzten 15 Dezember-Berichte fiel die Aktie am Folgetag. Zahlen jetzt am nächsten Handelstag (Montag 22:00 MEZ). Punkte unverändert.",
    "quellen": [
     "https://www.tikr.com/blog/options-price-a-15-swing-in-oracle-after-earnings-the-biggest-since-2011-buckle-up",
     "https://www.mitrade.com/insights/news/live-news/article-8-2299361-20261207",
-    "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report"
+    "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+    "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline"
    ]
   },
   "p7_datenlage": {
@@ -91,7 +94,8 @@
     "eps_gj2028": 6,
     "multiple": "KGV 8",
     "verwaesserung": "+5 % Aktien",
-    "eurusd": 1.082
+    "eurusd": 1.082,
+    "rechnung": "6 × 8 = 48 $ ÷ 1,05 ≈ 45 $"
    },
    "ausloeser": "Großkunde fällt teilweise aus, Überkapazitäten und Abschreibungen, Herabstufung auf Ramsch, neue Kapitalerhöhung.",
    "schaetzung": true
@@ -99,12 +103,13 @@
   {
    "name": "bear",
    "wahrscheinlichkeit": 31,
-   "kursziel": 72,
+   "kursziel": 70,
    "annahmen": {
     "eps_gj2028": 8,
     "multiple": "KGV 9",
     "verwaesserung": "+3 % Aktien",
-    "eurusd": 1.082
+    "eurusd": 1.082,
+    "rechnung": "8 × 9 = 72 $ ÷ 1,03 (Verwässerung) ≈ 70 $"
    },
    "ausloeser": "Zahlen am 14.12. zeigen höhere Investitionen und neuen Finanzbedarf, Auftragsbestand wird gestreckt, Gewinnschätzungen für 2028 fallen deutlich.",
    "schaetzung": true
@@ -117,7 +122,8 @@
     "eps_gj2028": 10,
     "multiple": "KGV 11",
     "verwaesserung": "+1–2 % Aktien",
-    "eurusd": 1.082
+    "eurusd": 1.082,
+    "rechnung": "10 × 11 = 110 $ ÷ 1,015 ≈ 108 $"
    },
    "ausloeser": "Pläne werden weitgehend eingehalten, aber Gewinn 2028 unter Konsens (Zinsen, Verwässerung); Bewertung bleibt gedrückt, bis der Free Cashflow dreht.",
    "schaetzung": true
@@ -125,12 +131,13 @@
   {
    "name": "bull",
    "wahrscheinlichkeit": 17,
-   "kursziel": 190,
+   "kursziel": 188,
    "annahmen": {
     "eps_gj2028": 11.5,
     "multiple": "KGV 16,5",
     "verwaesserung": "+1 % Aktien",
-    "eurusd": 1.082
+    "eurusd": 1.082,
+    "rechnung": "11,5 × 16,5 ≈ 190 $ ÷ 1,01 ≈ 188 $"
    },
    "ausloeser": "Starke Zahlen am 14.12., OpenAI-Finanzierung gesichert, Rating stabil – Bewertung kehrt Richtung Fünfjahresschnitt zurück.",
    "schaetzung": true
@@ -210,13 +217,64 @@
    "eingepreist": "teilweise",
    "kernaussage": "Fairer Wert 195 $ bei „sehr hoher Unsicherheit“; Morningstar erwartet Investitionen über 100 Mrd. $ bis GJ 2028 und hält den Finanzierungsplan wegen Lieferantenfinanzierung für fragwürdig; OpenAI hat über 300 Mrd. $ Kapazität gebucht.",
    "gegenargument": "Der faire Wert liegt doppelt so hoch wie der Kurs und ist offensichtlich nicht handlungsleitend; Datum der Seite nicht eindeutig."
+  },
+  {
+   "url": "https://finviz.com/news/431321/oracle-stock-dinged-by-double-price-target-cuts",
+   "titel": "Schaeffer's via finviz: Oracle stock dinged by double price target cuts (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "RBC senkt das Kursziel von 165 auf 100 $ (Sector Perform), Citi von 330 auf 270 $; Put/Call-Verhältnis auf Jahreshoch.",
+   "gegenargument": "Kursziele laufen dem Kurs hinterher; ein Ziel nahe dem Kurs sagt wenig über die Richtung nach den Zahlen."
+  },
+  {
+   "url": "https://invezz.com/news/2026/12/09/oracle-stock-rises-as-this-analyst-says-shares-are-too-cheap-to-ignore/",
+   "titel": "Invezz: Truist startet Oracle mit Kaufen, Ziel 150 $ (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Truist sieht Oracle als zu billig; schon ein teilweiser Ausbau der 6 GW Rechenzentrumsleistung rechtfertige höhere Kurse, OpenAI bleibt das Hauptrisiko.",
+   "gegenargument": "Oracle müsste rund 880 MW pro Quartal ans Netz bringen – ein hoher Ausführungsanspruch bei angespannter Finanzierung."
+  },
+  {
+   "url": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline",
+   "titel": "FMP: Oracle prepares for Q2 FY2027 earnings (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens 1,89 $ EPS und 21,30 Mrd. $ Umsatz für das Q2; Fokus auf Investitionen statt Wachstum; Aktie fiel nach 9 der letzten 15 Dezember-Berichte.",
+   "gegenargument": "Saisonale Statistik über 15 Jahre hat kaum Aussagekraft für eine völlig andere Lage."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/12/openais-big-customers-are-pulling-back-on-gpt-6-2-astra-thats-a-problem-for-oracle-stock/",
+   "titel": "24/7 Wall St.: OpenAIs Großkunden fahren Ausgaben für GPT-6.2 Astra zurück (12.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut WSJ-Bericht vom 11.12. gaben GitHub, Jane Street und OpenRouter für das neue OpenAI-Modell rund 95 % weniger aus als für das Vorgängermodell; OpenAI verfehlte Umsatzziele im November.",
+   "gegenargument": "Artikel widersprüchlich (Modellname, beschreibt Ereignisse nach dem Erscheinungsdatum); drei Kunden und ein Modell sagen wenig über OpenAIs Gesamtnachfrage – nur Warnsignal."
   }
  ],
  "negativ_suche": [
   "Oracle stock December 10 2026 OR December 11 2026 analyst downgrade debt junk",
   "Oracle stock news December 11 2026 OpenAI financing short interest",
-  "Oracle shareholder lawsuit / credit default swap (Vorprüfung)"
+  "Oracle shareholder lawsuit / credit default swap (Vorprüfung)",
+  "Oracle downgrade OR lawsuit OR \"price target cut\" December 12 2026",
+  "Oracle stock weekend OpenAI news December 13 2026",
+  "WSJ OpenAI GPT-6.2 Astra customers spending (Bestätigungssuche, ohne Tier-1/2-Treffer)"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Seit der letzten Prüfung kaum neue Fakten; das Urteil hängt am Ereignis am Montag und muss danach neu gefasst werden. Die Capex-Angaben der Quellen widersprechen sich, die Oracle-Q1-Meldung und der Webnews-Artikel „Oracle beats Microsoft and Amazon on a key Wall Street metric“ waren nicht abrufbar. Szenario-EPS für GJ 2028 sind eigene Annahmen unter dem Konsens; Short-Interest nur aus September bekannt."
+ "selbstkritik": "Seit der letzten Prüfung kaum neue Fakten; das Urteil hängt am Ereignis am Montag und muss danach neu gefasst werden. Die Capex-Angaben der Quellen widersprechen sich, die Oracle-Q1-Meldung und der Webnews-Artikel „Oracle beats Microsoft and Amazon on a key Wall Street metric“ waren nicht abrufbar. Szenario-EPS für GJ 2028 sind eigene Annahmen unter dem Konsens; Short-Interest nur aus September bekannt. Aktualisierung 13.12.: Am Wochenende nichts Wesentliches Neues; Scores unverändert (29). Nachgetragen RBC-Ziel 100 $ (8.12.) und ein unbestätigter WSJ-Bericht über schwache OpenAI-Nachfrage (nur Warnsignal, Konfidenz D). Korrigiert: Bear- und Bull-Ziel enthielten die angenommene Verwässerung nicht (72→70 $, 190→188 $)."
 }

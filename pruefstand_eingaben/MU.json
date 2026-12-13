@@ -31,11 +31,12 @@
   },
   "p4_revisionen_news": {
    "punkte": 3,
-   "begruendung": "Analysten gespalten: Goldman Sachs stufte am 3.12. auf Kaufen hoch (Ziel 1.100 statt 1.250 $, Knappheit bis Ende 2027), Bernstein am 7.12. auf Market Perform herab (Ziel 760 statt 1.300 $), Stifel und RBC senkten auf 1.000 $. Konsens für das Q1 (EPS rund 38 $, Umsatz rund 62 Mrd. $) liegt knapp über der eigenen Prognose. Die einzige neue Nachricht seit der letzten Prüfung ist die Kursbewegung im Sog der Broadcom-Zahlen; keine neuen Preisdaten von TrendForce gefunden.",
+   "begruendung": "Analysten gespalten: Goldman Sachs stufte am 3.12. auf Kaufen hoch (Ziel 1.100 statt 1.250 $, Knappheit bis Ende 2027), Bernstein am 7.12. auf Market Perform herab (Ziel 760 statt 1.300 $), Stifel und RBC senkten auf 1.000 $. Konsens für das Q1 (EPS rund 38 $, Umsatz rund 62 Mrd. $) liegt knapp über der eigenen Prognose. Die einzige neue Nachricht seit der letzten Prüfung ist die Kursbewegung im Sog der Broadcom-Zahlen; keine neuen Preisdaten von TrendForce gefunden. Aktualisierung 13.12.: Weitere Zielsenkungen bei bestätigtem Kaufvotum: Deutsche Bank (1.550→1.000 $), Citi (1.300→1.000 $), RBC (1.500→1.000 $) laut TipRanks (11.12., Einzeldaten ohne Datum). Q1-Konsens 38,29 $ EPS und 61,83 Mrd. $ Umsatz (TipRanks) – knapp über der Unternehmensprognose (38,15 $, 61,5 Mrd. $). Revisionsrichtung bei Kurszielen klar negativ, bei EPS stabil → weiter „gemischt“. Punkte unverändert.",
    "quellen": [
     "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/",
     "https://cryptobriefing.com/micron-stock-47-percent-below-high-earnings/",
-    "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+    "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+    "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
    ]
   },
   "p5_makro_sektor": {
@@ -48,14 +49,16 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 4 Handelstagen; am selben Tag EZB-Entscheid. Entscheidend sind der Ausblick auf das Q2 und die Bruttomarge (Prognose 86,25 % nach 87 %). Keine aktuellen Optionsdaten gefunden; bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % plausibel (eigene Einschätzung).",
+   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 4 Handelstagen; am selben Tag EZB-Entscheid. Entscheidend sind der Ausblick auf das Q2 und die Bruttomarge (Prognose 86,25 % nach 87 %). Keine aktuellen Optionsdaten gefunden; bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % plausibel (eigene Einschätzung). Aktualisierung 13.12.: Optionsdaten jetzt gefunden, aber widersprüchlich: ±8,7 % (Investing.com, 10.12.) bzw. ±13,5 % / ±96 $ (TipRanks, 11.12. vorbörslich). Punkte unverändert.",
    "quellen": [
-    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it"
+    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it",
+    "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850",
+    "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
    ]
   },
   "p7_datenlage": {
    "punkte": 11,
-   "begruendung": "Bilanz- und Cashflow-Zahlen direkt aus dem 8-K (Tier 1), Preisausblick von TrendForce (Branchenquelle), Analystenaktionen und Konsens über Tier-2/3-Seiten, die sich decken. Abzug: Konsens-Kursziele widersprüchlich (Tradingkey nennt 1.539 $ Durchschnitt, Einzelziele liegen bei 760–1.100 $); keine Optionsdaten; nur 56 Tageskurse.",
+   "begruendung": "Bilanz- und Cashflow-Zahlen direkt aus dem 8-K (Tier 1), Preisausblick von TrendForce (Branchenquelle), Analystenaktionen und Konsens über Tier-2/3-Seiten, die sich decken. Abzug: Konsens-Kursziele widersprüchlich (Tradingkey nennt 1.539 $ Durchschnitt, Einzelziele liegen bei 760–1.100 $); keine Optionsdaten; nur 56 Tageskurse. Aktualisierung 13.12.: Optionsspanne inzwischen aus zwei Tier-3-Quellen, die sich um Faktor 1,5 widersprechen.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
    ]
@@ -85,8 +88,24 @@
  "naechstes_ereignis": null,
  "szenarien": [
   {
+   "name": "tail",
+   "wahrscheinlichkeit": 7,
+   "kursziel": 200,
+   "annahmen": {
+    "eps_erwartet_2029": 20,
+    "multiple": "KGV 10",
+    "marge": "Bruttomarge ~30–35 % (Preisverfall wie 2023, abgeschwächt durch Verträge)",
+    "aktienanzahl": "ca. −2 % durch Rückkäufe",
+    "nettoverschuldung": "Nettocash ~68 Mrd. $ (8-K: 73,5 Mrd. $ Cash, 5,2 Mrd. $ Schulden), über Zinserträge im EPS",
+    "eurusd": 1.082,
+    "rechnung": "20 × 10 = 200 $"
+   },
+   "ausloeser": "Überangebot ab Ende 2027 (neue Fabriken bei Samsung/SK Hynix/CXMT), Hyperscaler kürzen KI-Investitionen, HBM-Verträge werden nachverhandelt – voller Zyklusabschwung wie 2023.",
+   "schaetzung": true
+  },
+  {
    "name": "bear",
-   "wahrscheinlichkeit": 35,
+   "wahrscheinlichkeit": 30,
    "kursziel": 290,
    "annahmen": {
     "eps_erwartet_2029": 29,
@@ -114,7 +133,7 @@
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 23,
+   "wahrscheinlichkeit": 21,
    "kursziel": 1260,
    "annahmen": {
     "eps_2028": 180,
@@ -127,7 +146,6 @@
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": "Halbe Spanne ln(1260/290)/2 = 0,73 entspricht 0,74 σ der 60-Tage-Schwankung (99,3 %), aber 0,90 σ des 1-Jahres-Mittels (81,6 %). Die 60-Tage-Schwankung ist durch den Kurssturz im November und die Tagessprünge im Dezember überhöht; ein Bear-Ziel unter dem 52-Wochen-Tief (221,69 $) wäre bei rund 70 Mrd. $ Nettocash und vertraglich gesicherten Mindestumsätzen nicht aus Annahmen herleitbar.",
  "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "quellenbewertung": [
@@ -202,13 +220,39 @@
    "eingepreist": "ja",
    "kernaussage": "Eröffnung am 10.12. +4,6 % mit Verweis auf knappe DRAM-Versorgung; durchschnittliches Kursziel 1.539 $.",
    "gegenargument": "Teilweise KI-generiert; der Tag endete laut Dashboard mit −4 %, das Durchschnittsziel passt nicht zu den aktuellen Einzelzielen."
+  },
+  {
+   "url": "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings",
+   "titel": "TipRanks: Options traders brace for a big swing in MU after December 17 earnings (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Optionen preisen ±13,5 % ein; Konsens Q1 38,29 $ EPS und 61,83 Mrd. $ Umsatz; Deutsche Bank, Citi und RBC senkten ihre Ziele auf je 1.000 $ bei Kaufvotum.",
+   "gegenargument": "Ohne Daten zu den einzelnen Zielsenkungen; die Optionsspanne stammt aus dem vorbörslichen Kurs vor dem +6,6-%-Tag."
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850",
+   "titel": "Investing.com: Micron options signal 8.7 % move ahead of Dec. 17 earnings (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Optionen erwarteten am 10.12. eine Bewegung von rund ±8,7 % nach den Zahlen.",
+   "gegenargument": "Widerspricht der TipRanks-Angabe vom Folgetag; Laufzeit der zugrunde gelegten Optionen unklar."
   }
  ],
  "negativ_suche": [
   "Micron downgrade OR \"price target cut\" OR \"DRAM prices\" December 10 2026",
   "Micron options implied move Q1 fiscal 2027 earnings",
-  "TrendForce December 2026 DRAM contract prices HBM4 price 1Q27"
+  "TrendForce December 2026 DRAM contract prices HBM4 price 1Q27",
+  "Micron downgrade memory prices peak DRAM December 2026",
+  "Micron options implied move earnings December 17 analyst price target"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Seit der letzten Prüfung keine neuen Fundamentaldaten; der Kurs hat sich nur im Sog der Broadcom-Zahlen erholt. Keine aktuellen Optionsdaten und keine Dezember-Preisdaten von TrendForce gefunden; der Webnews-Artikel von fool.com (Micron +7 % am 11.12.) war nicht abrufbar. Die Gewinne 2028/29 sind Annahmen; die Szenarien sind gemessen an der 60-Tage-Schwankung enger als vorgegeben (begründet)."
+ "selbstkritik": "Seit der letzten Prüfung keine neuen Fundamentaldaten; der Kurs hat sich nur im Sog der Broadcom-Zahlen erholt. Keine aktuellen Optionsdaten und keine Dezember-Preisdaten von TrendForce gefunden; der Webnews-Artikel von fool.com (Micron +7 % am 11.12.) war nicht abrufbar. Die Gewinne 2028/29 sind Annahmen. Aktualisierung 13.12.: Keine Unternehmensmeldung am Wochenende; neu sind Optionsdaten (±8,7–13,5 %), der Q1-Konsens (38,29 $) und weitere Zielsenkungen auf 1.000 $. Korrigiert: Die Vorlage lag mit x = 0,74 unter der Kalibrierungsgrenze; ein Tail-Szenario (voller Zyklusabschwung, 200 $, 7 %) ergänzt – x jetzt 0,93. Scores unverändert (49)."
 }

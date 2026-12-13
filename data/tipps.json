@@ -34,11 +34,11 @@
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
    "these": "Das US-Handelsministerium hat eine Absichtserklärung über 1,6 Mrd. $ Förderung unterschrieben und sich mit rund 10 % beteiligt. Geplant sind eine Mine in Texas und ein Magnetwerk in Oklahoma.",
-   "risiko": "Noch ohne nennenswerten Umsatz (bereinigter Verlust im 3. Quartal rund 126 Mio. $, aber gut 1 Mrd. $ Kasse), seit Jahresbeginn rund 43 % im Minus. Am 7.12. fiel die Aktie um etwa 10 %, weil das Pentagon Rüstungsfirmen im Einzelfall weiter chinesische Rohstoffe erlauben will.",
+   "risiko": "Noch kaum Umsatz (3. Quartal rund 3 Mio. $, bis September 14,5 Mio. $) bei hohen Verlusten; in der Woche bis 10.12. fiel die Aktie um 13 %, weil das Pentagon nach dem Verbot ab 1.1.2027 in dringenden Fällen weiter chinesische Rohstoffe erlauben will. Die Bewertung liegt trotzdem noch bei etwa dem 9-Fachen des erwarteten Umsatzes.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
-   "quelle2_titel": "24/7 Wall St: Pentagon-Ausnahmen für chinesische Rohstoffe – USA Rare Earth fällt 10 % (07.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/07/trumps-crackdown-on-chinese-critical-minerals-reportedly-has-a-pentagon-escape-hatch-usa-rare-earth-is-sinking-10-as-rare-earth-stocks-extend-their-slide/"
+   "quelle2_titel": "TIKR: USA Rare Earth sinkt in einer Woche um 13 % wegen geplanter Pentagon-Ausnahmen (10.12.2026)",
+   "quelle2_url": "https://www.tikr.com/blog/usa-rare-earth-sinks-13-in-a-week-as-the-pentagon-reportedly-plans-waivers-on-chinese-minerals-time-to-buy"
   },
   {
    "symbol": "UUUU",
@@ -113,12 +113,12 @@
   {
    "symbol": "KTOS",
    "thema": "Drohnen-Offensive des Pentagon",
-   "these": "Kratos ist eine der wenigen börsennotierten US-Firmen im Drone-Dominance-Programm des Pentagon. Zusammen mit Northrop baut Kratos für 231,5 Mio. $ Valkyrie-Drohnen für die Marines; der Auftragsbestand erreichte nach über 1 Mrd. $ Neuaufträgen im 3. Quartal einen Rekord von 2,6 Mrd. $.",
+   "these": "Kratos ist eine der wenigen börsennotierten US-Firmen im Drone-Dominance-Programm des Pentagon und baut mit Northrop Valkyrie-Drohnen für die Marines (231,5 Mio. $). Am 11.12.2026 kam ein Einzelauftrag über rund 70 Mio. $ für Hardware eines nicht genannten Luftabwehrsystems hinzu; der Auftragsbestand lag zuletzt bei rekordhohen 2,6 Mrd. $.",
    "risiko": "Die Aktie hat 2026 stark verloren; nach dem Sieg der Demokraten im Kongress ist das geplante 1,5-Billionen-Budget unsicher, und Drohnenprogramme können gekürzt oder verschoben werden.",
    "quelle1_titel": "Motley Fool: Pentagon names its drone dominance winners",
    "quelle1_url": "https://www.fool.com/investing/2026/02/21/pentagon-names-its-drone-dominance-winners",
-   "quelle2_titel": "Motley Fool: The Pentagon Is Pouring Money Into Drones – Here's Which Stock Wins (04.12.2026)",
-   "quelle2_url": "https://www.fool.com/investing/2026/12/04/the-pentagon-is-pouring-money-into-drones-heres-which-stock-wins-the-defense-dollars/"
+   "quelle2_titel": "The Defense Post: Kratos baut Hardware für Luftabwehrprogramm (70-Mio.-$-Auftrag, 11.12.2026)",
+   "quelle2_url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program"
   },
   {
    "symbol": "RCAT",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "12.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "13.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

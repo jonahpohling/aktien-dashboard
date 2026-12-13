@@ -12,24 +12,26 @@
   },
   "p2_bewertung": {
    "punkte": 12,
-   "begruendung": "Forward-KGV 9,9 klar unter dem Pharma-Median im Dashboard (14,3); auf das Konsens-EPS 2026 von 3,03 $ (Zacks, 10.12.) liegt das KGV bei 9,2. Abzug: Die Gewinne sollen 2027/28 durch Patentabläufe (Ibrance, Xtandi, Eliquis) und weniger Paxlovid sinken, Pfizer selbst sieht 2028 als Tiefpunkt – ein KGV von 10 auf heutige Gewinne kann auf das Tief bezogen 12–13 sein. Das ausgewiesene KGV (40) ist durch Sonderaufwendungen verzerrt. HSBC-Ziel 35 $, Konsensziel laut MarketBeat 30,39 $.",
+   "begruendung": "Forward-KGV 9,9 klar unter dem Pharma-Median im Dashboard (14,3); auf das Konsens-EPS 2026 von 3,03 $ (Zacks, 10.12.) liegt das KGV bei 9,2. Abzug: Die Gewinne sollen 2027/28 durch Patentabläufe (Ibrance, Xtandi, Eliquis) und weniger Paxlovid sinken, Pfizer selbst sieht 2028 als Tiefpunkt – ein KGV von 10 auf heutige Gewinne kann auf das Tief bezogen 12–13 sein. Das ausgewiesene KGV (40) ist durch Sonderaufwendungen verzerrt. HSBC-Ziel 35 $, Konsensziel laut MarketBeat 30,39 $. Aktualisierung 13.12.: Konsens für das bereinigte EPS 2027 liegt laut TIKR (10.12.) bei 2,95 $ – mein Base-Ansatz (2,80 $) liegt bewusst rund 5 % darunter; dieselbe Quelle nennt für 2029 einen Rückgang des normalisierten EPS auf 2,14 $. Punkte unverändert.",
    "quellen": [
     "https://site.financialmodelingprep.com/market-news/hsbc-upgrades-pfizer-nyse-pfe-to-buy-with-35-price-target",
-    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/"
+    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/",
+    "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook"
    ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 9,
-   "begruendung": "Q3 2026: Umsatz 16,6 Mrd. $ (flach; ohne Covid-Produkte +7 % operativ), bereinigtes EPS 0,87 $; Prognose 2026 auf 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS angehoben. Dividende für Q1 2027 am 10.12. unverändert bei 0,43 $ bestätigt. Schwächen: 9 Monate 2026 bereits 7,3 Mrd. $ Dividende gezahlt, keine Aktienrückkäufe 2026, Verschuldung laut Sekundärquelle 2,6 × EBITDA, Verschuldungsgrad (Schulden/Eigenkapital) 0,67; GAAP-Marge nur 6,3 %. Free Cashflow und Nettoverschuldung heute nicht primär geprüft.",
+   "begruendung": "Q3 2026: Umsatz 16,6 Mrd. $ (flach; ohne Covid-Produkte +7 % operativ), bereinigtes EPS 0,87 $; Prognose 2026 auf 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS angehoben. Dividende für Q1 2027 am 10.12. unverändert bei 0,43 $ bestätigt. Schwächen: 9 Monate 2026 bereits 7,3 Mrd. $ Dividende gezahlt, keine Aktienrückkäufe 2026, Verschuldung laut Sekundärquelle 2,6 × EBITDA, Verschuldungsgrad (Schulden/Eigenkapital) 0,67; GAAP-Marge nur 6,3 %. Free Cashflow und Nettoverschuldung heute nicht primär geprüft. Aktualisierung 13.12.: Laut TIKR verbrauchte die Dividende in den zwölf Monaten bis 28.6.2026 rund 89 % des Free Cashflows (Rendite 6,1 %) – wenig Spielraum, wenn die Gewinne 2027/28 sinken. Punkte unverändert.",
    "quellen": [
     "https://s206.q4cdn.com/795948973/files/content_files/Q3-2026-PFE-Earnings-Release-FINAL.pdf",
     "https://s206.q4cdn.com/795948973/files/doc_news/Pfizer-Declares-First-Quarter-2027-Dividend-2026.pdf",
-    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/"
+    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/",
+    "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 6,
-   "begruendung": "Positiv: HSBC hob am 10.12. von Halten auf Kaufen (Ziel 30 → 35 $), Begründung: Krebs- und Abnehm-Pipeline könne Patentabläufe ausgleichen; Dividende bestätigt. Gegenläufig: Guggenheim (8.12.) liegt mit Umsatz und EPS 2027 einige Prozent unter dem Konsens (v. a. Paxlovid), Bernstein nur 29 $; Konsens laut MarketBeat weiter ‚Halten‘ (7 Kaufen, 11 Halten, 2 Verkaufen). Aktie fiel trotz Hochstufung am 10.12. um 1,25 %. Gemessene EPS-Revisionen 2027 und Short-Interest nicht gefunden.",
+   "begruendung": "Positiv: HSBC hob am 10.12. von Halten auf Kaufen (Ziel 30 → 35 $), Begründung: Krebs- und Abnehm-Pipeline könne Patentabläufe ausgleichen; Dividende bestätigt. Gegenläufig: Guggenheim (8.12.) liegt mit Umsatz und EPS 2027 einige Prozent unter dem Konsens (v. a. Paxlovid), Bernstein nur 29 $; Konsens laut MarketBeat weiter ‚Halten‘ (7 Kaufen, 11 Halten, 2 Verkaufen). Aktie fiel trotz Hochstufung am 10.12. um 1,25 %. Gemessene EPS-Revisionen 2027 und Short-Interest nicht gefunden. Aktualisierung 13.12.: Barclays steht mit Verkaufen und Ziel 25 $ am unteren Ende (TIKR, Datum der Einstufung nicht genannt); keine neuen Analystenaktionen am Wochenende. Punkte unverändert.",
    "quellen": [
     "https://site.financialmodelingprep.com/market-news/hsbc-upgrades-pfizer-nyse-pfe-to-buy-with-35-price-target",
     "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/",
@@ -46,7 +48,7 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Prognose 2027 am Dienstag, 15.12., 8:30 Uhr New Yorker Zeit (2 Handelstage) – wird wie Quartalszahlen behandelt; im Dezember 2025 fiel die Aktie am Prognosetag um 3,4 %. Größtes Risiko: Höhe des Gewinnrückgangs durch Patentabläufe und Paxlovid; Pfizer will für den Tiefpunkt 2028 keine EPS-Prognose geben. Danach Q4-Zahlen Anfang Februar und BIOSECURE-Liste am 18.12.",
+   "begruendung": "Prognose 2027 am Dienstag, 15.12., 8:30 Uhr New Yorker Zeit (2 Handelstage) – wird wie Quartalszahlen behandelt; im Dezember 2025 fiel die Aktie am Prognosetag um 3,4 %. Größtes Risiko: Höhe des Gewinnrückgangs durch Patentabläufe und Paxlovid; Pfizer will für den Tiefpunkt 2028 keine EPS-Prognose geben. Danach Q4-Zahlen Anfang Februar und BIOSECURE-Liste am 18.12. Aktualisierung 13.12.: Messlatte für Dienstag ist ein bereinigtes EPS 2027 von rund 2,95 $ (Konsens laut TIKR); Vergleichsbasis Prognose 2026 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS. Punkte unverändert.",
    "quellen": [
     "https://www.earningswhispers.com/article/PFE/2612080207",
     "https://www.tikr.com/blog/pfizer-nyse-pfe-stock-fell-3-4-yesterday-on-modest-2026-outlook"
@@ -225,13 +227,39 @@
    "eingepreist": "ja",
    "kernaussage": "Am Prognosetag im Dezember 2025 fiel die Aktie um 3,4 %.",
    "gegenargument": "Ein Datenpunkt ist kein Muster."
+  },
+  {
+   "url": "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook",
+   "titel": "TIKR: Pfizer is up 12 % … Is it a buy before its 2027 outlook? (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsens 2027 bereinigtes EPS 2,95 $; normalisiertes EPS soll bis 2029 auf 2,14 $ fallen; Dividende zehrt 89 % des Free Cashflows auf; Barclays Verkaufen mit Ziel 25 $.",
+   "gegenargument": "Konsenszahl aus einer einzigen Tier-3-Quelle ohne Datum der Erhebung; Pfizer selbst nennt für 2028 noch keine EPS-Zahl."
+  },
+  {
+   "url": "https://kalkine.com.au/news/healthcare/why-pfizers-nysepfe-15-december-guidance-call-starts-with-its-2026-baseline",
+   "titel": "Kalkine: Pfizers Prognose-Call am 15.12. – Ausgangsbasis 2026 (10.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Fasst die Vergleichsbasis zusammen: Prognose 2026 von 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS, Q3-Umsatz 16,58 Mrd. $, Lizenzdeal mit Starna (330 Mio. $ vorab).",
+   "gegenargument": "Reine Zusammenfassung bekannter Pfizer-Angaben, keine eigene Erwartung zur Prognose 2027."
   }
  ],
  "negativ_suche": [
   "Pfizer stock downgrade OR \"dividend cut\" OR lawsuit December 2026",
   "Pfizer 2027 guidance expectations December 15 consensus EPS",
-  "Pfizer stock news December 11 2026"
+  "Pfizer stock news December 11 2026",
+  "Pfizer downgrade OR \"guidance cut\" OR lawsuit OR dividend December 12 2026",
+  "Pfizer news this weekend December 12 13 2026"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Den Analystenkonsens für EPS 2027 habe ich weiterhin nicht als Zahl (stockanalysis-Seite nur Stand Oktober); Base-EPS 2,80 $ bleibt eine Schätzung. Den HSBC-Artikel aus den Dashboard-News konnte ich nicht direkt lesen. Free Cashflow und Nettoverschuldung nicht primär geprüft. Die Szenarien ändern sich gegenüber dem 10.12. kaum, weil die eigentliche Information erst am 15.12. kommt – eine volle Neuprüfung nach der Prognose ist Pflicht."
+ "selbstkritik": "Den Analystenkonsens für EPS 2027 habe ich weiterhin nicht als Zahl (stockanalysis-Seite nur Stand Oktober); Base-EPS 2,80 $ bleibt eine Schätzung. Den HSBC-Artikel aus den Dashboard-News konnte ich nicht direkt lesen. Free Cashflow und Nettoverschuldung nicht primär geprüft. Die Szenarien ändern sich gegenüber dem 10.12. kaum, weil die eigentliche Information erst am 15.12. kommt – eine volle Neuprüfung nach der Prognose ist Pflicht. Aktualisierung 13.12.: Am Wochenende nichts Wesentliches Neues (nur eine Algorithmus-Abstufung von Wall Street Zen, nicht berücksichtigt). Neu nachgetragen: Konsens EPS 2027 2,95 $ und Dividenden-Deckung (89 % des Free Cashflows) aus TIKR, Barclays-Verkaufsvotum. Scores unverändert (53); die eigentliche Information kommt am 15.12."
 }

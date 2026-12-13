@@ -2,6 +2,30 @@
  "rows": [
   {
    "sector": "KI",
+   "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+   "url": "https://www.fool.com/investing/2026/12/12/not-nvidia-not-micron-the-ai-chip-stock-i-m-buying-on-the-dip-heading-into-2027/",
+   "source": "fool.com",
+   "date": "2026-12-12",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "KI",
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
+   "source": "fool.com",
+   "date": "2026-12-11",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "KI",
    "title": "Stock market news for Dec. 11, 2026",
    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
    "source": "cnbc.com",
@@ -14,14 +38,14 @@
   },
   {
    "sector": "KI",
-   "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?amp=&amp=&amp=&amp=",
-   "source": "fool.com",
-   "date": "2026-12-11",
-   "quelle_tier": 4,
+   "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
+   "source": "finance.yahoo.com",
+   "date": null,
+   "quelle_tier": 3,
    "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "hoch",
+   "konfidenz": "C",
+   "relevanz": "mittel",
    "eingepreist": "ja"
   },
   {
@@ -37,27 +61,51 @@
    "eingepreist": "ja"
   },
   {
-   "sector": "KI",
-   "title": "Chip Stocks Micron, SanDisk, Nvidia, and AMD Are Rebounding in Pre-Market, December 11",
-   "url": "https://www.tipranks.com/news/chip-stocks-micron-sandisk-nvidia-and-amd-are-rebounding-in-pre-market-december-11-heres-why",
-   "source": "tipranks.com",
-   "date": "2026-12-11",
+   "sector": "Tech",
+   "title": "Von Rotation zu Liquidation: Warum der Tech-Abverkauf erst der Anfang sein könnte",
+   "url": "https://www.ariva.de/news/von-rotation-zu-liquidation-warum-der-tech-abverkauf-erst-12239409",
+   "source": "ariva.de",
+   "date": "2026-12-12",
    "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "ja"
+   "eingepreist": "unklar"
   },
   {
-   "sector": "KI",
-   "title": "AI Daily: Broadcom Adds $134B as OpenAI Releases GPT-6.3",
-   "url": "https://fourweekmba.com/ai-daily-roundup-11-dec-2026-broadcom-gpt-6-3/",
-   "source": "fourweekmba.com",
+   "sector": "Tech",
+   "title": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63900476/nvidia-anthropic-salesforce-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
+   "source": "benzinga.com",
+   "date": null,
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Tech",
+   "title": "Oracle Stock Has Lost About Half Its Value in 2026. History Says What It Usually Does After Its December Earnings Report.",
+   "url": "https://www.fool.com/investing/2026/12/10/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/",
+   "source": "fool.com",
+   "date": "2026-12-10",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "mittel",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Tech",
+   "title": "Meta Platforms Inc Stock (META) Moved Up by 3.40% on Dec 11: Facts Behind the Movement",
+   "url": "https://www.tradingkey.com/news/market-movers/262346046-market-movers-meta-20261211",
+   "source": "tradingkey.com",
    "date": "2026-12-11",
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "konfidenz": "D",
-   "relevanz": "mittel",
+   "relevanz": "gering",
    "eingepreist": "ja"
   },
   {
@@ -73,52 +121,28 @@
    "eingepreist": "ja"
   },
   {
-   "sector": "Tech",
-   "title": "Weekly Market Summary: Wall Street Ends a Turbulent Week as the Fed's Rate Hike, AI Funding Worries and an Oil Plunge Dominate",
-   "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-   "source": "vistapglobal.com",
-   "date": "2026-12-11",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Tech",
-   "title": "Meta Platforms Inc Stock (META) Moved Up by 3.40% on Dec 11: Facts Behind the Movement",
-   "url": "https://www.tradingkey.com/news/market-movers/262346046-market-movers-meta-20261211",
-   "source": "tradingkey.com",
-   "date": "2026-12-11",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Tech",
-   "title": "Oracle beats Microsoft and Amazon on a key Wall Street metric",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-beats-microsoft-amazon-key-160655388.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
-   "relevanz": "mittel",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Tech",
-   "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year",
-   "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
+   "sector": "Green Energy",
+   "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
    "source": "fool.com",
    "date": "2026-12-10",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
+   "konfidenz": "E",
    "relevanz": "gering",
-   "eingepreist": "ja"
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Green Energy",
+   "title": "Vistra Stock Lags Its Industry Over the Past Month: Buy Now or Wait?",
+   "url": "https://www.zacks.com/stock/news/3044792/vistra-stock-lags-its-industry-over-the-past-month-buy-now-or-wait",
+   "source": "zacks.com",
+   "date": "2026-12-11",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
   },
   {
    "sector": "Green Energy",
@@ -140,9 +164,9 @@
    "date": "2026-12-11",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja"
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
   },
   {
    "sector": "Green Energy",
@@ -152,45 +176,33 @@
    "date": "2026-12-11",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Green Energy",
-   "title": "Prediction: GE Vernova Stock Will Be Worth This Much By Year-End 2027",
-   "url": "https://www.fool.com/investing/2026/12/10/prediction-ge-vernova-stock-will-be-worth-this-much-by-year-end-2027/",
-   "source": "fool.com",
-   "date": "2026-12-10",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Green Energy",
-   "title": "GE Vernova Stocks Fall 3.33% as GuruFocus Scores the Business 24 Out of 100",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-3-185051620.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "meinung_spekulation",
    "konfidenz": "E",
    "relevanz": "gering",
-   "eingepreist": "ja"
+   "eingepreist": "unklar"
   },
   {
    "sector": "Healthcare",
-   "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-   "url": "https://cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "title": "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
+   "url": "https://www.fool.com/investing/2026/12/12/warren-buffetts-27-year-old-investing-rule-could-change-how-you-view-eli-lilly-and-novo-nordisk/",
+   "source": "fool.com",
+   "date": "2026-12-12",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Healthcare",
+   "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct trial",
+   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
    "source": "cnbc.com",
    "date": "2026-12-07",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "konfidenz": "B",
    "relevanz": "hoch",
-   "eingepreist": "ja"
+   "eingepreist": "teilweise"
   },
   {
    "sector": "Healthcare",
@@ -206,37 +218,49 @@
   },
   {
    "sector": "Healthcare",
-   "title": "Pharma Heavyweights Move Higher With Eli Lilly and Johnson and Johnson in Focus",
-   "url": "https://kalkine.com/news/general-news/pharma-heavyweights-move-higher-with-eli-lilly-nyselly-and-johnson-and-johnson-nysejnj-in-focus",
-   "source": "kalkine.com",
+   "title": "Abnehmspritzen-Aktien 2027: Eli Lilly ist an der Börse fast siebenmal so viel wert wie Novo Nordisk",
+   "url": "https://aktiencheck.de/artikel/abnehmspritzen-aktien-2027-eli-lilly-novo-nordisk-vergleich",
+   "source": "aktiencheck.de",
    "date": null,
    "quelle_tier": 4,
-   "aussage_typ": "fakt",
+   "aussage_typ": "meinung_spekulation",
    "konfidenz": "E",
    "relevanz": "gering",
-   "eingepreist": "ja"
+   "eingepreist": "unklar"
   },
   {
    "sector": "Healthcare",
-   "title": "'In a formidable position': Lilly's acquisition strategy is winning over investors",
-   "url": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree",
-   "source": "endpoints.news",
+   "title": "Eli Lilly's Next Weight Loss Drug Could Make Novo Nordisk's Comeback Even Harder",
+   "url": "https://investing.com/analysis/eli-lillys-next-weight-loss-drug-could-make-novo-nordisks-comeback-even-harder-200693361",
+   "source": "investing.com",
    "date": null,
-   "quelle_tier": 2,
+   "quelle_tier": 3,
    "aussage_typ": "meinung_spekulation",
    "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Pharma",
+   "title": "Recon: FDA approves drugs for four rare diseases; Pfizer signs $2.6B licensing deal in China for in vivo CAR-T",
+   "url": "https://www.raps.org/resource/recon-fda-approves-drugs-for-four-rare-diseases-pfizer-signs-2-6b-licensing-deal-in-china-for-in-vivo-car-t.html",
+   "source": "raps.org",
+   "date": null,
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "konfidenz": "C",
    "relevanz": "mittel",
    "eingepreist": "teilweise"
   },
   {
-   "sector": "Healthcare",
-   "title": "Novo Nordisk (NVO): A -0.9% Month, a Third Guidance Raise, and a Stock at 11x Earnings",
-   "url": "https://tickeron.com/blogs/novo-nordisk-nvo-a-0-9-month-a-third-guidance-raise-and-a-stock-at-11x-earnings-61133/",
-   "source": "tickeron.com",
+   "sector": "Pharma",
+   "title": "Gilead CAR T verdict looms over ASH as multiple myeloma showdown shapes up",
+   "url": "https://biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up",
+   "source": "biospace.com",
    "date": null,
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "konfidenz": "D",
    "relevanz": "mittel",
    "eingepreist": "unklar"
   },
@@ -261,7 +285,7 @@
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
-   "relevanz": "mittel",
+   "relevanz": "gering",
    "eingepreist": "teilweise"
   },
   {
@@ -271,10 +295,10 @@
    "source": "qz.com",
    "date": "2026-12-11",
    "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "aussage_typ": "bericht_unbestaetigt",
+   "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "teilweise"
+   "eingepreist": "unklar"
   },
   {
    "sector": "Pharma",
@@ -289,59 +313,23 @@
    "eingepreist": "unklar"
   },
   {
-   "sector": "Pharma",
-   "title": "What Moved Tempus AI Stock On Thursday?",
-   "url": "https://trefis.com/stock/tem/articles/634195/what-moved-tempus-ai-stock-on-thursday/2026-12-11",
-   "source": "trefis.com",
-   "date": "2026-12-11",
+   "sector": "Cybersecurity",
+   "title": "Cybersecurity Stocks Are Rallying, but Here's Why Jim Cramer Isn't Chasing",
+   "url": "https://247wallst.com/investing/2026/12/12/cybersecurity-stocks-are-rallying-but-heres-why-jim-cramer-isnt-chasing/",
+   "source": "247wallst.com",
+   "date": "2026-12-12",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Pharma",
-   "title": "Five things for pharma marketers to know for Friday, December 11, 2026",
-   "url": "https://www.mmm-online.com/news/five-things-for-pharma-marketers-december-11-2026",
-   "source": "mmm-online.com",
-   "date": "2026-12-11",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "konfidenz": "E",
    "relevanz": "gering",
    "eingepreist": "unklar"
   },
   {
    "sector": "Cybersecurity",
-   "title": "'Never Seen A Threat Environment Like This Before': Palo Alto CEO Warns As Cybersecurity Stocks Rally",
-   "url": "https://finance.yahoo.com/technology/ai/articles/never-seen-threat-environment-palo-082943667.html",
+   "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html",
    "source": "finance.yahoo.com",
-   "date": "2026-12-11",
-   "quelle_tier": 3,
-   "aussage_typ": "unternehmensaussage",
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Cybersecurity",
-   "title": "Industry executives warn of an unprecedentedly severe threat environment! A multi-year investment cycle for U.S. cybersecurity stocks is expected",
-   "url": "https://news.futunn.com/en/post/1007155085/industry-executives-warn-of-an-unprecedentedly-severe-threat-environment-a",
-   "source": "news.futunn.com",
    "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Cybersecurity",
-   "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades",
-   "url": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades",
-   "source": "tikr.com",
-   "date": "2026-12-07",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
@@ -350,26 +338,50 @@
   },
   {
    "sector": "Cybersecurity",
-   "title": "Palo Alto, Cloudflare, CrowdStrike and Fortinet Rally as NSA Pushes Encryption Upgrades",
-   "url": "https://blockonomi.com/palo-alto-cloudflare-crowdstrike-and-fortinet-rally-as-nsa-pushes-encryption-upgrades/",
-   "source": "blockonomi.com",
+   "title": "Cybersecurity Stocks Surge Pre-Market on NSA Warning: Cloudflare, Palo Alto, CrowdStrike, Zscaler, Fortinet Up 7% to 11%",
+   "url": "https://kalkine.com/news/technology/cybersecurity-stocks-surge-pre-market-on-nsa-warning-cloudflare-palo-alto-crowdstrike-zscaler-fortinet-up-7-to-11",
+   "source": "kalkine.com",
    "date": null,
    "quelle_tier": 4,
    "aussage_typ": "fakt",
-   "konfidenz": "E",
+   "konfidenz": "D",
    "relevanz": "mittel",
    "eingepreist": "ja"
   },
   {
-   "sector": "Defense",
-   "title": "Rheinmetall Aktie News: Rheinmetall am Freitagnachmittag mit Kurseinbussen",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-11-12-2026-1035061928",
-   "source": "finanzen.ch",
-   "date": "2026-12-11",
+   "sector": "Cybersecurity",
+   "title": "Palo Alto & CrowdStrike Stocks Are Soaring on AI Cyber Fears: Here's Why Cramer & Burry Aren't Buying",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64104190/palo-alto-crowdstrike-stocks-are-soaring-on-ai-cyber-fears-heres-why-cramer-burry-arent-buying",
+   "source": "benzinga.com",
+   "date": null,
    "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
    "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Cybersecurity",
+   "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
+   "url": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/",
+   "source": "fool.com",
+   "date": "2026-12-12",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Defense",
+   "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat",
+   "url": "https://stocktwits.com/news-articles/markets/equity/l3-harris-general-dynamics-lockheed-martin-land-over-15-b-in-pentagon-deals-but-shares-remain-flat-a-look-at-this-week-s-defense-contracts/cN5qL6oR9z0",
+   "source": "stocktwits.com",
+   "date": null,
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "konfidenz": "D",
+   "relevanz": "mittel",
    "eingepreist": "ja"
   },
   {
@@ -398,27 +410,27 @@
   },
   {
    "sector": "Defense",
+   "title": "Missile Stocks and USD 1.5T Defense Budget: Lockheed, Northrop Grumman, and L3Harris Under the Spotlight",
+   "url": "https://kalkine.com/news/industrials/missile-stocks-and-usd-15t-defense-budget-lockheed-nyselmt-northrop-grumman-nysenoc-and-l3harris-nyselhx-under-the-spotlight",
+   "source": "kalkine.com",
+   "date": null,
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Defense",
    "title": "Defense Stocks Jumped 7% in a Week. 2 I'd Still Buy Before the New Congress Is Seated.",
    "url": "https://www.fool.com/investing/2026/12/10/defense-stocks-jumped-7-week-id-still-buy-boeing-l3harris-before-new-congress/",
    "source": "fool.com",
    "date": "2026-12-10",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
+   "konfidenz": "E",
    "relevanz": "gering",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Defense",
-   "title": "Defense Stocks Fall After Democrats' Midterm Gains Trigger Worries of Tighter U.S. Military Spending",
-   "url": "https://uk.marketscreener.com/news/defense-stocks-fall-after-democrats-midterm-gains-trigger-worries-of-tighter-u-s-military-spending-ce785fdfdd81f521",
-   "source": "uk.marketscreener.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "ja"
+   "eingepreist": "unklar"
   },
   {
    "sector": "Robotik",
@@ -434,21 +446,9 @@
   },
   {
    "sector": "Robotik",
-   "title": "Why Is Agility Robotics (NASDAQ:AGLT) Up 7.23% Ahead of Its December 16 Business Update?",
-   "url": "https://kalkine.com/news/technology/why-is-agility-robotics-nasdaqaglt-up-723-ahead-of-its-december-16-business-update",
-   "source": "kalkine.com",
-   "date": "2026-12-09",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Robotik",
    "title": "Tesla's Optimus ambitions are already priced into the stock, Wells Fargo says",
-   "url": "https://www.investing.com/news/stock-market-news/teslas-optimus-ambitions-are-already-priced-into-the-stock-wells-fargo-says-5082363",
-   "source": "investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-optimus-ambitions-already-priced-160927856.html",
+   "source": "finance.yahoo.com",
    "date": "2026-12-11",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
@@ -458,27 +458,39 @@
   },
   {
    "sector": "Robotik",
+   "title": "Why Is Agility Robotics (NASDAQ:AGLT) Up 7.23% Ahead of Its December 16 Business Update?",
+   "url": "https://kalkine.com/news/technology/why-is-agility-robotics-nasdaqaglt-up-723-ahead-of-its-december-16-business-update",
+   "source": "kalkine.com",
+   "date": "2026-12-09",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Robotik",
+   "title": "US Robotics Stocks to Watch in the Second Half of 2026",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/261979543-optimus-tsla-nvda-tradingkey",
+   "source": "tradingkey.com",
+   "date": null,
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
+  },
+  {
+   "sector": "Robotik",
    "title": "Autonomous & Robotics Watch: December 8, 2026 — Humanoid Robots and Physical AI",
    "url": "https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-8.html",
    "source": "thecodew.com",
    "date": "2026-12-08",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "D",
+   "konfidenz": "E",
    "relevanz": "gering",
    "eingepreist": "unklar"
-  },
-  {
-   "sector": "Robotik",
-   "title": "Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla's Long-Term Revenue",
-   "url": "https://finance.yahoo.com/technology/articles/elon-musk-predicts-humanoid-robots-114736586.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "unternehmensaussage",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja"
   },
   {
    "sector": "Raumfahrt",
@@ -486,23 +498,35 @@
    "url": "https://247wallst.com/investing/2026/12/11/planet-labs-sinks-14-despite-a-e450-million-european-defense-deal-as-weak-guidance-prompts-needham-and-citi-to-cut-their-price-targets/",
    "source": "247wallst.com",
    "date": "2026-12-11",
-   "quelle_tier": 3,
+   "quelle_tier": 4,
    "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "konfidenz": "D",
    "relevanz": "hoch",
    "eingepreist": "ja"
   },
   {
    "sector": "Raumfahrt",
-   "title": "AST SpaceMobile issues 10M shares to Firefly Aerospace in rocket deal",
-   "url": "https://www.streetinsider.com/Corporate+News/AST+SpaceMobile+issues+10M+shares+to+Firefly+Aerospace+in+rocket+deal/27360489.html",
-   "source": "streetinsider.com",
+   "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL's Rally",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-shakes-off-tesla-merger-041755999.html",
+   "source": "finance.yahoo.com",
    "date": null,
    "quelle_tier": 3,
    "aussage_typ": "fakt",
-   "konfidenz": "D",
+   "konfidenz": "C",
    "relevanz": "mittel",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "Raumfahrt",
+   "title": "Rocket Lab and AST SpaceMobile Outrun SpaceX as Launch-Slot Scarcity Reshapes Space Trade",
+   "url": "https://finance.biggo.com/news/3de6c13f-e05a-4aa1-aa12-6e8914ae30c2",
+   "source": "finance.biggo.com",
+   "date": null,
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
   },
   {
    "sector": "Raumfahrt",
@@ -518,37 +542,25 @@
   },
   {
    "sector": "Raumfahrt",
-   "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL's Rally",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-shakes-off-tesla-merger-041755999.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
+   "title": "Elon Musk's SpaceX Will Launch Rocket Lab's Satellites for the Space Force. Rocket Lab Just Rose 4%.",
+   "url": "https://247wallst.com/investing/2026/12/08/elon-musks-spacex-will-launch-rocket-labs-satellites-for-the-space-force-rocket-lab-just-rose-4-heres-what-it-means-for-a-65-year-old-with-100000-in-rocket-lab/",
+   "source": "247wallst.com",
+   "date": "2026-12-08",
+   "quelle_tier": 4,
    "aussage_typ": "fakt",
    "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Raumfahrt",
-   "title": "Rocket Lab, Firefly, AST SpaceMobile Stocks Drop: What's Going On With Space Stocks Monday?",
-   "url": "https://www.tradingview.com/news/benzinga:8203aa6e8094b:0-rocket-lab-firefly-ast-spacemobile-stocks-drop-what-s-going-on-with-space-stocks-monday/",
-   "source": "tradingview.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "gering",
+   "relevanz": "mittel",
    "eingepreist": "ja"
   }
  ],
  "meta": [
   {
    "label": "Gesammelt",
-   "value": "12.12.2026, 06:05 (Berlin), per Websuche"
+   "value": "13.12.2026, 05:55 (Berlin), per Websuche"
   },
   {
    "label": "Suchanfragen",
-   "value": "Nvidia Palantir AMD Broadcom TSMC Micron ASML stock news December 11 2026; Microsoft Apple Alphabet Amazon Meta Oracle Salesforce stock news December 11 2026; NextEra First Solar GE Vernova Constellation Vistra Siemens Energy stock news December 2026; Eli Lilly Novo Nordisk AbbVie Vertex Merck Johnson & Johnson Intuitive Surgical stock news December 11 2026; AstraZeneca Novartis Pfizer Amgen Gilead Regeneron Bristol Myers Bayer Recursion Tempus pharma news December 11 2026; CrowdStrike Palo Alto Fortinet Cloudflare Zscaler Okta stock news December 11 2026; Lockheed RTX Northrop Rheinmetall Hensoldt L3Harris defense stocks news December 11 2026; humanoid robot Tesla Optimus Teradyne Symbotic Agility Robotics Rockwell robotics stocks news December 2026; SpaceX Rocket Lab AST SpaceMobile Planet Labs Firefly Intuitive Machines NASA space stocks news December 11 2026; Aktien Nachrichten 11.12.2026 finanzen.net Handelsblatt boersennews ARIVA Rheinmetall Siemens Energy Bayer; \"December 11, 2026\" stocks Oracle Broadcom Micron market close; Rocket Lab OR AST SpaceMobile OR Planet Labs OR Firefly shares December 11 2026; Novartis OR AstraZeneca OR Bayer OR Amgen news December 11 2026; Rüstungsaktien Hensoldt Renk TKMS Rheinmetall 11. Dezember 2026"
+   "value": "Nvidia Palantir AMD Broadcom TSMC Micron ASML stock news December 12 2026; Microsoft Apple Alphabet Amazon Meta Oracle Salesforce stock news December 2026; NextEra First Solar GE Vernova Constellation Vistra Siemens Energy stock news December 2026; Eli Lilly Novo Nordisk AbbVie Vertex Merck Johnson & Johnson Intuitive Surgical news December 12 2026; AstraZeneca Novartis Pfizer Amgen Gilead Regeneron Bristol Myers Bayer Recursion Schrödinger Tempus AI pharma news December 12 2026; CrowdStrike Palo Alto Fortinet Cloudflare Zscaler Okta cybersecurity stocks news December 12 2026; Lockheed RTX Northrop Rheinmetall Hensoldt L3Harris defense stocks news December 12 2026; Tesla Optimus Siemens Rockwell Teradyne Symbotic Agility Robotics humanoid robot stocks news December 12 2026; SpaceX Rocket Lab AST SpaceMobile Planet Labs Firefly Intuitive Machines NASA space stocks news December 12 2026; Aktien Nachrichten 12.12.2026 finanzen.net Handelsblatt boersennews ARIVA Wochenausblick; pharma news FDA approval December 11 2026 Pfizer OR Amgen OR Regeneron OR Bristol Myers OR AstraZeneca; Vistra Constellation NextEra First Solar shares December 11 2026"
   }
  ]
 }

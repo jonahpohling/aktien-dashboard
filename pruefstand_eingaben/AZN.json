@@ -1,0 +1,274 @@
+{
+ "symbol": "AZN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens kleine Position: AstraZeneca wächst solide und wird von HSBC wieder empfohlen, aber der Kurs steht direkt unter mehreren Widerständen über einer noch leicht fallenden 200-Tage-Linie, und 2026 sind zwei wichtige Studien gescheitert – besser Rücksetzer Richtung 176–180 $ abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 11.12.: 184,69 $, 3,3 % über der leicht fallenden 200-Tage-Linie (178,73 $; Steigung −0,94 %) und über der 50-Tage-Linie (176,45 $); die 50-Tage-Linie liegt noch unter der 200-Tage-Linie (kein Golden Cross). Höhere Tiefs in Wochen- und Tageskursen (156,90 → 174,35 → 181,46 $), 3 Monate +15,3 % und 4,5 Prozentpunkte besser als der Pharma-Sektor, über 6 Monate aber 7,6 Punkte schwächer. Volatilität 28,1 % ≈ Jahresmittel 29,2 %. Direkt darüber Widerstände bei 185,80 / 186,65 / 189,30 $; am Upgrade-Tag (10.12.) fiel die Aktie laut Bericht 2,4 %.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/11/astrazeneca-nyseazn-upgraded-to-buy-at-hsbc.html"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Seit Februar 2026 notiert in New York die Stammaktie (keine ADR mehr; früher 2 ADR = 1 Aktie), die Kennzahlen beziehen sich also auf eine ganze Aktie. KGV 26,9 auf berichtetes EPS (6,88 $), Forward-KGV 17,25 über dem Pharma-Median im Dashboard (14,3). Core-EPS 9M 2026: 8,00 $ (+14 %); Konsens FY2026 laut MarketBeat 10,24 $ → rund 18-faches Core-EPS 2026. Bei Prognose ‚niedrig zweistelliges‘ Core-EPS-Wachstum ist das fair, aber kein Abschlag; berichtetes und bereinigtes Ergebnis klaffen stark auseinander (Abschreibungen auf Zukäufe).",
+   "quellen": [
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+    "https://www.defenseworld.net/2026/12/11/astrazeneca-nyseazn-upgraded-to-buy-at-hsbc.html",
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "9M 2026: Umsatz 46,9 Mrd. $ (+7 % zu konstanten Kursen), Q3 16,2 Mrd. $ (+7 %), Core-EPS Q3 2,79 $ (+19 %); Jahresprognose bestätigt, nicht erhöht. Nettoverschuldung 26,9 Mrd. $ (30.6.2026, nach 23,4 Mrd. $ Ende 2025) – bei Core-Betriebsgewinn von rund 16 Mrd. $ in 9 Monaten tragbar; Verschuldungsgrad (Debt/Equity) 0,51, Eigenkapitalrendite rund 32 % (Sekundärquelle). Keine Verwässerung erkennbar (rund 1,55 Mrd. Aktien im Schnitt H1). Abzüge: US-Generika für Farxiga seit 2026, Soliris verliert an Biosimilars, China-Geschäft (5,5 Mrd. $ Umsatz 2025) durch Strafverfahren gestört. Freier Cashflow nicht direkt belegt (H1: operativer Cashflow 6,2 Mrd. $, Investitionen 1,5 Mrd. $).",
+   "quellen": [
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+    "https://www.benzinga.com/news/26/09/61837473",
+    "https://www.fiercepharma.com/pharma/china-indicts-astrazeneca-and-former-exec-leon-wang-over-data-trade-charges"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "HSBC stuft am 10.12. von Halten auf Kaufen hoch (bestätigt über Defense World/MarketBeat; das im Dashboard genannte Kursziel 16.500 Pence konnte ich nicht in einer Tier-1/2-Quelle sehen – es entspricht genau dem alten HSBC-Ziel vor der Abstufung im Juli). Konsens laut MarketBeat 15× Kaufen, 1× Halten, Ziel 198 $; Q3 übertraf die Erwartung (2,79 $ vs. 2,60 $). Gegen positive Revisionen sprechen die Rückschläge 2026: Wainua (CARDIO-TTRansform, Juli) und Etcamah (SERENA-4, September) scheiterten in Phase III; HSBC hatte Wainua mit über 5 Mrd. $ bewertet. Gemessene EPS-Revisionen und Short-Interest nicht gefunden.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/11/astrazeneca-nyseazn-upgraded-to-buy-at-hsbc.html",
+    "https://finviz.com/news/367620/astrazeneca-shares-slip-after-hsbc-cuts-rating-following-wainua-setback-azn",
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/update-serena-4-phase-iii-trial.html",
+    "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Defensive Pharmawerte sind nach dem KI-Ausverkauf gesucht (Sektorstimmung im Dashboard positiv; Beta laut Sekundärquelle 0,23). Der Preisdeal mit der US-Regierung von 2025 gibt Planungssicherheit (im 6-K als Belastung der Bruttomarge genannt). Belastend: China-Strafverfahren gegen eine Tochter (Steuernachzahlung rund 3,5 Mio. $, Strafe bis zum Fünffachen möglich, Geschäft gestört). Für Euro-Anleger doppelte Währungsschicht (Konzern berichtet in USD, Heimatbörse GBP); EUR/USD 1,082.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+    "https://www.fiercepharma.com/pharma/china-indicts-astrazeneca-and-former-exec-leon-wang-over-data-trade-charges"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Nächste Zahlen (Gesamtjahr 2026) voraussichtlich Anfang/Mitte Februar 2027 (Datum nicht bestätigt, Schätzung). Kein festes binäres Ereignis in den nächsten Wochen, aber 2027 stehen laut Management Zulassungsdaten für sechs neue Wirkstoffe und rund 25 wichtige Phase-III-Ergebnisse in 18 Monaten an (u. a. orale PCSK9-Studie H1 2027, Saruparib Prostata, Tagrisso-FDA-Entscheidung Q2 2027 laut Profil). Nach zwei Fehlschlägen 2026 reagiert der Kurs auf Studienergebnisse empfindlich.",
+   "quellen": [
+    "https://www.benzinga.com/news/26/09/61837473",
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Geschäftszahlen, Nettoverschuldung, Dividende und Notierungswechsel aus Tier-1-Quellen (Pressemitteilungen, 6-K bei der SEC). Schwächer: HSBC-Hochstufung nur über Tier-4-Seite bestätigt, Yahoo-Artikel aus dem Dashboard nicht abrufbar, Kursziel 16.500 p unbestätigt; Freier Cashflow, Konsens 2027 und Patentablauf-Kalender nicht aus Primärquelle; nur 55 Tageskurse, MA200 als 40-Wochen-Näherung.",
+   "quellen": [
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AstraZeneca hat eine der breitesten Pipelines der Branche (180 Projekte, 20 neue Wirkstoffe in später Phase) und ist in Krebsmedizin (Tagrisso, Enhertu, Imfinzi) und seltenen Krankheiten stark aufgestellt; das Ziel von 80 Mrd. $ Umsatz 2030 ist ehrgeizig. Gegen den Burggraben spricht die Häufung von Patentabläufen (Farxiga, Soliris, Brilinta) und die zuletzt gemischte Trefferquote in Phase III. In fünf Jahren entscheidet, ob die Neuheiten (Baxdrostat, orale GLP-1/PCSK9, Antikörper-Wirkstoff-Konjugate) die Lücken schneller füllen als sie entstehen.",
+ "pre_mortem": [
+  "Weitere wichtige Phase-III-Studien scheitern 2027, das Vertrauen in die Pipeline (Bewertungsprämie) bricht weg, KGV fällt Richtung 14",
+  "China eskaliert: hohe Strafe oder Vertriebsbeschränkung, dazu Preisdruck in den USA trotz Abkommen",
+  "Rotation zurück in KI-/Wachstumswerte nimmt den defensiven Pharmawerten die Nachfrage, bei gleichzeitig stärkerem Euro"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 (Februar) mit erneut zweistelligem Core-EPS-Wachstum",
+  "Mehrheit der großen Studienergebnisse 2027 positiv (z. B. orale PCSK9, Baxdrostat-Indikationen)",
+  "Kein Eskalationsschritt im China-Verfahren"
+ ],
+ "gegenthese": "AstraZeneca ist mit rund 18-fachem Core-Gewinn teurer als der Sektor, obwohl 2026 zwei als wichtig eingestufte Studien gescheitert sind und Farxiga in den USA wegbricht. Die HSBC-Hochstufung kehrt nur eine eigene Abstufung vom Juli um; die Aktie fiel am selben Tag sogar.",
+ "kill_kriterien": [
+  "Schlusskurs unter 174,35 $ (Tief 20.11.) – Folge höherer Tiefs gebrochen",
+  "Prognose 2027 mit Core-EPS-Wachstum unter 5 % (eigene Schwelle, Schätzung)",
+  "Scheitern einer weiteren großen Phase-III-Studie mit Kursreaktion unter 167,79 $",
+  "Verurteilung im China-Verfahren mit Vertriebsfolgen"
+ ],
+ "bias_check": "Gefahr, der aktuellen Pharma-Rotation und dem Analysten-Upgrade (Recency, Autorität) zu folgen. Ich habe das Upgrade bewusst niedrig gewichtet, weil es nur die eigene Juli-Abstufung umkehrt und das Kursziel nicht in einer Primärquelle steht. Umgekehrt nicht die zwei Studienfehlschläge überbewerten: Geschäft und Gewinnwachstum laufen planmäßig.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-10",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen FY2026",
+  "titel": "Gesamtjahreszahlen 2026 und Prognose 2027 – Datum nicht bestätigt (Vorjahr ebenfalls Anfang/Mitte Februar)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 140,
+   "annahmen": {
+    "umsatz": "+3 % 2027",
+    "marge": "Core-Marge sinkt leicht",
+    "eps": "Core-EPS 2027 10,00 $",
+    "multiple": "KGV 14 (Core)",
+    "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
+    "nettoverschuldung": "~27 Mrd. $, über Zinsen im EPS",
+    "eurusd": 1.082,
+    "rechnung": "10,00 × 14 = 140 $"
+   },
+   "ausloeser": "Weitere Studienfehlschläge, schwache Prognose 2027, China-Eskalation; Sektor verliert Prämie.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 196,
+   "annahmen": {
+    "umsatz": "+6 % 2027",
+    "marge": "stabil",
+    "eps": "Core-EPS 2027 11,20 $ (+9 % auf Konsens 2026 10,24 $)",
+    "multiple": "KGV 17,5 (Core)",
+    "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
+    "nettoverschuldung": "~25 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "11,20 × 17,5 = 196 $"
+   },
+   "ausloeser": "Planmäßiges Wachstum, gemischte Studienlage, Bewertung unverändert.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 248,
+   "annahmen": {
+    "umsatz": "+9 % 2027",
+    "marge": "steigend",
+    "eps": "Core-EPS 2027 11,80 $",
+    "multiple": "KGV 21 (Core)",
+    "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
+    "nettoverschuldung": "~24 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "11,80 × 21 = 248 $"
+   },
+   "ausloeser": "Starke Prognose 2027 und mehrere positive Großstudien, anhaltende Rotation in defensive Pharma.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Seit 2.2.2026 Stammaktie an der NYSE (ADR-Programm beendet); in Deutschland die Stammaktie (ISIN GB0009895292) auf Xetra, Tradegate, L&S in EUR handelbar – Spread bei diesem Large Cap üblicherweise klein (nicht einzeln geprüft). Achtung: alte ADR-ISIN nicht mehr verwenden; EUR-Kurse beziehen sich auf eine ganze Aktie.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Erste Zwischendividende 2026: 1,06 $ je Stammaktie (6-K H1 2026); zweite Zwischendividende wird mit den Jahreszahlen im Februar festgelegt (Höhe nicht geprüft). Großbritannien erhebt keine Quellensteuer; seit dem Ende des ADR-Programms (Feb. 2026) entfallen ADR-Gebühren. Volle deutsche Abgeltungsteuer (26,375 % zzgl. ggf. KiSt). Dividende in den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+   "titel": "AstraZeneca: Ergebnisse 9M und Q3 2026 (30.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +7 %, Core-EPS 9M +14 %, Prognose bestätigt; 12 positive Phase-III-Ergebnisse im Jahr.",
+   "gegenargument": "Prognose nur bestätigt, nicht erhöht; Fehlschläge werden in der Mitteilung nicht genannt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+   "titel": "AstraZeneca 6-K: H1/Q2 2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nettoverschuldung stieg auf 26,9 Mrd. $; Zwischendividende 1,06 $; US-Preisabkommen belastet die Bruttomarge.",
+   "gegenargument": "Stand Juni; Schuldenanstieg auch durch Zukäufe, die sich erst später auszahlen."
+  },
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-complete-direct-listing-on-NYSE.html",
+   "titel": "AstraZeneca: Direktnotierung an der NYSE (20.1.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ab 2.2.2026 notiert die Stammaktie unter AZN an der NYSE; die ADS (2 ADS = 1 Aktie) wurden eingestellt.",
+   "gegenargument": "Ein höherer Aktienkurs je Stück ist keine Kursveränderung; ältere Kursvergleiche können wegen des Verhältnisses verzerrt sein."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/11/astrazeneca-nyseazn-upgraded-to-buy-at-hsbc.html",
+   "titel": "Defense World/MarketBeat: HSBC stuft AZN auf Kaufen (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "HSBC hebt von Halten auf Kaufen; Konsens 15 Kaufen/1 Halten, Ziel 198 $; Aktie fiel am Tag 2,4 %.",
+   "gegenargument": "Automatisch generierte Seite ohne Kursziel; die Hochstufung kehrt nur die Juli-Abstufung um."
+  },
+  {
+   "url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html",
+   "titel": "Yahoo Finance: HSBC upgrades AstraZeneca, Pfizer, GSK and Novartis (10.12.2026; Dashboard-News)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Sektorweite HSBC-Hochstufung europäischer Pharmawerte; laut Dashboard Ziel 13.900 → 16.500 Pence.",
+   "gegenargument": "Nicht abrufbar; Juli-Bericht nennt als altes Ziel 13.750 p statt 13.900 p – Zahlen nicht sauber bestätigt."
+  },
+  {
+   "url": "https://finviz.com/news/367620/astrazeneca-shares-slip-after-hsbc-cuts-rating-following-wainua-setback-azn",
+   "titel": "Finviz: HSBC senkt AZN nach Wainua-Fehlschlag (13.7.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wainua verfehlte das Phase-III-Ziel; HSBC senkte auf Halten, Ziel 16.500 → 13.750 p.",
+   "gegenargument": "Teilgruppe ohne Stabilisator zeigte nominal einen Effekt; Wert war nur ein Teil des Pipelinewerts."
+  },
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-serena-4-phase-iii-trial.html",
+   "titel": "AstraZeneca: Update SERENA-4 (Sept. 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Etcamah (Camizestrant) verfehlte in der Erstlinien-Brustkrebsstudie den Hauptendpunkt.",
+   "gegenargument": "Andere Etcamah-Studien und Zulassung bleiben bestehen; Fehlschlag ist eingepreist."
+  },
+  {
+   "url": "https://www.benzinga.com/news/26/09/61837473",
+   "titel": "Benzinga: Transkript Q2-2026-Call (17.9.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Farxiga-US-Generika seit 2026; rund 25 wichtige Phase-III-Ergebnisse in 18 Monaten, Daten zu sechs neuen Wirkstoffen 2027.",
+   "gegenargument": "Automatische Transkription mit erkennbaren Fehlern; Managementaussagen sind eigennützig."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/china-indicts-astrazeneca-and-former-exec-leon-wang-over-data-trade-charges",
+   "titel": "Fierce Pharma: China klagt AZ-Tochter an (11.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Anklage wegen Datenerhebung und illegalem Handel; Steuerschaden rund 3,5 Mio. $, Strafe bis zum Fünffachen, China-Umsatz 5,5 Mrd. $.",
+   "gegenargument": "Finanziell klein; Risiko liegt eher in Geschäftsstörung, die bisher begrenzt blieb."
+  }
+ ],
+ "negativ_suche": [
+  "AstraZeneca downgrade OR lawsuit OR China investigation OR price target cut November December 2026",
+  "AstraZeneca SERENA-4 AVANZAR results 2026 failed OR missed shares fall",
+  "AstraZeneca loss of exclusivity Farxiga Soliris Tagrisso generics 2026 2027 2028 revenue at risk"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Das HSBC-Kursziel 16.500 p und der Ausgangswert 13.900 p sind nicht über eine Primär- oder Tier-2-Quelle bestätigt (Yahoo nicht abrufbar). Patentablauf-Kalender (Tagrisso, Imfinzi u. a.), AVANZAR-Ergebnis, Konsens 2027 und freier Cashflow fehlen; die Szenario-EPS 2027 sind eigene Schätzungen. Das Zahlendatum Februar ist geschätzt."
+}

@@ -1,0 +1,250 @@
+{
+ "symbol": "ZS",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Zscaler wird von CrowdStrike übernommen (je Aktie 1,135 CrowdStrike-Aktien, Abschluss frühestens August 2027) – wer jetzt kauft, kauft praktisch eine teure CrowdStrike-Aktie mit nur rund 1,8 % Abschlag und trägt zusätzlich das Risiko, dass der Deal platzt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "begruendung": "Schluss 11.12. 257,98 $: 49 % über der steigenden 200-Tage-Linie (173,48 $) und 12 % über der 50-Tage-Linie (229,69 $) – dieses Bild ist aber durch den Übernahmesprung vom 23.11. (+16 % an einem Tag) verzerrt und sagt wenig über die Zukunft. Seit der Ankündigung bewegt sich ZS fast genau im Verhältnis 1,135 zu CrowdStrike (Spread laut Dashboard-Kursen täglich 1,5–2,2 %). Maßgeblich ist deshalb der CRWD-Trend: CRWD liegt unter seiner 50-Tage-Linie (242,62 $), fiel in der Woche bis 11.12. um 13 % und hat über 3 Monate 8,8 Pkt. schwächer als der Sektor abgeschnitten; ZS selbst fiel vom Hoch 302,75 $ (3.12.) um 15 %, keine höheren Tagestiefs. Schwankung 79 % p. a. (ohne den Sprungtag rund 72 %).",
+   "quellen": [
+    "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "Bewertung wird durch das Umtauschverhältnis festgelegt: 1,135 × 231,40 $ (CRWD-Schluss 11.12.) = 262,64 $ je ZS-Aktie, also nur 1,8 % über dem ZS-Kurs. Bei einem Abschluss zwischen August 2027 und Januar 2028 sind das annualisiert nur etwa 2–3 % – weniger als der US-Leitzins (4,00–4,25 % nach der Erhöhung am 9.12., laut Sektor-Zusammenfassung) und keine Entschädigung für das Risiko eines Scheiterns (eigenständiger ZS-Kurs vor der Ankündigung: 194,82 $, also rund −25 %). Wer ZS kauft, kauft also CRWD-Bewertung: rund 39-faches des Jahresumsatzes (Börsenwert 238,5 Mrd. $ zu 6,08 Mrd. $ Umsatz-Guidance GJ 2027) und rund 180-faches des bereinigten Gewinns je Aktie (1,28 $). ZS allein wäre mit ca. 58-fachem Forward-Gewinn (tikr, 4.12.) günstiger als CRWD – dieser Vorteil verfällt mit dem festen Umtausch.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Zscaler allein solide (10-Q, Quartal bis 31.10.): Umsatz 949 Mio. $ (+20 %, das Dashboard nennt 24 %), ARR 3,88 Mrd. $ (+21 %, inkl. 98 Mio. $ aus der Red-Canary-Übernahme), Bruttomarge 77 %, Free Cashflow 416 Mio. $ (44 % vom Umsatz), Cash und Anlagen 3,89 Mrd. $ gegen 1,725 Mrd. $ Nullkupon-Wandelanleihe (fällig Juli 2028) – netto rund 2,2 Mrd. $ Cash; GAAP-Verlust nur 27 Mio. $. Abzüge: aktienbasierte Vergütung 233 Mio. $ im Quartal (25 % vom Umsatz), abgeschwächtes ARR-Wachstum. Der Käufer CRWD: Umsatz +28 %, ARR 6,26 Mrd. $ (+27 %), FCF 474 Mio. $, Cash 5,37 Mrd. $, GAAP-Gewinn knapp positiv. Die Übernahme verwässert CRWD-Aktionäre um rund 16 % (sie halten danach 84,1 %).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000171368326000257/zs-20261031.htm",
+    "https://finviz.com/news/425987/zscaler-announces-first-quarter-fiscal-year-2027-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Nach der Ankündigung stuften mindestens sieben Häuser ZS auf Halten ab (u. a. Jefferies, Stifel, TD Cowen je Ziel 260 $; Canaccord 238 $; tikr, 24.11.), am 4.12. folgte Baird (Ziel 285 $), dazu Citizens JMP; D.A. Davidson hob dagegen auf Kaufen (278 $). Die Abstufungen sind deal-bedingt, nicht wegen schwächerer Geschäftszahlen. ZS hat seine Prognose zurückgezogen und die Telefonkonferenz abgesagt – eigenständige Schätzungsrevisionen sind damit kaum noch aussagekräftig. CRWD hob seine Jahresprognose (Q3-Bericht 23.11.), die Aktie fiel am Ankündigungstag aber rund 9 %. Durchschnittliches CRWD-Kursziel 251 $ (≈ 285 $ je ZS-Aktie; tikr 7.12., Sekundärquelle). Kein konkurrierendes Gebot erwartet (Jefferies). Short-Interest nicht recherchiert.",
+   "quellen": [
+    "https://www.tikr.com/blog/7-firms-downgraded-zscaler-after-crowdstrikes-43-9-billion-deal-is-there-still-money-to-make",
+    "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Cybersecurity-Stimmung „gemischt“ (sektornews.json): Rally auf die Post-Quanten-Warnung Anfang Dezember, danach Gewinnmitnahmen (CRWD −13,4 %, ZS −13,1 % in der Woche bis 11.12.). CRWD als extrem hoch bewerteter Wachstumswert reagiert stark auf steigende Zinsen (Fed-Erhöhung am 9.12.). Bernstein bezweifelt nennenswerte Zusatzumsätze durch Post-Quanten-Verschlüsselung. Währung: in USD notiert, ein Euro +10 % kostet rund 9 % Euro-Rendite.",
+   "quellen": [
+    "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen. Deal-Risiken über einen langen Zeitraum (Abschluss erwartet August 2027 bis Januar 2028): Kartellprüfung (HSR und weitere, nicht genannte Länder), Zustimmung der ZS-Aktionäre (Mehrheit aller Aktien; Gründer Chaudhry mit rund 34 % hat sich zur Zustimmung verpflichtet – Abstimmung daher sehr wahrscheinlich), Wirksamkeit der S-4, Klagen von Aktionären (im 10-Q als Risiko genannt). ZS zahlt 1,4 Mrd. $ Strafgebühr, falls es etwa ein besseres Angebot annimmt; eine Ausfallgebühr von CRWD an ZS bei Kartellproblemen ist in den gelesenen Quellen nicht genannt (Lücke). Nächster Kurstreiber: CRWD-Zahlen Anfang März 2027.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000171368326000257/zs-20261031.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 13,
+   "begruendung": "Übernahme, Umtauschverhältnis, Bedingungen und Quartalszahlen sind über Tier-1-Dokumente belegt (ZS-8-K/Pressemitteilung, ZS-10-Q, CRWD-8-K) und über Bloomberg Government (Tier 2) unabhängig bestätigt. Die Zusammenfassung des Dashboards (43,9 Mrd. $, in Aktien) stimmt; korrekt ist „Unternehmenswert“ 43,9 Mrd. $. Lücken: Enddatum der Fusionsvereinbarung, mögliche Ausfallgebühr von CRWD, Termin der Aktionärsversammlung, Stand der HSR-Prüfung, Short-Interest; Kursziel-Angaben nur über tikr (Tier 3); nur 56 Tageskurse.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Zscaler ist führend bei Zero-Trust-Netzwerksicherheit aus der Cloud; zusammen mit CrowdStrikes Endgeräte- und Cloud-Schutz entsteht eine der breitesten Sicherheitsplattformen (über 10 Mrd. $ ARR zum Start, Synergieziele 1 Mrd. $ Umsatz und 0,5 Mrd. $ Kosten). Für ZS-Aktionäre wird die Langfristfrage damit zur CRWD-Frage: Gelingt die Integration zweier großer Plattformen, und rechtfertigt das Wachstum eine Bewertung von rund 39-fachem Umsatz? Große Software-Integrationen dauern oft länger als geplant, und Kunden nutzen die Übergangszeit für Ausschreibungen bei Palo Alto oder Microsoft.",
+ "pre_mortem": [
+  "CRWD verliert wegen Zinsangst und Zweifeln an der Integration die Hälfte seiner Bewertung – ZS fällt durch den festen Umtausch automatisch mit (bei CRWD 115 $ wären es rund 131 $ je ZS-Aktie)",
+  "Die Kartellbehörden fordern umfangreiche Nachprüfungen oder blockieren den Deal; ZS fällt auf eine eigenständige Bewertung in einem schwachen Sektor zurück",
+  "Integrationssorgen und Kundenabwanderung lassen ZS-Wachstum und CRWD-Prognose sinken, CRWD verfehlt seine ARR-Ziele"
+ ],
+ "bull_bedingungen": [
+  "Deal wird ohne große Auflagen genehmigt",
+  "CRWD erreicht oder übertrifft seine ARR-Ziele und die Synergien werden glaubhaft",
+  "Wachstumswerte werden trotz steigender Zinsen weiter mit sehr hohen Umsatzmultiples bewertet"
+ ],
+ "gegenthese": "Mit dem Deal ist ZS ein günstiger Weg in CrowdStrike: Man bekommt CRWD-Aktien mit rund 1,8 % Rabatt, der Abschluss ist dank 34 % Gründer-Zusage und geringer Produktüberschneidung wahrscheinlich, und das durchschnittliche CRWD-Kursziel entspricht rund 285 $ je ZS-Aktie. Nach −15 % seit dem 3.12. ist die Post-Quanten-Übertreibung bereits abgebaut.",
+ "kill_kriterien": [
+  "Spread zwischen 1,135 × CRWD-Kurs und ZS-Kurs steigt über 5 % → der Markt zweifelt am Abschluss, Urteil Richtung widersprochen",
+  "Zweite Anfrage der Kartellbehörde (Second Request) oder Klage gegen den Deal",
+  "ZS-Schlusskurs unter 229 $ (50-Tage-Linie) bzw. CRWD unter 209 $ (Tief vom 23.11.) → Urteil Richtung widersprochen",
+  "CRWD senkt bei den März-Zahlen die ARR-Prognose"
+ ],
+ "bias_check": "Gefahr eines „sicheren Deals“-Denkens: Ein angekündigter Kauf wirkt wie eine Kursgarantie, ist es bei einem reinen Aktientausch aber nicht – der Wert schwankt voll mit CRWD. Umgekehrt nicht von der schwachen Woche (−13 %) zu negativ beeinflussen lassen; das Urteil stützt sich auf Spread, CRWD-Bewertung und Deal-Risiken, nicht auf die letzte Kursbewegung.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-02",
+  "typ": "Quartalszahlen",
+  "kurz": "CRWD-Zahlen Q4 GJ 2027 (Termin geschätzt, „Anfang März“ laut tikr)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 124,
+   "annahmen": {
+    "deal": "platzt (Kartell oder wesentliche Verschlechterung)",
+    "arr_mrd": 4.6,
+    "multiple": "EV/ARR 4,0 (eigenständig, schwacher Sektor; vor dem Deal rund 7,7)",
+    "nettoliquiditaet_mrd": 2.4,
+    "aktienanzahl_mio": 167.4,
+    "verwaesserung": "ca. 2 % (aktienbasierte Vergütung)",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Behörden blockieren den Zusammenschluss, ZS steht allein da, Wachstumswerte werden gleichzeitig abgewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 24,
+   "kursziel": 182,
+   "annahmen": {
+    "deal": "intakt, ZS-Wert = 1,135 × CRWD",
+    "crwd_umsatz_gj2028_mrd": 7.6,
+    "crwd_multiple": "EV/Umsatz 21",
+    "crwd_nettoliquiditaet_mrd": 5.4,
+    "crwd_aktienanzahl_mrd": 1.031,
+    "crwd_kurs": 160,
+    "eurusd": 1.082
+   },
+   "ausloeser": "Zinsangst und Integrationszweifel drücken CRWD auf rund 160 $; ZS fällt im festen Verhältnis mit.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 281,
+   "annahmen": {
+    "deal": "intakt bzw. abgeschlossen",
+    "crwd_umsatz_gj2028_mrd": 7.6,
+    "crwd_multiple": "EV/Umsatz 33 (etwa heutiges Niveau auf Vorwärtsbasis)",
+    "crwd_nettoliquiditaet_mrd": 5.4,
+    "crwd_aktienanzahl_mrd": 1.031,
+    "crwd_kurs": 248,
+    "eurusd": 1.082
+   },
+   "ausloeser": "CRWD wächst wie geplant (rund 25 %), Bewertung bleibt etwa gleich; CRWD um 248 $ (nahe dem Analystenschnitt 251 $).",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 427,
+   "annahmen": {
+    "deal": "abgeschlossen, Synergien glaubhaft",
+    "crwd_umsatz_gj2028_mrd": 7.8,
+    "crwd_multiple": "EV/Umsatz 49",
+    "crwd_nettoliquiditaet_mrd": 5.4,
+    "crwd_aktienanzahl_mrd": 1.031,
+    "crwd_kurs": 376,
+    "eurusd": 1.082
+   },
+   "ausloeser": "Starker KI-/Post-Quanten-Rückenwind, CRWD übertrifft die ARR-Ziele und wird wie Anfang 2026 mit Rekordmultiples bewertet.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": "Spanne Tail–Bull ≈ 0,78 Jahres-σ mit der Basis-Schwankung von 79 %. Diese ist durch den Übernahmesprung vom 23.11. (+16 % an einem Tag) aufgebläht; ohne diesen Tag liegt die ZS-Schwankung bei rund 72 %, und seit dem Deal bewegt sich ZS im festen Verhältnis zu CRWD (Schwankung 69 %) – damit ergibt die gleiche Spanne rund 0,89 σ. Eine noch weitere Spanne würde CRWD-Kurse über 400 $ (rund +75 % zum aktuellen Kurs und fast 40 % über dem 52-Wochen-Hoch von 286,99 $) oder einen ZS-Kurs nahe dem Jahrestief trotz Netto-Cash unterstellen; beides halte ich für nicht plausibel innerhalb von 12 Monaten.",
+ "handelbarkeit": "Tradegate, L&S, Frankfurt (nicht einzeln geprüft); Spread meist 0,1–0,3 % (Schätzung). Achtung: Bei Abschluss werden ZS-Aktien automatisch in CRWD-Aktien getauscht (Bruchteile in bar). Ob der Tausch in Deutschland steuerneutral ist (§ 20 Abs. 4a EStG), ist bei US-Dreiecksfusionen nicht sicher – vorher Bank oder Steuerberater fragen.",
+ "erwartete_haltedauer": "bis zum Deal-Abschluss (August 2027 bis Januar 2028), danach CRWD-Position (grobe Schätzung)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+   "titel": "Zscaler 8-K Ex. 99.1: CrowdStrike to acquire Zscaler (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Reiner Aktientausch, 1,135 CRWD-Aktien je ZS-Aktie, rund 34 % Aufschlag, Unternehmenswert 43,9 Mrd. $, Abschluss in der zweiten Hälfte des CRWD-GJ 2028; Gründer mit rund 34 % hat Zustimmung zugesagt.",
+   "gegenargument": "Synergie- und Wachstumsziele sind Unternehmensaussagen; die Pressemitteilung nennt keine Kartellrisiken."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000171368326000257/zs-20261031.htm",
+   "titel": "Zscaler 10-Q, Quartal bis 31.10.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Fester Umtausch ohne Collar, 1,4 Mrd. $ Strafgebühr für ZS in bestimmten Fällen, HSR- und weitere Genehmigungen nötig, Umsatz +20 %, FCF 416 Mio. $, Wandelanleihe 1,725 Mrd. $ bis 2028.",
+   "gegenargument": "Enddatum und eventuelle Gegen-Gebühr von CRWD waren im gelesenen Teil nicht genannt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+   "titel": "CrowdStrike 8-K Ex. 99.1: Ergebnisse Q3 GJ 2027 (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,58 Mrd. $ (+28 %), ARR 6,26 Mrd. $ (+27 %), FCF 474 Mio. $, Prognose GJ 2027 Umsatz rund 6,08 Mrd. $ und bereinigter Gewinn je Aktie 1,28 $.",
+   "gegenargument": "Gute Zahlen ändern nichts daran, dass CRWD mit rund 180-fachem bereinigtem Gewinn bewertet ist."
+  },
+  {
+   "url": "https://news.bgov.com/mergers-and-acquisitions/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler",
+   "titel": "Bloomberg Government: CrowdStrike reaches $44 billion cyber deal for Zscaler (23.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Unabhängige Bestätigung von Volumen, Umtauschverhältnis und implizitem Preis von 260,41 $ (34 % Aufschlag auf 194,82 $).",
+   "gegenargument": "Nur der frei zugängliche Teil gelesen; keine Einschätzung zu Kartellrisiken sichtbar."
+  },
+  {
+   "url": "https://finviz.com/news/425987/zscaler-announces-first-quarter-fiscal-year-2027-financial-results",
+   "titel": "Zscaler Q1 GJ 2027 Ergebnis-Pressemitteilung (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "ARR 3,88 Mrd. $ (+21 %), FCF-Marge 44 % (Vorjahr 52 %), Prognose zurückgezogen, Telefonkonferenz abgesagt.",
+   "gegenargument": "Rückgang der Rechnungsabgrenzung und sinkende FCF-Marge deuten auf etwas schwächere Dynamik hin – ein Motiv für den Verkauf?"
+  },
+  {
+   "url": "https://www.tikr.com/blog/7-firms-downgraded-zscaler-after-crowdstrikes-43-9-billion-deal-is-there-still-money-to-make",
+   "titel": "tikr: 7 firms downgraded Zscaler after CrowdStrike deal (24.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Mindestens sieben Abstufungen auf Halten mit Zielen um 238–260 $; Jefferies erwartet kein Gegenangebot.",
+   "gegenargument": "Artikel rechnet den Spread widersprüchlich; Abstufungen spiegeln nur die Deckelung durch den Deal."
+  },
+  {
+   "url": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades",
+   "titel": "tikr: Zscaler sinks 7 % as CrowdStrike slides 8 % (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "ZS folgt CRWD im festen Verhältnis; Baird stufte am 4.12. ab (285 $); CRWD-Kursziel im Schnitt 251 $; Abschluss August 2027 bis Januar 2028.",
+   "gegenargument": "Sekundärquelle; das durchschnittliche Kursziel ist nicht mit Stichtag und Anzahl der Analysten belegt."
+  }
+ ],
+ "negativ_suche": [
+  "CrowdStrike Zscaler deal antitrust FTC concern shareholder lawsuit downgrade December 2026",
+  "CrowdStrike downgrade price target cut December 2026 Zscaler acquisition dilution",
+  "CrowdStrike Zscaler merger HSR filing regulatory review S-4 shareholder vote date"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Die Übernahme ist über Tier-1-Quellen sicher bestätigt; unsicher bleiben die Gegen-Gebühr von CRWD, das genaue Enddatum und der Kartellverlauf – meine 8 % für ein Scheitern sind eine Schätzung. Die CRWD-Szenarien beruhen auf eigenen Annahmen zu Umsatz-Multiples, nicht auf einem Konsens; der Umsatz GJ 2028 (7,6 Mrd. $) ist eine Fortschreibung des aktuellen Wachstums. Die Kalibrierung liegt mit der Basis-σ unter 0,9 und ist nur über die Begründung (Sprungtag, CRWD-Kopplung) haltbar. Short-Interest und Insider-Transaktionen nicht geprüft."
+}

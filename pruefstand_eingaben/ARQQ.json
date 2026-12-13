@@ -30,11 +30,12 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Positiv: SEC-Untersuchung zum SPAC-Börsengang am 24.11. ohne Maßnahmen beendet; NATO-Konsortialvertrag (1 Jahr + 2 Optionen, Betrag offen); Beraterpartnerprogramm (1.12.). Negativ: Direktor Lefebvre (Heritage Assets) verkaufte am 3.12. 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $; Short-Quote laut Finimize Mitte November knapp 30 % des Streubesitzes. Keine Großaufträge mit Betrag, keine Schätzungshistorie gefunden.",
+   "begruendung": "Positiv: SEC-Untersuchung zum SPAC-Börsengang am 24.11. ohne Maßnahmen beendet; NATO-Konsortialvertrag (1 Jahr + 2 Optionen, Betrag offen); Beraterpartnerprogramm (1.12.). Negativ: Direktor Lefebvre (Heritage Assets) verkaufte am 3.12. 20.302 Aktien zu 30 $, COO Wilder 1.200 Aktien zu 25 $; Short-Quote laut Finimize Mitte November knapp 30 % des Streubesitzes. Keine Großaufträge mit Betrag, keine Schätzungshistorie gefunden. Aktualisierung 13.12.: Leerverkaufsdaten widersprüchlich: rund 2,0 Mio. leerverkaufte Aktien zum 30.11. und Leihgebühr 27,6 % p. a. bei nur ~10.000 verfügbaren Leihaktien am 11.12. (curvedtrading, Tier 3/4) – Benzinga zeigt dagegen veraltete Werte (1,5 %). Hohe Leihgebühr heißt: viele Marktteilnehmer setzen auf fallende Kurse, zugleich droht bei guten Zahlen ein Short-Squeeze. Keine Unternehmensmeldung, kein neuer Prospekt seit 4.12. gefunden. Punkte unverändert.",
    "quellen": [
     "https://www.stocktitan.net/sec-filings/ARQQ",
     "https://finimize.com/content/arqq-asset-snapshot",
-    "https://www.itiger.com/news/2688716467"
+    "https://www.itiger.com/news/2688716467",
+    "https://curvedtrading.com/stocks/arqq/"
    ]
   },
   "p5_makro_sektor": {
@@ -267,16 +268,30 @@
    "eingepreist": "ja",
    "kernaussage": "NSA, CISA und acht Konzerne drängen auf NIST-Post-Quanten-Standards bis etwa 2031; keine akute, breite Bedrohung.",
    "gegenargument": "Arqit wird nicht genannt; die Umsetzung übernehmen vor allem große Plattformen."
+  },
+  {
+   "url": "https://curvedtrading.com/stocks/arqq/",
+   "titel": "curvedtrading: ARQQ Leihgebühr und Short-Interest (Stand 11./12.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Short-Interest rund 2,0 Mio. Aktien (30.11.), Leihgebühr 27,6 % p. a., kaum Leihaktien verfügbar.",
+   "gegenargument": "Aktienzahl auf der Seite veraltet (Dez. 2025), Prozentangaben daher unzuverlässig; nur Warnsignal."
   }
  ],
  "negativ_suche": [
   "Arqit offering OR \"at-the-market\" OR dilution OR \"short seller\" 2026 ARQQ shares outstanding",
   "Arqit 6-K December 2026 Form 144 insider sale Heritage Assets",
-  "Arqit ARQQ stock news December 2026"
+  "Arqit ARQQ stock news December 2026",
+  "Arqit ARQQ short interest OR dilution OR offering OR lawsuit December 2026",
+  "Arqit fiscal 2026 results December 17 preview analyst estimate"
  ],
  "tipp_pruefung": {
   "these_status": "unbestaetigt",
   "kommentar": "Der Aufruf von NSA und acht Techkonzernen am 2./3.12. ist über AP/PBS (Tier 2) bestätigt. Dass Arqit wirtschaftlich profitiert, belegt keine Tier-1/2-Quelle; der Kurssprung vom 3.12. (26,05 $) ist mit 16,23 $ weitgehend abgegeben, Insider verkauften am Spitzentag, und der Umsatz liegt bei rund 1 Mio. $ im Jahr."
  },
- "selbstkritik": "Aktuelle Aktienzahl und ATM-Nutzung seit März nicht direkt belegt; Cash heute nur fortgeschrieben (~44 Mio. $). Die Short-Quote stammt aus einer Tier-3-Zusammenfassung. Der 424B5-Eintrag bei quantisnow war nicht abrufbar. Nach dem 17.12. muss die Prüfung mit den geprüften Zahlen neu laufen."
+ "selbstkritik": "Aktuelle Aktienzahl und ATM-Nutzung seit März nicht direkt belegt; Cash heute nur fortgeschrieben (~44 Mio. $). Die Short-Quote stammt aus einer Tier-3-Zusammenfassung. Der 424B5-Eintrag bei quantisnow war nicht abrufbar. Nach dem 17.12. muss die Prüfung mit den geprüften Zahlen neu laufen. Aktualisierung 13.12.: Keine Unternehmensmeldung, keine Vorschau oder Konsensschätzung zu den Zahlen am 17.12. gefunden; neu nur Leihgebühr/Short-Daten aus einer Tier-3/4-Quelle. Scores unverändert (22)."
 }

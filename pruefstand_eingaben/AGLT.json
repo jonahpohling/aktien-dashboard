@@ -32,11 +32,13 @@
   },
   "p4_revisionen_news": {
    "punkte": 4,
-   "begruendung": "Seit der letzten Prüfung keine neue Unternehmensmeldung; der Sprung am 11.12. (+14 %) hat laut TokenPost keinen konkreten Auslöser. Bekannt: Citi Kaufen/8 $ (25.11., unter Kurs), BTIG Kaufen/12 $ (Anfang Dezember); Air-Force-Test über einen Auftrag an Asylon (3.12., Mehrmillionen-Auftrag an Asylon, nicht an Agility). Keine Schätzungshistorie, keine Short-Quote gefunden. Neue Führungsrollen (18.11.), erweiterte GXO-Vereinbarung, bezahlte Tests bei drei Industriekunden.",
+   "begruendung": "Seit der letzten Prüfung keine neue Unternehmensmeldung; der Sprung am 11.12. (+14 %) hat laut TokenPost keinen konkreten Auslöser. Bekannt: Citi Kaufen/8 $ (25.11., unter Kurs), BTIG Kaufen/12 $ (Anfang Dezember); Air-Force-Test über einen Auftrag an Asylon (3.12., Mehrmillionen-Auftrag an Asylon, nicht an Agility). Keine Schätzungshistorie, keine Short-Quote gefunden. Neue Führungsrollen (18.11.), erweiterte GXO-Vereinbarung, bezahlte Tests bei drei Industriekunden. Aktualisierung 13.12.: Citi hob das Kursziel am 10.12. von 8 auf 12 $ (Kaufen bestätigt, Begründung nicht veröffentlicht; GuruFocus). Den Sprung am 11.12. (+14 % auf 10,42 $) erklärt Yahoo/Barchart mit Positionierung vor dem Update am 16.12., nicht mit einer Unternehmensmeldung. Keine neuen Filings außer den bekannten Wiederverkaufs-Prospekten (S-1/A vom 16.11., 20,1 Mio. PIPE-Aktien, kein Erlös für Agility). Punkte unverändert, weil ein Kursziel nahe dem Kurs ohne Begründung kaum Information trägt.",
    "quellen": [
     "https://www.tokenpost.com/news/investing/73400",
     "https://www.stocktitan.net/news/AGLT/",
-    "https://www.ibtimes.com.au/agility-robotics-shares-rise-btig-buy-rating-1879652"
+    "https://www.ibtimes.com.au/agility-robotics-shares-rise-btig-buy-rating-1879652",
+    "https://www.gurufocus.com/news/9250990/aglt-price-target-raised-to-12-by-citigroup-buy-rating-maintained",
+    "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html"
    ]
   },
   "p5_makro_sektor": {
@@ -235,16 +237,42 @@
    "eingepreist": "ja",
    "kernaussage": "242,1 Mio. Aktien, 61,5 % Einlösungen, 20,1 Mio. ungesperrte PIPE-Aktien, 4,2 Mio. Optionsscheine zu 11,50 $, Umsatz 9M 2026 0,36 Mio. $, Nettoverlust 458,7 Mio. $.",
    "gegenargument": "Seite mit Affiliate-Links; Zahlen verweisen auf SEC-Filings, sind aber von mir nicht direkt im EDGAR-Original geprüft."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9250990/aglt-price-target-raised-to-12-by-citigroup-buy-rating-maintained",
+   "titel": "GuruFocus: Citi hebt AGLT-Kursziel auf 12 $ (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi (Kaplowitz) hebt das Ziel von 8 auf 12 $ und bestätigt Kaufen.",
+   "gegenargument": "Keine Begründung veröffentlicht; das neue Ziel liegt nur 15 % über dem Kurs, und der Artikel enthält einen inneren Widerspruch zum Kursniveau."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html",
+   "titel": "Barchart via Yahoo: Agility Robotics (AGLT) shares suddenly explode – here's why (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Der Anstieg um 14 % am 11.12. wird auf Positionierung vor dem Geschäftsupdate am 16.12. zurückgeführt, nicht auf eine Nachricht.",
+   "gegenargument": "Erklärung ist eine Vermutung; Positionierungskäufe kehren sich nach Ereignissen oft um."
   }
  ],
  "negativ_suche": [
   "Agility Robotics AGLT short seller OR lawsuit OR dilution OR offering OR downgrade",
   "Agility Robotics 10-Q September 30 2026 cash shares outstanding going concern",
-  "\"Agility Robotics\" stock December 2026 humanoid rally OR order OR contract news"
+  "\"Agility Robotics\" stock December 2026 humanoid rally OR order OR contract news",
+  "Agility Robotics short seller OR lawsuit OR \"class action\" OR offering OR warrants redemption (13.12.)",
+  "Agility Robotics AGLT stock December 2026 business update"
  ],
  "tipp_pruefung": {
   "these_status": "unbestaetigt",
   "kommentar": "Bestätigt: Notierung seit 5.11. (8-K), Tagesplus 14 % auf 10,42 $ am 11.12. (TokenPost, ohne Auslöser), Update-Call am 16.12. (Pressemitteilung). Nicht bestätigt bzw. überzeichnet: Die These nennt „feste“ Bestellungen über 300 Mio. $; laut Unternehmen sind sie an Meilensteine und Produktspezifikationen gebunden, laut GeekWire im Kern ein Dreijahresvertrag über 1.000 Roboter mit einem ungenannten Kunden – Umsatz entsteht frühestens ab 2027. Tipp-Quelle 2 (Wisevoter) ist Tier 4 und konnte nicht geladen werden; dass ein lohnendes Investment folgt, belegt keine unabhängige Quelle."
  },
- "selbstkritik": "Cash zum Jahresende und Verbrauch sind Schätzungen aus Zusammenfassungen, kein gelesenes Original-Filing. Das Update am 16.12. kann die Lage komplett ändern – die Prüfung ist nur bis dahin haltbar. Das gestrichene K.-o. (Going Concern) beruht auf einer Managementaussage im Prospekt; ohne es bleibt das Urteil wegen Bewertung, Ereignis und Lock-up dennoch „widersprochen“."
+ "selbstkritik": "Cash zum Jahresende und Verbrauch sind Schätzungen aus Zusammenfassungen, kein gelesenes Original-Filing. Das Update am 16.12. kann die Lage komplett ändern – die Prüfung ist nur bis dahin haltbar. Das gestrichene K.-o. (Going Concern) beruht auf einer Managementaussage im Prospekt; ohne es bleibt das Urteil wegen Bewertung, Ereignis und Lock-up dennoch „widersprochen“. Aktualisierung 13.12.: Neu sind nur Citis Zielanhebung auf 12 $ (10.12.) und die Einordnung des +14-%-Tages als Positionierung; keine Klagen, keine neue Kapitalmaßnahme gefunden. Scores unverändert (26). Der Lock-up-Auslöser (15 von 180 Tagen ≥ 12 $) rückt mit dem Kursanstieg näher."
 }

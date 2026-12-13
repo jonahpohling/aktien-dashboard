@@ -30,12 +30,14 @@
   },
   "p4_revisionen_news": {
    "punkte": 3,
-   "begruendung": "Halia-Kauf von RBC als ‚kluger Zukauf‘, von William Blair als passend, aber früh (Phase 2a) bewertet; die Aktie fiel am Ankündigungstag zunächst 1,8 %. Belastend: Finanzchef Elkins geht zum 1.3.2027, Forschungsleiter Plenge geht (8-K vom 4.12.), Leerink-Abstufung im Oktober, Sotyktu-Lupus-Studie verfehlt, Celgene-CVR-Klage (über 6 Mrd. $) läuft wieder. Laut Tier-4-Bericht erhöhte Put-Käufe vor den Milvexian-Daten (nur Warnsignal). Gemessene EPS-Revisionen und Short-Interest nicht gefunden.",
+   "begruendung": "Halia-Kauf von RBC als ‚kluger Zukauf‘, von William Blair als passend, aber früh (Phase 2a) bewertet; die Aktie fiel am Ankündigungstag zunächst 1,8 %. Belastend: Finanzchef Elkins geht zum 1.3.2027, Forschungsleiter Plenge geht (8-K vom 4.12.), Leerink-Abstufung im Oktober, Sotyktu-Lupus-Studie verfehlt, Celgene-CVR-Klage (über 6 Mrd. $) läuft wieder. Laut Tier-4-Bericht erhöhte Put-Käufe vor den Milvexian-Daten (nur Warnsignal). Gemessene EPS-Revisionen und Short-Interest nicht gefunden. Aktualisierung 13.12.: Beim ASH-Kongress am 12.12. zeigte die Phase-3-Studie EXCALIBER-RRMM für Iberdomid (Zenbexus) plus Daratumumab/Dexamethason eine mediane progressionsfreie Zeit von 42,1 gegenüber 19,7 Monaten (Hazard Ratio 0,49) bei rückfälligem Myelom (OncoDaily, Newzino). Das ist klar positiv und stützt die volle Zulassung (beschleunigte Zulassung seit 13.8.2026), war aber als Topline bereits im Oktober bekannt (OncLive, 8.10.) und dürfte weitgehend eingepreist sein; Kehrseite: schwere Neutropenien 81,6 % gegenüber 12,4 %. Keine neuen Analystenaktionen oder Milvexian-Nachrichten gefunden. Punkte unverändert.",
    "quellen": [
     "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
     "https://finviz.com/news/426478/bristol-myers-squibb-announces-planned-chief-financial-officer-transition",
     "https://www.fiercepharma.com/pharma/its-bms-vs-celgene-investors-again-after-us-appeals-court-ruling",
-    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208"
+    "https://www.tradingkey.com/news/market-movers/262340407-market-movers-bmy-20261208",
+    "https://oncodaily.com/hematology/iberdomide-multiple-myeloma-652101",
+    "https://onclive.com/view/iberdomide-plus-daratumumab-dexamethasone-yields-significant-pfs-benefit-in-r-r-myeloma"
    ]
   },
   "p5_makro_sektor": {
@@ -47,7 +49,7 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Binäres Ereignis ohne festes Datum: Topline-Daten zu LIBREXIA-STROKE (Milvexian, Schlaganfall-Vorbeugung) laut Management ‚bis Jahresende‘ (Bericht vom 4.12.), Vorhofflimmern-Studie im Q1 2027; das J&J-Studienportal (aktualisiert 10.12.) führt die Studie als laufend, Ergebnisse nicht verfügbar. Die Daten können also jeden Tag in den nächsten 13 Handelstagen kommen. Die Schwesterstudie LIBREXIA-ACS ist 2025 gescheitert; Bayers Asundexian ist für Schlaganfall bereits zugelassen. ASH-Kongress (12.–15.12.) mit über 90 BMS-Beiträgen, Kerndaten aber meist vorab bekannt. Prognose 2027 voraussichtlich Anfang Februar.",
+   "begruendung": "Binäres Ereignis ohne festes Datum: Topline-Daten zu LIBREXIA-STROKE (Milvexian, Schlaganfall-Vorbeugung) laut Management ‚bis Jahresende‘ (Bericht vom 4.12.), Vorhofflimmern-Studie im Q1 2027; das J&J-Studienportal (aktualisiert 10.12.) führt die Studie als laufend, Ergebnisse nicht verfügbar. Die Daten können also jeden Tag in den nächsten 13 Handelstagen kommen. Die Schwesterstudie LIBREXIA-ACS ist 2025 gescheitert; Bayers Asundexian ist für Schlaganfall bereits zugelassen. ASH-Kongress (12.–15.12.) mit über 90 BMS-Beiträgen, Kerndaten aber meist vorab bekannt. Prognose 2027 voraussichtlich Anfang Februar. Aktualisierung 13.12.: Bis zum Abend des 13.12. keine Milvexian-Topline-Meldung gefunden; ASH läuft noch bis 15.12.",
    "quellen": [
     "https://www.webull.com/news/16034147935544320",
     "https://www.jnjmedicalconnect.com/products/milvexian/medical-content/librexia-stroke-trial",
@@ -251,13 +253,51 @@
    "eingepreist": "ja",
    "kernaussage": "Teils KI-generierter Text nennt keinen konkreten Auslöser, sondern Patentsorgen, Führungswechsel und Put-Käufe vor Milvexian-Daten.",
    "gegenargument": "Ursachen sind Deutung ohne Beleg; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://oncodaily.com/hematology/iberdomide-multiple-myeloma-652101",
+   "titel": "OncoDaily: ASH 2026 – Iberdomid-Kombination verdoppelt progressionsfreie Zeit beim Myelom (12.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "EXCALIBER-RRMM (rund 800 Patienten): mediane PFS 42,1 vs. 19,7 Monate, Hazard Ratio 0,49; schwere Neutropenien 81,6 % vs. 12,4 %, schwere Infektionen 43,7 % vs. 21,2 %.",
+   "gegenargument": "Topline war seit Oktober bekannt; der Umsatzbeitrag im späteren Therapiestadium ersetzt nicht die Eliquis- und Opdivo-Erlöse, die ab 2027/28 wegfallen."
+  },
+  {
+   "url": "https://onclive.com/view/iberdomide-plus-daratumumab-dexamethasone-yields-significant-pfs-benefit-in-r-r-myeloma",
+   "titel": "OncLive: Iberdomid-Kombination mit signifikantem PFS-Vorteil (8.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Der PFS-Vorteil von EXCALIBER-RRMM wurde bereits im Oktober als Topline gemeldet.",
+   "gegenargument": "Belegt nur, dass die ASH-Daten keine Überraschung sind."
+  },
+  {
+   "url": "https://newzino.com/story/bristol-myers-squibb-s-zenbexus-meets-main-goal-in-phase-3-excaliber-rrmm-a42180",
+   "titel": "Newzino: Zenbexus-Triplett verdoppelt PFS (13.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bestätigt die PFS-Zahlen und nennt MRD-Negativität 40,3 % vs. 23,5 %.",
+   "gegenargument": "Aggregator mit in sich widersprüchlichen MRD-Zahlen; nur Bestätigung, fließt nicht positiv ins Urteil ein."
   }
  ],
  "negativ_suche": [
   "Bristol Myers Squibb stock December 2026 downgrade OR price target cut OR dividend",
   "Bristol Myers milvexian stroke data timing \"2027\" OR \"year-end\" December 2026",
-  "milvexian news December 2026"
+  "milvexian news December 2026",
+  "Bristol Myers Squibb downgrade OR \"price target\" OR lawsuit OR Cobenfy December 11 12 2026",
+  "Bristol Myers milvexian Librexia stroke topline results December 2026"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Der Termin der Milvexian-Daten ist unbekannt; das Platzhalterdatum 31.12. (Schätzung) liegt 13 Handelstage entfernt, sodass das Skript keine halbe Tranche erzwingt, obwohl die Daten auch morgen kommen könnten. Der Urteilswechsel auf ‚widersprochen‘ (48 Punkte) ist knapp und vor allem technisch und ereignisgetrieben, nicht fundamental. Bilanz, Buchung des Halia-Kaufs und Analystenkonsens 2027 nicht im Original geprüft; Citi-Kommentar zum Halia-Kauf nicht lesbar (Abrufgrenze)."
+ "selbstkritik": "Der Termin der Milvexian-Daten ist unbekannt; das Platzhalterdatum 31.12. (Schätzung) liegt 13 Handelstage entfernt, sodass das Skript keine halbe Tranche erzwingt, obwohl die Daten auch morgen kommen könnten. Der Urteilswechsel auf ‚widersprochen‘ (48 Punkte) ist knapp und vor allem technisch und ereignisgetrieben, nicht fundamental. Bilanz, Buchung des Halia-Kaufs und Analystenkonsens 2027 nicht im Original geprüft; Citi-Kommentar zum Halia-Kauf nicht lesbar (Abrufgrenze). Aktualisierung 13.12.: Neu sind nur die ASH-Daten zu Iberdomid (positiv, aber seit Oktober als Topline bekannt); keine Milvexian-Daten, keine Analystenaktionen. Scores unverändert (48) – das Urteil bleibt knapp unter 50 und hängt am Milvexian-Ergebnis."
 }
