@@ -31,7 +31,7 @@
   },
   "p4_revisionen_news": {
    "punkte": 3,
-   "begruendung": "Analysten gespalten: Goldman Sachs stufte am 3.12. auf Kaufen hoch (Ziel 1.100 statt 1.250 $, Knappheit bis Ende 2027), Bernstein am 7.12. auf Market Perform herab (Ziel 760 statt 1.300 $), Stifel und RBC senkten auf 1.000 $. Konsens für das Q1 (EPS rund 38 $, Umsatz rund 62 Mrd. $) liegt knapp über der eigenen Prognose. Die einzige neue Nachricht seit der letzten Prüfung ist die Kursbewegung im Sog der Broadcom-Zahlen; keine neuen Preisdaten von TrendForce gefunden. Aktualisierung 13.12.: Weitere Zielsenkungen bei bestätigtem Kaufvotum: Deutsche Bank (1.550→1.000 $), Citi (1.300→1.000 $), RBC (1.500→1.000 $) laut TipRanks (11.12., Einzeldaten ohne Datum). Q1-Konsens 38,29 $ EPS und 61,83 Mrd. $ Umsatz (TipRanks) – knapp über der Unternehmensprognose (38,15 $, 61,5 Mrd. $). Revisionsrichtung bei Kurszielen klar negativ, bei EPS stabil → weiter „gemischt“. Punkte unverändert.",
+   "begruendung": "Analysten gespalten: Goldman Sachs stufte am 3.12. auf Kaufen hoch (Ziel 1.100 statt 1.250 $, Knappheit bis Ende 2027), Bernstein am 7.12. auf Market Perform herab (Ziel 760 statt 1.300 $), Stifel und RBC senkten auf 1.000 $. Konsens für das Q1 (EPS rund 38 $, Umsatz rund 62 Mrd. $) liegt knapp über der eigenen Prognose. Die einzige neue Nachricht seit der letzten Prüfung ist die Kursbewegung im Sog der Broadcom-Zahlen; keine neuen Preisdaten von TrendForce gefunden. Aktualisierung 13.12.: Weitere Zielsenkungen bei bestätigtem Kaufvotum: Deutsche Bank (1.550→1.000 $), Citi (1.300→1.000 $), RBC (1.500→1.000 $) laut TipRanks (11.12., Einzeldaten ohne Datum). Q1-Konsens 38,29 $ EPS und 61,83 Mrd. $ Umsatz (TipRanks) – knapp über der Unternehmensprognose (38,15 $, 61,5 Mrd. $). Revisionsrichtung bei Kurszielen klar negativ, bei EPS stabil → weiter „gemischt“. Punkte unverändert. Aktualisierung 14.12.: Übers Wochenende keine neuen Unternehmensmeldungen gefunden; finviz (11.12.) nennt geführte Bruttomarge leicht rückläufig und Lagerbestand von 129 Tagen. Punkte unverändert.",
    "quellen": [
     "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/",
     "https://cryptobriefing.com/micron-stock-47-percent-below-high-earnings/",
@@ -49,11 +49,12 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 4 Handelstagen; am selben Tag EZB-Entscheid. Entscheidend sind der Ausblick auf das Q2 und die Bruttomarge (Prognose 86,25 % nach 87 %). Keine aktuellen Optionsdaten gefunden; bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % plausibel (eigene Einschätzung). Aktualisierung 13.12.: Optionsdaten jetzt gefunden, aber widersprüchlich: ±8,7 % (Investing.com, 10.12.) bzw. ±13,5 % / ±96 $ (TipRanks, 11.12. vorbörslich). Punkte unverändert.",
+   "begruendung": "Quartalszahlen am 17.12. nach US-Börsenschluss, also in 4 Handelstagen; am selben Tag EZB-Entscheid. Entscheidend sind der Ausblick auf das Q2 und die Bruttomarge (Prognose 86,25 % nach 87 %). Keine aktuellen Optionsdaten gefunden; bei einer Tagesschwankung von 6,3 % sind Kurssprünge von 10–15 % plausibel (eigene Einschätzung). Aktualisierung 13.12.: Optionsdaten jetzt gefunden, aber widersprüchlich: ±8,7 % (Investing.com, 10.12.) bzw. ±13,5 % / ±96 $ (TipRanks, 11.12. vorbörslich). Punkte unverändert. Aktualisierung 14.12.: Konsens Q1 GJ 2027 laut finviz (11.12.) EPS 38,28 $ bei Umsatz 62,04 Mrd. $; Micron-Spanne EPS 37,15–39,15 $, Umsatz 60–63 Mrd. $; „Flüsterschätzung“ 39,86 $ liegt über der eigenen Spanne – die Messlatte ist also hoch. Zahlen am 17.12. nach US-Schluss (3 Handelstage) → höchstens halbe Tranche.",
    "quellen": [
     "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it",
     "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850",
-    "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings"
+    "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings",
+    "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom"
    ]
   },
   "p7_datenlage": {
@@ -244,6 +245,18 @@
    "eingepreist": "ja",
    "kernaussage": "Optionen erwarteten am 10.12. eine Bewegung von rund ±8,7 % nach den Zahlen.",
    "gegenargument": "Widerspricht der TipRanks-Angabe vom Folgetag; Laufzeit der zugrunde gelegten Optionen unklar."
+  },
+  {
+   "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
+   "titel": "Micron's whisper sits above its own guidance (finviz, 11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die inoffizielle Markterwartung für den Gewinn je Aktie liegt über der oberen Hälfte von Microns eigener Prognose, während Lagerbestände steigen.",
+   "gegenargument": "Flüsterschätzungen sind unsystematisch erhoben; ein Übertreffen kann trotzdem verkauft werden, wenn der Ausblick den Preisgipfel andeutet."
   }
  ],
  "negativ_suche": [
@@ -251,7 +264,8 @@
   "Micron options implied move Q1 fiscal 2027 earnings",
   "TrendForce December 2026 DRAM contract prices HBM4 price 1Q27",
   "Micron downgrade memory prices peak DRAM December 2026",
-  "Micron options implied move earnings December 17 analyst price target"
+  "Micron options implied move earnings December 17 analyst price target",
+  "Micron earnings preview December 17 2026 downgrade"
  ],
  "tipp_pruefung": null,
  "selbstkritik": "Seit der letzten Prüfung keine neuen Fundamentaldaten; der Kurs hat sich nur im Sog der Broadcom-Zahlen erholt. Keine aktuellen Optionsdaten und keine Dezember-Preisdaten von TrendForce gefunden; der Webnews-Artikel von fool.com (Micron +7 % am 11.12.) war nicht abrufbar. Die Gewinne 2028/29 sind Annahmen. Aktualisierung 13.12.: Keine Unternehmensmeldung am Wochenende; neu sind Optionsdaten (±8,7–13,5 %), der Q1-Konsens (38,29 $) und weitere Zielsenkungen auf 1.000 $. Korrigiert: Die Vorlage lag mit x = 0,74 unter der Kalibrierungsgrenze; ein Tail-Szenario (voller Zyklusabschwung, 200 $, 7 %) ergänzt – x jetzt 0,93. Scores unverändert (49)."

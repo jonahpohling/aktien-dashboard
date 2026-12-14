@@ -1,0 +1,240 @@
+{
+ "symbol": "AAPL",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Apple ist ein sehr starkes Unternehmen, aber mit dem 36-Fachen des erwarteten Gewinns teuer, während steigende Speicherchip-Preise die Marge drücken – jetzt nicht kaufen, sondern deutlich tiefere Kurse abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 11.12.: 338,65 $, 9,6 % über der steigenden 200-Tage-Linie (308,96 $), aber unter der 50-Tage-Linie (345,97 $); Wochentiefs steigen (305,70 → 333,44 → 342,11 $), Tagestiefs nicht – der Kurs hat das Tief vom 4.12. (345,87 $) unterschritten. Rund 6 % unter dem 52-Wochen-Hoch (360,83 $). Relative Stärke sehr gut (3 Monate +5,9 %, +26,5 Punkte vs. Tech-Sektor im Dashboard). Schwankung 22,2 % p. a., unter dem 1-Jahres-Mittel (24,7 %). Langfristtrend intakt, kurzfristig Schwäche nach heißen Inflationsdaten (−3,1 % am 10.12.).",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "KGV 37,7, Forward-KGV 36,0 (Dashboard) gegenüber 20,4 im Tech-Median; laut Trefis lag das Multiple Ende September höher als an 37 von 40 Quartalsenden seit 2016, laut Finimize nahe dem oberen Ende der 15-Jahres-Spanne. Konsens-EPS GJ 2027 rund 9,6 $ (abgeleitet: Oppenheimer 8,91 $ liegt laut Finimize 7 % darunter), TD Cowen 9,75 $ für 2027. Bei 7–10 % Gewinnwachstum PEG > 3. Rückrechnung: Selbst 10 % Gewinnwachstum über 5 Jahre bei Endmultiple 25 ergeben rund 380 $ in 5 Jahren – kaum Puffer bei heute 339 $.",
+   "quellen": [
+    "https://finimize.com/content/apples-2027-earnings-forecast-just-got-a-reality-check",
+    "https://stocktwits.com/news-articles/markets/equity/apple-2027-growth-outlook-faces-scrutiny-analysts-see-i-phone-upside-flag-services-slowdown-and-margin-risks/cNGXBwIR9dP",
+    "https://www.trefis.com/articles/630152/what-could-derail-apple-stock-near-its-high/2026-12-01"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 16,
+   "begruendung": "GJ 2026 (bis 26.9.): Rekordumsatz 479 Mrd. $; Q4 Umsatz 114,5 Mrd. $ (+12 %), EPS 2,10 $ (+14 %, inkl. 0,05 $ Zoll-Rückerstattung), Bruttomarge 47,9 % (davon ca. 1 Punkt Zoll-Rückerstattung). Operativer Cashflow 28 Mrd. $ und Ausschüttung 28 Mrd. $ im Quartal; Aktienzahl sinkt durch Rückkäufe. Abzug: Bruttomarge für das Dezemberquartal auf 45–46 % geführt, weil Speicherpreise ‚beispiellos‘ steigen; Kaufverpflichtungen auf 89,7 Mrd. $ erhöht; iPhone gut die Hälfte des Umsatzes; Hardware-Marge nur 37,2 %.",
+   "quellen": [
+    "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results",
+    "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/",
+    "https://www.techeconomy.ng/apple-shares-fall-memory-chip-costs-profit-margins",
+    "https://www.trefis.com/articles/630152/what-could-derail-apple-stock-near-its-high/2026-12-01"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Nach Q4 (3.11.) gemischt: Argus 375 → 400 $, UBS 296 → 340 $ (Neutral), Barclays 245 → 261 $ (Underweight); Goldman 390 → 380 $, TD Cowen 400 → 390 $, Morgan Stanley 355 → 350 $ und senkte EPS GJ 2027. Oppenheimer liegt beim EPS GJ 2027 7 % unter Konsens. Dienste-Wachstum unter 10 % (Prognose 8–9 %). Short-Interest niedrig: 0,99 % des Streubesitzes, 3,4 Tage zum Eindecken (Stichtag 30.10., +10 % gegenüber 15.10.). Insiderdaten nicht geprüft.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/apple-2027-growth-outlook-faces-scrutiny-analysts-see-i-phone-upside-flag-services-slowdown-and-margin-risks/cNGXBwIR9dP",
+    "https://finimize.com/content/apples-2027-earnings-forecast-just-got-a-reality-check",
+    "https://longbridge.com/news/305991817"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Fed hat am 9.12. die Zinsen erhöht, US-Inflation November 3,7 %, Renditen steigen – schlecht für hoch bewertete Megacaps; Apple fiel am 10.12. um 3,1 %. Speicherknappheit durch KI-Nachfrage verteuert Geräte: Smartphone-Auslieferungen weltweit im Q3 −22 % gegenüber Vorjahr (Counterpoint laut Benzinga). Apple fiel in vier von fünf Schocks seit 2022 stärker als der S&P 500 (Trefis). Dollar-Risiko für Euro-Anleger (EUR/USD 1,082). Megacap ist stark in Indizes und Fonds übergewichtet (Crowded Trade).",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
+    "https://www.trefis.com/articles/630152/what-could-derail-apple-stock-near-its-high/2026-12-01",
+    "https://www.techeconomy.ng/apple-shares-fall-memory-chip-costs-profit-margins"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "begruendung": "Kein binäres Ereignis absehbar; nächste Quartalszahlen (Dezemberquartal) voraussichtlich Ende Januar 2027 (Termin geschätzt). Nach den Q4-Zahlen fiel die Aktie trotz Umsatzplus um rund 4 % wegen der Margenprognose – Hinweis, dass die Marge das Kursthema ist.",
+   "quellen": [
+    "https://www.techeconomy.ng/apple-shares-fall-memory-chip-costs-profit-margins"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Apple-Pressemitteilung zu Q4 im Original (Tier 1); Kursziele und Margenprognose über mehrere unabhängige Tier-3-Quellen konsistent. Lücken: Konsens-EPS GJ 2027 nur abgeleitet; Rückkaufvolumen GJ 2026 und Aktienzahl nicht primär geprüft; 10-K nicht gelesen; nur 56 Tageskurse.",
+   "quellen": [
+    "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results",
+    "https://stocktwits.com/news-articles/markets/equity/apple-2027-growth-outlook-faces-scrutiny-analysts-see-i-phone-upside-flag-services-slowdown-and-margin-risks/cNGXBwIR9dP"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Apples Burggraben (Ökosystem, Wechselkosten, Marke, 2+ Mrd. Geräte) ist intakt, und eigene Chips geben Kostenvorteile. Wachstum kommt aber vor allem aus Preiserhöhungen und Diensten, deren Wachstum unter 10 % gefallen ist. Offene Fragen: KI-Assistent (Siri) braucht teure Rechenleistung, die Google-Suchzahlungen bleiben regulatorisch angreifbar, und das iPhone wird durch Speicherpreise teurer. Unter CEO John Ternus (seit 2026) bleibt die Kapitalrückgabe hoch. In 5 Jahren spricht viel für ein stabiles Geschäft – aber wenig für einen dauerhaft höheren Bewertungsaufschlag.",
+ "pre_mortem": [
+  "Speicherpreise steigen weiter, Bruttomarge fällt Richtung 43–44 %, EPS 2027 sinkt unter Vorjahr; Markt senkt das KGV von 36 auf 25",
+  "Zinsanstieg und Rotation aus Megacaps wie 2022 (−28 %) – hohe Bewertung bietet keinen Schutz",
+  "iPhone-Nachfrage bricht nach Preiserhöhungen ein (Smartphone-Markt −22 %), Dienste wachsen nur noch mittel einstellig"
+ ],
+ "bull_bedingungen": [
+  "Speicherpreise stabilisieren sich 2027, Bruttomarge wieder ≥ 47 %",
+  "iPhone-18-Zyklus und KI-Funktionen treiben ein Upgrade-Jahr trotz höherer Preise",
+  "Dienste beschleunigen wieder auf ≥ 10 % Wachstum",
+  "Zinsen fallen wieder, Markt akzeptiert weiter KGV um 36"
+ ],
+ "gegenthese": "Apple wird zum höchsten Multiple seit einem Jahrzehnt gehandelt, während die Marge wegen Speicherpreisen bereits sinkt und die Dienste langsamer wachsen – das Gewinnwachstum von 7–10 % rechtfertigt kein KGV von 36. In einem Umfeld steigender Zinsen fiel Apple zuletzt regelmäßig stärker als der Markt.",
+ "kill_kriterien": [
+  "Bruttomargen-Prognose für das Märzquartal unter 45 % bei den Zahlen Ende Januar",
+  "Schlusskurs unter 333,40 $ (Wochentief 2.10.) und danach unter 309 $ (200-Tage-Linie)",
+  "Weitere Senkungen der EPS-Schätzungen GJ 2027 um mehr als 5 %",
+  "Gerichtliche oder regulatorische Einschränkung der Google-Suchzahlungen"
+ ],
+ "bias_check": "Gefahr von Qualitätsbias (‚Apple ist immer ein guter Kauf‘) und Recency (+26 % im Jahr 2026 bis 9.12.). Die gute relative Stärke ändert nichts an der Bewertung. Motley-Fool-Artikel aus den Dashboard-News nicht berücksichtigt.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-28",
+  "typ": "Quartalszahlen",
+  "kurz": "Q1-Zahlen GJ 2027",
+  "titel": "Zahlen zum Dezemberquartal (Q1 GJ 2027) – Termin nicht bestätigt, Apple berichtet üblicherweise Ende Januar",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 244.4,
+   "annahmen": {
+    "eps_ntm": 9.4,
+    "multiple": "KGV 26",
+    "umsatz_wachstum": "+2 %",
+    "eurusd": 1.082,
+    "hinweis": "EPS je Aktie in 12 Monaten (≈ GJ 2028 vorausschauend) unter Konsens wegen Margendruck; Rückkäufe senken die Aktienzahl um ca. 2–3 % p. a. (Schätzung), keine Verwässerung"
+   },
+   "ausloeser": "Speichermarge drückt den Gewinn, Zinsen steigen weiter, Markt bewertet Apple wie 2022.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 51,
+   "kursziel": 329.6,
+   "annahmen": {
+    "eps_ntm": 10.3,
+    "multiple": "KGV 32",
+    "umsatz_wachstum": "+6 %",
+    "eurusd": 1.082,
+    "hinweis": "Konsens-EPS GJ 2027 ca. 9,6 $ (abgeleitet) plus rund 7 % Wachstum für das vorausschauende Jahr; leichte Multiple-Normalisierung von 36 auf 32"
+   },
+   "ausloeser": "Gewinne wachsen moderat, Marge stabilisiert sich bei 45–46 %, Bewertung kühlt leicht ab.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 396.0,
+   "annahmen": {
+    "eps_ntm": 11.0,
+    "multiple": "KGV 36",
+    "umsatz_wachstum": "+10 %",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Starker iPhone-18-Zyklus, KI-Siri überzeugt, Speicherpreise sinken, Markt hält das hohe KGV.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; sehr liquide, Spread üblicherweise unter 0,1 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,27 $ (zuletzt gezahlt 16.11.2026), Rendite rund 0,3 %; unwesentlich für die Rendite. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results",
+   "titel": "Apple meldet Q4-Ergebnis GJ 2026 (Newsroom)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 114,5 Mrd. $ (+12 %), EPS 2,10 $ (+14 %, inkl. Zoll-Rückerstattung), GJ-Umsatz 479 Mrd. $, Dividende 0,27 $.",
+   "gegenargument": "Die Zoll-Rückerstattung schönt Marge und EPS einmalig."
+  },
+  {
+   "url": "https://www.techeconomy.ng/apple-shares-fall-memory-chip-costs-profit-margins",
+   "titel": "Apple-Aktie fällt wegen Speicherkosten und Margenprognose (3.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bruttomarge im Dezemberquartal 45–46 % nach 47,9 %, Speicherpreise steigen laut CEO weiter; Aktie −4 %.",
+   "gegenargument": "Apple hat Preise erhöht und Lieferverträge gesichert, was die Wirkung dämpfen kann."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/apple-2027-growth-outlook-faces-scrutiny-analysts-see-i-phone-upside-flag-services-slowdown-and-margin-risks/cNGXBwIR9dP",
+   "titel": "Stocktwits: Analysten zu Apples Wachstum 2027 (3.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele gemischt angepasst (Argus 400 $, Barclays 261 $); Umsatzprognose Dezemberquartal +7–10 %, Dienste-Wachstum 8–9 %.",
+   "gegenargument": "Fast alle Häuser bleiben bei Kaufen; die Spanne der Ziele zeigt eher Bewertungs- als Geschäftszweifel."
+  },
+  {
+   "url": "https://finimize.com/content/apples-2027-earnings-forecast-just-got-a-reality-check",
+   "titel": "Finimize: Oppenheimer – Realitätscheck für Apples Gewinn 2027 (2.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Oppenheimer erwartet für GJ 2027 nur 8,91 $ EPS, 7 % unter Konsens, und sieht das KGV nahe dem 15-Jahres-Hoch.",
+   "gegenargument": "Einzelne vorsichtige Schätzung; die Q4-Zahlen fielen danach besser aus."
+  },
+  {
+   "url": "https://www.trefis.com/articles/630152/what-could-derail-apple-stock-near-its-high/2026-12-01",
+   "titel": "Trefis: Was Apple nahe dem Hoch entgleisen lassen könnte (1.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bewertung und Nettomarge auf Rekordniveau, Speicherknappheit begrenzt Mac/iPad-Absatz; Apple fiel in Schocks meist stärker als der Markt.",
+   "gegenargument": "Historische Drawdowns sagen wenig über den Zeitpunkt des nächsten."
+  },
+  {
+   "url": "https://longbridge.com/news/305991817",
+   "titel": "Apple Short-Interest steigt nach Q4 (18.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "144,8 Mio. Aktien leerverkauft (0,99 % des Streubesitzes, 3,4 Tage), +10 % in zwei Wochen.",
+   "gegenargument": "Absolut sehr niedriges Niveau, kein Hinweis auf gezielte Short-Kampagne."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
+   "titel": "Benzinga: Was ist los mit der Apple-Aktie? (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "−3,1 % am 10.12. nach Inflation von 3,7 % und Fed-Erhöhung; Smartphone-Auslieferungen im Q3 laut Counterpoint −22 %.",
+   "gegenargument": "Marktweiter Ausverkauf, kein Apple-spezifisches Problem; Apple gewinnt Anteile bei Smartphone-Chips."
+  }
+ ],
+ "negativ_suche": [
+  "Apple stock December 2026 analyst price target downgrade",
+  "Apple short interest December 2026 AAPL",
+  "Apple DOJ antitrust OR Google search payment OR App Store ruling news December 2026",
+  "Apple stock memory chip costs margin iPhone 18 2027 analysts December 2026"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Konsens-EPS GJ 2027 nur aus der Oppenheimer-Abweichung abgeleitet (ca. 9,6 $), nicht direkt gelesen; 10-K, Rückkaufvolumen und Insiderdaten nicht geprüft; Stand der Google-Kartellverfahren nicht aktuell verifiziert (nur Suchergebnisse aus Februar). Szenario-EPS sind Schätzungen. Der Termin der Januar-Zahlen ist geschätzt."
+}

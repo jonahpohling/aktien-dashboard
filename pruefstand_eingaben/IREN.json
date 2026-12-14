@@ -1,0 +1,316 @@
+{
+ "symbol": "IREN",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: IREN hat echte Verträge mit Microsoft und anderen, aber dem 15-Mrd.-$-Ausbauplan fehlen noch rund 6 Mrd. $, die Aktienzahl ist binnen eines Jahres um die Hälfte gestiegen und die Aktie liegt 70 % unter der fallenden 200-Tage-Linie ohne Bodenbildung.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 0,
+   "begruendung": "Schluss 11.12.: 12,06 $ (−12,2 % am Tag), 69,6 % unter der fallenden 200-Tage-Linie (39,73 $; Steigung −6,3 %) und weit unter der 50-Tage-Linie (22,70 $). Tiefere Tiefs in Wochen- und Tageskursen; Kurs nur knapp über dem 52-Wochen-Tief (11,34 $) bzw. dem Schlusstief vom 20.11. (11,82 $). 3 Monate −72 %, 6 Monate −80 %, rund 50 Pp. schwächer als der KI-Sektor. Volatilität 125 % p. a. über dem Jahresmittel (102 %) – steigende Schwankung im Abwärtstrend. Technisch ‚fallendes Messer‘.",
+   "quellen": [
+    "https://unusualwhales.com/news/iren-stock-falls-early-trading-2026-12-11"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Kein KGV (Verlust; Q1 FY27 −263 Mio. $). Börsenwert 5,12 Mrd. $ + Nettoschulden 4,43 Mrd. $ (30.9.) ≈ 9,6 Mrd. $ Unternehmenswert, also rund 2,4-fach auf das angepeilte Jahresumsatz-Niveau von 4 Mrd. $ (ab Jan./Feb. 2027). Das wirkt billig, aber die Nettoschulden steigen mit 15 Mrd. $ restlichen Investitionen im Geschäftsjahr 2027 deutlich; mit geschätzt ~12 Mrd. $ Nettoschulden läge das Multiple bei ~4 (Schätzung). GPU-Hardware muss in 4–6 Jahren ersetzt werden – Umsatz-Multiples unterschätzen diesen Kapitalbedarf.",
+   "quellen": [
+    "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html",
+    "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000066/iren-20260930.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "begruendung": "Q1 FY27 (bis 30.9.): Umsatz 228 Mio. $ (+66 % zum Vorquartal), KI-Cloud 200 Mio. $ mit 86 % Bruttomarge, bereinigtes EBITDA 66 Mio. $, operativer Cashflow 529 Mio. $ (inkl. Vorauszahlungen). Cash 3,52 Mrd. $ plus 2,26 Mrd. $ gebunden; Finanzschulden inkl. Leasing 10,2 Mrd. $ (Wandelanleihen 3,0 Mrd. $ im Vorquartal). Investitionsverpflichtungen 18,9 Mrd. $. Verwässerung: 282,9 Mio. Aktien (30.9.2025) → 424,4 Mio. (30.10.2026) = +50 %; im Q1 12,3 Mio. Aktien über das ATM-Programm (541 Mio. $). Kundenkonzentration: drei Kunden 28 %/24 %/18 % des Umsatzes. Kein Going-Concern-Hinweis; Management sieht 12 Monate gedeckt.",
+   "quellen": [
+    "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html",
+    "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000066/iren-20260930.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Ziel von über 4 Mrd. $ Jahresumsatz-Rate von Jahresende auf Januar, evtl. Ende Februar 2027 verschoben (Designänderung auf Kundenwunsch, Lieferanten). B. Riley senkte das Kursziel 64 → 50 $ und das EBITDA FY27 von 1,85 auf 1,16 Mrd. $ (30.11.); JPMorgan senkte ebenfalls. Leerverkauft 129,1 Mio. Aktien ≈ 27,1 % (zweite Novemberhälfte, Schwab 11.12.), +12 % zur Vorperiode. Konsensziel 56,50 $ (11 Analysten, 26.11.) – weit über Kurs, aber nachlaufend.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/iren-stock-falls-pre-market-213629533.html",
+    "https://www.schwab.com/learn/story/short-interest-monitor-ai-landlords",
+    "https://www.tipranks.com/news/iren-stock-is-down-66-ytd-why-analysts-still-see-340-upside-ahead",
+    "https://unusualwhales.com/news/iren-stock-falls-ai-infrastructure-selloff-openai-report-2026-12-07"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 2,
+   "begruendung": "Neocloud-Sektor unter Druck: Bloomberg Intelligence senkte am 7.12. die Investitionsprognose für Neoclouds/Rechenzentren 2027–2030 um rund 40 % (Tipp-Quelle, Seite nicht abrufbar); WSJ-Bericht, OpenAI verfehle interne Umsatzziele (7.12.); Finanzierungssorgen bei KI-Rechenzentren (Sektornews 14.12.). Management: ‚Kapitalmärkte sind selektiver geworden‘. Zinsrisiko für schuldenfinanzierte Projekte; Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://unusualwhales.com/news/iren-stock-falls-ai-infrastructure-selloff-openai-report-2026-12-07",
+    "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Meilenstein 4 Mrd. $ Umsatz-Rate im Januar/Februar 2027 – weitere Verschiebung wäre kursrelevant. Zahlen Q2 FY27 voraussichtlich Anfang Februar 2027 (Datum nicht bestätigt, Schätzung). Jederzeit möglich: Finanzierungsmeldungen (Aktien, Wandelanleihen) für die 6-Mrd.-$-Lücke – binär für die Verwässerung.",
+   "quellen": [
+    "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html",
+    "https://unusualwhales.com/news/iren-stock-falls-early-trading-2026-12-11"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Zahlen aus Pressemitteilung und 10-Q (Tier 1): Aktienzahl, ATM, Schulden, Kundenkonzentration. Lücken: 10-Q nur zu 40 % gelesen (Folgeereignisse, Wandelanleihe-Details fehlen), Microsoft-Anteil am Umsatz nicht benannt, Konsens-Revisionen nur über Einzelanalysten, Yahoo-Artikel zur BI-Prognose nicht abrufbar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000066/iren-20260930.htm",
+    "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 70 % unter fallender 200-Tage-Linie, keine höheren Tiefs, Schätzungen/Kursziele werden gesenkt"
+ ],
+ "langfrist": "IREN besitzt über 5 GW gesicherte Stromanschlüsse und baut daraus ein KI-Cloud-Geschäft mit Großkunden (Microsoft-Vertrag über fünf Jahre, laut Berichten 9,7 Mrd. $, Auftragsbestand 20,3 Mrd. $, rund zwei Drittel mit Investment-Grade-Kunden). Strom und Netzanschluss sind ein knapper Rohstoff – ein echter Vorteil. Dagegen: Das Modell ist extrem kapitalintensiv, GPUs veralten schnell, wenige Kunden dominieren, und der Erfolg hängt davon ab, dass die KI-Investitionswelle der Großkonzerne anhält. In fünf Jahren entscheidet, ob IREN Verträge zu guten Preisen verlängert oder auf teuren, veralteten Chips sitzt.",
+ "pre_mortem": [
+  "Finanzierungslücke wird nur über massive Aktienausgabe zu Tiefstkursen geschlossen (weitere +20–30 % Aktien)",
+  "Weitere Verzögerungen bei Horizon 2–4 bzw. ein Großkunde reduziert oder verschiebt Abnahme",
+  "KI-Investitionsflaute (OpenAI-Finanzierung, Hyperscaler kürzen) drückt Neocloud-Bewertungen weiter"
+ ],
+ "bull_bedingungen": [
+  "4-Mrd.-$-Umsatzrate bis spätestens Februar 2027 erreicht",
+  "6-Mrd.-$-Lücke über Kundenvorauszahlungen/Projektkredite ohne große Verwässerung geschlossen",
+  "KI-Sektorstimmung dreht",
+  "Neue Großverträge mit Investment-Grade-Kunden"
+ ],
+ "gegenthese": "IREN ist ein hoch verschuldeter GPU-Vermieter, dessen Ausbau ohne weitere Milliarden an Eigen- oder Fremdkapital nicht fertig wird; jeder Finanzierungsschritt zu heutigen Kursen verwässert massiv. Der Markt preist das Risiko einer Finanzierungsklemme ein, und es gibt keinen Beleg, dass sie gelöst ist.",
+ "kill_kriterien": [
+  "Schlusskurs unter 11,34 $ (52-Wochen-Tief)",
+  "Neue Aktienausgabe oder Wandelanleihe mit > 10 % Verwässerung",
+  "4-Mrd.-$-Umsatzrate nicht bis Ende Februar 2027 erreicht",
+  "Positiv: Finanzierung der Lücke ohne Aktien und höheres Tief über 13,27 $"
+ ],
+ "bias_check": "Ankereffekt: Konsensziel 56,50 $ und das Kurshoch von 70,71 $ lassen 12 $ ‚billig‘ wirken. Gegengeprüft mit Verwässerung (+50 %) und Schuldenanstieg. Gegen Pessimismus-Bias: operativer Cashflow ist positiv und die Verträge sind real (Horizon 1 an Microsoft übergeben).",
+ "naechstes_ereignis": {
+  "datum": "2027-02-05",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q2 FY27",
+  "titel": "Q2 FY27 – Datum nicht bestätigt (Schätzung); vorher Meilenstein 4 Mrd. $ Umsatzrate (Jan./Feb. 2027)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 2.7,
+   "annahmen": {
+    "umsatz": "Umsatzrate 3,0 Mrd. $ (Verzögerungen, Kundenverlust)",
+    "marge": "EBITDA-Marge ~50 %",
+    "eps": "negativ",
+    "multiple": "EV/Umsatzrate 3,8",
+    "aktienanzahl": "520 Mio. (+23 %, Notfinanzierung)",
+    "nettoverschuldung": "~10 Mrd. $ (Ausbau gekürzt)",
+    "eurusd": 1.082,
+    "rechnung": "3,0 × 3,8 = 11,4 − 10,0 = 1,4 Mrd. $ / 520 Mio. ≈ 2,70 $"
+   },
+   "ausloeser": "Finanzierungsklemme, Abschreibungen auf GPUs, Kunde springt ab.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 8.0,
+   "annahmen": {
+    "umsatz": "Umsatzrate 4,0 Mrd. $",
+    "marge": "EBITDA-Marge ~60 %",
+    "eps": "negativ",
+    "multiple": "EV/Umsatzrate 4,0",
+    "aktienanzahl": "500 Mio. (+18 %)",
+    "nettoverschuldung": "~12 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "4,0 × 4,0 = 16,0 − 12,0 = 4,0 Mrd. $ / 500 Mio. ≈ 8,00 $"
+   },
+   "ausloeser": "Ziel erreicht, aber Lücke über teure Aktienausgabe geschlossen; Sektor bleibt ungeliebt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 13.3,
+   "annahmen": {
+    "umsatz": "Umsatzrate 4,5 Mrd. $",
+    "marge": "EBITDA-Marge ~65 %",
+    "eps": "um null",
+    "multiple": "EV/Umsatzrate 4,2",
+    "aktienanzahl": "480 Mio. (+13 %)",
+    "nettoverschuldung": "~12,5 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "4,5 × 4,2 = 18,9 − 12,5 = 6,4 Mrd. $ / 480 Mio. ≈ 13,30 $"
+   },
+   "ausloeser": "Horizon 2–4 laufen bis Mitte 2027 an, Finanzierung überwiegend über Vorauszahlungen und Projektkredite.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 36.7,
+   "annahmen": {
+    "umsatz": "Umsatzrate 5,5 Mrd. $",
+    "marge": "EBITDA-Marge ~70 %",
+    "eps": "positiv",
+    "multiple": "EV/Umsatzrate 5,5",
+    "aktienanzahl": "470 Mio. (+11 %)",
+    "nettoverschuldung": "~13 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "5,5 × 5,5 = 30,25 − 13,0 = 17,25 Mrd. $ / 470 Mio. ≈ 36,70 $"
+   },
+   "ausloeser": "Neue Großverträge, KI-Stimmung dreht, Short-Eindeckung bei 27 % Leerverkaufsquote.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Tradegate und Lang & Schwarz handelbar (nicht einzeln geprüft); bei 125 % Volatilität Spread außerhalb der US-Handelszeit oft > 1 % – Order nur 15:30–22:00 Uhr.",
+ "erwartete_haltedauer": "12 Monate oder länger (Finanzierung und Ausbau 2027 müssen erst gelingen)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html",
+   "titel": "IREN: Ergebnisse Q1 FY27 (GlobeNewswire, 5.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "KI-Cloud-Umsatz verdreifacht auf 200 Mio. $, Auftragsbestand 20,3 Mrd. $, aber 4-Mrd.-$-Ziel verschoben und 6 Mrd. $ des 15-Mrd.-$-Ausbaus nicht finanziert.",
+   "gegenargument": "Unternehmensaussagen zu ‚voll finanziert‘ und Zeitplan sind eigennützig; Ziel wurde bereits einmal verschoben."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000066/iren-20260930.htm",
+   "titel": "IREN 10-Q zum 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "424,4 Mio. Aktien (30.10.2026) nach 282,9 Mio. ein Jahr zuvor; ATM 12,3 Mio. Aktien im Quartal; Schulden 9,9 Mrd. $ + Leasing; drei Kunden mit 70 % Umsatz.",
+   "gegenargument": "Kein Going-Concern-Hinweis – Liquidität für 12 Monate laut Management gesichert."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-falls-pre-market-213629533.html",
+   "titel": "Yahoo/TipRanks: B. Riley senkt Kursziel um 22 % (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ziel 64 → 50 $, EBITDA-Schätzung Q2 FY27 von 222 auf 57 Mio. $ gesenkt wegen Microsoft-Designänderungen.",
+   "gegenargument": "Kaufempfehlung bleibt; Analyst sieht Beziehung zu Microsoft gefestigt."
+  },
+  {
+   "url": "https://www.schwab.com/learn/story/short-interest-monitor-ai-landlords",
+   "titel": "Charles Schwab: Short Interest Monitor ‚AI Landlords‘ (11.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "129,1 Mio. Aktien leerverkauft (27,1 %), +12,1 %, 1,4 Tage zum Eindecken.",
+   "gegenargument": "Wenige Tage zum Eindecken – hohe Quote kann bei guten Nachrichten einen Short-Squeeze auslösen."
+  },
+  {
+   "url": "https://unusualwhales.com/news/iren-stock-falls-ai-infrastructure-selloff-openai-report-2026-12-07",
+   "titel": "Unusual Whales: IREN fällt nach OpenAI-Bericht (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "WSJ: OpenAI verfehlt interne Q4-Umsatzziele; Neocloud-Werte fallen, IREN −8 %.",
+   "gegenargument": "Sektorbewegung, nicht firmenspezifisch."
+  },
+  {
+   "url": "https://unusualwhales.com/news/iren-stock-falls-early-trading-2026-12-11",
+   "titel": "Unusual Whales: IREN fällt am 11.12.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "−9 bis −12 % ohne konkrete Meldung; Monat −40 %.",
+   "gegenargument": "Ursache unklar – könnte reine Sektorrotation sein."
+  },
+  {
+   "url": "https://www.tipranks.com/news/iren-stock-is-down-66-ytd-why-analysts-still-see-340-upside-ahead",
+   "titel": "TipRanks: IREN −66 % seit Jahresbeginn – Analysten sehen 340 % Potenzial (26.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsensziel 56,50 $ von 11 Analysten (8 Kaufen, 3 Halten); Risiken: Finanzierungslücke, Nvidia-Turbulenzen, politischer Widerstand gegen Rechenzentren.",
+   "gegenargument": "Kursziele hinken dem Kurs hinterher und werden gerade gesenkt."
+  },
+  {
+   "url": "https://koalagains.com/daily-top-movers/top-losers/details/55f7b3ac-6c83-4800-85d9-f8599c42ddab",
+   "titel": "KoalaGains: Warum IREN am 20.11.2026 18 % fiel",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Sektorausverkauf plus Finanzierungslücke und Short-Quote ~23 %.",
+   "gegenargument": "Aggregator ohne eigene Belege; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://finviz.com/news/330383/short-seller-jim-chanos-sounds-alarm-on-irens-6-billion-equity-filing-questions-silence-on-500-million-revenue-guidance",
+   "titel": "Benzinga/Finviz: Chanos warnt vor IRENs 6-Mrd.-$-ATM (5.3.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "ATM-Rahmen auf 6 Mrd. $ erhöht, zuvor 66 Mio. Aktien für ~1 Mrd. $ verkauft; Leerverkäufer Chanos kritisiert Prognose-Kommunikation.",
+   "gegenargument": "Chanos ist Short-Investor mit Eigeninteresse; die Fakten zum ATM stammen aber aus dem 424B5."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63750243/why-is-iren-stock-surging-tuesday-2",
+   "titel": "Benzinga: Why Is IREN Stock Surging Tuesday? (Dez. 2026; Tipp-Quelle)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Erholung Anfang Dezember nach Aussagen von Nvidia zur Nachfrage nach Neoclouds.",
+   "gegenargument": "Nicht selbst abgerufen; die Erholung ist seitdem vollständig abgegeben."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/01/why-iren-ltd-was-rallying-today/",
+   "titel": "Motley Fool: Why IREN Was Rallying Today (1.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "+9 % nach Sektorrotation; B. Riley hält Schließung der 6-Mrd.-$-Lücke über Vorauszahlungen für möglich.",
+   "gegenargument": "Meinungsseite; kein Beleg für die Finanzierung."
+  }
+ ],
+ "negativ_suche": [
+  "IREN short seller report OR downgrade OR lawsuit OR offering December 2026",
+  "IREN stock plunge November 2026 why shares fall",
+  "IREN shares Microsoft Horizon delay ARR January 2027 stock falls",
+  "IREN stock drops December 11 2026"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These stimmen: IREN vermietet Nvidia-Rechenleistung, Horizon 1 ist für Microsoft in Betrieb (Pressemitteilung/10-Q, Tier 1), die Erholung Anfang Dezember ist berichtet. Aber: die Erholung ist vollständig abgegeben (11.12.: 12,06 $), und die im Tipp genannten Risiken (BI-Prognosesenkung, Kundenabhängigkeit) haben sich verschärft – dazu kommen die verschobene 4-Mrd.-$-Umsatzrate, die 6-Mrd.-$-Finanzierungslücke und +50 % Aktien in 12 Monaten. Bestätigt als Beschreibung, kein Kaufargument."
+ },
+ "selbstkritik": "Die Kursziele hängen vor allem an der geschätzten Nettoverschuldung Ende 2027 (10–13 Mrd. $), die ich aus dem Investitionsplan abgeleitet habe – IREN legt keine Prognose dafür offen. Umsatzrate als Bewertungsbasis ignoriert Abschreibungen auf GPUs. Wandelanleihe-Bedingungen (Wandlungspreise) nicht geprüft; Microsoft-Anteil am Umsatz nicht eindeutig."
+}

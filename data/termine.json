@@ -1,16 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-12",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "ASH-Jahreskongress (Blutkrebs) in New Orleans, bis 15.12.",
-   "symbol": "BMY",
-   "hinweis": "Neue Studiendaten u. a. von Bristol Myers Squibb (über 90 Präsentationen) und Gilead/Kite; kann Pharma- und Biotechwerte bewegen.",
-   "quelle_titel": "ASH Annual Meeting 2026 (Dec 12–15)",
-   "quelle_url": "https://nodiexpo.com/shows/ash-annual-meeting/"
-  },
-  {
    "datum": "2026-12-14",
    "zeit": "",
    "typ": "Konjunktur",
@@ -271,6 +261,16 @@
    "quelle_url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
   },
   {
+   "datum": "2027-01-05",
+   "zeit": "16:00",
+   "typ": "Konjunktur",
+   "titel": "USA: Offene Stellen (JOLTS) für November",
+   "symbol": "",
+   "hinweis": "Arbeitsmarkt-Signal vor dem Arbeitsmarktbericht am 8.1.",
+   "quelle_titel": "BLS: Release Schedule January 2027",
+   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
    "datum": "2027-01-06",
    "zeit": "11:00",
    "typ": "Konjunktur",
@@ -314,7 +314,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "13.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "14.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

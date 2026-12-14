@@ -43,12 +43,12 @@
   {
    "symbol": "UUUU",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das US-Kriegsministerium hat im Juni 2026 einen bedingten Kredit über bis zu 725 Mio. $ zugesagt, damit der Uranproduzent in die Trennung und Metallisierung Seltener Erden einsteigt.",
-   "risiko": "Kredit noch an Prüfungen geknüpft; Aktie rund 60 % unter Vorjahr.",
+   "these": "Neben dem im Juni zugesagten Pentagon-Kredit (bis 725 Mio. $) für Seltene Erden setzt Energy Fuels ab Dezember auf Uran: Die Mühle White Mesa verarbeitet bis Anfang 2027 rund 1 Mio. Pfund Urankonzentrat, weil die Firma für 2027 etwa 35 % mehr Lieferungen an Versorger erwartet.",
+   "risiko": "Die Seltene-Erden-Produktion pausiert vorerst; Pentagon-Ausnahmen für chinesische Rohstoffe drücken auf die Branche, und die Firma schreibt noch Verluste.",
    "quelle1_titel": "Breaking Defense: Pentagon inks pair of rare earth loans for $1.2 billion",
    "quelle1_url": "https://breakingdefense.com/2026/06/pentagon-inks-pair-of-rare-earth-mineral-loans-for-1-2-billion/",
-   "quelle2_titel": "BNN Bloomberg: U.S. signs $725M loan pact with Energy Fuels",
-   "quelle2_url": "https://www.bnnbloomberg.ca/business/international/2026/06/18/us-signs-us725-million-loan-pact-with-energy-fuels-to-boost-domestic-rare-earth-production/"
+   "quelle2_titel": "OilPrice.com: Energy Fuels shelves rare earths to run a million-pound uranium campaign",
+   "quelle2_url": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html"
   },
   {
    "symbol": "ALOY",
@@ -124,11 +124,11 @@
    "symbol": "RCAT",
    "thema": "Drohnen-Offensive des Pentagon",
    "these": "Neben Kratos ist Red Cat das einzige börsennotierte US-Unternehmen in der ersten Runde des Drohnen-Programms. Das Pentagon will bis 2027 Hunderttausende günstige Angriffsdrohnen beschaffen.",
-   "risiko": "Micro Cap (~0,36 Mrd. $), Kurs rund 69 % unter Vorjahr, noch Verluste; die eigenen Drohnen gelten als teurer, als das Pentagon sie haben will.",
+   "risiko": "Red Cat zog am 16.11. sein Umsatzziel von 150–180 Mio. $ zurück, weil erwartete Drohnen-Lieferungen ausblieben; seit 7.12. läuft eine Aktionärs-Sammelklage. Micro Cap mit Verlusten.",
    "quelle1_titel": "Motley Fool: Pentagon names its drone dominance winners",
    "quelle1_url": "https://www.fool.com/investing/2026/02/21/pentagon-names-its-drone-dominance-winners",
-   "quelle2_titel": "Military Times: Pentagon taps 25 firms for small, cheap attack drone competition",
-   "quelle2_url": "https://www.militarytimes.com/?p=139543"
+   "quelle2_titel": "DroneXL: AeroVironment books $1.2B in a quarter as Red Cat faces investor suit",
+   "quelle2_url": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued/"
   },
   {
    "symbol": "TKMS",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "13.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "14.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

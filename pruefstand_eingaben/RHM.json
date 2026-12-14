@@ -27,7 +27,7 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 € Neutral, DZ Bank fairer Wert 1.205→1.066 €, UBS 1.100→1.050 €, MPCM 1.500→1.100 €); Bloomberg-Konsens 1.161 €, 21 Kaufen/7 Halten. Umsatzziel 2030 von ~45 auf 33–37 Mrd. € gekappt. Neu: Der Haushaltsausschuss billigte am 9.12. sieben Vorlagen (Patriot, GBU-31, Manövermunition u. a.) – Arminius war nicht dabei. Leicht positiv: CEO Papperger kaufte im November Aktien für rund 700.000 € (nur Portal, nicht im Directors-Dealings-Register geprüft). Aktualisierung 13.12.: Nachgetragen: Das BAAINBw rief am 7.12. 16 geschützte Sanitätseinrichtungen (NATO Role 2B) aus einem Rahmenvertrag ab, laut Rheinmetall „höherer dreistelliger Millionen-Euro-Betrag“, Lieferung 2029–2034 (Rheinmetall-Pressemitteilung). Gemessen am Auftragsbestand von 78 Mrd. € unter 1 % und kein Ersatz für Arminius. Wochenbilanz Xetra +1,35 % (811 € nach 800,20 €). Keine neuen Analystenaktionen am Wochenende gefunden. Punkte unverändert.",
+   "begruendung": "Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (Deutsche Bank 1.650→1.350 €, JPMorgan 1.150→930 € Neutral, DZ Bank fairer Wert 1.205→1.066 €, UBS 1.100→1.050 €, MPCM 1.500→1.100 €); Bloomberg-Konsens 1.161 €, 21 Kaufen/7 Halten. Umsatzziel 2030 von ~45 auf 33–37 Mrd. € gekappt. Neu: Der Haushaltsausschuss billigte am 9.12. sieben Vorlagen (Patriot, GBU-31, Manövermunition u. a.) – Arminius war nicht dabei. Leicht positiv: CEO Papperger kaufte im November Aktien für rund 700.000 € (nur Portal, nicht im Directors-Dealings-Register geprüft). Aktualisierung 13.12.: Nachgetragen: Das BAAINBw rief am 7.12. 16 geschützte Sanitätseinrichtungen (NATO Role 2B) aus einem Rahmenvertrag ab, laut Rheinmetall „höherer dreistelliger Millionen-Euro-Betrag“, Lieferung 2029–2034 (Rheinmetall-Pressemitteilung). Gemessen am Auftragsbestand von 78 Mrd. € unter 1 % und kein Ersatz für Arminius. Wochenbilanz Xetra +1,35 % (811 € nach 800,20 €). Keine neuen Analystenaktionen am Wochenende gefunden. Punkte unverändert. Aktualisierung 14.12.: Keine neue Ad-hoc-Mitteilung übers Wochenende gefunden. Börse Express (11.12., Börsenbrief, nur Warnsignal/Kontext) nennt Widerstand 810–832 € – der Freitagsschluss 811 € liegt genau darin – und ein mittleres Analysten-Kursziel von rund 1.147 €; das gesenkte Umsatzziel 2030 (33–37 statt 45 Mrd. €) bleibt der Hauptgrund für sinkende Erwartungen. Punkte unverändert.",
    "quellen": [
     "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
     "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele",
@@ -230,13 +230,26 @@
    "eingepreist": "ja",
    "kernaussage": "Wiedergabe der Rheinmetall-Meldung plus Kursdaten (L&S 807,55 € am 12.12.).",
    "gegenargument": "SEO-Nachrichtenseite ohne eigene Recherche; nur zur Datierung genutzt."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-bodenbildung-mit-huerden-970938",
+   "titel": "Börse Express: Rheinmetall-Aktie – Bodenbildung mit Hürden (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Die Aktie hat sich vom Novembertief erholt, ein Boden ist aber nicht bestätigt; der Kurs läuft in eine Widerstandszone.",
+   "gegenargument": "Chartmarken aus einem Börsenbrief sind keine belastbare Begründung; entscheidend sind Aufträge wie Arminius im 1. Quartal 2027."
   }
  ],
  "negativ_suche": [
   "Rheinmetall Leerverkauf OR Herabstufung OR \"sell\" Rating Dezember 2026 Ukraine Waffenstillstand Rüstungsaktien",
   "Rheinmetall Aktie 11. Dezember 2026 schwächster DAX-Wert Handelsblatt Kursziel",
   "Rheinmetall Kursziel gesenkt OR Abstufung OR Ukraine Waffenstillstand Dezember 2026",
-  "Rheinmetall Aktie Wochenende 12. Dezember 2026 Nachrichten"
+  "Rheinmetall Aktie Wochenende 12. Dezember 2026 Nachrichten",
+  "Rheinmetall Aktie 13. Dezember 2026"
  ],
  "selbstkritik": "Score 49 wie bei der letzten Prüfung – das Urteil ist nicht robust, ein Punkt mehr ergäbe „eingeschränkt“. Neu ist vor allem Klarheit: Die Tagesordnung vom 16.12. ist belegt (17 statt der genannten 14 Vorlagen), enthält aber keinen Großauftrag in Arminius-Größe; Volumen und Rheinmetall-Anteil sind unbekannt, die Zuordnung (RMMV-Lkw, Leopard-Kanone, SMart 155) ist meine Schlussfolgerung. Der Handelsblatt-Artikel aus den Webnews war nicht abrufbar, der Insiderkauf ist nicht im Register geprüft, Short-Interest fehlt. Aktualisierung 13.12.: Neu ist nur der Sanitäts-Abruf vom 7.12. (Tier 1, aber unter 1 % des Auftragsbestands); keine neuen Kursziele, keine Ukraine-Wende am Wochenende gefunden. Scores unverändert (49) – weiterhin einen Punkt unter „eingeschränkt“; ich habe den kleinen Auftrag bewusst nicht als Anlass genommen, die Schwelle zu überspringen."
 }

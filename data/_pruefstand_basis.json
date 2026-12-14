@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "eurusd": 1.082,
  "eurusd_datum": "2026-12-11",
  "rows": [
@@ -20,7 +20,7 @@
     "mcap_mrd": 3070.0,
     "chg_1y": -30.61,
     "high52": 243.37,
-    "low52": 124.5
+    "low52": 123.88
    },
    "sektor_median": {
     "pe": 37.7,
@@ -88,7 +88,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 124.5
+      "kurs": 123.88
      }
     ],
     "widerstaende": [
@@ -473,7 +473,7 @@
     "fpe": 17.76,
     "eps": 9.31,
     "margin": 42.68,
-    "rev_growth": 48.69,
+    "rev_growth": 66.75,
     "mcap_mrd": 1670.0,
     "chg_1y": -15.05,
     "high52": 495.0,
@@ -1082,7 +1082,7 @@
     "mcap_mrd": 3310.0,
     "chg_1y": -16.04,
     "high52": 408.61,
-    "low52": 262.73
+    "low52": 262.07
    },
    "sektor_median": {
     "pe": 20.4,
@@ -1150,7 +1150,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 262.73
+      "kurs": 262.07
      }
     ],
     "widerstaende": [
@@ -1219,7 +1219,7 @@
    "datum": "2026-12-11",
    "kennzahlen": {
     "pe": 20.4,
-    "fpe": 25.48,
+    "fpe": 23.53,
     "eps": 12.37,
     "margin": 16.9,
     "rev_growth": 15.35,
@@ -1972,7 +1972,7 @@
     "mcap_mrd": 180.33,
     "chg_1y": -5.27,
     "high52": 1195.94,
-    "low52": 602.9
+    "low52": 613.09
    },
    "sektor_median": {
     "pe": 17.9,
@@ -2036,7 +2036,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 602.9
+      "kurs": 613.09
      }
     ],
     "widerstaende": [
@@ -2104,7 +2104,7 @@
     "mcap_mrd": 79.44,
     "chg_1y": -37.6,
     "high52": 380.78,
-    "low52": 225.93
+    "low52": 225.43
    },
    "sektor_median": {
     "pe": 17.9,
@@ -2161,7 +2161,12 @@
     "hoehere_tiefs_d": false,
     "perf_3m_pct": -24.31,
     "perf_6m_pct": -10.69,
-    "unterstuetzungen": [],
+    "unterstuetzungen": [
+     {
+      "name": "52-Wochen-Tief",
+      "kurs": 225.43
+     }
+    ],
     "widerstaende": [
      {
       "name": "Wochen-Hoch vom 18.06.2026",
@@ -2536,7 +2541,7 @@
    "datum": "2026-12-11",
    "kennzahlen": {
     "pe": 11.24,
-    "fpe": 12.57,
+    "fpe": 12.56,
     "eps": 3.62,
     "margin": 33.92,
     "rev_growth": 5.72,
@@ -2683,7 +2688,7 @@
     "datum": "2026-12-21",
     "typ": "Markt",
     "titel": "Novo Nordisk: Marktstart der Wegovy-Pille in Dänemark",
-    "tage": 6
+    "tage": 5
    },
    "fallendes_messer_technisch": false
   },
@@ -3161,7 +3166,7 @@
     "rev_growth": 30.29,
     "mcap_mrd": 361.09,
     "chg_1y": 127.93,
-    "high52": 474.29,
+    "high52": 481.24,
     "low52": 139.57
    },
    "sektor_median": {
@@ -3272,7 +3277,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 474.29
+      "kurs": 481.24
      }
     ],
     "rs_3m_vs_sektor_pp": 14.6,
@@ -3613,7 +3618,7 @@
     "rev_growth": 20.8,
     "mcap_mrd": 10.78,
     "chg_1y": 103.87,
-    "high52": 33.68,
+    "high52": 34.19,
     "low52": 11.81
    },
    "sektor_median": {
@@ -3719,12 +3724,12 @@
     ],
     "widerstaende": [
      {
-      "name": "52-Wochen-Hoch",
+      "name": "Höchster Schluss 20 Tage",
       "kurs": 33.68
      },
      {
-      "name": "Höchster Schluss 20 Tage",
-      "kurs": 33.68
+      "name": "52-Wochen-Hoch",
+      "kurs": 34.19
      }
     ],
     "rs_3m_vs_sektor_pp": 38.9,
@@ -3761,7 +3766,7 @@
     "mcap_mrd": 140.99,
     "chg_1y": 30.43,
     "high52": 692.0,
-    "low52": 445.43
+    "low52": 462.25
    },
    "sektor_median": {
     "pe": 29.1,
@@ -3849,7 +3854,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 445.43
+      "kurs": 462.25
      }
     ],
     "widerstaende": [
@@ -3901,7 +3906,7 @@
     "mcap_mrd": 278.04,
     "chg_1y": 17.93,
     "high52": 226.88,
-    "low52": 168.65
+    "low52": 170.78
    },
    "sektor_median": {
     "pe": 29.1,
@@ -3984,12 +3989,12 @@
       "kurs": 183.97
      },
      {
-      "name": "Wochen-Tief vom 15.05.2026",
-      "kurs": 169.27
+      "name": "52-Wochen-Tief",
+      "kurs": 170.78
      },
      {
-      "name": "52-Wochen-Tief",
-      "kurs": 168.65
+      "name": "Wochen-Tief vom 15.05.2026",
+      "kurs": 169.27
      }
     ],
     "widerstaende": [
@@ -4781,7 +4786,7 @@
    "datum": "2026-12-11",
    "kennzahlen": {
     "pe": null,
-    "fpe": 298.31,
+    "fpe": 33.66,
     "eps": -0.22,
     "margin": -7.63,
     "rev_growth": 122.76,
@@ -4792,7 +4797,7 @@
    },
    "sektor_median": {
     "pe": null,
-    "fpe": 164.5
+    "fpe": 32.2
    },
    "technik": {
     "tage_d": 56,
@@ -4923,7 +4928,7 @@
     "fpe": null,
     "eps": -1.71,
     "margin": null,
-    "rev_growth": 16.16,
+    "rev_growth": null,
     "mcap_mrd": 2.39,
     "chg_1y": -61.89,
     "high52": 32.8,
@@ -4931,7 +4936,7 @@
    },
    "sektor_median": {
     "pe": null,
-    "fpe": 164.5
+    "fpe": 32.2
    },
    "technik": {
     "tage_d": 56,
@@ -5039,10 +5044,11 @@
    "datencheck": {
     "status": "eingeschraenkt",
     "hinweise": [
-     "Lücken: margin, fpe, pe (pe fehlt meist bei Verlust)",
+     "Lücken: rev_growth, margin, fpe, pe (pe fehlt meist bei Verlust)",
      "Nur 56 Tageskurse vorhanden."
     ],
     "luecken": [
+     "rev_growth",
      "margin",
      "fpe",
      "pe"
@@ -5062,7 +5068,7 @@
    "kennzahlen": {
     "pe": null,
     "fpe": 30.71,
-    "eps": -0.47,
+    "eps": -0.48,
     "margin": -99.99,
     "rev_growth": 48.88,
     "mcap_mrd": 1.4,
@@ -5072,7 +5078,7 @@
    },
    "sektor_median": {
     "pe": null,
-    "fpe": 164.5
+    "fpe": 32.2
    },
    "technik": {
     "tage_d": 55,
@@ -5212,7 +5218,7 @@
    },
    "sektor_median": {
     "pe": null,
-    "fpe": 164.5
+    "fpe": 32.2
    },
    "technik": {
     "tage_d": 100,
@@ -5341,14 +5347,14 @@
    "datum": "2026-12-11",
    "kennzahlen": {
     "pe": 20.82,
-    "fpe": 19.4,
+    "fpe": 19.51,
     "eps": 3.41,
     "margin": 16.77,
     "rev_growth": 0.09,
     "mcap_mrd": 1.46,
     "chg_1y": -73.19,
     "high52": 345.6,
-    "low52": 70.94
+    "low52": 70.0
    },
    "sektor_median": {
     "pe": 17.9,
@@ -5405,7 +5411,12 @@
     "hoehere_tiefs_d": false,
     "perf_3m_pct": -53.42,
     "perf_6m_pct": -62.93,
-    "unterstuetzungen": [],
+    "unterstuetzungen": [
+     {
+      "name": "52-Wochen-Tief",
+      "kurs": 70.0
+     }
+    ],
     "widerstaende": [
      {
       "name": "Höchster Schluss 20 Tage",
@@ -5900,7 +5911,7 @@
     "rev_growth": 104.91,
     "mcap_mrd": 0.282,
     "chg_1y": -43.98,
-    "high52": 31.75,
+    "high52": 30.98,
     "low52": 8.91
    },
    "sektor_median": {
@@ -6031,7 +6042,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 31.75
+      "kurs": 30.98
      }
     ],
     "rs_3m_vs_sektor_pp": -17.8,
@@ -6347,7 +6358,7 @@
     "datum": "2026-12-17",
     "typ": "Quartalszahlen",
     "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
-    "tage": 4
+    "tage": 3
    },
    "fallendes_messer_technisch": false
   },
@@ -6360,9 +6371,9 @@
    "price": 1313.11,
    "datum": "2026-12-11",
    "kennzahlen": {
-    "pe": 34.83,
+    "pe": 34.81,
     "fpe": 21.18,
-    "eps": 37.7,
+    "eps": 37.72,
     "margin": 34.14,
     "rev_growth": 22.54,
     "mcap_mrd": 499.37,
@@ -6520,7 +6531,7 @@
     "mcap_mrd": 302.98,
     "chg_1y": -56.42,
     "high52": 250.25,
-    "low52": 94.8
+    "low52": 92.27
    },
    "sektor_median": {
     "pe": 20.4,
@@ -6584,7 +6595,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 94.8
+      "kurs": 92.27
      }
     ],
     "widerstaende": [
@@ -6644,7 +6655,7 @@
     "datum": "2026-12-14",
     "typ": "Quartalszahlen",
     "titel": "Oracle: Quartalszahlen",
-    "tage": 1
+    "tage": 0
    },
    "fallendes_messer_technisch": true
   },
@@ -6793,7 +6804,7 @@
     "fpe": 7.42,
     "eps": 18.27,
     "margin": 27.37,
-    "rev_growth": 12.03,
+    "rev_growth": 12.09,
     "mcap_mrd": 80.91,
     "chg_1y": -39.41,
     "high52": 362.71,
@@ -7373,7 +7384,7 @@
     "mcap_mrd": 622.24,
     "chg_1y": 25.15,
     "high52": 290.25,
-    "low52": 199.91
+    "low52": 200.91
    },
    "sektor_median": {
     "pe": 37.3,
@@ -7464,12 +7475,12 @@
       "kurs": 217.91
      },
      {
-      "name": "Wochen-Tief vom 09.01.2026",
-      "kurs": 200.18
+      "name": "52-Wochen-Tief",
+      "kurs": 200.91
      },
      {
-      "name": "52-Wochen-Tief",
-      "kurs": 199.91
+      "name": "Wochen-Tief vom 09.01.2026",
+      "kurs": 200.18
      }
     ],
     "widerstaende": [
@@ -7533,7 +7544,7 @@
     "mcap_mrd": 343.09,
     "chg_1y": 42.56,
     "high52": 156.92,
-    "low52": 96.06
+    "low52": 96.79
    },
    "sektor_median": {
     "pe": 37.3,
@@ -7625,7 +7636,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 96.06
+      "kurs": 96.79
      }
     ],
     "widerstaende": [
@@ -9003,7 +9014,7 @@
     "fpe": 31.83,
     "eps": 1.67,
     "margin": 3.93,
-    "rev_growth": 14.57,
+    "rev_growth": 24.23,
     "mcap_mrd": 5.44,
     "chg_1y": 16.38,
     "high52": 108.8,
@@ -9300,9 +9311,9 @@
    "price": 184.69,
    "datum": "2026-12-11",
    "kennzahlen": {
-    "pe": 26.86,
-    "fpe": 17.25,
-    "eps": 6.88,
+    "pe": 26.88,
+    "fpe": 16.75,
+    "eps": 6.87,
     "margin": 17.68,
     "rev_growth": 7.32,
     "mcap_mrd": 288.26,
@@ -9468,15 +9479,15 @@
    "price": 151.71,
    "datum": "2026-12-11",
    "kennzahlen": {
-    "pe": 29.93,
+    "pe": 30.0,
     "fpe": 15.81,
-    "eps": 5.07,
+    "eps": 5.06,
     "margin": 17.49,
     "rev_growth": 1.76,
     "mcap_mrd": 288.26,
     "chg_1y": 15.64,
     "high52": 170.46,
-    "low52": 129.98
+    "low52": 131.77
    },
    "sektor_median": {
     "pe": 27.1,
@@ -9564,7 +9575,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 129.98
+      "kurs": 131.77
      }
     ],
     "widerstaende": [
@@ -9773,7 +9784,7 @@
     "datum": "2026-12-15",
     "typ": "Quartalszahlen",
     "titel": "Pfizer: Prognose für das Geschäftsjahr 2027 (Telefonkonferenz mit Analysten)",
-    "tage": 2
+    "tage": 1
    },
    "fallendes_messer_technisch": false
   },
@@ -10073,7 +10084,7 @@
     "datum": "2026-12-23",
     "typ": "Politik",
     "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
-    "tage": 8
+    "tage": 7
    },
    "fallendes_messer_technisch": false
   },
@@ -10093,7 +10104,7 @@
     "rev_growth": 18.59,
     "mcap_mrd": 104.47,
     "chg_1y": 43.36,
-    "high52": 1060.48,
+    "high52": 1068.0,
     "low52": 591.52
    },
    "sektor_median": {
@@ -10195,12 +10206,12 @@
     ],
     "widerstaende": [
      {
-      "name": "52-Wochen-Hoch",
+      "name": "Höchster Schluss 20 Tage",
       "kurs": 1060.48
      },
      {
-      "name": "Höchster Schluss 20 Tage",
-      "kurs": 1060.48
+      "name": "52-Wochen-Hoch",
+      "kurs": 1068.0
      }
     ],
     "rs_3m_vs_sektor_pp": 22.6,
@@ -10234,7 +10245,7 @@
     "mcap_mrd": 122.44,
     "chg_1y": 16.97,
     "high52": 68.64,
-    "low52": 50.23
+    "low52": 50.44
    },
    "sektor_median": {
     "pe": 27.1,
@@ -10326,7 +10337,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 50.23
+      "kurs": 50.44
      }
     ],
     "widerstaende": [
@@ -11471,7 +11482,7 @@
     "mcap_mrd": 1.06,
     "chg_1y": -46.47,
     "high52": 6.53,
-    "low52": 2.94
+    "low52": 2.93
    },
    "sektor_median": {
     "pe": 37.3,
@@ -11527,7 +11538,7 @@
     "unterstuetzungen": [
      {
       "name": "52-Wochen-Tief",
-      "kurs": 2.94
+      "kurs": 2.93
      }
     ],
     "widerstaende": [
@@ -11913,7 +11924,7 @@
     "rev_growth": 71.03,
     "mcap_mrd": 3.52,
     "chg_1y": -60.68,
-    "high52": 30.21,
+    "high52": 28.06,
     "low52": 6.87
    },
    "sektor_median": {
@@ -12036,7 +12047,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 30.21
+      "kurs": 28.06
      }
     ],
     "rs_3m_vs_sektor_pp": -12.2,
@@ -12074,7 +12085,7 @@
     "mcap_mrd": 22.71,
     "chg_1y": 54.58,
     "high52": 483.3,
-    "low52": 239.33
+    "low52": 252.04
    },
    "sektor_median": {
     "pe": 75.9,
@@ -12182,7 +12193,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 239.33
+      "kurs": 252.04
      }
     ],
     "widerstaende": [
@@ -13650,7 +13661,7 @@
     "datum": "2026-12-16",
     "typ": "Markt",
     "titel": "Agility Robotics: Telefonkonferenz zum Geschäftsverlauf",
-    "tage": 3
+    "tage": 2
    },
    "fallendes_messer_technisch": false
   },
@@ -13829,7 +13840,7 @@
     "rev_growth": 17.47,
     "mcap_mrd": 1.6,
     "chg_1y": -22.12,
-    "high52": 38.11,
+    "high52": 37.12,
     "low52": 16.67
    },
    "sektor_median": {
@@ -13932,7 +13943,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 38.11
+      "kurs": 37.12
      }
     ],
     "rs_3m_vs_sektor_pp": 47.3,
@@ -14375,7 +14386,7 @@
     "datum": "2026-12-30",
     "typ": "Markt",
     "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
-    "tage": 13
+    "tage": 12
    },
    "fallendes_messer_technisch": true
   },
@@ -14396,7 +14407,7 @@
     "mcap_mrd": 27.39,
     "chg_1y": -9.46,
     "high52": 147.25,
-    "low52": 72.54
+    "low52": 79.6
    },
    "sektor_median": {
     "pe": 16.6,
@@ -14484,7 +14495,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 72.54
+      "kurs": 79.6
      }
     ],
     "widerstaende": [
@@ -14857,7 +14868,7 @@
     "fpe": 687.54,
     "eps": -0.91,
     "margin": -78.57,
-    "rev_growth": 44.12,
+    "rev_growth": 43.06,
     "mcap_mrd": 4.35,
     "chg_1y": -8.42,
     "high52": 51.76,

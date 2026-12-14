@@ -48,7 +48,7 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Prognose 2027 am Dienstag, 15.12., 8:30 Uhr New Yorker Zeit (2 Handelstage) – wird wie Quartalszahlen behandelt; im Dezember 2025 fiel die Aktie am Prognosetag um 3,4 %. Größtes Risiko: Höhe des Gewinnrückgangs durch Patentabläufe und Paxlovid; Pfizer will für den Tiefpunkt 2028 keine EPS-Prognose geben. Danach Q4-Zahlen Anfang Februar und BIOSECURE-Liste am 18.12. Aktualisierung 13.12.: Messlatte für Dienstag ist ein bereinigtes EPS 2027 von rund 2,95 $ (Konsens laut TIKR); Vergleichsbasis Prognose 2026 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS. Punkte unverändert.",
+   "begruendung": "Prognose 2027 am Dienstag, 15.12., 8:30 Uhr New Yorker Zeit (2 Handelstage) – wird wie Quartalszahlen behandelt; im Dezember 2025 fiel die Aktie am Prognosetag um 3,4 %. Größtes Risiko: Höhe des Gewinnrückgangs durch Patentabläufe und Paxlovid; Pfizer will für den Tiefpunkt 2028 keine EPS-Prognose geben. Danach Q4-Zahlen Anfang Februar und BIOSECURE-Liste am 18.12. Aktualisierung 13.12.: Messlatte für Dienstag ist ein bereinigtes EPS 2027 von rund 2,95 $ (Konsens laut TIKR); Vergleichsbasis Prognose 2026 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS. Punkte unverändert. Aktualisierung 14.12.: Telefonkonferenz zur Prognose 2027 bestätigt für Dienstag, 15.12., 8:30 Uhr New York (14:30 Berlin); keine Konsenszahl für 2027 gefunden (Earnings Whispers ohne Schätzung). Punkte unverändert.",
    "quellen": [
     "https://www.earningswhispers.com/article/PFE/2612080207",
     "https://www.tikr.com/blog/pfizer-nyse-pfe-stock-fell-3-4-yesterday-on-modest-2026-outlook"
@@ -258,7 +258,8 @@
   "Pfizer 2027 guidance expectations December 15 consensus EPS",
   "Pfizer stock news December 11 2026",
   "Pfizer downgrade OR \"guidance cut\" OR lawsuit OR dividend December 12 2026",
-  "Pfizer news this weekend December 12 13 2026"
+  "Pfizer news this weekend December 12 13 2026",
+  "Pfizer 2027 guidance December 15 expectations"
  ],
  "tipp_pruefung": null,
  "selbstkritik": "Den Analystenkonsens für EPS 2027 habe ich weiterhin nicht als Zahl (stockanalysis-Seite nur Stand Oktober); Base-EPS 2,80 $ bleibt eine Schätzung. Den HSBC-Artikel aus den Dashboard-News konnte ich nicht direkt lesen. Free Cashflow und Nettoverschuldung nicht primär geprüft. Die Szenarien ändern sich gegenüber dem 10.12. kaum, weil die eigentliche Information erst am 15.12. kommt – eine volle Neuprüfung nach der Prognose ist Pflicht. Aktualisierung 13.12.: Am Wochenende nichts Wesentliches Neues (nur eine Algorithmus-Abstufung von Wall Street Zen, nicht berücksichtigt). Neu nachgetragen: Konsens EPS 2027 2,95 $ und Dividenden-Deckung (89 % des Free Cashflows) aus TIKR, Barclays-Verkaufsvotum. Scores unverändert (53); die eigentliche Information kommt am 15.12."

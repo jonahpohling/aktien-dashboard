@@ -1,0 +1,250 @@
+{
+ "symbol": "CEG",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Widersprochen: Constellation verdient so gut wie nie und hat langfristige Atomstrom-Verträge mit Google und Amazon, aber die Aktie liegt fast 18 % unter der fallenden 200-Tage-Linie auf dem Jahrestief und die Politik (Strompreise, Rechenzentrums-Moratorien, Wahlsieg der Demokraten) drückt weiter – jetzt nicht kaufen, erst eine Bodenbildung abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 11.12.: 225,93 $, 17,8 % unter der fallenden 200-Tage-Linie (274,98 $, Steigung −1,5 %, 40-Wochen-Näherung) und weit unter der 50-Tage-Linie (261,55 $); Todeskreuz. Tiefere Tiefs in Tages- und Wochendaten, der Kurs liegt nur 0,2 % über dem 52-Wochen-Tief (225,43 $) – darunter gibt es in den Daten keine Unterstützung mehr. 3 Monate −24,3 %, seit Jahresbeginn −35,7 % (Trefis 11.12.); allein vom 9.12. (242,32 $, TIKR) bis 11.12. −6,8 % (eigene Rechnung). Schwankung 60,2 % p. a. über dem Jahresmittel (50,8 %): steigende Volatilität im Abwärtstrend. Technisch erfüllt der Wert die Fallendes-Messer-Bedingung; nur weil die Gewinnschätzungen nicht sinken, greift das K.-o. formal nicht.",
+   "quellen": [
+    "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 13,
+   "begruendung": "Forward-KGV 18,7 (Dashboard) leicht unter dem Green-Energy-Median (19,1) und laut TIKR (10.12.) unter dem Dreijahresmittel von 26. Konsens-EPS laut TIKR: 2027 13,41 $ (KGV 16,8), 2028 16,85 $ (KGV 13,4), zwölf Monate voraus 12,05 $. Das wäre günstig, wenn die Gewinne halten – aber ein Teil des Wachstums hängt an Vertragsrampen ab 2028 und an Großhandels- und Kapazitätspreisen, die politisch unter Druck stehen (Zyklus-Falle: Die PJM-Kapazitätsauktion lief zuletzt am Preisdeckel von 325 $/MW-Tag, ohne Deckel wären es ~555 $ gewesen). Durchschnittliches Kursziel 338 $, vor einem Jahr 400 $ (TIKR).",
+   "quellen": [
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+    "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q3 2026 (Mitteilung 9.11.): bereinigter Gewinn je Aktie 5,06 $ (Vorjahr 3,04 $), GAAP 5,19 $; Jahresprognose zum zweiten Mal angehoben auf 12,50–12,80 $. Neue Verträge: Google 20 Jahre (~890 MW Leistungssteigerung in 11 Blöcken, plus 2.700 MW Lastfolge-Vertrag 15 Jahre), Amazon 20 Jahre 690 MW (Calvert Cliffs), ein weiterer 20-Jahres-Vertrag über 270 MW; laut TIKR insgesamt ~8.500 MW langfristige Verträge 2026. Bedingte Zusage über einen staatlich garantierten Kredit von bis zu 5 Mrd. $ (30 Jahre, Treasury + 0,375 %). Abzüge: Gesamtschulden nach der Calpine-Übernahme ~23 Mrd. $ statt ~9 Mrd. $ ein Jahr zuvor (Trefis), Integrationskosten 0,20 $/Aktie in Q3; Rückkäufe ‚aggressiv‘, aber nicht beziffert; freier Cashflow und Nettoverschuldung/EBITDA nicht primär geprüft. Diluted Aktien 354 Mio. (Q3).",
+   "quellen": [
+    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+    "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+    "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Gemischt mit negativer Schlagseite: Das Unternehmen hob die Gewinnprognose zweimal an (positiv für die Schätzungen), aber die Kursziele fallen – KeyBanc 321 → 308 $ (9.12., weiter Overweight), Bernstein 296 → 293 $ (17.11.), Konsensziel 400 → 338 $ binnen eines Jahres (TIKR). Am 4.12. −5,9 % ohne Unternehmensnachricht im KI-Abverkauf (Trefis), am 10.12. Jahrestief. Gemessene EPS-Revisionen der letzten 30/90 Tage, Short-Interest (MarketBeat-Seite nicht abrufbar) und Insider-Daten nicht geprüft.",
+   "quellen": [
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+    "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07",
+    "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 2,
+   "begruendung": "Deutlich negativ: Demokraten gewannen bei den Zwischenwahlen (4.11.) Repräsentantenhaus und Senat, CEG fiel 8 %; mindestens zehn Gemeinden beschlossen Rechenzentrums-Verbote, Bank of America sieht das größere Risiko bei Staaten und Kommunen, FERC entscheidet über die Regeln für Rechenzentren direkt am Kraftwerk (Co-Location) erst im ersten Halbjahr 2027 (TIKR 4.11.). Senator Hawley schlug am 9.12. ein einjähriges Rechenzentrums-Moratorium vor (TIKR 10.12., nur Vorschlag). PJM: Preisdeckel bei Kapazitätsauktionen auch für die nächsten zwei Runden, Jefferies erwartet langfristig Reformen hin zu niedrigeren Preisen (Utility Dive 15.7.). Stromrechnungen sind ein Wahlkampfthema geworden. Dazu Dollar-Risiko (EUR/USD 1,082). Sektor im Dashboard ‚gemischt‘, stark schwankend.",
+   "quellen": [
+    "https://www.tikr.com/blog/constellation-energy-sinks-8-vistra-down-14-as-democrats-midterm-sweep-hits-ai-power-stocks",
+    "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up",
+    "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/democratic-election-victories-to-pressure-independent-power-producers-utilities-107710690"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen; Q4-Zahlen samt Prognose 2027/2028 laut Trefis im Februar 2027 (Termin nicht bestätigt, geschätzt 24.2.). Unbestimmte Regulierungsereignisse: FERC-Co-Location-Regeln (H1 2027), PJM-Reformen, mögliche Moratoriums-Gesetze. Tagesbewegungen von 6 % ohne Unternehmensnachricht kamen im letzten Jahr zehnmal vor (Trefis 7.12.).",
+   "quellen": [
+    "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+    "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07",
+    "https://www.tikr.com/blog/constellation-energy-sinks-8-vistra-down-14-as-democrats-midterm-sweep-hits-ai-power-stocks"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Quartalszahlen, Prognose und Verträge aus der Unternehmensmitteilung (Tier 1), PJM-Daten über Utility Dive (Tier 2). Konsens, Kursziele, Schulden und Kursrückgänge nur aus TIKR/Trefis (Tier 3). Lücken: Short-Interest, Insider, freier Cashflow, Nettoverschuldung/EBITDA, Ursache des Rückgangs am 10./11.12. nicht belegt; der S&P-Artikel zu Wahlfolgen war nur teilweise lesbar; nur 56 Tageskurse.",
+   "quellen": [
+    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+    "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Constellation besitzt die größte Kernkraftflotte der USA; CO₂-freier Grundlaststrom ist knapp, Neubauten dauern ein Jahrzehnt, und 20-Jahres-Verträge mit Google und Amazon machen einen wachsenden Teil der Erträge planbar – ein echter Burggraben. Mit Calpine kam eine große Gasflotte hinzu, die das Geschäft breiter, aber auch zyklischer und verschuldeter macht. Gegen das Modell spricht der politische Gegenwind: Wenn Strompreise zum Wahlkampfthema werden, drohen Preisdeckel, Kapazitätsmarkt-Reformen und Auflagen für Rechenzentren, die gerade den Teil der Erträge treffen, der nicht vertraglich gesichert ist.",
+ "pre_mortem": [
+  "Mehrere Bundesstaaten und der neue Kongress beschließen Rechenzentrums-Auflagen oder Moratorien, neue Großverträge bleiben aus, der Markt bewertet CEG wie einen gewöhnlichen Versorger (KGV um 12)",
+  "PJM-Reform und Preisdeckel senken Kapazitäts- und Großhandelspreise; die Prognose 2027 im Februar liegt klar unter 13,41 $",
+  "Die KI-Finanzierungskrise weitet sich aus (nach OpenAI-Umsatzwarnung und gestoppten Projekten), Hyperscaler verschieben Projekte, die Vertragsrampen ab 2028 kommen später"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 im Februar mindestens auf Konsensniveau (~13,4 $) mit bestätigtem Pfad Richtung ~16,9 $ in 2028",
+  "FERC-Co-Location-Regeln und Landespolitik fallen moderat aus, keine Moratorien in den Kern-Bundesstaaten",
+  "Neue Großverträge mit Hyperscalern werden gemeldet",
+  "Die Stimmung gegenüber KI-Infrastruktur dreht wieder (Forward-KGV zurück Richtung 26)"
+ ],
+ "gegenthese": "Constellation hat nichts falsch gemacht: Die Prognose wurde zweimal angehoben, die Verträge mit Google und Amazon laufen 20 Jahre, und auf die Konsensgewinne 2028 kostet die Aktie nur rund das 13-fache. Bisher hat die Aktie nach jedem Ausverkauf ihr altes Niveau binnen etwa zwei Monaten zurückerobert (Trefis).",
+ "kill_kriterien": [
+  "Wochenschluss über 262 $ (50-Tage-Linie) und ein erstes höheres Tief → Urteil kann auf eingeschränkt steigen",
+  "Schlusskurs unter 215 $ (deutlich unter dem 52-Wochen-Tief 225,43 $) → kein Einstieg, Abwärtstrend beschleunigt",
+  "Prognose 2027 im Februar unter 12,50 $ je Aktie (unter dem Niveau 2026)",
+  "Gesetzliches Rechenzentrums-Moratorium in einem PJM-Kernstaat (IL, PA, NJ, MD) oder FERC-Regel, die Co-Location wesentlich einschränkt"
+ ],
+ "bias_check": "Gefahr des Ankereffekts an das 52-Wochen-Hoch (380,78 $) und an die starken Q3-Zahlen (‚billig geworden‘); dazu die Trefis-Statistik, dass sich CEG nach jedem Ausverkauf erholte – eine Rückschau mit kleiner Stichprobe. Das Urteil folgt bewusst der Regel ‚kein Kauf unter fallender 200-Tage-Linie ohne höheres Tief‘; fundamental ist der Wert besser als das Urteil.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen + Prognose 2027/2028 (Termin geschätzt)",
+  "titel": "Q4-/Jahreszahlen 2026 mit Prognose 2027 und 2028 – laut Trefis im Februar 2027, genauer Termin nicht bestätigt (Schätzung)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "dividende": {
+  "hinweis": "Dividendenrendite laut Trefis (7.12.) rund 0,7 %; Höhe je Aktie nicht geprüft. In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar."
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 125,
+   "annahmen": {
+    "umsatz": "Großhandels- und Kapazitätspreise sinken durch Reformen/Preisdeckel, neue Verträge bleiben aus",
+    "marge": "bereinigte Gewinne 2027 unter Niveau 2026",
+    "eps": 11.0,
+    "multiple": "KGV 11,4 (Versorger-Abschlag mit Politikrisiko)",
+    "aktienanzahl": "~350 Mio., Rückkäufe gebremst",
+    "nettoverschuldung": "~23 Mrd. $ Schulden (Trefis), im KGV-Ansatz enthalten",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Moratorien/Auflagen in Kernstaaten, PJM-Reform drückt Preise, Prognose 2027 enttäuscht.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 234,
+   "annahmen": {
+    "umsatz": "Verträge laufen planmäßig, Preise seitwärts",
+    "marge": "stabil",
+    "eps": 13.0,
+    "multiple": "KGV 18 (knapp unter Konsens-EPS 2027 von 13,41 $; heutiges Forward-KGV ~18,7)",
+    "aktienanzahl": "~345 Mio. (leichte Rückkäufe)",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Prognose 2027 im Rahmen, Politikrisiko bleibt ungelöst, Bewertung erholt sich nicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 377,
+   "annahmen": {
+    "umsatz": "neue Hyperscaler-Verträge, Kapazitätspreise am Deckel",
+    "marge": "steigend",
+    "eps": 14.5,
+    "multiple": "KGV 26 (Dreijahresmittel laut TIKR)",
+    "aktienanzahl": "~340 Mio.",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Prognose über Konsens, FERC-Regeln freundlich, KI-Strom-Story kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Tradegate und Lang & Schwarz, Xetra nicht geprüft; Spread bei Large Caps meist unter 0,3 %, außerhalb der US-Handelszeit breiter (nicht einzeln geprüft)",
+ "erwartete_haltedauer": "9–12 Monate bis TP1 (grobe Schätzung)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+   "titel": "Constellation: Ergebnisse Q3 2026 (9.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bereinigter Gewinn je Aktie 5,06 $ nach 3,04 $, Jahresprognose 12,50–12,80 $, neue 20-Jahres-Verträge mit Google (~890 MW) und Amazon (690 MW), bedingte Kreditzusage über 5 Mrd. $.",
+   "gegenargument": "Die neuen Verträge wirken erst ab 2028–2032; kurzfristig bleiben Erträge von Marktpreisen abhängig."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+   "titel": "TIKR: Constellation Energy keeps sliding – why KeyBanc still sees upside (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "KeyBanc senkt das Ziel auf 308 $ (Overweight), Konsens-EPS 2027 13,41 $ / 2028 16,85 $, Forward-KGV 20 statt 26 im Dreijahresmittel, Konsensziel 338 $ nach 400 $.",
+   "gegenargument": "Sinkende Kursziele trotz steigender Prognose zeigen, dass Analysten das Multiple dauerhaft niedriger sehen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-sinks-8-vistra-down-14-as-democrats-midterm-sweep-hits-ai-power-stocks",
+   "titel": "TIKR: Constellation sinks 8%, Vistra down 14% as Democrats' midterm sweep hits AI power stocks (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Demokraten gewinnen beide Kammern, mindestens zehn Kommunen beschränken Rechenzentren, FERC-Co-Location-Regeln erst H1 2027; bestehende Verträge bleiben unberührt.",
+   "gegenargument": "Bundespolitik ändert Strommärkte nur langsam; das Risiko betrifft vor allem künftige Verträge."
+  },
+  {
+   "url": "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/",
+   "titel": "Utility Dive: PJM capacity auction hits price cap, reserve shortfall grows (15.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Die Auktion 2028/29 räumte am Deckel von 325 $/MW-Tag (ohne Deckel ~555 $), 6,8 GW Reserve-Lücke; Reformen sollen künftig eher zu niedrigeren Preisen führen.",
+   "gegenargument": "Die Knappheit (Reserve-Lücke) spricht mittelfristig für hohe Preise und für bestehende Kraftwerke."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+   "titel": "Trefis: How much further could Constellation Energy stock fall? (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Seit Jahresbeginn −35,7 %, Schulden nach Calpine ~23 Mrd. $ statt ~9 Mrd. $, Zahlen im Februar; frühere Ausverkäufe wurden binnen etwa zwei Monaten aufgeholt.",
+   "gegenargument": "Die Erholungs-Statistik beruht auf fünf Fällen seit 2022 und ist keine Prognose; Trefis wirbt für eigene Produkte."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07",
+   "titel": "Trefis: Why did Constellation Energy stock fall? (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "−5,9 % am 4.12. ohne Unternehmensnachricht im Sog des KI-Abverkaufs (OpenAI-Umsatzwarnung); solche Tagesbewegungen gab es zehnmal in einem Jahr.",
+   "gegenargument": "Ohne Firmennachricht kann ein Stimmungsrückgang auch schnell wieder drehen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up",
+   "titel": "TIKR: Constellation Energy sinks 12% in a month as the AI sell-off drags power stocks (Dez. 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rückgang ohne Unternehmensnachricht, getrieben von KI-Sorgen und Hawleys Moratoriums-Vorschlag (9.12.); 2026 ~8.500 MW Langfristverträge.",
+   "gegenargument": "Ein Gesetzesvorschlag eines einzelnen Senators hat geringe Umsetzungswahrscheinlichkeit."
+  }
+ ],
+ "negativ_suche": [
+  "Constellation Energy stock December 2026 falls",
+  "Constellation Energy downgrade OR short seller OR lawsuit OR guidance cut November December 2026",
+  "Constellation Energy shares election Democrats governors PJM data center electricity prices political risk November 2026",
+  "Constellation Energy Vistra shares December 10 2026 Nscale Hawley moratorium power stocks fall",
+  "PJM capacity auction 2028/2029 results price cap Constellation Vistra December 2026"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Konsens und Kursziele nur aus TIKR (Tier 3); Short-Interest (MarketBeat-Seite gesperrt), Insider, freier Cashflow und Nettoverschuldung/EBITDA fehlen. Warum die Aktie am 10./11.12. weitere ~7 % verlor, ist nicht belegt (vermutlich KI-Abverkauf, laut Sektornews fiel GE Vernova am 10.12. um ~7 %). Szenario-EPS sind eigene Annahmen um den Konsens 2027. Die Bewertung ist nicht teuer – das Urteil ‚widersprochen‘ beruht vor allem auf Trend und Politik, nicht auf Fundamentaldaten; bei einer Bodenbildung muss es schnell überprüft werden."
+}

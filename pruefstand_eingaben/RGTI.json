@@ -1,0 +1,287 @@
+{
+ "symbol": "RGTI",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Rigetti hat genug Geld für rund vier Jahre, aber im dritten Quartal nur 1,4 Mio. $ umgesetzt (−28 %), wird mit gut 70-fachem Jahresumsatz 2027 bewertet und steht 35 % unter der fallenden 200-Tage-Linie – der jüngste Sprung beruhte auf Verschlüsselungs-Schlagzeilen, nicht auf Aufträgen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 11.12.: 10,27 $, 35,3 % unter der fallenden 200-Tage-Linie (15,86 $; Steigung −4,7 %) und unter der 50-Tage-Linie (11,17 $), die selbst unter der 200-Tage-Linie liegt. Wochentiefs fallen (14,11 → 15,20 → 7,16 $), auch täglich kein bestätigtes höheres Tief; die Erholung seit dem Tief vom 20.11. (+43 %) kam als Schlagzeilen-Sprung (NSA-Warnung 2./3.12.). 3 Monate −32,7 %, 6 Monate −51,1 % (56,8 Pp. schwächer als der Tech-Sektor). Volatilität 101 % p. a. über dem Jahresmittel (92 %).",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "Börsenwert 3,52 Mrd. $ minus rund 0,5 Mrd. $ Cash = Unternehmenswert ≈ 3,0 Mrd. $. Gegenüber dem Umsatzziel 2026 (~20 Mio. $) rund 150-fach, gegenüber der Analystenerwartung 2027 (41,1 Mio. $, laut TIKR) rund 74-fach. Selbst bei Verdoppelung des Umsatzes jedes Jahr wäre ein Umsatz von über 600 Mio. $ in rund fünf Jahren nötig, um auf ein übliches Technologie-Multiple von 5–8 zu kommen (eigene Rückrechnung, Schätzung). Kein Gewinnpfad absehbar: operativer Verlust Q3 33,2 Mio. $.",
+   "quellen": [
+    "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+    "https://www.tikr.com/blog/rigetti-soars-22-in-a-week-d-wave-up-21-on-an-encryption-scare-no-longer-a-drill"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Stärke: 497,1 Mio. $ Cash und Wertpapiere (30.9.), keine Finanzschulden. Mittelabfluss 9 Monate: operativ 49,1 Mio. $ + Investitionen 42,6 Mio. $ ≈ 92 Mio. $, also rund 120 Mio. $ pro Jahr → Reichweite etwa 4 Jahre (eigene Rechnung). Aktienzahl 331,3 Mio. (31.12.2025) → 342,7 Mio. (30.9.2026), +3,4 % in neun Monaten; 2026 bisher keine ATM-Verkäufe (2025: 347 Mio. $). Schwächen: Q3-Umsatz 1,41 Mio. $ nach 1,95 Mio. $ (−28 %); Jahresziel 20 Mio. $ hängt an der Abnahme eines einzigen Systems (C-DAC, Indien) im Q4; der kleine GAAP-Verlust (3,1 Mio. $) entstand nur durch einen Buchgewinn von 25,3 Mio. $ auf Optionsschein-Verbindlichkeiten (53,1 Mio. $ offen). Das Handelsministerium erhielt im Rahmen des 100-Mio.-$-Förderprogramms eine Minderheitsbeteiligung – Umfang nicht offengelegt.",
+   "quellen": [
+    "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+    "https://247wallst.com/cards/rigetti-computing-q3-2026-earnings-rgti-01m73mz4gbe9skq001603k9n31",
+    "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Q3-Umsatz verfehlte den Konsens deutlich (1,41 Mio. $ vs. 3,52 Mio. $ laut 24/7 Wall St.). Leerverkaufte Aktien 70,7 Mio. (30.11.2026) ≈ 21 % der Aktien, 3,9 Tage zum Eindecken. Positiv, aber klein: UK-Auftrag (ProQure) bis 8,5 Mio. £ über zwei Jahre (8-K 7.12.), 15-Mio.-$-Beteiligung an Riverlane (10.12.). Revisionsrichtung der Schätzungen 30/90 Tage nicht gefunden – daher ‚gemischt‘, nicht belegt negativ.",
+   "quellen": [
+    "https://247wallst.com/cards/rigetti-computing-q3-2026-earnings-rgti-01m73mz4gbe9skq001603k9n31",
+    "https://massive.com/quote/rgti.md"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Quantenwerte handeln als Stimmungs-Sektor: Die Rally Anfang Dezember (Rigetti +22 % in einer Woche) kam von der NSA-Aufforderung, auf quantensichere Verschlüsselung umzustellen – das ist Software- bzw. Kryptografie-Geschäft, kein Umsatz für Quanten-Hardware. IBM nennt große Marktzahlen, ist aber selbst ein übermächtiger Konkurrent (dazu Google, IonQ, Quantinuum). Lange Duration → zinssensitiv; Euro-Anleger tragen Dollar-Risiko. Rückenwind: US-Förderung (CHIPS-Award).",
+   "quellen": [
+    "https://www.tikr.com/blog/rigetti-soars-22-in-a-week-d-wave-up-21-on-an-encryption-scare-no-longer-a-drill",
+    "https://www.fool.com/investing/2026/12/03/why-rigetti-quantum-stock-popped-today/",
+    "https://nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-rigetti"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Keine Zahlen in den nächsten Wochen (Q4/Gesamtjahr voraussichtlich Anfang März 2027, Schätzung). Binär: Abnahme des C-DAC-Systems bis 31.12. – ohne sie verfehlt Rigetti das 20-Mio.-$-Ziel klar (9 Monate: 10,9 Mio. $). Technik-Meilensteine (336-Qubit-System bis Mitte 2028) liegen jenseits des Horizonts; Schlagzeilen zu Quanten/Kryptografie bewegen den Kurs täglich zweistellig.",
+   "quellen": [
+    "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+    "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Q3-Zahlen, Cash und Aktienzahl aus der Pressemitteilung mit Bilanz und Kapitalflussrechnung (Tier 1). Lücken: 10-Q nicht selbst gelesen, Umfang der Staatsbeteiligung unbekannt, keine Konsens-Revisionsdaten, Short-Quote nur aus Datenportal. Die Tipp-These stützt sich auf Tier-3/4-Quellen (FinancialContent-Promotion, TipRanks).",
+   "quellen": [
+    "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+    "https://massive.com/quote/rgti.md"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Rigetti setzt auf supraleitende Chiplet-Prozessoren (108 Qubits mit 99,5 % Zwei-Qubit-Genauigkeit; Ziel 336+ Qubits mit 99,7 % bis Mitte 2028, ~1.000 Qubits in etwa drei Jahren). Der Markt für nützliche Quantenrechner ist real, aber zeitlich offen; Rigetti konkurriert mit IBM und Google, die Größenordnungen mehr Geld investieren. Ein Burggraben ist nicht erkennbar – Umsatz kommt bisher aus Forschungsaufträgen und Einzelsystemen. In fünf Jahren spricht für Rigetti die solide Kasse und staatliche Förderung, dagegen, dass ein technischer Rückstand gegenüber den Großen kaum aufzuholen ist.",
+ "pre_mortem": [
+  "C-DAC-Abnahme verschiebt sich, Q4 und Ausblick 2027 enttäuschen, Umsatz stagniert bei wenigen Millionen pro Quartal",
+  "Quanten-Hype kühlt ab (Konkurrent zeigt Durchbruch oder Zeitpläne verschieben sich), Bewertung fällt Richtung 20–30-fachem Umsatz",
+  "Neue Aktienausgabe über ATM zur Finanzierung der Fertigung, obwohl Cash reicht"
+ ],
+ "bull_bedingungen": [
+  "Abnahme C-DAC und Umsatz 2026 ~20 Mio. $",
+  "Umsatz 2027 deutlich über 41 Mio. $ mit neuen Systemverkäufen",
+  "Technik-Meilenstein (z. B. >99,5 % bei mehr Qubits) vor Konkurrenz",
+  "Anhaltende Begeisterung für Quantenwerte"
+ ],
+ "gegenthese": "Rigetti ist ein Forschungslabor mit Börsennotiz: der Umsatz sank im Q3, der operative Verlust stieg auf 33 Mio. $ im Quartal und die Bewertung unterstellt Jahrzehnte Wachstum. Der Dezember-Sprung beruhte auf einer Verschlüsselungs-Warnung, die Rigetti keinen Dollar Umsatz bringt.",
+ "kill_kriterien": [
+  "Schlusskurs unter 7,16 $ (Tief vom 20.11.)",
+  "Q4-Umsatz deutlich unter 9 Mio. $ bzw. Verschiebung der C-DAC-Abnahme",
+  "Neue Aktienausgabe > 5 % der Aktien",
+  "Positiv: Schlusskurs über der 200-Tage-Linie (~15,9 $) mit höherem Tief – dann Neubewertung"
+ ],
+ "bias_check": "Gefahr: Story-Bias (Quanten = Zukunft) und Recency (+22 % in einer Woche). Gegengeprüft mit Zahlen: Umsatz fällt, Bewertung extrem. Gegen Pessimismus-Bias: Die Kasse ist tatsächlich groß und Verwässerung 2026 gering.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-04",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026",
+  "titel": "Q4/Gesamtjahr 2026 – Datum nicht bestätigt (Schätzung); vorher C-DAC-Abnahme bis Jahresende",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 2.7,
+   "annahmen": {
+    "umsatz": "25 Mio. $ (2027)",
+    "marge": "operativ stark negativ",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 25",
+    "aktienanzahl": "360 Mio. (+5 %)",
+    "nettoverschuldung": "Netto-Cash ~0,35 Mrd. $ nach 12 Monaten Abfluss",
+    "eurusd": 1.082,
+    "rechnung": "25 Mio. × 25 = 0,63 Mrd. + 0,35 = 0,98 Mrd. $ / 360 Mio. ≈ 2,70 $"
+   },
+   "ausloeser": "Quanten-Blase platzt, Umsatz stagniert, Bewertung fällt auf Niveau anderer Tiefentechnik-Verlustbringer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 5.2,
+   "annahmen": {
+    "umsatz": "30 Mio. $ (2027)",
+    "marge": "operativ stark negativ",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 50",
+    "aktienanzahl": "355 Mio. (+3,5 %)",
+    "nettoverschuldung": "Netto-Cash ~0,35 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "30 Mio. × 50 = 1,50 Mrd. + 0,35 = 1,85 Mrd. $ / 355 Mio. ≈ 5,20 $"
+   },
+   "ausloeser": "Umsatz 2027 unter Erwartung, Stimmung für Quantenwerte normalisiert sich.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 9.4,
+   "annahmen": {
+    "umsatz": "40 Mio. $ (2027, ~Konsens 41,1 Mio.)",
+    "marge": "operativ stark negativ",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 75 (≈ heutiges Niveau)",
+    "aktienanzahl": "355 Mio.",
+    "nettoverschuldung": "Netto-Cash ~0,35 Mrd. $",
+    "eurusd": 1.082,
+    "rechnung": "40 Mio. × 75 = 3,00 Mrd. + 0,35 = 3,35 Mrd. $ / 355 Mio. ≈ 9,40 $"
+   },
+   "ausloeser": "Plan wird erfüllt, Bewertung bleibt hoch, aber laufender Mittelabfluss kostet Wert.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 19.2,
+   "annahmen": {
+    "umsatz": "55 Mio. $ (2027)",
+    "marge": "operativ negativ",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 120",
+    "aktienanzahl": "375 Mio. (ATM zu hohen Kursen)",
+    "nettoverschuldung": "Netto-Cash ~0,6 Mrd. $ (inkl. Kapitalerhöhung)",
+    "eurusd": 1.082,
+    "rechnung": "55 Mio. × 120 = 6,60 Mrd. + 0,60 = 7,20 Mrd. $ / 375 Mio. ≈ 19,20 $"
+   },
+   "ausloeser": "Neue Systemaufträge, Technik-Meilenstein und erneuter Quanten-Hype.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Tradegate und Lang & Schwarz handelbar (nicht einzeln geprüft); bei dieser Volatilität Spread außerhalb der US-Handelszeit oft > 1 % – Order nur 15:30–22:00 Uhr.",
+ "erwartete_haltedauer": "12 Monate oder länger; der Kurs hängt an Stimmung, nicht an kurzfristigen Zahlen",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+   "titel": "Rigetti: Ergebnisse Q3 2026 (Pressemitteilung via Finviz, 10.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,4 Mio. $ (Vorjahr 1,9 Mio.), operativer Verlust 33,2 Mio. $, Cash 497 Mio. $, keine Schulden, Jahresziel ~20 Mio. $ abhängig von C-DAC-Abnahme.",
+   "gegenargument": "Das Jahresziel ist eine Unternehmensaussage, die an einem einzigen Kunden hängt."
+  },
+  {
+   "url": "https://247wallst.com/cards/rigetti-computing-q3-2026-earnings-rgti-01m73mz4gbe9skq001603k9n31",
+   "titel": "24/7 Wall St.: Rigetti Q3 2026 – Umsatz verfehlt Erwartungen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz lag rund 60 % unter dem Konsens; Verlust nur durch Buchgewinn auf Optionsscheine klein.",
+   "gegenargument": "Konsenszahlen auf der Seite widersprüchlich (Kopfzeile nennt andere Werte)."
+  },
+  {
+   "url": "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+   "titel": "The Quantum Insider: Rigetti Q3 2026 und Fahrplan (11.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "336+ Qubits mit 99,7 % bis Mitte 2028, ~1.000 Qubits in drei Jahren; Staat erhält Minderheitsbeteiligung.",
+   "gegenargument": "Fahrpläne von Quantenfirmen wurden in der Vergangenheit häufig verschoben."
+  },
+  {
+   "url": "https://nist.gov/news-events/news/2026/09/department-commerce-announces-finalization-chips-rd-award-rigetti",
+   "titel": "US-Handelsministerium: CHIPS-R&D-Award an Rigetti (8.9.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bis zu 100 Mio. $ Förderung für Ausleseelektronik, Kryotechnik und Chipfertigung.",
+   "gegenargument": "‚Bis zu‘ – Auszahlung nach Meilensteinen; Gegenleistung ist eine nicht bezifferte Staatsbeteiligung."
+  },
+  {
+   "url": "https://massive.com/quote/rgti.md",
+   "titel": "Massive: RGTI Kursdaten, Short-Interest 30.11.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "70,7 Mio. Aktien leerverkauft (≈ 21 % der 342,8 Mio. Aktien), 3,9 Tage; 8-K zum UK-Auftrag bis 8,5 Mio. £.",
+   "gegenargument": "Hohe Short-Quote kann Kurssprünge nach oben verstärken."
+  },
+  {
+   "url": "https://www.tikr.com/blog/rigetti-soars-22-in-a-week-d-wave-up-21-on-an-encryption-scare-no-longer-a-drill",
+   "titel": "TIKR: Rigetti +22 % in einer Woche nach Verschlüsselungs-Warnung (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "NSA drängte am 2.12. zur Umstellung auf quantensichere Verschlüsselung; Analysten erwarten 20,2 Mio. $ Umsatz 2026 und 41,1 Mio. $ 2027.",
+   "gegenargument": "Die Behörden betonten selbst, es bestehe keine unmittelbare, breite Bedrohung."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/03/why-rigetti-quantum-stock-popped-today/",
+   "titel": "Motley Fool: Why Rigetti Quantum Stock Popped Today (3.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurssprung nach NSA-Warnung; kein Bezug zum Umsatz von Rigetti.",
+   "gegenargument": "Meinungsseite; nur als Beleg für den Schlagzeilen-Charakter genutzt."
+  },
+  {
+   "url": "https://www.financialcontent.com/article/abnewswire-2026-12-4-quantum-stocks-to-watch-zena-ionq-rgti-qbts-as-post-quantum-cybersecurity-gains-attention",
+   "titel": "FinancialContent/ABNewswire: Quantum stocks to watch (4.12.2026; Tipp-Quelle)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Promotion-Artikel, der Quantenwerte mit Post-Quanten-Kryptografie in Verbindung bringt.",
+   "gegenargument": "Pressemitteilungs-Verteiler, erkennbar werblich; darf das Urteil nicht positiv beeinflussen."
+  },
+  {
+   "url": "https://www.tipranks.com/news/quantum-stocks-rally-as-openai-and-anthropic-race-to-adopt-quantum-safe-encryption-by-2027",
+   "titel": "TipRanks: Quantum Stocks Rally as OpenAI and Anthropic Race to Adopt Quantum-Safe Encryption (7.12.2026; Tipp-Quelle)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kursplus nach Ankündigung von KI-Firmen, bis Mitte 2027 quantensichere Verschlüsselung einzuführen.",
+   "gegenargument": "Ankündigung in Tier-1/2 nicht gefunden; selbst wenn wahr, betrifft sie Software, nicht Rigettis Hardware."
+  }
+ ],
+ "negativ_suche": [
+  "Rigetti stock downgrade OR \"short seller\" OR lawsuit OR dilution 2026",
+  "Rigetti Computing third quarter 2026 results revenue cash (Umsatzrückgang, Verfehlung)",
+  "Rigetti Commerce Department equity stake shares warrants CHIPS $100 million terms 8-K"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teilweise belegt: Die NSA-Aufforderung (2.12.) und der Kurssprung sind über mehrere unabhängige Berichte bestätigt (TIKR, Motley Fool, CNBC-Zitat). Die angebliche Ankündigung von OpenAI und Anthropic, bis Mitte 2027 umzustellen, fand ich nur bei TipRanks, nicht in Tier-1/2-Quellen. Vor allem fehlt der kausale Bezug: Quantensichere Verschlüsselung ist Software-Umstellung und bringt Rigetti keinen Umsatz; die These beschreibt eine Kursbewegung, keinen Geschäftsgrund. Tragend sind Tier-3/4-Quellen – daher unbestätigt."
+ },
+ "selbstkritik": "Szenarien beruhen auf einem einzigen Bewertungsmaßstab (EV/Umsatz) bei Mini-Umsätzen – kleine Annahmeänderungen verschieben das Kursziel stark. Konsens-Revisionen und der Umfang der Staatsbeteiligung fehlen; Cash-Reichweite ist aus 9-Monats-Kapitalfluss hochgerechnet. Die Short-Quote stammt aus einem Datenportal (Tier 3)."
+}

@@ -50,7 +50,7 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Telefonkonferenz zum Geschäftsverlauf am 16.12., 16:30 Uhr ET (22:30 MEZ), in 3 Handelstagen – als binäres Ereignis behandelt: neue feste Aufträge oder ein Liefertermin für Digit 5 können den Kurs stark heben, eine Finanzierungsankündigung oder vage Aussagen stark senken. Zusätzlich: Lock-up der Altaktionäre und des Sponsors endet ~Anfang Mai 2027 oder früher, wenn der Kurs an 15 von 180 Handelstagen ≥ 12 $ liegt (nur 15 % über heute); PIPE-Aktien (20,1 Mio.) per Wiederverkaufs-Prospekt frei; 4,2 Mio. Optionsscheine zu 11,50 $.",
+   "begruendung": "Telefonkonferenz zum Geschäftsverlauf am 16.12., 16:30 Uhr ET (22:30 MEZ), in 3 Handelstagen – als binäres Ereignis behandelt: neue feste Aufträge oder ein Liefertermin für Digit 5 können den Kurs stark heben, eine Finanzierungsankündigung oder vage Aussagen stark senken. Zusätzlich: Lock-up der Altaktionäre und des Sponsors endet ~Anfang Mai 2027 oder früher, wenn der Kurs an 15 von 180 Handelstagen ≥ 12 $ liegt (nur 15 % über heute); PIPE-Aktien (20,1 Mio.) per Wiederverkaufs-Prospekt frei; 4,2 Mio. Optionsscheine zu 11,50 $. Aktualisierung 14.12.: Keine neuen Meldungen übers Wochenende gefunden (Suche nach Klage, Lock-up, Angebot); Geschäfts-Update am 16.12. bleibt das zentrale Ereignis. Punkte unverändert.",
    "quellen": [
     "https://www.stocktitan.net/news/AGLT/",
     "https://quartr.com/events/agility-robotics-inc-aglt-registration-filing_FOcgBN0Z",
@@ -268,7 +268,8 @@
   "Agility Robotics 10-Q September 30 2026 cash shares outstanding going concern",
   "\"Agility Robotics\" stock December 2026 humanoid rally OR order OR contract news",
   "Agility Robotics short seller OR lawsuit OR \"class action\" OR offering OR warrants redemption (13.12.)",
-  "Agility Robotics AGLT stock December 2026 business update"
+  "Agility Robotics AGLT stock December 2026 business update",
+  "Agility Robotics AGLT stock December 2026 lawsuit OR lock-up OR offering"
  ],
  "tipp_pruefung": {
   "these_status": "unbestaetigt",

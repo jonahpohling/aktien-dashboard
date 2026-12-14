@@ -1,0 +1,254 @@
+{
+ "symbol": "NVO",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Novo ist auf dem Papier billig und hat 2026 dreimal die Prognose angehoben, aber ab 1. Januar sinken die US-Listenpreise für Wegovy um rund die Hälfte und die Aktie liegt unter einer fallenden 200-Tage-Linie – jetzt höchstens eine kleine Position, besser die Prognose 2027 im Februar abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 11.12.: 40,67 $, 4,4 % unter der leicht fallenden 200-Tage-Linie (42,53 $, Steigung −0,7 %), aber über der 50-Tage-Linie (39,80 $); 50-Tage-Linie liegt unter der 200-Tage-Linie (kein Golden Cross). Wochentiefs leicht steigend (37,32 → 37,82 $), Tagestiefs nicht. Relative Stärke schwach: 3 Monate −12,7 %, 10,5 Prozentpunkte hinter dem Healthcare-Sektor im Dashboard, 6 Monate 27,8 Punkte dahinter. Positiv: Die aktuelle Schwankung (27,8 % p. a.) liegt weit unter dem 1-Jahres-Mittel (47,4 %) – die Panikphase ist vorbei, ein Aufwärtstrend ist es aber nicht.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "KGV 11,2 (Dashboard), Forward-KGV 12,1 laut Zacks gegenüber 19,3 für die Branche und einem eigenen 5-Jahres-Mittel von 28,4. Konsens-EPS 2027 laut Zacks 3,44 $ je ADR (vor 60 Tagen 3,42 $) – der Markt preist also fast kein Wachstum ein. Abzug: Die niedrige Bewertung spiegelt ein echtes Risiko wider – US-Listenpreissenkung ab 1.1.2027 (Wegovy ca. −50 %, Ozempic ca. −35 %), Medicare-Verhandlungspreise ab Januar 2027 und Generika in Brasilien. Fällt der Gewinn 2027 um 15 %, ist das KGV auf heutigem Kurs schon 14. Rückrechnung: Bei KGV 15 als Endmultiple reicht für den heutigen Kurs ein stagnierender Gewinn – das ist erreichbar, aber nicht sicher.",
+   "quellen": [
+    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
+    "https://www.wallstreetsync.com/novos-wegovy-pill-beat-expectations-ahead-of-a-deep-us-price-cut/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 2026 (4.11.): bereinigter Umsatz 79,2 Mrd. DKK (+4 % zu konstanten Währungen), bereinigter operativer Gewinn +27 % auf 31,7 Mrd. DKK; Abnehm-Umsatz +22 %; Wegovy-Pille 5,39 Mrd. DKK im Quartal (über Erwartung). Free-Cashflow-Prognose 2026 auf 60–70 Mrd. DKK angehoben. Abzüge: berichteter operativer Gewinn −9 % wegen 8,7 Mrd. DKK Abschreibungen in Q3 (Q2: 6,3 Mrd. DKK) – mehrere Pipeline-Projekte sind gescheitert; Anleihen von 15 Mrd. € plus 1,09 Mrd. CHF ausstehend (Q2-Bericht), Nettoverschuldung heute nicht primär geprüft. Positiv: laufender Rückkauf (bis 15 Mrd. DKK), Aktienzahl sinkt. Hohe Abhängigkeit von Semaglutid.",
+   "quellen": [
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+    "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm",
+    "https://www.wallstreetsync.com/novos-wegovy-pill-beat-expectations-ahead-of-a-deep-us-price-cut/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Positiv: Prognose 2026 dreimal angehoben (zuletzt 4.11. auf −2 % bis +2 %), Konsens-EPS 2027 in 60 Tagen leicht gestiegen (3,42 → 3,44 $, Zacks), Rückkauf von 1,11 Mio. Aktien vom 30.11. bis 4.12., FDA-Zulassung Ozempic-Tablette 25 mg (3.12.). Negativ: Bank of America am 1.12. von Neutral auf Underperform, Ziel 350 → 285 DKK (schwer prognostizierbares Wachstum, Preisunsicherheit, Konkurrenz); Citi und Jefferies weiter neutral; Konsens 2026 leicht gesunken (3,40 → 3,36 $). Laufende US-Aktionärsklage (eingeschränkt, aber nicht abgewiesen). Short-Interest nicht gefunden.",
+   "quellen": [
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-trims-share-count-as-bofa-turns-bearish-and-new-semaglutide-data-land/70657825",
+    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+    "https://www.law360.com/articles/2506916"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Haupt-Gegenwind ist US-Preispolitik: freiwillige Listenpreissenkung auf 675 $ ab 1.1.2027 und Medicare-Preise; dazu Patentabläufe für Semaglutid in Brasilien, Kanada, China. Sektor gespalten: Lilly mit Retatrutid und der oralen Foundayo-Pille (ohne Nüchternpflicht, EU-Zulassung steht bevor) zieht davon (Sektornews 14.12.). Währung: Die ADR spiegelt die Krone, die an den Euro gekoppelt ist – für Euro-Anleger ist das Dollar-Risiko daher klein; Kauf der B-Aktie in Kopenhagen/Xetra in EUR möglich. Wenig zinssensitiv.",
+   "quellen": [
+    "https://www.wallstreetsync.com/novos-wegovy-pill-beat-expectations-ahead-of-a-deep-us-price-cut/",
+    "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-s-6-4-prozent-rebound-faces-a-two-front-audit-brazil-s-generics-and-america-s-price/70459149"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Marktstart der Wegovy-Pille in Dänemark am 21.12. (5 Handelstage) ist kein binäres Ereignis und für den Umsatz unwesentlich (kleiner Markt, Einstiegsdosis 1.374 DKK für 30 Tabletten). Das eigentliche Risiko kommt Anfang Februar 2027 mit Jahreszahlen und erster Prognose 2027 unter den neuen US-Preisen (Datum nicht bestätigt): Am Prognosetag 2026 (4.2.2026) fiel die Aktie um 17 %. Zusätzlich die Wirkung der Preissenkung ab 1.1. auf die Wochenrezepte, die der Markt ab Januar beobachten wird.",
+   "quellen": [
+    "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+    "https://www.euronews.com/2026/02/04/novo-nordisk-stock-sinks-by-17-after-bleak-2026-forecast"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Q2-Bericht (6-K) bei der SEC gelesen (Tier 1); Q3-Zahlen nur über Tier-3-Zusammenfassungen (finviz/Reuters-Übernahme, ad-hoc-news, Wallstreetsync), Zahlen aber konsistent. Konsens-EPS aus Zacks ohne Datum der Erhebung; stockanalysis-Prognoseseite nicht abrufbar. Lücken: Nettoverschuldung, Short-Interest, Konsens 2027 für Umsatz, Erwartung des Markts zur Netto-Preiswirkung 2027. Nur 56 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm",
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Novo hat den Abnehmmarkt erfunden, verliert aber Anteile an Lilly: Lillys Wirkstoffe wirken stärker, Novos Hoffnungsträger CagriSema verfehlte im direkten Vergleich mit Zepbound das Hauptziel, mehrere Pipeline-Projekte wurden 2026 abgeschrieben. Stärken bleiben die Pille (laut Novo rund 80 % Anteil an US-Neuverordnungen) und die Produktionskapazität. Der Burggraben wird schmaler: Generika außerhalb der USA, politischer Preisdruck in den USA und mehr Wettbewerber (Lilly, AstraZeneca, Roche, Viking). Der Markt wächst aber stark in der Menge – die Frage ist, ob Menge den Preisverfall ausgleicht.",
+ "pre_mortem": [
+  "Prognose 2027 im Februar zeigt einen Gewinnrückgang im zweistelligen Prozentbereich, weil die US-Preissenkung nicht durch Menge ausgeglichen wird",
+  "Lillys Foundayo gewinnt nach EU-Zulassung und dank fehlender Nüchternpflicht schnell Anteile bei Pillen, Novos Pillen-Führung bricht ein",
+  "Weitere Pipeline-Abschreibungen oder Rückschlag bei CagriSema-Zulassung, Markt traut Novo keinen Nachfolger für Semaglutid mehr zu"
+ ],
+ "bull_bedingungen": [
+  "Mengenwachstum (vor allem Pille und günstigere Selbstzahler-Kanäle) gleicht die US-Preissenkung 2027 weitgehend aus",
+  "Prognose 2027 mit stabilem bis leicht steigendem operativem Gewinn",
+  "CagriSema-Zulassung in den USA Anfang 2027 und keine weiteren großen Abschreibungen"
+ ],
+ "gegenthese": "Ein KGV von 12 ist kein Schnäppchen, wenn der Gewinn gerade seinen Höhepunkt hinter sich hat: Ab Januar halbiert Novo den US-Listenpreis seines wichtigsten Produkts, während Lilly mit stärkeren Wirkstoffen und einer bequemeren Pille Anteile holt. Die dreifach angehobene Prognose 2026 sagt wenig über 2027, und der letzte Prognosetag kostete 17 %.",
+ "kill_kriterien": [
+  "Prognose 2027 (Anfang Februar) mit Rückgang des bereinigten operativen Gewinns zu konstanten Währungen von mehr als 10 % in der Mitte (eigene Schwelle)",
+  "Wochenschluss unter 37,30 $ (Wochentief 2.10.2026) – dann tiefere Tiefs",
+  "Deutlicher Verlust von Pillen-Marktanteil in den USA (wöchentliche Rezepte unter Lilly) nach EU-Zulassung von Foundayo",
+  "Weitere Pipeline-Abschreibung über 5 Mrd. DKK"
+ ],
+ "bias_check": "Gefahr des Ankereffekts (‚70 % unter dem Hoch, also billig‘) und des Kontrast-Effekts gegenüber dem teuren Lilly. Die gute Q3-Meldung ist sechs Wochen alt und eingepreist. Die Tier-4-Artikel aus den Dashboard-News (Motley Fool, foreignpolicyjournal) habe ich nicht positiv gewertet. Die niedrige Schwankung der letzten 60 Tage täuscht Ruhe vor – das 1-Jahres-Mittel liegt bei 47 %.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 29.0,
+   "annahmen": {
+    "eps_ntm": 2.9,
+    "multiple": "KGV 10",
+    "umsatz_wachstum": "−8 % (Preissenkung USA nicht durch Menge ausgeglichen)",
+    "eurusd": 1.082,
+    "hinweis": "EPS je ADR in USD; Rückkauf senkt Aktienzahl leicht, keine Verwässerung angenommen; EPS rund 16 % unter Konsens 2027 (3,44 $, Zacks)"
+   },
+   "ausloeser": "Schwache Prognose 2027 im Februar, Lilly gewinnt Pillen-Anteile.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 42.9,
+   "annahmen": {
+    "eps_ntm": 3.3,
+    "multiple": "KGV 13",
+    "umsatz_wachstum": "−2 % bis 0 %",
+    "eurusd": 1.082,
+    "hinweis": "EPS leicht unter Konsens 2027 (3,44 $), weil Netto-Preiseffekt unsicher; KGV nahe heutigem Forward-KGV 12,1 plus leichte Erholung"
+   },
+   "ausloeser": "Prognose 2027 zeigt leichten Gewinnrückgang, Mengenwachstum fängt den Großteil der Preissenkung ab.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 58.4,
+   "annahmen": {
+    "eps_ntm": 3.65,
+    "multiple": "KGV 16",
+    "umsatz_wachstum": "+4 %",
+    "eurusd": 1.082,
+    "hinweis": "KGV 16 weiterhin klar unter dem 5-Jahres-Mittel (28,4)"
+   },
+   "ausloeser": "Pille und CagriSema treiben Mengen, Prognose 2027 mit Gewinnwachstum, Markt bewertet Novo wieder als Wachstumswert.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "ADR an der NYSE; die B-Aktie ist in Kopenhagen, auf Xetra, Tradegate und L&S in EUR handelbar (für Euro-Anleger die naheliegende Variante, Spread bei Large Cap üblicherweise eng, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "ca. 9–15 Monate bis TP1 (nach Ausführung); vor Februar-Prognose kaum Kurstreiber",
+ "dividende": {
+  "hinweis": "Zwischendividende 3,75 DKK je Aktie (Zahlung August 2026, ADR 25.8.); Schlussdividende für 2026 wird mit den Jahreszahlen im Februar beschlossen (Höhe offen). Dänische Quellensteuer 27 % (teilweise erstattbar, aufwendig) – Netto-Ertrag geringer als bei US-Werten. In den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm",
+   "titel": "Novo Nordisk 6-K Q2/H1 2026 (SEC, 4.8.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Zwischendividende 3,75 DKK, Rückkauf bis 15 Mrd. DKK bis Februar 2027, 6,3 Mrd. DKK Abschreibungen auf Pipeline-Projekte im Q2.",
+   "gegenargument": "Stand August – die Prognose wurde seitdem erneut angehoben, der Bericht ist für die Kursbildung überholt."
+  },
+  {
+   "url": "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+   "titel": "Novo hebt Prognose 2026 an, Abnehm-Umsatz +22 % (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3 deutlich über Erwartung, Prognose 2026 auf −2 % bis +2 %, Free Cashflow 60–70 Mrd. DKK, US-Listenpreissenkung ab 1.1.2027 angekündigt.",
+   "gegenargument": "Laut Jefferies stammten rund 2 Mrd. DKK des Umsatzplus aus Preiseffekten – genau die fallen 2027 weg."
+  },
+  {
+   "url": "https://www.wallstreetsync.com/novos-wegovy-pill-beat-expectations-ahead-of-a-deep-us-price-cut/",
+   "titel": "Wegovy-Pille schlägt Erwartungen vor tiefer US-Preissenkung (4.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Pillen-Umsatz Q3 5,39 Mrd. DKK, laut Novo rund 80 % der US-Neuverordnungen; Listenpreis Wegovy/Ozempic ab 2027 bei 675 $.",
+   "gegenargument": "Neuverordnungsanteil ist eine Unternehmensangabe, und Listenpreise sagen wenig über die Netto-Preise."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-trims-share-count-as-bofa-turns-bearish-and-new-semaglutide-data-land/70657825",
+   "titel": "BofA stuft Novo auf Underperform (1.12.2026), Rückkäufe, neue Semaglutid-Daten",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "BofA senkt auf Underperform mit Ziel 285 DKK wegen unsicherer Preise und Konkurrenz; Novo kaufte in einer Woche 1,11 Mio. eigene Aktien.",
+   "gegenargument": "Abstufung nach 70 % Kursverlust kommt spät; Rückkäufe stützen den Kurs."
+  },
+  {
+   "url": "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
+   "titel": "Zacks: Novos Ausblick 2027 – was Anleger erwarten sollten",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS 2026 3,36 $, 2027 3,44 $ (60 Tage leicht steigend), Forward-KGV 12,1 gegenüber 19,3 in der Branche.",
+   "gegenargument": "Ohne Datum der Erhebung; der Konsens könnte die Preissenkung noch nicht voll abbilden."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-s-6-4-prozent-rebound-faces-a-two-front-audit-brazil-s-generics-and-america-s-price/70459149",
+   "titel": "Novos Erholung trifft auf Generika in Brasilien und US-Preissenkungen (4.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Semaglutid-Patent in Brasilien abgelaufen, Novo verliert dort Anteile; Aktie stieg nach Q3 um 6,4 %.",
+   "gegenargument": "Brasilien ist für den Konzernumsatz klein; Kanada und Indien laut CEO weitgehend gehalten."
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+   "titel": "Wegovy-Pille ab 21.12. in Dänemark (Euronews, 7.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Start mit 1,5-mg-Dosis zum gleichen Preis wie die Spritze; höhere Dosen nach Neujahr; Lillys Foundayo wartet noch auf EU-Zulassung.",
+   "gegenargument": "Dänemark ist ein kleiner Markt; die Meldung ist eine Woche alt und eingepreist."
+  },
+  {
+   "url": "https://www.euronews.com/2026/02/04/novo-nordisk-stock-sinks-by-17-after-bleak-2026-forecast",
+   "titel": "Novo-Aktie −17 % nach trüber Prognose 2026 (Euronews, 4.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Am Tag der Jahresprognose 2026 fiel die Aktie um 17 % – Hinweis auf das Ereignisrisiko im Februar 2027.",
+   "gegenargument": "Damals war die Erwartung höher; nach 70 % Kursverlust ist die Messlatte heute niedriger."
+  },
+  {
+   "url": "https://www.law360.com/articles/2506916",
+   "titel": "Law360: Novo muss sich eingeschränkter Aktionärsklage stellen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Eine US-Sammelklage wegen Aussagen zu Abnehm-Studien läuft in verkleinertem Umfang weiter (nur Schlagzeile gelesen, Datum offen).",
+   "gegenargument": "Solche Klagen enden meist mit Vergleichen, die für einen Konzern dieser Größe unwesentlich sind; nur als Warnsignal gewertet."
+  }
+ ],
+ "negativ_suche": [
+  "Novo Nordisk stock downgrade OR lawsuit OR \"guidance cut\" December 2026",
+  "Novo Nordisk securities class action lawsuit 2026 investors",
+  "Novo Nordisk 2027 sales decline expected consensus analysts US price cut Wegovy January 2027"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Q3-Bericht nicht im Original (nur Tier-3/4-Zusammenfassungen), Nettoverschuldung und Short-Interest fehlen, stockanalysis-Prognoseseite war nicht abrufbar. Der Konsens 2027 stammt aus einer einzigen undatierten Zacks-Quelle; meine Szenario-EPS sind Schätzungen. Risikoklasse bewusst ‚wachstum‘ (20 % Sicherheitsmarge) statt ‚qualitaet‘, weil der Gewinn 2027 schwer prognostizierbar ist. Termin der Jahreszahlen im Februar nicht bestätigt; ADR-Verhältnis (1 ADR = 1 B-Aktie) nicht erneut geprüft."
+}

@@ -1,0 +1,268 @@
+{
+ "symbol": "GILD",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Gilead wächst solide mit HIV-Mitteln und hat starke Daten für seine neue Krebs-Zelltherapie, doch die Aktie ist nach +37 % in einem Jahr fair bewertet und am 23.12. entscheidet die FDA – jetzt nicht nachkaufen, erst bei deutlich tieferen Kursen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 11.12.: 166,23 $, 15,6 % über der steigenden 200-Tage-Linie (143,86 $) und knapp über der 50-Tage-Linie (163,83 $); 50 über 200 (intakter Aufwärtstrend). Wochentiefs steigen (142,92 → 144,74 → 166,43 $), Tagestiefs zuletzt nicht (Schluss unter dem Tief vom 20.11.). Seit dem Hoch (179,68 $) rund 7 % Rücksetzer, am 11.12. −1,9 % bei Rotation aus defensiven Werten. Relative Stärke gut: 3 Monate +16,3 % (+5,5 Punkte vs. Pharma-Sektor), 6 Monate +35 % (+21,1 Punkte). Abzug: Schwankung steigt (28,7 % gegenüber 25,2 % im 1-Jahres-Mittel) und der Abstand zur 200-Tage-Linie ist groß.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/gilead-aktie-nasdaq100-verlierer-am-abend-2026-12-11"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "GAAP-Gewinn 2026 negativ (Prognose −4,40 bis −4,05 $ je Aktie) wegen 12,4 Mrd. $ übernommener Forschung (Arcellx, Tubulis, Ouro, PepStar) – kein Maßstab. Auf das um diese Einmaleffekte bereinigte EPS 2027 von rund 10 $ (TIKR April; Wells Fargo nannte am 2.12. etwa 17-faches Gewinn-Multiple 2027, was beim damaligen Kurs ebenfalls rund 10 $ ergibt – abgeleitet) liegt das KGV bei rund 16,6, über dem Pharma-Median im Dashboard (Forward 14,3). Bei ca. 9 % jährlichem EPS-Wachstum (Wells Fargo-Schätzung 2026–2031) PEG ≈ 1,8. Wells Fargo hält die Aktie für fair bewertet; der zuletzt verfügbare Konsens-Durchschnittsziel lag bei 160 $ (Stand 23.10., veraltet) – unter dem Kurs.",
+   "quellen": [
+    "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+    "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116",
+    "https://www.tikr.com/blog/gilead-sciences-deploys-16-billion-in-60-days-is-gild-stock-undervalued-for-2026",
+    "https://stockanalysis.com/stocks/gild/forecast/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q3 2026 (29.10.): Umsatz 8,3 Mrd. $ (+7 %), ohne Veklury +16 %; Biktarvy 4,1 Mrd. $ (+10 %), Trodelvy +42 %, HIV-Vorbeugung fast verdoppelt; Prognose Produktumsatz auf 31,0–31,3 Mrd. $ angehoben; bereinigtes Q3-EPS 2,55 $. Abzüge: Kasse von 10,6 auf 6,4 Mrd. $ gesunken, 4,1 Mrd. $ neue Netto-Schulden im Jahr (Gesamtverschuldung nicht in der Meldung), 11,3 Mrd. $ für Zukäufe. Biktarvy ist rund die Hälfte des Umsatzes; der Medicare-Verhandlungspreis (2.600 $/Monat, ca. 38 % unter Liste) kostet laut Management 2028 rund 1,5 Mrd. $ Umsatz. Operativer Cashflow 9 Monate 11,2 Mrd. $; Rückkäufe 1,1 Mrd. $, keine Verwässerung.",
+   "quellen": [
+    "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+    "https://www.trefis.com/articles/622315/what-could-go-wrong-at-gilead-from-here/2026-11-04"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Positiv: Prognose am 29.10. angehoben; Anito-cel-Daten auf dem ASH (12.12.) mit 76 % kompletter Remission und 26,5 Monaten medianem progressionsfreiem Überleben, keine verzögerte Neurotoxizität. Negativ: Wells Fargo am 2.12. von Overweight auf Equal Weight (Ziel 190 $ unverändert, ‚kaum Luft nach oben‘); CFO verkaufte am 1.12. 188.582 Aktien für rund 33 Mio. $, CEO 15.000 Aktien – beides nach 10b5-1-Plan, daher schwächer gewichtet. Leerink zweifelt an der Dauerhaftigkeit der Yeztugo-Nachfrage (Konsens-Spitzenumsatz von 7,7 auf 6,7 Mrd. $ gesunken, Stand August). Aktuelle EPS-Revisionen 2027 und Short-Interest nicht gefunden.",
+   "quellen": [
+    "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116",
+    "https://247wallst.com/investing/2026/12/04/gilead-cfo-sells-33-million-as-the-stock-sits-near-its-high/",
+    "https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory",
+    "https://www.fiercepharma.com/pharma/gilead-hiv-prep-franchise-hits-1b-quarterly-sales-analyst-questions-yeztugo-durability"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Preisdeal mit der US-Regierung (Most Favored Nation) gibt drei Jahre Zollschutz (Profil im Dashboard); IRA-Preis für Biktarvy ab 2028 bekannt und von Gilead beziffert. Wenig zinssensitiv. Pharma war Fluchtziel nach dem KI-Ausverkauf, die Rotation kann zurücklaufen (11.12.: Gilead −1,9 % bei Nasdaq +1,1 %). Dollar-Risiko für Euro-Anleger (EUR/USD 1,082).",
+   "quellen": [
+    "https://aktiencheck.de/artikel/gilead-aktie-nasdaq100-verlierer-am-abend-2026-12-11",
+    "https://www.trefis.com/articles/622315/what-could-go-wrong-at-gilead-from-here/2026-11-04"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Binär: FDA-Entscheidung (PDUFA) zu Anito-cel am 23.12. (7 Handelstage). Daten stark und Ende 2025 wie 2026 sauber im Sicherheitsprofil, daher Zulassung wahrscheinlich (eigene Schätzung ca. 85 %); Risiko liegt eher in Verzögerung, Auflagen oder schwächerem Etikett. Für den Gewinn 2027 klein (Wells Fargo: 306 Mio. $ Umsatz 2027 ≈ 1 % des Konzernumsatzes), für die Stimmung und die 7,8-Mrd.-$-Übernahme aber wichtig. Danach FDA-Entscheidung zur wöchentlichen Lenacapavir-Pille zur HIV-Vorbeugung bis 2.2.2027, Q4-Zahlen ca. Mitte Februar (nicht bestätigt), Biktarvy-Erweiterungen 25.3.2027.",
+   "quellen": [
+    "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+    "https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory",
+    "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116",
+    "https://www.fiercepharma.com/pharma/gilead-hiv-prep-franchise-hits-1b-quarterly-sales-analyst-questions-yeztugo-durability"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Q3-Mitteilung und ASH-Ankündigung von Gilead (Tier 1) und OncLive-Bericht mit Studiendaten (Fachpresse) gelesen. Schwach: Konsens-EPS 2027 nur indirekt (TIKR April, Wells-Fargo-Multiple), stockanalysis-Seite Stand 23.10. mit Kursziel 160 $; Gesamtverschuldung, Short-Interest und aktuelle Revisionen fehlen. Kursreaktion auf die ASH-Daten vom Samstag 12.12. noch nicht sichtbar.",
+   "quellen": [
+    "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+    "https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory",
+    "https://stockanalysis.com/stocks/gild/forecast/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Gileads Kern ist ein starkes HIV-Geschäft (Biktarvy, Descovy, Yeztugo) mit wenig Patentabläufen bis 2030; das gibt planbare Cashflows. 2026 hat Gilead für rund 16 Mrd. $ in Krebs (Arcellx/Anito-cel, Tubulis-ADC) und Immunologie zugekauft und dafür Schulden aufgenommen. Gelingt der Aufbau eines zweiten Standbeins, wächst der Gewinn hoch einstellig; Risiken sind die Abhängigkeit von Biktarvy, der IRA-Preis ab 2028 und ein harter Wettbewerb bei Myelom-Therapien (Carvykti, bispezifische Antikörper). Die Kapitalallokation war in der Vergangenheit gemischt (Immunomedics/Trodelvy eher erfolgreich, Forty Seven/Magrolimab abgeschrieben).",
+ "pre_mortem": [
+  "Yeztugo-Nachfrage flacht ab und HIV-Wachstum enttäuscht, während der Markt den IRA-Abschlag 2028 vorwegnimmt – das KGV fällt auf 12–13",
+  "FDA verzögert Anito-cel oder vergibt strenges Etikett; dazu Rückschläge in der zugekauften Pipeline, Abschreibungen auf die Übernahmen",
+  "Sektorrotation zurück in Tech/Zykliker zieht defensive Pharmawerte überproportional nach unten"
+ ],
+ "bull_bedingungen": [
+  "Anito-cel-Zulassung am 23.12. ohne Einschränkungen und schneller Marktstart",
+  "Prognose 2027 im Februar mit zweistelligem EPS-Wachstum, getragen von Yeztugo und Biktarvy",
+  "Markt bewertet Gilead mit KGV ≈ 19–20 als Wachstums-Pharmawert"
+ ],
+ "gegenthese": "Gilead hat ein Jahr lang 37 % zugelegt und kostet jetzt so viel wie ein Wachstumswert, obwohl Analysten nur rund 9 % EPS-Wachstum pro Jahr erwarten und die Hälfte des Umsatzes an einem Medikament hängt, dessen Preis ab 2028 staatlich gedrückt wird. Die neue Krebs-Therapie ist für die Zahlen 2027 klein, die Zulassung ist weitgehend eingepreist – und Finanzchef wie CEO verkaufen.",
+ "kill_kriterien": [
+  "Complete Response Letter oder Verschiebung der FDA-Entscheidung zu Anito-cel",
+  "Prognose 2027 mit bereinigtem EPS unter 9,50 $ in der Mitte (eigene Schwelle)",
+  "Schlusskurs unter 163,80 $ (50-Tage-Linie) und danach unter 144,70 $ (Wochentief 2.10.)",
+  "Rückgang des Biktarvy-Wachstums unter 5 % im Q4"
+ ],
+ "bias_check": "Gefahr von Recency und Story-Bias: starker Kursverlauf und gute ASH-Daten erzeugen ein positives Bild. Die Studiendaten betreffen aber einen kleinen Umsatzbaustein. Insiderverkäufe nach Plan habe ich nur leicht negativ gewertet. Kursziel-Konsens (160 $) ist veraltet und wird nicht positiv genutzt.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 122.2,
+   "annahmen": {
+    "eps_ntm": 9.4,
+    "multiple": "KGV 13",
+    "umsatz_wachstum": "+3 %",
+    "eurusd": 1.082,
+    "hinweis": "EPS bereinigt ohne übernommene Forschung; Zukäufe mit Schulden, keine Verwässerung; KGV 13 entspricht etwa dem Niveau vor der Rally (TIKR April: ~15 auf normalisiertes EPS)"
+   },
+   "ausloeser": "FDA-Rückschlag bei Anito-cel plus schwache Prognose 2027 und Rotation aus Pharma.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 49,
+   "kursziel": 170.0,
+   "annahmen": {
+    "eps_ntm": 10.0,
+    "multiple": "KGV 17",
+    "umsatz_wachstum": "+5 % bis +6 %",
+    "eurusd": 1.082,
+    "hinweis": "EPS 2027 ≈ 10 $ (TIKR, Wells-Fargo-Ableitung); KGV 17 = Wells Fargo ‚fair‘; Anito-cel-Zulassung angenommen (eigene Schätzung ca. 85 %)"
+   },
+   "ausloeser": "Zulassung am 23.12., Prognose 2027 im Rahmen, Aktie bewegt sich seitwärts.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 206.7,
+   "annahmen": {
+    "eps_ntm": 10.6,
+    "multiple": "KGV 19,5",
+    "umsatz_wachstum": "+8 %",
+    "eurusd": 1.082
+   },
+   "ausloeser": "Starker Yeztugo- und Anito-cel-Start, Prognose 2027 über Konsens, weitere Höherstufungen.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,82 $ (seit Q1 2026, +3,8 %), Rendite rund 2 %; Erhöhung für 2027 üblicherweise im Februar. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
+   "titel": "Gilead Q3 2026: Ergebnis und angehobene Prognose (29.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz ohne Veklury +16 %, Prognose angehoben; GAAP-EPS 2026 wegen 12,4 Mrd. $ übernommener Forschung negativ; Kasse auf 6,4 Mrd. $ gesunken.",
+   "gegenargument": "Die Zahlen sind sechs Wochen alt; die Bilanz hat sich durch Zukäufe deutlich verschlechtert."
+  },
+  {
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+   "titel": "Gilead/Kite: neue Daten auf dem ASH 2026, PDUFA Anito-cel 23.12.",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die Zulassung von Anito-cel beruht auf iMMagine-1; die FDA-Frist ist der 23.12.2026.",
+   "gegenargument": "Unternehmensmitteilung ohne Angaben zu möglichen FDA-Bedenken."
+  },
+  {
+   "url": "https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory",
+   "titel": "OncLive: Längere iMMagine-1-Nachbeobachtung zeigt tiefe, dauerhafte Ansprechen (12.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "96 % Ansprechen, 76 % komplette Remission, medianes progressionsfreies Überleben 26,5 Monate, keine Parkinson-artigen Spätfolgen, drei behandlungsbedingte Todesfälle.",
+   "gegenargument": "Einarmige Studie ohne Vergleichsgruppe; Konkurrent Carvykti hat Langzeitdaten und ist etabliert."
+  },
+  {
+   "url": "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116",
+   "titel": "Wells Fargo stuft Gilead auf Equal Weight (2.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 17-faches Gewinn-Multiple 2027 gilt als fair; Seitwärtsbewegung über 6–12 Monate erwartet; Anito-cel 2027 nur ca. 306 Mio. $ Umsatz.",
+   "gegenargument": "Kursziel 190 $ liegt weiter über dem Kurs; Abstufung ist Bewertungs-, keine Fundamentalfrage."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/04/gilead-cfo-sells-33-million-as-the-stock-sits-near-its-high/",
+   "titel": "Gilead-CFO verkauft für 33 Mio. $ (Form 4, 1.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "CFO verkaufte 188.582 Aktien aus Optionen zu rund 174,59 $, CEO 15.000 Aktien – beide nach 10b5-1-Plan.",
+   "gegenargument": "Vorab geplante Verkäufe nach Optionsausübung sind üblich und kein Signal über die Aussichten."
+  },
+  {
+   "url": "https://www.tikr.com/blog/gilead-sciences-deploys-16-billion-in-60-days-is-gild-stock-undervalued-for-2026",
+   "titel": "TIKR: Gilead investiert 16 Mrd. $ in 60 Tagen (21.4.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Normalisiertes EPS 2026 ca. 9 $, 2027 ca. 10 $; Tubulis-Kauf mit rund 5 Mrd. $ neuen Schulden finanziert.",
+   "gegenargument": "Acht Monate alt; nur als Hilfsgröße für das EPS 2027 genutzt, nicht positiv gewertet."
+  },
+  {
+   "url": "https://www.trefis.com/articles/622315/what-could-go-wrong-at-gilead-from-here/2026-11-04",
+   "titel": "Trefis: Was bei Gilead schiefgehen kann (4.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Biktarvy-Medicare-Preis 2.600 $/Monat, laut Management rund 1,5 Mrd. $ Umsatzwirkung 2028; Bewertung 6,8-facher Umsatz.",
+   "gegenargument": "Die Wirkung ist bekannt und von Gilead beziffert, also weitgehend eingepreist."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/gilead-hiv-prep-franchise-hits-1b-quarterly-sales-analyst-questions-yeztugo-durability",
+   "titel": "Fierce Pharma: HIV-Vorbeugung erreicht 1 Mrd. $ im Quartal, Zweifel an Yeztugo (5.8.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Leerink zweifelt an der Dauerhaftigkeit der Halbjahresspritze; Konsens-Spitzenumsatz von 7,7 auf 6,7 Mrd. $ gesenkt.",
+   "gegenargument": "Stand August; seitdem hat sich die HIV-Vorbeugung laut Q3 fast verdoppelt."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/gild/forecast/",
+   "titel": "stockanalysis.com: Analystenprognosen Gilead (Stand 23.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "28 Analysten, Konsens ‚Kaufen‘, Durchschnittsziel 160 $ (Spanne 126–185 $).",
+   "gegenargument": "Veraltet; nicht positiv gewertet – das Durchschnittsziel liegt unter dem heutigen Kurs."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/gilead-aktie-nasdaq100-verlierer-am-abend-2026-12-11",
+   "titel": "Gilead-Aktie Nasdaq-100-Verlierer am 11.12.2026",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Gilead fiel am 11.12. um 1,9 % auf 166,23 $ ohne Unternehmensnachricht, weil Anleger aus defensiven Werten in Chips umschichteten.",
+   "gegenargument": "Ein Tag Rotation sagt nichts über den Trend."
+  }
+ ],
+ "negativ_suche": [
+  "Gilead stock downgrade OR lawsuit OR \"short interest\" OR \"guidance cut\" December 2026",
+  "Gilead Form 4 insider selling November December 2026 O'Day"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Konsens-EPS 2027 nur indirekt (TIKR April, Ableitung aus dem Wells-Fargo-Multiple); aktuelle Revisionen, Gesamtverschuldung und Short-Interest fehlen; stockanalysis Stand Oktober. Die Zulassungswahrscheinlichkeit 85 % ist eine eigene Schätzung. Das PDUFA-Ereignis steht in termine.json ohne binär-Kennzeichnung (Typ ‚Politik‘); da es dort bereits mit gleichem Datum steht, habe ich kein eigenes naechstes_ereignis angelegt – das Skript wählt bei gleichem Datum den termine-Eintrag. Bei 7 Handelstagen greift die Halbe-Tranche-Regel ohnehin noch nicht."
+}

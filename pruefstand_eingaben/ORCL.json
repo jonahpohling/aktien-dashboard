@@ -3,7 +3,7 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Kauf widersprochen: Oracle steckt in einem steilen Abwärtstrend, verbrennt mit dem Rechenzentrumsbau Geld, hängt stark an OpenAI und meldet schon am Montagabend Zahlen, für die Optionen einen Kurssprung von rund 15–17 % in die eine oder andere Richtung erwarten – vorher nicht einsteigen.",
+ "urteil_kurz": "Kauf widersprochen: Oracle steckt in einem steilen Abwärtstrend, verbrennt mit dem Rechenzentrumsbau Geld, hängt stark an OpenAI und meldet heute Abend (Montag, 22 Uhr) Zahlen, für die Optionen einen Kurssprung von rund 15–17 % in die eine oder andere Richtung erwarten – vorher nicht einsteigen.",
  "teilscores": {
   "p1_trend": {
    "punkte": 0,
@@ -31,7 +31,7 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Seit der letzten Prüfung keine neuen Unternehmensmeldungen gefunden. Lage unverändert: Kreditausfall-Swaps auf Rekord, Anleihegläubiger- und Aktionärsklage laufen, OpenAI liegt laut WSJ rund 20 % unter dem internen Umsatzziel (Jahresumsatz bei rund 50 Mrd. $ stagniert). Kursziele überwiegend gesenkt (Morgan Stanley 180 $, Citi 270 $), Truist neu mit Kaufen und 150 $; Jefferies sieht die Stimmung „nahe maximal negativ“ (finviz). EPS-Konsens GJ 2027 stabil bei rund 8,13 $ – Revisionen „gemischt“. Short-Interest zuletzt nur aus September bekannt (1,7 %, Koyfin). Aktualisierung 13.12.: Nachgetragen RBC senkte am 8.12. auf 100 $ (vorher 165 $, Sector Perform) – damit liegt ein großes Haus praktisch auf Kursniveau (finviz/Schaeffer's, 8.12.). Truist (9.12., Kaufen, 150 $) sieht die Aktie als „zu billig“, nennt OpenAI aber selbst das Hauptrisiko. Laut einem WSJ-Bericht vom 11.12. abends (nur über 24/7 Wall St. gelesen, Konfidenz D, nur Warnsignal) gaben drei Großkunden für OpenAIs neues Modell rund 95 % weniger aus als für das Vorgängermodell, OpenAIs Geschäftskundensparte lag 42 % unter dem internen Quartalsziel. Punkte unverändert.",
+   "begruendung": "Seit der letzten Prüfung keine neuen Unternehmensmeldungen gefunden. Lage unverändert: Kreditausfall-Swaps auf Rekord, Anleihegläubiger- und Aktionärsklage laufen, OpenAI liegt laut WSJ rund 20 % unter dem internen Umsatzziel (Jahresumsatz bei rund 50 Mrd. $ stagniert). Kursziele überwiegend gesenkt (Morgan Stanley 180 $, Citi 270 $), Truist neu mit Kaufen und 150 $; Jefferies sieht die Stimmung „nahe maximal negativ“ (finviz). EPS-Konsens GJ 2027 stabil bei rund 8,13 $ – Revisionen „gemischt“. Short-Interest zuletzt nur aus September bekannt (1,7 %, Koyfin). Aktualisierung 13.12.: Nachgetragen RBC senkte am 8.12. auf 100 $ (vorher 165 $, Sector Perform) – damit liegt ein großes Haus praktisch auf Kursniveau (finviz/Schaeffer's, 8.12.). Truist (9.12., Kaufen, 150 $) sieht die Aktie als „zu billig“, nennt OpenAI aber selbst das Hauptrisiko. Laut einem WSJ-Bericht vom 11.12. abends (nur über 24/7 Wall St. gelesen, Konfidenz D, nur Warnsignal) gaben drei Großkunden für OpenAIs neues Modell rund 95 % weniger aus als für das Vorgängermodell, OpenAIs Geschäftskundensparte lag 42 % unter dem internen Quartalsziel. Punkte unverändert. Aktualisierung 14.12.: Übers Wochenende keine neue Unternehmens- oder Ratingmeldung gefunden; FMP (10.12.) nennt Konsens EPS 1,89 $ und Umsatz 21,30 Mrd. $ und dass die Aktie nach 9 der letzten 15 Dezember-Zahlen am Folgetag fiel. Punkte unverändert.",
    "quellen": [
     "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
     "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
@@ -273,7 +273,8 @@
   "Oracle shareholder lawsuit / credit default swap (Vorprüfung)",
   "Oracle downgrade OR lawsuit OR \"price target cut\" December 12 2026",
   "Oracle stock weekend OpenAI news December 13 2026",
-  "WSJ OpenAI GPT-6.2 Astra customers spending (Bestätigungssuche, ohne Tier-1/2-Treffer)"
+  "WSJ OpenAI GPT-6.2 Astra customers spending (Bestätigungssuche, ohne Tier-1/2-Treffer)",
+  "Oracle stock news December 13 2026 OpenAI debt"
  ],
  "tipp_pruefung": null,
  "selbstkritik": "Seit der letzten Prüfung kaum neue Fakten; das Urteil hängt am Ereignis am Montag und muss danach neu gefasst werden. Die Capex-Angaben der Quellen widersprechen sich, die Oracle-Q1-Meldung und der Webnews-Artikel „Oracle beats Microsoft and Amazon on a key Wall Street metric“ waren nicht abrufbar. Szenario-EPS für GJ 2028 sind eigene Annahmen unter dem Konsens; Short-Interest nur aus September bekannt. Aktualisierung 13.12.: Am Wochenende nichts Wesentliches Neues; Scores unverändert (29). Nachgetragen RBC-Ziel 100 $ (8.12.) und ein unbestätigter WSJ-Bericht über schwache OpenAI-Nachfrage (nur Warnsignal, Konfidenz D). Korrigiert: Bear- und Bull-Ziel enthielten die angenommene Verwässerung nicht (72→70 $, 190→188 $)."
