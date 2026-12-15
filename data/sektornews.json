@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "gemischt",
-   "headline": "Broadcom-Zahlen stützen Chipwerte nach Ausverkauf – Nvidia bleibt Jahresverlierer",
-   "zusammenfassung": "Nach einem Einbruch am 10.12. (Nasdaq gut −3 %, Nvidia −5,5 %, AMD −6,9 %) erholten sich Chipwerte, weil Broadcom 22,3 Mrd. $ KI-Chipumsatz (+245 %) meldete und für das Geschäftsjahr 2027 125 Mrd. $ KI-Umsatz anpeilt. Belastend bleiben Finanzierungssorgen bei KI-Rechenzentren sowie Kurszielsenkungen für Nvidia (Citi: 190 $) und eine Herabstufung von Micron, dessen Zahlen am 17.12. anstehen.",
-   "stand": "2026-12-14"
+   "stimmung": "negativ",
+   "headline": "Nvidia auf 19-Monats-Tief: Chipwerte rutschen nach gescheiterter Erholung weiter ab",
+   "zusammenfassung": "Der Halbleiterindex SOX fiel am 14.12. um 3,1 % und liegt gut 39 % unter seinem Juni-Hoch; Nvidia verlor 3,1 % auf rund 123,60 $ und damit den Börsenwert von 3 Bio. $. Auslöser sind Zweifel an den KI-Investitionen und ein Streit um Exportkontrollen: US-Senatoren verlangen, Lizenzen für Chip-Lieferungen an Zwischenhändler in China und Südostasien zurückzunehmen.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Tech",
    "stimmung": "gemischt",
-   "headline": "Meta trotzt dem Abverkauf, Oracle vor Zahlen unter Druck",
-   "zusammenfassung": "Meta stieg in der Woche bis 11.12. um fast 10 % auf 687,34 $, während der S&P 500 gut 3 % verlor; zugleich drücken Investitionen von 34,9 Mrd. $ im Quartal den freien Cashflow ins Minus und stoppen Aktienrückkäufe. Oracle hat 2026 rund die Hälfte seines Werts verloren und legt am 14.12. Zahlen vor; im Fokus stehen Investitionen über dem operativen Cashflow und die Abhängigkeit von OpenAI.",
-   "stand": "2026-12-14"
+   "headline": "Oracle überzeugt mit Cloud-Boom, Meta leidet unter Ausfällen",
+   "zusammenfassung": "Oracle steigerte den Umsatz im 2. Geschäftsquartal um 38 % auf 22,1 Mrd. $ und das Cloud-Infrastrukturgeschäft um 146 % auf 10 Mrd. $; dem stehen ein freier Cashflow von −24,4 Mrd. $ und geplante Investitionen von 90–95 Mrd. $ gegenüber. Meta verlor am 14.12. rund 4 %, nachdem am Wochenende Instagram, Facebook und WhatsApp ausgefallen waren und Wells Fargo das Kursziel von 995 auf 900 $ senkte.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Green Energy",
-   "stimmung": "gemischt",
-   "headline": "KI-Stromversorger schwanken stark – Vistra mit neuem Rechenzentrums-Deal",
-   "zusammenfassung": "Vistra und Constellation legten Anfang Dezember je rund 11 % in einer Woche zu; Vistra plant mit Partnern rund 2,3 Mrd. $ für die Stromversorgung eines KI-Campus in Texas (486 MW, 15-Jahres-Vertrag). Danach gaben die Werte wieder nach: GE Vernova fiel am 10.12. um etwa 7 % und liegt gut 40 % unter dem Jahreshoch, Siemens Energy verlor am 11.12. zeitweise 3,3 % auf rund 121 €.",
-   "stand": "2026-12-14"
+   "stimmung": "positiv",
+   "headline": "Citi-Hochstufung hilft GE Vernova – Stromwerte erholen sich",
+   "zusammenfassung": "Citi stufte GE Vernova am 14.12. von Neutral auf Kaufen hoch und verweist auf das Servicegeschäft und den wachsenden Auftragsbestand, der 2027 mindestens 250 Mrd. $ erreichen soll (Oktober: knapp 200 Mrd. $); das Kursziel sank leicht auf 988 $. Die Aktie schloss 2,7 % höher, Constellation gewann 4,3 %; GE Vernova liegt aber noch rund 41 % unter dem Jahreshoch.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Lilly baut Vorsprung bei Abnehmmitteln aus, Novo hält die Pillen-Führung",
-   "zusammenfassung": "Lillys Retatrutid schlug in einer direkten Phase-3-Studie Zepbound beim Gewichtsverlust; der Konzern erwartet 2026 einen Umsatz von 91–92 Mrd. $ nach 65 Mrd. $ im Vorjahr. Novo Nordisk notiert rund 70 % unter dem Hoch, hält aber laut einer Auswertung vom 10.12. etwa 72 % des US-Markts für Abnehm-Pillen (176.000 Rezepte pro Woche gegenüber 69.000 bei Lilly).",
-   "stand": "2026-12-14"
+   "headline": "Rückschlag für J&J-Gerinnungshemmer, Arbeitgeber sparen bei Abnehmspritzen",
+   "zusammenfassung": "Der mit Bristol Myers entwickelte Gerinnungshemmer Milvexian verfehlte am 14.12. das Hauptziel einer Phase-3-Studie zur Schlaganfall-Vorbeugung; die nächsten Daten zu Vorhofflimmern sollen im 1. Quartal 2027 kommen. Bei Abnehmmitteln streichen mehrere US-Firmen wie Comcast und Deloitte ab Januar 2027 die Kostenübernahme; laut Marsh zahlen nur noch 41 % der großen Arbeitgeber dafür, nach 49 % im Jahr 2025.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Pharma zwischen Zulassungen und Patentklippe – Pfizer lockt mit hoher Dividende",
-   "zusammenfassung": "In der Woche bis 11.12. ließ die FDA eine 25-mg-Tablette von Ozempic für Typ-2-Diabetes zu, Sanofi kündigte eine Straffung seiner Pipeline an, und J&J meldete positive Phase-2b-Daten bei Neurodermitis. Pfizer bietet rund 6 % Dividendenrendite bei einem Forward-KGV unter 10, doch zwischen 2027 und 2029 laufen wichtige Patente wie Eliquis aus.",
-   "stand": "2026-12-14"
+   "headline": "Milvexian-Flop trifft Bristol Myers, Bayer profitiert – AstraZeneca vor Milliardenkauf",
+   "zusammenfassung": "Bristol Myers verlor am 14.12. 8,4 %, weil Milvexian in der Schlaganfall-Studie scheiterte, während Eliquis und Opdivo 2028 in den USA den Patentschutz verlieren; Bayer gewann mit dem Konkurrenzmittel Asundexian 4,8 %. AstraZeneca steht Berichten zufolge vor der Übernahme des Adipositas-Spezialisten Rhythm für gut 10 Mrd. $, eine Bestätigung der Firmen steht aus.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "gemischt",
-   "headline": "Cyber-Rally verliert Schwung – Gewinnmitnahmen nach NSA-Warnung",
-   "zusammenfassung": "Die rund 15 großen Cybersecurity-Werte gewannen vom 17.11. bis 11.12. zusammen etwa 196 Mrd. $ an Börsenwert, angetrieben von der NSA-Warnung zur Post-Quanten-Verschlüsselung und Angriffen auf Behörden-IT. In der Woche bis 11.12. fielen jedoch CrowdStrike (−13 %) und Zscaler (−13 %) deutlich; Belastung sind die geplante 43,9-Mrd.-$-Übernahme von Zscaler durch CrowdStrike und Leerverkaufswetten von Michael Burry.",
-   "stand": "2026-12-14"
+   "headline": "SEALSQ springt nach Deal mit Texas Instruments, große Cyber-Werte geben nach",
+   "zusammenfassung": "SEALSQ schloss am 14.12. knapp 18 % höher, nachdem die Firma eine langfristige Vereinbarung samt Technologielizenz mit Texas Instruments gemeldet hatte; Umsätze daraus sind noch nicht beziffert. Palo Alto (−2,2 %), Fortinet (−2,7 %) und CrowdStrike (−1,8 %) gaben nach; Michael Burry wettet gegen Palo Alto und CrowdStrike und verweist auf erwartete KGVs von rund 103 und 180.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "Rheinmetall stemmt sich gegen schwachen DAX – US-Budgetstreit bremst",
-   "zusammenfassung": "Rheinmetall gewann in der Woche bis 11.12. 1,4 % auf 811 €, während der DAX 2,3 % verlor; Rückenwind kam von einem Bundeswehr-Auftrag für mobile Sanitätseinrichtungen, doch die Aktie liegt noch rund 48 % unter dem Jahresstart. In den USA klafft eine Lücke zwischen den beantragten 1,5 Bio. $ Verteidigungsbudget für 2027 und 1,07–1,15 Bio. $ in den Kongressentwürfen.",
-   "stand": "2026-12-14"
+   "headline": "Bundestag berät am Mittwoch 17 Rüstungsvorlagen – Rheinmetall bleibt schwach",
+   "zusammenfassung": "Der Haushaltsausschuss berät am 16.12. ab 14 Uhr 17 Beschaffungen der Bundeswehr, darunter den Kampfpanzer Leopard 2 A8; eine Woche zuvor gab er bereits rund 3 Mrd. € frei. Rheinmetall fiel am 14.12. dennoch um 1,2 % auf 801,40 €, Hensoldt um 1,5 % und Renk um 2,2 %; in den USA bewegten sich Lockheed und RTX kaum.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Humanoide Roboter zwischen Hoffnung und Skepsis",
-   "zusammenfassung": "Wells Fargo nahm Tesla am 11.12. mit neutraler Einstufung und 345 $ Kursziel auf: Die Robotaxi-Pläne seien vielversprechend, die Optimus-Fantasie aber schon eingepreist. Agility Robotics hat rund 300 Mio. $ an bedingten Aufträgen für seinen Lagerroboter Digit, setzte in neun Monaten aber nur etwa 0,36 Mio. $ um; Teradyne stieg am 11.12. um gut 12 $ auf 224 $.",
-   "stand": "2026-12-14"
+   "headline": "Tesla erholt sich dank Robotaxi-Fantasie – Optimus bleibt Zukunftsmusik",
+   "zusammenfassung": "Tesla stieg am 14.12. um 3,8 % auf 362,57 $, gestützt von der neuen FSD-Version 15 und öffentlichen Cybercab-Fahrten in Miami seit dem 10.12.; zuvor hatte die Aktie in einer Woche rund 15 % verloren, nachdem Fusionsgespräche mit SpaceX gescheitert waren. Vom Roboter Optimus will Tesla 2026 rund 1.000 Stück in Pilotfertigung bauen, der Verkauf an Dritte ist ab dem 2. Halbjahr 2027 geplant.",
+   "stand": "2026-12-15"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "positiv",
-   "headline": "Knappe Startkapazitäten treiben Rocket Lab und AST SpaceMobile",
-   "zusammenfassung": "In der Woche bis 3.12. stiegen Rocket Lab um rund 18 %, Firefly um 17 % und AST SpaceMobile um 13 %, weil die Deutsche Bank vor einem Raketenmangel 2029–2031 warnte und Rocket Lab die Preise für Neutron-Starts auf 70 Mio. $ anhob. AST SpaceMobile erreichte mit gut 30 $ die Kursziele von Berenberg und Barclays; Startverzögerungen und 4,1 Mrd. $ Schulden bleiben Risiken, der nächste Satellitenstart ist für den 30.12. geplant.",
-   "stand": "2026-12-14"
+   "stimmung": "gemischt",
+   "headline": "Rocket Lab holt 591-Mio.-$-Auftrag, kleinere Raumfahrtwerte brechen ein",
+   "zusammenfassung": "Viasat bestellte am 14.12. bei Rocket Lab 160 Satellitenplattformen für 591 Mio. $ mit Optionen über rund 1 Mrd. $; die Aktie schloss 1,9 % höher, der Erstflug der Neutron-Rakete verschiebt sich allerdings auf 2027. Voyager verlor ohne neue Firmenmeldung knapp 11 % und Redwire knapp 8 %, obwohl Voyager zuletzt einen Rekord-Auftragsbestand von 742 Mio. $ gemeldet hatte.",
+   "stand": "2026-12-15"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "14.12.2026, 08:10 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "15.12.2026, 05:46 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

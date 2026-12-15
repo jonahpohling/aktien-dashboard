@@ -26,9 +26,9 @@
    "typ": "Quartalszahlen",
    "titel": "Oracle: Quartalszahlen",
    "symbol": "ORCL",
-   "hinweis": "Zahlen zum 2. Geschäftsquartal; Aktie seit Jahresbeginn mehr als halbiert.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+   "hinweis": "Veröffentlicht: Umsatz +38 % auf 22,1 Mrd. $, Cloud-Infrastruktur +146 % auf 10 Mrd. $; freier Cashflow −24,4 Mrd. $.",
+   "quelle_titel": "Motley Fool: Oracle's AI Revenue Surges 146%",
+   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
   },
   {
    "datum": "2026-12-15",
@@ -39,6 +39,26 @@
    "hinweis": "Jahresausblick; im Fokus Patentabläufe und Preisdeal mit der US-Regierung.",
    "quelle_titel": "Pfizer: Webcast of December 15 Conference Call to Provide Full-Year 2027 Guidance",
    "quelle_url": "https://pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "EU: Abstimmung über die Zulassung von Teslas Fahrassistenz",
+   "symbol": "TSLA",
+   "hinweis": "Könnte den Weg für Teslas Fahrassistenten (FSD) in Europa ebnen; Uhrzeit nicht genannt.",
+   "quelle_titel": "Invezz: Why Tesla shares are up 5% on Monday?",
+   "quelle_url": "https://invezz.com/news/2026/12/14/why-tesla-shares-are-up-5-on-monday/"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA/China: Trump empfängt Xi Jinping in Mar-a-Lago",
+   "symbol": "",
+   "hinweis": "Abendessen; mögliche Signale zu Zöllen und Chip-Exporten. Uhrzeit nicht genannt.",
+   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
+   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
   },
   {
    "datum": "2026-12-15",
@@ -73,22 +93,22 @@
   {
    "datum": "2026-12-16",
    "zeit": "",
-   "typ": "Politik",
-   "titel": "Bundestag: Haushaltsausschuss berät weitere 25-Mio.-Euro-Vorlagen der Bundeswehr",
-   "symbol": "",
-   "hinweis": "Voraussichtlich; 14 Vorlagen über je mehr als 25 Mio. € liegen vor, u. a. Munition (Patriot GEM-T, Taurus Neo), Sonarbojen und Patriot-Trägerfahrzeuge. Reservetermin 17.12.",
-   "quelle_titel": "ESUT: Endspurt für Beschaffungen 2026 eingeläutet",
-   "quelle_url": "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/"
-  },
-  {
-   "datum": "2026-12-16",
-   "zeit": "",
    "typ": "Konjunktur",
    "titel": "Eurozone/USA: Einkaufsmanagerindizes (Schnellschätzung) für Dezember",
    "symbol": "",
    "hinweis": "Erste Stimmungsdaten aus Industrie und Dienstleistungen für Dezember.",
    "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
    "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "14:00",
+   "typ": "Politik",
+   "titel": "Bundestag: Haushaltsausschuss berät 17 Bundeswehr-Vorlagen",
+   "symbol": "",
+   "hinweis": "Je über 25 Mio. €, darunter Kampfpanzer Leopard 2 A8, Gefechtsraketen und Panzerabwehrminen; die Tagesordnung nennt keine Beträge.",
+   "quelle_titel": "aktiencheck.de: Haushaltsausschuss – 17 Bundeswehr-Vorlagen am Mittwoch",
+   "quelle_url": "https://aktiencheck.de/artikel/haushaltsausschuss-17-bundeswehr-vorlagen-am-mittwoch-darunter-leopard-2-a8-was"
   },
   {
    "datum": "2026-12-16",
@@ -116,9 +136,9 @@
    "typ": "Markt",
    "titel": "Lennar: Quartalszahlen (Konjunktur-Signal)",
    "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau; Zeit geschätzt.",
-   "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
-   "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
+   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
   {
    "datum": "2026-12-17",
@@ -129,16 +149,6 @@
    "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
    "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
    "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "08:00",
-   "typ": "Quartalszahlen",
-   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
   },
   {
    "datum": "2026-12-17",
@@ -172,11 +182,31 @@
   },
   {
    "datum": "2026-12-17",
-   "zeit": "22:00",
+   "zeit": "15:00",
+   "typ": "Politik",
+   "titel": "USA: Handelsminister Lutnick vor dem Bankenausschuss des Senats",
+   "symbol": "NVDA",
+   "hinweis": "Senatoren fordern von ihm, Exportlizenzen für Nvidia-KI-Chips zurückzunehmen.",
+   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
+   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "vor US-Börsenbeginn",
+   "typ": "Quartalszahlen",
+   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
+   "symbol": "",
+   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte. Telefonkonferenz 14:00 Uhr.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "nach US-Börsenschluss",
    "typ": "Quartalszahlen",
    "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
    "symbol": "MU",
-   "hinweis": "Termin laut CM Elite bestätigt.",
+   "hinweis": "Termin bestätigt, Telefonkonferenz 22:30 Uhr; wichtiger Stimmungstest für Chip- und KI-Werte.",
    "quelle_titel": "CM Elite: Earnings calendar",
    "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
@@ -186,9 +216,9 @@
    "typ": "Markt",
    "titel": "Nike: Quartalszahlen (Konjunktur-Signal)",
    "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Zeit geschätzt. Datum voraussichtlich: TheStreet nennt den 17.12., Stockti den 16.12.",
-   "quelle_titel": "TheStreet Pro: Earnings, Week of Dec 14 – Dec 18",
-   "quelle_url": "https://pro.thestreet.com/earnings/week/2026-12-14"
+   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Termin bestätigt, Telefonkonferenz 23:00 Uhr.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
   {
    "datum": "2026-12-18",
@@ -291,6 +321,16 @@
    "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   },
   {
+   "datum": "2027-01-11",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "J.P. Morgan Healthcare Conference (bis 14.1.)",
+   "symbol": "",
+   "hinweis": "Wichtigste Investorenkonferenz der Pharma- und Biotechbranche in San Francisco; oft Anlass für Übernahmen und Prognosen.",
+   "quelle_titel": "Moving Minds: JP Morgan Healthcare Conference – 2027 Dates",
+   "quelle_url": "https://movingminds.io/jp-morgan-healthcare-conference/"
+  },
+  {
    "datum": "2027-01-13",
    "zeit": "14:30",
    "typ": "Konjunktur",
@@ -299,6 +339,16 @@
    "hinweis": "",
    "quelle_titel": "BLS: Release Schedule January 2027",
    "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "datum": "2027-01-14",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "JPMorgan und Wells Fargo: Quartalszahlen (Start der US-Berichtssaison)",
+   "symbol": "",
+   "hinweis": "Keine beobachteten Werte, aber Auftakt der Berichtssaison zum 4. Quartal; Uhrzeit nicht genannt.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
   {
    "datum": "2027-01-14",
@@ -314,7 +364,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "14.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "15.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

@@ -2,14 +2,14 @@
  "rows": [
   {
    "paar": "EUR/USD",
-   "kurs": 1.082,
-   "datum": "2026-12-11"
+   "kurs": 1.0754,
+   "datum": "2026-12-14"
   }
  ],
  "meta": [
   {
    "label": "Quelle",
-   "value": "EZB-Referenzkurs vom 11.12.2026 (14:15 Uhr MEZ), ecb.europa.eu; abgerufen am 12.12.2026 um 06:20 Uhr (Berlin)"
+   "value": "EZB-Referenzkurs vom 14.12.2026, ecb.europa.eu; abgerufen am 15.12.2026, 05:48 Uhr (Berlin)"
   },
   {
    "label": "Umrechnung",

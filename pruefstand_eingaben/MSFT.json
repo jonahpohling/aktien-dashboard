@@ -1,0 +1,214 @@
+{
+ "symbol": "MSFT",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht zum heutigen Kurs: Microsoft verdient glänzend, aber die Aktie ist unter ihre 200-Tage-Linie gefallen und hat noch keinen Boden gezeigt – höchstens eine kleine Position, und erst rund 8 % tiefer. Das alte Limit von 415,50 $ gilt nicht mehr.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Mit 428,19 $ liegt der Kurs jetzt 4,6 % unter der noch steigenden 200-Tage-Linie (448,82 $) und 16 % unter der 50-Tage-Linie (509,25 $). Die Tagestiefs fallen (521, 484, 450 $), der Schluss vom 14.12. unterschreitet alle drei. Die Marke 448 $ ist damit vom Halt zum Widerstand geworden; die nächsten Unterstützungen liegen bei 411,95 $ (Mai) und 390,38 $ (Februar). Das Kill-Kriterium der letzten Prüfung (unter 448 $, danach unter 412 $) ist damit zur Hälfte erfüllt. Positiv bleibt nur: 3 Monate 7 Prozentpunkte besser als der Tech-Sektor im Dashboard.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "KGV 22,4 und Forward-KGV 20,6 (Dashboard) liegen knapp über dem Sektor-Median (20,5/19,8), bei rund 18 % Umsatzwachstum ein fairer, kein billiger Preis. Das KGV beschönigt: Der freie Cashflow fiel im Q1 auf 18,6 Mrd. $ (−27 %, aus der Prüfung vom 10.12.2026), weil die Investitionen sich verdoppelten.",
+   "quellen": [
+    "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Aus der Prüfung vom 10.12.2026 (10-Q): Umsatz 92,3 Mrd. $ (+19 %), EPS 4,92 $, Barmittel 64,5 Mrd. $ gegen 35,5 Mrd. $ Finanzschulden, dazu 71 Mrd. $ Leasingverbindlichkeiten. Investitionen 39,4 Mrd. $ im Quartal. Klumpenrisiko OpenAI: 10,0 Mrd. $ Umsatz im Quartal (rund 11 %) und 7,2 Mrd. $ offene Forderungen. Die Bilanz trägt das, die Cash-Rendite leidet.",
+   "quellen": [
+    "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Neu belegt: Der Microsoft-365-Ausfall vom 12./13.11. kostet laut Vertriebschef Althoff (1.12., UBS-Konferenz) 1 bis 2 Punkte Wachstum bei Microsoft 365 Commercial Cloud im laufenden Quartal; CNBC schätzt die Gutschriften auf gut 200 bis knapp 500 Mio. $. Das ist gegen über 96 Mrd. $ Quartalsumsatz klein und einmalig, schadet aber dem Ruf. Neu: Azure-Speicher fiel vom 13.12., 17:20 Uhr, bis 14.12., 4:30 Uhr (UTC), rund elf Stunden in mehreren Regionen aus (GuruFocus); Kosten nennt der Bericht nicht. Richtung der Gewinnschätzungen der letzten 30 Tage nicht gefunden.",
+   "quellen": [
+    "https://stockanalysis.com/news/microsoft-outage-credits-365-cloud-growth",
+    "https://www.gurufocus.com/news/9255137/microsoft-stocks-move-lower-after-an-11hour-azure-storage-outage"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Aus der Prüfung vom 10.12.2026: Die EU hat Azure am 8.12. als Gatekeeper nach dem Digital Markets Act eingestuft, die Fed hat am 9.12. die Zinsen angehoben. Der Markt bestraft derzeit hohe KI-Investitionen; Oracle meldete am 14.12. starkes Cloud-Wachstum, aber 24,4 Mrd. $ negativen freien Cashflow (Dashboard-Sektorbericht). Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://digital-strategy.ec.europa.eu/en/node/16993",
+    "https://www.financial-news.co.uk/microsoft-stock-drop-wipes-out-135bn-on-eu-ai-fears/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Nächste Zahlen voraussichtlich Ende Januar 2027 (Termin geschätzt, nicht bestätigt). Kein festes Ja-Nein-Ereignis bis dahin, aber Ausfälle, OpenAI-Nachrichten und EU-Auflagen können den Kurs jederzeit bewegen. Die Gutschriften machen eine Enttäuschung im Q2-Bericht etwas wahrscheinlicher.",
+   "quellen": []
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Bilanz und Gewinn stammen aus dem 10-Q (Primärquelle, gelesen am 10.12.), die Folgen des November-Ausfalls aus einem heute gelesenen Bericht über die Aussagen des Vertriebschefs. Abzug: Der Auslöser des jüngsten Rückgangs ist nicht sicher belegt (am Vormittag des 14.12. lag der Kurs trotz Ausfall nur 0,3 % im Minus), und es gibt nur 57 Tageskurse.",
+   "quellen": [
+    "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf",
+    "https://stockanalysis.com/news/microsoft-outage-credits-365-cloud-growth"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Microsoft hat mit Office/365, Windows und Azure hohe Wechselkosten und einen breiten Burggraben. Ob Investitionen von rund 40 Mrd. $ pro Quartal angemessene Renditen bringen, ist offen; ein großer Teil von Wachstum und Auftragsbestand hängt an OpenAI. Wiederholte Ausfälle und die EU-Einstufung als Gatekeeper können Kunden das Wechseln erleichtern – ein schleichendes, kein akutes Risiko.",
+ "pre_mortem": [
+  "OpenAI kürzt Abnahmeverpflichtungen oder gerät in Finanzierungsnot; Forderungen und Auftragsbestand werden abgeschrieben",
+  "Azure wächst langsamer, während Abschreibungen auf KI-Hardware die Marge drücken; Copilot bleibt hinter den Erwartungen",
+  "Die Bewertung von KI-Werten fällt allgemein (KGV Richtung 16), verstärkt durch steigende Zinsen"
+ ],
+ "bull_bedingungen": [
+  "Azure wächst weiter über 45 %",
+  "Der freie Cashflow stabilisiert sich trotz Investitionen",
+  "Keine negativen Überraschungen bei OpenAI",
+  "Keine weiteren großen Ausfälle"
+ ],
+ "gegenthese": "Wer am Limit kauft, kauft eine fallende Aktie, deren Gewinn den schrumpfenden freien Cashflow überdeckt und deren Wachstum zu gut einem Zehntel des Umsatzes von OpenAI abhängt. Ein Limit unter 412 $ wird nur ausgeführt, wenn auch das Mai-Tief bricht – dann kauft man in einen bestätigten Abwärtstrend.",
+ "kill_kriterien": [
+  "Schlusskurs unter 411,95 $ (Wochentief Mai) → altes Trendbruch-Kriterium voll erfüllt (die erste Hälfte, Schluss unter 448 $, ist es schon): Order vor Ausführung neu prüfen",
+  "Azure-Wachstum im Q2-Bericht unter 40 % oder Senkung des Ausblicks",
+  "Meldung, dass OpenAI Azure-Abnahmen reduziert oder Zahlungen verzögert",
+  "positiv: Schlusskurs wieder über 449 $ (200-Tage-Linie) würde die Trendbewertung verbessern"
+ ],
+ "bias_check": "Der Name Microsoft und ein nahes Kauflimit verleiten dazu, die Marke zu verteidigen. Gegengehalten: Das Basisziel wurde von 540 auf 494,50 $ gesenkt, weil das alte KGV 23 eine Höherbewertung gegenüber dem heutigen Forward-KGV 20,6 unterstellte. Das alte Limit 415,50 $ entfällt, weil bis zum Widerstand bei 448 $ zu wenig Gewinn für das Risiko bleibt.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-26",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q2-Zahlen GJ 2027, Termin geschätzt",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 330.0,
+   "annahmen": {
+    "eps_ntm": 20,
+    "multiple": "KGV 16,5",
+    "umsatz_wachstum": "+12 %",
+    "aktienanzahl": "etwa konstant",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Probleme bei OpenAI, Azure bremst, EU-Auflagen und Ausfälle kosten Kunden, KI-Werte werden niedriger bewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 494.5,
+   "annahmen": {
+    "eps_ntm": 23,
+    "multiple": "KGV 21,5",
+    "umsatz_wachstum": "+16 %",
+    "aktienanzahl": "ca. −0,3 % durch Rückkäufe",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Wachstum hält, Investitionen bleiben hoch, Bewertung nur leicht über dem heutigen Forward-KGV von 20,6.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 21,
+   "kursziel": 637.5,
+   "annahmen": {
+    "eps_ntm": 25.5,
+    "multiple": "KGV 25",
+    "umsatz_wachstum": "+20 %",
+    "aktienanzahl": "ca. −0,5 % durch Rückkäufe",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Azure über 45 %, Cashflow erholt sich, OpenAI-Risiko entschärft, Copilot setzt sich durch.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Als US-Standardwert üblicherweise auch in Deutschland handelbar; heutige Spreads nicht geprüft",
+ "erwartete_haltedauer": null,
+ "dividende": {
+  "hinweis": "0,98 $ je Quartal (aus der Prüfung vom 10.12.2026, 10-Q), rund 0,9 % Rendite, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://stockanalysis.com/news/microsoft-outage-credits-365-cloud-growth",
+   "titel": "Microsoft: Gutschriften nach Ausfall bremsen Microsoft-365-Wachstum (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Vertriebschef Althoff rechnet wegen Gutschriften für den Ausfall ab 12.11. mit 1 bis 2 Punkten weniger Wachstum bei Microsoft 365 Commercial Cloud; CNBC schätzt gut 200 bis knapp 500 Mio. $ Umsatzeinbuße.",
+   "gegenargument": "Einmalig und klein gegen den Quartalsumsatz; laut Althoff weder Cyberangriff noch KI als Ursache."
+  },
+  {
+   "url": "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf",
+   "titel": "Microsoft Form 10-Q, Quartal bis 30.09.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 92,3 Mrd. $, EPS 4,92 $, operativer Cashflow 58,0 Mrd. $ bei 39,4 Mrd. $ Investitionen; Auftragsbestand 677 Mrd. $; OpenAI brachte 10,0 Mrd. $ Umsatz im Quartal, 7,2 Mrd. $ Forderungen offen. (Aus der Prüfung vom 10.12.2026 übernommen, heute nicht erneut gelesen.)",
+   "gegenargument": "Die Zahlen sind seit Ende Oktober bekannt; der Kurs liegt trotzdem 23 % unter dem 52-Wochen-Hoch – der Markt zweifelt an der Rendite der Investitionen."
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/node/16993",
+   "titel": "EU-Kommission: Cloud-Dienste von Amazon und Microsoft unter dem DMA",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nach der vorläufigen Einschätzung vom Juni hat die Kommission am 8.12. die ersten Gatekeeper für Cloud-Dienste benannt, darunter Azure. (Aus der Prüfung vom 10.12.2026 übernommen, heute nicht erneut gelesen.)",
+   "gegenargument": "Seit Juni absehbar; konkrete Auflagen und Kosten sind noch unklar, nur die Kurzfassung gelesen."
+  },
+  {
+   "url": "https://www.financial-news.co.uk/microsoft-stock-drop-wipes-out-135bn-on-eu-ai-fears/",
+   "titel": "Kursrückgang kostet Microsoft rund 135 Mrd. $ Börsenwert",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Die Aktie fiel am 9.12. um rund 4 % nach der EU-Einstufung, Berichten über US-Prüfungen zum China-Zugang und einer skeptischen Copilot-Studie; das Short-Volumen stieg deutlich. (Aus der Prüfung vom 10.12.2026 übernommen, heute nicht erneut gelesen.)",
+   "gegenargument": "Kein neues Geschäftsergebnis; mehrere Auslöser sind Berichte oder Meinungen, nicht bestätigt."
+  },
+  {
+   "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/",
+   "titel": "Microsoft Q1 GJ27: Azure +48 %",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Azure wuchs um 48 %, Ausblick für das Q2 (96–97,1 Mrd. $ Umsatz, Azure +49–50 %) über Konsens. (Aus der Prüfung vom 10.12.2026 übernommen, heute nicht erneut gelesen.)",
+   "gegenargument": "Ausblick ist eine Unternehmensaussage; seither sind Zweifel an OpenAI und Copilot gewachsen."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9255137/microsoft-stocks-move-lower-after-an-11hour-azure-storage-outage",
+   "titel": "GuruFocus: Elfstündiger Ausfall des Azure-Speichers (14.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Azure-Speicher fiel rund elf Stunden in mehreren Regionen aus; 97,8 % der Knoten waren nach gut sieben Stunden wieder da.",
+   "gegenargument": "Ein einzelner Ausfall ändert am langfristigen Cloud-Geschäft wenig; Gutschriften sind nicht beziffert."
+  }
+ ],
+ "tipp_pruefung": null,
+ "negativ_suche": [
+  "Microsoft Azure outage December 2026 cause duration stock falls analyst"
+ ],
+ "selbstkritik": "Dauer und Umfang des Azure-Ausfalls vom 13./14.12. kenne ich nur aus einem Portalbericht; die finanziellen Folgen sind offen. Keine heutige Quelle zu OpenAI oder zu neuen Analystenstimmen gelesen, dieser Teil stammt vom 10.12. Ungeprüft ist auch, ob im EPS der letzten zwölf Monate (19,15 $) Sondererträge aus der OpenAI-Beteiligung stecken; dann wäre das bereinigte KGV höher als 22,4. Alle EPS-Annahmen sind eigene Schätzungen."
+}

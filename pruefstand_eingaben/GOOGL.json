@@ -1,0 +1,179 @@
+{
+ "symbol": "GOOGL",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht kaufen: Das KGV von 13,9 täuscht – ohne Buchgewinne auf Beteiligungen zahlt man grob das 25-Fache des Gewinns. Das Geschäft wächst stark, aber die Aktie fällt weiter und die KI-Investitionen fressen den freien Cashflow auf.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Der Kurs (266,59 $) liegt 20 % unter der fallenden 200-Tage-Linie (334,80 $) und 12 % unter der 50-Tage-Linie. Wochentiefs fallen (338, 280, 265 $); das 52-Wochen-Tief von 262,07 $ ist nur 1,7 % entfernt. 6 Monate −26 %, 31 Prozentpunkte schlechter als der Tech-Sektor im Dashboard, Schwankung 43 % und über dem Jahresmittel. Technisch ein fallendes Messer ohne bestätigten Boden.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Das KGV 13,9 beruht auf einem EPS von 19,12 $, in dem für neun Monate 2026 allein 127,3 Mrd. $ Gewinne auf Aktienbeteiligungen vor Steuern stecken. Eigene Bereinigung (Schätzung): operatives Ergebnis plus übriges Finanzergebnis, 19 % Steuern ergibt rund 98 Mrd. $ für neun Monate; mit dem unbereinigten vierten Quartal 2025 (rund 34 Mrd. $) etwa 10,70 $ je Aktie, also KGV rund 25. Auch das dritte Quartal hochgerechnet ergibt rund 10,80 $. Das Forward-KGV 19,4 unterstellt 13,73 $ und damit knapp 30 % Gewinnplus. Fair für 25 % Umsatzwachstum, aber nicht billig.",
+   "quellen": [
+    "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf",
+    "https://www.tradingkey.com/news/market-movers/262344335-market-movers-goog-20261210"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Operativ sehr stark: Q3-Umsatz 127,6 Mrd. $ (+25 %), operatives Ergebnis 40,6 Mrd. $ (+30 %), Cloud-Umsatz 30,7 Mrd. $ (+103 %) bei 36 % Marge. Kehrseite: freier Cashflow im Q3 −9,1 Mrd. $ (darin 5,2 Mrd. $ EU-Strafe), nach neun Monaten rund −4,8 Mrd. $. Langfristige Schulden stiegen 2026 von 46,5 auf 125,1 Mrd. $, Rückkäufe wurden eingestellt und für 42,9 Mrd. $ neue Aktien sowie 19,0 Mrd. $ Pflichtwandel-Vorzugsaktien ausgegeben. Polster: 265,1 Mrd. $ Barmittel und Wertpapiere, davon aber 75,2 Mrd. $ SpaceX-Aktien mit Verkaufssperre.",
+   "quellen": [
+    "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf",
+    "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Der Nettogewinn im Q3 sank um 24 % auf 26,5 Mrd. $, weil die Beteiligungen 8,7 Mrd. $ verloren, nicht wegen des Kerngeschäfts. Die Investitionsplanung 2026 bleibt bei 195–205 Mrd. $, für 2027 ist ein deutlicher Anstieg angekündigt. Am 10.12. fiel die Aktie rund 3 % ohne Firmenmeldung; genannt werden steigende Renditen, Kartellverfahren und Investitionslast (schwache Quelle). Richtung der Gewinnschätzungen und Insiderkäufe nicht gefunden.",
+   "quellen": [
+    "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf",
+    "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative",
+    "https://www.tradingkey.com/news/market-movers/262344335-market-movers-goog-20261210"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Das Kartellrisiko hat sich teilweise entschärft: Im Werbetechnik-Verfahren lehnte das Gericht im September 2026 eine Zerschlagung ab und ordnete Verhaltensauflagen an. Offen bleiben die Berufungen im Suchverfahren (auch das Justizministerium hat Rechtsmittel eingelegt) sowie EU-Verfahren; 13,8 Mrd. $ sind für Strafen und Vergleiche zurückgestellt. Steigende Zinsen und Skepsis gegenüber KI-Ausgaben belasten, dazu Dollar-Risiko.",
+   "quellen": [
+    "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Nächste Zahlen voraussichtlich Anfang Februar 2027 (geschätzt, nicht bestätigt); dort dürfte die Investitionsplanung 2027 der wichtigste Punkt sein. Berufungsentscheidungen sind nicht terminiert. Bis dahin kein bekanntes Ja-Nein-Ereignis.",
+   "quellen": []
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Ergebnis, Bilanz und Rechtslage stammen überwiegend aus dem 10-Q (Primärquelle), allerdings nur aus der ersten Hälfte des Dokuments. Die Bereinigung des Gewinns ist eine eigene Schätzung; sie passt rechnerisch zu Marge und EPS im Dashboard. Für den Grund des jüngsten Rückgangs liegt nur eine schwache Quelle vor.",
+   "quellen": [
+    "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Suche, YouTube, Android und eine jetzt sehr profitable Cloud bilden einen breiten Burggraben; der Cloud-Auftragsbestand liegt bei 561 Mrd. $. Der Umbau zum kapitalintensiven KI-Konzern verändert aber das Profil: statt Rückkäufen gibt es neue Schulden und neue Aktien, dazu 802 Mrd. $ vertragliche Verpflichtungen. Ob KI-Antworten das Suchgeschäft langfristig aushöhlen, ist offen – bisher wächst die Suche noch um 12 %.",
+ "pre_mortem": [
+  "Die Investitionen 2027 steigen weit über 200 Mrd. $, der freie Cashflow bleibt negativ, Abschreibungen drücken die Marge und weitere Aktien werden ausgegeben",
+  "KI-Assistenten ziehen Suchanfragen ab, das Suchwachstum fällt deutlich unter 10 %",
+  "Wertverluste bei SpaceX und der großen nicht börsennotierten KI-Beteiligung, Cloud-Großkunden kürzen Aufträge"
+ ],
+ "bull_bedingungen": [
+  "Cloud wächst weiter über 60 % bei stabiler Marge",
+  "Investitionen 2027 fallen niedriger aus als befürchtet oder rechnen sich sichtbar",
+  "Suche wächst weiter zweistellig",
+  "Keine Verschärfung in den Berufungsverfahren"
+ ],
+ "gegenthese": "Der Markt verkauft gerade einen Konzern, dessen Cloud sich verdoppelt, dessen operatives Ergebnis um 30 % wächst und dem die Zerschlagung der Werbetechnik erspart blieb. Rechnet man Beteiligungen und Nettoliquidität heraus, ist das Kerngeschäft günstiger, als das bereinigte KGV von 25 aussieht – wer wartet, könnte den Wendepunkt verpassen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 262 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort, kein Einstieg",
+  "Investitionsplanung 2027 deutlich über 250 Mrd. $ (eigene Schwelle) oder weitere große Aktienausgabe",
+  "Suchwachstum unter 8 % oder Cloud-Marge unter 30 % in den nächsten Zahlen",
+  "positiv: Schlusskurs über 304 $ (50-Tage-Linie) und ein höheres Tief → Neubewertung nach oben"
+ ],
+ "bias_check": "Das niedrige KGV und die Nähe zum Jahrestief wirken wie ein Schnäppchen (Ankereffekt am Hoch von 408,61 $). Deshalb wurde zuerst der Gewinn bereinigt. Umgekehrt wurde der Q3-Gewinnrückgang nicht als Geschäftsschwäche gewertet, weil er aus Beteiligungsverlusten stammt.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Zahlen zum 4. Quartal 2026, Termin geschätzt",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 180,
+   "annahmen": {
+    "eps_ntm": 12,
+    "multiple": "KGV 15",
+    "umsatz_wachstum": "+11 %",
+    "aktienanzahl": "+2 %",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Abschreibungen und Investitionen drücken die Marge, Suche verliert an KI-Assistenten, weitere Kapitalaufnahme.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 297.2,
+   "annahmen": {
+    "eps_ntm": 14.5,
+    "multiple": "KGV 20,5",
+    "umsatz_wachstum": "+18 %",
+    "aktienanzahl": "+1 %",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Cloud wächst stark, Suche solide, aber hohe Abschreibungen; Bewertung leicht über dem heutigen Forward-KGV von 19,4.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 412.5,
+   "annahmen": {
+    "eps_ntm": 16.5,
+    "multiple": "KGV 25",
+    "umsatz_wachstum": "+23 %",
+    "aktienanzahl": "etwa konstant",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Cloud bleibt über 60 % Wachstum, Investitionen rechnen sich, Rechtsrisiken klingen ab.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Als US-Standardwert üblicherweise auch in Deutschland handelbar; heutige Spreads nicht geprüft",
+ "erwartete_haltedauer": null,
+ "dividende": {
+  "hinweis": "0,22 $ je Quartal laut 10-Q (rund 0,3 % Rendite im Jahr), in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf",
+   "titel": "Alphabet Form 10-Q, Quartal bis 30.09.2026 (erste Hälfte gelesen)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Neun Monate 2026: operatives Ergebnis 121,0 Mrd. $, dazu 127,3 Mrd. $ Gewinne auf Aktienbeteiligungen; Q3 mit 8,7 Mrd. $ Beteiligungsverlust. Langfristige Schulden 125,1 Mrd. $, keine Rückkäufe, Kapitalerhöhung; Gericht lehnte Zerschlagung der Werbetechnik ab.",
+   "gegenargument": "Die Beteiligungsgewinne sind echte Vermögenswerte, nur nicht wiederkehrend; das 10-Q ist seit Ende Oktober bekannt."
+  },
+  {
+   "url": "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative",
+   "titel": "Alphabet Q3 2026: Suche und Cloud wachsen, freier Cashflow negativ",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Cloud +103 % auf 30,7 Mrd. $ bei 36,2 % Marge, Auftragsbestand 561 Mrd. $, Investitionen 51,4 Mrd. $ im Quartal, freier Cashflow −9,1 Mrd. $; Plan 2026 unverändert 195–205 Mrd. $, 2027 deutlich mehr.",
+   "gegenargument": "Kleine Technikseite; Umsatz, EPS und Cloud-Umsatz stimmen mit dem 10-Q überein. Im Cashflow steckt eine einmalige EU-Strafe von 5,2 Mrd. $."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/market-movers/262344335-market-movers-goog-20261210",
+   "titel": "TradingKey: Warum Alphabet am 10.12.2026 fiel",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 3 % Minus ohne Firmenmeldung, erklärt mit steigenden Renditen, Kartellverfahren und Investitionslast.",
+   "gegenargument": "Nach eigenem Hinweis möglicherweise KI-erstellt; nur als Stimmungsbild genutzt, Kursziele daraus nicht verwendet."
+  }
+ ],
+ "tipp_pruefung": null,
+ "negativ_suche": [
+  "Alphabet GOOGL stock why falling December 2026 downgrade lawsuit antitrust ad tech remedy capex Gemini share loss"
+ ],
+ "selbstkritik": "Das bereinigte EPS (rund 10,70 $) ist eine Näherung: Das vierte Quartal 2025 enthält vermutlich selbst Beteiligungsgewinne (dann läge das KGV über 25), die Steuer ist pauschal angesetzt. Jahresumsatz und -gewinn 2025 für diese Rechnung stammen aus TradingKey, passen aber zu EPS und Marge im Dashboard. Die zweite Hälfte des 10-Q (Managementbericht, Ergebniseffekt je Aktie) wurde nicht gelesen. Ob das Forward-EPS von 13,73 $ selbst Beteiligungsgewinne enthält, ist offen. Keine Qualitätspresse zum Grund des Rückgangs, keine belegten Schätzungsrevisionen; wären diese negativ, griffe das K.-o. ‚fallendes Messer‘."
+}

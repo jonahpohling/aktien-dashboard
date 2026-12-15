@@ -389,10 +389,10 @@
    "patent": "Gehört laut Leerink zu den Konzernen mit dem höchsten Risiko durch Patentabläufe bis 2030.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung.",
-   "news": "HSBC stufte AstraZeneca am 10.12. in seinem Ausblick auf 2027 auf Kaufen hoch und hob das Kursziel von 13.900 auf 16.500 Pence; Anleger suchen nach dem KI-Ausverkauf defensive Gesundheitswerte.",
-   "news_url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html",
-   "news_datum": "2026-12-10"
+   "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung. Mit Rhythm käme laut Berichten das Mittel Imcivree gegen genetisch bedingte Fettleibigkeit hinzu.",
+   "news": "AstraZeneca steht laut Berichten vom 14.12. vor der Übernahme des Adipositas-Spezialisten Rhythm Pharmaceuticals für gut 10 Mrd. $ (rund 130 $ je Aktie plus erfolgsabhängige Zahlung); bestätigt haben das beide Firmen noch nicht.",
+   "news_url": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-stocks-move-lower-1-173550350.html",
+   "news_datum": "2026-12-14"
   },
   {
    "symbol": "NVS",
@@ -482,13 +482,13 @@
    "ki": "Arbeitet mit KI-Firmen wie Schrödinger und Tempus zusammen, etwa bei Wirkstoffsuche und Patientendaten.",
    "ki_level": "mittel",
    "patent_level": "hoch",
-   "patent": "Laut Branchenanalysen das am stärksten konzentrierte Risiko: Eliquis und Opdivo verlieren 2028 den Schutz, Revlimid und Pomalyst haben bereits Generika.",
+   "patent": "Laut Branchenanalysen das am stärksten konzentrierte Risiko: Eliquis und Opdivo, zuletzt zusammen mehr als die Hälfte des Quartalsumsatzes, verlieren 2028 in den USA den Schutz; Revlimid und Pomalyst haben bereits Generika.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Neue Mittel wie Cobenfy (Schizophrenie) und Camzyos (Herz) sollen die Patentabläufe auffangen; dazu kommt per Übernahme Ofirnoflast (Blutarmut bei MDS). Nächster Meilenstein sind Phase-3-Daten zum Blutverdünner Milvexian bis Jahresende 2026.",
-   "news": "Am 10.12. kündigte BMS die Übernahme der privaten Halia Therapeutics für 1,8 Mrd. $ in bar plus Meilensteinzahlungen an; damit kommt das orale Mittel Ofirnoflast gegen Blutarmut bei Myelodysplastischem Syndrom mit geringem Risiko in die Pipeline.",
-   "news_url": "https://gurufocus.com/news/9250163/bristol-myers-strikes-major-deal-amid-looming-revenue-threat",
-   "news_datum": "2026-12-10"
+   "pipeline": "Neue Mittel wie Cobenfy (Schizophrenie) und Camzyos (Herz) sollen die Patentabläufe auffangen; dazu kommt per Übernahme von Halia (1,8 Mrd. $) Ofirnoflast gegen Blutarmut bei MDS. Bei Milvexian ruht die Hoffnung nach zwei Fehlschlägen auf der Studie zu Vorhofflimmern, Daten werden im 1. Quartal 2027 erwartet.",
+   "news": "Der gemeinsam mit J&J entwickelte Blutverdünner Milvexian verfehlte am 14.12. in der Phase-3-Studie zur Schlaganfall-Vorbeugung das Hauptziel, der zweite Phase-3-Rückschlag für das Mittel; die Aktie schloss 8,4 % tiefer.",
+   "news_url": "https://www.fiercebiotech.com/biotech/bms-and-jjs-blood-thinner-suffers-second-phase-3-flop-leaving-blockbuster-hopes-afib",
+   "news_datum": "2026-12-14"
   },
   {
    "symbol": "BAYN",
@@ -501,10 +501,10 @@
    "patent": "Der Blutverdünner Xarelto und das Augenmittel Eylea haben in Europa bereits Generika- bzw. Biosimilar-Konkurrenz.",
    "preis_level": "offen",
    "preis": "Kein Preisdeal mit der US-Regierung bekannt; mögliche Pharma-Zölle und US-Preisvorgaben bleiben ein Risiko.",
-   "pipeline": "Neuere Mittel wie Nubeqa (Prostatakrebs), Kerendia (Niere), ein Mittel gegen Wechseljahresbeschwerden und der Blutverdünner Asundexian (Spitzenumsatz laut BofA rund 3 Mrd. €) sollen Xarelto ersetzen.",
-   "news": "Der EU-Ausschuss CHMP empfahl am 11.12. die Zulassung des MRT-Kontrastmittels Gadoquatrane (Ambelvist), das mit 60 % weniger Gadolinium auskommt; in den USA, Japan und der Schweiz ist es bereits zugelassen, die EU-Entscheidung folgt in den nächsten Monaten.",
-   "news_url": "https://finanzen.net/nachricht/aktien/empfehlung-fuer-bayer-kontrastmittel-von-bayer-vor-der-eu-zulassung-aktie-notiert-schwaecher-16113925",
-   "news_datum": "2026-12-11"
+   "pipeline": "Neuere Mittel wie Nubeqa (Prostatakrebs), Kerendia (Niere), ein Mittel gegen Wechseljahresbeschwerden und der Gerinnungshemmer Asundexian (Spitzenumsatz laut BofA rund 3 Mrd. €; seit Oktober in China und seit November in den USA zugelassen) sollen Xarelto ersetzen. Für das MRT-Kontrastmittel Gadoquatrane steht nach positivem CHMP-Votum die EU-Zulassung aus.",
+   "news": "Bayer gewann am 14.12. 4,8 % und war stärkster DAX-Wert: Der Konkurrenzwirkstoff Milvexian von Bristol Myers scheiterte in einer Schlaganfall-Studie, was die Aussichten für Bayers eigenes Mittel Asundexian verbessert.",
+   "news_url": "https://ariva.de/news/bristol-myers-squibb-enttaeuscht-mit-schlaganfallkandidat-12240519",
+   "news_datum": "2026-12-14"
   },
   {
    "symbol": "RXRX",
