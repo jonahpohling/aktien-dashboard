@@ -3,19 +3,20 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: Agility ist an der Börse 2,6 Mrd. $ wert, hat in neun Monaten aber nur 0,36 Mio. $ umgesetzt. Morgen Abend (16.12.) kommt ein Geschäftsupdate mit offenem Ausgang, und ab 12 $ rückt eine frühere Verkaufsfreigabe für Altaktionäre näher.",
+ "urteil_kurz": "Nicht kaufen: Agility ist an der Börse 2,6 Mrd. $ wert, hat in neun Monaten aber nur 0,36 Mio. $ umgesetzt. Heute Abend (22:30 Uhr) kommt ein Geschäftsupdate mit offenem Ausgang; der große 300-Mio.-$-Auftrag stammt von einem einzigen Kunden und hängt an noch nicht erfüllten Bedingungen.",
  "teilscores": {
   "p1_trend": {
    "punkte": 4,
-   "begruendung": "Schluss 14.12.: 10,77 $ (+3,4 % nach +14 % am 11.12.), doppelt so hoch wie das Tief vom 24.11. (5,39 $) und über der 50-Tage-Linie (9,31 $, mit Kursen des Börsenmantels vor dem 5.11. vermischt). Noch unter dem ersten Schlusskurs nach dem Börsenstart (11,51 $). Keine 200-Tage-Linie, keine höheren Tagestiefs laut Technik, Volatilität 121 % p. a. Kurzfristiger Schwung vor einem Termin, kein belastbarer Trend.",
-   "quellen": []
+   "begruendung": "Schluss 15.12.: 10,72 $ (−0,5 %), fast doppelt so hoch wie das Tief vom 24.11. (5,39 $) und über der 50-Tage-Linie (9,28 $, vermischt mit Kursen des Börsenmantels). Noch unter dem ersten Schlusskurs nach dem Börsenstart (11,51 $). Keine 200-Tage-Linie, Volatilität 120 % p. a. Schwung vor einem Termin, kein belastbarer Trend.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120842/ea0312344-s1a1_agility.htm"
+   ]
   },
   "p2_bewertung": {
    "punkte": 1,
-   "begruendung": "Rund 242 Mio. Aktien × 10,77 $ = 2,6 Mrd. $ Börsenwert; minus geschätzt 0,35–0,40 Mrd. $ Cash bleiben ~2,2 Mrd. $ Unternehmenswert bei 0,36 Mio. $ Umsatz in neun Monaten (−79 % zum Vorjahr, aus der Prüfung vom 14.12.). Der Kurs nimmt einen Erfolg des Roboters Digit 5 vorweg, der erst Ende 2027 allgemein verfügbar sein soll. Das Dashboard-EPS von −116,1 $ ist wegen der alten Aktienbasis unbrauchbar; 458,7 Mio. $ Neunmonatsverlust auf 242 Mio. Aktien wären rund −1,9 $.",
+   "begruendung": "242,1 Mio. Aktien (jetzt im Prospekt bei der SEC bestätigt) × 10,72 $ = 2,6 Mrd. $ Börsenwert bei 0,36 Mio. $ Umsatz in neun Monaten (aus der Prüfung vom 14.12.). Der Kurs nimmt den Erfolg des Roboters Digit 5 vorweg, der erst Ende 2027 allgemein verfügbar sein soll. Das Dashboard-EPS von −116,1 $ ist wegen der alten Aktienbasis unbrauchbar.",
    "quellen": [
-    "https://quartr.com/events/agility-robotics-inc-aglt-registration-filing_FOcgBN0I",
-    "https://www.stocktitan.net/news/AGLT/"
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120842/ea0312344-s1a1_agility.htm"
    ]
   },
   "p3_qualitaet_bilanz": {
@@ -29,46 +30,38 @@
   },
   "p4_revisionen_news": {
    "punkte": 4,
-   "begruendung": "Die heutige Suche brachte keine neue Unternehmensmeldung und keine Klage, Kapitalerhöhung oder Abstufung, nur die bekannte Terminankündigung. Aus der Prüfung vom 14.12.: Citi hob das Ziel am 10.12. von 8 auf 12 $ (ohne veröffentlichte Begründung), BTIG Kaufen mit 12 $ – beide Ziele liegen nur gut 11 % über dem Kurs. Der Sprung vom 11.12. wurde mit Positionierung vor dem Termin erklärt, nicht mit Fakten. Keine Schätzungshistorie und keine Short-Quote gefunden.",
+   "begruendung": "Am 15.12. kündigte Agility an, Digit 5 am 6.1.2027 auf der CES erstmals öffentlich zu zeigen; früher Zugang im 1. Halbjahr 2027, allgemein verfügbar bis Ende 2027 – der Zeitplan ist also bestätigt, nicht beschleunigt. Anfang Dezember erhielt Partner Asylon einen Air-Force-Auftrag über nur 2 Mio. $. Aus der Prüfung vom 14.12.: Citi 12 $, BTIG 12 $. Keine Klage, Abstufung oder Kapitalerhöhung gefunden.",
    "quellen": [
-    "https://www.tokenpost.com/news/investing/73400",
-    "https://www.stocktitan.net/news/AGLT/",
-    "https://www.ibtimes.com.au/agility-robotics-shares-rise-btig-buy-rating-1879652",
-    "https://www.gurufocus.com/news/9250990/aglt-price-target-raised-to-12-by-citigroup-buy-rating-maintained",
+    "https://www.stocktitan.net/news/AGLT/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-c4ed6qwquzke.html",
     "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Humanoide Roboter sind ein Modethema mit starker Konkurrenz (Tesla Optimus, Figure, chinesische Anbieter). Laut Dashboard will Tesla Optimus ab dem 2. Halbjahr 2027 an Dritte verkaufen – also etwa zeitgleich mit Digit 5. Nach der Fed-Zinserhöhung vom 9.12. sind unprofitable Story-Aktien besonders empfindlich; Euro-Anleger tragen zudem das Dollarrisiko.",
-   "quellen": [
-    "https://www.morningstar.com/news/marketwatch/20261105124/robot-maker-agility-starts-trading-today-but-its-steep-losses-are-raising-red-flags"
-   ]
+   "begruendung": "Humanoide Roboter sind ein Modethema mit starker Konkurrenz; laut Dashboard kamen im 1. Halbjahr 2026 rund 97 % der ausgelieferten Geräte aus China. Nach der Fed-Zinserhöhung vom 9.12. sind verlustreiche Story-Aktien besonders empfindlich; Euro-Anleger tragen zudem das Dollarrisiko.",
+   "quellen": []
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Telefonkonferenz zum Geschäftsverlauf am 16.12., 22:30 Uhr MEZ, also am nächsten Handelstag nach Börsenschluss: feste Aufträge oder ein Liefertermin für Digit 5 können den Kurs stark heben, vage Aussagen oder Finanzierungsbedarf ihn stark senken. Weil die Aktie schon vorher um fast 18 % in zwei Tagen gestiegen ist, ist die Fallhöhe gewachsen. Aus der Prüfung vom 14.12.: Die Verkaufssperre endet etwa Anfang Mai 2027 oder früher, wenn der Kurs an 15 von 180 Handelstagen mindestens 12 $ erreicht; 20,1 Mio. Aktien aus der Privatplatzierung sind bereits frei.",
+   "begruendung": "Telefonkonferenz heute, 16.12., 22:30 Uhr nach US-Börsenschluss: feste Aufträge können den Kurs stark heben, vage Aussagen oder Finanzierungsbedarf ihn stark senken. Danach CES am 6.1.2027. Aus der Prüfung vom 14.12.: Verkaufssperre bis etwa Anfang Mai 2027 oder früher, wenn der Kurs an 15 von 180 Handelstagen mindestens 12 $ erreicht.",
    "quellen": [
-    "https://www.stocktitan.net/news/AGLT/",
-    "https://quartr.com/events/agility-robotics-inc-aglt-registration-filing_FOcgBN0Z",
-    "https://www.crowdfundedwealth.com/articles/agility-robotics-churchill-capital-xi-spac-merger-redemptions-shares-what-holders-should-know-2026"
+    "https://www.stocktitan.net/news/AGLT/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-c4ed6qwquzke.html"
    ]
   },
   "p7_datenlage": {
-   "punkte": 5,
-   "begruendung": "Heute wurde nur eine Suche durchgeführt und keine Seite neu gelesen; Finanzdaten stammen aus Zusammenfassungen des Prospekts (Prüfung vom 14.12.), nicht aus dem SEC-Original. Die Dashboard-Daten sind teils falsch: EPS −116,1 $, Umsatzwachstum +30 % (tatsächlich −79 % in neun Monaten), Spanne und Schwankung enthalten Kurse des Börsenmantels. Die ISIN ist widersprüchlich belegt.",
+   "punkte": 6,
+   "begruendung": "Besser als gestern: Aktienzahl, Wiederverkaufsaktien und die Bedingungen des 300-Mio.-$-Auftrags stehen jetzt direkt aus dem SEC-Prospekt (nur der erste Teil gelesen). Cash, Verbrauch und Umsatz weiter nur aus Zusammenfassungen. Dashboard-Daten teils falsch (EPS, Umsatzwachstum), ISIN widersprüchlich belegt.",
    "quellen": [
-    "https://quartr.com/events/agility-robotics-inc-aglt-registration-filing_FOcgBN0I",
-    "https://stockanalysis.com/stocks/aglt/company/"
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120842/ea0312344-s1a1_agility.htm"
    ]
   }
  },
  "ko_kriterien": [],
  "langfrist": "Agility hat mit Digit einen der wenigen humanoiden Roboter im zahlenden Kundeneinsatz (GXO seit 2024, Toyota Kanada, Schaeffler), starke Investoren (Nvidia, Amazon, Foxconn) und eine Fabrik für bis zu 10.000 Roboter im Jahr. Dagegen stehen ein unerprobtes Robot-as-a-Service-Modell, das laut eigener Aussage noch keine Profitabilität im großen Maßstab gezeigt hat, finanzstarke Konkurrenz (Tesla, Figure, China) und ein hoher Kapitalbedarf bis zur Serienreife von Digit 5 (Ende 2027). Der Weg über einen SPAC nach gescheiterter Privatfinanzierung ist laut Branchenbeobachtern ein Warnsignal.",
  "pre_mortem": [
-  "Das Update am 16.12. bringt keine festen Aufträge oder einen Finanzierungsbedarf, Digit 5 verzögert sich, die 300-Mio.-$-Bestellungen werden kaum abgerufen",
-  "Lock-up-Ende im Mai 2027 (oder früher bei Kursen ≥ 12 $) bringt massiven Verkaufsdruck durch Altaktionäre und Sponsor",
-  "Kapitalerhöhung oder ATM-Programm zu tiefen Kursen 2027, weil der Verbrauch auf über 200 Mio. $ im Jahr steigt"
+  "Das Update vom 16.12. bringt keine festen Aufträge, Digit 5 verzögert sich, die 300-Mio.-$-Bestellung wird kaum abgerufen",
+  "Ende der Verkaufssperre im Mai 2027 (oder früher bei Kursen ab 12 $) bringt Verkaufsdruck durch Altaktionäre",
+  "Kapitalerhöhung zu tiefen Kursen 2027, weil der Verbrauch auf über 200 Mio. $ im Jahr steigt"
  ],
  "bull_bedingungen": [
   "Digit 5 startet im H1 2027 pünktlich bei Kunden",
@@ -76,14 +69,29 @@
   "Humanoiden-Stimmung bleibt hoch, Tesla/Figure belegen die Nachfrage",
   "Keine größere Kapitalerhöhung vor 2028"
  ],
- "gegenthese": "Agility ist der einzige reine Humanoiden-Hersteller an der US-Börse, hat zahlende Kunden (GXO, Toyota, Schaeffler, Mercado Libre) und laut eigenem Prospekt genug Geld für mindestens 12 Monate; die Zweifel an der Fortführung gelten als ausgeräumt. Bringt das Update am 16.12. konkrete Aufträge, kann ein knappes Angebot an Humanoiden-Aktien den Kurs auf ein Vielfaches treiben.",
+ "gegenthese": "Agility ist der einzige reine Humanoiden-Hersteller an der US-Börse, hat zahlende Kunden (GXO, Toyota, Schaeffler) und laut Prospekt-Zusammenfassung Geld für mindestens 12 Monate. Bringt das Update heute Abend konkrete Aufträge, kann der Kurs vor der CES-Premiere am 6.1. stark steigen.",
  "kill_kriterien": [
-  "Update am 16.12. mit festen, umsatzwirksamen Aufträgen (Betrag, Kunde, Liefertermin) oder bestätigtem Digit-5-Start im 1. Halbjahr 2027 → neue Prüfung",
+  "Update vom 16.12. mit festen, umsatzwirksamen Aufträgen (Betrag, Kunde, Liefertermin) oder Digit-5-Verkaufsstart im 1. Halbjahr 2027 → neue Prüfung",
   "Ankündigung einer Kapitalerhöhung oder eines laufenden Aktienverkaufsprogramms → noch negativer",
-  "Schlusskurs unter 9,31 $ (50-Tage-Linie) nach dem Update → Vorfreude-Anstieg gebrochen",
-  "Mehrere Schlusskurse ab 12 $ → frühere Freigabe der Altaktien rückt näher, Verkaufsdruck"
+  "Schlusskurs unter 9,28 $ (50-Tage-Linie) nach dem Update → Vorfreude-Anstieg gebrochen",
+  "Mehrere Schlusskurse ab 12 $ → frühere Freigabe der Altaktien rückt näher"
  ],
- "bias_check": "Kein Kill-Kriterium der letzten Prüfung ist erreicht (Kurs zwischen 5,39 $ und 12 $, keine Kapitalmaßnahme gefunden, Update steht aus). Die Verdopplung seit dem 24.11. erzeugt Druck, vor dem Termin noch aufzuspringen; das Urteil stützt sich bewusst auf Umsatz, Verbrauch und Verkaufssperre. Umgekehrt kann ich nicht wissen, was morgen gesagt wird – ‚Nicht kaufen‘ heißt hier auch: das Ergebnis abwarten kostet wenig.",
+ "bias_check": "Die Verdopplung seit dem 24.11. erzeugt Druck, vor dem Termin noch aufzuspringen; das Urteil stützt sich auf Umsatz, Verbrauch und Verkaufssperre. Das Ergebnis heute Abend abzuwarten kostet wenig.",
+ "dividende": null,
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Bestätigt: Notierung seit 5.11., Kursplus vom 11.12., Telefonkonferenz heute. Überzeichnet: Die ‚festen‘ Bestellungen über 300 Mio. $ kommen laut SEC-Prospekt von einem einzigen Kunden und sind an Meilensteine und Produkteigenschaften gebunden, die noch nicht erreicht sein müssen. Umsatz entsteht frühestens ab 2027."
+ },
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "ISIN widersprüchlich (US0084701061 bzw. US0346252028 – vor einer Order im Depot prüfen); deutsche Handelsplätze nicht geprüft; Spread vermutlich über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern, nicht über das Update am 16.12.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": {
+  "datum": "2026-12-16",
+  "typ": "Markt",
+  "kurz": "Geschäftsupdate",
+  "titel": "Agility: Telefonkonferenz zum Geschäftsverlauf, 22:30 Uhr",
+  "binaer": false
+ },
  "szenarien": [
   {
    "name": "tail",
@@ -95,10 +103,12 @@
     "aktien_mio": 300,
     "verwaesserung": "+24 % ggü. ~242 Mio. (Kapitalerhöhung zu tiefen Kursen)",
     "rechnung": "600 Mio. $ / 300 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Enttäuschendes Update, Digit-5-Verzögerung, Notfinanzierung, Lock-up-Verkäufe.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 2.0,
+   "kursziel_eur": 1.86
   },
   {
    "name": "bear",
@@ -110,10 +120,12 @@
     "aktien_mio": 262,
     "verwaesserung": "+8 %",
     "rechnung": "1.050 Mio. $ / 262 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Langsamer Hochlauf, Humanoiden-Hype kühlt ab, Lock-up-Ende im Mai drückt den Kurs.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 4.0,
+   "kursziel_eur": 3.72
   },
   {
    "name": "base",
@@ -125,10 +137,12 @@
     "aktien_mio": 255,
     "verwaesserung": "+5 % (Mitarbeiteraktien, Optionsscheine)",
     "rechnung": "2.200 Mio. $ / 255 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Digit 5 startet mit leichter Verspätung, erste Bestellungen werden Umsatz, Bewertung bleibt Story-getrieben.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 8.6,
+   "kursziel_eur": 8.0
   },
   {
    "name": "bull",
@@ -140,17 +154,51 @@
     "aktien_mio": 255,
     "verwaesserung": "+5 %",
     "rechnung": "5.500 Mio. $ / 255 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Starkes Update mit festen Aufträgen, Digit 5 pünktlich, Humanoiden-Euphorie.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 21.5,
+   "kursziel_eur": 19.99
   }
  ],
- "kalibrierung_begruendung": null,
- "handelbarkeit": "ISIN widersprüchlich (US0084701061 bzw. US0346252028 – vor einer Order im Depot prüfen); deutsche Handelsplätze nicht geprüft; Spread vermutlich über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern, nicht über das Update am 16.12.",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": null,
  "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120842/ea0312344-s1a1_agility.htm",
+   "titel": "Agility Robotics: Wiederverkaufs-Prospekt S-1/A (SEC, November 2026; erster Teil gelesen)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "242,1 Mio. Aktien, 20,1 Mio. davon zum Wiederverkauf (Kaufpreis 10 $); ein Kunde sagt 300 Mio. $ über mehrere Jahre zu, abhängig von noch offenen Meilensteinen.",
+   "gegenargument": "Pflichtdokument ohne Umsatzprognose; der Auftrag kann erfüllt werden."
+  },
+  {
+   "url": "https://www.stocktitan.net/news/AGLT/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-c4ed6qwquzke.html",
+   "titel": "Agility zeigt Digit 5 auf der CES 2027 (Mitteilung, 15.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Premiere am 6.1.2027, früher Zugang im 1. Halbjahr, allgemeine Verfügbarkeit bis Ende 2027.",
+   "gegenargument": "Eigennützige Mitteilung ohne neue Aufträge oder Beträge."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html",
+   "titel": "Yahoo Finance: Warum AGLT am 11.12. um 14 % stieg",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Anstieg vor dem Geschäftsupdate; Air-Force-Auftrag über 2 Mio. $ ging an den Partner Asylon.",
+   "gegenargument": "Kein belegter Auslöser, sondern Positionierung."
+  },
   {
    "url": "https://quartr.com/events/agility-robotics-inc-aglt-registration-filing_FOcgBN0I",
    "titel": "Quartr: Zusammenfassung Wiederverkaufs-Prospekt (16.11.2026) – übernommen aus der Prüfung vom 14.12.2026",
@@ -174,30 +222,6 @@
    "eingepreist": "ja",
    "kernaussage": "Fusionserlöse beseitigen die früheren Going-Concern-Zweifel; über 300 Mio. $ mehrjährige Bestellungen sind an Meilensteine und Produktspezifikationen gebunden.",
    "gegenargument": "Eigenaussage des Unternehmens; „committed“ heißt nicht unbedingt unkündbar."
-  },
-  {
-   "url": "https://www.stocktitan.net/news/AGLT/",
-   "titel": "StockTitan: Agility-Meldungen Nov./Dez. 2026 – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 3,
-   "aussage_typ": "unternehmensaussage",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Update-Call am 16.12. um 16:30 ET; Digit 5 Early Access H1 2027, allgemein verfügbar Ende 2027; 180-Tage-Lock-up mit kursabhängiger Früh-Freigabe.",
-   "gegenargument": "Nur Pressemitteilungen des Unternehmens, keine unabhängige Prüfung."
-  },
-  {
-   "url": "https://www.tokenpost.com/news/investing/73400",
-   "titel": "TokenPost: Agility steigt 14 %, Digit v5 im Fokus (11.12.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 4,
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "+14 % auf 10,42 $ am 11.12. ohne konkreten Auslöser.",
-   "gegenargument": "Nur als Beleg für fehlenden Auslöser genutzt, nicht positiv gewertet."
   },
   {
    "url": "https://www.morningstar.com/news/marketwatch/20261105124/robot-maker-agility-starts-trading-today-but-its-steep-losses-are-raising-red-flags",
@@ -246,33 +270,11 @@
    "eingepreist": "ja",
    "kernaussage": "Citi (Kaplowitz) hebt das Ziel von 8 auf 12 $ und bestätigt Kaufen.",
    "gegenargument": "Keine Begründung veröffentlicht; das neue Ziel liegt nur 15 % über dem Kurs, und der Artikel enthält einen inneren Widerspruch zum Kursniveau."
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html",
-   "titel": "Barchart via Yahoo: Agility Robotics (AGLT) shares suddenly explode – here's why (11.12.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 3,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "Der Anstieg um 14 % am 11.12. wird auf Positionierung vor dem Geschäftsupdate am 16.12. zurückgeführt, nicht auf eine Nachricht.",
-   "gegenargument": "Erklärung ist eine Vermutung; Positionierungskäufe kehren sich nach Ereignissen oft um."
   }
  ],
  "negativ_suche": [
-  "Agility Robotics AGLT December 14 2026 stock business update call December 16 short seller OR lawsuit OR offering OR downgrade OR lock-up"
+  "Agility Robotics AGLT December 16 business update conference call Digit orders lock-up short interest risk",
+  "Agility Robotics AGLT stock December 15 2026 news"
  ],
- "tipp_pruefung": {
-  "these_status": "unbestaetigt",
-  "kommentar": "Bestätigt (Prüfung vom 14.12.): Notierung seit 5.11., Kursplus vom 11.12. ohne Auslöser, Telefonkonferenz am 16.12. Überzeichnet: Die ‚festen‘ Bestellungen über 300 Mio. $ sind laut Unternehmen an Meilensteine und Produktspezifikationen gebunden und beruhen laut GeekWire im Kern auf einem Dreijahresvertrag über 1.000 Roboter mit einem ungenannten Kunden; Umsatz entsteht frühestens ab 2027. Dass daraus ein lohnendes Investment wird, belegt keine unabhängige Quelle."
- },
- "selbstkritik": "Heute nur eine Suche, keine neue Seite gelesen; auch der Termin am 16.12. stützt sich auf Dashboard-Termin, Suchtreffer-Titel und die Prüfung vom 14.12. Cash und Verbrauch sind Schätzungen aus Zusammenfassungen, kein gelesenes SEC-Original. Die Eigenkapitalwerte in den Szenarien sind Setzungen, weil sich bei fast keinem Umsatz kein belastbares Multiple ableiten lässt. Das Update am 16.12. kann die Lage komplett ändern – danach neu prüfen.",
- "naechstes_ereignis": {
-  "datum": "2026-12-16",
-  "typ": "Markt",
-  "kurz": "Geschäftsupdate",
-  "titel": "Agility Robotics: Telefonkonferenz zum Geschäftsverlauf, 16:30 Uhr New York / 22:30 Uhr MEZ",
-  "binaer": true
- }
+ "selbstkritik": "Das Update heute Abend kann die Lage komplett ändern – morgen neu prüfen. Der Prospekt ist über 1 Mio. Zeichen lang, ich habe nur den ersten Teil gelesen; Cash und Verbrauch bleiben Schätzungen aus Zusammenfassungen. Die Eigenkapitalwerte in den Szenarien sind Setzungen, weil sich bei fast keinem Umsatz kein Multiple ableiten lässt."
 }

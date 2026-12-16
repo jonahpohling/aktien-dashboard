@@ -1,0 +1,213 @@
+{
+ "symbol": "NET",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Gutes Unternehmen, aber nicht hinterherlaufen: Der Rekordauftrag über 8,6 Mrd. $ ist echt, doch Cloudflare kostet schon das 41-Fache des Umsatzes, muss erst 2,3 Mrd. $ investieren und hängt dann stark an einem einzigen Kunden.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 15.12.: 343,54 $ (+10,3 % nach dem Großauftrag), 28 % über der steigenden 200-Tage-Linie (268 $, Steigung +5,4 %) und über der 50-Tage-Linie (315 $). 6 Monate +50 % und 12 Prozentpunkte stärker als der Cyber-Sektor. Abzug: zuvor −19 % vom Hoch (384 $ am 4.12.) in einer Woche, keine höheren Tiefs, Schwankung 82 % p. a. über dem Jahresmittel (66 %), weit von der 200-Tage-Linie entfernt.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "Börsenwert 123 Mrd. $ (Dashboard; mit 376 Mio. verwässerten Aktien eher 129 Mrd. $) bei 2,99 Mrd. $ Umsatz 2026: rund 41-facher Umsatz, Forward-KGV 196. Rückrechnung (Schätzung): Soll die Aktie in fünf Jahren 11 % pro Jahr bringen und dann das 10-Fache des Umsatzes kosten, müsste der Umsatz auf rund 22 Mrd. $ steigen – etwa +49 % pro Jahr. Der neue Vertrag bringt im Schnitt 1,2 Mrd. $ pro Jahr.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+    "https://cloudflare.net/files/content_files/Q3-26-Exhibit-99-1-1.pdf"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Q3: Umsatz +39 % auf 782,5 Mio. $, bereinigte operative Marge 17,5 %, freier Cashflow 82 Mio. $ (10 %). Dagegen GAAP-Verlust operativ 68 Mio. $, Aktienvergütung 174 Mio. $ (22 % vom Umsatz), Bruttomarge bereinigt gefallen von 75,3 auf 72,4 %. 5,13 Mrd. $ Liquidität gegen 4,44 Mrd. $ Wandelanleihen. Für den Auftrag sind 2,3 Mrd. $ Investitionen bis Herbst 2027 nötig – der freie Cashflow wird dadurch vorübergehend tief negativ (eigene Schlussfolgerung).",
+   "quellen": [
+    "https://cloudflare.net/files/content_files/Q3-26-Exhibit-99-1-1.pdf",
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 8,
+   "begruendung": "Siebenjahresvertrag über 8,6 Mrd. $ mit einem ungenannten US-KI-Unternehmen, davon 7,9 Mrd. $ fest zugesagte CPU-Kapazität; laut Mizuho zahlt der Kunde unabhängig von der Auslastung. Umsatzprognose Q4 auf 875–876 Mio. $ angehoben (zuvor 845–846). Ziele steigen: RBC 371 $, UBS 345 $ (Neutral); Wells Fargo 400 $. Guggenheim bleibt bei Verkaufen mit 203 $. Insiderverkauf eines Direktors am 3.12. nach Plan (1,9 Mio. $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+    "https://invezz.com/news/2026/12/15/cloudflare-stock-jumps-6-as-8-6b-ai-deal-wins-wall-street-support/",
+    "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-down-57-following-insider-selling-2026-12-07/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Positive Branchenstimmung (Verschlüsselungs-Umstellung, KI-Agenten), aber hohe Zinsempfindlichkeit bei diesem Umsatzvielfachen und wachsende Zweifel, ob KI-Labore ihre Zusagen bezahlen können. Überfüllter Sektor, Dollar-Risiko.",
+   "quellen": [
+    "https://invezz.com/news/2026/12/15/cloudflare-stock-jumps-6-as-8-6b-ai-deal-wins-wall-street-support/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Kein fester Termin in den nächsten Wochen; Q4-Zahlen voraussichtlich Mitte Februar 2027 (Schätzung). Dann muss Cloudflare erstmals Marge und Cashflow-Wirkung des Auftrags beziffern. 45 % der Kapazität sollen Ende des 2. Quartals 2027 bereitstehen; Verzögerungen erlauben dem Kunden Rabatte oder Teilkündigung.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+    "https://factrail.ai/news/cloudflare-86-billion-ai-cpu-compute-contract-december-2026"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Auftrag und Quartalszahlen aus Unternehmensmitteilungen (Tier 1), Analystenstimmen über eine Sekundärquelle. Lücken: Name des Kunden, Marge des Auftrags, Prognose 2027, Short-Interest; nur 58 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+    "https://cloudflare.net/files/content_files/Q3-26-Exhibit-99-1-1.pdf"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Cloudflare betreibt eines der größten Netzwerke der Welt und verkauft darüber Sicherheit, Auslieferung und Rechenleistung; Wechselkosten und Reichweite bilden einen echten Burggraben. Mit dem Großauftrag verschiebt sich das Geschäft Richtung vermieteter Rechenkapazität: mehr Umsatz, aber kapitalintensiver und vermutlich mit niedrigerer Bruttomarge. In fünf Jahren zählt, ob daraus eine Plattform für KI-Anwendungen wird oder ein Infrastrukturgeschäft mit wenigen Großkunden.",
+ "pre_mortem": [
+  "Der KI-Kunde streckt oder kürzt den Vertrag, während Cloudflare die 2,3 Mrd. $ schon ausgegeben hat",
+  "Steigende Zinsen und ein KI-Abschwung drücken das Umsatzvielfache von 41 auf 15",
+  "Die Bruttomarge fällt unter 70 %, das Wachstum im Kerngeschäft sinkt unter 25 %"
+ ],
+ "bull_bedingungen": [
+  "Kapazität wird 2027 pünktlich geliefert und der Kunde zahlt wie vereinbart",
+  "Weitere Großaufträge dieser Art folgen",
+  "Das Kerngeschäft wächst weiter um mindestens 30 %",
+  "Der Markt akzeptiert weiter ein Umsatzvielfaches um 30"
+ ],
+ "gegenthese": "Der Auftrag hebt den Umsatz ab 2028 um rund 1,2 Mrd. $ pro Jahr, also etwa 40 % des heutigen Niveaus, und ist aus eigenen Mitteln bezahlbar. Das Umsatzwachstum hat sich auf 39 % beschleunigt; wer auf 225 $ wartet, verpasst womöglich einen der wenigen Gewinner des KI-Ausbaus.",
+ "kill_kriterien": [
+  "Schlusskurs über 384 $ (Hoch vom 4.12.) mit angehobener Prognose 2027 → Neubewertung",
+  "Schlusskurs unter 309 $ (Tief vom 11.12.) → Kurssprung komplett verpufft",
+  "Bruttomarge unter 70 % oder Wachstum unter 30 % bei den Q4-Zahlen",
+  "Verzögerung, Kürzung oder Zahlungsprobleme beim KI-Großkunden"
+ ],
+ "bias_check": "Ein Rekordauftrag und +10 % an einem Tag erzeugen Angst, etwas zu verpassen. Umgekehrt darf das hohe Umsatzvielfache nicht allein entscheiden – teure Aktien mit beschleunigtem Wachstum können lange teuer bleiben, deshalb „eingeschränkt“ statt „widersprochen“.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei großen US-Werten meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); am besten 15:30–22:00 Uhr handeln.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung, Schätzung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen (geschätzt)",
+  "titel": "Cloudflare: Zahlen zum 4. Quartal 2026, Termin geschätzt",
+  "schaetzung": true,
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 126,
+   "annahmen": {
+    "umsatz_2028_mrd": 5.3,
+    "multiple": "EV/Umsatz 9,5",
+    "nettofinanzen_mrd": -1.5,
+    "aktien_mio": 388,
+    "verwaesserung": "+3 %",
+    "rechnung": "(50,4 − 1,5) / 0,388",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "KI-Abschwung, Verzögerungen beim Großauftrag, Bewertung fällt auf Softwareniveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 314,
+   "annahmen": {
+    "umsatz_2028_mrd": 6.1,
+    "multiple": "EV/Umsatz 20",
+    "nettofinanzen_mrd": -1.0,
+    "aktien_mio": 385,
+    "verwaesserung": "+2 %",
+    "rechnung": "(122 − 1) / 0,385",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Auftrag läuft planmäßig an, Kerngeschäft wächst um knapp 30 %, Bewertung normalisiert sich langsam.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 573,
+   "annahmen": {
+    "umsatz_2028_mrd": 6.7,
+    "multiple": "EV/Umsatz 33",
+    "nettofinanzen_mrd": -0.5,
+    "aktien_mio": 385,
+    "verwaesserung": "+2 %",
+    "rechnung": "(221 − 0,5) / 0,385",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Weitere Großaufträge, Wachstum über 40 %, der Markt zahlt weiter Spitzenpreise.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+   "titel": "Cloudflare 8-K: Vertrag über 8,6 Mrd. $ (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "7,9 Mrd. $ CPU-Kapazität plus 750 Mio. $ Dienste über sieben Jahre; 2,3 Mrd. $ Investitionen aus eigenen Mitteln; Prognose Q4 angehoben.",
+   "gegenargument": "Marge, Kunde und Kündigungsrechte werden in der Mitteilung nicht beziffert."
+  },
+  {
+   "url": "https://cloudflare.net/files/content_files/Q3-26-Exhibit-99-1-1.pdf",
+   "titel": "Cloudflare: Ergebnisse Q3 2026 (Unternehmensmitteilung)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +39 % auf 782,5 Mio. $, freier Cashflow 82 Mio. $, bereinigte Bruttomarge 72,4 % nach 75,3 %.",
+   "gegenargument": "Unter dem Strich weiter GAAP-Verlust; hohe Aktienvergütung."
+  },
+  {
+   "url": "https://invezz.com/news/2026/12/15/cloudflare-stock-jumps-6-as-8-6b-ai-deal-wins-wall-street-support/",
+   "titel": "Invezz: Analysten zum Cloudflare-Auftrag (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "RBC 371 $, UBS 345 $ neutral, Guggenheim Verkaufen 203 $; Risiken: Kundenkonzentration und Vorab-Investitionen.",
+   "gegenargument": "Seite mit eigener Kaufempfehlung und Broker-Werbung."
+  },
+  {
+   "url": "https://factrail.ai/news/cloudflare-86-billion-ai-cpu-compute-contract-december-2026",
+   "titel": "FactRail: CPU-Wette mit 2,3 Mrd. $ Vorleistung (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die SEC-Meldung warnt vor Abhängigkeit vom Großkunden; bei langen Verzögerungen sind Rabatte und Teilkündigungen möglich.",
+   "gegenargument": "Unbekannte Seite; Angaben stützen sich auf die SEC-Meldung, dort nicht selbst nachgelesen."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-down-57-following-insider-selling-2026-12-07/",
+   "titel": "MarketBeat: Cloudflare −5,7 % nach Insiderverkauf (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Direktor verkaufte 5.000 Aktien nach Plan; Durchschnittsziel damals 342 $.",
+   "gegenargument": "Kleiner, vorab geplanter Verkauf ohne Signalwirkung."
+  }
+ ],
+ "negativ_suche": [
+  "Cloudflare $8.6 billion AI lab contract capex upfront cost financing analyst risk December 15 2026",
+  "Cloudflare NET downgrade overvalued insider selling Matthew Prince short seller December 2026"
+ ],
+ "selbstkritik": "Der Umsatz 2028 (5,3–6,7 Mrd. $) ist meine Schätzung; eine Prognose für 2027 gibt es noch nicht. Die Marge des Auftrags ist unbekannt, sie entscheidet aber über den Wert. Das Kauflimit liegt weit unter dem Kurs und wird voraussichtlich nicht erreicht."
+}

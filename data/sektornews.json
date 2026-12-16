@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "negativ",
-   "headline": "Nvidia auf 19-Monats-Tief: Chipwerte rutschen nach gescheiterter Erholung weiter ab",
-   "zusammenfassung": "Der Halbleiterindex SOX fiel am 14.12. um 3,1 % und liegt gut 39 % unter seinem Juni-Hoch; Nvidia verlor 3,1 % auf rund 123,60 $ und damit den Börsenwert von 3 Bio. $. Auslöser sind Zweifel an den KI-Investitionen und ein Streit um Exportkontrollen: US-Senatoren verlangen, Lizenzen für Chip-Lieferungen an Zwischenhändler in China und Südostasien zurückzunehmen.",
-   "stand": "2026-12-15"
+   "headline": "Nvidia fällt auf neues Jahrestief, AMD und Broadcom halten dagegen",
+   "zusammenfassung": "Nvidia schloss am 15.12. 3,6 % tiefer bei rund 119 $; laut Reuters hat die Firma die Lieferung mehrerer KI-Chips an Kunden in China ausgesetzt. Zweifel an der Finanzierung des KI-Ausbaus belasten weiter, während AMD (+1,8 %) und Broadcom (+0,5 %) zulegten.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Tech",
    "stimmung": "gemischt",
-   "headline": "Oracle überzeugt mit Cloud-Boom, Meta leidet unter Ausfällen",
-   "zusammenfassung": "Oracle steigerte den Umsatz im 2. Geschäftsquartal um 38 % auf 22,1 Mrd. $ und das Cloud-Infrastrukturgeschäft um 146 % auf 10 Mrd. $; dem stehen ein freier Cashflow von −24,4 Mrd. $ und geplante Investitionen von 90–95 Mrd. $ gegenüber. Meta verlor am 14.12. rund 4 %, nachdem am Wochenende Instagram, Facebook und WhatsApp ausgefallen waren und Wells Fargo das Kursziel von 995 auf 900 $ senkte.",
-   "stand": "2026-12-15"
+   "headline": "Oracle springt fast 10 % nach oben, der übrige Markt gibt nach",
+   "zusammenfassung": "Oracle gewann am 15.12. 9,9 %, weil der Umsatzausblick die Erwartungen übertraf und neue Verträge über 42 Mrd. $ mit Großkunden wie Google und Meta gemeldet wurden. Microsoft (−1,4 %), Apple (−1,5 %) und Alphabet (−1,5 %) gaben dagegen nach; die US-Erzeugerpreise sanken im November zwar um 0,1 %, der zugrunde liegende Preisdruck hielt aber an.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Green Energy",
-   "stimmung": "positiv",
-   "headline": "Citi-Hochstufung hilft GE Vernova – Stromwerte erholen sich",
-   "zusammenfassung": "Citi stufte GE Vernova am 14.12. von Neutral auf Kaufen hoch und verweist auf das Servicegeschäft und den wachsenden Auftragsbestand, der 2027 mindestens 250 Mrd. $ erreichen soll (Oktober: knapp 200 Mrd. $); das Kursziel sank leicht auf 988 $. Die Aktie schloss 2,7 % höher, Constellation gewann 4,3 %; GE Vernova liegt aber noch rund 41 % unter dem Jahreshoch.",
-   "stand": "2026-12-15"
+   "stimmung": "gemischt",
+   "headline": "Analysten-Skepsis drückt Atomwerte, Constellation legt zu",
+   "zusammenfassung": "Rothschild & Co Redburn startete Oklo am 15.12. mit Verkaufen und Kursziel 12 $, weil noch kein Strom verkauft wird und neue Aktien drohen; Oklo liegt seit Jahresbeginn rund 76 % im Minus. Auch Centrus gab nach (−2,5 %), während Constellation 2,8 % und Vistra 1,4 % gewannen.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Rückschlag für J&J-Gerinnungshemmer, Arbeitgeber sparen bei Abnehmspritzen",
-   "zusammenfassung": "Der mit Bristol Myers entwickelte Gerinnungshemmer Milvexian verfehlte am 14.12. das Hauptziel einer Phase-3-Studie zur Schlaganfall-Vorbeugung; die nächsten Daten zu Vorhofflimmern sollen im 1. Quartal 2027 kommen. Bei Abnehmmitteln streichen mehrere US-Firmen wie Comcast und Deloitte ab Januar 2027 die Kostenübernahme; laut Marsh zahlen nur noch 41 % der großen Arbeitgeber dafür, nach 49 % im Jahr 2025.",
-   "stand": "2026-12-15"
+   "headline": "Lilly punktet mit Zulassung und Aktienrückkauf, der Sektor gibt trotzdem nach",
+   "zusammenfassung": "Eli Lillys Tablette Foundayo ist in den USA nun auch gegen Typ-2-Diabetes zugelassen, dazu kommen 15 % mehr Dividende und ein Aktienrückkauf von bis zu 30 Mrd. $. Abnehmmittel machten im 3. Quartal 66 % von Lillys Umsatz aus, was als Klumpenrisiko gilt; am 15.12. verloren Lilly 1,2 % und Johnson & Johnson 1,5 %.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Milvexian-Flop trifft Bristol Myers, Bayer profitiert – AstraZeneca vor Milliardenkauf",
-   "zusammenfassung": "Bristol Myers verlor am 14.12. 8,4 %, weil Milvexian in der Schlaganfall-Studie scheiterte, während Eliquis und Opdivo 2028 in den USA den Patentschutz verlieren; Bayer gewann mit dem Konkurrenzmittel Asundexian 4,8 %. AstraZeneca steht Berichten zufolge vor der Übernahme des Adipositas-Spezialisten Rhythm für gut 10 Mrd. $, eine Bestätigung der Firmen steht aus.",
-   "stand": "2026-12-15"
+   "headline": "AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $, Pfizer enttäuscht mit Ausblick",
+   "zusammenfassung": "AstraZeneca zahlt 128 $ je Rhythm-Aktie in bar plus bis zu 14 $ bei einem Zulassungserfolg und will die Übernahme im 1. Halbjahr 2027 abschließen. Pfizer fiel um 4,9 %, weil der Umsatz 2027 auf 58–61 Mrd. $ sinken soll; allein Patentabläufe kosten rund 5 Mrd. $.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Cybersecurity",
-   "stimmung": "gemischt",
-   "headline": "SEALSQ springt nach Deal mit Texas Instruments, große Cyber-Werte geben nach",
-   "zusammenfassung": "SEALSQ schloss am 14.12. knapp 18 % höher, nachdem die Firma eine langfristige Vereinbarung samt Technologielizenz mit Texas Instruments gemeldet hatte; Umsätze daraus sind noch nicht beziffert. Palo Alto (−2,2 %), Fortinet (−2,7 %) und CrowdStrike (−1,8 %) gaben nach; Michael Burry wettet gegen Palo Alto und CrowdStrike und verweist auf erwartete KGVs von rund 103 und 180.",
-   "stand": "2026-12-15"
+   "stimmung": "positiv",
+   "headline": "Rekordauftrag über 8,6 Mrd. $ treibt Cloudflare um 10 % nach oben",
+   "zusammenfassung": "Cloudflare schloss mit einem nicht genannten US-KI-Labor einen Vertrag über sieben Jahre, davon 7,9 Mrd. $ für eigens reservierte Rechenkapazität ab 2027. Die Aktie stieg am 15.12. um 10,3 %, auch Okta (+5,2 %), F5 (+4,2 %) und Palo Alto (+2,2 %) legten zu.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "Bundestag berät am Mittwoch 17 Rüstungsvorlagen – Rheinmetall bleibt schwach",
-   "zusammenfassung": "Der Haushaltsausschuss berät am 16.12. ab 14 Uhr 17 Beschaffungen der Bundeswehr, darunter den Kampfpanzer Leopard 2 A8; eine Woche zuvor gab er bereits rund 3 Mrd. € frei. Rheinmetall fiel am 14.12. dennoch um 1,2 % auf 801,40 €, Hensoldt um 1,5 % und Renk um 2,2 %; in den USA bewegten sich Lockheed und RTX kaum.",
-   "stand": "2026-12-15"
+   "headline": "US-Rüstungswerte geben nach, Rheinmetall führt den Dax an",
+   "zusammenfassung": "Lockheed Martin verlor am 15.12. 3,6 %; als Gründe gelten Verzögerungen beim F-35, Kostenüberschreitungen und Unsicherheit über das US-Budget, auch Northrop und RTX fielen um knapp 3 %. Rheinmetall gewann dagegen 4,1 % gegen einen schwachen Dax, bevor am 16.12. der Haushaltsausschuss über neue Bundeswehr-Vorlagen berät.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Tesla erholt sich dank Robotaxi-Fantasie – Optimus bleibt Zukunftsmusik",
-   "zusammenfassung": "Tesla stieg am 14.12. um 3,8 % auf 362,57 $, gestützt von der neuen FSD-Version 15 und öffentlichen Cybercab-Fahrten in Miami seit dem 10.12.; zuvor hatte die Aktie in einer Woche rund 15 % verloren, nachdem Fusionsgespräche mit SpaceX gescheitert waren. Vom Roboter Optimus will Tesla 2026 rund 1.000 Stück in Pilotfertigung bauen, der Verkauf an Dritte ist ab dem 2. Halbjahr 2027 geplant.",
-   "stand": "2026-12-15"
+   "headline": "Humanoide Roboter: Agility mit festen Aufträgen, China liegt weit vorn",
+   "zusammenfassung": "Agility Robotics nennt feste mehrjährige Bestellungen von über 300 Mio. $, Tesla will Optimus erst ab Ende 2027 extern verkaufen. Laut einer Branchenübersicht vom 15.12. kamen im 1. Halbjahr 2026 rund 97 % aller ausgelieferten humanoiden Roboter aus China; Industriewerte wie Rockwell (−3,2 %) und Siemens (−3,1 %) gaben nach.",
+   "stand": "2026-12-16"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Rocket Lab holt 591-Mio.-$-Auftrag, kleinere Raumfahrtwerte brechen ein",
-   "zusammenfassung": "Viasat bestellte am 14.12. bei Rocket Lab 160 Satellitenplattformen für 591 Mio. $ mit Optionen über rund 1 Mrd. $; die Aktie schloss 1,9 % höher, der Erstflug der Neutron-Rakete verschiebt sich allerdings auf 2027. Voyager verlor ohne neue Firmenmeldung knapp 11 % und Redwire knapp 8 %, obwohl Voyager zuletzt einen Rekord-Auftragsbestand von 742 Mio. $ gemeldet hatte.",
-   "stand": "2026-12-15"
+   "headline": "Rocket Lab baut 160 Satelliten-Plattformen für Viasat",
+   "zusammenfassung": "Der am 14.12. gemeldete Auftrag bringt Rocket Lab 591 Mio. $, Optionen über rund 1 Mrd. $ kommen hinzu; es ist der erste kommerzielle Konstellations-Auftrag für die Flatellite-Plattform. Viasat stieg am 15.12. um 2,5 %, Rocket Lab schloss nach einem zwischenzeitlich deutlichen Plus kaum verändert, und Redwire (−5,7 %) und Intuitive Machines (−4,0 %) verloren.",
+   "stand": "2026-12-16"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "15.12.2026, 05:46 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "16.12.2026, 05:48 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

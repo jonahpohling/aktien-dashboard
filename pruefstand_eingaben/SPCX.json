@@ -1,0 +1,249 @@
+{
+ "symbol": "SPCX",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Noch nicht kaufen, aber die Lage bessert sich: Die Aktie hat die Freigabe von Altaktien gut verkraftet und steigt seit sechs Tagen. Sie kostet aber rund das 41-Fache des Umsatzes, zwei Kunden bringen die Hälfte der Erlöse, und am Sonntag (20.12.) steht ein riskanter Starship-Start an.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 15.12.: 149,25 $, sechster Anstieg in Folge (+16 % seit dem 7.12.) und seit drei Tagen über 144 $ – unser Kriterium für eine Neubewertung. Über der 50-Tage-Linie (142,96 $), höhere Tagestiefs (125,81 → 128,20 $). Noch 34 % unter dem Hoch (225,64 $); eine 200-Tage-Linie gibt es seit dem Börsengang im Juni nicht. Die freigegebenen Altaktien wurden bisher ohne Kursrutsch aufgenommen.",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 6,
+   "begruendung": "Börsenwert rund 2,03 Bio. $: etwa das 41-Fache des Umsatzes 2026 (Konsens 49,1 Mrd. $, frühere Prüfung), Forward-KGV 48. Der Kurs unterstellt, dass sich der Umsatz 2027 gut verdreifacht und danach hohe Gewinne folgen. BNP Paribas sieht nur 100 $.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/analyst-spacex-nasdaq-spcx-stock-picked-up-by-analysts-at-td-cowen-2026-12-15/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "begruendung": "Jetzt im Original (10-Q): 89,9 Mrd. $ Cash und Wertpapiere gegen 38,0 Mrd. $ Schulden – netto rund 52 Mrd. $ Geldbestand. Q3: operatives Ergebnis 2,79 Mrd. $, davon Starlink 2,37 Mrd. $, KI 0,43 Mrd. $, Raketen rund null. In neun Monaten 13,1 Mrd. $ operativer Mittelzufluss gegen 48,1 Mrd. $ Investitionen, dazu 37,8 Mrd. $ Kaufverpflichtungen. Das Polster schmilzt schnell. Zwei Kunden stehen für 51 % des Q3-Umsatzes (34,5 und 16,6 %).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Goldman bestätigte Kaufen (245 $), TD Cowen startete am 15.12. positiv; dagegen BNP Paribas mit Untergewichten und 100 $ (9.12.) und Wells Fargo mit gesenktem Ziel (274 → 240 $). Durchschnitt rund 245–252 $, Spanne 70–800 $. Warnsignal: Starlink gewann laut Bank of America im November nur rund 280.000 Kunden nach über 420.000 im Oktober. Short-Quote Mitte November rund 3 % des Streubesitzes (nur Überschrift).",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/",
+    "https://www.marketbeat.com/instant-alerts/analyst-spacex-nasdaq-spcx-stock-picked-up-by-analysts-at-td-cowen-2026-12-15/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Über die Hälfte des Umsatzes kommt aus KI-Rechenzentren – ein Bereich, dessen Finanzierung der Markt gerade anzweifelt (Nvidia am 15.12. auf Jahrestief). Hohe Zins- und Dollarabhängigkeit, starke politische Verflechtung des Gründers.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Starship-Flug 16 ist für Sonntag, 20.12., geplant (Ausweichtermine 21./22.12. und 4.1.), erstmals mit 24 Starlink-Satelliten der neuen Generation: Erfolg oder Fehlschlag kann den Kurs am Montag deutlich bewegen. Weitere 351,9 Mio. Aktien werden nach den Q4-Zahlen frei, 6,4 Mrd. Musk-Aktien am 12.6.2027.",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Deutlich besser als am 9.12.: Bilanz, Segmente, Kundenanteile und Verpflichtungen direkt aus dem 10-Q gelesen (erste 300.000 von 370.000 Zeichen). Weiter schwach: nur sechs Monate Kurshistorie, Umsatzkonsens 2027 unklar zugeordnet, Vertragsdetails der Großkunden nicht gefunden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "SpaceX hat bei Raketenstarts und Satelliten-Internet (Starlink, 13,6 Mio. Kunden) einen echten, breiter werdenden Burggraben durch Wiederverwendbarkeit und Größe. Das Wachstum kommt aber inzwischen vor allem aus KI-Rechenzentren, wo es keinen erkennbaren Vorteil gegenüber Hyperscalern gibt und ein großer Teil an wenigen Kunden hängt. Ob die gigantischen Investitionen (Q4 allein 35–40 Mrd. $) sich verzinsen, ist in fünf Jahren die entscheidende Frage.",
+ "pre_mortem": [
+  "KI-Nachfrage kühlt ab oder der große KI-Kunde kündigt – Umsatzprognose für 2027 bricht weg, während die Investitionen bereits ausgegeben sind.",
+  "Freigegebene Altaktionärs-Aktien (Dezember, Mai, Juni 2027 mit Musks Paket) drücken den Kurs dauerhaft.",
+  "Neue Kapitalaufnahme oder teure Schulden, weil der Free Cashflow tief negativ bleibt."
+ ],
+ "bull_bedingungen": [
+  "Q1-2027-Umsatz am oberen Ende von 33–37 Mrd. $ und 2027 nahe dem Analystenkonsens",
+  "KI-Kunden verlängern und verbreitern ihre Verträge",
+  "Investitionen beginnen sich in Cashflow zu verwandeln, ohne neue Kapitalerhöhung",
+  "Lock-up-Freigaben werden ohne großen Verkaufsdruck aufgenommen"
+ ],
+ "gegenthese": "SpaceX hat netto rund 52 Mrd. $ in der Kasse, verdient operativ bereits Geld und wächst um über 160 %. Der befürchtete Verkaufsdruck nach dem 8.12. blieb aus, die meisten Analysten sehen Kurse um 250 $ – wer wartet, verpasst womöglich die Fortsetzung nach einem erfolgreichen Starship-Flug.",
+ "kill_kriterien": [
+  "Schlusskurse über 162,57 $ (Wochenhoch vom 9.10.) nach erfolgreichem Starship-Flug → „eingeschränkt“ möglich",
+  "Schlusskurs unter 143 $ (50-Tage-Linie) → Erholung gebrochen; unter 125,81 $ → neuer Abwärtstrend",
+  "Q4-Zahlen bestätigen die Prognose von 33–37 Mrd. $ Umsatz für Q1 2027 und der Geldabfluss sinkt → Urteil überprüfen",
+  "Verlust oder Kürzung eines der beiden Großkunden bzw. neue Kapitalerhöhung → noch negativer"
+ ],
+ "bias_check": "Sechs Gewinntage und die Faszination für Starship erzeugen Kaufdruck. Umgekehrt war meine Sorge um den Verkaufsdruck nach dem 8.12. bisher falsch; ich habe Trend und Datenlage deshalb höher bewertet, die Bewertung selbst aber strenger, weil der Kurs gestiegen ist.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei großen US-Werten meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); am besten 15:30–22:00 Uhr handeln.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": {
+  "datum": "2026-12-21",
+  "typ": "Ereignis",
+  "kurz": "Starship-Flug 16",
+  "titel": "Starship-Flug 16, geplant Sonntag 20.12.; erster Handelstag danach 21.12. (Ausweichtermine 21./22.12., 4.1.)",
+  "binaer": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 33,
+   "annahmen": {
+    "umsatz_2027_mrd": 110,
+    "multiple": "EV/Umsatz 5",
+    "nettofinanzen_mrd": -100,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "(550 − 100) / 13,85",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "KI-Großkunde springt ab, Rechenzentren unterausgelastet, Finanzierung wird teuer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 67,
+   "annahmen": {
+    "umsatz_2027_mrd": 135,
+    "multiple": "EV/Umsatz 7,5",
+    "nettofinanzen_mrd": -80,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "(1.012 − 80) / 13,85",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Umsatz klar unter Konsens; der Markt hält die Investitionen für Fehlinvestitionen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 43,
+   "kursziel": 140,
+   "annahmen": {
+    "umsatz_2027_mrd": 160,
+    "multiple": "EV/Umsatz 12,5",
+    "nettofinanzen_mrd": -60,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "(2.000 − 60) / 13,85",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Umsatz etwas unter Konsens, Bewertung bleibt hoch; aus dem Geldpolster werden Nettoschulden.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 224,
+   "annahmen": {
+    "umsatz_2027_mrd": 185,
+    "multiple": "EV/Umsatz 17",
+    "nettofinanzen_mrd": -40,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "(3.145 − 40) / 13,85",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Konsens übertroffen, KI und Starlink wachsen weiter, Starship senkt die Kosten.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+   "titel": "SpaceX Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "89,9 Mrd. $ liquide Mittel gegen 38,0 Mrd. $ Schulden; Investitionen 48,1 Mrd. $ in neun Monaten; zwei Kunden mit 51 % des Q3-Umsatzes.",
+   "gegenargument": "Die hohen Investitionen können sich auszahlen; das KI-Segment ist operativ erstmals im Plus."
+  },
+  {
+   "url": "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/",
+   "titel": "FinanceFeeds: SpaceX nach fünf Gewinntagen (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Starship-Flug 16 am 20.12.; schwächere Starlink-Neukunden im November; Durchschnittsziel 252 $.",
+   "gegenargument": "Portal mit Broker-Werbung; Starlink-Zahl ist eine Schätzung der Bank of America."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-spacex-nasdaq-spcx-stock-picked-up-by-analysts-at-td-cowen-2026-12-15/",
+   "titel": "MarketBeat: TD Cowen startet SpaceX, BNP mit 100 $ (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "5 starke Kaufen, 29 Kaufen, 8 Halten, 2 Verkaufen; Durchschnitt 245 $; BNP Paribas Untergewichten mit 100 $.",
+   "gegenargument": "Banken verdienen an Kapitalmaßnahmen von SpaceX; hohe Ziele sind deshalb vorsichtig zu lesen (allgemeiner Vorbehalt)."
+  },
+  {
+   "url": "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/",
+   "titel": "SpaceX, Tesla end merger talks after failing to agree on valuation (AP) – aus der Prüfung vom 09.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "SpaceX beendet laut Pflichtmitteilung die Prüfung einer Fusion mit Tesla und setzt auf die eigenständige Strategie.",
+   "gegenargument": "Für SpaceX ist das eher neutral; der Kurs stieg am Folgetag sogar."
+  },
+  {
+   "url": "https://quartr.com/events/space-exploration-technologies-corp-spcx-q3-2026_FTWx6T8u",
+   "titel": "SpaceX (SPCX) Q3 2026 earnings summary (Quartr) – aus der Prüfung vom 09.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Prognose Q1 2027: 33–37 Mrd. $ Umsatz; Q4-Investitionen 35–40 Mrd. $; Quartalsgewinn mit Sondereffekten, 9-Monats-Nettoverlust 413 Mio. $.",
+   "gegenargument": "Managementprognose und eigennützig; ein so steiler Umsatzsprung hängt an wenigen KI-Verträgen."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/spcx/forecast/",
+   "titel": "SPCX Stock Forecast (stockanalysis.com) – aus der Prüfung vom 09.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "41 Analysten, Konsens Kauf, Durchschnittsziel 255 $ (Spanne 70–800 $), Stand 04.12.",
+   "gegenargument": "Viele Kursziele stammen von Banken aus dem Börsengang-Konsortium (Interessenkonflikt)."
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/spacex-faces-key-price-warning-analyst-flags-45-downside-risk",
+   "titel": "SpaceX Faces Key Price Warning as Analyst Flags 45% Downside Risk – aus der Prüfung vom 09.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Phillip Securities (24.08.) sieht 75 $: Investitionen 2,4-fach Quartalsumsatz, 19,5 % Umsatz mit einem KI-Kunden, 90 Tage Kündigungsfrist.",
+   "gegenargument": "Stand August; seitdem stark gestiegene Umsätze und erster operativer Gewinn."
+  }
+ ],
+ "negativ_suche": [
+  "SpaceX SPCX stock December 15 2026 rises why analyst lock-up short interest downgrade debt offering",
+  "SpaceX SPCX 10-Q September 30 2026 cash marketable securities total debt finance lease purchase commitments"
+ ],
+ "selbstkritik": "Am 9.12. habe ich den Verkaufsdruck überschätzt; seither stieg die Aktie um rund 10 %. Die Nettoschulden in zwölf Monaten sind grobe Annahmen aus dem bisherigen Investitionstempo. Der Umsatz 2027 stützt sich auf eine Quartalsprognose und einen unklaren Konsens."
+}

@@ -1,0 +1,215 @@
+{
+ "symbol": "OKLO",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Oklo hat zwar gut 3 Mrd. $ in der Kasse – fast so viel, wie die Firma an der Börse wert ist –, aber noch keinen Strom verkauft, und das erste Kraftwerk kommt frühestens 2028/29. Der Abwärtstrend ist ungebrochen, und neue Aktien drohen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 15.12.: 18,23 $, 60 % unter der stark fallenden 200-Tage-Linie (45,57 $, Steigung −8,7 %) und 26 % unter der 50-Tage-Linie (24,61 $). Immer tiefere Tiefs (19,20 → 18,52 → 18,13 $), 6 Monate −70 % und 44 Prozentpunkte schwächer als der Sektor. Nächste Marke ist das 52-Wochen-Tief von 17,28 $. Schwankung 91 % p. a.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "Ungewöhnlich: 195,3 Mio. Aktien × 18,23 $ = 3,56 Mrd. $ Börsenwert gegen 3,13 Mrd. $ Cash und Wertpapiere am 30.9. – rund 16 $ je Aktie. Der Markt zahlt für das Geschäft selbst nur noch rund 0,4 Mrd. $. Das ist aber kein Boden: Das Geld ist zum Ausgeben da (2026 rund 520–650 Mio. $), und nennenswerter Stromumsatz kommt frühestens 2028/29.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "begruendung": "Starke Kasse (reicht beim heutigen Tempo rund fünf Jahre, Schätzung), keine wesentlichen Klagen laut 10-Q. Dagegen: 3,1 Mio. $ Umsatz und 195 Mio. $ operativer Verlust in neun Monaten; 32,6 Mio. neue Aktien für 2,25 Mrd. $ allein 2026, und das laufende Verkaufsprogramm hat rechnerisch noch rund 911 Mio. $ offen. Eine Sekundärquelle nennt Schätzungen von 6,3 Mrd. $ Kapitalverbrauch bis 2030 – doppelt so viel wie vorhanden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm",
+    "https://www.top1markets.com/news/oklo-stock-q3-2026-aurora-cash-dilution"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Rothschild & Co Redburn startete am 15.12. mit Verkaufen und Ziel 12 $. Andere Ziele wurden stark gekürzt (UBS 55 → 41 $, B. Riley 92 → 61 $, Bank of America 80 → 40 $), bleiben aber weit über dem Kurs. Der CEO verkauft monatlich nach Plan, zuletzt 40.000 Aktien zu 23 $ am 1.12.; Insiderkäufe gab es laut Sekundärquelle keine. → Revisionen negativ.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/",
+    "https://www.marketbeat.com/instant-alerts/insider-oklo-nyse-oklo-ceo-jacob-dewitte-sells-40000-shares-of-company-stock-2026-12-02/",
+    "https://www.top1markets.com/news/oklo-stock-q3-2026-aurora-cash-dilution"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Politik ist grundsätzlich freundlich (Programme des Energieministeriums, Ausbauziele), aber Zinsanstieg und Zweifel am KI-Strombedarf treffen Firmen ohne Umsatz am härtesten. Der ganze Sektor kleiner Reaktoren wurde am 15.12. skeptisch bewertet. Dollar-Risiko.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Kein fester Termin in den nächsten Wochen. Jahreszahlen mit neuem Kostenrahmen voraussichtlich im März 2027 (Schätzung). Der Start des ersten Kraftwerks wurde bereits auf 2028–2029 verschoben; jederzeit sind weitere Aktienverkäufe über das laufende Programm möglich.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm",
+    "https://www.top1markets.com/news/oklo-stock-q3-2026-aurora-cash-dilution"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Bilanz, Aktienverkäufe und Zeitplan aus dem 10-Q (Tier 1). Redburns Begründung ist nicht veröffentlicht, nur das Ziel. Lücken: Gesamtkosten des ersten Reaktors (Firma nennt keine), genauer Stand bei der Atomaufsicht NRC, Short-Interest.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm",
+    "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Oklo will kleine schnelle Reaktoren selbst betreiben und Strom an Rechenzentren und Industrie verkaufen; das erste Kraftwerk in Idaho läuft zunächst über das Energieministerium statt über die Atomaufsicht. Gelingt der Nachweis, ist der Markt riesig. Bisher gibt es aber weder bekannte Baukosten noch bindende Abnahmeverträge mit festen Preisen, und Konkurrenten mit bewährterer Technik sind weiter. In fünf Jahren entscheidet, ob ein Reaktor wirtschaftlich läuft – heute ist das offen.",
+ "pre_mortem": [
+  "Der erste Reaktor verzögert sich über 2029 hinaus oder wird deutlich teurer, die Kasse schmilzt",
+  "Oklo verkauft weiter Aktien zu tiefen Kursen, die Aktienzahl steigt um 20 % und mehr",
+  "Rechenzentrumsbetreiber setzen auf Gas und bestehende Kernkraftwerke, Absichtserklärungen verfallen"
+ ],
+ "bull_bedingungen": [
+  "Erster Reaktor bleibt im Zeitplan 2028 und die Kosten werden plausibel beziffert",
+  "Mindestens ein bindender Stromabnahmevertrag mit festem Preis",
+  "Keine großen Aktienverkäufe unter 25 $",
+  "Stimmung für Kernkraft und KI-Strombedarf dreht wieder"
+ ],
+ "gegenthese": "Wer Oklo heute kauft, bekommt je Aktie rund 16 $ Cash und zahlt für Technik, Standort und Regierungskontakte nur gut 2 $. Schon ein bindender Liefervertrag mit einem Rechenzentrum könnte den Kurs verdoppeln, und wegen der vollen Kasse besteht auf Jahre keine Insolvenzgefahr.",
+ "kill_kriterien": [
+  "positiv: bindender Stromabnahmevertrag mit Preis oder verbindlicher Kostenrahmen für den ersten Reaktor → neue Prüfung",
+  "positiv: Schlusskurs über 24,60 $ (50-Tage-Linie) mit höherem Tief → fallendes Messer aufgehoben",
+  "Schlusskurs unter 17,28 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "Weitere Verschiebung des Starttermins oder Aktienverkäufe über 10 % der Aktien"
+ ],
+ "bias_check": "Zwei Verführungen: die politische Kernkraft-Story und der Gedanke ‚fast zum Cash-Wert‘. Umgekehrt habe ich die volle Kasse ausdrücklich gewürdigt (Bewertung 10 von 20 trotz fehlendem Umsatz), statt nur den Kursverfall zu bestätigen.",
+ "dividende": null,
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teilnahme am Programm des Energieministeriums und die Freigabe des Sicherheitsberichts sind plausibel belegt. Dass daraus ein lohnendes Geschäft wird, ist offen: keine bindenden Stromverträge, unbekannte Kosten, Start frühestens 2028/29. Die Isotopen-Verträge (Lieferungen ab 2028) nennen keinen Betrag."
+ },
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Tradegate und L&S üblich, nicht einzeln geprüft; Spread bei solchen Werten oft um 0,5–1 % (Erfahrungswert) – nur zu US-Handelszeiten (15:30–22:00) und mit Limit ordern.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": {
+  "datum": "2027-03-10",
+  "typ": "Quartalszahlen",
+  "kurz": "Jahreszahlen (geschätzt)",
+  "titel": "Oklo: Jahreszahlen 2026, Termin geschätzt",
+  "schaetzung": true,
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 6.5,
+   "annahmen": {
+    "cash_mrd": 2.3,
+    "wert_geschaeft_mrd": -0.9,
+    "aktien_mio": 215,
+    "verwaesserung": "+10 %",
+    "rechnung": "(2,3 − 0,9) / 0,215; der Markt zieht künftige Ausgaben vom Cash ab",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Projekt verzögert sich massiv oder scheitert technisch.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 34,
+   "kursziel": 11.4,
+   "annahmen": {
+    "cash_mrd": 2.4,
+    "wert_geschaeft_mrd": 0,
+    "aktien_mio": 210,
+    "verwaesserung": "+8 %",
+    "rechnung": "2,4 / 0,21",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Keine bindenden Verträge, Bewertung nur noch zum Geldbestand.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 36,
+   "kursziel": 20.0,
+   "annahmen": {
+    "cash_mrd": 2.6,
+    "wert_geschaeft_mrd": 1.5,
+    "aktien_mio": 205,
+    "verwaesserung": "+5 %",
+    "rechnung": "(2,6 + 1,5) / 0,205",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Bau kommt voran, erste verbindliche Vereinbarungen, weitere Aktienverkäufe.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 49.5,
+   "annahmen": {
+    "cash_mrd": 2.9,
+    "wert_geschaeft_mrd": 7.5,
+    "aktien_mio": 210,
+    "verwaesserung": "+8 % (zu höheren Kursen)",
+    "rechnung": "(2,9 + 7,5) / 0,21",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Bindender Großvertrag mit Rechenzentrum, Kernkraft-Euphorie kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm",
+   "titel": "Oklo Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "3,13 Mrd. $ Cash und Wertpapiere; 32,6 Mio. Aktien für 2,25 Mrd. $ verkauft; Investitionen 2026 400–500 Mio. $; Start 2028–2029.",
+   "gegenargument": "Stand 30.9.; seitdem sind weitere Aktienverkäufe möglich."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/",
+   "titel": "24/7 Wall St.: Redburn startet Oklo mit Verkaufen (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ziel 12 $; kein Stromverkauf, langes Verfahren, Verwässerungsgefahr.",
+   "gegenargument": "Die Studie selbst ist nicht öffentlich; andere Häuser sehen 36–61 $."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/insider-oklo-nyse-oklo-ceo-jacob-dewitte-sells-40000-shares-of-company-stock-2026-12-02/",
+   "titel": "MarketBeat: Oklo-CEO verkauft 40.000 Aktien (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Planmäßige monatliche Verkäufe des CEO; Durchschnittsziel 64 $, einzelne Ziele stark gesenkt.",
+   "gegenargument": "Verkäufe nach Plan sagen wenig; das Durchschnittsziel ist veraltet."
+  },
+  {
+   "url": "https://www.top1markets.com/news/oklo-stock-q3-2026-aurora-cash-dilution",
+   "titel": "Top1Markets: Oklo nach Q3 2026",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Meta-Vereinbarung über 1,2 GW nicht bindend; geschätzter Kapitalverbrauch 6,3 Mrd. $ bis 2030; keine Insiderkäufe.",
+   "gegenargument": "Broker-nahe Seite, Schätzung ohne genannte Quelle."
+  }
+ ],
+ "negativ_suche": [
+  "Oklo Redburn sell rating $12 target December 2026 dilution ATM offering cash NRC license Aurora",
+  "Oklo insider selling DeWitte shares sold short interest price target Q3 2026 cash burn guidance delay Meta Switch contracts November 2026"
+ ],
+ "selbstkritik": "Der Wert des Geschäfts in den Szenarien ist gesetzt, nicht berechnet – ohne Umsatz und Kosten geht es nicht anders. Die Reichweite von rund fünf Jahren gilt nur beim Ausgabentempo 2026; mit dem Reaktorbau steigt es. Den Stand bei der Atomaufsicht konnte ich nicht klären."
+}

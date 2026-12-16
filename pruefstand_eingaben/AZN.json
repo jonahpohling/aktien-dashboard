@@ -1,0 +1,256 @@
+{
+ "symbol": "AZN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens kleine Position und nur tiefer: AstraZeneca kauft Rhythm für rund 10 Mrd. $ auf Kredit, was den Gewinn je Aktie bis 2029 drückt. Das Geschäft läuft solide, aber die Aktie ist unter ihre 200-Tage-Linie gerutscht – besser um 161 $ als jetzt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 15.12.: 177,31 $ (−1,8 %), seit dem 11.12. rund −4 %. Wieder knapp unter der leicht fallenden 200-Tage-Linie (178,60 $) und auf Höhe der 50-Tage-Linie (177,34 $). Wochentiefs steigen noch (156,90 → 174,35 $), Tagestiefs nicht mehr; das wichtige Tief von 174,35 $ liegt nur 1,7 % tiefer. 6 Monate 7 Prozentpunkte schwächer als der Pharma-Sektor.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Auf das bereinigte EPS 2026 (Konsens 10,24 $, frühere Prüfung) ein KGV von gut 17, auf das Forward-EPS im Dashboard 16,1 gegen 14,0 im Sektor-Median. Für Rhythm zahlt AstraZeneca vorab 10,1 Mrd. $ bei 223,5 Mio. $ Umsatz in neun Monaten – eine teure Wette auf die Zeit nach 2030. GuruFocus sieht die Aktie als fair bewertet (182 $).",
+   "quellen": [
+    "https://www.gurufocus.com/news/9257568/astrazeneca-stocks-move-lower-after-112-billion-deal-to-buy-rhythm-pharmaceuticals"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Aus der Prüfung vom 13.12.: Umsatz 9M +7 %, Core-EPS Q3 +19 %, Nettoverschuldung 26,9 Mrd. $ (30.6.). Neu: Die Rhythm-Übernahme wird komplett mit neuen Schulden bezahlt (Brückenkredit zugesagt); die Nettoverschuldung steigt damit rechnerisch auf rund 37 Mrd. $ plus bis zu 1,1 Mrd. $ bei Zulassungserfolg. Bei rund 16 Mrd. $ Core-Betriebsgewinn in neun Monaten tragbar, aber der Puffer schrumpft.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Die Übernahme senkt den Core-Gewinn je Aktie laut Unternehmen bis 2029 um einen niedrigen bis mittleren einstelligen Prozentsatz und soll ihn erst ab 2030 erhöhen. Jefferies hält den Preis für angemessen (Kaufen, Ziel 17.500 Pence). HSBC hatte am 10.12. hochgestuft. Gewinnschätzungen dürften also leicht sinken, die Analystenstimmung bleibt freundlich → ‚gemischt‘.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
+    "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Defensiver Wert mit US-Preisdeal, aber Geld fließt derzeit aus Pharmawerten ab. Belastend: China-Strafverfahren (frühere Prüfung). Höhere Zinsen verteuern die neuen Schulden. Für Euro-Anleger doppelte Währungsschicht; EUR/USD 1,0743.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Keine Entscheidung in den nächsten Tagen, aber die Übernahme braucht die Zustimmung der Rhythm-Aktionäre und der Kartellbehörden (Abschluss 1. Halbjahr 2027), mögliche Reaktionen der Ratingagenturen inklusive. Jahreszahlen mit Prognose 2027 voraussichtlich Mitte Februar (Schätzung); 2027 viele Phase-III-Ergebnisse.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Übernahmebedingungen aus der SEC-Meldung (über StockTitan), Jefferies über eine Sekundärquelle. Lücken: genaue Schuldensumme, neue Gewinnschätzungen, Kommentar der Ratingagenturen, freier Cashflow.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
+    "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AstraZeneca hat eine der breitesten Pipelines der Branche (180 Projekte, 20 neue Wirkstoffe in später Phase) und ist in Krebsmedizin (Tagrisso, Enhertu, Imfinzi) und seltenen Krankheiten stark aufgestellt; das Ziel von 80 Mrd. $ Umsatz 2030 ist ehrgeizig. Gegen den Burggraben spricht die Häufung von Patentabläufen (Farxiga, Soliris, Brilinta) und die zuletzt gemischte Trefferquote in Phase III. In fünf Jahren entscheidet, ob die Neuheiten (Baxdrostat, orale GLP-1/PCSK9, Antikörper-Wirkstoff-Konjugate) die Lücken schneller füllen als sie entstehen.",
+ "pre_mortem": [
+  "Weitere wichtige Phase-III-Studien scheitern 2027, die Bewertungsprämie bricht weg, KGV fällt Richtung 14",
+  "Rhythm enttäuscht (Zulassung, Nachfrage), AstraZeneca hat auf Kredit zu teuer gekauft",
+  "China eskaliert, dazu Preisdruck in den USA und ein stärkerer Euro"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 (Februar) mit erneut zweistelligem Core-EPS-Wachstum",
+  "Mehrheit der großen Studienergebnisse 2027 positiv (z. B. orale PCSK9, Baxdrostat-Indikationen)",
+  "Kein Eskalationsschritt im China-Verfahren"
+ ],
+ "gegenthese": "Der Zukauf kostet nur rund 4 % des Börsenwerts, bringt laut Jefferies ein Geschäft mit mehreren Mrd. $ Spitzenumsatz und Patentschutz bis in die 2040er-Jahre. Der Rückgang von 189 auf 177 $ könnte eine Überreaktion sein, während das Kerngeschäft zweistellig mehr verdient.",
+ "kill_kriterien": [
+  "Schlusskurs unter 174,35 $ (Tief vom 20.11.) → Folge höherer Tiefs gebrochen",
+  "Prognose 2027 mit Core-EPS-Wachstum unter 5 % (eigene Schwelle)",
+  "Herabstufung des Ratings wegen der Übernahme oder ein höheres Gegengebot mit Nachbesserung",
+  "Scheitern einer weiteren großen Phase-III-Studie oder Verurteilung im China-Verfahren"
+ ],
+ "bias_check": "Die Bekanntgabe eines großen Zukaufs klingt nach Stärke; ich werte sie wegen Schulden und Gewinnverwässerung neutral bis leicht negativ. Umgekehrt nicht zu viel in −4 % seit Freitag lesen: Der ganze Pharmasektor gab nach.",
+ "dividende": {
+  "hinweis": "Erste Zwischendividende 2026: 1,06 $ je Stammaktie (6-K H1 2026); zweite Zwischendividende wird mit den Jahreszahlen im Februar festgelegt (Höhe nicht geprüft). Großbritannien erhebt keine Quellensteuer; seit dem Ende des ADR-Programms (Feb. 2026) entfallen ADR-Gebühren. Volle deutsche Abgeltungsteuer (26,375 % zzgl. ggf. KiSt). Dividende in den Szenarien nicht enthalten."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Heimatbörse London; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-10",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen FY2026 (geschätzt)",
+  "titel": "Jahreszahlen 2026 und Prognose 2027 – Datum geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 137,
+   "annahmen": {
+    "umsatz": "+3 % 2027",
+    "eps": "Core-EPS 2027 9,80 $",
+    "multiple": "KGV 14",
+    "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
+    "nettoverschuldung": "~38 Mrd. $, über Zinsen im EPS",
+    "rechnung": "9,80 × 14 ≈ 137 $",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Studienfehlschläge, schwache Prognose 2027, China-Eskalation.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 185,
+   "annahmen": {
+    "umsatz": "+6 % 2027",
+    "eps": "Core-EPS 2027 10,90 $ (zuvor 11,20 $, gekürzt um rund 3 % für Rhythm)",
+    "multiple": "KGV 17",
+    "aktienanzahl": "~1,55 Mrd.",
+    "nettoverschuldung": "~36 Mrd. $",
+    "rechnung": "10,90 × 17 ≈ 185 $",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Planmäßiges Wachstum, gemischte Studienlage.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 238,
+   "annahmen": {
+    "umsatz": "+9 % 2027",
+    "eps": "Core-EPS 2027 11,60 $",
+    "multiple": "KGV 20,5",
+    "aktienanzahl": "~1,55 Mrd.",
+    "nettoverschuldung": "~35 Mrd. $",
+    "rechnung": "11,60 × 20,5 ≈ 238 $",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Starke Prognose 2027 und mehrere positive Großstudien.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
+   "titel": "AstraZeneca 6-K: Übernahme von Rhythm (15.12.2026, über StockTitan)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "128 $ je Aktie (10,1 Mrd. $) plus bis 1,1 Mrd. $; voll schuldenfinanziert; Core-EPS bis 2029 leicht verwässert, ab 2030 positiv.",
+   "gegenargument": "Eigennützige Darstellung; Umsatzversprechen ohne Zahlen."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9257568/astrazeneca-stocks-move-lower-after-112-billion-deal-to-buy-rhythm-pharmaceuticals",
+   "titel": "GuruFocus: AstraZeneca fällt nach Rhythm-Kauf (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rhythm setzte in neun Monaten 223,5 Mio. $ um; der Preis gilt vor allem der Pipeline.",
+   "gegenargument": "Kleiner Kursrückgang im schwachen Markt ist kein klares Urteil der Anleger."
+  },
+  {
+   "url": "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030",
+   "titel": "The Market Reporter: Rhythm ist eine Wette auf Wachstum nach 2030 (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Jefferies: Preis angemessen, Kaufen mit 17.500 Pence; Spitzenumsätze von zusammen 3,5–4,5 Mrd. $ möglich.",
+   "gegenargument": "Schätzungen für noch nicht zugelassene Mittel."
+  },
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+   "titel": "AstraZeneca: Ergebnisse 9M und Q3 2026 (30.10.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +7 %, Core-EPS 9M +14 %, Prognose bestätigt; 12 positive Phase-III-Ergebnisse im Jahr.",
+   "gegenargument": "Prognose nur bestätigt, nicht erhöht; Fehlschläge werden in der Mitteilung nicht genannt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+   "titel": "AstraZeneca 6-K: H1/Q2 2026 (SEC) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nettoverschuldung stieg auf 26,9 Mrd. $; Zwischendividende 1,06 $; US-Preisabkommen belastet die Bruttomarge.",
+   "gegenargument": "Stand Juni; Schuldenanstieg auch durch Zukäufe, die sich erst später auszahlen."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/11/astrazeneca-nyseazn-upgraded-to-buy-at-hsbc.html",
+   "titel": "Defense World/MarketBeat: HSBC stuft AZN auf Kaufen (11.12.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "HSBC hebt von Halten auf Kaufen; Konsens 15 Kaufen/1 Halten, Ziel 198 $; Aktie fiel am Tag 2,4 %.",
+   "gegenargument": "Automatisch generierte Seite ohne Kursziel; die Hochstufung kehrt nur die Juli-Abstufung um."
+  },
+  {
+   "url": "https://finviz.com/news/367620/astrazeneca-shares-slip-after-hsbc-cuts-rating-following-wainua-setback-azn",
+   "titel": "Finviz: HSBC senkt AZN nach Wainua-Fehlschlag (13.7.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wainua verfehlte das Phase-III-Ziel; HSBC senkte auf Halten, Ziel 16.500 → 13.750 p.",
+   "gegenargument": "Teilgruppe ohne Stabilisator zeigte nominal einen Effekt; Wert war nur ein Teil des Pipelinewerts."
+  },
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-serena-4-phase-iii-trial.html",
+   "titel": "AstraZeneca: Update SERENA-4 (Sept. 2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Etcamah (Camizestrant) verfehlte in der Erstlinien-Brustkrebsstudie den Hauptendpunkt.",
+   "gegenargument": "Andere Etcamah-Studien und Zulassung bleiben bestehen; Fehlschlag ist eingepreist."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/china-indicts-astrazeneca-and-former-exec-leon-wang-over-data-trade-charges",
+   "titel": "Fierce Pharma: China klagt AZ-Tochter an (11.2.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Anklage wegen Datenerhebung und illegalem Handel; Steuerschaden rund 3,5 Mio. $, Strafe bis zum Fünffachen, China-Umsatz 5,5 Mrd. $.",
+   "gegenargument": "Finanziell klein; Risiko liegt eher in Geschäftsstörung, die bisher begrenzt blieb."
+  }
+ ],
+ "negativ_suche": [
+  "AstraZeneca Rhythm Pharmaceuticals acquisition analyst reaction shares fall overpaying debt EPS dilution 2027 core EPS Imcivree",
+  "AstraZeneca Rhythm deal analysts Jefferies Barclays Citi comment price target FTSE shares fell December 15 2026 debt rating bivamelagon"
+ ],
+ "selbstkritik": "Die Kürzung des Gewinns 2027 um rund 3 % für Rhythm ist meine Schätzung (Unternehmen: niedriger bis mittlerer einstelliger Prozentsatz, Abschluss erst im 1. Halbjahr 2027). Die Nettoverschuldung von rund 37 Mrd. $ ist aus dem Stand vom 30.6. addiert, nicht berichtet."
+}

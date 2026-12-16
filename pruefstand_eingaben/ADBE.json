@@ -1,0 +1,224 @@
+{
+ "symbol": "ADBE",
+ "risikoklasse": "qualitaet",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht kaufen, auch wenn die Aktie mit dem 7-Fachen des Gewinns sehr billig wirkt: Nach dem schwachen Ausblick stufen immer mehr Analysten ab, und der Kurs fällt weiter. Erst eine Stabilisierung abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 15.12.: 198,12 $ (−3,3 %), tiefster Stand seit den Zahlen. 18,6 % unter der fallenden 200-Tage-Linie (243 $, Steigung −1,8 %), 16 % unter der 50-Tage-Linie (236 $), tiefere Tiefs in Tages- und Wochenkursen. Nächste Unterstützungen 195,16 $ und das 52-Wochen-Tief 190,12 $, nur 2–4 % tiefer.",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5087790"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "KGV rund 7 auf das EPS-Ziel 2027 (28,00–28,20 $) und über 13 % Cashflow-Rendite auf 77 Mrd. $ Börsenwert (erwarteter operativer Cashflow rund 11 Mrd. $, Prüfung vom 10.12.). Das ist sehr günstig, aber der Gewinnanstieg kommt überwiegend aus Rückkäufen, während der Umsatz ohne 53. Woche nur rund 3 % wächst – Gefahr einer Wertfalle.",
+   "quellen": []
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "GJ 2026 (8-K vom 9.12.): Umsatz 26,64 Mrd. $ (+12 %), bereinigte operative Marge rund 45 %, operativer Cashflow 10,45 Mrd. $, 34,2 Mio. Aktien zurückgekauft (rund −7 %); Cash plus kurzfristige Anlagen 5,95 Mrd. $ bei 6,09 Mrd. $ Schulden (netto praktisch schuldenfrei). Abzug: Wachstum bricht ein – Ziel-ARR-Wachstum GJ 2027 rund 3 % nach 9,5 % (selbst verfehltes Ziel 10,2 %), Creativity-Abos flach, Bruttomarge laut Management rund 1 Punkt tiefer wegen KI-Rechenkosten; Interims-Finanzchef.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 1,
+   "begruendung": "Welle von Abstufungen nach dem Ausblick: Bernstein von Outperform auf Market Perform (373 → 215 $), Phillip Securities am 15.12. auf Reduzieren (261 → 175 $, Umsatzschätzung 2027 −5 %), Baird 215 $, Piper Sandler 230 $, DA Davidson 250 $, Goldman Verkaufen (200 $). Konsens laut MarketBeat nun „Reduzieren“ (5 Kaufen, 22 Halten, 7 Verkaufen), Durchschnittsziel 238 $. Vertragsbestand wächst nur noch rund 4 %.",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5087790",
+    "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-downgraded-by-phillip-securities-to-reduce-2026-12-15/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Software leidet unter der Sorge, KI-Werkzeuge ersetzten Lizenzen; laut Phillip machen eigene KI-Umsätze 2027 nur etwa 3 % aus, während KI-Rechenkosten die Marge drücken. Höhere Zinsen erhöhen den Abschlag. Dollar-Risiko wie bei allen US-Werten.",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5087790"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Zahlen und erste Abstufungen sind verarbeitet; nächste Zahlen voraussichtlich Mitte März 2027 (nicht bestätigt). Restrisiko: Bruch des 52-Wochen-Tiefs bei 190 $.",
+   "quellen": []
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Zahlen und Ziele aus dem 8-K (Tier 1, Prüfung vom 10.12.), Analystenreaktionen heute über zwei Sekundärquellen. Lücken: aktueller EPS-Konsens 2027, Short-Interest; nur 58 Tageskurse.",
+   "quellen": [
+    "https://www.investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5087790",
+    "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-downgraded-by-phillip-securities-to-reduce-2026-12-15/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Photoshop, Premiere und Acrobat sind bei Profis und Unternehmen fest verankert, und Dateiformate und Arbeitsabläufe sorgen für hohe Wechselkosten. Der Ausblick zeigt aber, dass der Burggraben am unteren Ende schmaler wird: KI-Werkzeuge ziehen Einzelkunden ab, Creativity wächst nicht mehr, und Adobe verkauft sich zunehmend über ChatGPT, Claude und Gemini statt über eigene Kanäle. Das Gewinnwachstum kommt künftig vor allem aus Rückkäufen; ob der neue CEO mit KI-Produkten (über 850 Mio. $ KI-Umsatz 2027 geplant) neues Wachstum schafft, ist offen.",
+ "pre_mortem": [
+  "Umsatz schrumpft 2028 erstmals, weil KI-Konkurrenz Creativity-Kunden abzieht; die Rückkäufe reichen nicht mehr, um das EPS zu halten",
+  "Margen sinken stärker als 1 Punkt, weil KI-Rechenkosten steigen und Preiserhöhungen nicht durchsetzbar sind",
+  "Neue Führung findet keine Richtung, weitere Abgänge, Kapitalrückgabe wird gekürzt"
+ ],
+ "bull_bedingungen": [
+  "ARR-Wachstum stabilisiert sich über den angekündigten 3 % (Zulauf bei Einzelkunden erholt sich)",
+  "KI-Umsatz wächst wie geplant auf über 850 Mio. $ und kompensiert die Creativity-Schwäche",
+  "Markt honoriert die Cashflow-Rendite mit einer Bewertung über KGV 10"
+ ],
+ "gegenthese": "Mit KGV 7 und über 13 % Cashflow-Rendite ist ein Schrumpfen des Geschäfts bereits eingepreist, obwohl Adobe weiter wächst und jedes Jahr rund 8 % der Aktien zurückkauft. Wenn fast alle Analysten skeptisch sind, reicht oft schon eine nicht ganz so schlechte Nachricht für eine kräftige Erholung.",
+ "kill_kriterien": [
+  "Zwei Schlusskurse über 220 $ mit höherem Tief → fallendes Messer aufgehoben, neue Prüfung",
+  "Schlusskurs unter 190 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "Kürzung des Rückkaufprogramms oder des EPS-Ziels 2027",
+  "Weitere Abgänge im Top-Management"
+ ],
+ "bias_check": "Hauptgefahr ist die Wertfalle („so billig war Adobe nie“). Umgekehrt ist die Häufung von Abstufungen nach einem Kursrutsch oft ein später Indikator; das Urteil stützt sich auf Trend und sinkende Umsatzschätzungen, nicht auf die Analystennoten allein.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei großen US-Werten meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); am besten 15:30–22:00 Uhr handeln.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": {
+  "datum": "2027-03-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (geschätzt)",
+  "titel": "Adobe: Zahlen zum 1. Quartal GJ 2027, Termin geschätzt",
+  "schaetzung": true,
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 39,
+   "kursziel": 152,
+   "annahmen": {
+    "umsatzwachstum_2027": "+3 % (inkl. 53. Woche)",
+    "eps": 26.5,
+    "multiple": "KGV 5,75",
+    "aktienanzahl": "ca. 365 Mio. (im EPS enthalten)",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "EPS-Ziel verfehlt, Abos stagnieren, der Markt bewertet Adobe wie ein schrumpfendes Geschäft.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 46,
+   "kursziel": 210,
+   "annahmen": {
+    "umsatzwachstum_2027": "+5 % (davon rund 2 Punkte 53. Woche)",
+    "eps": 28,
+    "multiple": "KGV 7,5",
+    "aktienanzahl": "ca. 365 Mio. (im EPS enthalten)",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Ziele werden knapp erreicht, Rückkäufe tragen das EPS.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 302,
+   "annahmen": {
+    "umsatzwachstum_2027": "+7 %",
+    "eps": 28.8,
+    "multiple": "KGV 10,5",
+    "aktienanzahl": "ca. 365 Mio. (im EPS enthalten)",
+    "eurusd": 1.0743
+   },
+   "ausloeser": "Ausblick war zu vorsichtig, KI-Produkte überraschen positiv.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5087790",
+   "titel": "Investing.com: Warum Adobe fällt (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Phillip Securities stuft auf Reduzieren (175 $), kürzt die Umsatzprognose 2027 um 5 %; Vertragsbestand wächst nur rund 4 %.",
+   "gegenargument": "Späte Abstufung nach dem Kursrutsch."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-downgraded-by-phillip-securities-to-reduce-2026-12-15/",
+   "titel": "MarketBeat: Ratings zu Adobe (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens Reduzieren, Durchschnittsziel 238 $; Bernstein 215 $, Baird 215 $, Goldman 200 $ Verkaufen.",
+   "gegenargument": "Das Durchschnittsziel liegt immer noch 20 % über dem Kurs."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+   "titel": "Adobe 8-K: Ergebnisse Q4 und GJ 2026, Ziele GJ 2027 (9.12.2026) – aus der Prüfung vom 10.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Q4-Umsatz 6,87 Mrd. $ (+11 %), GJ 2026 26,64 Mrd. $; Ziel GJ 2027: Umsatz 27,9–28,1 Mrd. $ inklusive rund 520 Mio. $ aus einer 53. Woche, bereinigtes EPS 28,00–28,20 $, ARR-Wachstum rund 3 %, rund 365 Mio. Aktien.",
+   "gegenargument": "Das EPS-Ziel liegt solide über dem Vorjahr; ein vorsichtiger Erst-Ausblick eines neuen CEOs wird oft übertroffen."
+  },
+  {
+   "url": "https://za.investing.com/news/stock-market-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-4620758",
+   "titel": "Investing.com: Adobe beats estimates but stock slides on ARR miss – aus der Prüfung vom 10.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "EPS 6,38 vs. 6,33 $ erwartet, ARR +9,5 % (Ziel 10,2 %); Aktie −5,66 % im regulären Handel und −6,19 % nachbörslich auf 195,21 $.",
+   "gegenargument": "Nachbörsliche Kurse sind bei dünnem Handel wenig verlässlich; die Eröffnung kann davon abweichen."
+  },
+  {
+   "url": "https://api.finexus.net/api/news/earnings/135680/html",
+   "titel": "Adobe's new CEO faces downbeat FY27 outlook as revenue guidance misses consensus – aus der Prüfung vom 10.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Umsatzziel 2027 rund 1 Mrd. $ unter dem Konsens von 29,05 Mrd. $, Q1-Ziel dagegen über dem Konsens (7,30–7,35 vs. 7,07 Mrd. $, wegen der 53. Woche).",
+   "gegenargument": "Die Quelle widerspricht sich beim Nachbörsenkurs; der Q1-Beat ist rein kalendarisch."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html",
+   "titel": "Adobe Q4 Earnings Call Highlights – aus der Prüfung vom 10.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Schwächerer Zulauf und schlechtere Umwandlung bei Einzelkunden, kürzere Verträge bei Unternehmen; Creativity flach, Bruttomarge rund 1 Punkt tiefer, operative Marge 45 %, operativer Cashflow rund 11 Mrd. $, keine breite Preiserhöhung eingeplant.",
+   "gegenargument": "Ohne Preiserhöhung im Plan gibt es Luft nach oben; die Marge bleibt trotz KI-Kosten stabil."
+  },
+  {
+   "url": "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online",
+   "titel": "US-Justizministerium: Adobe-Vergleich über 150 Mio. $ (Abo-Kündigungen) – aus der Prüfung vom 10.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Die Klage wegen erschwerter Abo-Kündigungen ist per Vergleich und Auflagen erledigt.",
+   "gegenargument": "Leichtere Kündigungen können die Abwanderung bei Einzelkunden erhöhen – ein Teil der ARR-Schwäche."
+  }
+ ],
+ "negativ_suche": [
+  "Adobe stock December 15 2026 analyst price target cut downgrade after fiscal 2027 guidance ARR AI disruption"
+ ],
+ "selbstkritik": "Das Urteil „widersprochen“ entsteht durch das K.-o.-Kriterium fallendes Messer, nicht durch den Score (52). Das EPS-Ziel liegt über dem älteren Konsens; „negativ“ bezieht sich auf Umsatzschätzungen und Ratings. Aktueller EPS-Konsens fehlt."
+}

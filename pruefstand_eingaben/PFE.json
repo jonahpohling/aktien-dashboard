@@ -1,155 +1,184 @@
 {
  "symbol": "PFE",
  "risikoklasse": "qualitaet",
- "revisionen": "gemischt",
+ "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Vor heute 14:30 Uhr nicht kaufen: Dann nennt Pfizer die Prognose für 2027, und sie entscheidet, ob der niedrige Preis und gut 6 % Dividende ein Angebot oder eine Warnung sind – erst lesen, dann handeln.",
+ "urteil_kurz": "Höchstens mit kleinem Betrag und nur deutlich tiefer: Pfizer erwartet für 2027 weniger Umsatz und Gewinn als erhofft, und 2028 wird der Patentverlust noch größer. Die gut 6 % Dividende ist 2027 gedeckt, aber danach nicht sicher.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 7,
-   "begruendung": "Schluss 14.12.: 27,96 $, 3,1 % über der leicht steigenden 200-Tage-Linie (27,11 $), aber unter der 50-Tage-Linie (28,91 $). Wochentiefs steigen (23,41 → 27,26 → 27,40 $), Tagestiefs nicht; nächste Unterstützung 27,40 $ liegt nur 2 % tiefer. 3 Monate +2,3 %, 9,3 Prozentpunkte schwächer als der Sektor, 6 Monate gleichauf. Ein üblicher Tagesausschlag nach der Prognose (Dezember 2025: −3,4 %) würde genügen, um die 200-Tage-Linie zu reißen.",
+   "punkte": 4,
+   "begruendung": "Schluss 15.12.: 26,59 $ (−4,9 %, mehr als drei übliche Tagesschwankungen). Damit unter der 200-Tage-Linie (27,11 $), der 50-Tage-Linie (28,89 $) und dem Novembertief (27,40 $); unser Kill-Kriterium „Schlusskurs unter 27,10 $“ ist erreicht. Die 200-Tage-Linie steigt noch leicht. 3 Monate 12 Prozentpunkte schwächer als der Sektor. Nächste Unterstützungen 25,65 und 25,39 $.",
    "quellen": [
-    "https://www.tikr.com/blog/pfizer-nyse-pfe-stock-fell-3-4-yesterday-on-modest-2026-outlook"
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/"
    ]
   },
   "p2_bewertung": {
    "punkte": 12,
-   "begruendung": "Forward-KGV 9,9 deutlich unter dem Sektor-Median (14,2); auf den Konsens 2027 von 2,95 $ (TIKR, Prüfung vom 14.12.) sind es 9,5. Guggenheim liegt beim Gewinn 2027 einige Prozent unter dem Konsens, vor allem wegen Paxlovid. Pfizer selbst nennt 2028 als Tiefpunkt; auf das für 2029 erwartete EPS von 2,14 $ (TIKR) wäre das KGV rund 13 – also nicht mehr billig. Das ausgewiesene KGV (40) ist durch Sonderaufwendungen verzerrt.",
+   "begruendung": "Auf die Mitte der neuen Prognose (2,80 $) ein KGV von 9,5, klar unter dem Sektor-Median (14,0). Der Abschlag hat einen Grund: Der Gewinn soll 2028 wegen 7,5 Mrd. $ Patentverlusten weiter sinken. Auf ein für 2028 geschätztes EPS von rund 2,50 $ (eigene Schätzung) sind es 10,6 – günstig, aber kein Schnäppchen. Das ausgewiesene KGV von 38 ist durch Sonderaufwendungen verzerrt.",
    "quellen": [
-    "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-pfizer-stock-buy-rating-ahead-of-2027-guidance-93CH-5073385",
-    "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook"
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/",
+    "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 9,
-   "begruendung": "Aus der Prüfung vom 14.12.: Q3-Umsatz 16,6 Mrd. $ flach (ohne Covid +7 %), Prognose 2026 auf 62–64 Mrd. $ Umsatz und 2,95–3,05 $ EPS angehoben. Die Dividende (1,72 $ im Jahr, rund 9,8 Mrd. $) verbrauchte laut TIKR zuletzt rund 89 % des Free Cashflows, keine Aktienrückkäufe 2026, Verschuldung laut Sekundärquelle 2,6-facher operativer Gewinn. Das lässt wenig Puffer, falls die Gewinne 2027/28 fallen. Zusätzliche Einsparungen von 2,5 Mrd. $ sollen gegenhalten (Guggenheim-Bericht).",
+   "punkte": 8,
+   "begruendung": "Prognose 2027: Umsatz 58–61 Mrd. $ (2026: 62–64 Mrd.), keine Aktienrückkäufe, Verschuldung steigt in den Patentverlustjahren und soll unter dem Dreifachen des operativen Ergebnisses bleiben. Dividende 1,72 $ = rund 61 % des erwarteten Gewinns 2027; zuletzt verbrauchte sie laut TIKR aber rund 89 % des freien Cashflows (frühere Prüfung). Wenig Puffer, falls 2028 schwächer wird.",
    "quellen": [
-    "https://s206.q4cdn.com/795948973/files/content_files/Q3-2026-PFE-Earnings-Release-FINAL.pdf",
-    "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook",
-    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/",
-    "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-pfizer-stock-buy-rating-ahead-of-2027-guidance-93CH-5073385"
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/",
+    "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
+    "https://www.fool.com/investing/2026/12/15/pfizer-just-warned-of-a-usd5-billion-patent-hit-in-2027-is-its-6-dividend-still-safe/"
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 6,
-   "begruendung": "Keine neue Analystenaktion vom 14.12. gefunden. Aus der Vorprüfung: HSBC am 10.12. auf Kaufen (Ziel 35 $), Barclays Verkaufen (25 $), Konsens ‚Halten‘ mit Ziel 30,39 $. Guggenheim (Kaufen, 33 $) bleibt beim Gewinn 2027 unter dem Konsens und erwartet Klarheit über den Gewinn-Tiefpunkt erst im späteren Jahresverlauf 2027. Das Bild ist ausgeglichen; die Richtung gibt heute die Prognose vor.",
+   "punkte": 2,
+   "begruendung": "Prognose unter den Erwartungen: 2,70–2,90 $ Gewinn je Aktie gegen Konsens 2,94–2,95 $, Umsatzmitte rund 2 % unter dem Konsens von 60,79 Mrd. $. Die Schätzungen werden also sinken → „negativ“. Kurszieländerungen nach der Prognose fand ich noch nicht. Pfizer bestätigt die Prognose 2026 und holt Blackstone mit bis zu 1,5 Mrd. $ für das Abnehmmittel-Programm an Bord.",
    "quellen": [
-    "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-pfizer-stock-buy-rating-ahead-of-2027-guidance-93CH-5073385",
-    "https://www.marketbeat.com/instant-alerts/analyst-pfizer-nyse-pfe-stock-rating-upgraded-by-hsbc-2026-12-10/"
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/",
+    "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 6,
-   "begruendung": "Defensiver Wert, Preisdeal mit der US-Regierung senkt das Politikrisiko (Profil im Dashboard). Gegenwind: Die Flucht in defensive Aktien lässt nach, und die BIOSECURE-Liste (fällig 18.12.) kann China-Partnerschaften treffen (Prüfung vom 14.12.). Pfizer ist über Eliquis auch Partner von Bristol Myers: Der US-Patentschutz fällt 2028. Dollar-Risiko für Euro-Anleger bei EUR/USD 1,0754.",
-   "quellen": []
-  },
-  "p6_ereignisrisiko": {
-   "punkte": 3,
-   "begruendung": "Prognose 2027 heute um 8:30 Uhr New York (14:30 Uhr Berlin), vor US-Börsenbeginn. Messlatte: rund 2,95 $ EPS (Konsens) und 62–64 Mrd. $ Umsatz (Prognose 2026). Ab 2,90 $ in der Mitte wäre die Reaktion wohl freundlich, 2,70–2,90 $ entspräche meinem Base-Fall, darunter drohen neue Zweifel an der Dividende (eigene Schwellen). Im Dezember 2025 fiel die Aktie am Prognosetag um 3,4 %. Danach: Phase-3-Daten zu Mevrometostat im 1. Quartal 2027.",
+   "begruendung": "Defensiver Wert mit Preisdeal, der das Politikrisiko senkt (Profil im Dashboard). Gegenwind: Geld fließt derzeit aus Pharmawerten ab, und die BIOSECURE-Liste (fällig 18.12.) kann China-Partnerschaften treffen. Dollar-Risiko bei EUR/USD 1,0743; die Prognose enthält bereits 0,7 Mrd. $ Währungsbelastung.",
    "quellen": [
-    "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15",
-    "https://www.tikr.com/blog/pfizer-is-up-12-in-a-year-after-raising-its-guidance-is-it-a-buy-before-its-2027-outlook",
-    "https://www.tikr.com/blog/pfizer-nyse-pfe-stock-fell-3-4-yesterday-on-modest-2026-outlook",
-    "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-pfizer-stock-buy-rating-ahead-of-2027-guidance-93CH-5073385"
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/"
    ]
   },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Das wichtigste Ereignis ist vorbei, das Ergebnis enttäuschte moderat. In den nächsten Tagen drohen Kurszielsenkungen. Danach Q4-Zahlen voraussichtlich Anfang Februar 2027 (Schätzung) und Phase-3-Daten zu Mevrometostat im 1. Quartal 2027 (frühere Prüfung).",
+   "quellen": []
+  },
   "p7_datenlage": {
-   "punkte": 10,
-   "begruendung": "Termin bei Pfizer im Original gelesen (gespeicherte Seitenfassung vom 14.12.); eine Suche heute früh fand keine veröffentlichte Prognose. Konsens 2027 stammt aus nur einer Tier-3-Quelle. Free Cashflow und Nettoverschuldung nicht in Pflichtmeldungen geprüft, Short-Interest fehlt. Der Seeking-Alpha-Artikel zu Dividendenproblemen nach 2027 war nur als Überschrift sichtbar.",
+   "punkte": 12,
+   "begruendung": "Prognose direkt in der SEC-Mitteilung gelesen (Tier 1), Konsens über zwei übereinstimmende Quellen. Lücken: freier Cashflow und Nettoverschuldung nicht in Pflichtmeldungen geprüft, Telefonkonferenz nur aus zweiter Hand, Analystenreaktionen und Short-Interest fehlen.",
    "quellen": [
-    "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15"
+    "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
+    "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/"
    ]
   }
  },
  "ko_kriterien": [],
  "langfrist": "Pfizer steht vor einem mehrjährigen Patentloch; das Management sieht den Gewinn-Tiefpunkt 2028 und Wachstum erst gegen Ende des Jahrzehnts. Hoffnungsträger sind Krebsmittel (Seagen, PD-1/VEGF-Antikörper Tivunatamig) und die Monats-Abnehmspritze aus dem Metsera-Kauf, deren Zulassung erst für 2028 angepeilt ist – dort ist Pfizer weit hinter Lilly und Novo. Der Burggraben ist eher schmaler geworden; ob sich die teuren Zukäufe auszahlen, ist offen.",
  "pre_mortem": [
-  "Die Prognose 2027 fällt schwach aus und der Markt erwartet eine Dividendenkürzung spätestens 2028",
+  "2028 fällt der Gewinn stärker als gedacht, der Markt erwartet eine Dividendenkürzung",
   "Krebs- oder Abnehmmittel enttäuschen in Phase 3, Zukäufe wie Seagen oder Metsera werden abgeschrieben",
-  "Ratingagenturen stufen wegen der Schulden ab, Pfizer muss zwischen Dividende und Forschung wählen"
+  "Ratingagenturen stufen wegen der steigenden Verschuldung ab, Pfizer muss zwischen Dividende und Forschung wählen"
  ],
  "bull_bedingungen": [
-  "Prognose 2027 mit bereinigtem EPS ab 2,95 $ trotz Patentabläufen",
-  "Klares Bekenntnis zur Dividende über 2028 hinaus, gedeckt durch Einsparungen",
+  "2027 am oberen Ende der Prognose (ab 2,90 $)",
+  "Klares Bekenntnis zur Dividende über 2028 hinaus",
   "Positive Phase-3-Daten zu Mevrometostat (1. Quartal 2027) und Berobenatide (später 2027)"
  ],
- "gegenthese": "Für einen Kauf vor der Prognose spricht: Die Erwartungen sind nach Jahren der Enttäuschung niedrig, das KGV liegt unter 10, die Dividende ist bis März beschlossen, und 2026 hat Pfizer seine Prognose angehoben. Eine Zahl nahe 3 $ könnte die Aktie rasch über 29 $ heben.",
+ "gegenthese": "Für einen Kauf spricht: Die schlechte Nachricht ist jetzt bekannt, das KGV liegt unter 10, und die Dividende kostet nur rund 61 % des Gewinns 2027. Pfizer hat seine Prognose 2026 angehoben und könnte auch die vorsichtige Prognose 2027 übertreffen.",
  "kill_kriterien": [
-  "Prognose 2027 heute mit bereinigtem EPS in der Mitte unter 2,70 $ (eigene Schwelle)",
   "Kürzung, Aussetzung oder nur noch eingeschränktes Bekenntnis zur Dividende",
-  "Schlusskurs unter 27,10 $ (200-Tage-Linie)",
+  "Senkung der Prognose 2027 unter 2,70 $ je Aktie",
+  "Schlusskurs unter 25,30 $ (Tiefs von Februar bis April) → Abwärtstrend bestätigt",
   "Herabstufung durch eine Ratingagentur"
  ],
- "bias_check": "Kein Kill-Kriterium der letzten Prüfung ist bisher erreicht (Kurs 27,96 $ über 27,40 und 27,10 $, Dividende bestätigt, Prognose steht aus). Gefahr der Dividenden-Verankerung: 6 % wirken sicher, sind aber fast vollständig aus dem Free Cashflow bezahlt und nur bis März beschlossen. Ich habe die Punkte vor dem Ereignis bewusst nicht verändert, um kein Ergebnis vorwegzunehmen.",
+ "bias_check": "Gefahr der Dividenden-Verankerung: 6,5 % wirken sicher, sind aber fast vollständig aus dem freien Cashflow bezahlt. Umgekehrt lag die Prognosemitte genau auf meinem bisherigen Base-Wert von 2,80 $ – die Enttäuschung ist moderat, deshalb kein Wechsel auf „widersprochen“.",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,43 $ (1,72 $ im Jahr, beim Kurs 26,59 $ rund 6,5 %), für Q1 2027 beschlossen: Stichtag 22.1.2027, Zahlung 5.3.2027 (frühere Prüfung). 59–64 % des erwarteten Gewinns 2027. Eine Kürzung 2027 halte ich für unwahrscheinlich, ab 2028 für ein echtes Risiko (Schätzung). US-Quellensteuer 15 % (mit W-8BEN) anrechenbar; nicht in den Szenarien enthalten."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen (geschätzt)",
+  "titel": "Pfizer: Zahlen zum 4. Quartal 2026, Termin geschätzt",
+  "schaetzung": true,
+  "binaer": false
+ },
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 28,
-   "kursziel": 20.8,
+   "wahrscheinlichkeit": 30,
+   "kursziel": 20.0,
    "annahmen": {
-    "eps_ntm": 2.45,
+    "eps_ntm": 2.35,
     "multiple": "KGV 8,5",
     "umsatz_wachstum": "−6 %",
-    "eurusd": 1.0754,
     "verwaesserung": "keine erwartet",
-    "hinweis": "EPS 2027/28, Schätzung; Nettoschulden über Zinsen im EPS"
+    "hinweis": "EPS 2028",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Schwache Prognose 2027 (Paxlovid, Patentabläufe), Dividendenzweifel.",
+   "ausloeser": "Patentverlust 2028 trifft härter, Dividendenzweifel.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 50,
-   "kursziel": 28.0,
+   "wahrscheinlichkeit": 49,
+   "kursziel": 27.0,
    "annahmen": {
-    "eps_ntm": 2.8,
-    "multiple": "KGV 10",
-    "umsatz_wachstum": "−2 %",
-    "eurusd": 1.0754,
+    "eps_ntm": 2.6,
+    "multiple": "KGV 10,4",
+    "umsatz_wachstum": "−4 %",
     "verwaesserung": "keine erwartet",
-    "hinweis": "Rund 5 % unter dem Konsens 2027 von 2,95 $, weil auch Guggenheim darunter liegt (Schätzung)"
+    "hinweis": "Mischung aus 2,80 $ (Prognosemitte 2027) und rund 2,50 $ für 2028 (Schätzung)",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Moderater Gewinnrückgang 2027, Dividende bleibt.",
+   "ausloeser": "Prognose wird erreicht, Dividende bleibt.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 22,
-   "kursziel": 33.5,
+   "wahrscheinlichkeit": 21,
+   "kursziel": 33.4,
    "annahmen": {
-    "eps_ntm": 3.05,
-    "multiple": "KGV 11",
-    "umsatz_wachstum": "+1 %",
-    "eurusd": 1.0754,
+    "eps_ntm": 2.9,
+    "multiple": "KGV 11,5",
+    "umsatz_wachstum": "−1 %",
     "verwaesserung": "keine erwartet",
-    "hinweis": "Gewinn stabil auf dem Niveau 2026"
+    "eurusd": 1.0743
    },
-   "ausloeser": "Neue Mittel und Einsparungen gleichen Patentabläufe aus.",
+   "ausloeser": "Neue Mittel und Einsparungen gleichen Patentabläufe weitgehend aus.",
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Xetra, Tradegate, L&S; Spread bei US-Large-Caps üblicherweise unter 0,2 % (nicht einzeln geprüft); am besten 15:30–22:00 handeln.",
- "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
- "dividende": {
-  "hinweis": "Quartalsdividende 0,43 $ (1,72 $ im Jahr, beim Kurs 27,96 $ rund 6,2 %), für Q1 2027 bestätigt: Stichtag 22.1.2027, Zahlung 5.3.2027 (aus der Prüfung vom 14.12.). Risiko: 58 % des erwarteten EPS 2027 (2,95 $), aber 80 % des für 2029 erwarteten EPS (2,14 $) und zuletzt rund 89 % des Free Cashflows. Eine Kürzung 2027 halte ich für unwahrscheinlich, ab 2028 für ein echtes Risiko (Schätzung). US-Quellensteuer 15 % (mit W-8BEN) anrechenbar; nicht in den Szenarien enthalten."
- },
  "quellenbewertung": [
   {
-   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15",
-   "titel": "Pfizer: Einladung zur Telefonkonferenz am 15.12. mit Prognose 2027 (8.12.2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
+   "titel": "Pfizer 8-K: Prognose 2027 (15.12.2026)",
    "quelle_tier": 1,
-   "aussage_typ": "fakt",
+   "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 9,
    "konfidenz": "A",
    "relevanz": "hoch",
-   "eingepreist": "unklar",
-   "kernaussage": "Pfizer stellt die Prognose 2027 am 15.12. um 8:30 Uhr New Yorker Zeit vor.",
-   "gegenargument": "Reine Terminankündigung ohne Hinweis auf den Inhalt."
+   "eingepreist": "teilweise",
+   "kernaussage": "2027: Umsatz 58–61 Mrd. $, bereinigtes EPS 2,70–2,90 $, keine Rückkäufe, rund 5 Mrd. $ Patentverluste.",
+   "gegenargument": "Prognosen von Pfizer waren 2026 eher vorsichtig und wurden angehoben."
+  },
+  {
+   "url": "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/",
+   "titel": "stockanalysis.com: Pfizer erwartet 2027 weniger Umsatz (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Patentverluste 7,5 Mrd. $ im Jahr 2028; Verschuldung bleibt unter dem 3-Fachen; Konsens 2,94 $ und 60,79 Mrd. $.",
+   "gegenargument": "Nacherzählung der Firmenangaben; für 2028 gibt es noch keine Gewinnprognose."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/15/pfizer-just-warned-of-a-usd5-billion-patent-hit-in-2027-is-its-6-dividend-still-safe/",
+   "titel": "Motley Fool: Ist Pfizers Dividende noch sicher? (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Dividende entspricht 59–64 % des erwarteten Gewinns 2027; Quote steigt mit sinkenden Gewinnen.",
+   "gegenargument": "Meinungsartikel ohne Cashflow-Zahlen."
   },
   {
    "url": "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-pfizer-stock-buy-rating-ahead-of-2027-guidance-93CH-5073385",
-   "titel": "Investing.com: Guggenheim bekräftigt Kaufen vor Prognose 2027 (8.12.2026)",
+   "titel": "Investing.com: Guggenheim bekräftigt Kaufen vor Prognose 2027 (8.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
@@ -206,24 +235,12 @@
    "eingepreist": "ja",
    "kernaussage": "HSBC von Halten auf Kaufen, Ziel 30 → 35 $; Konsens ‚Halten‘, Durchschnittsziel 30,39 $; Dividende seit zwei Jahren nicht erhöht.",
    "gegenargument": "Datenportal mit Werbeinteresse; Konsens-Durchschnitt mischt alte und neue Ziele."
-  },
-  {
-   "url": "https://www.tikr.com/blog/pfizer-nyse-pfe-stock-fell-3-4-yesterday-on-modest-2026-outlook",
-   "titel": "Pfizer −3,4 % nach Prognose 2026 (Dezember 2025) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Am Prognosetag im Dezember 2025 fiel die Aktie um 3,4 %.",
-   "gegenargument": "Ein Datenpunkt ist kein Muster."
   }
  ],
- "tipp_pruefung": null,
  "negativ_suche": [
-  "Pfizer 2027 guidance preview consensus EPS revenue dividend cut risk downgrade December 14 2026",
-  "Pfizer provides full-year 2027 guidance press release December 15 2026 adjusted EPS revenue"
+  "Pfizer 2027 guidance December 15 2026 adjusted EPS revenue dividend analysts reaction consensus",
+  "Pfizer dividend safety 2027 guidance call Bourla Denton leverage 2028 EPS trough analysts cut target December 15 2026",
+  "Pfizer price target cut December 15 2026 analyst after 2027 guidance"
  ],
- "selbstkritik": "Diese Prüfung ist mit der Veröffentlichung der Prognose um 14:30 Uhr überholt und muss danach neu gemacht werden. Der Konsens von 2,95 $ stammt aus einer einzigen Sekundärquelle, das EPS für 2029 ebenfalls. Free Cashflow und Schulden habe ich nicht in den Pflichtmeldungen nachgerechnet. Die Schwellen für gute und schlechte Prognosen sind eigene Annahmen."
+ "selbstkritik": "Das EPS 2028 ist meine Schätzung, Pfizer nennt keine Zahl. Freier Cashflow und Schulden habe ich nicht in Pflichtmeldungen nachgerechnet, und Kurszielsenkungen von heute können noch fehlen. 51 Punkte liegen nur knapp über der Grenze zu „widersprochen“."
 }

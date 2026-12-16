@@ -34,7 +34,7 @@
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
    "these": "Das US-Handelsministerium hat eine Absichtserklärung über 1,6 Mrd. $ Förderung unterschrieben und sich mit rund 10 % beteiligt. Geplant sind eine Mine in Texas und ein Magnetwerk in Oklahoma; mit der Kapitalerhöhung vom 14.12. (300 Mio. $) verfügt die Firma nach eigenen Angaben rechnerisch über rund 1,2 Mrd. $ und sieht ihr Programm für 2027 (rund 650 Mio. $) als finanziert an.",
-   "risiko": "Die neuen Aktien wurden zu 5,42 $ verkauft, rund 15 % unter dem Freitagskurs; die Aktie fiel am 14.12. um gut 15 % auf ein neues Jahrestief. Kaum Umsatz bei hohen Verlusten, und geplante Pentagon-Ausnahmen für chinesische Rohstoffe schwächen den politischen Schutz.",
+   "risiko": "Die neuen Aktien wurden zu 5,42 $ verkauft, rund 15 % unter dem Freitagskurs; am 15.12. fiel die Aktie um weitere 13 % auf 4,69 $, ein neues Jahrestief und klar unter dem Ausgabepreis. Kaum Umsatz bei hohen Verlusten, und geplante Pentagon-Ausnahmen für chinesische Rohstoffe schwächen den politischen Schutz.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
    "quelle2_titel": "Startup Fortune: USA Rare Earth shares sink after a $300 million stock sale priced 15% under Friday's close (14.12.2026)",
@@ -64,21 +64,21 @@
    "symbol": "LEU",
    "thema": "US-Atompolitik",
    "these": "Centrus ist die einzige US-Firma mit Lizenz zur Herstellung von HALEU, dem Brennstoff vieler neuer Kleinreaktoren. Das Energieministerium hat 2,7 Mrd. $ für Anreicherung vergeben; Washington will die Kernkraft bis 2050 stark ausbauen.",
-   "risiko": "Aktie rund 68 % unter Vorjahr; abhängig von Staatsaufträgen.",
+   "risiko": "Aktie rund 72 % unter Vorjahr und abhängig von Staatsaufträgen; am 15.12. nahm Rothschild & Co Redburn die Beobachtung zusammen mit Oklo und NuScale auf, die Aktie gab weiter nach.",
    "quelle1_titel": "Nasdaq/Motley Fool: 3 nuclear stocks that could make big moves in 2026",
    "quelle1_url": "https://www.nasdaq.com/articles/3-nuclear-stocks-could-make-big-moves-2026",
-   "quelle2_titel": "ANS Nuclear News: DOE awards $2.7B for HALEU and LEU enrichment",
-   "quelle2_url": "https://www.ans.org/news/step-1767823124/"
+   "quelle2_titel": "24/7 Wall St.: Redburn startet Oklo mit Verkaufen (15.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/"
   },
   {
    "symbol": "OKLO",
    "thema": "US-Atompolitik",
    "these": "Oklo nimmt an einem Programm des Energieministeriums teil, das Genehmigungen für neue Reaktoren beschleunigen soll. Am 7.12. schloss Oklo erste größere Isotopen-Lieferverträge: Americium-241 für Zeno Powers Atombatterien für Mondmissionen (Lieferungen ab 2028).",
-   "risiko": "Noch ohne nennenswerten Umsatz, hoher Cash-Verbrauch; Vertragswerte nicht genannt, Aktie seit Jahresbeginn rund 74 % im Minus.",
+   "risiko": "Rothschild & Co Redburn startete die Bewertung am 15.12. mit Verkaufen und Kursziel 12 $: noch kein Strom am Markt, ein langes Genehmigungsverfahren und mögliche Verwässerung durch neue Aktien. Die Aktie liegt seit Jahresbeginn rund 76 % im Minus.",
    "quelle1_titel": "US Department of Energy: One year after executive orders, nuclear renaissance in full swing",
    "quelle1_url": "https://www.energy.gov/ne/articles/one-year-after-executive-orders-us-nuclear-energy-renaissance-full-swing",
-   "quelle2_titel": "24/7 Wall St: Oklo liefert Brennstoff für Weltraum-Atombatterien – Aktie dennoch 6 % schwächer (07.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/07/oklo-ceo-jacob-dewitte-just-signed-deals-to-fuel-space-nuclear-batteries-for-moon-missions-the-stock-is-sliding-6-anyway-and-has-lost-74-this-year/"
+   "quelle2_titel": "24/7 Wall St.: Redburn startet Oklo mit Verkaufen (15.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/"
   },
   {
    "symbol": "NXT",
@@ -193,12 +193,12 @@
   {
    "symbol": "IONQ",
    "thema": "Quanten-Sicherheit (NSA-Warnung)",
-   "these": "NSA, CISA und das Weiße Haus haben Anfang Dezember vor der Verwundbarkeit heutiger Verschlüsselung gewarnt, was die Quantenwerte antrieb. Am 11.12. startete Canaccord die Bewertung mit Kaufen und Kursziel 50 $; IonQ meldete zuletzt ein Umsatzplus von 336 % im 3. Quartal.",
-   "risiko": "Die Aktie fiel trotzdem in einer Woche um 17 %, weil Anleger Gewinne mitnahmen und steigende Zinsen unprofitable Wachstumswerte belasten; eine Kapitalerhöhung über 2 Mrd. $ verwässert die Anteile.",
+   "these": "NSA, CISA und das Weiße Haus haben Anfang Dezember vor der Verwundbarkeit heutiger Verschlüsselung gewarnt, was die Quantenwerte antrieb. Im 3. Quartal stieg der Umsatz um 336 % auf 173,8 Mio. $, die Jahresprognose liegt jetzt bei 505–515 Mio. $; am 15.12. schloss die Aktie 4,8 % höher.",
+   "risiko": "Die Aktie liegt seit Jahresbeginn rund ein Drittel im Minus. Die Verluste weiten sich aus, und die Kapitalerhöhung über 2 Mrd. $ vom Oktober verwässert die Anteile.",
    "quelle1_titel": "GuruFocus: IonQ jumps 12% as federal encryption warning lifts quantum names",
    "quelle1_url": "https://www.gurufocus.com/news/9238110/ionq-stocks-jump-1228-as-federal-encryption-warning-lifts-quantum-names",
-   "quelle2_titel": "24/7 Wall St.: IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord (11.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/"
+   "quelle2_titel": "24/7 Wall St.: IonQ und Rigetti im Plus (15.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/15/ionq-gains-6-alongside-rigetti-but-is-still-down-33-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/"
   },
   {
    "symbol": "QBTS",
@@ -243,12 +243,12 @@
   {
    "symbol": "RGTI",
    "thema": "Quantencomputer",
-   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung stieg Rigetti am 3.12. um rund 16 %; am 7.12. folgte ein weiteres Plus von rund 5 %, nachdem OpenAI und Anthropic die Umstellung bis Mitte 2027 angekündigt hatten. Rigetti baut supraleitende Quantenrechner.",
-   "risiko": "Kaum Umsatz, hohe Verluste; der Anstieg beruht auf Erwartungen, nicht auf neuen Aufträgen.",
+   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung stieg Rigetti am 3.12. um rund 16 %; am 15.12. folgte mit der Erholung der Quantenwerte ein Plus von rund 7 % auf 10,69 $. Rigetti baut supraleitende Quantenrechner.",
+   "risiko": "Kaum Umsatz, hohe Verluste und seit Jahresbeginn rund die Hälfte des Werts verloren; der Anstieg beruht auf Erwartungen, nicht auf neuen Aufträgen.",
    "quelle1_titel": "FinancialContent: Quantum stocks to watch as post-quantum cybersecurity gains attention",
    "quelle1_url": "https://www.financialcontent.com/article/abnewswire-2026-12-4-quantum-stocks-to-watch-zena-ionq-rgti-qbts-as-post-quantum-cybersecurity-gains-attention",
-   "quelle2_titel": "TipRanks: Quantum Stocks Rally as OpenAI and Anthropic Race to Adopt Quantum-Safe Encryption by 2027 (07.12.2026)",
-   "quelle2_url": "https://www.tipranks.com/news/quantum-stocks-rally-as-openai-and-anthropic-race-to-adopt-quantum-safe-encryption-by-2027"
+   "quelle2_titel": "24/7 Wall St.: IonQ und Rigetti im Plus (15.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/15/ionq-gains-6-alongside-rigetti-but-is-still-down-33-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/"
   },
   {
    "symbol": "FFIV",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "15.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "16.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

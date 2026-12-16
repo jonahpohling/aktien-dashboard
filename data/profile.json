@@ -389,10 +389,10 @@
    "patent": "Gehört laut Leerink zu den Konzernen mit dem höchsten Risiko durch Patentabläufe bis 2030.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung. Mit Rhythm käme laut Berichten das Mittel Imcivree gegen genetisch bedingte Fettleibigkeit hinzu.",
-   "news": "AstraZeneca steht laut Berichten vom 14.12. vor der Übernahme des Adipositas-Spezialisten Rhythm Pharmaceuticals für gut 10 Mrd. $ (rund 130 $ je Aktie plus erfolgsabhängige Zahlung); bestätigt haben das beide Firmen noch nicht.",
-   "news_url": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-stocks-move-lower-1-173550350.html",
-   "news_datum": "2026-12-14"
+   "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung. Mit Rhythm kommt nach Abschluss (erwartet im 1. Halbjahr 2027) das Mittel Imcivree gegen seltene Formen der Fettleibigkeit hinzu.",
+   "news": "AstraZeneca hat am 15.12. die Übernahme von Rhythm Pharmaceuticals bestätigt: 128 $ je Aktie in bar (rund 10,1 Mrd. $) plus bis zu 14 $ je Aktie bei einem Zulassungserfolg, zusammen bis zu 11,2 Mrd. $. Aktionäre und Behörden müssen noch zustimmen.",
+   "news_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+   "news_datum": "2026-12-15"
   },
   {
    "symbol": "NVS",
@@ -418,13 +418,13 @@
    "ki": "Nutzt KI in Forschung, Studien und Produktion; KI ist aber kein Hauptargument für die Aktie.",
    "ki_level": "gering",
    "patent_level": "hoch",
-   "patent": "2028 verlieren mehrere Kassenschlager den Patentschutz, darunter der Blutverdünner Eliquis (gemeinsam mit Bristol Myers).",
+   "patent": "2028 verlieren mehrere Kassenschlager den Patentschutz, darunter der Blutverdünner Eliquis (gemeinsam mit Bristol Myers). Schon 2027 rechnet Pfizer durch Patentabläufe mit rund 5 Mrd. $ weniger Umsatz.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
    "pipeline": "Setzt auf Krebsmittel aus der Seagen-Übernahme und baut ein Geschäft mit Abnehm-Medikamenten auf.",
-   "news": "HSBC stufte Pfizer am 10.12. auf Kaufen hoch und hob das Kursziel von 30 auf 35 $; Gesundheitswerte profitieren von der Flucht aus KI-Aktien. Am 15.12. legt Pfizer die Prognose für 2027 vor.",
-   "news_url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html",
-   "news_datum": "2026-12-10"
+   "news": "Pfizer erwartet für 2027 nur 58–61 Mrd. $ Umsatz (2026: 62–64 Mrd. $) und 2,70–2,90 $ bereinigten Gewinn je Aktie, weniger als Analysten erhofft hatten; die Aktie fiel am 15.12. um 4,9 % auf 26,59 $.",
+   "news_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
+   "news_datum": "2026-12-15"
   },
   {
    "symbol": "AMGN",

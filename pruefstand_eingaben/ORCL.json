@@ -3,18 +3,20 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Jetzt nicht kaufen: Oracle hat gestern nach Börsenschluss mehr Umsatz und Gewinn gemeldet als erwartet, aber in drei Monaten 24 Mrd. $ mehr ausgegeben als eingenommen; die Börse reagierte nachbörslich kaum (rund +1 %). Der Kurs von 98,60 $ stammt von vor den Zahlen.",
+ "urteil_kurz": "Nicht hinterherlaufen: Oracle sprang nach guten Zahlen um 10 %, liegt aber noch 28 % unter der fallenden 200-Tage-Linie. Das Unternehmen gibt viel mehr Geld aus, als es einnimmt, der Auftragsbestand schrumpfte, und die meisten Analysten senkten ihre Kursziele.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 1,
-   "begruendung": "Schluss 14.12. 98,60 $ – VOR den Zahlen, die Reaktion ist darin nicht enthalten. 34 % unter der fallenden 200-Tage-Linie (149,46 $, Steigung −3,2 %) und weit unter der 50-Tage-Linie (120,47 $); 6 Monate 51 Prozentpunkte schwächer als der Tech-Sektor. Kleiner Lichtblick: ein höheres Tagestief (96,76 $ am 10.12. nach 94,80 $ am 7.12.). Schwankung 71 % p. a. über dem Jahresmittel (63 %).",
-   "quellen": []
+   "punkte": 3,
+   "begruendung": "Schluss 15.12.: 108,32 $ (+9,9 % nach den Zahlen), rund 14 % über dem Tief vom 7.12. (94,80 $) und mit einem höheren Tagestief (96,76 $). Trotzdem 27,5 % unter der fallenden 200-Tage-Linie (149 $, Steigung −3,2 %) und 10 % unter der 50-Tage-Linie (120 $). 6 Monate 42 Prozentpunkte schwächer als der Tech-Sektor, Schwankung 74 % p. a.",
+   "quellen": [
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
+   ]
   },
   "p2_bewertung": {
    "punkte": 9,
-   "begruendung": "Forward-KGV 11,6 gegen Sektor-Median 19,8 (Dashboard, vor den Zahlen). Oracle bestätigt für das GJ 2027 mehr als 90 Mrd. $ Umsatz und mehr als 8,10 $ bereinigten Gewinn je Aktie. Eigene Rückrechnung (Schätzung): Bei 11 % Renditeanspruch und KGV 15 in fünf Jahren braucht der Kurs rund 11,10 $ Gewinn je Aktie, also 6–7 % Wachstum pro Jahr – nicht viel. Das niedrige KGV verdeckt aber den Geldabfluss: Nach −29,8 Mrd. $ im Halbjahr erwartet Oracle weitere rund −5 Mrd. $ im zweiten Halbjahr.",
+   "begruendung": "Forward-KGV 12,7 gegen Sektor-Median 19,7 (Dashboard). Oracle bestätigt fürs GJ 2027 mehr als 90 Mrd. $ Umsatz und mehr als 8,10 $ bereinigten Gewinn je Aktie (frühere Prüfung). Eigene Rückrechnung (Schätzung): Bei 11 % Renditeanspruch und KGV 15 in fünf Jahren braucht der Kurs rund 12,20 $ Gewinn je Aktie, also gut 8 % Wachstum im Jahr. Das KGV verdeckt den Geldabfluss: Laut InvestingPro liegt die Cashflow-Rendite über 12 Monate bei etwa −14 %.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
    ]
   },
   "p3_qualitaet_bilanz": {
@@ -26,33 +28,33 @@
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 5,
-   "begruendung": "Übertroffen: bereinigter Gewinn 2,04 $ je Aktie (Konsens 1,89 $) und Umsatz 22,1 Mrd. $ (Konsens rund 21,3 Mrd. $; Konsens aus der Prüfung vom 14.12.). Ausblick Q3: Umsatz +36 bis 40 %, Gewinn 2,03–2,11 $; das Jahresziel wurde trotz des guten Quartals nur bestätigt. Warnsignal: Der Auftragsbestand liegt bei 638 Mrd. $ – 115 Mrd. $ mehr als vor einem Jahr, aber 26 Mrd. $ weniger als im Vorquartal (664 Mrd. $), obwohl neue Verträge über 42 Mrd. $ (u. a. Google, Meta) dazukamen. Laut Finanzchefin Maxson in der Telefonkonferenz lag das an verbuchtem Umsatz und an Verträgen, die nach einer US-Regel zum Fernzugriff auf KI-Chips gestrichen wurden; der größte Teil ihres Werts sei im Quartal ersetzt, der Rest danach unterschrieben worden (Unternehmensaussage, Beträge nicht genannt). Analystenreaktionen auf die Zahlen nicht gelesen.",
+   "punkte": 4,
+   "begruendung": "Quartal und Ausblick über Konsens, aber die Analysten senken nach den Zahlen überwiegend Kursziele: Citizens 285 → 205 $, TD Cowen 240 → 180 $, Jefferies 225 → 165 $, Freedom 205 → 190 $, Morgan Stanley 180 → 175 $; bestätigt haben Evercore (245 $), Wells Fargo (250 $) und BofA (240 $). Freedom kürzt die Gewinnschätzungen für GJ 2028 und 2029 wegen höherer Zinskosten. Kurzfristige Schätzungen steigen, langfristige fallen → „gemischt“. Bei RBC widersprechen sich die Quellen (100 $ oder 154 $).",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
-    "https://www.tikr.com/blog/options-price-a-15-swing-in-oracle-after-earnings-the-biggest-since-2011-buckle-up",
-    "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-2860440",
-    "https://aistockwire.com/blog/oracle-orcl-q2-fy2027-earnings-638-billion-rpo-free-cash-flow-december-2026"
+    "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/",
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 2,
-   "begruendung": "Oracle ist stark fremdfinanziert; die Zinserhöhung der Fed vom 9.12. (4,00–4,25 %, aus der Prüfung vom 14.12.) verteuert neue Schulden. Die Stimmung für KI-Werte ist schlecht: Der Halbleiterindex fiel am 14.12. um 3,1 % (Dashboard), Anleger zweifeln an den KI-Investitionen – genau daran hängt Oracles Geschäft. Für Euro-Anleger kommt das Dollar-Risiko hinzu (EUR/USD 1,0754).",
-   "quellen": []
+   "begruendung": "Stark fremdfinanziert; die Zinserhöhung der Fed vom 9.12. verteuert neue Schulden. Eine neue Regel des Handelsministeriums zwang Oracle, Verträge aus dem Auftragsbestand zu streichen – ein direktes Politikrisiko. Die Stimmung für KI-Werte bleibt schlecht (Nvidia am 15.12. auf Jahrestief). Dollar-Risiko bei EUR/USD 1,0743.",
+   "quellen": [
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
+   ]
   },
   "p6_ereignisrisiko": {
-   "punkte": 5,
-   "begruendung": "Die Zahlen sind da, aber noch nicht im Kurs: Optionen erwarteten vorab rund ±15 % (aus der Prüfung vom 14.12.), das wären etwa 84 bis 113 $. Nachbörslich blieb die Reaktion verhalten: 99,16 $ (+0,6 %, Investing.com) bzw. 99,75 $ (+1,1 %) um 19:27 Uhr New York (aistockwire). Der reguläre Handel ab 15:30 Uhr kann davon abweichen. Nächste Quartalszahlen voraussichtlich im März 2027 (Datum geschätzt).",
+   "punkte": 8,
+   "begruendung": "Zahlen sind verarbeitet (+9,9 %). Als Nächstes kann die ausführliche 10-Q-Meldung zeigen, wie groß die gestrichenen Verträge waren. Nächste Quartalszahlen voraussichtlich im März 2027 (Datum geschätzt).",
    "quellen": [
-    "https://www.tikr.com/blog/options-price-a-15-swing-in-oracle-after-earnings-the-biggest-since-2011-buckle-up",
-    "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-2860440"
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
    ]
   },
   "p7_datenlage": {
    "punkte": 11,
-   "begruendung": "Alle Ergebniszahlen stammen direkt aus der bei der SEC eingereichten Pressemitteilung (Tier 1). Die Capex-Frage ist geklärt: 90–95 Mrd. $ brutto, rund 70 Mrd. $ netto nach Vorauszahlungen und Lieferantenfinanzierung. Telefonkonferenz über eine Mitschrift bei Investing.com ausgewertet. Lücken: Höhe der gestrichenen Verträge, aktueller OpenAI-Anteil, Analystenreaktionen; nur 57 Tageskurse.",
+   "begruendung": "Ergebniszahlen aus der SEC-Pressemitteilung (Tier 1, Prüfung vom 15.12.), Analystenreaktionen heute über zwei Sekundärquellen. Lücken: Höhe der gestrichenen Verträge, aktueller OpenAI-Anteil; nur 58 Tageskurse.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+    "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/",
+    "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153"
    ]
   }
  },
@@ -69,65 +71,70 @@
   "Keine weitere Aktienausgabe, Rating bleibt Investment Grade",
   "Die Stimmung für KI-Infrastruktur dreht"
  ],
- "gegenthese": "Oracle hat Umsatz und Gewinn klar übertroffen, die Cloud-Infrastruktur wächst um 146 %, und der größte Geldabfluss des Jahres liegt laut Ausblick schon hinter dem Unternehmen (−29,8 Mrd. $ im ersten, rund −5 Mrd. $ im zweiten Halbjahr). Oracle nennt sich bis GJ 2030 vollständig finanziert; bei einem KGV um 12 könnte ein Kurssprung heute der Beginn einer Erholung sein, die wir verpassen.",
+ "gegenthese": "Oracle hat Umsatz und Gewinn klar übertroffen, die Cloud-Infrastruktur wächst um 146 %, und selbst nach den Senkungen liegen fast alle Kursziele weit über dem Kurs. Oracle nennt sich bis GJ 2030 vollständig finanziert; der Sprung kann der Beginn einer Erholung sein.",
  "kill_kriterien": [
-  "Auftragsbestand wächst in den Q3-Zahlen wieder und der Kurs hält sich mehrere Tage über 109 $ → Neubewertung, „eingeschränkt“ möglich",
-  "Schlusskurs über 120,50 $ (50-Tage-Linie) → Trend neu prüfen",
+  "Kurs hält sich mehrere Tage über 109 $ und die 10-Q zeigt nur kleine gestrichene Verträge → Neubewertung, „eingeschränkt“ möglich",
+  "Schlusskurs über 120 $ (50-Tage-Linie) → Trend neu prüfen",
   "Schlusskurs unter 94,80 $ (Tief vom 7.12.) → Abwärtstrend bestätigt",
-  "Meldung über gekürzte oder gestreckte OpenAI-Verträge, Herabstufung auf Ramsch oder weitere Aktienausgabe → Extremszenario wahrscheinlicher"
+  "Gekürzte oder gestreckte OpenAI-Verträge, Herabstufung auf Ramsch oder weitere Aktienausgabe → Extremszenario wahrscheinlicher"
  ],
- "bias_check": "Zwei Gefahren: die starken Schlagzeilen (+146 %) überzubewerten und den Kurs am alten Hoch von 250 $ zu messen. Den Rückgang des Auftragsbestands erklärt Oracle plausibel, aber ohne Beträge – ich werte ihn weiter als Warnsignal, nicht als Beweis für einen Kundenausfall.",
+ "bias_check": "Ein Tagesplus von 10 % erzeugt Kaufdruck, und der Anker beim alten Hoch von 250 $ lässt 108 $ billig wirken. Umgekehrt habe ich geprüft, ob ich nur am gestrigen Urteil festhalte: Trend und Ereignisrisiko bekamen mehr Punkte, der Geldabfluss bleibt aber unverändert.",
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,50 $ (Stichtag 8.1., Zahlung 25.1.2027), rund 1,8 % Rendite beim Kurs von 108,32 $; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) wird angerechnet."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 % (Erfahrungswert). Nach den Zahlen vormittags mit größeren Spreads rechnen, Orders besser zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "naechstes_ereignis": {
   "datum": "2027-03-09",
   "typ": "Quartalszahlen",
   "kurz": "Zahlen (geschätzt)",
   "titel": "Oracle: Zahlen zum 3. Geschäftsquartal 2027, Termin geschätzt",
-  "schaetzung": true
- },
- "dividende": {
-  "hinweis": "Quartalsdividende 0,50 $ (Stichtag 8.1., Zahlung 25.1.2027), rund 2 % Rendite pro Jahr beim Kurs von 98,60 $; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) wird angerechnet."
+  "schaetzung": true,
+  "binaer": false
  },
  "szenarien": [
   {
    "name": "tail",
-   "wahrscheinlichkeit": 12,
+   "wahrscheinlichkeit": 11,
    "kursziel": 46,
    "annahmen": {
     "eps_gj2028": 6,
     "multiple": "KGV 8",
     "verwaesserung": "+5 % Aktien",
-    "rechnung": "6 × 8 = 48 $ ÷ 1,05 ≈ 46 $",
-    "eurusd": 1.0754
+    "rechnung": "48 $ ÷ 1,05 ≈ 46 $",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Ein Großkunde fällt teilweise aus, Abschreibungen auf Rechenzentren, Ramsch-Rating, neue Kapitalerhöhung.",
+   "ausloeser": "Ein Großkunde fällt teilweise aus, Ramsch-Rating, neue Kapitalerhöhung.",
    "schaetzung": true
   },
   {
    "name": "bear",
-   "wahrscheinlichkeit": 31,
-   "kursziel": 70,
+   "wahrscheinlichkeit": 30,
+   "kursziel": 73,
    "annahmen": {
     "eps_gj2028": 8,
-    "multiple": "KGV 9",
+    "multiple": "KGV 9,4",
     "verwaesserung": "+3 % Aktien",
-    "rechnung": "8 × 9 = 72 $ ÷ 1,03 ≈ 70 $",
-    "eurusd": 1.0754
+    "rechnung": "75,2 $ ÷ 1,03 ≈ 73 $",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Auftragsbestand sinkt weiter, der Geldabfluss bleibt höher als angekündigt, Gewinnschätzungen für 2028 fallen.",
+   "ausloeser": "Auftragsbestand sinkt weiter, Geldabfluss höher als angekündigt, Schätzungen für 2028 fallen.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 40,
-   "kursziel": 109,
+   "wahrscheinlichkeit": 42,
+   "kursziel": 114,
    "annahmen": {
     "eps_gj2028": 10,
-    "multiple": "KGV 11",
+    "multiple": "KGV 11,5",
     "verwaesserung": "+1 % Aktien",
-    "rechnung": "10 × 11 = 110 $ ÷ 1,01 ≈ 109 $",
-    "eurusd": 1.0754
+    "rechnung": "115 $ ÷ 1,01 ≈ 114 $",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Jahresziel wird erreicht, aber der Markt zahlt erst mehr, wenn der freie Cashflow tatsächlich dreht.",
+   "ausloeser": "Jahresziel wird erreicht, der Markt zahlt aber erst mehr, wenn der Cashflow dreht.",
    "schaetzung": true
   },
   {
@@ -138,19 +145,41 @@
     "eps_gj2028": 11.5,
     "multiple": "KGV 16,5",
     "verwaesserung": "+1 % Aktien",
-    "rechnung": "11,5 × 16,5 ≈ 190 $ ÷ 1,01 ≈ 188 $",
-    "eurusd": 1.0754
+    "rechnung": "190 $ ÷ 1,01 ≈ 188 $",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Großkunden zahlen, Auftragsbestand wächst wieder, keine neuen Aktien – die Bewertung normalisiert sich.",
+   "ausloeser": "Großkunden zahlen, Auftragsbestand wächst wieder, keine neuen Aktien.",
    "schaetzung": true
   }
  ],
- "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 % (Erfahrungswert). Nach den Zahlen vormittags mit größeren Spreads rechnen, Orders besser zu US-Handelszeiten (15:30–22:00).",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "quellenbewertung": [
   {
+   "url": "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/",
+   "titel": "Finbold: Kursziele zu Oracle nach den Zahlen (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Mehrere Häuser senken Ziele deutlich (Citizens 205 $, TD Cowen 180 $, Jefferies 165 $), bleiben aber bei Kaufen.",
+   "gegenargument": "Zusammenstellung ohne eigene Prüfung; die Kaufurteile bleiben bestehen."
+  },
+  {
+   "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-190-by-freedom-broker-on-backlog-concerns-93CH-5088153",
+   "titel": "Investing.com: Freedom Broker senkt Oracle-Ziel auf 190 $ (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Niedrigere Gewinnschätzungen für GJ 2028/29 wegen Zinskosten; Umfang der gestrichenen Verträge unbekannt.",
+   "gegenargument": "Das Haus hebt zugleich die kurzfristigen Schätzungen an und bleibt bei Kaufen."
+  },
+  {
    "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
-   "titel": "Oracle: Ergebnisse Q2 GJ 2027, Pressemitteilung (Anlage zum 8-K, 14.12.2026)",
+   "titel": "Oracle: Ergebnisse Q2 GJ 2027, Pressemitteilung (Anlage zum 8-K, 14.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
@@ -173,30 +202,6 @@
    "gegenargument": "Eigennützige Langfristziele; die Rechnung setzt voraus, dass OpenAI und andere Großkunden wie vereinbart zahlen."
   },
   {
-   "url": "https://www.tikr.com/blog/options-price-a-15-swing-in-oracle-after-earnings-the-biggest-since-2011-buckle-up",
-   "titel": "TIKR: Options price a 15 % swing in Oracle after earnings, the biggest since 2011 (10.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 7,
-   "konfidenz": "B",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Optionen erwarten ±15 % (implizite Volatilität 93); Schulden inkl. Leasing 169 Mrd. $ bei 37 Mrd. $ Cash; Free Cashflow ohne Vorauszahlungen −16,8 Mrd. $ im Q1; OpenAI-Vertrag rund 300 Mrd. $ von 664 Mrd. $ Auftragsbestand.",
-   "gegenargument": "Capex-Angaben (18 Mrd. $ im Q1, Obergrenze 70 Mrd. $) widersprechen anderen Quellen; die Abgrenzung ist unklar."
-  },
-  {
-   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
-   "titel": "ORCL dips to over 3-year low: debt fears rise ahead of Q2 results (6.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Kreditausfall-Swaps auf Rekord, laut WSJ/LSEG 29 % implizite Ausfallwahrscheinlichkeit über 5 Jahre; OpenAI-Umsatz stagniert seit zwei Monaten bei rund 50 Mrd. $ p. a.",
-   "gegenargument": "Aus Swap-Preisen abgeleitete Ausfallwahrscheinlichkeiten übertreiben in Stressphasen; Oracle sagt, der OpenAI-Ausbau sei voll finanziert."
-  },
-  {
    "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
    "titel": "Morningstar: What to watch in Oracle earnings amid AI financing worries – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
    "quelle_tier": 2,
@@ -209,20 +214,8 @@
    "gegenargument": "Der faire Wert liegt doppelt so hoch wie der Kurs und ist offensichtlich nicht handlungsleitend; Datum der Seite nicht eindeutig."
   },
   {
-   "url": "https://finviz.com/news/431321/oracle-stock-dinged-by-double-price-target-cuts",
-   "titel": "Schaeffer's via finviz: Oracle stock dinged by double price target cuts (8.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
-   "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "RBC senkt das Kursziel von 165 auf 100 $ (Sector Perform), Citi von 330 auf 270 $; Put/Call-Verhältnis auf Jahreshoch.",
-   "gegenargument": "Kursziele laufen dem Kurs hinterher; ein Ziel nahe dem Kurs sagt wenig über die Richtung nach den Zahlen."
-  },
-  {
    "url": "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-2860440",
-   "titel": "Investing.com: Mitschrift der Oracle-Telefonkonferenz zum 2. Quartal (14.12.2026)",
+   "titel": "Investing.com: Mitschrift der Oracle-Telefonkonferenz zum 2. Quartal (14.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 7,
@@ -234,7 +227,7 @@
   },
   {
    "url": "https://aistockwire.com/blog/oracle-orcl-q2-fy2027-earnings-638-billion-rpo-free-cash-flow-december-2026",
-   "titel": "aistockwire: Oracle Q2, Auftragsbestand sinkt auf 638 Mrd. $ (14.12.2026)",
+   "titel": "aistockwire: Oracle Q2, Auftragsbestand sinkt auf 638 Mrd. $ (14.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 5,
@@ -246,10 +239,7 @@
   }
  ],
  "negativ_suche": [
-  "Oracle downgrade OR lawsuit OR dilution OR \"price target\" after second quarter fiscal 2027 earnings December 14 December 15 2026 shares",
-  "Oracle remaining performance obligations fell from $664 billion to $638 billion OpenAI contract reduced earnings call Magouyrk",
-  "Oracle shares extended trading December 14 2026 free cash flow negative $24.4 billion backlog decline sequential OpenAI"
+  "Oracle stock December 15 2026 analyst price target after Q2 fiscal 2027 earnings downgrade upgrade RPO free cash flow"
  ],
- "tipp_pruefung": null,
- "selbstkritik": "Alle Kennzahlen und Limits beruhen auf dem Kurs vor den Zahlen und können heute ab 15:30 Uhr überholt sein. Die Telefonkonferenz kenne ich nur über eine Mitschrift; wie groß die gestrichenen Verträge waren, sagt Oracle nicht. Zu laufenden Klagen und zu Analystenreaktionen fand ich nichts Neues. Die Gewinne für GJ 2028 sind eigene Annahmen."
+ "selbstkritik": "Wie groß die gestrichenen Verträge sind, sagt Oracle nicht; das ist die wichtigste offene Frage. Bei RBC widersprechen sich die Quellen. Die Gewinne für GJ 2028 sind eigene Annahmen."
 }

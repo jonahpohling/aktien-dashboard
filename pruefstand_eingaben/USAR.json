@@ -3,61 +3,54 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: USA Rare Earth gibt gerade rund 55 Mio. neue Aktien zu 5,42 $ aus, macht kaum Umsatz und verliert über 100 Mio. $ im Quartal. Das Geld reicht voraussichtlich bis 2028, aber ein Boden im Kurs ist nicht zu sehen.",
+ "urteil_kurz": "Nicht kaufen: Die Aktie fiel einen Tag nach der Kapitalerhöhung um weitere 13 % auf ein Rekordtief. USA Rare Earth verbrauchte in gut neun Wochen rund 260 Mio. $, die Staatsgelder sind noch nicht geflossen, und durch Schutzklauseln entstehen zusätzliche Aktien.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 1,
-   "begruendung": "5,41 $ ist der tiefste Schlusskurs seit einem Jahr, 68 % unter der fallenden 200-Tage-Linie (16,82 $) und 38 % unter der 50-Tage-Linie. 3 Monate −65 %, 6 Monate −78 %, Schwankung 103 % im Jahr. Unterhalb gibt es in den Daten keine Unterstützung. Einziger möglicher Anker ist der Ausgabepreis der neuen Aktien (5,42 $), und der Kurs liegt schon knapp darunter.",
-   "quellen": []
+   "punkte": 0,
+   "begruendung": "Schluss 15.12.: 4,69 $ (−13,3 %), neues Rekordtief und 13 % unter dem Ausgabepreis der neuen Aktien (5,42 $). 72 % unter der fallenden 200-Tage-Linie, 46 % unter der 50-Tage-Linie; 3 Monate −70 %, 6 Monate −81 %. Branchenkollege MP Materials verlor am selben Tag nur 2,4 % – der Druck ist firmenspezifisch. Keine Unterstützung in den Daten.",
+   "quellen": [
+    "https://gurufocus.com/news/9257830/usa-rare-earth-usar-stock-is-down-116-today-300-million-raise-weighs"
+   ]
   },
   "p2_bewertung": {
-   "punkte": 5,
-   "begruendung": "Nach der Kapitalerhöhung schätzungsweise 430 Mio. Aktien, also rund 2,3 Mrd. $ Börsenwert; mit Schulden und Lizenzverpflichtungen und nach Abzug der Barmittel rund 1,8 Mrd. $ Unternehmenswert. Dem stehen 3,0 Mio. $ Umsatz im Q3 und 14,5 Mio. $ in neun Monaten gegenüber. Erst wenn die Mine Serra Verde Ende 2027 ihre geplanten 6.400 Tonnen im Jahr erreicht, wären beim Mindestpreis von 43 $/kg rechnerisch rund 275 Mio. $ Erlös möglich. Der Kurs bezahlt also einen Hochlauf, der noch aussteht.",
+   "punkte": 6,
+   "begruendung": "Geschätzt rund 430 Mio. Aktien nach der Kapitalerhöhung, also rund 2,0 Mrd. $ Börsenwert gegenüber rund 1,2 Mrd. $ Cash (pro forma) und 16 Mio. $ Umsatz in zwölf Monaten. Der Unternehmenswert ist auf grob 1,5 Mrd. $ gefallen (inklusive Schulden und Lizenzverpflichtungen, Schätzung). Bezahlt wird ein Hochlauf, der erst Ende 2027 erreicht sein soll.",
    "quellen": [
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results",
-    "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm"
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://gurufocus.com/news/9257830/usa-rare-earth-usar-stock-is-down-116-today-300-million-raise-weighs"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 7,
-   "begruendung": "Barmittel inklusive gebundener Mittel 1,16 Mrd. $ am 30.9., dazu jetzt 300 Mio. $ brutto. Verbrauch: operativ 144 Mio. $ im Q3, in neun Monaten 219 Mio. $ plus 191 Mio. $ Investitionen. Bei 650 Mio. $ Jahresbedarf (Firmenangabe laut Tipp) reicht das Geld grob 22 Monate, beim Tempo des Q3 etwa 17 (Schätzung) – kein K.-o. Dagegen stehen 306 Mio. $ Schuldscheine, rund 362 Mio. $ Lizenzverpflichtungen und 227 Mio. $ aus Optionsscheinen. Der Q3-Nettogewinn von 11,7 Mio. $ ist kein Geschäftserfolg: operativ waren es −141 Mio. $.",
+   "punkte": 5,
+   "begruendung": "Heute im 8-K gelesen: Barmittel (inklusive gebundener Mittel) 898 Mio. $ am 4.12. nach 1,16 Mrd. $ am 30.9. – rund 260 Mio. $ weniger in gut neun Wochen. Mit netto 285 Mio. $ neuem Geld sind es rund 1,2 Mrd. $. Gegen 650 Mio. $ geplante Investitionen 2027 plus laufende Verluste reicht das grob 14–20 Monate (Schätzung) – über der K.-o.-Grenze von 12 Monaten, aber nicht üppig. Vom Handelsministerium wurde noch kein Geld abgerufen.",
    "quellen": [
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results",
-    "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm"
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 2,
-   "begruendung": "Die Kapitalerhöhung vom 14.12. (55,4 Mio. Aktien) verwässert Altaktionäre um rund 15 % und fand nahe dem Jahrestief statt, also zu ungünstigen Bedingungen. Schon nach den Q3-Zahlen im November war die Aktie eingebrochen. Positiv: Das Pentagon investiert 750 Mio. $ in eine Abnahmegesellschaft, die über fünf Jahre für mindestens 300 Mio. $ im Voraus kauft. Gewinnschätzungen, Insider- und Leerverkaufsdaten habe ich nicht gefunden.",
+   "punkte": 1,
+   "begruendung": "Die Kapitalerhöhung hat Nebenwirkungen: Der Wandlungspreis der Vorzugsaktien und der Ausübungspreis von Optionsscheinen sinken per Schutzklausel von 7,00 auf 5,42 $, es entstehen also noch mehr Aktien. Außerdem warnt die Firma, das Handelsministerium könne den neuen Plan als unvereinbar mit den Förderverträgen ansehen, was einen Verzugsfall auslösen könnte; derzeit prüfe es das laut Mitteilung nicht.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm",
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results"
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
    ]
   },
   "p5_makro_sektor": {
-   "punkte": 5,
-   "begruendung": "Der politische Rückenwind ist real: verbindliche Verträge mit dem Handelsministerium, Mindestpreis und Abnahmegarantie. Er ist aber auch die Schwachstelle, denn ohne Staat trägt das Geschäft nicht. Berichte über Pentagon-Ausnahmen für chinesische Rohstoffe konnte ich nicht unabhängig prüfen. Steigende Zinsen treffen verlustreiche Werte besonders, dazu Dollar-Risiko.",
-   "quellen": [
-    "https://finviz.com/news/359270/usa-rare-earth-finalizes-definitive-agreements-with-us-department-of-commerce-unlocking-access-to-up-to-16-billion-to-advance-the-leading-rare-earth-value-chain",
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results"
-   ]
+   "punkte": 4,
+   "begruendung": "Politischer Rückenwind (Förderverträge, Mindestpreis, Abnahmegarantie) bleibt real, wirkt aber erst mit Auszahlung. Pentagon-Ausnahmen für chinesische Rohstoffe (Dashboard, unabhängig nicht geprüft) schwächen den Schutz. Steigende Zinsen treffen verlustreiche Werte besonders, dazu Dollar-Risiko.",
+   "quellen": []
   },
   "p6_ereignisrisiko": {
-   "punkte": 4,
-   "begruendung": "Der Abschluss der Kapitalerhöhung ist für etwa 15.12. angekündigt; danach können neue Aktionäre sofort verkaufen. Wichtige Meilensteine folgen erst 2027: volle erste Ausbaustufe bei Serra Verde und zweite Magnetlinie in Stillwater, beide im zweiten Quartal. Verzögerungen würden auch staatliche Auszahlungen verschieben. Ein Termin für die Jahreszahlen ist nicht bekannt.",
+   "punkte": 3,
+   "begruendung": "Der Abschluss der Kapitalerhöhung war für den 15.12. vorgesehen; die neuen Aktionäre liegen bereits 13 % im Minus. Die Firma selbst darf 60 Tage keine weiteren Aktien ausgeben (mit Ausnahmen). Meilensteine folgen erst 2027; Verzögerungen können staatliche Auszahlungen verschieben.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm",
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results",
-    "https://finviz.com/news/359270/usa-rare-earth-finalizes-definitive-agreements-with-us-department-of-commerce-unlocking-access-to-up-to-16-billion-to-advance-the-leading-rare-earth-value-chain"
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
    ]
   },
   "p7_datenlage": {
-   "punkte": 8,
-   "begruendung": "Kapitalerhöhung, Quartalszahlen und Staatsverträge sind über Firmenmitteilungen belegt. Es fehlen die genaue aktuelle Aktienzahl, der Abruf staatlicher Mittel, der Plan 2027 im Original und unabhängige Presseberichte. Die Marktkapitalisierung im Dashboard (2,03 Mrd. $) enthält die neuen Aktien vermutlich noch nicht.",
+   "punkte": 10,
+   "begruendung": "Kapitalerhöhung, Cash, Plan 2027 und Risiken jetzt direkt aus der SEC-Meldung (Tier 1). Es fehlen die genaue Aktienzahl nach der Emission, Analystenschätzungen und Leerverkaufsdaten.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm",
-    "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results",
-    "https://finviz.com/news/359270/usa-rare-earth-finalizes-definitive-agreements-with-us-department-of-commerce-unlocking-access-to-up-to-16-billion-to-advance-the-leading-rare-earth-value-chain"
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
    ]
   }
  },
@@ -74,107 +67,117 @@
   "Das Handelsministerium zahlt planmäßig aus",
   "Keine weitere große Aktienausgabe"
  ],
- "gegenthese": "Nach 78 % Kursverlust in sechs Monaten sitzt die Firma auf gut einer Milliarde Dollar, hat verbindliche Staatsverträge über bis zu 1,6 Mrd. $, einen Mindestpreis und eine produzierende Mine. Der Börsenwert liegt nur noch beim rund Doppelten der Barmittel; schon pünktliche Meilensteine oder neue chinesische Exportsperren könnten den Kurs vervielfachen.",
+ "gegenthese": "Mit rund 1,2 Mrd. $ Cash bei etwa 2 Mrd. $ Börsenwert, verbindlichen Förderverträgen über bis zu 1,6 Mrd. $ und einer produzierenden Mine ist viel Pessimismus eingepreist. Eine erste staatliche Auszahlung oder neue chinesische Exportsperren könnten den Kurs vervielfachen.",
  "kill_kriterien": [
+  "Handelsministerium erklärt den Plan für unvereinbar mit den Förderverträgen → Extremszenario",
   "Weitere Kapitalerhöhung über 10 % der Aktien in den nächsten 12 Monaten → noch negativer",
-  "Serra Verde verfehlt 325 Tonnen Absatz im 4. Quartal 2026 oder das Ausbauziel zum 2. Quartal 2027",
-  "Schlusskurs unter 4,50 $ → auch der Preis der Kapitalerhöhung ist klar gebrochen",
-  "positiv: erste nennenswerte Auszahlung des Handelsministeriums und Schlusskurs über 8,14 $ → Neubewertung"
+  "Barmittel Ende Dezember unter 1,0 Mrd. $ → Reichweite neu rechnen, K.-o. möglich",
+  "positiv: erste nennenswerte Auszahlung des Handelsministeriums und Schlusskurs über 5,42 $ → Neubewertung"
  ],
- "bias_check": "Die Geschichte (Amerika gegen Chinas Monopol, Staat als Aktionär) ist sehr verführerisch, und nach −78 % wirkt der Kurs billig. Beides ist kein Beleg für Wert. Umgekehrt wurde geprüft, ob Panik überwiegt: Eine akute Geldnot liegt nicht vor.",
- "naechstes_ereignis": {
-  "datum": "2026-12-15",
-  "typ": "Kapitalmaßnahme",
-  "kurz": "Kapitalerhöhung",
-  "titel": "Erwarteter Abschluss der Kapitalerhöhung (rund 55,4 Mio. Aktien zu 5,42 $, Unternehmensmitteilung)",
-  "binaer": false
+ "bias_check": "Die Geschichte (Amerika gegen Chinas Monopol, Staat als Aktionär) ist verführerisch, und nach −81 % in sechs Monaten wirkt der Kurs billig. Beides ist kein Beleg für Wert. Umgekehrt: Eine akute Geldnot liegt nicht vor.",
+ "dividende": null,
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Jetzt im SEC-Dokument bestätigt: rund 1,2 Mrd. $ rechnerische Barmittel und 650 Mio. $ Programm 2027 ohne Staatsgelder. Die 1,6 Mrd. $ sind ein vertraglicher Höchstbetrag, bisher wurde nichts abgerufen, und die Firma warnt selbst vor einem möglichen Vertragskonflikt. Nicht bestätigt ist die Beteiligung von ‚rund 10 %‘. Dass Aktionäre profitieren, ist nicht belegt."
  },
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Deutsche Handelsplätze und Spread nicht geprüft; bei Nebenwerten nur zu US-Handelszeiten (15:30–22:00) und mit Limit ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": null,
  "szenarien": [
   {
    "name": "tail",
-   "wahrscheinlichkeit": 15,
-   "kursziel": 0.46,
+   "wahrscheinlichkeit": 17,
+   "kursziel": 0.34,
    "annahmen": {
     "umsatz_mio": 160,
-    "multiple": "EV/Umsatz 3,5",
+    "multiple": "EV/Umsatz 3",
     "nettofinanzen_mio": -260,
     "aktien_mio": 650,
     "verwaesserung": "+51 % ggü. ~430 Mio.",
-    "rechnung": "160×3,5 − 260 = 300 Mio. $ / 650 Mio. Aktien",
-    "eurusd": 1.0754
+    "rechnung": "(480 − 260) / 650",
+    "eurusd": 1.0743
    },
    "ausloeser": "Projekte verzögern sich stark, Staatsgelder bleiben aus, Notkapitalerhöhung.",
    "schaetzung": true
   },
   {
    "name": "bear",
-   "wahrscheinlichkeit": 33,
-   "kursziel": 2.26,
+   "wahrscheinlichkeit": 34,
+   "kursziel": 1.93,
    "annahmen": {
     "umsatz_mio": 280,
-    "multiple": "EV/Umsatz 5",
+    "multiple": "EV/Umsatz 4,5",
     "nettofinanzen_mio": -200,
-    "aktien_mio": 530,
-    "verwaesserung": "+23 % ggü. ~430 Mio.",
-    "rechnung": "280×5 − 200 = 1200 Mio. $ / 530 Mio. Aktien",
-    "eurusd": 1.0754
+    "aktien_mio": 550,
+    "verwaesserung": "+28 %",
+    "rechnung": "(1.260 − 200) / 550",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Hochlauf langsamer als geplant, Preise nahe am Mindestpreis, weitere Aktienausgabe.",
+   "ausloeser": "Hochlauf langsamer, weitere Aktienausgabe zu tiefen Kursen.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 35,
-   "kursziel": 5.17,
+   "wahrscheinlichkeit": 33,
+   "kursziel": 4.59,
    "annahmen": {
     "umsatz_mio": 400,
-    "multiple": "EV/Umsatz 6,5",
-    "nettofinanzen_mio": -120,
-    "aktien_mio": 480,
-    "verwaesserung": "+12 % ggü. ~430 Mio.",
-    "rechnung": "400×6,5 − 120 = 2480 Mio. $ / 480 Mio. Aktien",
-    "eurusd": 1.0754
+    "multiple": "EV/Umsatz 6",
+    "nettofinanzen_mio": -150,
+    "aktien_mio": 490,
+    "verwaesserung": "+14 % (inkl. Schutzklauseln)",
+    "rechnung": "(2.400 − 150) / 490",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Serra Verde läuft weitgehend nach Plan hoch, Staatsgelder fließen teilweise, Bau kostet viel Geld.",
+   "ausloeser": "Serra Verde läuft weitgehend nach Plan hoch, Staatsgelder fließen teilweise.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 17,
-   "kursziel": 14.04,
+   "wahrscheinlichkeit": 16,
+   "kursziel": 12.97,
    "annahmen": {
     "umsatz_mio": 650,
-    "multiple": "EV/Umsatz 10",
-    "nettofinanzen_mio": 100,
-    "aktien_mio": 470,
-    "verwaesserung": "+9 % ggü. ~430 Mio.",
-    "rechnung": "650×10 + 100 = 6600 Mio. $ / 470 Mio. Aktien",
-    "eurusd": 1.0754
+    "multiple": "EV/Umsatz 9,5",
+    "nettofinanzen_mio": 50,
+    "aktien_mio": 480,
+    "verwaesserung": "+12 %",
+    "rechnung": "(6.175 + 50) / 480",
+    "eurusd": 1.0743
    },
-   "ausloeser": "Hochlauf pünktlich, Marktpreise weit über Mindestpreis, neue Knappheit durch chinesische Exportpolitik.",
+   "ausloeser": "Hochlauf pünktlich, Marktpreise weit über Mindestpreis, neue chinesische Exportsperren.",
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Deutsche Handelsplätze und Spread nicht geprüft; bei Nebenwerten nur zu US-Handelszeiten (15:30–22:00) und mit Limit ordern",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": null,
  "quellenbewertung": [
   {
-   "url": "https://www.sec.gov/Archives/edgar/data/0001970622/000121390026129151/ea031537401ex99-1.htm",
-   "titel": "USA Rare Earth: Preisfestsetzung der Kapitalerhöhung (8-K-Anlage, 14.12.2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+   "titel": "USA Rare Earth 8-K: Aktienausgabe und Finanzlage (14.12.2026)",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
    "konfidenz": "A",
    "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "898 Mio. $ Barmittel am 4.12., netto 285 Mio. $ neues Geld, 650 Mio. $ Investitionen 2027, Schutzklauseln senken Wandlungspreise auf 5,42 $.",
+   "gegenargument": "Laut Firma ist das Programm 2027 damit ohne Staatsgelder finanziert."
+  },
+  {
+   "url": "https://gurufocus.com/news/9257830/usa-rare-earth-usar-stock-is-down-116-today-300-million-raise-weighs",
+   "titel": "GuruFocus: USAR fällt um 11,6 % (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
    "eingepreist": "ja",
-   "kernaussage": "Rund 55,4 Mio. neue Aktien zu 5,42 $, etwa 300 Mio. $ brutto, Abschluss voraussichtlich am 15.12.",
-   "gegenargument": "Das Geld verlängert die Reichweite deutlich; der Kurs hat mit dem Rückgang auf 5,41 $ bereits reagiert."
+   "kernaussage": "Rekordtief nach der Kapitalerhöhung; Umsatz der letzten zwölf Monate 16,2 Mio. $.",
+   "gegenargument": "Automatisierter Bericht ohne neuen fundamentalen Auslöser."
   },
   {
    "url": "https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results",
-   "titel": "USA Rare Earth: Ergebnisse 3. Quartal 2026 (Unternehmensmitteilung)",
+   "titel": "USA Rare Earth: Ergebnisse 3. Quartal 2026 (Unternehmensmitteilung) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 8,
@@ -186,7 +189,7 @@
   },
   {
    "url": "https://finviz.com/news/359270/usa-rare-earth-finalizes-definitive-agreements-with-us-department-of-commerce-unlocking-access-to-up-to-16-billion-to-advance-the-leading-rare-earth-value-chain",
-   "titel": "USA Rare Earth: verbindliche Verträge mit dem Handelsministerium (3.6.2026)",
+   "titel": "USA Rare Earth: verbindliche Verträge mit dem Handelsministerium (3.6.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 8,
@@ -198,12 +201,7 @@
   }
  ],
  "negativ_suche": [
-  "USA Rare Earth USAR third quarter 2026 results cash balance net loss 2027 capital plan Serra Verde shares outstanding dilution Pentagon waiver Chinese rare earths December 2026",
-  "USA Rare Earth $300 million public offering $5.42 December 14 2026 8-K shares cash CHIPS funding definitive agreement"
+  "USA Rare Earth USAR stock falls December 15 2026 offering closes analyst downgrade short seller lawsuit"
  ],
- "tipp_pruefung": {
-  "these_status": "unbestaetigt",
-  "kommentar": "Teilweise richtig, aber überholt: Die 1,6 Mrd. $ sind seit 3.6.2026 vertraglich vereinbart, jedoch nur als Höchstbetrag (bis 277 Mio. $ Zuschuss, bis 1,3 Mrd. $ Kredit) und abhängig von Meilensteinen. Die Kapitalerhöhung ist belegt. Nicht bestätigt sind die Beteiligung von ‚rund 10 %‘ (16,1 Mio. Aktien wären nur etwa 4 %, mit Optionsscheinen rund 8 %, geschätzt), die 1,2 Mrd. $ rechnerische Barmittel und das 650-Mio.-Programm 2027. Dass Aktionäre davon profitieren, ist bisher nicht belegt."
- },
- "selbstkritik": "Die Aktienzahl nach der Kapitalerhöhung (rund 430 Mio.) ist aus Börsenwert und Kurs geschätzt; enthält das Dashboard die neuen Aktien schon, wären es nur etwa 375 Mio. Die zweite Tippquelle (startupfortune.com) war nicht abrufbar, daher sind Plan 2027 und Pentagon-Ausnahmen ungeprüft. Eine Suchtreffer-Überschrift nennt rutschende Zeitpläne und ein nicht bestätigtes EBITDA-Ziel 2027; den Artikel habe ich nicht gelesen. Ob bisher staatliches Geld geflossen ist, ist offen. Umsatz- und Bewertungsannahmen sind grobe Schätzungen."
+ "selbstkritik": "Die Aktienzahl (rund 430 Mio.) ist aus Börsenwert und Kurs geschätzt. Im Cash-Rückgang seit September können einmalige Zahlungen (Investitionen, Zukäufe) stecken; meine Reichweite von 14–20 Monaten ist deshalb grob. Umsatz- und Bewertungsannahmen sind Schätzungen."
 }

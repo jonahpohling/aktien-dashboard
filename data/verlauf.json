@@ -5662,6 +5662,741 @@
    "price": 19.02,
    "ma200": 30.65,
    "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NVDA",
+   "price": 119.22,
+   "ma200": 199.65,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "PLTR",
+   "price": 177.96,
+   "ma200": 157.04,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AMD",
+   "price": 415.79,
+   "ma200": 446.85,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AVGO",
+   "price": 349.95,
+   "ma200": 367.2,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TSM",
+   "price": 317.41,
+   "ma200": 402.22,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "MSFT",
+   "price": 422.28,
+   "ma200": 448.82,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AAPL",
+   "price": 327.68,
+   "ma200": 309.31,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "GOOGL",
+   "price": 262.57,
+   "ma200": 334.8,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AMZN",
+   "price": 250.87,
+   "ma200": 248.85,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "META",
+   "price": 657.72,
+   "ma200": 627.49,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NEE",
+   "price": 79.2,
+   "ma200": 86.71,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "FSLR",
+   "price": 138.19,
+   "ma200": 205.29,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ENPH",
+   "price": 19.69,
+   "ma200": 37.93,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "GEV",
+   "price": 706.16,
+   "ma200": 945.92,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CEG",
+   "price": 242.28,
+   "ma200": 274.54,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LLY",
+   "price": 1347.48,
+   "ma200": 1144.99,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ISRG",
+   "price": 401.79,
+   "ma200": 421.89,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NVO",
+   "price": 39.89,
+   "ma200": 42.54,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ABBV",
+   "price": 280.53,
+   "ma200": 247.25,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "VRTX",
+   "price": 519.85,
+   "ma200": 489.44,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CRWD",
+   "price": 231.75,
+   "ma200": 186.45,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "PANW",
+   "price": 439.64,
+   "ma200": 301.01,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "FTNT",
+   "price": 171.6,
+   "ma200": 137.57,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NET",
+   "price": 343.54,
+   "ma200": 267.53,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "S",
+   "price": 31.83,
+   "ma200": 19.51,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LMT",
+   "price": 588.22,
+   "ma200": 565.09,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RTX",
+   "price": 199.65,
+   "ma200": 195.31,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NOC",
+   "price": 558.41,
+   "ma200": 570.17,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "GD",
+   "price": 363.65,
+   "ma200": 356.3,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RHM",
+   "price": 834.3,
+   "ma200": 1125.58,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "HAG",
+   "price": 94.14,
+   "ma200": 80.42,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "R3NK",
+   "price": 36.95,
+   "ma200": 44.87,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "MP",
+   "price": 33.18,
+   "ma200": 51.34,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "USAR",
+   "price": 4.69,
+   "ma200": 16.75,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "UUUU",
+   "price": 5.19,
+   "ma200": 13.81,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ALOY",
+   "price": 3.5,
+   "ma200": 9.89,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LEU",
+   "price": 69.77,
+   "ma200": 160.02,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "OKLO",
+   "price": 18.23,
+   "ma200": 45.57,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NXT",
+   "price": 70.25,
+   "ma200": 102.05,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LAES",
+   "price": 4.005,
+   "ma200": 2.6,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ARQQ",
+   "price": 15.75,
+   "ma200": 17.53,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ARM",
+   "price": 156.44,
+   "ma200": 237.37,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "MU",
+   "price": 743.26,
+   "ma200": 794.31,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ASML",
+   "price": 1271.99,
+   "ma200": 1591.82,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ORCL",
+   "price": 108.32,
+   "ma200": 149.46,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CRM",
+   "price": 161.1,
+   "ma200": 197.39,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ADBE",
+   "price": 198.12,
+   "ma200": 243.31,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "VST",
+   "price": 129.42,
+   "ma200": 148.35,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "BEP",
+   "price": 34.81,
+   "ma200": 32.32,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ENR",
+   "price": 123.74,
+   "ma200": 149.53,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "JNJ",
+   "price": 255.67,
+   "ma200": 252.64,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "MRK",
+   "price": 135.94,
+   "ma200": 130.74,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TMO",
+   "price": 662.67,
+   "ma200": 571.13,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ZS",
+   "price": 258.48,
+   "ma200": 174.56,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "OKTA",
+   "price": 206.54,
+   "ma200": 141.99,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CHKP",
+   "price": 168.75,
+   "ma200": 139.08,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LHX",
+   "price": 262.19,
+   "ma200": 292.15,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "HII",
+   "price": 297.95,
+   "ma200": 317.98,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LDOS",
+   "price": 134.86,
+   "ma200": 133.76,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "KTOS",
+   "price": 32.49,
+   "ma200": 53.52,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RCAT",
+   "price": 1.85,
+   "ma200": 8.85,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TKMS",
+   "price": 84.4,
+   "ma200": 82.55,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "GFS",
+   "price": 35.95,
+   "ma200": 54.22,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AZN",
+   "price": 177.31,
+   "ma200": 178.6,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "NVS",
+   "price": 149.45,
+   "ma200": 151.97,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "PFE",
+   "price": 26.59,
+   "ma200": 27.11,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AMGN",
+   "price": 464.08,
+   "ma200": 390.77,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "GILD",
+   "price": 154.43,
+   "ma200": 143.92,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "REGN",
+   "price": 1010.46,
+   "ma200": 768.42,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "BMY",
+   "price": 53.5,
+   "ma200": 60.48,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "BAYN",
+   "price": 56.48,
+   "ma200": 45.25,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RXRX",
+   "price": 2.69,
+   "ma200": 3.39,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "SDGR",
+   "price": 22.67,
+   "ma200": 18.76,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TEM",
+   "price": 54.91,
+   "ma200": 57.87,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "HUT",
+   "price": 54.96,
+   "ma200": 82.57,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "IONQ",
+   "price": 29.76,
+   "ma200": 40.43,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "QBTS",
+   "price": 8.77,
+   "ma200": 17.34,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ALVO",
+   "price": 2.6,
+   "ma200": 4.09,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CNMD",
+   "price": 42.19,
+   "ma200": 42.26,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "IREN",
+   "price": 11.84,
+   "ma200": 39.43,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RGTI",
+   "price": 10.69,
+   "ma200": 15.79,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "FFIV",
+   "price": 410.68,
+   "ma200": 373.18,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LIVN",
+   "price": 97.09,
+   "ma200": 77.15,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TSLA",
+   "price": 366.18,
+   "ma200": 379.6,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "SIE",
+   "price": 252.0,
+   "ma200": 262.19,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ROK",
+   "price": 370.62,
+   "ma200": 424.99,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "EMR",
+   "price": 150.33,
+   "ma200": 148.84,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "TER",
+   "price": 217.92,
+   "ma200": 342.63,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "SYM",
+   "price": 31.94,
+   "ma200": 44.73,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ZBRA",
+   "price": 301.74,
+   "ma200": 291.55,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "CGNX",
+   "price": 45.8,
+   "ma200": 58.29,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "AGLT",
+   "price": 10.72,
+   "ma200": null,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "OUST",
+   "price": 25.5,
+   "ma200": 33.88,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "PRCT",
+   "price": 29.58,
+   "ma200": 22.74,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "SPCX",
+   "price": 149.25,
+   "ma200": null,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RKLB",
+   "price": 57.02,
+   "ma200": 76.41,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ASTS",
+   "price": 22.98,
+   "ma200": 66.75,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "ECHO",
+   "price": 94.64,
+   "ma200": 103.6,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "IRDM",
+   "price": 48.09,
+   "ma200": 43.44,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "VSAT",
+   "price": 64.13,
+   "ma200": 67.43,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "PL",
+   "price": 11.83,
+   "ma200": 24.79,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "FLY",
+   "price": 18.83,
+   "ma200": 26.64,
+   "kind": "Top"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "LUNR",
+   "price": 8.71,
+   "ma200": 18.52,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "RDW",
+   "price": 5.83,
+   "ma200": 10.6,
+   "kind": "Geheimtipp"
+  },
+  {
+   "stand": "2026-12-15",
+   "symbol": "VOYG",
+   "price": 18.74,
+   "ma200": 30.6,
+   "kind": "Geheimtipp"
   }
  ],
  "meta": [

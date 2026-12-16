@@ -3,54 +3,61 @@
  "risikoklasse": "wachstum",
  "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Die Aktie liegt 29 % unter ihrer fallenden 200-Tage-Linie und die Erwartungen sinken; die 17 Bundestagsvorlagen am 16.12. enthalten den entscheidenden Boxer-Großauftrag nicht.",
+ "urteil_kurz": "Noch nicht kaufen: Rheinmetall stabilisiert sich (+4 % am Dienstag), liegt aber weiter 26 % unter der fallenden 200-Tage-Linie, der Cashflow ist negativ, und der entscheidende Boxer-Großauftrag kommt wohl erst im Februar 2027.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 4,
-   "begruendung": "Schluss 14.12.: 801,40 € (−1,2 %), 29,0 % unter der fallenden 200-Tage-Linie (1.129 €, Steigung −7,3 %) und unter der 50-Tage-Linie (877 €). Der Kurs ist am 20-Tage-Hoch von 814 € nicht weitergekommen. Positiv sind steigende Tagestiefs (693 € → 765 € → 771 €); die Wochentiefs fallen aber weiter. In 3 bzw. 6 Monaten 23 bzw. 42 Prozentpunkte schwächer als der Sektor.",
-   "quellen": []
+   "punkte": 5,
+   "begruendung": "Schluss 15.12.: 834,30 € (+4,1 %, stärkster DAX-Wert), damit über dem bisherigen 20-Tage-Hoch von 814 €. Steigende Tagestiefs (693 → 765 → 771 €) sprechen für Stabilisierung. Trotzdem 25,9 % unter der fallenden 200-Tage-Linie (1.126 €, Steigung −7,3 %) und 5 % unter der 50-Tage-Linie (875 €); in 3 bzw. 6 Monaten 17 bzw. 36 Prozentpunkte schwächer als der Sektor.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-15-dezember-2026"
+   ]
   },
   "p2_bewertung": {
    "punkte": 11,
-   "begruendung": "KGV auf den erwarteten Gewinn 18,6 (Dashboard), etwas unter dem Sektor-Median von 19,9. Mit dem Bloomberg-Konsens von 45,85 € Gewinn je Aktie 2027 (aus der Prüfung vom 14.12.) ergibt sich ein KGV von rund 17,5. Das ausgewiesene KGV von 43 zeigt: Der Kurs setzt mehr als eine Verdopplung des Gewinns voraus, und dieser Hochlauf verschiebt sich gerade.",
+   "begruendung": "KGV auf den erwarteten Gewinn 19,3 (Dashboard), in etwa Sektor-Median (19,6). Mit dem Bloomberg-Konsens von 45,85 € Gewinn je Aktie 2027 (aus der Prüfung vom 14.12.) rund 18. Morgan Stanley senkt den Bewertungsmaßstab für Rüstungswerte auf etwa das 20-Fache des Gewinns – das lässt beim heutigen Kurs wenig Spielraum durch eine höhere Bewertung. Das ausgewiesene KGV von 45 zeigt, dass mehr als eine Gewinnverdopplung eingepreist ist.",
    "quellen": [
-    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit"
+    "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-15-dezember-2026"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 10,
-   "begruendung": "Aus der Prüfung vom 14.12.: Umsatz Q3 +32 % auf 3,1 Mrd. €, operatives Ergebnis +62 % auf 553 Mio. €, Auftragsbestand 78 Mrd. € (davon 54 Mrd. € fest). Dagegen stehen zwei Prognosesenkungen 2026, ein gestrichenes Cashflow-Ziel und Vorleistungen für den Boxer-Auftrag „Arminius“ ohne Vertrag. Die Nettoverschuldung ist weiter nicht geprüft.",
+   "punkte": 9,
+   "begruendung": "Aus der Prüfung vom 14.12.: Umsatz Q3 +32 % auf 3,1 Mrd. €, operatives Ergebnis +62 %, Auftragsbestand 78 Mrd. € (davon 54 Mrd. € fest), zwei Prognosesenkungen 2026. Neu: Der freie Cashflow nach neun Monaten war laut Börse Express mit rund −1,7 Mrd. € klar negativ; aktiencheck nennt für den operativen Cashflow nur −82 Mio. € – die Abgrenzung ist nicht geklärt. Nettoverschuldung weiter nicht geprüft.",
    "quellen": [
-    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
-    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele"
+    "https://www.boerse-express.com/news/articles/rheinmetall-aktie-uebergewichten-bleibt-die-ansage-der-bank-972007",
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-halbiert-ziele-gekappt-78-milliarden-im-auftragsbuch"
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 2,
-   "begruendung": "Aus der Prüfung vom 14.12.: Kursziele nach dem Kapitalmarkttag fast durchweg gesenkt (JPMorgan 930 €, Deutsche Bank 1.350 €), Umsatzziel 2030 von rund 45 auf 33–37 Mrd. € gekappt. Eine heutige Suche nach Herabstufungen, Leerverkäufern und neuen Kurszielen brachte nichts erkennbar Neues vom 14.12.; das ist kein Beweis, dass es nichts gibt.",
+   "punkte": 3,
+   "begruendung": "Morgan Stanley bleibt bei Übergewichten und hob Kursziele im Sektor im Schnitt um 7 % an, bevorzugt aber Leonardo; ein konkretes neues Rheinmetall-Ziel fand ich nicht. Die Schätzungen selbst sinken seit November: Umsatzprognose 2026 auf rund 13,2 Mrd. € gekürzt, Ziel 2030 von rund 45 auf 33–37 Mrd. €. Durchschnittsziele schwanken je nach Quelle zwischen 1.151 und 1.326 €.",
    "quellen": [
-    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
-    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele"
+    "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-15-dezember-2026",
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-halbiert-ziele-gekappt-78-milliarden-im-auftragsbuch",
+    "https://www.boerse-express.com/news/articles/rheinmetall-aktie-uebergewichten-bleibt-die-ansage-der-bank-972007"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 7,
-   "begruendung": "Der deutsche Wehretat soll von 108 Mrd. € (2026) auf 157 Mrd. € (2027) steigen (aus der Prüfung vom 14.12.). Gegenwind kommt von Preisprüfungen und den Ukraine-Friedensgesprächen. Deren aktueller Stand konnte heute nicht belegt werden: Der im Dashboard verlinkte Artikel war nicht abrufbar, bekannt ist nur seine Überschrift (Europa will Sanktionen unter Vorbehalt lockern).",
+   "begruendung": "Der deutsche Wehretat soll von 108 Mrd. € (2026) auf 157 Mrd. € (2027) steigen (aus der Prüfung vom 14.12.). Morgan Stanley erwartet für Rüstungswerte 2027 rund 24 % mehr Gewinn je Aktie. Gegenwind: Preisprüfungen, Ukraine-Friedensgespräche und die erwartete EZB-Zinserhöhung am 17.12..",
    "quellen": [
-    "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit"
+    "https://www.boerse-express.com/news/articles/rheinmetall-aktie-uebergewichten-bleibt-die-ansage-der-bank-972007"
    ]
   },
   "p6_ereignisrisiko": {
    "punkte": 6,
-   "begruendung": "Am 16.12. berät der Haushaltsausschuss 17 Bundeswehr-Vorlagen (Tagesordnung, aus der Prüfung vom 14.12.). Rheinmetall könnte bei Lkw 15 t, Wechselladern, Leopard 2 A8 (Kanone) und SMart 155 beteiligt sein; diese Zuordnung ist eine eigene Schlussfolgerung, Beträge sind nicht veröffentlicht. Arminius steht nicht auf der Liste. Schlagzeilen zu den Friedensgesprächen können den Kurs jederzeit in beide Richtungen bewegen.",
+   "begruendung": "Heute ab 14 Uhr berät der Haushaltsausschuss 17 Bundeswehr-Vorlagen (Tagesordnung, frühere Prüfung). Rheinmetall könnte über Lkw, Wechsellader und Leopard 2 A8 beteiligt sein (eigene Schlussfolgerung). Der entscheidende Boxer-Auftrag Arminius fehlt; laut Hartpunkt ist die feste Bestellung im Februar 2027 wahrscheinlich, Rheinmetalls Anteil rund 12,4 Mrd. € plus 2 Mrd. € Service bei 30 % Anzahlung.",
    "quellen": [
-    "https://www.bundestag.de/resource/blob/1244540/to_058.pdf"
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-halbiert-ziele-gekappt-78-milliarden-im-auftragsbuch",
+    "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-15-dezember-2026"
    ]
   },
   "p7_datenlage": {
    "punkte": 8,
-   "begruendung": "Die Tagesordnung (Behörde) und die Kernzahlen (Börsen-Zeitung) sind solide belegt, stammen aber aus der Prüfung vom 14.12.; heute konnte keine Rheinmetall-Quelle neu gelesen werden, deshalb ein Punkt weniger. Lücken: Auftragswerte der 17 Vorlagen, Nettoverschuldung, Leerverkaufsquote, Stand der Friedensgespräche. Nur 57 Tageskurse.",
-   "quellen": []
+   "begruendung": "Tagesordnung und Kernzahlen solide, aber aus früheren Prüfungen; heute nur Börsenportale gelesen, die sich beim Cashflow und beim Durchschnittsziel widersprechen. Lücken: Nettoverschuldung, Leerverkaufsquote, Auftragswerte der 17 Vorlagen.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-halbiert-ziele-gekappt-78-milliarden-im-auftragsbuch",
+    "https://www.boerse-express.com/news/articles/rheinmetall-aktie-uebergewichten-bleibt-die-ansage-der-bank-972007"
+   ]
   }
  },
  "ko_kriterien": [],
@@ -65,19 +72,26 @@
   "Prognose 2026/2027 ohne weitere Abstriche erreicht, Cashflow dreht positiv",
   "Munitionsabrufe ziehen an"
  ],
- "gegenthese": "Mit 78 Mrd. € Auftragsbestand und einem KGV um 18 auf den Gewinn 2027 ist nach der Halbierung viel Pessimismus eingepreist; verschoben wird der Zeitpunkt, nicht der Bedarf. Die steigenden Tagestiefs seit dem 20.11. sprechen für eine Bodenbildung, und eine Arminius-Freigabe im 1. Quartal 2027 könnte den Kurs sprunghaft heben.",
+ "gegenthese": "Mit 78 Mrd. € Auftragsbestand und einem KGV um 18 auf den Gewinn 2027 ist viel Pessimismus eingepreist. Steigende Tiefs und der Ausbruch über 814 € sprechen für eine Bodenbildung; eine Arminius-Freigabe im Februar brächte zudem rund 30 % Anzahlung und könnte den Kurs sprunghaft heben.",
  "kill_kriterien": [
   "Bundestag gibt Arminius frei → volle Neubewertung",
-  "Schlusskurs über 877 € (50-Tage-Linie) → Trend neu prüfen",
+  "Schlusskurs über 875 € (50-Tage-Linie) → Trend neu prüfen, „eingeschränkt“ möglich",
   "Schlusskurs unter 765 € (Tief vom 3.12.) → Stabilisierung gescheitert",
   "Schlusskurs unter 692 € (52-Wochen-Tief) oder dritte Prognosesenkung"
  ],
- "bias_check": "Die lange Liste vom 16.12. klingt nach einem Großereignis, enthält aber keinen Auftrag in Arminius-Größe. Umgekehrt darf die Halbierung des Kurses nicht automatisch zu einem negativen Urteil führen: Der Wert liegt nur knapp unter der Grenze zu „eingeschränkt“.",
+ "bias_check": "Ein starker Tag ist noch keine Wende, und die lange Vorlagenliste von heute klingt größer, als sie für Rheinmetall ist. Umgekehrt darf die Halbierung des Kurses nicht automatisch zu einem negativen Urteil führen: 49 Punkte liegen direkt unter der Grenze.",
+ "dividende": {
+  "hinweis": "Dividende für 2026 nicht geprüft; für das Urteil unwesentlich."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra (Heimatbörse, DAX), Tradegate, L&S; Spread meist unter 0,1 %",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "naechstes_ereignis": {
   "datum": "2026-12-16",
   "typ": "Politik",
   "kurz": "Haushaltsausschuss",
-  "titel": "Haushaltsausschuss: 17 Bundeswehr-Vorlagen, u. a. Leopard 2 A8, Lkw 15 t, Wechsellader, SMart 155 – kein Arminius",
+  "titel": "Haushaltsausschuss: 17 Bundeswehr-Vorlagen, u. a. Leopard 2 A8 – kein Arminius",
   "binaer": false
  },
  "szenarien": [
@@ -89,10 +103,10 @@
     "umsatz_2028_mrd": 17,
     "marge_pct": 16,
     "eps_2028": 36,
-    "aktien_mio": "46,7 (Börsenwert 37,4 Mrd. € / 801,40 €), keine Verwässerung angenommen",
+    "aktien_mio": "46,7 (Börsenwert 38,9 Mrd. € / 834,30 €), keine Verwässerung angenommen",
     "herleitung_eps": "Umsatz × Marge × 62 % (nach Zinsen, Steuern, Minderheiten; Schätzung) / Aktien",
     "multiple": "KGV 13",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Arminius rutscht weiter oder wird gekürzt, dritte Prognosesenkung oder ein Waffenstillstand drückt die Bewertung der Branche.",
    "schaetzung": true
@@ -105,9 +119,9 @@
     "umsatz_2028_mrd": 20,
     "marge_pct": 18.5,
     "eps_2028": 49,
-    "aktien_mio": "46,7",
+    "aktien_mio": "46,7 (Börsenwert 38,9 Mrd. € / 834,30 €), keine Verwässerung angenommen",
     "multiple": "KGV 18",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Arminius kommt im 1. Halbjahr 2027, die neuen Ziele werden erreicht.",
    "schaetzung": true
@@ -120,23 +134,54 @@
     "umsatz_2028_mrd": 23,
     "marge_pct": 20,
     "eps_2028": 61,
-    "aktien_mio": "46,7",
+    "aktien_mio": "46,7 (Börsenwert 38,9 Mrd. € / 834,30 €), keine Verwässerung angenommen",
     "multiple": "KGV 21",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Schnelle Arminius-Freigabe, Munitionsabrufe ziehen an, das Vertrauen kehrt zurück.",
    "schaetzung": true
   }
  ],
- "handelbarkeit": "Xetra (Heimatbörse, DAX), Tradegate, L&S; Spread meist unter 0,1 %",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": {
-  "hinweis": "Dividende für 2026 nicht geprüft; für das Urteil unwesentlich."
- },
  "quellenbewertung": [
   {
+   "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-15-dezember-2026",
+   "titel": "aktiencheck: Warum steigt Rheinmetall heute? (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Morgan Stanley bestätigt Übergewichten, senkt aber den Bewertungsmaßstab der Branche; Schluss 834,30 €.",
+   "gegenargument": "Kein konkretes Kursziel; der Anstieg kann auch Positionierung vor dem Ausschuss sein."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-halbiert-ziele-gekappt-78-milliarden-im-auftragsbuch",
+   "titel": "aktiencheck: Rheinmetall-Analyse, Auftragsbuch und Arminius (Dezember 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Arminius wohl im Februar 2027, Anteil rund 12,4 Mrd. € mit 30 % Anzahlung; Umsatzprognose 2026 auf 13,2 Mrd. € gesenkt.",
+   "gegenargument": "Portal, das sich auf Berichte von Hartpunkt stützt; der Termin kann erneut rutschen."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-uebergewichten-bleibt-die-ansage-der-bank-972007",
+   "titel": "Börse Express: Übergewichten bleibt die Ansage der Bank (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Freier Cashflow nach neun Monaten rund −1,7 Mrd. €; Morgan Stanley erwartet 24 % Gewinnwachstum im Sektor 2027.",
+   "gegenargument": "Cashflow schwankt bei Rüstung stark mit Anzahlungen und kann im 4. Quartal drehen."
+  },
+  {
    "url": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
-   "titel": "Bundestag: Tagesordnung 58. Sitzung Haushaltsausschuss, 16.12.2026",
+   "titel": "Bundestag: Tagesordnung 58. Sitzung Haushaltsausschuss, 16.12.2026 – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
@@ -148,7 +193,7 @@
   },
   {
    "url": "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/beschaffung-patriot-lenkflugkoerper-munition-aufklaerung-6181114",
-   "titel": "BMVg: Haushaltsausschuss billigt sieben Vorhaben (9.12.2026)",
+   "titel": "BMVg: Haushaltsausschuss billigt sieben Vorhaben (9.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 8,
@@ -160,7 +205,7 @@
   },
   {
    "url": "https://www.boersen-zeitung.de/kapitalmaerkte/rheinmetall-kaempft-um-die-glaubwuerdigkeit",
-   "titel": "Börsen-Zeitung: Rheinmetall kämpft um die Glaubwürdigkeit (10.12.2026)",
+   "titel": "Börsen-Zeitung: Rheinmetall kämpft um die Glaubwürdigkeit (10.12.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 8,
@@ -171,20 +216,8 @@
    "gegenargument": "Ein Konsensziel 43 % über dem Kurs zeigt, wie viel Erholung Analysten für möglich halten – Konsensziele hinken aber Kursrutschen hinterher."
   },
   {
-   "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-der-woche-kw49-hensoldt-renk-boxer-arminius-kursziele",
-   "titel": "Rheinmetall Aktienanalyse der Woche KW49 (6.12.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Kursziele nach dem Kapitalmarkttag zwischen 930 € (JPMorgan) und 1.350 € (Deutsche Bank); CFO erwartet Arminius-Zustimmung im 1. Quartal 2027; CEO-Aktienkauf ~700.000 € im November.",
-   "gegenargument": "Portal ohne Primärbeleg für den Insiderkauf; Kursziele mehrheitlich gesenkt."
-  },
-  {
    "url": "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/",
-   "titel": "Preisprüfung kann Boxer-Freigabe bis Anfang 2027 verzögern (7.11.2026)",
+   "titel": "Preisprüfung kann Boxer-Freigabe bis Anfang 2027 verzögern (7.11.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 7,
@@ -196,7 +229,7 @@
   },
   {
    "url": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html",
-   "titel": "CNBC: Kapitalmarkttag, Ziele 2030 gesenkt (27.11.2026)",
+   "titel": "CNBC: Kapitalmarkttag, Ziele 2030 gesenkt (27.11.2026) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 2,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 8,
@@ -205,23 +238,10 @@
    "eingepreist": "ja",
    "kernaussage": "Umsatzziel 2030 auf 33–37 Mrd. € gesenkt (zuvor ~45 Mrd. €).",
    "gegenargument": "Vorsichtigere Ziele können glaubwürdiger sein."
-  },
-  {
-   "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-07-bundeswehr-beauftragt-mobile-sanitaetseinrichtungen-bei-rheinmetall",
-   "titel": "Rheinmetall: Bundeswehr beauftragt mobile Sanitätseinrichtungen (7.12.2026)",
-   "quelle_tier": 1,
-   "aussage_typ": "unternehmensaussage",
-   "qualitaet_punkte": 7,
-   "konfidenz": "B",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "Abruf von 16 Role-2B-Sanitätseinrichtungen aus einem Rahmenvertrag, Volumen im höheren dreistelligen Millionenbereich, Lieferung 2029–2034.",
-   "gegenargument": "Kein genauer Betrag, Umsatz erst ab 2029; für den Auftragsbestand von 78 Mrd. € unwesentlich."
   }
  ],
  "negativ_suche": [
-  "Rheinmetall Herabstufung OR Leerverkäufer OR Kursziel gesenkt 14. Dezember 2026 Ukraine Friedensgespräche Waffenstillstand Rüstungsaktien",
-  "Rheinmetall Haushaltsausschuss 16. Dezember 2026 Vorlagen Boxer Arminius Ukraine Friedensgespräche Aktie"
+  "Rheinmetall Aktie 15. Dezember 2026 steigt Grund Haushaltsausschuss Arminius Kursziel Analysten"
  ],
- "selbstkritik": "Das Urteil ist nicht robust: 48 Punkte liegen knapp unter der Grenze von 50. Die Senkung um einen Punkt spiegelt nur die schwächere Frische der Quellen, keine neue schlechte Nachricht. Alle aufgeführten Quellen stammen aus der Prüfung vom 14.12. und wurden heute nicht erneut gelesen. Kein Kill-Kriterium der letzten Prüfung ist erreicht (801,40 € liegt zwischen 765 € und 853 €). Die Gewinnannahmen wurden vereinheitlicht: Im alten Basis- und Bull-Fall passten Umsatz, Marge und Gewinn je Aktie nicht sauber zusammen."
+ "selbstkritik": "Das Urteil ist nicht robust: 49 Punkte liegen einen Punkt unter „eingeschränkt“. Ob heute Vorlagen mit Rheinmetall-Beteiligung bewilligt werden, war beim Schreiben offen. Die beiden Cashflow-Angaben konnte ich nicht auflösen, und die Kursziel-Durchschnitte widersprechen sich."
 }

@@ -3,19 +3,18 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: Arqit setzt rund 1 Mio. $ im Jahr um, kostet an der Börse rund 270 Mio. $, der Kurs ist seit dem 3.12. um 41 % gefallen, und am Donnerstag (17.12.) kommen die Jahreszahlen mit offenem Ausgang.",
+ "urteil_kurz": "Nicht kaufen: Arqit setzt rund 1 Mio. $ im Jahr um, kostet an der Börse rund 270 Mio. $, und der Umsatz ging im letzten Halbjahr zurück. Morgen (17.12.) kommen die Jahreszahlen mit offenem Ausgang.",
  "teilscores": {
   "p1_trend": {
    "punkte": 2,
-   "begruendung": "Schluss 15,31 $ (14.12.) liegt 12,7 % unter der leicht fallenden 200-Tage-Linie (17,53 $, Steigung −0,6 %) und unter der 50-Tage-Linie (16,24 $). Seit dem Spitzenschluss 26,05 $ (3.12.) sieben Verlusttage in Folge (−41 %); keine höheren Tiefs. 3 Monate −16 %, 34 Prozentpunkte schwächer als der Sektor, Volatilität 160 % p. a. (Jahresmittel 130 %). Technisch ist das Muster eines ‚fallenden Messers‘ erfüllt; für das K.-o. fehlt nur ein Beleg für sinkende Analystenschätzungen.",
+   "begruendung": "Schluss 15.12.: 15,75 $ (+2,9 %), der erste Anstieg nach sieben Verlusttagen. Weiter 10,2 % unter der leicht fallenden 200-Tage-Linie (17,53 $) und knapp unter der 50-Tage-Linie (16,08 $); seit dem Spitzenschluss 26,05 $ (3.12.) −40 %. Keine höheren Tiefs, 3 Monate 41 Prozentpunkte schwächer als der Sektor, Volatilität 157 % p. a. Das technische Muster eines ‚fallenden Messers‘ ist erfüllt; für das K.-o. fehlt ein Beleg sinkender Analystenschätzungen.",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 1,
-   "begruendung": "Börsenwert laut Dashboard 0,27 Mrd. $ minus geschätzt ~44 Mio. $ Cash ergibt rund 0,23 Mrd. $ Unternehmenswert bei 0,98–1,0 Mio. $ Umsatz im Geschäftsjahr bis 30.9.2026 – etwa das 230-Fache des Umsatzes. Laut Prüfung vom 14.12. lag der Umsatz im zweiten Halbjahr unter Vorjahr und unter dem ersten Halbjahr. Das Umsatzplus von 105 % im Dashboard ist deshalb kein Beleg für anhaltendes Wachstum.",
+   "begruendung": "Börsenwert laut Dashboard 0,27 Mrd. $ minus geschätzt rund 44 Mio. $ Cash ergibt rund 0,23 Mrd. $ Unternehmenswert bei 0,98–1,0 Mio. $ Jahresumsatz – etwa das 230-Fache. Der Umsatz im 2. Halbjahr (355.000–380.000 $) lag unter dem Vorjahr (463.000 $); das Plus von 105 % im Dashboard ist kein Beleg für anhaltendes Wachstum.",
    "quellen": [
-    "https://quantumcomputingreport.com/arqit-quantum-inc-reports-select-preliminary-fy-2026-financial-results-annual-revenue-tops-975k-nato-contract-win-and-cash-position-reaches-51m/",
-    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm"
+    "https://www.sec.gov/Archives/edgar/data/1859690/000110465926114690/tm2627283d1_ex99-1.htm"
    ]
   },
   "p3_qualitaet_bilanz": {
@@ -30,36 +29,27 @@
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Die heutige Suche brachte keine neue Unternehmensmeldung nach der Terminankündigung vom 4.12. Aus der Prüfung vom 14.12.: SEC-Untersuchung ohne Maßnahmen beendet, NATO-Konsortialvertrag ohne Betrag; dagegen Insiderverkäufe am Spitzentag 3.12. (Direktor Lefebvre 20.302 Aktien zu 30 $, COO Wilder 1.200 zu 25 $) und eine nur über schwache Quellen belegte hohe Leerverkaufsquote. Analystenschätzungen und ihre Richtung habe ich nicht gefunden, deshalb ‚gemischt‘.",
+   "begruendung": "Heute im Original gelesen (6-K vom 8.10.): Ein wesentlicher Vertrag im Nahen Osten bringt wegen geopolitischer Ereignisse keinen Umsatz mehr; dafür sollen drei kleinere Verträge und der NATO-Auftrag (ein Jahr, zwei Optionen, ohne Betrag) 2027 tragen. Aus der Prüfung vom 14.12.: Insiderverkäufe am Spitzentag 3.12. Keine Analystenschätzungen gefunden, deshalb ‚gemischt‘.",
    "quellen": [
-    "https://www.stocktitan.net/sec-filings/ARQQ",
-    "https://finimize.com/content/arqq-asset-snapshot",
-    "https://www.itiger.com/news/2688716467",
-    "https://curvedtrading.com/stocks/arqq/",
-    "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et"
+    "https://www.sec.gov/Archives/edgar/data/1859690/000110465926114690/tm2627283d1_ex99-1.htm"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Der Umstieg auf quantensichere Verschlüsselung hat echte Fristen (bis etwa 2028–2031, aus der Prüfung vom 14.12.), wird aber großteils über frei verfügbare NIST-Standards in Produkten großer Anbieter umgesetzt. Am 14.12. stieg SEALSQ knapp 18 %, Arqit fiel dagegen um 5,7 % – die Themenfantasie trägt Arqit derzeit nicht. Nach der Fed-Zinserhöhung leiden Verlustwerte; für Euro-Anleger kommt das Dollar-Risiko hinzu.",
-   "quellen": [
-    "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
-    "https://www.itiger.com/news/2688716467"
-   ]
+   "begruendung": "Der Umstieg auf quantensichere Verschlüsselung hat echte Fristen, wird aber großteils über frei verfügbare Standards in Produkten großer Anbieter umgesetzt. Am 15.12. stiegen Quantenwerte (IonQ, Rigetti), Arqit nur moderat. Nach der Fed-Zinserhöhung leiden Verlustwerte; dazu kommt das Dollar-Risiko.",
+   "quellen": []
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Heute an der Unternehmensmitteilung geprüft: Ergebnisse des Geschäftsjahres 2026 am Donnerstag, 17.12.2026, Telefonkonferenz 11:00 Uhr New York (17:00 Uhr MEZ) mit CEO Leaver und CFO Russell – in 2 Handelstagen. Die Uhrzeit der Veröffentlichung und ein Ausblick werden nicht genannt. Risiko: Verlust und Cash-Verbrauch werden erstmals vollständig sichtbar, ein Hinweis zur Unternehmensfortführung oder neue Aktienverkäufe direkt danach sind möglich.",
-   "quellen": [
-    "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et"
-   ]
+   "begruendung": "Jahreszahlen morgen, 17.12., Telefonkonferenz 17:00 Uhr MEZ (Unternehmensmitteilung, frühere Prüfung). Verlust und Cash-Verbrauch werden erstmals vollständig sichtbar; ein Hinweis zur Unternehmensfortführung oder neue Aktienverkäufe danach sind möglich.",
+   "quellen": []
   },
   "p7_datenlage": {
    "punkte": 7,
-   "begruendung": "Termin heute bestätigt. Umsatz, Cash und Aktienzahl (Mai) stammen aus Pflichtmitteilungen, wurden aber heute nicht erneut gelesen (Stand Prüfung 14.12.) und sind vorläufig. Verlust, operativer Cashflow, Nutzung des Verkaufsprogramms und aktuelle Aktienzahl fehlen; die Tipp-These stützt sich auf schwache Quellen (Tier 3/4).",
+   "begruendung": "Umsatz und Cash (51 Mio. $ am 30.9.) heute im 6-K nachgelesen, aber vorläufig und ungeprüft. Verlust, Nutzung des Aktienverkaufsprogramms und aktuelle Aktienzahl fehlen; die Tipp-These stützt sich auf schwache Quellen. Kalkine nennt eine widersprüchliche 52-Wochen-Spanne.",
    "quellen": [
-    "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et",
-    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm"
+    "https://www.sec.gov/Archives/edgar/data/1859690/000110465926114690/tm2627283d1_ex99-1.htm",
+    "https://kalkine.com/news/technology/what-is-lifting-arqit-quantum-nasdaqarqq-484-with-full-year-results-still-due-in-december"
    ]
   }
  },
@@ -78,17 +68,25 @@
  ],
  "gegenthese": "Bei nur rund 17–19 Mio. Aktien, ~30 % Leerverkaufsquote und einem Thema mit festen Behördenfristen kann schon ein einzelner Staatsauftrag oder eine starke Telefonkonferenz den Kurs vervielfachen. Mit rund 44 Mio. $ Cash ist kurzfristig kein Insolvenzdruck da, und die SEC-Altlast ist erledigt.",
  "kill_kriterien": [
-  "Jahreszahlen am 17.12. mit Umsatzausblick über 5 Mio. $ für GJ27 oder Auftrag mit Betrag > 5 Mio. $ → Neubewertung nach oben",
+  "Jahreszahlen am 17.12. mit Umsatzausblick über 5 Mio. $ für GJ27 oder Auftrag mit Betrag über 5 Mio. $ → Neubewertung nach oben",
   "Neue Kapitalerhöhung oder Aktienverkäufe > 10 % der Aktien → noch negativer",
-  "Schlusskurs unter 14,02 $ (Wochentief Oktober, 8 % unter heute) → Abwärtstrend bestätigt",
+  "Schlusskurs unter 14,02 $ (Wochentief Oktober) → Abwärtstrend bestätigt",
   "Cash-Reichweite unter 12 Monate oder Hinweis auf gefährdete Fortführung im Jahresabschluss → K.-o."
  ],
- "bias_check": "Kein Kill-Kriterium der letzten Prüfung ist erreicht (15,31 $ liegt über 14,02 $; keine Kapitalmaßnahme gefunden, Zahlen stehen aus). Das Urteil ist nicht nur vom jüngsten Kursrutsch getrieben: Auch beim Spitzenkurs sprach die Bewertung dagegen. Umgekehrt ist ein Kursrutsch von 41 % kein Argument für ‚billig‘, solange der Umsatz bei 1 Mio. $ liegt.",
+ "bias_check": "Das Urteil ist nicht nur vom Kursrutsch getrieben: Auch beim Spitzenkurs sprach die Bewertung dagegen. Umgekehrt sind −40 % kein Argument für ‚billig‘, solange der Umsatz bei 1 Mio. $ liegt.",
+ "dividende": null,
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Der Aufruf von NSA und acht Techkonzernen ist bestätigt (Prüfung vom 14.12.). Dass Arqit daran verdient, belegt weiterhin keine Primärquelle: Der Umsatz sank im letzten Halbjahr, ein wichtiger Vertrag fiel aus. Die Jahreszahlen morgen sind der nächste echte Test."
+ },
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Deutsche Handelsplätze (Tradegate, L&S) nicht geprüft; Spread vermutlich deutlich über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "naechstes_ereignis": {
   "datum": "2026-12-17",
   "typ": "Quartalszahlen",
   "kurz": "Jahreszahlen",
-  "titel": "Ergebnisse Geschäftsjahr 2026 mit Telefonkonferenz, 11:00 Uhr New York / 17:00 Uhr MEZ (Unternehmensmitteilung)",
+  "titel": "Arqit: Ergebnisse Geschäftsjahr 2026, Telefonkonferenz 17:00 Uhr MEZ",
   "binaer": false
  },
  "szenarien": [
@@ -103,10 +101,12 @@
     "aktien_mio": 26,
     "verwaesserung": "+45 % ggü. ~18 Mio. (Schätzung)",
     "rechnung": "1,0×20 + 12 = 32 Mio. $ / 26 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Umsatz stagniert, Cash schmilzt, große Kapitalerhöhung zu tiefen Kursen.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 1.2,
+   "kursziel_eur": 1.12
   },
   {
    "name": "bear",
@@ -119,10 +119,12 @@
     "aktien_mio": 22,
     "verwaesserung": "+22 %",
     "rechnung": "2×40 + 25 = 105 Mio. $ / 22 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Umsatz wächst langsam, Hype verfliegt, weitere ATM-Verkäufe.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 4.8,
+   "kursziel_eur": 4.46
   },
   {
    "name": "base",
@@ -135,10 +137,12 @@
     "aktien_mio": 21,
     "verwaesserung": "+17 %",
     "rechnung": "3,5×60 + 35 = 245 Mio. $ / 21 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Einige neue Verträge (NATO, Partnerprogramm), Bewertung bleibt sehr hoch, aber Verwässerung drückt den Kurs.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 11.7,
+   "kursziel_eur": 10.88
   },
   {
    "name": "bull",
@@ -151,20 +155,42 @@
     "aktien_mio": 22,
     "verwaesserung": "+22 % (Kapitalaufnahme zu hohen Kursen)",
     "rechnung": "8×80 + 55 = 695 Mio. $ / 22 Mio. Aktien",
-    "eurusd": 1.0754
+    "eurusd": 1.0743
    },
    "ausloeser": "Durchbruch bei Staatsaufträgen, neue Post-Quanten-Euphorie, Short-Eindeckung.",
-   "schaetzung": true
+   "schaetzung": true,
+   "kursziel_usd": 31.5,
+   "kursziel_eur": 29.29
   }
  ],
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Deutsche Handelsplätze (Tradegate, L&S) nicht geprüft; Spread vermutlich deutlich über 1 % – nur zu US-Handelszeiten (15:30–22:00) ordern",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": null,
  "quellenbewertung": [
   {
+   "url": "https://www.sec.gov/Archives/edgar/data/1859690/000110465926114690/tm2627283d1_ex99-1.htm",
+   "titel": "Arqit 6-K: vorläufige Zahlen GJ 2026 (8.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz GJ 2026 0,975–1,0 Mio. $, 2. Halbjahr unter Vorjahr, Cash rund 51 Mio. $; ein wesentlicher Nahost-Vertrag fällt aus.",
+   "gegenargument": "Vorläufig und ungeprüft; drei neue Verträge können 2027 mehr Umsatz bringen."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/what-is-lifting-arqit-quantum-nasdaqarqq-484-with-full-year-results-still-due-in-december",
+   "titel": "Kalkine: Arqit steigt vor den Jahreszahlen (10.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Börsenwert rund das 330-Fache des Jahresumsatzes; kein Auslöser für den Anstieg.",
+   "gegenargument": "Automatisierter Text mit fehlerhafter Kursspanne."
+  },
+  {
    "url": "https://finviz.com/news/430259/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-am-et",
-   "titel": "Arqit setzt Telefonkonferenz GJ26 auf 17.12.2026, 11:00 ET (GlobeNewswire, 4.12.)",
+   "titel": "Arqit setzt Telefonkonferenz GJ26 auf 17.12.2026, 11:00 ET (GlobeNewswire, 4.12.) – aus der Prüfung vom 15.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 8,
@@ -173,18 +199,6 @@
    "eingepreist": "unklar",
    "kernaussage": "Jahreszahlen für das am 30.9. beendete Geschäftsjahr und Konferenz am Donnerstag, 17.12., mit CEO Leaver und CFO Russell.",
    "gegenargument": "Ob die Zahlen vor- oder nachbörslich kommen, steht nicht in der Mitteilung."
-  },
-  {
-   "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926114690/tm2627283d1_ex99-1.htm",
-   "titel": "Arqit: vorläufige Zahlen GJ 2026 (6-K, 8.10.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 1,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 7,
-   "konfidenz": "B",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Jahresumsatz nur 0,98–1,0 Mio. $, H2 unter Vorjahr, Cash rund 51 Mio. $, Nahost-Kunde weggefallen.",
-   "gegenargument": "Vorläufig und ungeprüft; Verlust und Cashflow fehlen."
   },
   {
    "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926064890/arqq-20260331xex99d1.htm",
@@ -197,18 +211,6 @@
    "eingepreist": "ja",
    "kernaussage": "H1-Umsatz 0,62 Mio. $, Cash 28,9 Mio. $ am 31.3., Betriebskosten ~2,6 Mio. $ im Monat.",
    "gegenargument": "Älter; der Cash-Anstieg seither deutet auf Kapitalbeschaffung hin, die dort nicht steht."
-  },
-  {
-   "url": "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-064893/tm2614330d2_424b3.htm",
-   "titel": "Prospektnachtrag 424B3 (21.5.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 1,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 8,
-   "konfidenz": "B",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "17,40 Mio. Aktien am 19.5.2026, dazu 6,58 Mio. Aktien aus ausübbaren Optionsscheinen; Wiederverkauf von bis zu 4,7 Mio. Aktien durch Altaktionäre registriert.",
-   "gegenargument": "Stand Mai; seither vermutlich weitere Aktien aus dem ATM-Programm."
   },
   {
    "url": "https://www.stocktitan.net/sec-filings/ARQQ/424b5-arqit-quantum-inc-prospectus-supplement-debt-securities-3be074600946.html",
@@ -235,18 +237,6 @@
    "gegenargument": "Kleine Mengen im Verhältnis zum Bestand (Lefebvre hält weiter ~8,9 Mio. Aktien indirekt)."
   },
   {
-   "url": "https://finimize.com/content/arqq-asset-snapshot",
-   "titel": "Finimize: Arqits Hoffnungen eilen den Umsätzen voraus (Stand 4.12.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 3,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Bewertung beim rund 400-Fachen des Umsatzes (bei 27 $), Short-Quote Mitte November knapp 30 % des Streubesitzes, Kapitalbedarf wahrscheinlich.",
-   "gegenargument": "Short-Quote ohne Primärbeleg; bei hoher Short-Quote sind auch Eindeckungsrallys möglich."
-  },
-  {
    "url": "https://www.itiger.com/news/2688716467",
    "titel": "Arqit startet Partnerprogramm mit Cyber-Beratern (GlobeNewswire, 1.12.2026) – übernommen aus der Prüfung vom 14.12.2026",
    "quelle_tier": 1,
@@ -269,26 +259,10 @@
    "eingepreist": "ja",
    "kernaussage": "NSA, CISA und acht Konzerne drängen auf NIST-Post-Quanten-Standards bis etwa 2031; keine akute, breite Bedrohung.",
    "gegenargument": "Arqit wird nicht genannt; die Umsetzung übernehmen vor allem große Plattformen."
-  },
-  {
-   "url": "https://curvedtrading.com/stocks/arqq/",
-   "titel": "curvedtrading: ARQQ Leihgebühr und Short-Interest (Stand 11./12.12.2026) – übernommen aus der Prüfung vom 14.12.2026",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 4,
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "unklar",
-   "kernaussage": "Short-Interest rund 2,0 Mio. Aktien (30.11.), Leihgebühr 27,6 % p. a., kaum Leihaktien verfügbar.",
-   "gegenargument": "Aktienzahl auf der Seite veraltet (Dez. 2025), Prozentangaben daher unzuverlässig; nur Warnsignal."
   }
  ],
  "negativ_suche": [
-  "Arqit Quantum ARQQ December 2026 fiscal year results December 17 conference call offering OR dilution OR short seller OR lawsuit OR contract"
+  "Arqit Quantum ARQQ December 2026 fiscal year results offering ATM dilution short interest"
  ],
- "tipp_pruefung": {
-  "these_status": "unbestaetigt",
-  "kommentar": "Der Aufruf von NSA und acht Techkonzernen ist über AP/PBS bestätigt (aus der Prüfung vom 14.12.). Dass Arqit daran verdient, belegt weiterhin keine Primärquelle und kein Qualitätsmedium. Der Kurssprung vom 3.12. (26,05 $) ist bei 15,31 $ großteils wieder abgegeben, Insider verkauften am Spitzentag, der Umsatz liegt bei rund 1 Mio. $ im Jahr. Die Jahreszahlen am 17.12. sind der nächste echte Test."
- },
- "selbstkritik": "Heute nur eine Suche und der Abruf der Terminmitteilung (gespeicherte Kopie vom 14.12.); alle Finanzdaten sind aus der Prüfung vom 14.12. übernommen. Aktuelle Aktienzahl, Nutzung des Verkaufsprogramms und Schätzungsrevisionen sind offen, Cash ist fortgeschrieben. Nach dem 17.12. muss neu geprüft werden. Aus der heutigen Suche blieb ein Kalkine-Artikel über einen Kursrückgang ungelesen."
+ "selbstkritik": "Aktuelle Aktienzahl, Nutzung des Verkaufsprogramms und Schätzungsrevisionen sind offen; Cash ist fortgeschrieben. Nach den Zahlen morgen muss neu geprüft werden."
 }

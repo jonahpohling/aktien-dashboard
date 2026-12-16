@@ -1,66 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-14",
-   "zeit": "",
-   "typ": "Konjunktur",
-   "titel": "Deutschland: ifo-Konjunkturprognose (Winter)",
-   "symbol": "",
-   "hinweis": "Neue Wachstums- und Inflationsprognose des ifo-Instituts; Uhrzeit laut Quellen 10:30 Uhr bzw. offen.",
-   "quelle_titel": "finanzen.net: Tagesvorschau 12. bis 14. Dezember",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-samstag-12-bis-montag-14-dezember-vorlaeufige-fassung-16113991"
-  },
-  {
-   "datum": "2026-12-14",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA: Ausschuss des Weißen Hauses zu Fed-Gouverneurin Lisa Cook",
-   "symbol": "",
-   "hinweis": "Kann die Debatte um die Unabhängigkeit der US-Notenbank neu anfachen.",
-   "quelle_titel": "finanzen.net: Tagesvorschau 12. bis 14. Dezember",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-samstag-12-bis-montag-14-dezember-vorlaeufige-fassung-16113991"
-  },
-  {
-   "datum": "2026-12-14",
-   "zeit": "22:00",
-   "typ": "Quartalszahlen",
-   "titel": "Oracle: Quartalszahlen",
-   "symbol": "ORCL",
-   "hinweis": "Veröffentlicht: Umsatz +38 % auf 22,1 Mrd. $, Cloud-Infrastruktur +146 % auf 10 Mrd. $; freier Cashflow −24,4 Mrd. $.",
-   "quelle_titel": "Motley Fool: Oracle's AI Revenue Surges 146%",
-   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Quartalszahlen",
-   "titel": "Pfizer: Prognose für das Geschäftsjahr 2027 (Telefonkonferenz mit Analysten)",
-   "symbol": "PFE",
-   "hinweis": "Jahresausblick; im Fokus Patentabläufe und Preisdeal mit der US-Regierung.",
-   "quelle_titel": "Pfizer: Webcast of December 15 Conference Call to Provide Full-Year 2027 Guidance",
-   "quelle_url": "https://pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "EU: Abstimmung über die Zulassung von Teslas Fahrassistenz",
-   "symbol": "TSLA",
-   "hinweis": "Könnte den Weg für Teslas Fahrassistenten (FSD) in Europa ebnen; Uhrzeit nicht genannt.",
-   "quelle_titel": "Invezz: Why Tesla shares are up 5% on Monday?",
-   "quelle_url": "https://invezz.com/news/2026/12/14/why-tesla-shares-are-up-5-on-monday/"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA/China: Trump empfängt Xi Jinping in Mar-a-Lago",
-   "symbol": "",
-   "hinweis": "Abendessen; mögliche Signale zu Zöllen und Chip-Exporten. Uhrzeit nicht genannt.",
-   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
-   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-  },
-  {
    "datum": "2026-12-15",
    "zeit": "11:00",
    "typ": "Konjunktur",
@@ -76,9 +16,39 @@
    "typ": "Konjunktur",
    "titel": "USA: Erzeugerpreise (PPI) für November",
    "symbol": "",
-   "hinweis": "Frühindikator für die Verbraucherpreise.",
-   "quelle_titel": "BLS: Release Schedule December 2026",
-   "quelle_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+   "hinweis": "Veröffentlicht: −0,1 % im November wegen niedrigerer Energiekosten; der zugrunde liegende Preisdruck nahm aber weiter zu.",
+   "quelle_titel": "Yahoo Finance: Börse am Mittag, 15.12.2026",
+   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Quartalszahlen",
+   "titel": "Pfizer: Prognose für das Geschäftsjahr 2027 (Telefonkonferenz mit Analysten)",
+   "symbol": "PFE",
+   "hinweis": "Veröffentlicht: Umsatz 2027 von 58–61 Mrd. $ und bereinigter Gewinn je Aktie von 2,70–2,90 $ erwartet, weniger als 2026; die Aktie schloss 4,9 % tiefer.",
+   "quelle_titel": "Motley Fool: Pfizer fällt nach Prognose für 2027 (15.12.2026)",
+   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "EU: Abstimmung über die Zulassung von Teslas Fahrassistenz",
+   "symbol": "TSLA",
+   "hinweis": "Laut Medienbericht vom 15.12. gab es Rückhalt aus der EU für die Einführung; die Aktie stieg vorbörslich rund 2 %.",
+   "quelle_titel": "Yahoo Finance: US-Börsen am 15.12.2026",
+   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA/China: Trump empfängt Xi Jinping in Mar-a-Lago",
+   "symbol": "",
+   "hinweis": "Abendessen; mögliche Signale zu Zöllen und Chip-Exporten. Uhrzeit nicht genannt.",
+   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
+   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
   },
   {
    "datum": "2026-12-15",
@@ -92,21 +62,11 @@
   },
   {
    "datum": "2026-12-16",
-   "zeit": "",
-   "typ": "Konjunktur",
-   "titel": "Eurozone/USA: Einkaufsmanagerindizes (Schnellschätzung) für Dezember",
-   "symbol": "",
-   "hinweis": "Erste Stimmungsdaten aus Industrie und Dienstleistungen für Dezember.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-16",
    "zeit": "14:00",
    "typ": "Politik",
    "titel": "Bundestag: Haushaltsausschuss berät 17 Bundeswehr-Vorlagen",
    "symbol": "",
-   "hinweis": "Je über 25 Mio. €, darunter Kampfpanzer Leopard 2 A8, Gefechtsraketen und Panzerabwehrminen; die Tagesordnung nennt keine Beträge.",
+   "hinweis": "Je über 25 Mio. €, darunter Kampfpanzer Leopard 2 A8, Gefechtsraketen und Panzerabwehrminen; ein früherer Bericht vom 11.12. nannte noch 14 Vorlagen. Beträge sind nicht genannt.",
    "quelle_titel": "aktiencheck.de: Haushaltsausschuss – 17 Bundeswehr-Vorlagen am Mittwoch",
    "quelle_url": "https://aktiencheck.de/artikel/haushaltsausschuss-17-bundeswehr-vorlagen-am-mittwoch-darunter-leopard-2-a8-was"
   },
@@ -132,6 +92,16 @@
   },
   {
    "datum": "2026-12-16",
+   "zeit": "",
+   "typ": "Konjunktur",
+   "titel": "Eurozone/USA: Einkaufsmanagerindizes (Schnellschätzung) für Dezember",
+   "symbol": "",
+   "hinweis": "Erste Stimmungsdaten aus Industrie und Dienstleistungen für Dezember.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
+  },
+  {
+   "datum": "2026-12-16",
    "zeit": "nach US-Börsenschluss",
    "typ": "Markt",
    "titel": "Lennar: Quartalszahlen (Konjunktur-Signal)",
@@ -139,16 +109,6 @@
    "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau.",
    "quelle_titel": "CM Elite: Earnings calendar",
    "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "",
-   "typ": "Notenbank",
-   "titel": "Bank of England: Zinsentscheid",
-   "symbol": "",
-   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
   },
   {
    "datum": "2026-12-17",
@@ -189,6 +149,16 @@
    "hinweis": "Senatoren fordern von ihm, Exportlizenzen für Nvidia-KI-Chips zurückzunehmen.",
    "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
    "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+  },
+  {
+   "datum": "2026-12-17",
+   "zeit": "",
+   "typ": "Notenbank",
+   "titel": "Bank of England: Zinsentscheid",
+   "symbol": "",
+   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
+   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
+   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
   },
   {
    "datum": "2026-12-17",
@@ -262,16 +232,6 @@
   },
   {
    "datum": "2026-12-23",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
-   "symbol": "GILD",
-   "hinweis": "PDUFA-Termin; eine Zulassung wäre ein wichtiger Baustein für Gileads Krebsgeschäft.",
-   "quelle_titel": "Prime Therapeutics: FDA decisions expected December 2026",
-   "quelle_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
-  },
-  {
-   "datum": "2026-12-23",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: PCE-Preisindex für November",
@@ -279,6 +239,16 @@
    "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
    "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
    "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
+   "symbol": "GILD",
+   "hinweis": "PDUFA-Termin; eine Zulassung wäre ein wichtiger Baustein für Gileads Krebsgeschäft.",
+   "quelle_titel": "Prime Therapeutics: FDA decisions expected December 2026",
+   "quelle_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
   },
   {
    "datum": "2026-12-30",
@@ -342,16 +312,6 @@
   },
   {
    "datum": "2027-01-14",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "JPMorgan und Wells Fargo: Quartalszahlen (Start der US-Berichtssaison)",
-   "symbol": "",
-   "hinweis": "Keine beobachteten Werte, aber Auftakt der Berichtssaison zum 4. Quartal; Uhrzeit nicht genannt.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
-   "datum": "2027-01-14",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Erzeugerpreise (PPI) für Dezember",
@@ -359,12 +319,22 @@
    "hinweis": "",
    "quelle_titel": "BLS: Release Schedule January 2027",
    "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "datum": "2027-01-14",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "JPMorgan und Wells Fargo: Quartalszahlen (Start der US-Berichtssaison)",
+   "symbol": "",
+   "hinweis": "Keine beobachteten Werte, aber Auftakt der Berichtssaison zum 4. Quartal; Uhrzeit nicht genannt.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "15.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "16.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }
