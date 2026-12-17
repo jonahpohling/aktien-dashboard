@@ -1,0 +1,332 @@
+{
+ "symbol": "TKMS",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens kleine Position und nicht überstürzt: Citi rät nicht mehr zum Kauf, weil die Aktie schon viel Gutes einpreist. Das Auftragsbuch (24,6 Mrd. €) ist unverändert stark, doch die Aktie kostet das 30-Fache des erwarteten Gewinns, ist unter ihre 200-Tage-Linie gefallen und der Kanada-Auftrag ist nicht unterschrieben.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 16.12.: 79,70 € (−5,6 % gegenüber 84,40 €), mehr als das Doppelte einer normalen Tagesschwankung (2,7 %). Damit unter die 50-Tage-Linie (81,01 €) und unter die leicht fallende 200-Tage-Linie (82,55 €) gerutscht, auch unter das Tief vom 8.12. (80,60 €). Wochentiefs fallen (80,30 → 75,10 → 71,40 €). In 6 Monaten noch 4 Prozentpunkte besser als der Sektor.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "KGV 47,8, auf den erwarteten Gewinn 30,1 gegenüber 19,1 im Sektor-Median – der Aufschlag bleibt bei über 50 %. Unternehmenswert rund 4,1 Mrd. € (5,06 Mrd. € Börsenwert minus rund 1,0 Mrd. € geschätztes Netto-Cash), etwa das 20-Fache des für 2026/27 geschätzten Betriebsgewinns von 200 Mio. €. Citi sieht die Chancen und Risiken bei diesem Preis ausgewogen, behält aber 100 € als Ziel.",
+   "quellen": [
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+    "https://aktiencheck.de/artikel/tkms-aktie-prognose-citi-streicht-das-kaufvotum-haelt-aber-an-100-euro-fest",
+    "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Aus der Prüfung vom 14.12., keine neuen Zahlen: 2025/26 Umsatz 2.697 Mio. € (+24 %), bereinigtes EBIT 176 Mio. € (Marge 6,5 %), Auftragsbestand 24,6 Mrd. €, freier Cashflow 304 Mio. €. Netto-Finanzposition 975 Mio. € (31.3.2026), großteils Anzahlungen von Kunden. Schwächen: niedrige Marge und Abhängigkeit von wenigen Staatsaufträgen.",
+   "quellen": [
+    "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/",
+    "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Citi (Charles Armitage) senkte am 16.12. von Kaufen auf Neutral, Ziel unverändert 100 €; Grund ist die Bewertung, nicht ein Problem im Geschäft. Bevorzugt wird nun Renk. Deutsche Bank und Bernstein bleiben laut aktiencheck bei Kaufen mit 115 €, MPCM bei Halten mit 82 €. Ausblick 2026/27: nur 2–5 % mehr Umsatz. Gesenkte Gewinnschätzungen habe ich nicht gefunden → „gemischt“.",
+   "quellen": [
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+    "https://aktiencheck.de/artikel/tkms-aktie-prognose-citi-streicht-das-kaufvotum-haelt-aber-an-100-euro-fest"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Die Rüstungsausgaben in Deutschland steigen, aber der Sektor verliert an der Börse: Am 16.12. gaben auch Renk, Hensoldt und Rheinmetall nach. Unter den 15 an diesem Tag bewilligten Bundeswehr-Vorhaben nennt der Fachbericht TKMS nicht. Kein Währungsrisiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+    "https://suv.report/haushaltsausschuss-billigt-15-beschaffungsvorhaben-darunter-leopard-2-a8-taurus-neo-u-v-m/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Der Kanada-Vertrag über bis zu zwölf U-Boote bleibt die entscheidende Wette: bevorzugter Lieferant seit Juli 2026, Unterschrift laut Firmenchef nun im 1. Quartal 2027 (frühere Prüfung). Scheitern oder Verschiebung träfe den Kurs deutlich. Quartalszahlen voraussichtlich Mitte Februar (Schätzung).",
+   "quellen": [
+    "https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol",
+    "https://www.boersen-zeitung.de/unternehmen-branchen/tkms-protzt-mit-dickem-auftragsbuch"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Die Abstufung ist über zwei Berichte belegt, die aber beide auf derselben Citi-Studie beruhen; die Studie selbst lag nicht vor. Geschäftszahlen aus der Prüfung vom 14.12. Lücken: Netto-Cash zum 30.9.2026, Reihe der Gewinnschätzungen, Leerverkaufsquote, Stand der Kanada-Verhandlungen.",
+   "quellen": [
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+    "https://aktiencheck.de/artikel/tkms-aktie-prognose-citi-streicht-das-kaufvotum-haelt-aber-an-100-euro-fest"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "TKMS ist einer der weltweit führenden Hersteller konventioneller U-Boote (Typ 212CD für Deutschland/Norwegen, möglicherweise Kanada) und jetzt Hauptlieferant der neuen deutschen Fregatten. Burggraben: Technologie für außenluftunabhängige U-Boote, Werftkapazität und politische Nähe; Wettbewerber sind Naval Group, Hanwha Ocean und Saab Kockums. Der Auftragsbestand sichert Auslastung bis weit in die 2030er. Risiken: Werftprojekte sind notorisch anfällig für Verzug und Kostenüberschreitungen bei Festpreisen, die Marge ist niedrig, und 51 % liegen bei Thyssenkrupp, die Kapitalbedarf hat.",
+ "pre_mortem": [
+  "Kanada vergibt den U-Boot-Auftrag doch nicht oder verschiebt ihn um Jahre (Haushalt, Hanwha-Lobby)",
+  "Kostenüberschreitung oder Verzug bei 212CD/MEKO frisst die Marge; Prognose wird gesenkt",
+  "Sektorweite Abwertung von Rüstungswerten (Waffenstillstand Ukraine) plus Platzierung von TKMS-Aktien durch Thyssenkrupp"
+ ],
+ "bull_bedingungen": [
+  "Unterschrift Kanada-Vertrag im 1. Quartal 2027",
+  "Marge > 7 % und Umsatz über Prognose",
+  "Ambitionierte Mittelfristziele am Kapitalmarkttag Juni 2027"
+ ],
+ "gegenthese": "Citi hat nur das Votum geändert, nicht das Kursziel: 100 € liegen rund 25 % über dem Kurs, und am Geschäft hat sich nichts verschlechtert. Wird Kanada im 1. Quartal unterschrieben, könnte der Rücksetzer im Nachhinein eine Kaufgelegenheit gewesen sein.",
+ "kill_kriterien": [
+  "Schlusskurs unter 71,40 € (Tief vom 20.11.)",
+  "Kanada-Vertrag scheitert oder wird über Mitte 2027 hinaus verschoben",
+  "Prognosesenkung (Marge < 7 %) bei den Q1-Zahlen",
+  "Platzierung von TKMS-Aktien durch Thyssenkrupp > 5 %"
+ ],
+ "bias_check": "Gefahr, eine einzelne Abstufung überzubewerten: Sie beruht auf der Bewertung, nicht auf neuen Problemen. Umgekehrt ist das unveränderte Ziel von 100 € kein Beleg für ein Schnäppchen; Kursziele hinken oft hinterher.",
+ "dividende": {
+  "je_aktie_eur": 0.7,
+  "rendite_pct": 0.88,
+  "hinweis": "Erste Dividende 0,70 € je Aktie für 2025/26 vorgeschlagen (aus der Prüfung vom 14.12.), noch nicht beschlossen; Zahlung nach der Hauptversammlung 2027 (Datum nicht geprüft). Rendite 0,70 / 79,70 € ≈ 0,9 %; deutsche Abgeltungsteuer, keine Quellensteuer. In den Szenarien nicht enthalten.",
+  "quelle": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/"
+ },
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Kernaussagen sind aus der Prüfung vom 14.12. über unabhängige Quellen belegt (heute nicht erneut gelesen): vier weitere MEKO-A-200-Fregatten, insgesamt acht, sowie Kanadas Auswahl von TKMS als bevorzugtem Lieferanten. Der Wert von rund 11,6 Mrd. € ist nur über eine Fachseite belegt. Die Citi-Abstufung widerlegt die These nicht, zeigt aber, dass sie weitgehend im Kurs steckt. Kanada ist weiter nicht unterschrieben."
+ },
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra (Heimatbörse, MDAX), Tradegate, L&S; Spread nicht geprüft, Limit-Order empfohlen.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung, Schätzung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q1 2026/27",
+  "titel": "Q1 2026/27 – Datum nicht bestätigt (Schätzung); Kanada-Unterschrift laut CEO im 1. Quartal 2027",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 52,
+   "annahmen": {
+    "umsatz": "2,75 Mrd. € (2026/27, +2 %)",
+    "marge": "bereinigte EBIT-Marge 6,8 %",
+    "eps": "~1,9 €",
+    "multiple": "EV/EBIT 12,4",
+    "aktienanzahl": "63,5 Mio. (unverändert)",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. € (nach Pensionen, Schätzung)",
+    "rechnung": "2,75 × 6,8 % = 187 Mio. × 12,4 = 2,32 Mrd. + 1,0 = 3,32 Mrd. € / 63,5 Mio. ≈ 52 €",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Kanada scheitert oder verschiebt sich, Rüstungswerte werden weiter abgewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 49,
+   "kursziel": 84,
+   "annahmen": {
+    "umsatz": "2,79 Mrd. € (+3,5 %)",
+    "marge": "7,2 %",
+    "eps": "~2,1 €",
+    "multiple": "EV/EBIT 21,5 (zuvor 23; gekürzt, weil der Markt den Aufschlag infrage stellt)",
+    "aktienanzahl": "63,5 Mio.",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. €",
+    "rechnung": "2,79 × 7,2 % = 201 Mio. × 21,5 = 4,32 Mrd. + 1,0 = 5,32 Mrd. € / 63,5 Mio. ≈ 84 €",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Kanada wird im 1. Halbjahr 2027 unterschrieben, die Prognose wird erfüllt; die Bewertung bleibt etwa gleich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 115,
+   "annahmen": {
+    "umsatz": "2,85 Mrd. € (+6 %)",
+    "marge": "7,4 %",
+    "eps": "~2,3 €",
+    "multiple": "EV/EBIT 30 (Wachstum ab 2028 eingepreist)",
+    "aktienanzahl": "63,5 Mio.",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. €",
+    "rechnung": "2,85 × 7,4 % = 211 Mio. × 30 = 6,33 Mrd. + 1,0 = 7,33 Mrd. € / 63,5 Mio. ≈ 115 €",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Kanada unterschrieben plus ehrgeizige Mittelfristziele im Juni 2027 und weitere Exportaufträge.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+   "titel": "ARIVA: TKMS rutschen weiter ab nach Abstufung (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Citi stuft wegen der erreichten Bewertung von Kaufen auf Neutral, Ziel bleibt 100 €; Branchenfavorit ist Renk.",
+   "gegenargument": "Der Rücksetzer wird auch als Gegenbewegung zum starken Vortag beschrieben."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tkms-aktie-prognose-citi-streicht-das-kaufvotum-haelt-aber-an-100-euro-fest",
+   "titel": "aktiencheck: Citi streicht das Kaufvotum, hält an 100 Euro fest (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Deutsche Bank und Bernstein weiter bei 115 €, MPCM bei Halten mit 82 €; Konsens etwa 98–104 €.",
+   "gegenargument": "Börsenportal ohne eigene Recherche; bestätigt Citi nicht unabhängig."
+  },
+  {
+   "url": "https://suv.report/haushaltsausschuss-billigt-15-beschaffungsvorhaben-darunter-leopard-2-a8-taurus-neo-u-v-m/",
+   "titel": "S&V (suv.report): Haushaltsausschuss billigt 15 Beschaffungsvorhaben (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "TKMS wird unter den 15 bewilligten Vorhaben nicht genannt.",
+   "gegenargument": "Das Fregattenprogramm wurde bereits vorher bewilligt; fehlende Nennung ist kein Rückschlag."
+  },
+  {
+   "url": "https://boersen-zeitung.de/unternehmen-branchen/tkms-uebertrifft-erwartungen-und-hofft-auf-rekordauftrag",
+   "titel": "Börsen-Zeitung (dpa-afx/Reuters): TKMS übertrifft Erwartungen und zahlt erstmals Dividende (7.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz knapp 2,7 Mrd. € (+25 %), bereinigtes EBIT 176 Mio. €, Marge 6,5 %, Dividende 0,70 €, Ausblick +2–5 % Umsatz und > 7 % Marge.",
+   "gegenargument": "Die Wachstumsverlangsamung wiegt für die hohe Bewertung schwerer als der Ergebnis-Beat."
+  },
+  {
+   "url": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/",
+   "titel": "Defence Industry Europe: TKMS backlog hits record €24.6bn (7.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Auftragseingang 9,0 Mrd. €, Bestand 24,6 Mrd. €, FCF 304 Mio. €, Capex ~300 Mio. € in 2026/27.",
+   "gegenargument": "Auftragsbestand wird über ein Jahrzehnt abgearbeitet; Margenrisiken bei Festpreisen bleiben."
+  },
+  {
+   "url": "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf",
+   "titel": "TKMS Halbjahresfinanzbericht H1 2025/26 (8.5.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Netto-Finanzposition 975 Mio. € (31.3.2026), Vertragsverbindlichkeiten 2,35 Mrd. €, Pensionen 330 Mio. €.",
+   "gegenargument": "Halbjahreswert ist veraltet; Netto-Cash schwankt stark mit Anzahlungen."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/tkms-protzt-mit-dickem-auftragsbuch",
+   "titel": "Börsen-Zeitung: TKMS protzt mit dickem Auftragsbuch (7.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Kanada-Unterschrift ursprünglich bis Ende 2026 in Aussicht, CEO: ‚sehr, sehr sicher‘; Umsatzwachstum 2026/27 nur 2–5 % nach ~10 % jährlich.",
+   "gegenargument": "CEO-Zitat ist eigennützig; der Zeitplan ist bereits verrutscht."
+  },
+  {
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol",
+   "titel": "Premierminister Kanadas: bevorzugter Lieferant für U-Boote (6.7.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Kanada wählte TKMS als bevorzugten Lieferanten für neue U-Boote.",
+   "gegenargument": "Bevorzugter Lieferant heißt noch kein Vertrag; Volumen und Preis sind offen."
+  },
+  {
+   "url": "https://defence-network.com/ffrk",
+   "titel": "Defence Network: MEKO A-200 DEU – vier weitere Schiffe (17.11.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "BAAINBw zog die Option über vier weitere Fregatten, Programm acht Schiffe, erste Lieferung Dezember 2029, danach alle neun Monate.",
+   "gegenargument": "Umsatz verteilt sich bis ~2035; Auftrag ist im Bestand bereits enthalten."
+  },
+  {
+   "url": "https://www.produktion.de/ruestung-aerospace/deutsche-marine-erhaelt-acht-fregatten-des-typs-meko-a-200-deu-hintergruende-und-technik/2769197",
+   "titel": "Produktion.de: Deutsche Marine erhält acht MEKO A-200 DEU (17.11.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Gesamtwert aller acht Schiffe rund 11,6 Mrd. €.",
+   "gegenargument": "Wert nicht aus Primärquelle; Teile können auf Zulieferer entfallen."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tkms-aktie-mdax-gewinner-des-tages-2026-12-10",
+   "titel": "Aktiencheck: TKMS MDAX-Gewinner (10.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "+3,2 % nach Putins Kaliningrad-Aussage; Ziele DB 115 €, Bernstein 115 €, mwb 140 €, BofA Hold 80 €.",
+   "gegenargument": "Kursbewegung ohne Unternehmensnachricht; nur als Stimmungsindikator."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tkms-aktie-mdax-verlierer-am-morgen-2026-12-09",
+   "titel": "Aktiencheck: TKMS MDAX-Verlierer (9.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Belastung durch vorsichtigen Ausblick und Schwäche der Mutter Thyssenkrupp (51 %).",
+   "gegenargument": "Börsenbrief; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/tkms-aktie-auftragswelle-trifft-skepsis-930782",
+   "titel": "Börse Express: TKMS – Auftragswelle trifft Skepsis (Tipp-Quelle) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Fasst Fregatten-Nachbestellung und Kanada-Auswahl zusammen.",
+   "gegenargument": "Börsenbrief ohne eigene Recherche; Fakten über Tier 1/2 gegengeprüft."
+  },
+  {
+   "url": "https://www.finanztrends.de/news/tkms-aktie-bund-bestellt-vier-fregatten-nach/",
+   "titel": "Finanztrends: TKMS – Bund bestellt vier Fregatten nach (Tipp-Quelle) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Meldet die Nachbestellung von vier MEKO-Fregatten.",
+   "gegenargument": "SEO-Seite; nur über unabhängige Quellen bestätigt verwertbar."
+  }
+ ],
+ "negativ_suche": [
+  "TKMS Citi Abstufung Neutral Kursziel 16. Dezember 2026 Aktie MDax",
+  "Citi streicht Kaufempfehlung TKMS \"Neutral\" Rüstungswerte Dezember 2026 schwächster MDax-Wert"
+ ],
+ "selbstkritik": "Heute nur die Abstufung geprüft; den Stand der Kanada-Verhandlungen habe ich nicht neu recherchiert. Das Netto-Cash ist aus dem Halbjahreswert geschätzt. Die EPS-Werte in den Szenarien sind eigene Schätzungen und liegen unter dem Gewinn, den das KGV im Dashboard unterstellt (79,70 / 30,05 ≈ 2,65 €); die Kursziele hängen daher am EBIT, nicht am EPS. Das Bull-Ziel entspricht den Zielen von Deutscher Bank und Bernstein – Gefahr der Verankerung."
+}

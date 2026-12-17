@@ -2,14 +2,14 @@
  "rows": [
   {
    "paar": "EUR/USD",
-   "kurs": 1.0743,
-   "datum": "2026-12-16"
+   "kurs": 1.0679,
+   "datum": "2026-12-17"
   }
  ],
  "meta": [
   {
    "label": "Quelle",
-   "value": "Alpha Vantage, Devisenkurs vom 16.12.2026, 05:43 Uhr (Berlin)"
+   "value": "Alpha Vantage, Devisenkurs vom 17.12.2026, 05:41 Uhr (Berlin)"
   },
   {
    "label": "Umrechnung",

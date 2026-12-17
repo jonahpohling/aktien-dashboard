@@ -1,0 +1,202 @@
+{
+ "symbol": "NOC",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur mit kleiner Position und Geduld: Northrop hat volle Auftragsbücher und hob die Gewinnprognose im Oktober an. Die Aktie ist aber wieder unter ihre fallende 200-Tage-Linie gerutscht, und die Großprojekte Sentinel und B-21 bergen Kostenrisiken – den Kursrutsch besser erst auslaufen lassen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 16.12.: 544,36 $, −5,2 % in zwei Tagen und −7 % seit dem 4.12. (586,80 $). 4,5 % unter der fallenden 200-Tage-Linie (570,17 $), hauchdünn über der 50-Tage-Linie (542,76 $). Im Wochenbild zuletzt höhere Tiefs (475,90 → 522,70 $), im Tagesbild nicht mehr. 3 Monate +5 %, etwas besser als der Rüstungssektor im Dashboard. Schwankung 29 % pro Jahr, unter dem Jahresmittel.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Rund 18,4-mal der bereinigte Gewinn, den Northrop für 2026 erwartet (Mitte 29,55 $), nahe am Sektor-Median im Dashboard (Forward-KGV 19,1). Der erwartete freie Mittelzufluss (3,1–3,5 Mrd. $) entspricht gut 4 % des Börsenwerts, 2027 sollen es 3,3–3,7 Mrd. $ sein. Fair, aber bei 5–7 % Umsatzwachstum nicht billig. Eigene 5-Jahres-Spanne nicht geprüft.",
+   "quellen": [
+    "https://quartr.com/events/northrop-grumman-corporation-noc-q3-2026_3sEl5AeM"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q3 2026: Umsatz +7 % auf 11,12 Mrd. $, operatives Ergebnis der Sparten +5 %, Gewinn je Aktie +3 % auf 7,89 $, freier Mittelzufluss 1,81 Mrd. $ (davon 371 Mio. $ Einmalverkauf von B-21-Testgerät). Auftragsbestand rekordhohe 109,6 Mrd. $ (+20 %), rund 2,5 Jahresumsätze. Schwächen: operative Marge sank von 11,9 auf 11,4 %, rund 2 Mrd. $ aufgelaufene Verluste bei den ersten B-21-Serienflugzeugen, im 2. Quartal Sonderlasten von 68 und 91 Mio. $ (Abwehrrakete, Raketenmotor). Schuldenstand nicht gefunden – Lücke.",
+   "quellen": [
+    "https://quartr.com/events/northrop-grumman-corporation-noc-q3-2026_3sEl5AeM",
+    "https://www.insidermonkey.com/blog/why-did-northrop-grumman-noc-fall-after-raising-its-2026-forecast-1803659/",
+    "https://singjupost.com/transcript-northrop-grumman-noc-q3-2026-earnings-call/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Northrop hob die Gewinnprognose 2026 zweimal an (April-Stand 27,40–27,90 → Juli 28,60–29,10 → Oktober 29,35–29,75 $). Im Juli stammte ein großer Teil aber aus einer ungewöhnlich niedrigen Steuerquote (6,3 %), nicht aus dem Geschäft. Gegenwind: Morgan Stanley senkte am 16.12. das Kursziel von 765 auf 627 $, bleibt aber bei ‚Übergewichten‘ (mehrere Datenportale); eine Meldung nennt Sorgen um das Raketenprogramm Sentinel; das neue Ziel liegt immer noch 15 % über dem Kurs. Originalstudie nicht gesehen → ‚gemischt‘.",
+   "quellen": [
+    "https://quartr.com/events/northrop-grumman-corporation-noc-q3-2026_3sEl5AeM",
+    "https://www.insidermonkey.com/blog/why-did-northrop-grumman-noc-fall-after-raising-its-2026-forecast-1803659/",
+    "https://www.gurufocus.com/news/9259319/noc-maintained-overweight-by-morgan-stanley-price-target-cut-to-627"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Zentrale Programme der USA (Tarnkappenbomber, Atomraketen, Satelliten) sind politisch breit gestützt. Dagegen: Stimmung im Rüstungssektor ist negativ, und das Management nennt selbst Haushaltsverzögerungen als Risiko für 2027. Fast vollständig vom US-Staat abhängig. Dollarrisiko für Euro-Anleger.",
+   "quellen": [
+    "https://singjupost.com/transcript-northrop-grumman-noc-q3-2026-earnings-call/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten Tagen; Jahreszahlen voraussichtlich Ende Januar (geschätzt). 2027 stehen der Sentinel-Erstflug und weitere B-21-Schritte an. Nach den Juli-Zahlen fiel die Aktie trotz angehobener Prognose um 2,2 %, der Markt bestraft also Schwächen bei der Umsetzung.",
+   "quellen": [
+    "https://singjupost.com/transcript-northrop-grumman-noc-q3-2026-earnings-call/",
+    "https://www.insidermonkey.com/blog/why-did-northrop-grumman-noc-fall-after-raising-its-2026-forecast-1803659/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Geschäftszahlen nur über eine Zusammenfassung (Quartr) und die Abschrift der Telefonkonferenz gelesen, nicht aus dem SEC-Original. Es fehlen: Schulden, Zinslast, Dividende, Aktienrückkäufe, Details zu Sentinel-Kosten und der Wortlaut von Morgan Stanley. Technik nur mit 58 Tageskursen.",
+   "quellen": [
+    "https://quartr.com/events/northrop-grumman-corporation-noc-q3-2026_3sEl5AeM",
+    "https://singjupost.com/transcript-northrop-grumman-noc-q3-2026-earnings-call/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Northrop baut mit dem Bomber B-21 und der Atomrakete Sentinel zwei Programme, die über Jahrzehnte Geld bringen und kaum ersetzbar sind – ein starker Burggraben. Die Kehrseite: ein einziger Großkunde und Festpreisverträge, bei denen Mehrkosten am Konzern hängen bleiben. In fünf Jahren zählt, ob aus dem großen Auftragsbestand auch höhere Margen werden.",
+ "pre_mortem": [
+  "Sentinel wird erneut teurer oder vom Kongress gestreckt, Wachstum fällt aus",
+  "Neue Verluste bei der B-21-Serie und hohe Investitionen drücken den freien Mittelzufluss",
+  "Rüstungsaktien verlieren ihre Bewertungsprämie nach Haushaltskürzungen oder Friedenssignalen"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 im Januar am oberen Ende (Umsatz +7 %, steigende Marge)",
+  "Sentinel-Erstflug 2027 gelingt ohne neue Kostensprünge",
+  "Keine weiteren B-21-Verluste"
+ ],
+ "gegenthese": "Ein Auftragsbestand von 110 Mrd. $, zwei Prognoseanhebungen und gut 4 % freier Mittelzufluss auf den Börsenwert sprechen für Substanz. Der Rutsch folgt einer einzelnen Kurszielsenkung, deren neues Ziel noch klar über dem Kurs liegt.",
+ "kill_kriterien": [
+  "Schlusskurs unter 522,70 $ (Wochentief vom 6.11.) → Folge höherer Tiefs gebrochen",
+  "Schlusskurs über 586,80 $ (20-Tage-Hoch) → Abwärtstrend beendet, neu prüfen",
+  "Neue B-21- oder Sentinel-Belastung über 250 Mio. $ (eigene Schwelle)",
+  "Prognose 2027 unter 5 % Umsatzwachstum oder unter 3,3 Mrd. $ freiem Mittelzufluss"
+ ],
+ "bias_check": "Erstprüfung am Tag nach einem Kursrutsch: Gefahr, die schlechte Nachricht zu stark zu gewichten. Deshalb zählt hier nicht das Kursziel, sondern Trend, Marge und Projektrisiko. Umgekehrt wirkt der Rekord-Auftragsbestand beruhigender, als er ist – nur rund 35 % werden in zwölf Monaten zu Umsatz.",
+ "dividende": {
+  "hinweis": "Northrop zahlt eine Quartalsdividende; die aktuelle Höhe wurde heute nicht geprüft. US-Quellensteuer 15 % (mit W-8BEN), auf die deutsche Abgeltungsteuer anrechenbar. Dividende in den Szenarien nicht enthalten."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE, in Deutschland über Xetra/Tradegate und Lang & Schwarz; Spread zu US-Handelszeiten am engsten (Erfahrungswert, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "ca. 6–12 Monate (Schätzung, nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-01-26",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (geschätzt)",
+  "titel": "Jahreszahlen 2026 und Prognose 2027 – Termin geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 406,
+   "annahmen": {
+    "umsatz": "+3 % 2027",
+    "eps": "bereinigter Gewinn je Aktie 2027: 28.0 $ (Schätzung; Ziel 2026: 29,35–29,75 $)",
+    "multiple": "KGV 14.5",
+    "aktienanzahl": "~142 Mio. (Börsenwert ÷ Kurs), keine Verwässerung erwartet",
+    "nettoverschuldung": "Höhe nicht geprüft; Zinsen stecken im Gewinn",
+    "rechnung": "28.0 × 14.5 ≈ 406 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Sentinel oder B-21 werden teurer, Haushaltsstreit, Bewertung sinkt deutlich.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 570,
+   "annahmen": {
+    "umsatz": "+6 % 2027 (Unternehmen: 5–7 %)",
+    "eps": "bereinigter Gewinn je Aktie 2027: 30.8 $ (Schätzung; Ziel 2026: 29,35–29,75 $)",
+    "multiple": "KGV 18.5",
+    "aktienanzahl": "~142 Mio. (Börsenwert ÷ Kurs), keine Verwässerung erwartet",
+    "nettoverschuldung": "Höhe nicht geprüft; Zinsen stecken im Gewinn",
+    "rechnung": "30.8 × 18.5 ≈ 570 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Wachstum wie angekündigt, Marge leicht besser, Bewertung wie heute.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 715,
+   "annahmen": {
+    "umsatz": "+7 bis 8 % 2027",
+    "eps": "bereinigter Gewinn je Aktie 2027: 32.5 $ (Schätzung; Ziel 2026: 29,35–29,75 $)",
+    "multiple": "KGV 22",
+    "aktienanzahl": "~142 Mio. (Börsenwert ÷ Kurs), keine Verwässerung erwartet",
+    "nettoverschuldung": "Höhe nicht geprüft; Zinsen stecken im Gewinn",
+    "rechnung": "32.5 × 22 ≈ 715 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Starke Prognose, Sentinel-Erstflug gelingt, Rüstungswerte wieder gefragt.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://quartr.com/events/northrop-grumman-corporation-noc-q3-2026_3sEl5AeM",
+   "titel": "Quartr: Northrop Grumman Q3 2026, Zusammenfassung (20.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 11,12 Mrd. $ (+7 %), Auftragsbestand 109,6 Mrd. $, Gewinnprognose 2026 auf 29,35–29,75 $ erhöht; 2027 Umsatz +5–7 %, freier Mittelzufluss 3,3–3,7 Mrd. $.",
+   "gegenargument": "Automatisch erstellte Zusammenfassung; Risiken wie B-21 und Schulden kommen nicht vor."
+  },
+  {
+   "url": "https://singjupost.com/transcript-northrop-grumman-noc-q3-2026-earnings-call/",
+   "titel": "Abschrift der Telefonkonferenz zum 3. Quartal 2026 (Singju Post)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Sentinel: 2 Mrd. $ neue Aufträge im Quartal, Erstflug 2027 geplant; Investitionen 2027 rund 2,1 Mrd. $; Management räumt Restrisiko bei B-21 ein.",
+   "gegenargument": "Aussagen des Managements sind eigennützig; inoffizielle Abschrift."
+  },
+  {
+   "url": "https://www.insidermonkey.com/blog/why-did-northrop-grumman-noc-fall-after-raising-its-2026-forecast-1803659/",
+   "titel": "Insider Monkey: Warum Northrop trotz höherer Prognose fiel (27.7.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Im 2. Quartal kam der Gewinnsprung laut JPMorgan und TD Cowen vor allem aus der niedrigen Steuerquote; Spartenmarge fiel auf 10,6 %, Sonderlasten 68 und 91 Mio. $, rund 2 Mrd. $ B-21-Verluste aufgelaufen.",
+   "gegenargument": "Stand Juli; die Marge im 3. Quartal und die Lieferung der Raketenmotoren sehen wieder besser aus."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9259319/noc-maintained-overweight-by-morgan-stanley-price-target-cut-to-627",
+   "titel": "GuruFocus: Morgan Stanley senkt NOC-Ziel auf 627 $, bleibt bei Overweight (16.12.2026) – nur Überschrift im Suchergebnis gesehen",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Kursziel sinkt von 765 auf 627 $, die Einstufung bleibt ‚Übergewichten‘; weitere Portale melden dasselbe.",
+   "gegenargument": "Nur eine Bank, Begründung nicht gelesen; das neue Ziel liegt noch über dem Kurs."
+  }
+ ],
+ "negativ_suche": [
+  "Northrop Grumman Morgan Stanley downgrade price target 627 Sentinel December 2026",
+  "Northrop Grumman stock December 16 2026 Morgan Stanley cuts Sentinel ICBM cost B-21 shares fall"
+ ],
+ "selbstkritik": "Erste Prüfung mit deutlichen Lücken: Schuldenstand und SEC-Bericht waren nicht zugänglich, zur Morgan-Stanley-Senkung (765 auf 627 $, weiter ‚Übergewichten‘) kenne ich nur Überschriften, nicht die Begründung. Die Gewinnschätzungen 2027 sind meine eigenen, kein Konsens; eine normalere Steuerquote könnte sie drücken. Bei höherer Verschuldung als üblich wäre die Punktzahl für Qualität zu hoch – das Urteil liegt nur 7 Punkte über der Grenze."
+}

@@ -1,74 +1,14 @@
 {
  "rows": [
   {
-   "datum": "2026-12-15",
-   "zeit": "11:00",
-   "typ": "Konjunktur",
-   "titel": "Deutschland: ZEW-Konjunkturerwartungen für Dezember",
-   "symbol": "",
-   "hinweis": "Stimmung von Finanzexperten; laut Quelle um 11:05 Uhr.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: Erzeugerpreise (PPI) für November",
-   "symbol": "",
-   "hinweis": "Veröffentlicht: −0,1 % im November wegen niedrigerer Energiekosten; der zugrunde liegende Preisdruck nahm aber weiter zu.",
-   "quelle_titel": "Yahoo Finance: Börse am Mittag, 15.12.2026",
-   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Quartalszahlen",
-   "titel": "Pfizer: Prognose für das Geschäftsjahr 2027 (Telefonkonferenz mit Analysten)",
-   "symbol": "PFE",
-   "hinweis": "Veröffentlicht: Umsatz 2027 von 58–61 Mrd. $ und bereinigter Gewinn je Aktie von 2,70–2,90 $ erwartet, weniger als 2026; die Aktie schloss 4,9 % tiefer.",
-   "quelle_titel": "Motley Fool: Pfizer fällt nach Prognose für 2027 (15.12.2026)",
-   "quelle_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "EU: Abstimmung über die Zulassung von Teslas Fahrassistenz",
-   "symbol": "TSLA",
-   "hinweis": "Laut Medienbericht vom 15.12. gab es Rückhalt aus der EU für die Einführung; die Aktie stieg vorbörslich rund 2 %.",
-   "quelle_titel": "Yahoo Finance: US-Börsen am 15.12.2026",
-   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA/China: Trump empfängt Xi Jinping in Mar-a-Lago",
-   "symbol": "",
-   "hinweis": "Abendessen; mögliche Signale zu Zöllen und Chip-Exporten. Uhrzeit nicht genannt.",
-   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
-   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Markt",
-   "titel": "Heico: Quartalszahlen (Rüstung/Luftfahrt)",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Signal für die Luftfahrt- und Rüstungszulieferer.",
-   "quelle_titel": "Stockti: Earnings Calendar Dec 14–18, 2026",
-   "quelle_url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
-  },
-  {
    "datum": "2026-12-16",
    "zeit": "14:00",
    "typ": "Politik",
-   "titel": "Bundestag: Haushaltsausschuss berät 17 Bundeswehr-Vorlagen",
+   "titel": "Bundestag: Haushaltsausschuss bewilligt 15 Bundeswehr-Vorhaben",
    "symbol": "",
-   "hinweis": "Je über 25 Mio. €, darunter Kampfpanzer Leopard 2 A8, Gefechtsraketen und Panzerabwehrminen; ein früherer Bericht vom 11.12. nannte noch 14 Vorlagen. Beträge sind nicht genannt.",
-   "quelle_titel": "aktiencheck.de: Haushaltsausschuss – 17 Bundeswehr-Vorlagen am Mittwoch",
-   "quelle_url": "https://aktiencheck.de/artikel/haushaltsausschuss-17-bundeswehr-vorlagen-am-mittwoch-darunter-leopard-2-a8-was"
+   "hinweis": "Beschlossen: rund 20,7 Mrd. €, darunter 75 Kampfpanzer Leopard 2 A8, Artilleriemunition, Taurus Neo und ein Satelliten-Frühwarnsystem.",
+   "quelle_titel": "BMVg: 15 Beschaffungsvorhaben für die Bundeswehr bewilligt",
+   "quelle_url": "https://www.bmvg.de/de/presse/investitionen-materieller-aufwuchs-streitkraefte-6184386"
   },
   {
    "datum": "2026-12-16",
@@ -86,9 +26,9 @@
    "typ": "Markt",
    "titel": "Agility Robotics: Telefonkonferenz zum Geschäftsverlauf",
    "symbol": "AGLT",
-   "hinweis": "Update zu kommerzieller Entwicklung, Strategie und Betrieb; Webcast auf der Investor-Relations-Seite.",
-   "quelle_titel": "Quiver Quantitative: Agility Robotics Announces Dec. 16 Conference Call to Provide Business Update",
-   "quelle_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+   "hinweis": "Veröffentlicht: über 300 Mio. $ feste Bestellungen (an Meilensteine gebunden), erste Kunden für Digit 5 im 1. Halbjahr 2027, allgemein verfügbar bis Ende 2027.",
+   "quelle_titel": "GlobeNewswire: Agility Robotics Business Update (16.12.2026)",
+   "quelle_url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html"
   },
   {
    "datum": "2026-12-16",
@@ -191,6 +131,16 @@
    "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
   {
+   "datum": "2026-12-17",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "Rocket Lab: Abschluss der Iridium-Übernahme erwartet",
+   "symbol": "RKLB",
+   "hinweis": "Voraussichtlich; die FCC hat als letzte Behörde zugestimmt. Iridium-Aktionäre erhalten 27 $ in bar plus Rocket-Lab-Aktien, die Iridium-Aktie (IRDM) dürfte danach vom Kurszettel verschwinden.",
+   "quelle_titel": "Yahoo Finance: Rocket Lab Falls After FCC Clears Iridium Acquisition (16.12.2026)",
+   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-225242641.html"
+  },
+  {
    "datum": "2026-12-18",
    "zeit": "",
    "typ": "Politik",
@@ -219,6 +169,16 @@
    "hinweis": "Letzter großer Verfall des Jahres; oft hohe Umsätze und Schwankungen.",
    "quelle_titel": "Finviz: The Week Ahead – Inflation Data, Final Triple Witching of 2026",
    "quelle_url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  },
+  {
+   "datum": "2026-12-20",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "SpaceX: 16. Testflug der Starship-Rakete",
+   "symbol": "SPCX",
+   "hinweis": "Voraussichtlich; die Quelle nennt 21:00 Uhr ohne Zeitzone. Starttermine verschieben sich oft kurzfristig.",
+   "quelle_titel": "RocketLaunch.Live: United States Launch Schedule",
+   "quelle_url": "https://www.rocketlaunch.live/?filter=united-states"
   },
   {
    "datum": "2026-12-21",
@@ -281,6 +241,16 @@
    "quelle_url": "https://forexfundamentals.com/economic-calendar/eur-cpi/2027-01-06"
   },
   {
+   "datum": "2027-01-06",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "CES in Las Vegas (bis 9.1.): Agility zeigt Prototyp von Digit 5",
+   "symbol": "AGLT",
+   "hinweis": "Erste öffentliche Vorführung des neuen humanoiden Roboters.",
+   "quelle_titel": "GlobeNewswire: Agility Robotics Business Update (16.12.2026)",
+   "quelle_url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html"
+  },
+  {
    "datum": "2027-01-08",
    "zeit": "14:30",
    "typ": "Konjunktur",
@@ -329,12 +299,32 @@
    "hinweis": "Keine beobachteten Werte, aber Auftakt der Berichtssaison zum 4. Quartal; Uhrzeit nicht genannt.",
    "quelle_titel": "CM Elite: Earnings calendar",
    "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
+  },
+  {
+   "datum": "2027-01-14",
+   "zeit": "07:00",
+   "typ": "Quartalszahlen",
+   "titel": "TSMC: Zahlen zum 4. Quartal 2026",
+   "symbol": "TSM",
+   "hinweis": "Voraussichtlich; Termin und Uhrzeit sind von TSMC noch nicht bestätigt.",
+   "quelle_titel": "days.to: When is TSMC Earnings Q4 2026?",
+   "quelle_url": "https://days.to/when-is/tsmc-earnings"
+  },
+  {
+   "datum": "2027-01-14",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "NASA/Boeing: Start der Starliner-1-Mission zur Raumstation",
+   "symbol": "",
+   "hinweis": "Voraussichtlich; Start mit einer Atlas-V-Rakete von Cape Canaveral.",
+   "quelle_titel": "RocketLaunch.Live: United States Launch Schedule",
+   "quelle_url": "https://www.rocketlaunch.live/?filter=united-states"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "16.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "17.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

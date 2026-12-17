@@ -1,0 +1,206 @@
+{
+ "symbol": "AMD",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Höchstens eine kleine Position und lieber nach einem Rücksetzer als nach +9 % an einem Tag: AMD wächst im Rechenzentrum stark, ist aber schon teuer bewertet. Aktienzusagen an OpenAI und Meta könnten die Aktienzahl um bis zu 19 % erhöhen, und der China-Vorwurf eines Leerverkäufers ist offen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 16.12. 454,45 $ (+9,3 %): 1,7 % über der steigenden 200-Tage-Linie (446,85 $), aber 8,9 % unter der 50-Tage-Linie (498,96 $). Der Boden um 404–407 $ hielt dreimal (5.11., 25.11., 10.12.), die Wochentiefs fallen aber noch (476 → 466 → 424 $). Pluspunkt: In drei und sechs Monaten 17 bzw. 20 Prozentpunkte stärker als der KI-Sektor. Minuspunkt: Schwankung 97 % p. a. gegen 67 % im Jahresmittel.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "begruendung": "KGV 98,5 auf den ausgewiesenen Gewinn, Forward-KGV 30,2 gegen Sektor-Median 18,2 (Dashboard). Auf das bereinigte Q3-Ergebnis hochgerechnet (2,09 $ × 4) sind es rund 54. Das Forward-KGV setzt also voraus, dass sich der Gewinn 2027 etwa verdoppelt. Eigene Rückrechnung (Schätzung): Bei 11 % Renditeanspruch und KGV 22 muss AMD in fünf Jahren rund 35 $ je Aktie verdienen, etwa das Vierfache des heutigen Tempos – und das nach Verwässerung. Laut TIKR lag das Forward-KGV im Fünfjahresschnitt bei 34.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 2026 (8-K): Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum 8,5 Mrd. $ (+97 %), bereinigte Bruttomarge 56 %, bereinigte operative Marge rund 29 %. Barmittel 15,8 gegen 7,1 Mrd. $ Schulden. Abzüge: Der freie Cashflow fiel im Quartal auf 0,55 Mrd. $ (Vorjahr 1,53), die Lager stiegen seit Jahresende von 7,9 auf 11,5 Mrd. $, Gaming −40 %. OpenAI und Meta halten Bezugsrechte auf bis zu 320 Mio. Aktien, rund 19 % der heutigen Aktienzahl (1,66 Mrd.); sie hängen an Kaufmengen und Kurszielen. Hohe Abhängigkeit von wenigen KI-Großkunden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy",
+    "https://blockonomi.com/amd-stock-slides-37-from-all-time-high-as-wall-street-sees-61-upside/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Starker Ausblick: Q4-Umsatz rund 17 Mrd. $ (±3 %), also +66 % zum Vorjahr und +27 % zum Vorquartal; die bereinigte Bruttomarge soll aber leicht auf 55 % sinken. Seit dem Leerverkäufer-Bericht von Hunterbrook (19.11.) haben Analysten laut TIKR (Stand 24.11.) ihre Schätzungen nicht gekürzt; UBS senkte das Kursziel von 700 auf 625 $ bei Kaufen. Durchschnittsziel Ende November rund 650–660 $. Fehlend: Schätzungsänderungen im Dezember, Insider-Geschäfte, Leerverkaufsquote.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy",
+    "https://blockonomi.com/amd-stock-slides-37-from-all-time-high-as-wall-street-sees-61-upside/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Chip-Exportregeln sind das Hauptrisiko: Hunterbrook wirft AMD vor, dass der gesperrte chinesische Serverhersteller IEIT weiter neue AMD-Firmware erhielt; AMD bestreitet das. Ab dem 10. Januar soll laut TIKR eine Regel greifen, die auch Tochterfirmen gesperrter Unternehmen erfasst. Dazu Zweifel, wie KI-Kunden ihre Ausgaben finanzieren, und Dollar-Risiko. Meldungen über lockerere China-Exporte (Dashboard-Notiz) sind unbestätigt.",
+   "quellen": [
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy",
+    "https://blockonomi.com/amd-stock-slides-37-from-all-time-high-as-wall-street-sees-61-upside/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen; Q4-Zahlen laut TIKR Anfang Februar (genaues Datum offen). Vorher: neue US-Regel zu Tochterfirmen am 10. Januar und jederzeit ein mögliches Vorgehen des US-Handelsministeriums. Die Micron-Zahlen heute Abend können alle Chipwerte bewegen.",
+   "quellen": [
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Quartalszahlen direkt aus der SEC-Meldung (Tier 1). Leerverkäufer-Bericht, Bezugsrechte und Kursziele nur über Sekundärquellen, dort aber zweifach. Lücken: Grund für die +9,3 % am 16.12. nicht belegt, keine genauen Gewinnschätzungen 2027/28, Bedingungen der Bezugsrechte nicht im Original gelesen, nur 59 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy",
+    "https://blockonomi.com/amd-stock-slides-37-from-all-time-high-as-wall-street-sees-61-upside/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AMD ist bei Serverprozessoren (EPYC) fest etabliert und der wichtigste Herausforderer von Nvidia bei KI-Chips; mit Helios verkauft es erstmals komplette Serverschränke. Der Burggraben bei KI-Chips ist schmaler als der von Nvidia, und große Cloud-Anbieter entwickeln eigene Chips. Dass AMD Großkunden mit Bezugsrechten auf eigene Aktien lockt, zeigt die schwächere Verhandlungsposition. In fünf Jahren entscheidet, ob daraus ein dauerhaft profitables zweites Standbein wird.",
+ "pre_mortem": [
+  "KI-Kunden kürzen oder verschieben Bestellungen, weil ihnen das Geld ausgeht; AMD sitzt auf hohen Lagern und die Gewinnerwartungen für 2027/28 fallen",
+  "Das US-Handelsministerium ermittelt wegen China-Lieferungen; Strafe und strengere Auflagen",
+  "Helios läuft langsamer oder mit niedrigerer Marge an als erwartet, das KGV sinkt Richtung Sektor-Mittel"
+ ],
+ "bull_bedingungen": [
+  "Helios und MI450 laufen 2027 ohne größere Verzögerung hoch",
+  "OpenAI, Meta und Oracle können ihre Zusagen bezahlen",
+  "Kein Verfahren wegen der China-Vorwürfe",
+  "Das Gewinnwachstum übertrifft die Verwässerung deutlich"
+ ],
+ "gegenthese": "Das Rechenzentrumsgeschäft verdoppelt sich, der Ausblick liegt 27 % über dem Vorquartal, und die Aktie kostet trotz −31 % vom Hoch weniger als im Fünfjahresschnitt. Die Bezugsrechte werden nur fällig, wenn Kunden viel kaufen und der Kurs steigt – dann wäre die Verwässerung ein gutes Problem.",
+ "kill_kriterien": [
+  "Schlusskurs unter 404 $ (dreifach getesteter Boden) → Urteil Richtung widersprochen",
+  "Das US-Handelsministerium leitet wegen IEIT ein Verfahren gegen AMD ein",
+  "Q4-Umsatz unter 16,5 Mrd. $ (unteres Ende der Prognose) oder bereinigte Bruttomarge unter 54 % (eigene Schwelle)",
+  "OpenAI oder Meta kürzen ihre Kaufzusagen"
+ ],
+ "bias_check": "+9,3 % an einem Tag und die KI-Geschichte verleiten zum Hinterherkaufen; der Auslöser ist nicht belegt. Umgekehrt ist Hunterbrook selbst am Kursverfall beteiligt – den Vorwurf werte ich als Warnsignal, nicht als Tatsache.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen (geschätzt)",
+  "titel": "AMD: Zahlen Q4 2026 – laut TIKR Anfang Februar, Tag geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 144,
+   "annahmen": {
+    "umsatz": "2028 ~67 Mrd. $",
+    "marge": "Nettomarge ~20 % (bereinigt)",
+    "eps": "2028 8 $ (etwa heutiges Tempo)",
+    "multiple": "KGV 18",
+    "aktienanzahl": "~1,68 Mrd.",
+    "rechnung": "8 × 18 = 144 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "KI-Investitionen brechen ein, Kunden treten von Zusagen zurück, dazu ein Exportverfahren. 8 %, weil mehrere Schläge zusammenkommen müssten.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 252,
+   "annahmen": {
+    "umsatz": "2028 ~85 Mrd. $",
+    "marge": "Nettomarge ~24 %",
+    "eps": "2028 12 $",
+    "multiple": "KGV 21",
+    "aktienanzahl": "~1,70 Mrd.",
+    "rechnung": "12 × 21 = 252 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Helios läuft langsamer an, Großkunden strecken Bestellungen, die Bewertung fällt Richtung Sektor-Mittel. Gut ein Viertel, weil die Erwartungen hoch und die Kunden finanziell angespannt sind.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 43,
+   "kursziel": 494,
+   "annahmen": {
+    "umsatz": "2028 ~119 Mrd. $",
+    "marge": "Nettomarge ~28 %",
+    "eps": "2028 19 $ (Forward-EPS aus dem Dashboard ~15 $)",
+    "multiple": "KGV 26",
+    "aktienanzahl": "~1,76 Mrd. (+6 % durch Bezugsrechte und Mitarbeiteraktien)",
+    "rechnung": "19 × 26 = 494 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "Helios wächst wie geplant, die Bewertung sinkt etwas, ein Teil der Bezugsrechte wird ausgeübt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 858,
+   "annahmen": {
+    "umsatz": "2028 ~160 Mrd. $",
+    "marge": "Nettomarge ~30 %",
+    "eps": "2028 26 $",
+    "multiple": "KGV 33 (nahe Fünfjahresschnitt 34)",
+    "aktienanzahl": "~1,85 Mrd. (+11 %, Bezugsrechte großteils fällig)",
+    "rechnung": "26 × 33 = 858 $",
+    "eurusd": 1.0679
+   },
+   "ausloeser": "AMD wird dauerhaft zweiter großer KI-Chip-Lieferant. Nur gut ein Fünftel, weil vier Bedingungen zugleich eintreten müssen.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+   "titel": "AMD 8-K: Ergebnisse Q3 2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum +97 %; freier Cashflow nur 0,55 Mrd. $; Q4-Ausblick rund 17 Mrd. $ bei 55 % Bruttomarge.",
+   "gegenargument": "Bereinigte Zahlen blenden Aktienvergütung und die Wertänderung der Kunden-Bezugsrechte (1,1 Mrd. $) aus."
+  },
+  {
+   "url": "https://www.tikr.com/blog/amd-sinks-10-in-a-week-after-short-seller-hunterbrook-warns-amd-has-its-own-china-problem-time-to-buy",
+   "titel": "TIKR: AMD −10 % in einer Woche nach Hunterbrook-Bericht (24.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Leerverkäufer Hunterbrook: Der gesperrte chinesische Serverbauer IEIT erhielt neue AMD-Firmware; AMD bestreitet. Bezugsrechte über bis zu 320 Mio. Aktien für OpenAI und Meta.",
+   "gegenargument": "Hunterbrook verdient an fallenden Kursen und weiß nicht, wie IEIT an die Firmware kam oder ob es eine Lizenz gab."
+  },
+  {
+   "url": "https://blockonomi.com/amd-stock-slides-37-from-all-time-high-as-wall-street-sees-61-upside/",
+   "titel": "Blockonomi: AMD 37 % unter dem Hoch (26.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "UBS senkt Ziel auf 625 $, Bank of America bleibt bei 700 $; 337 Mio. Aktien zum möglichen Weiterverkauf registriert, davon rund 320 Mio. aus Bezugsrechten.",
+   "gegenargument": "Krypto-Nachrichtenseite ohne eigene Recherche; Kursziele folgen oft nur dem Kurs."
+  }
+ ],
+ "negativ_suche": [
+  "AMD downgrade short seller OpenAI warrant dilution China export price target cut December 2026"
+ ],
+ "selbstkritik": "Erstprüfung. Der Auslöser des Kurssprungs vom 16.12. ist nicht belegt. Meine Gewinnannahmen für 2028 sind Schätzungen, weil ich keine Konsenszahlen fand; das Forward-EPS von rund 15 $ ist aus dem Dashboard zurückgerechnet (454,45 ÷ 30,17). Die Spanne der Szenarien ist wegen der derzeit außergewöhnlich hohen Schwankung sehr weit."
+}

@@ -4,7 +4,7 @@
    "symbol": "HAG",
    "thema": "Bundeswehr-Etat",
    "these": "Der Verteidigungshaushalt liegt 2026 bei rund 108 Mrd. €. Hensoldt liefert Radare und Sensorik und hat sich 2026 deutlich besser entwickelt als Rheinmetall und Renk; am 4.12. legte die Aktie nach dem jüngsten Bundeswehr-Auftrag mit zu.",
-   "risiko": "Hohes KGV (~67); hängt stark an deutschen und europäischen Rüstungsbudgets.",
+   "risiko": "Hohes KGV (~66); hängt stark an deutschen und europäischen Rüstungsbudgets. Am 16.12. gab die Aktie knapp 3 % nach, obwohl der Haushaltsausschuss weitere Rüstungsprojekte bewilligte.",
    "quelle1_titel": "finanzen.at: Rheinmetall erholt sich – RENK und HENSOLDT im Plus (04.12.2026)",
    "quelle1_url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-aktie-erholt-sich-weiter-rueckenwind-durch-bundeswehrauftrag-renk-und-hensoldt-im-plus-1036824429",
    "quelle2_titel": "ms-aktuell: Rheinmetall-Aktie nach Bundeswehrauftrag an der DAX-Spitze",
@@ -13,12 +13,12 @@
   {
    "symbol": "R3NK",
    "thema": "Bundeswehr-Etat",
-   "these": "Der Panzergetriebe-Hersteller hat 2026 rund 30 % verloren und notiert unter seiner 200-Tage-Linie. Am 16.12. berät der Haushaltsausschuss 17 Bundeswehr-Vorlagen über je mehr als 25 Mio. €, darunter den Kampfpanzer Leopard 2 A8; als Zulieferer für Kettenfahrzeuge könnte Renk von neuen Bestellungen profitieren.",
-   "risiko": "Welche Vorlage welchem Hersteller nützt, ist offen, Beträge nennt die Tagesordnung nicht; der Abwärtstrend ist noch nicht gebrochen.",
+   "these": "Der Haushaltsausschuss hat am 16.12. 15 Bundeswehr-Projekte über rund 20,7 Mrd. € bewilligt, darunter 75 weitere Kampfpanzer Leopard 2 A8 von KNDS für knapp 2 Mrd. €. Als Hersteller von Getrieben für Kettenfahrzeuge könnte Renk davon als Zulieferer profitieren.",
+   "risiko": "Renk wird in den Berichten nicht als Auftragnehmer genannt, und der Panzervertrag darf erst nach dem geplanten Staatseinstieg bei KNDS unterschrieben werden. Die Aktie fiel am Tag der Entscheidung um knapp 3 % und liegt rund 20 % unter ihrer 200-Tage-Linie.",
    "quelle1_titel": "finanzen.at: Rheinmetall erholt sich – RENK und HENSOLDT im Plus (04.12.2026)",
    "quelle1_url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-aktie-erholt-sich-weiter-rueckenwind-durch-bundeswehrauftrag-renk-und-hensoldt-im-plus-1036824429",
-   "quelle2_titel": "aktiencheck.de: Haushaltsausschuss – 17 Bundeswehr-Vorlagen am Mittwoch, darunter Leopard 2 A8",
-   "quelle2_url": "https://aktiencheck.de/artikel/haushaltsausschuss-17-bundeswehr-vorlagen-am-mittwoch-darunter-leopard-2-a8-was"
+   "quelle2_titel": "hartpunkt: Haushaltsausschuss gibt mehr als 20 Milliarden Euro für 15 Rüstungsvorhaben frei (16.12.2026)",
+   "quelle2_url": "https://www.hartpunkt.de/haushaltsausschuss-gibt-mehr-als-20-milliarden-euro-fuer-15-ruestungsvorhaben-frei/"
   },
   {
    "symbol": "MP",
@@ -34,7 +34,7 @@
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
    "these": "Das US-Handelsministerium hat eine Absichtserklärung über 1,6 Mrd. $ Förderung unterschrieben und sich mit rund 10 % beteiligt. Geplant sind eine Mine in Texas und ein Magnetwerk in Oklahoma; mit der Kapitalerhöhung vom 14.12. (300 Mio. $) verfügt die Firma nach eigenen Angaben rechnerisch über rund 1,2 Mrd. $ und sieht ihr Programm für 2027 (rund 650 Mio. $) als finanziert an.",
-   "risiko": "Die neuen Aktien wurden zu 5,42 $ verkauft, rund 15 % unter dem Freitagskurs; am 15.12. fiel die Aktie um weitere 13 % auf 4,69 $, ein neues Jahrestief und klar unter dem Ausgabepreis. Kaum Umsatz bei hohen Verlusten, und geplante Pentagon-Ausnahmen für chinesische Rohstoffe schwächen den politischen Schutz.",
+   "risiko": "Die neuen Aktien wurden zu 5,42 $ verkauft; am 16.12. fiel der Kurs um weitere 5 % auf 4,46 $, ein neues Jahrestief und klar unter dem Ausgabepreis. Kaum Umsatz bei hohen Verlusten, und geplante Pentagon-Ausnahmen für chinesische Rohstoffe schwächen den politischen Schutz.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
    "quelle2_titel": "Startup Fortune: USA Rare Earth shares sink after a $300 million stock sale priced 15% under Friday's close (14.12.2026)",
@@ -54,7 +54,7 @@
    "symbol": "ALOY",
    "thema": "US-Rohstoffpolitik",
    "these": "REalloys gehört zu den Firmen, die auf US-Militärbasen Verarbeitungsanlagen für kritische Rohstoffe bauen sollen. Ab 2027 dürfen Rüstungsgüter keine Seltenen Erden chinesischer Herkunft mehr enthalten – das stützt die Nachfrage nach Alternativen.",
-   "risiko": "Micro Cap (~0,3 Mrd. $), sehr schwankungsanfällig; Produktion erst ab 2028 geplant.",
+   "risiko": "Micro Cap (~0,2 Mrd. $), sehr schwankungsanfällig: Am 16.12. verlor die Aktie 8 % auf ein neues Jahrestief von 3,22 $. Produktion ist erst ab 2028 geplant.",
    "quelle1_titel": "Bloomberg Law: US Army bases to host critical minerals processing plants",
    "quelle1_url": "https://news.bloomberglaw.com/environment-and-energy/us-army-bases-to-host-critical-minerals-plants-in-onshoring-push",
    "quelle2_titel": "Yahoo Finance: U.S. scores major rare earth win (REalloys / Tanbreez)",
@@ -93,18 +93,18 @@
   {
    "symbol": "LAES",
    "thema": "Post-Quanten-Pflicht",
-   "these": "Ein Präsidentenerlass vom Juni 2026 verpflichtet Bundesbehörden, wichtige Systeme bis Ende 2030 auf quantensichere Verschlüsselung umzustellen. Dazu kommt eine langfristige Vereinbarung mit Texas Instruments vom 9.12., die eine Technologielizenz einschließt; SEALSQ peilt für 2027 einen Umsatz von 45–55 Mio. $ an (2026: mindestens 28,5 Mio. $). Am 14.12. schloss die Aktie knapp 18 % höher.",
-   "risiko": "Sehr schwankungsanfälliger Kleinwert nach einem steilen Anstieg in nur einem Monat, bewertet mit rund dem 34-Fachen des Umsatzes; wie viel der Texas-Instruments-Vertrag einbringt, ist offen, und die geplante Übernahme von QuintessenceLabs (rund 100–105 Mio. $) wird teils mit neuen Aktien bezahlt.",
+   "these": "Ein Präsidentenerlass vom Juni 2026 verpflichtet Bundesbehörden, wichtige Systeme bis Ende 2030 auf quantensichere Verschlüsselung umzustellen. Dazu kommt eine langfristige Vereinbarung mit Texas Instruments vom 9.12.; SEALSQ peilt für 2027 einen Umsatz von 45–55 Mio. $ an (2026: mindestens 28,5 Mio. $) und holt sich mit der Kapitalerhöhung vom 16.12. rund 150 Mio. $ für Zukäufe und den Ausbau.",
+   "risiko": "Die 50 Mio. neuen Aktien wurden zu 3,00 $ ausgegeben, rund 25 % unter dem Vortageskurs; die Aktie schloss am 16.12. genau dort und gab den Kurssprung der Vortage wieder ab. Zusätzlich sank der Ausübungspreis älterer Optionsscheine (bis zu 53 Mio. Aktien) von 9,25 auf 5,60 $, was weitere Verwässerung wahrscheinlicher macht.",
    "quelle1_titel": "GovCon Wire: Preparing for the post-quantum cryptography transition",
    "quelle1_url": "https://www.govconwire.com/articles/chuck-brooks-post-quantum-cryptography-migration-federal-national-security",
-   "quelle2_titel": "GuruFocus: SEALSQ (LAES) Stock Jumps 23% on Texas Instruments Licensing Deal (14.12.2026)",
-   "quelle2_url": "https://www.gurufocus.com/news/9255203/sealsq-laes-stock-jumps-23-on-texas-instruments-licensing-deal"
+   "quelle2_titel": "Yahoo Finance: SEALSQ stock drops 25% after $150M share offering at $3.00 (16.12.2026)",
+   "quelle2_url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-drops-25-150m-155131267.html"
   },
   {
    "symbol": "ARQQ",
    "thema": "Post-Quanten-Pflicht",
    "these": "Arqit bietet quantensicheren Schlüsselaustausch an. Am 2.12. riefen acht große US-Techkonzerne gemeinsam zum schnellen Umstieg auf die neuen NIST-Standards auf, nachdem die NSA dies für Regierungsnetze verlangt hatte; Arqit legte daraufhin vorbörslich rund 8 % zu.",
-   "risiko": "Der Aufruf nennt keine Frist, und US-Behörden sehen keine akute Bedrohung; Arqit ist klein, verlustreich und hängt von wenigen Großaufträgen ab.",
+   "risiko": "Der Aufruf nennt keine Frist, und US-Behörden sehen keine akute Bedrohung; Arqit ist klein, verlustreich und hängt von wenigen Großaufträgen ab. Am 16.12. verlor die Aktie 11 % auf 13,97 $, am selben Tag, an dem der Konkurrent SEALSQ nach einer Kapitalerhöhung einbrach.",
    "quelle1_titel": "Finviz/Equity Insider: Today's stolen data could be tomorrow's decrypted data",
    "quelle1_url": "https://finviz.com/news/395588/todays-stolen-data-could-be-tomorrows-decrypted-data",
    "quelle2_titel": "Pomegra: Big Tech Urges Quantum-Safe Encryption; Arqit, SEALSQ Jump",
@@ -134,11 +134,11 @@
    "symbol": "TKMS",
    "thema": "Marine-Aufrüstung",
    "these": "Nach dem Aus für die F126 hat das Beschaffungsamt der Bundeswehr bei TKMS vier weitere MEKO-A-200-Fregatten bestellt; das Programm umfasst damit acht Schiffe, der Auftragswert liegt laut NDR bei rund 11,6 Mrd. €. Dazu kommt die Auswahl durch Kanada für bis zu zwölf U-Boote.",
-   "risiko": "Kanada-Vertrag noch in Verhandlungen; große Schiffbauprogramme bergen Termin- und Kostenrisiken, die Bewertung ist hoch.",
+   "risiko": "Citi strich am 16.12. die Kaufempfehlung, die Aktie gab um mehr als 5 % nach und war schwächster MDax-Wert. Der Kanada-Vertrag ist noch in Verhandlung; große Schiffbauprogramme bergen Termin- und Kostenrisiken.",
    "quelle1_titel": "Börse Express: TKMS – Auftragswelle trifft Skepsis",
    "quelle1_url": "https://www.boerse-express.com/news/articles/tkms-aktie-auftragswelle-trifft-skepsis-930782",
-   "quelle2_titel": "Finanztrends: TKMS – Bund bestellt vier Fregatten nach",
-   "quelle2_url": "https://www.finanztrends.de/news/tkms-aktie-bund-bestellt-vier-fregatten-nach/"
+   "quelle2_titel": "finanzen.net/dpa-AFX: Aktien Frankfurt Schluss – Dax rutscht weiter ab (16.12.2026)",
+   "quelle2_url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
   },
   {
    "symbol": "GFS",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und nennt feste mehrjährige Bestellungen von über 300 Mio. $ für den Roboter Digit. Am 11.12. stieg die Aktie um rund 14 % auf 10,42 $; am 16.12. folgt eine Telefonkonferenz zur Geschäftsentwicklung.",
-   "risiko": "Junges, noch verlustreiches Unternehmen; der Markt für humanoide Roboter ist unerprobt und umkämpft, Aktien früherer Eigentümer sind nur 180 Tage gesperrt.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. Im Geschäftsupdate vom 16.12. nennt die Firma feste mehrjährige Bestellungen von über 300 Mio. $ für den Roboter Digit 5 und acht neue Kundenstandorte in 2026; erste Kunden sollen das Modell im 1. Halbjahr 2027 bekommen, allgemein verfügbar soll es bis Ende 2027 sein.",
+   "risiko": "Die Bestellungen hängen an technischen Meilensteinen, und das genannte Marktpotenzial von rund 9 Mrd. $ ist eine eigene Schätzung, kein Vertrag. Junges, verlustreiches Unternehmen; Aktien früherer Eigentümer sind nur 180 Tage gesperrt.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "Wisevoter: Agility Robotics Shares Rise 14% to $10.42 (11.12.2026)",
-   "quelle2_url": "https://wisevoter.com/world/us/2026/12/11/agility-robotics-shares-rise-friday"
+   "quelle2_titel": "GlobeNewswire: Agility Robotics Highlights Growing Commercial Momentum (16.12.2026)",
+   "quelle2_url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html"
   },
   {
    "symbol": "OUST",
@@ -303,12 +303,12 @@
   {
    "symbol": "LUNR",
    "thema": "Mondmissionen / NASA",
-   "these": "Intuitive Machines wurde im November für das NASA-Programm CLPS 2 ausgewählt (10 Jahre, Obergrenze 10 Mrd. $ für alle Anbieter) und darf damit um Mond-Transportaufträge mitbieten. Die Aktie legte Ende November innerhalb einer Woche um rund 26 % zu.",
-   "risiko": "Stark von NASA-Aufträgen abhängig, hohe Kursschwankungen; Führungskräfte haben zuletzt viele Aktien verkauft.",
+   "these": "Intuitive Machines wurde im November für das NASA-Programm CLPS 2 ausgewählt (10 Jahre, Obergrenze 10 Mrd. $ für alle Anbieter) und darf damit um Mond-Transportaufträge mitbieten. Der Auftragsbestand liegt bei rekordhohen 1,87 Mrd. $, der Umsatz im 3. Quartal bei 269 Mio. $ und damit über den Erwartungen.",
+   "risiko": "Die Aktie hat in sechs Monaten rund 64 % verloren, auch weil die Firma für rund 337 Mio. $ neue Aktien verkauft hat. Dazu kommen Auftragskürzungen von 95 Mio. $, Schwächen bei den internen Kontrollen und das Risiko der nächsten Mondlandung IM-3.",
    "quelle1_titel": "Benzinga/TradingView: Space Stock Tracker – Moon contracts, earnings and midterms",
    "quelle1_url": "https://www.tradingview.com/news/benzinga:1a3471129094b:0-space-stock-tracker-moon-contracts-earnings-and-midterms-rock-the-sector/",
-   "quelle2_titel": "24/7 Wall St.: AST SpaceMobile, Rocket Lab and Intuitive Machines rally together",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/02/ast-spacemobile-just-rallied-28-in-a-week-can-asts-stock-make-a-forever-floor-out-of-30/"
+   "quelle2_titel": "24/7 Wall St.: Intuitive Machines cratered by 67% over 6 months (16.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/16/intuitive-machines-cratered-by-67-over-6-months-this-respected-sell-side-firm-predicts-it-will-quadruple-and-then-some/"
   },
   {
    "symbol": "RDW",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "16.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "17.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

@@ -1,0 +1,305 @@
+{
+ "symbol": "CEG",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht kaufen: Constellation hat sich in drei Tagen um gut 11 % erholt, aber ohne belegte Firmennachricht und weiter unter der fallenden 200-Tage-Linie. Am 22.12. wird zudem das Ergebnis der großen US-Stromauktion erwartet – besser erst abwarten, ob der Boden hält.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 16.12.: 252,00 $, +11,5 % seit dem Tief vom 11.12. (225,93 $). Das Jahrestief (225,43 $) hat gehalten. Trotzdem bleibt der Kurs 8,2 % unter der fallenden 200-Tage-Linie (274,54 $) und unter der 50-Tage-Linie (259,64 $); die letzten Tiefs fallen noch (237,41 → 235,28 → 225,93 $). Dass das alte Signal nun ‚Einstieg denkbar‘ zeigt, liegt nur daran, dass der Abstand unter 10 % rutschte. Schwankung 60 % pro Jahr – ein Plus dieser Größe ist hier kein Beweis für eine Wende.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Nach dem Anstieg Forward-KGV 20,9 gegen 19,2 im Sektor-Median. Auf die Konsensgewinne laut TIKR (10.12., frühere Prüfung) sind es 18,8 für 2027 (13,41 $) und 15,0 für 2028 (16,85 $). Fair, wenn das Wachstum kommt; ein Teil hängt aber an politisch umstrittenen Kapazitätspreisen und an Verträgen, die erst ab 2028 wirken.",
+   "quellen": [
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+    "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Aus der Prüfung vom 14.12.: Q3 bereinigt 5,06 $ je Aktie (Vorjahr 3,04 $), Jahresprognose zum zweiten Mal angehoben auf 12,50–12,80 $, 20-Jahres-Verträge mit Google und Amazon. Dagegen stehen rund 23 Mrd. $ Schulden nach der Calpine-Übernahme. Freier Cashflow und Verschuldungsgrad weiterhin nicht im Original geprüft.",
+   "quellen": [
+    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+    "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Keine neue Herabstufung, Klage oder Gewinnwarnung gefunden. Überschriften deuten auf eine positive Analystenstimme (Wells Fargo) und Rückenwind durch KI-Nachfrage; beide Artikel habe ich nicht gelesen, sie zählen daher nicht als Beleg. Die angehobene Firmenprognose steht sinkenden Kurszielen gegenüber (KeyBanc 308 $, frühere Prüfung) → ‚gemischt‘.",
+   "quellen": [
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Die Stimmung bei KI- und Stromwerten hat sich am 16.12. gebessert (GE Vernova +8,6 %, Constellation +4,0 % laut Dashboard). Die politischen Probleme bleiben: Fünf Verbraucherverbände griffen die aktuelle Stromauktion bei der Aufsicht FERC an, Regeln für Rechenzentren direkt am Kraftwerk kommen erst 2027 (frühere Prüfung). Dollar-Risiko bei EUR/USD 1,0679.",
+   "quellen": [
+    "https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/",
+    "https://www.tikr.com/blog/constellation-energy-sinks-8-vistra-down-14-as-democrats-midterm-sweep-hits-ai-power-stocks"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Wichtiger neuer Termin: Die Kapazitätsauktion des Netzbetreibers PJM (Bezahlung für bereitgehaltene Kraftwerksleistung 2029/30) lief bis 15.12., das Ergebnis soll am 22.12. nach Börsenschluss kommen. Erwartet wird der Höchstpreis von 337,83 $ je MW und Tag; Constellation ist der größte Anbieter und erhielt für 2028/29 rund 2,2 Mrd. $. Da viel Gutes erwartet wird, wäre ein niedrigerer Preis oder eine politische Gegenreaktion ein Rückschlag.",
+   "quellen": [
+    "https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/",
+    "https://thecompanychronicle.com/story/pjm-suspends-data-center-backstop-auction-ferc-6-8-gigawatts-555-cap-1-4-billion-a-year"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Gewinn, Prognose und Verträge aus der Unternehmensmitteilung (frühere Prüfung). Der Grund des Anstiegs ist nicht sauber belegt. Den Auktionstermin 22.12. nennen zwei Sekundärquellen, eine davon unter Verweis auf den PJM-Zeitplan; bei PJM selbst nicht gelesen. Konsens über TIKR. Lücken: Short-Interest, Insiderkäufe, freier Cashflow.",
+   "quellen": [
+    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+    "https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/",
+    "https://thecompanychronicle.com/story/pjm-suspends-data-center-backstop-auction-ferc-6-8-gigawatts-555-cap-1-4-billion-a-year",
+    "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Constellation besitzt die größte Kernkraftflotte der USA; CO₂-freier Grundlaststrom ist knapp, Neubauten dauern ein Jahrzehnt, und 20-Jahres-Verträge mit Google und Amazon machen einen wachsenden Teil der Erträge planbar – ein echter Burggraben. Mit Calpine kam eine große Gasflotte hinzu, die das Geschäft breiter, aber auch zyklischer und verschuldeter macht. Gegen das Modell spricht der politische Gegenwind: Wenn Strompreise zum Wahlkampfthema werden, drohen Preisdeckel, Kapazitätsmarkt-Reformen und Auflagen für Rechenzentren, die gerade den Teil der Erträge treffen, der nicht vertraglich gesichert ist.",
+ "pre_mortem": [
+  "Mehrere Bundesstaaten und der neue Kongress beschließen Rechenzentrums-Auflagen oder Moratorien, neue Großverträge bleiben aus, der Markt bewertet CEG wie einen gewöhnlichen Versorger (KGV um 12)",
+  "PJM-Reform und Preisdeckel senken Kapazitäts- und Großhandelspreise; die Prognose 2027 im Februar liegt klar unter 13,41 $",
+  "Die KI-Finanzierungskrise weitet sich aus (nach OpenAI-Umsatzwarnung und gestoppten Projekten), Hyperscaler verschieben Projekte, die Vertragsrampen ab 2028 kommen später"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 im Februar mindestens auf Konsensniveau (~13,4 $) mit bestätigtem Pfad Richtung ~16,9 $ in 2028",
+  "FERC-Co-Location-Regeln und Landespolitik fallen moderat aus, keine Moratorien in den Kern-Bundesstaaten",
+  "Neue Großverträge mit Hyperscalern werden gemeldet",
+  "Die Stimmung gegenüber KI-Infrastruktur dreht wieder (Forward-KGV zurück Richtung 26)"
+ ],
+ "gegenthese": "Das Jahrestief hat gehalten, die Prognose wurde zweimal angehoben und die Verträge mit Google und Amazon laufen 20 Jahre. Räumt die Auktion am 22.12. wie erwartet zum Höchstpreis, sind hohe Einnahmen bis 2030 wahrscheinlicher – wer wartet, zahlt dann womöglich mehr.",
+ "kill_kriterien": [
+  "Für ein besseres Urteil: Wochenschluss über 262 $ und ein erstes höheres Tief – beides noch nicht erfüllt",
+  "Schlusskurs unter 225,43 $ (52-Wochen-Tief) → Erholung gescheitert, Abwärtstrend setzt sich fort",
+  "PJM-Auktion klar unter dem Höchstpreis von 337,83 $ je MW und Tag oder nachträgliche Eingriffe der Aufsicht",
+  "Prognose 2027 im Februar unter 12,50 $ je Aktie oder ein Rechenzentrums-Moratorium in einem PJM-Kernstaat"
+ ],
+ "bias_check": "Gefahr in beide Richtungen: nach +11 % aus Angst, etwas zu verpassen, einzusteigen – oder stur am alten Urteil festzuhalten. Der Trend bekommt mehr Punkte als zuletzt, der nahe Auktionstermin kostet dafür Punkte. Fundamental ist der Wert besser als das Urteil.",
+ "dividende": {
+  "hinweis": "Dividendenrendite laut Trefis (7.12.) rund 0,7 %; Höhe je Aktie nicht geprüft. In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": null,
+ "naechstes_ereignis": {
+  "datum": "2026-12-22",
+  "typ": "Auktionsergebnis",
+  "kurz": "PJM-Kapazitätsauktion 2029/30",
+  "titel": "Ergebnis der PJM-Kapazitätsauktion 2029/30, laut Sekundärquelle nach US-Börsenschluss (Termin nicht bei PJM selbst geprüft)",
+  "binaer": true,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 125,
+   "annahmen": {
+    "umsatz": "Großhandels- und Kapazitätspreise sinken durch Reformen/Preisdeckel, neue Verträge bleiben aus",
+    "marge": "bereinigte Gewinne 2027 unter Niveau 2026",
+    "eps": 11.0,
+    "multiple": "KGV 11,4 (Versorger-Abschlag mit Politikrisiko)",
+    "aktienanzahl": "~350 Mio., Rückkäufe gebremst",
+    "nettoverschuldung": "~23 Mrd. $ Schulden (Trefis), im KGV-Ansatz enthalten",
+    "eurusd": 1.0679,
+    "rechnung": "11,0 × 11,4 ≈ 125 $"
+   },
+   "ausloeser": "Moratorien/Auflagen in Kernstaaten, PJM-Reform drückt Preise, Prognose 2027 enttäuscht.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 234,
+   "annahmen": {
+    "umsatz": "Verträge laufen planmäßig, Preise seitwärts",
+    "marge": "stabil",
+    "eps": 13.0,
+    "multiple": "KGV 18 (EPS knapp unter Konsens 2027 von 13,41 $; heutiges Forward-KGV 20,9)",
+    "aktienanzahl": "~345 Mio. (leichte Rückkäufe)",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0679,
+    "rechnung": "13,0 × 18 = 234 $"
+   },
+   "ausloeser": "Prognose 2027 im Rahmen, Auktion wie erwartet nahe am Höchstpreis, Politikrisiko bleibt ungelöst; die Bewertung gibt leicht nach.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 377,
+   "annahmen": {
+    "umsatz": "neue Hyperscaler-Verträge, Kapazitätspreise am Deckel",
+    "marge": "steigend",
+    "eps": 14.5,
+    "multiple": "KGV 26 (Dreijahresmittel laut TIKR)",
+    "aktienanzahl": "~340 Mio.",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0679,
+    "rechnung": "14,5 × 26 = 377 $"
+   },
+   "ausloeser": "Prognose über Konsens, FERC-Regeln freundlich, KI-Strom-Story kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://wp.optionbeast.com/2026/12/13/pjms-capacity-auction-closes-tuesday-five-states-tried-to-stop-it/",
+   "titel": "OptionBeast: PJM-Kapazitätsauktion schließt am Dienstag (13.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Gebote 9.–15.12., Ergebnis am 22.12. nach 16 Uhr Ostküstenzeit; Preisspanne 181,91–337,83 $; Constellation mit 18.875 MW größter Anbieter der letzten Auktion.",
+   "gegenargument": "Blog ohne bekannte Redaktion; Termin nicht direkt bei PJM geprüft."
+  },
+  {
+   "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
+   "titel": "Energy News Beat: PJM-Auktion 2029/30 dürfte erneut zum Höchstpreis räumen (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ergebnis laut PJM-Zeitplan am 22.12.; Spanne 181,91–337,83 $ je MW und Tag, erwartet wird der Höchstpreis.",
+   "gegenargument": "Erwartung eines Datenanbieters, kein Ergebnis; ein Höchstpreis wäre kaum noch eine Überraschung."
+  },
+  {
+   "url": "https://thecompanychronicle.com/story/pjm-suspends-data-center-backstop-auction-ferc-6-8-gigawatts-555-cap-1-4-billion-a-year",
+   "titel": "The Company Chronicle: PJM setzt Sonderauktion für Rechenzentren aus (30.9.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Aufsicht FERC stoppte die Umsetzung einer Sonderauktion über 6,8 GW vorerst; die reguläre Auktion 2029/30 blieb für Dezember geplant.",
+   "gegenargument": "Vom September und damit nicht der Grund für den aktuellen Anstieg."
+  },
+  {
+   "url": "https://api.finexus.net/api/news/earnings/138249/html",
+   "titel": "Finexus: Constellation steigt, Wells Fargo verteidigt Bewertung – nur Überschrift im Suchergebnis gesehen, Datum unbekannt",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Überschrift nennt eine positive Einschätzung von Wells Fargo und eine Erholung der Kernkraftwerte.",
+   "gegenargument": "Text nicht gelesen, kein Datum; stützt das Urteil nicht."
+  },
+  {
+   "url": "https://api.finexus.net/api/news/earnings/138471/html",
+   "titel": "Finexus: 4 % Plus durch KI-Nachfrage und neues Kursziel – nur Überschrift im Suchergebnis gesehen, Datum unbekannt",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Überschrift führt ein Plus von 4 % auf KI-Nachfrage und ein neues Kursziel zurück.",
+   "gegenargument": "Text nicht gelesen; das Plus passt zum 16.12., ein Beleg ist das nicht."
+  },
+  {
+   "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+   "titel": "Constellation: Ergebnisse Q3 2026 (9.11.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bereinigter Gewinn je Aktie 5,06 $ nach 3,04 $, Jahresprognose 12,50–12,80 $, neue 20-Jahres-Verträge mit Google (~890 MW) und Amazon (690 MW), bedingte Kreditzusage über 5 Mrd. $.",
+   "gegenargument": "Die neuen Verträge wirken erst ab 2028–2032; kurzfristig bleiben Erträge von Marktpreisen abhängig."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
+   "titel": "TIKR: Constellation Energy keeps sliding – why KeyBanc still sees upside (10.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "KeyBanc senkt das Ziel auf 308 $ (Overweight), Konsens-EPS 2027 13,41 $ / 2028 16,85 $, Forward-KGV 20 statt 26 im Dreijahresmittel, Konsensziel 338 $ nach 400 $.",
+   "gegenargument": "Sinkende Kursziele trotz steigender Prognose zeigen, dass Analysten das Multiple dauerhaft niedriger sehen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-sinks-8-vistra-down-14-as-democrats-midterm-sweep-hits-ai-power-stocks",
+   "titel": "TIKR: Constellation sinks 8%, Vistra down 14% as Democrats' midterm sweep hits AI power stocks (4.11.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Demokraten gewinnen beide Kammern, mindestens zehn Kommunen beschränken Rechenzentren, FERC-Co-Location-Regeln erst H1 2027; bestehende Verträge bleiben unberührt.",
+   "gegenargument": "Bundespolitik ändert Strommärkte nur langsam; das Risiko betrifft vor allem künftige Verträge."
+  },
+  {
+   "url": "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/",
+   "titel": "Utility Dive: PJM capacity auction hits price cap, reserve shortfall grows (15.7.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Die Auktion 2028/29 räumte am Deckel von 325 $/MW-Tag (ohne Deckel ~555 $), 6,8 GW Reserve-Lücke; Reformen sollen künftig eher zu niedrigeren Preisen führen.",
+   "gegenargument": "Die Knappheit (Reserve-Lücke) spricht mittelfristig für hohe Preise und für bestehende Kraftwerke."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+   "titel": "Trefis: How much further could Constellation Energy stock fall? (11.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Seit Jahresbeginn −35,7 %, Schulden nach Calpine ~23 Mrd. $ statt ~9 Mrd. $, Zahlen im Februar; frühere Ausverkäufe wurden binnen etwa zwei Monaten aufgeholt.",
+   "gegenargument": "Die Erholungs-Statistik beruht auf fünf Fällen seit 2022 und ist keine Prognose; Trefis wirbt für eigene Produkte."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07",
+   "titel": "Trefis: Why did Constellation Energy stock fall? (7.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "−5,9 % am 4.12. ohne Unternehmensnachricht im Sog des KI-Abverkaufs (OpenAI-Umsatzwarnung); solche Tagesbewegungen gab es zehnmal in einem Jahr.",
+   "gegenargument": "Ohne Firmennachricht kann ein Stimmungsrückgang auch schnell wieder drehen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up",
+   "titel": "TIKR: Constellation Energy sinks 12% in a month as the AI sell-off drags power stocks (Dez. 2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rückgang ohne Unternehmensnachricht, getrieben von KI-Sorgen und Hawleys Moratoriums-Vorschlag (9.12.); 2026 ~8.500 MW Langfristverträge.",
+   "gegenargument": "Ein Gesetzesvorschlag eines einzelnen Senators hat geringe Umsetzungswahrscheinlichkeit."
+  }
+ ],
+ "negativ_suche": [
+  "Constellation Energy stock upgrade OR downgrade OR lawsuit OR rebound December 16 2026 nuclear power stocks surge",
+  "Constellation Energy Vistra Talen power stocks rally December 16 2026 FERC PJM co-location capacity auction data center",
+  "PJM 2029/2030 base residual auction results December 2026 clearing price Constellation shares"
+ ],
+ "selbstkritik": "Warum die Aktie gut 11 % stieg, ist nur über die bessere Branchenstimmung plausibel, nicht belegt. Der Auktionstermin 22.12. ist nur über zwei Sekundärquellen belegt. Die Kursziele sind unverändert: Ein höherer Kurs allein macht das Unternehmen nicht wertvoller. Mit 48 Punkten liegt der Wert nur knapp unter der Grenze; nach der Auktion sollte neu geprüft werden."
+}

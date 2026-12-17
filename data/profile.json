@@ -405,10 +405,10 @@
    "patent": "Laut Leerink unter den am stärksten betroffenen Konzernen bis 2030; der Herzmittel-Bestseller Entresto hat in den USA bereits Generika-Konkurrenz.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Wachstum vor allem über Kisqali (Brustkrebs), Leqvio (Cholesterin) und Radioligand-Therapien wie Pluvicto.",
-   "news": "HSBC stufte Novartis am 10.12. auf Kaufen hoch und hob das Kursziel von 110 auf 155 Franken. Zudem prüft die Schweiz laut einem Bericht vom 11.12. höhere Preise für neue Medikamente, um die Pharmabranche gegen den US-Preisdruck zu stützen.",
-   "news_url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html",
-   "news_datum": "2026-12-10"
+   "pipeline": "Wachstum vor allem über Kisqali (Brustkrebs), Leqvio (Cholesterin) und Radioligand-Therapien wie Pluvicto; neu hinzu kommt das im Dezember 2026 in den USA zugelassene Khondaya gegen die Autoimmunkrankheit Sjögren.",
+   "news": "Die FDA hat am 15.12. Khondaya (Ianalumab) zugelassen, die erste zielgerichtete Behandlung in den USA für Erwachsene mit schwerer Sjögren-Krankheit. Grundlage sind zwei erfolgreiche Phase-3-Studien; bis zu ein Viertel der gut 500.000 diagnostizierten US-Patienten gilt als schwer erkrankt.",
+   "news_url": "https://pharmexec.com/view/fda-approves-khondaya-sj-gren-disease",
+   "news_datum": "2026-12-15"
   },
   {
    "symbol": "PFE",
@@ -422,9 +422,9 @@
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
    "pipeline": "Setzt auf Krebsmittel aus der Seagen-Übernahme und baut ein Geschäft mit Abnehm-Medikamenten auf.",
-   "news": "Pfizer erwartet für 2027 nur 58–61 Mrd. $ Umsatz (2026: 62–64 Mrd. $) und 2,70–2,90 $ bereinigten Gewinn je Aktie, weniger als Analysten erhofft hatten; die Aktie fiel am 15.12. um 4,9 % auf 26,59 $.",
-   "news_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
-   "news_datum": "2026-12-15"
+   "news": "Nach dem schwachen Ausblick für 2027 senkten Morgan Stanley (auf 24 $), Goldman Sachs (von 28 auf 24 $) und die Bank of America (auf 27 $) am 16.12. ihre Kursziele; die Aktie verlor weitere 4,1 % auf 25,50 $.",
+   "news_url": "https://www.gurufocus.com/news/9259603/why-pfizer-pfe-stock-is-down-today-analysts-cut-price-targets",
+   "news_datum": "2026-12-16"
   },
   {
    "symbol": "AMGN",
@@ -470,9 +470,9 @@
    "preis_level": "geklärt",
    "preis": "Gehört zu den 17 großen Herstellern, die laut US-Regierung alle einen Preisdeal (Most Favored Nation) unterschrieben haben; damit vorerst Schutz vor Pharma-Zöllen.",
    "pipeline": "Dupixent (Entzündungen, mit Sanofi) wächst weiter; Hoffnungen ruhen auf Fettleibigkeit (Olatorepatid) und Genmedizin, während Fianlimab im Melanom in Phase 3 scheiterte.",
-   "news": "Der LAG-3-Hemmer Fianlimab hat am 8.12. eine Phase-3-Studie beim Melanom verfehlt, ein Rückschlag für die Krebssparte; die Aktie gab nach.",
-   "news_url": "https://ad-hoc-news.de/boerse/news/corporate-news/regeneron-stock-fianlimab-misses-phase-3-melanoma-trial/70657869",
-   "news_datum": "2026-12-08"
+   "news": "Laut STAT (15.12.) haben Patienten in den USA mehr als vier Dutzend Klagen eingereicht: Dupixent, das gemeinsam mit Sanofi vertriebene wichtigste Mittel, soll eine seltene Lymphom-Art auslösen oder verschlimmern können. Bewiesen ist das nicht; die Aktie stieg am 16.12. um 1,2 %.",
+   "news_url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/",
+   "news_datum": "2026-12-15"
   },
   {
    "symbol": "BMY",
@@ -501,10 +501,10 @@
    "patent": "Der Blutverdünner Xarelto und das Augenmittel Eylea haben in Europa bereits Generika- bzw. Biosimilar-Konkurrenz.",
    "preis_level": "offen",
    "preis": "Kein Preisdeal mit der US-Regierung bekannt; mögliche Pharma-Zölle und US-Preisvorgaben bleiben ein Risiko.",
-   "pipeline": "Neuere Mittel wie Nubeqa (Prostatakrebs), Kerendia (Niere), ein Mittel gegen Wechseljahresbeschwerden und der Gerinnungshemmer Asundexian (Spitzenumsatz laut BofA rund 3 Mrd. €; seit Oktober in China und seit November in den USA zugelassen) sollen Xarelto ersetzen. Für das MRT-Kontrastmittel Gadoquatrane steht nach positivem CHMP-Votum die EU-Zulassung aus.",
-   "news": "Bayer gewann am 14.12. 4,8 % und war stärkster DAX-Wert: Der Konkurrenzwirkstoff Milvexian von Bristol Myers scheiterte in einer Schlaganfall-Studie, was die Aussichten für Bayers eigenes Mittel Asundexian verbessert.",
-   "news_url": "https://ariva.de/news/bristol-myers-squibb-enttaeuscht-mit-schlaganfallkandidat-12240519",
-   "news_datum": "2026-12-14"
+   "pipeline": "Neuere Mittel wie Nubeqa (Prostatakrebs), Kerendia (Niere), ein Mittel gegen Wechseljahresbeschwerden und der Gerinnungshemmer Asundexian (Spitzenumsatz laut BofA rund 3 Mrd. €; seit Oktober in China und seit November in den USA zugelassen) sollen Xarelto ersetzen. Für das MRT-Kontrastmittel Gadoquatrane steht nach positivem CHMP-Votum die EU-Zulassung aus. Mit Ribo kommen zwei frühe siRNA-Programme für das Herz hinzu.",
+   "news": "Bayer hat am 16.12. mit der chinesischen Firma Ribo Life Science einen Lizenzvertrag über neue Herzmittel (siRNA) geschlossen: 34 Mio. € zu Beginn und kurzfristig, dazu erfolgsabhängig bis zu 1 Mrd. €. Die Aktie schloss rund 2,5 % tiefer.",
+   "news_url": "https://www.finanzen.at/nachrichten/aktien/bayer-aktie-leichter-konzern-vereinbart-lizenzdeal-mit-chinesischer-ribo-1036843270",
+   "news_datum": "2026-12-16"
   },
   {
    "symbol": "RXRX",
@@ -534,9 +534,9 @@
    "preis_level": null,
    "preis": "Kaum direkt betroffen, da hauptsächlich Software-Umsatz.",
    "pipeline": "Software-Plattform plus eigene und gemeinsam mit Partnern entwickelte Wirkstoffe; Übernahme von ENPICOM für Antikörper.",
-   "news": "Ende November übernahm Schrödinger den niederländischen Antikörper-Softwareanbieter ENPICOM für rund 22 Mio. € und baut damit eine durchgängige Plattform auch für Biologika auf.",
-   "news_url": "https://www.biopharmadive.com/press-release/20261125-schrodinger-acquires-enpicom-to-establish-end-to-end-computational-platform-1/",
-   "news_datum": "2026-11-25"
+   "news": null,
+   "news_url": null,
+   "news_datum": null
   },
   {
    "symbol": "TEM",
@@ -550,9 +550,9 @@
    "preis_level": null,
    "preis": "Indirekt betroffen: Erstattung von Gentests hängt von US-Gesundheitspolitik ab.",
    "pipeline": "Ausbau von Datenlizenzen für Pharmafirmen und KI-Diagnostik; Übernahme von Personalis.",
-   "news": "Am 10.12. fiel die Aktie um gut 12 % auf 54,55 $, nachdem Wells Fargo die Beobachtung mit neutraler Einstufung und Kursziel 64 $ aufgenommen hatte; Stifel hatte zuvor auf Kaufen mit Ziel 80 $ hochgestuft.",
-   "news_url": "https://www.benzinga.com/markets/equities/26/12/64064974/tempus-ai-shares-slip-overnight-trading-wells-fargo-coverage",
-   "news_datum": "2026-12-10"
+   "news": "Die Aktie stieg am 16.12. um rund 6 % auf 58,37 $, obwohl die Bank of America ihr Kursziel von 90 auf 63 $ senkte und bei einer neutralen Einstufung blieb.",
+   "news_url": "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-16/",
+   "news_datum": "2026-12-16"
   },
   {
    "symbol": "HUT",

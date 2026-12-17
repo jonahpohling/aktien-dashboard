@@ -3,53 +3,56 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Höchstens kleine Position und nur tiefer: AstraZeneca kauft Rhythm für rund 10 Mrd. $ auf Kredit, was den Gewinn je Aktie bis 2029 drückt. Das Geschäft läuft solide, aber die Aktie ist unter ihre 200-Tage-Linie gerutscht – besser um 161 $ als jetzt.",
+ "urteil_kurz": "Höchstens kleine Position und jetzt nicht hinterherkaufen: AstraZeneca ist am 16.12. unter das wichtige Novembertief gefallen – eine unserer Warnmarken ist damit erreicht. Das Geschäft läuft solide, aber der Rhythm-Zukauf auf Kredit drückt den Gewinn je Aktie bis 2029.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 6,
-   "begruendung": "Schluss 15.12.: 177,31 $ (−1,8 %), seit dem 11.12. rund −4 %. Wieder knapp unter der leicht fallenden 200-Tage-Linie (178,60 $) und auf Höhe der 50-Tage-Linie (177,34 $). Wochentiefs steigen noch (156,90 → 174,35 $), Tagestiefs nicht mehr; das wichtige Tief von 174,35 $ liegt nur 1,7 % tiefer. 6 Monate 7 Prozentpunkte schwächer als der Pharma-Sektor.",
+   "punkte": 4,
+   "begruendung": "Schluss 16.12.: 173,58 $ (−2,1 %), knapp unter dem Tief vom 20.11. (174,35 $). Damit ist unser Kill-Kriterium erreicht: Die Folge höherer Tiefs ist gebrochen, wenn auch nur um 0,4 %. Der Kurs liegt 2,7 % unter der fallenden 200-Tage-Linie (178,31 $) und unter der 50-Tage-Linie (177,64 $). Nächste Unterstützung erst bei 167,79 $. Über 6 Monate 14,9 Prozentpunkte schwächer als der Pharma-Sektor.",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 11,
-   "begruendung": "Auf das bereinigte EPS 2026 (Konsens 10,24 $, frühere Prüfung) ein KGV von gut 17, auf das Forward-EPS im Dashboard 16,1 gegen 14,0 im Sektor-Median. Für Rhythm zahlt AstraZeneca vorab 10,1 Mrd. $ bei 223,5 Mio. $ Umsatz in neun Monaten – eine teure Wette auf die Zeit nach 2030. GuruFocus sieht die Aktie als fair bewertet (182 $).",
+   "begruendung": "Auf das bereinigte EPS 2026 (Konsens 10,24 $, frühere Prüfung) ein KGV von rund 17, auf das Forward-EPS im Dashboard 15,8 gegen 13,9 im Sektor-Median. Der Rückgang macht die Aktie nur wenig billiger. Für Rhythm zahlt AstraZeneca vorab 10,1 Mrd. $ bei 223,5 Mio. $ Umsatz in neun Monaten (Prüfung vom 16.12.) – eine Wette auf die Zeit nach 2030.",
    "quellen": [
     "https://www.gurufocus.com/news/9257568/astrazeneca-stocks-move-lower-after-112-billion-deal-to-buy-rhythm-pharmaceuticals"
    ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 13,
-   "begruendung": "Aus der Prüfung vom 13.12.: Umsatz 9M +7 %, Core-EPS Q3 +19 %, Nettoverschuldung 26,9 Mrd. $ (30.6.). Neu: Die Rhythm-Übernahme wird komplett mit neuen Schulden bezahlt (Brückenkredit zugesagt); die Nettoverschuldung steigt damit rechnerisch auf rund 37 Mrd. $ plus bis zu 1,1 Mrd. $ bei Zulassungserfolg. Bei rund 16 Mrd. $ Core-Betriebsgewinn in neun Monaten tragbar, aber der Puffer schrumpft.",
+   "begruendung": "Aus früheren Prüfungen: Umsatz 9M +7 %, Core-EPS 9M +14 %. Neu ist der Schuldenstand zum 30.9.: 25,8 Mrd. $ Nettoverschuldung; die 10,1 Mrd. $ für Rhythm kommen vollständig über neue Schulden hinzu, rechnerisch rund 36 Mrd. $ (+39 %). Das ist rund 1 Mrd. $ weniger als zuletzt von uns geschätzt. Tragbar, aber der Puffer schrumpft.",
    "quellen": [
-    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html"
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 5,
-   "begruendung": "Die Übernahme senkt den Core-Gewinn je Aktie laut Unternehmen bis 2029 um einen niedrigen bis mittleren einstelligen Prozentsatz und soll ihn erst ab 2030 erhöhen. Jefferies hält den Preis für angemessen (Kaufen, Ziel 17.500 Pence). HSBC hatte am 10.12. hochgestuft. Gewinnschätzungen dürften also leicht sinken, die Analystenstimmung bleibt freundlich → ‚gemischt‘.",
+   "begruendung": "Keine neue Herabstufung, keine Gewinnwarnung und kein Schritt einer Ratingagentur gefunden. Das Unternehmen selbst erwartet durch Rhythm bis 2029 einen um einen niedrigen bis mittleren einstelligen Prozentsatz geringeren Core-Gewinn je Aktie; Jefferies (Kaufen) und HSBC (Hochstufung) bleiben freundlich (frühere Prüfungen). Gemessene Schätzungsänderungen seit dem Zukauf fehlen → ‚gemischt‘.",
    "quellen": [
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
     "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
     "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 6,
-   "begruendung": "Defensiver Wert mit US-Preisdeal, aber Geld fließt derzeit aus Pharmawerten ab. Belastend: China-Strafverfahren (frühere Prüfung). Höhere Zinsen verteuern die neuen Schulden. Für Euro-Anleger doppelte Währungsschicht; EUR/USD 1,0743.",
+   "begruendung": "Defensiver Wert mit US-Preisdeal. Die Sektorstimmung ist nach dem schwachen Pfizer-Ausblick gedämpft, auch Lilly und Merck gaben am 16.12. je 1,2 % nach (Dashboard). Belastend bleibt das China-Strafverfahren (frühere Prüfung). Für Euro-Anleger Währungsrisiko in Dollar und Pfund; EUR/USD 1,0679.",
    "quellen": []
   },
   "p6_ereignisrisiko": {
    "punkte": 5,
-   "begruendung": "Keine Entscheidung in den nächsten Tagen, aber die Übernahme braucht die Zustimmung der Rhythm-Aktionäre und der Kartellbehörden (Abschluss 1. Halbjahr 2027), mögliche Reaktionen der Ratingagenturen inklusive. Jahreszahlen mit Prognose 2027 voraussichtlich Mitte Februar (Schätzung); 2027 viele Phase-III-Ergebnisse.",
+   "begruendung": "Keine Entscheidung in den nächsten Tagen bekannt. Offen sind die Zustimmung der Rhythm-Aktionäre und der Behörden; die Vereinbarung läuft bis 14.6.2027 und verlängert sich notfalls zweimal um drei Monate. Blockieren Behörden, zahlt AstraZeneca 405 Mio. $. Jahreszahlen mit Prognose 2027 voraussichtlich im Februar (Schätzung).",
    "quellen": [
-    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html"
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion"
    ]
   },
   "p7_datenlage": {
-   "punkte": 12,
-   "begruendung": "Übernahmebedingungen aus der SEC-Meldung (über StockTitan), Jefferies über eine Sekundärquelle. Lücken: genaue Schuldensumme, neue Gewinnschätzungen, Kommentar der Ratingagenturen, freier Cashflow.",
+   "punkte": 11,
+   "begruendung": "Übernahmebedingungen aus der Börsenmeldung (Prüfung vom 16.12.), heute durch eine zweite Quelle bestätigt und um den Schuldenstand ergänzt. Lücken: Grund für den Rückgang am 16.12. nicht belegt, keine neuen Gewinnschätzungen, keine Stellungnahme von Moody’s oder S&P gefunden, freier Cashflow nicht geprüft.",
    "quellen": [
     "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
-    "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030"
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion"
    ]
   }
  },
@@ -57,7 +60,7 @@
  "langfrist": "AstraZeneca hat eine der breitesten Pipelines der Branche (180 Projekte, 20 neue Wirkstoffe in später Phase) und ist in Krebsmedizin (Tagrisso, Enhertu, Imfinzi) und seltenen Krankheiten stark aufgestellt; das Ziel von 80 Mrd. $ Umsatz 2030 ist ehrgeizig. Gegen den Burggraben spricht die Häufung von Patentabläufen (Farxiga, Soliris, Brilinta) und die zuletzt gemischte Trefferquote in Phase III. In fünf Jahren entscheidet, ob die Neuheiten (Baxdrostat, orale GLP-1/PCSK9, Antikörper-Wirkstoff-Konjugate) die Lücken schneller füllen als sie entstehen.",
  "pre_mortem": [
   "Weitere wichtige Phase-III-Studien scheitern 2027, die Bewertungsprämie bricht weg, KGV fällt Richtung 14",
-  "Rhythm enttäuscht (Zulassung, Nachfrage), AstraZeneca hat auf Kredit zu teuer gekauft",
+  "Rhythm enttäuscht (Zulassung, Nachfrage); AstraZeneca hat auf Kredit zu teuer gekauft",
   "China eskaliert, dazu Preisdruck in den USA und ein stärkerer Euro"
  ],
  "bull_bedingungen": [
@@ -65,21 +68,21 @@
   "Mehrheit der großen Studienergebnisse 2027 positiv (z. B. orale PCSK9, Baxdrostat-Indikationen)",
   "Kein Eskalationsschritt im China-Verfahren"
  ],
- "gegenthese": "Der Zukauf kostet nur rund 4 % des Börsenwerts, bringt laut Jefferies ein Geschäft mit mehreren Mrd. $ Spitzenumsatz und Patentschutz bis in die 2040er-Jahre. Der Rückgang von 189 auf 177 $ könnte eine Überreaktion sein, während das Kerngeschäft zweistellig mehr verdient.",
+ "gegenthese": "Der Bruch des Novembertiefs beträgt nur 0,4 % und kann ein Fehlsignal sein. Der Zukauf kostet vorab knapp 4 % des Börsenwerts, während das Kerngeschäft in neun Monaten 14 % mehr je Aktie verdiente (frühere Prüfung).",
  "kill_kriterien": [
-  "Schlusskurs unter 174,35 $ (Tief vom 20.11.) → Folge höherer Tiefs gebrochen",
+  "ERREICHT am 16.12.: Schlusskurs unter 174,35 $ (Tief vom 20.11.) – im Trendurteil berücksichtigt",
+  "Neu: Schlusskurs unter 167,79 $ (Wochentief vom 17.7.) → Abwärtstrend bestätigt, Urteil neu prüfen",
   "Prognose 2027 mit Core-EPS-Wachstum unter 5 % (eigene Schwelle)",
-  "Herabstufung des Ratings wegen der Übernahme oder ein höheres Gegengebot mit Nachbesserung",
-  "Scheitern einer weiteren großen Phase-III-Studie oder Verurteilung im China-Verfahren"
+  "Herabstufung des Ratings wegen der Übernahme, Nachbesserung des Kaufpreises, Scheitern einer weiteren großen Phase-III-Studie oder Verurteilung im China-Verfahren"
  ],
- "bias_check": "Die Bekanntgabe eines großen Zukaufs klingt nach Stärke; ich werte sie wegen Schulden und Gewinnverwässerung neutral bis leicht negativ. Umgekehrt nicht zu viel in −4 % seit Freitag lesen: Der ganze Pharmasektor gab nach.",
+ "bias_check": "Gefahr, das eigene Kill-Kriterium wegzureden, weil es nur knapp gerissen wurde: Es zählt als erreicht und kostet Punkte. Es war aber eine Trendmarke; fundamental ist seit gestern nichts Negatives hinzugekommen, deshalb kein Wechsel auf ‚widersprochen‘.",
  "dividende": {
   "hinweis": "Erste Zwischendividende 2026: 1,06 $ je Stammaktie (6-K H1 2026); zweite Zwischendividende wird mit den Jahreszahlen im Februar festgelegt (Höhe nicht geprüft). Großbritannien erhebt keine Quellensteuer; seit dem Ende des ADR-Programms (Feb. 2026) entfallen ADR-Gebühren. Volle deutsche Abgeltungsteuer (26,375 % zzgl. ggf. KiSt). Dividende in den Szenarien nicht enthalten."
  },
  "tipp_pruefung": null,
  "kalibrierung_begruendung": null,
- "handelbarkeit": "Xetra, Tradegate, L&S; Heimatbörse London; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft).",
- "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "handelbarkeit": null,
+ "erwartete_haltedauer": null,
  "naechstes_ereignis": {
   "datum": "2027-02-10",
   "typ": "Quartalszahlen",
@@ -98,11 +101,11 @@
     "eps": "Core-EPS 2027 9,80 $",
     "multiple": "KGV 14",
     "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
-    "nettoverschuldung": "~38 Mrd. $, über Zinsen im EPS",
+    "nettoverschuldung": "~37 Mrd. $, über Zinsen im EPS",
     "rechnung": "9,80 × 14 ≈ 137 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
-   "ausloeser": "Studienfehlschläge, schwache Prognose 2027, China-Eskalation.",
+   "ausloeser": "Studienfehlschläge, schwache Prognose 2027, China-Eskalation; der Trendbruch vom 16.12. mahnt zur Vorsicht.",
    "schaetzung": true
   },
   {
@@ -116,7 +119,7 @@
     "aktienanzahl": "~1,55 Mrd.",
     "nettoverschuldung": "~36 Mrd. $",
     "rechnung": "10,90 × 17 ≈ 185 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "Planmäßiges Wachstum, gemischte Studienlage.",
    "schaetzung": true
@@ -132,7 +135,7 @@
     "aktienanzahl": "~1,55 Mrd.",
     "nettoverschuldung": "~35 Mrd. $",
     "rechnung": "11,60 × 20,5 ≈ 238 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "Starke Prognose 2027 und mehrere positive Großstudien.",
    "schaetzung": true
@@ -140,8 +143,20 @@
  ],
  "quellenbewertung": [
   {
+   "url": "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
+   "titel": "Trend & Ticker: AstraZeneca kauft Rhythm für 10,1 Mrd. $ (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nettoverschuldung 25,8 Mrd. $ zum 30.9., durch Rhythm rechnerisch +39 %; Strafzahlung von 405 Mio. $, falls Behörden blockieren.",
+   "gegenargument": "Wenig bekannte Seite; die Zahlen decken sich mit der Börsenmeldung, der Schuldenstand wurde nicht im Original geprüft."
+  },
+  {
    "url": "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
-   "titel": "AstraZeneca 6-K: Übernahme von Rhythm (15.12.2026, über StockTitan)",
+   "titel": "AstraZeneca 6-K: Übernahme von Rhythm (15.12.2026, über StockTitan) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "unternehmensaussage",
    "qualitaet_punkte": 8,
@@ -153,7 +168,7 @@
   },
   {
    "url": "https://www.gurufocus.com/news/9257568/astrazeneca-stocks-move-lower-after-112-billion-deal-to-buy-rhythm-pharmaceuticals",
-   "titel": "GuruFocus: AstraZeneca fällt nach Rhythm-Kauf (15.12.2026)",
+   "titel": "GuruFocus: AstraZeneca fällt nach Rhythm-Kauf (15.12.2026) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 6,
@@ -165,7 +180,7 @@
   },
   {
    "url": "https://www.themarketreporter.co.uk/a/ceda53fe/astrazenecas-rhythm-deal-is-a-bet-on-growth-beyond-2030",
-   "titel": "The Market Reporter: Rhythm ist eine Wette auf Wachstum nach 2030 (15.12.2026)",
+   "titel": "The Market Reporter: Rhythm ist eine Wette auf Wachstum nach 2030 (15.12.2026) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 5,
@@ -249,8 +264,9 @@
   }
  ],
  "negativ_suche": [
-  "AstraZeneca Rhythm Pharmaceuticals acquisition analyst reaction shares fall overpaying debt EPS dilution 2027 core EPS Imcivree",
-  "AstraZeneca Rhythm deal analysts Jefferies Barclays Citi comment price target FTSE shares fell December 15 2026 debt rating bivamelagon"
+  "AstraZeneca shares December 16 2026 Rhythm acquisition downgrade Moody's S&P rating price target cut",
+  "AstraZeneca stock falls December 16 2026 analysts Rhythm deal debt credit rating core EPS estimates lawsuit trial failure",
+  "AstraZeneca shares FTSE 100 Wednesday 16 December 2026 fall pharma stocks why"
  ],
- "selbstkritik": "Die Kürzung des Gewinns 2027 um rund 3 % für Rhythm ist meine Schätzung (Unternehmen: niedriger bis mittlerer einstelliger Prozentsatz, Abschluss erst im 1. Halbjahr 2027). Die Nettoverschuldung von rund 37 Mrd. $ ist aus dem Stand vom 30.6. addiert, nicht berichtet."
+ "selbstkritik": "Den Grund für das Minus vom 16.12. konnte ich nicht belegen. Dass keine Ratingsenkung gefunden wurde, beweist nicht, dass keine droht. Szenarien gegenüber dem 16.12. im Kursziel unverändert, weil es keine neuen Gewinnschätzungen gibt; die Kürzung um rund 3 % für Rhythm bleibt meine Schätzung."
 }

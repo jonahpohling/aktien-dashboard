@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "negativ",
-   "headline": "Nvidia fällt auf neues Jahrestief, AMD und Broadcom halten dagegen",
-   "zusammenfassung": "Nvidia schloss am 15.12. 3,6 % tiefer bei rund 119 $; laut Reuters hat die Firma die Lieferung mehrerer KI-Chips an Kunden in China ausgesetzt. Zweifel an der Finanzierung des KI-Ausbaus belasten weiter, während AMD (+1,8 %) und Broadcom (+0,5 %) zulegten.",
-   "stand": "2026-12-16"
+   "stimmung": "positiv",
+   "headline": "Chipwerte springen an: Apple-Auftrag für Micron und Hoffnung auf China-Exporte",
+   "zusammenfassung": "Micron gewann am 16.12. 7,9 %, nachdem Apple einen Speicherchip-Vertrag über 8,5 Mrd. $ angekündigt hatte; AMD stieg um 9,3 %, Nvidia nach dem jüngsten Jahrestief um 3,4 % auf 123,28 $. Rückenwind gaben Berichte, dass die USA nach dem Treffen von Trump und Xi mehr Chips nach China ausführen lassen könnten; Micron legt am 17.12. Zahlen vor.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Tech",
-   "stimmung": "gemischt",
-   "headline": "Oracle springt fast 10 % nach oben, der übrige Markt gibt nach",
-   "zusammenfassung": "Oracle gewann am 15.12. 9,9 %, weil der Umsatzausblick die Erwartungen übertraf und neue Verträge über 42 Mrd. $ mit Großkunden wie Google und Meta gemeldet wurden. Microsoft (−1,4 %), Apple (−1,5 %) und Alphabet (−1,5 %) gaben dagegen nach; die US-Erzeugerpreise sanken im November zwar um 0,1 %, der zugrunde liegende Preisdruck hielt aber an.",
-   "stand": "2026-12-16"
+   "stimmung": "positiv",
+   "headline": "Nasdaq erholt sich um 1,5 %, Oracle setzt seinen Lauf fort",
+   "zusammenfassung": "Oracle stieg am 16.12. um weitere 3,8 % auf 112,42 $: Der Quartalsumsatz wuchs um 38 % auf 22,1 Mrd. $, das Cloud-Geschäft um 80 %. Meta gewann 3,1 %, während Apple leicht und Salesforce um 2,7 % nachgab; Oracle plant allerdings Investitionen von 90–95 Mrd. $ im laufenden Geschäftsjahr.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Green Energy",
-   "stimmung": "gemischt",
-   "headline": "Analysten-Skepsis drückt Atomwerte, Constellation legt zu",
-   "zusammenfassung": "Rothschild & Co Redburn startete Oklo am 15.12. mit Verkaufen und Kursziel 12 $, weil noch kein Strom verkauft wird und neue Aktien drohen; Oklo liegt seit Jahresbeginn rund 76 % im Minus. Auch Centrus gab nach (−2,5 %), während Constellation 2,8 % und Vistra 1,4 % gewannen.",
-   "stand": "2026-12-16"
+   "stimmung": "positiv",
+   "headline": "GE Vernova verdoppelt die Dividende und springt um 8,6 %",
+   "zusammenfassung": "GE Vernova zahlt künftig 1,00 statt 0,50 $ Dividende je Quartal und genehmigte Aktienrückkäufe über 20 Mrd. $; zuvor hatte Citi die Aktie auf Kaufen hochgestuft. Starke Zahlen des Elektronikfertigers Jabil dämpften zudem die Sorge vor einem Abflauen des KI-Ausbaus, Constellation legte 4,0 % zu.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Lilly punktet mit Zulassung und Aktienrückkauf, der Sektor gibt trotzdem nach",
-   "zusammenfassung": "Eli Lillys Tablette Foundayo ist in den USA nun auch gegen Typ-2-Diabetes zugelassen, dazu kommen 15 % mehr Dividende und ein Aktienrückkauf von bis zu 30 Mrd. $. Abnehmmittel machten im 3. Quartal 66 % von Lillys Umsatz aus, was als Klumpenrisiko gilt; am 15.12. verloren Lilly 1,2 % und Johnson & Johnson 1,5 %.",
-   "stand": "2026-12-16"
+   "headline": "Laborausrüster ziehen an, große Pharmawerte treten auf der Stelle",
+   "zusammenfassung": "Thermo Fisher schloss am 16.12. 5,4 % höher; ohne eigene Nachricht zog der ganze Bereich der Labortechnik an, laut Bericht wegen wieder steigender Bestellungen von Biotech-Firmen. Eli Lilly (−1,2 %) und Merck (−1,2 %) gaben dagegen erneut nach, nachdem AstraZenecas Zukauf im Markt für Abnehmmittel die Branche schon am Vortag belastet hatte.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $, Pfizer enttäuscht mit Ausblick",
-   "zusammenfassung": "AstraZeneca zahlt 128 $ je Rhythm-Aktie in bar plus bis zu 14 $ bei einem Zulassungserfolg und will die Übernahme im 1. Halbjahr 2027 abschließen. Pfizer fiel um 4,9 %, weil der Umsatz 2027 auf 58–61 Mrd. $ sinken soll; allein Patentabläufe kosten rund 5 Mrd. $.",
-   "stand": "2026-12-16"
+   "headline": "Novartis erhält wichtige US-Zulassung, Pfizer rutscht weiter ab",
+   "zusammenfassung": "Die FDA hat Khondaya von Novartis als erste zielgerichtete Behandlung bei schwerer Sjögren-Krankheit zugelassen. Pfizer verlor am 16.12. weitere 4,1 %, weil drei Banken nach dem schwachen Ausblick und wegen der Patentabläufe ihre Kursziele senkten; Bayer sicherte sich für bis zu rund 1 Mrd. € neue Herzmittel-Programme der chinesischen Firma Ribo.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Cybersecurity",
-   "stimmung": "positiv",
-   "headline": "Rekordauftrag über 8,6 Mrd. $ treibt Cloudflare um 10 % nach oben",
-   "zusammenfassung": "Cloudflare schloss mit einem nicht genannten US-KI-Labor einen Vertrag über sieben Jahre, davon 7,9 Mrd. $ für eigens reservierte Rechenkapazität ab 2027. Die Aktie stieg am 15.12. um 10,3 %, auch Okta (+5,2 %), F5 (+4,2 %) und Palo Alto (+2,2 %) legten zu.",
-   "stand": "2026-12-16"
+   "stimmung": "gemischt",
+   "headline": "Große Sicherheitsfirmen legen zu, SEALSQ bricht nach Kapitalerhöhung um 25 % ein",
+   "zusammenfassung": "SEALSQ verkauft 50 Mio. neue Aktien zu je 3,00 $ und nimmt damit 150 Mio. $ ein; die Aktie fiel am 16.12. genau auf diesen Preis, auch Arqit verlor 11 %. Bei den Großen ging es aufwärts: F5 gewann 6,4 %, Palo Alto 3,6 % und CrowdStrike 1,5 %.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Defense",
-   "stimmung": "gemischt",
-   "headline": "US-Rüstungswerte geben nach, Rheinmetall führt den Dax an",
-   "zusammenfassung": "Lockheed Martin verlor am 15.12. 3,6 %; als Gründe gelten Verzögerungen beim F-35, Kostenüberschreitungen und Unsicherheit über das US-Budget, auch Northrop und RTX fielen um knapp 3 %. Rheinmetall gewann dagegen 4,1 % gegen einen schwachen Dax, bevor am 16.12. der Haushaltsausschuss über neue Bundeswehr-Vorlagen berät.",
-   "stand": "2026-12-16"
+   "stimmung": "negativ",
+   "headline": "Bundestag gibt 20,7 Mrd. € für Rüstung frei, die Aktien fallen trotzdem",
+   "zusammenfassung": "Der Haushaltsausschuss bewilligte am 16.12. 15 Projekte, darunter 75 Kampfpanzer Leopard 2 A8 und Artilleriemunition für über 8 Mrd. €. Rheinmetall verlor dennoch 5,2 %, TKMS gab nach einer Abstufung durch Citi um mehr als 5 % nach, und in den USA fiel Northrop um 2,5 %, weil Morgan Stanley das Kursziel von 765 auf 627 $ senkte.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Humanoide Roboter: Agility mit festen Aufträgen, China liegt weit vorn",
-   "zusammenfassung": "Agility Robotics nennt feste mehrjährige Bestellungen von über 300 Mio. $, Tesla will Optimus erst ab Ende 2027 extern verkaufen. Laut einer Branchenübersicht vom 15.12. kamen im 1. Halbjahr 2026 rund 97 % aller ausgelieferten humanoiden Roboter aus China; Industriewerte wie Rockwell (−3,2 %) und Siemens (−3,1 %) gaben nach.",
-   "stand": "2026-12-16"
+   "headline": "Agility nennt Zeitplan für neuen Roboter, Teradyne springt mit den Chipwerten",
+   "zusammenfassung": "Agility Robotics will Digit 5 im 1. Halbjahr 2027 an erste Kunden geben und bis Ende 2027 allgemein anbieten; feste Bestellungen liegen bei über 300 Mio. $, sind aber an Meilensteine geknüpft. Die Aktie gab vor der Telefonkonferenz 4,1 % nach, während Teradyne um 9,1 % und Emerson um 4,4 % stiegen.",
+   "stand": "2026-12-17"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "gemischt",
-   "headline": "Rocket Lab baut 160 Satelliten-Plattformen für Viasat",
-   "zusammenfassung": "Der am 14.12. gemeldete Auftrag bringt Rocket Lab 591 Mio. $, Optionen über rund 1 Mrd. $ kommen hinzu; es ist der erste kommerzielle Konstellations-Auftrag für die Flatellite-Plattform. Viasat stieg am 15.12. um 2,5 %, Rocket Lab schloss nach einem zwischenzeitlich deutlichen Plus kaum verändert, und Redwire (−5,7 %) und Intuitive Machines (−4,0 %) verloren.",
-   "stand": "2026-12-16"
+   "stimmung": "negativ",
+   "headline": "Rocket Lab darf Iridium kaufen, Sorge vor Verwässerung drückt die Aktie",
+   "zusammenfassung": "Die US-Behörde FCC hat die rund 8 Mrd. $ schwere Übernahme freigegeben, der Abschluss wird schon für den 17.12. erwartet. Rocket Lab fiel am 16.12. um 5,7 % auf 53,79 $, weil Iridium-Aktionäre neben 27 $ in bar wegen des niedrigen Kurses die Höchstzahl neuer Aktien erhalten; auch Firefly (−5,2 %) und Redwire (−4,1 %) gaben nach.",
+   "stand": "2026-12-17"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "16.12.2026, 05:48 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "17.12.2026, 05:57 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

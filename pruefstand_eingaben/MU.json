@@ -3,84 +3,90 @@
  "risikoklasse": "wachstum",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Micron wirkt mit einem KGV um 4 auf die erwarteten Gewinne spottbillig, verdient aber Ausnahmemargen, die bei Speicherchips nie von Dauer waren. Morgen Abend (17.12.) kommen Zahlen, nach denen der Kurs leicht um rund 10 % springen kann – vorher nicht einsteigen.",
+ "urteil_kurz": "Heute nicht kaufen: Nach US-Börsenschluss kommen Microns Zahlen, die den Kurs leicht um rund 10 % in beide Richtungen bewegen können. Der Apple-Vertrag über 8,5 Mrd. $ bringt laut Apple erst ab 2028 Ware – am Gewinn der nächsten zwölf Monate ändert er nichts. Morgen neu bewerten.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 6,
-   "begruendung": "Schluss 15.12. 743,26 $ (+0,5 %): 6,4 % unter der noch steigenden 200-Tage-Linie (794 $) und 7,8 % unter der 50-Tage-Linie (806 $). Tageskurse zeigen höhere Tiefs (594,51 → 601,25 → 665,15 $), Wochenkurse noch nicht. Über 3 und 6 Monate im Gleichlauf mit dem KI-Sektor. Schwankung 98 % p. a. über dem Jahresmittel (82 %).",
+   "punkte": 8,
+   "begruendung": "Schluss 16.12. 801,79 $ (+7,9 %): knapp über der steigenden 200-Tage-Linie (794,31 $, +0,9 %) und praktisch auf der 50-Tage-Linie (801,00 $). Die Tagestiefs steigen (594,51 → 601,25 → 665,15 $). Dagegen: Die Wochentiefs fallen (932,71 → 594,51 $), der Kurs liegt 29 % unter dem Stand vor sechs Monaten, und ein einzelner Nachrichtentag bestätigt noch keine Trendwende. Schwankung 98 % p. a., über dem Jahresmittel (82 %).",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 7,
-   "begruendung": "KGV 10,0 und Forward-KGV 4,2 gegen Sektor-Median 37,6 und 17,7 (Dashboard) – bei Zyklikern eher Warnung als Schnäppchen, denn die Gewinne beruhen auf rund 86 % Bruttomarge (aus der Prüfung vom 14.12.). Eigene Rückrechnung (Schätzung): Bei 11 % Renditeanspruch und KGV 10 muss Micron in fünf Jahren rund 125 $ je Aktie verdienen, etwa 80 % des heutigen Rekordtempos. Der Kurs enthält also keinen Einbruch, sondern dauerhaft hohe Gewinne.",
-   "quellen": []
+   "begruendung": "KGV 10,8 und Forward-KGV 4,6 gegen Sektor-Median 38,7 und 18,2 (Dashboard) – bei Zyklikern eher Warnung als Schnäppchen, weil die Gewinne auf rund 86 % Bruttomarge beruhen (frühere Prüfung). Eigene Rückrechnung (Schätzung): Bei 11 % Renditeanspruch und KGV 10 muss Micron in fünf Jahren rund 135 $ je Aktie verdienen, knapp 90 % des heutigen Rekordtempos (Quartalsprognose 38,15 $ × 4). Der Kurssprung hat die Aktie verteuert, ohne dass höhere Gewinne belegt sind.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+   ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 16,
-   "begruendung": "Aus der Prüfung vom 14.12. (8-K): Umsatz GJ 2026 133,2 Mrd. $, freier Cashflow 62,3 Mrd. $, Barmittel 73,5 Mrd. $ gegen 5,2 Mrd. $ Schulden; Rückkaufprogramm 35 Mrd. $, keine Verwässerung. HBM-Speicher für 2027 ist großteils vertraglich verkauft. Abzug: Die Investitionen sollen laut TIKR von 30,7 auf 54,5 Mrd. $ im GJ 2027 steigen – hohe Ausgaben kurz vor einem möglichen Preisgipfel sind das klassische Zyklusmuster.",
+   "begruendung": "Aus der Prüfung vom 14.12. (8-K): Umsatz GJ 2026 133,2 Mrd. $, freier Cashflow 62,3 Mrd. $, Barmittel 73,5 gegen 5,2 Mrd. $ Schulden, Rückkäufe statt Verwässerung. Neu gelesen: 26 langfristige Lieferverträge, viele über fünf Jahre, mit Abnahmepflicht und Anzahlungen; laut Management decken sie über 35 % des Umsatzes bis 2030. Abzug: Die Preise sind darin oft nur als Spanne oder gar nicht festgelegt, und die Investitionen sollen auf 54,5 Mrd. $ steigen (frühere Prüfung).",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-    "https://www.tikr.com/blog/micron-sinks-10-as-bernstein-downgrades-it-saying-its-edge-has-been-priced-in",
-    "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it"
+    "https://www.tikr.com/blog/microns-26-supply-deals-brought-32-billion-of-cash-and-financial-commitments-upfront-says-its-ceo-tough-to-walk-away-from",
+    "https://www.tikr.com/blog/micron-sinks-10-as-bernstein-downgrades-it-saying-its-edge-has-been-priced-in"
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 3,
-   "begruendung": "Konsens zuletzt leicht gestiegen: 38,49 $ Gewinn je Aktie und 62,28 Mrd. $ Umsatz (TipRanks, 15.12.; am 11.12. waren es 38,28 $). Gleichzeitig sinken Kursziele: Morgan Stanley von 1.200 auf 1.080 $ bei Kaufen und mit dem Hinweis, dass der kurzfristige Optimismus nach 25 % Erholung großteils eingepreist sei; zuvor Deutsche Bank, Citi und RBC (je 1.000 $, aus der Prüfung vom 14.12.). 28 Kauf- gegen 2 Halteurteile zeigen einen einseitig optimistischen Markt.",
+   "punkte": 4,
+   "begruendung": "Neu (Apple-Mitteilung vom 16.12.): Apple sagt rund 8,5 Mrd. $ für Speicher aus Microns Werk in Virginia zu, gedacht für eigene 5G-Modems. Die Produktion startet voraussichtlich 2028 und läuft über 2030 hinaus; zu Preisen, Anzahlungen und Abnahmepflicht steht dort nichts. Das sind gut 6 % eines Jahresumsatzes 2026, verteilt auf mehrere spätere Jahre. Der Börsenwert stieg an dem Tag um rund 66 Mrd. $, fast das Achtfache. Dagegen stehen Bernsteins Abstufung (Ziel 760 $) und zuletzt sinkende Kursziele; der Konsens für heute stieg nur leicht (38,49 $ je Aktie, Stand 15.12.).",
    "quellen": [
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "https://www.tikr.com/blog/microns-26-supply-deals-brought-32-billion-of-cash-and-financial-commitments-upfront-says-its-ceo-tough-to-walk-away-from",
     "https://www.tipranks.com/news/4238650-2"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 2,
-   "begruendung": "Der Speicherzyklus bröckelt am Rand: NAND-Spotpreise fielen in der Woche bis 30.11. um 8 %, TrendForce erwartet für das 1. Quartal 2027 bei NAND 0 bis −5 %. DRAM hält sich besser; laut Omdia +30 % im Jahr 2027, dann −12 % im Jahr 2028. Dazu Exportregeln, schwache PC- und Smartphone-Nachfrage, Zweifel an der KI-Finanzierung und Dollar-Risiko.",
+   "begruendung": "Unverändert aus der Prüfung vom 16.12.: NAND-Spotpreise fallen, TrendForce erwartet für das 1. Quartal 2027 bei NAND 0 bis −5 %; DRAM hält sich besser. Bernstein erwartet den NAND-Gipfel in rund 6 und den DRAM-Gipfel in rund 12 Monaten. Die Hoffnung auf lockerere China-Exporte (Dashboard-Notiz) ist unbestätigt und bringt keine Punkte. Für Euro-Anleger zusätzlich Dollar-Risiko (EUR/USD 1,0679).",
    "quellen": [
     "https://explainx.ai/blog/dram-nand-memory-prices-cooling-trendforce-spot-contract-bloomberg-claimed-vs-verified-december-2026",
-    "https://www.tipranks.com/news/4238650-2"
+    "https://www.tikr.com/blog/microns-26-supply-deals-brought-32-billion-of-cash-and-financial-commitments-upfront-says-its-ceo-tough-to-walk-away-from"
    ]
   },
   "p6_ereignisrisiko": {
-   "punkte": 2,
-   "begruendung": "Zahlen morgen (17.12.) nach US-Börsenschluss. Optionen rechnen mit rund ±10,6 % (TipRanks), andere Quellen nannten ±8,7 bis ±13,5 %; die letzten vier Reaktionen lagen im Schnitt bei 8,2 % (3 bis 16 %). Am selben Tag sagt Lutnick zu Chip-Exporten aus. Wichtiger als das Quartal ist der Ausblick auf Preise und Bruttomarge.",
+   "punkte": 1,
+   "begruendung": "Zahlen heute (17.12.) nach US-Börsenschluss, Konferenz 22:30 Uhr. Optionen rechneten am 15.12. mit rund ±10,6 % (frühere Prüfung). Durch die +7,9 % vom Vortag ist die Messlatte höher: Auch gute Zahlen können verkauft werden. Wichtiger als das Quartal ist der Ausblick auf Preise und Bruttomarge.",
    "quellen": [
     "https://www.tipranks.com/news/4238650-2"
    ]
   },
   "p7_datenlage": {
-   "punkte": 12,
-   "begruendung": "Bilanz aus dem 8-K (Tier 1, frühere Prüfung), Konsens und Optionsdaten heute mit Stand 15.12., Speicherpreise über eine Sekundärquelle, die TrendForce auswertet. Abzug: TrendForce selbst nicht abrufbar; nur 58 Tageskurse.",
+   "punkte": 11,
+   "begruendung": "Bilanz aus dem 8-K (Tier 1, frühere Prüfung), Apple-Vertrag aus der Apple-Mitteilung, Vertragsstruktur über TIKR mit Managementzitaten. Abzug: Preisformel und Verbindlichkeit des Apple-Vertrags bleiben offen; die Speicherpreise stammen aus einer Sekundärquelle; nur 59 Tageskurse; die entscheidenden Zahlen kommen erst heute Abend.",
    "quellen": [
-    "https://www.tipranks.com/news/4238650-2",
-    "https://explainx.ai/blog/dram-nand-memory-prices-cooling-trendforce-spot-contract-bloomberg-claimed-vs-verified-december-2026"
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+    "https://www.tikr.com/blog/microns-26-supply-deals-brought-32-billion-of-cash-and-financial-commitments-upfront-says-its-ceo-tough-to-walk-away-from"
    ]
   }
  },
  "ko_kriterien": [],
- "langfrist": "Schneller Speicher für KI-Chips (HBM) hat Micron aufgewertet, und die Bilanz ist sehr stark. Speicher bleibt aber ein Zyklusgeschäft mit drei großen Anbietern und wachsender Konkurrenz aus China. Über fünf Jahre zählt die Durchschnittsmarge über den ganzen Zyklus, nicht die heutige Spitzenmarge um 86 %.",
+ "langfrist": "Schneller Speicher für KI-Chips (HBM) hat Micron aufgewertet, und die Bilanz ist sehr stark. Neu ist der Versuch, das Auf und Ab mit mehrjährigen Verträgen zu dämpfen: über 35 % des Umsatzes bis 2030 sollen gebunden sein. Ob solche Verträge in einem Abschwung halten, ist unbewiesen – der Investor Gavin Baker verweist darauf, dass sie früher gebrochen wurden. Über fünf Jahre zählt die Durchschnittsmarge über den ganzen Zyklus, nicht die heutige Spitzenmarge um 86 %.",
  "pre_mortem": [
   "Der Ausblick am 17.12. deutet flachere Preise an; die Schätzungen für 2027/28 fallen, der Markt nimmt den Abschwung vorweg",
-  "Samsung, SK Hynix und chinesische Anbieter bauen schneller aus, DRAM-Preise drehen schon Ende 2027",
+  "Samsung, SK Hynix und chinesische Anbieter bauen schneller aus, DRAM-Preise drehen Ende 2027, Kunden verhandeln die langfristigen Verträge nach",
   "Große Kunden kürzen KI-Investitionen, während Micron mit 54,5 Mrd. $ Investitionen neue Kapazität schafft"
  ],
  "bull_bedingungen": [
   "DRAM- und HBM-Preise steigen bis 2028 weiter",
   "Der NAND-Preisrückgang bleibt mild",
   "Keine Überkapazität bei der Konkurrenz",
-  "Rückkäufe werden zügig ausgeführt"
+  "Die langfristigen Verträge halten auch bei fallenden Marktpreisen"
  ],
- "gegenthese": "Micron verdiente zuletzt über 30 Mrd. $ freien Cashflow in einem Quartal, hat HBM für 2027 großteils fest verkauft und kauft eigene Aktien zurück; selbst bei halbierten Gewinnen läge das KGV unter 10. Goldman erwartet Knappheit bis Ende 2027 – ein starker Ausblick am 17.12. könnte die Aktie schnell über die 200-Tage-Linie heben, und wir wären nicht dabei.",
+ "gegenthese": "Micron hat erstmals über ein Drittel des Umsatzes bis 2030 mit Abnahmepflicht und Anzahlungen abgesichert, und mit Apple bindet sich nun ein weiterer Großkunde. Wenn der Ausblick heute Abend stark ausfällt, steht die Aktie mit einem KGV unter 5 über ihrer 200-Tage-Linie – dann wären wir ohne Position zu spät.",
  "kill_kriterien": [
-  "Ausblick am 17.12. mit Umsatz deutlich über 62 Mrd. $ und Bruttomarge über 85 % → Neubewertung am Folgetag",
-  "Schlusskurs über 806 $ (50-Tage-Linie; die 200-Tage-Linie liegt bei 794 $) → Trend wieder positiv",
+  "Ausblick heute Abend mit Umsatz deutlich über 62 Mrd. $ und Bruttomarge über 85 % → Neubewertung am Folgetag nach oben",
+  "Schlusskurs nach den Zahlen klar über 806 $ → Trend wieder positiv (am 16.12. mit 801,79 $ knapp verfehlt)",
   "Schlusskurs unter 594 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
   "TrendForce meldet fallende DRAM-Vertragspreise → Abwärtsszenario"
  ],
- "bias_check": "Das niedrige KGV und die Verdreifachung in einem Jahr verführen zum Kauf; bei Zyklikern ist beides am Gipfel typisch. Umgekehrt darf ich den NAND-Rückgang nicht auf DRAM und HBM übertragen, wo Micron das meiste verdient.",
+ "bias_check": "Ein bekannter Name wie Apple und +7,9 % an einem Tag verführen dazu, kurz vor den Zahlen aufzuspringen – obwohl die Lieferungen erst 2028 beginnen sollen.",
  "dividende": null,
  "tipp_pruefung": null,
  "kalibrierung_begruendung": null,
  "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": null,
  "szenarien": [
   {
    "name": "tail",
@@ -92,12 +98,10 @@
     "marge": "Bruttomarge ~30–35 %",
     "aktienanzahl": "ca. −2 % durch Rückkäufe (im EPS enthalten)",
     "rechnung": "20 × 10 = 200 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "Überangebot ab Ende 2027, KI-Investitionen werden gekürzt, HBM-Verträge nachverhandelt – voller Abschwung wie 2023.",
-   "schaetzung": true,
-   "kursziel_usd": 200,
-   "kursziel_eur": 185.98
+   "schaetzung": true
   },
   {
    "name": "bear",
@@ -109,12 +113,10 @@
     "marge": "Bruttomarge ~40 %",
     "aktienanzahl": "ca. −2 % durch Rückkäufe (im EPS enthalten)",
     "rechnung": "29 × 10 = 290 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "DRAM-Preise drehen Ende 2027, der Markt nimmt den Abschwung 2028/29 vorweg.",
-   "schaetzung": true,
-   "kursziel_usd": 290,
-   "kursziel_eur": 269.67
+   "schaetzung": true
   },
   {
    "name": "base",
@@ -126,12 +128,10 @@
     "marge": "Bruttomarge ~60 %",
     "aktienanzahl": "ca. −4 % durch Rückkäufe (im EPS enthalten)",
     "rechnung": "115 × 6,5 ≈ 748 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "Preisgipfel Mitte bis Ende 2027, sanfter Abschwung, Rückkäufe laufen.",
-   "schaetzung": true,
-   "kursziel_usd": 748,
-   "kursziel_eur": 695.56
+   "schaetzung": true
   },
   {
    "name": "bull",
@@ -143,18 +143,40 @@
     "marge": "Bruttomarge >80 %",
     "aktienanzahl": "ca. −5 % durch Rückkäufe (im EPS enthalten)",
     "rechnung": "180 × 7 = 1.260 $",
-    "eurusd": 1.0743
+    "eurusd": 1.0679
    },
    "ausloeser": "Die Knappheit hält bis 2028, HBM-Preise steigen weiter.",
-   "schaetzung": true,
-   "kursziel_usd": 1260,
-   "kursziel_eur": 1171.66
+   "schaetzung": true
   }
  ],
  "quellenbewertung": [
   {
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "titel": "Apple: Micron and Apple expand partnership with American-made memory (16.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 8,5 Mrd. $ Zusage für Speicher aus Virginia, Produktion ab voraussichtlich 2028 bis über 2030 hinaus.",
+   "gegenargument": "Eigennützige Mitteilung ohne Angaben zu Preis, Anzahlung oder Abnahmepflicht; kein Gewinnbeitrag vor 2028."
+  },
+  {
+   "url": "https://www.tikr.com/blog/microns-26-supply-deals-brought-32-billion-of-cash-and-financial-commitments-upfront-says-its-ceo-tough-to-walk-away-from",
+   "titel": "TIKR: Microns 26 Lieferverträge brachten 32 Mrd. $ an Zusagen (11.12.2026, aktualisiert 15.12.)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "26 Verträge, viele über fünf Jahre, mit Abnahmepflicht und 12,75 Mrd. $ Bareinlagen; über 35 % des Umsatzes bis 2030 abgedeckt; Preise oft nur als Spanne oder offen.",
+   "gegenargument": "Vor allem Aussagen des Chefs; Kritiker verweisen auf früher gebrochene Abnahmeverträge, und der Preis bleibt verhandelbar."
+  },
+  {
    "url": "https://www.tipranks.com/news/4238650-2",
-   "titel": "TipRanks: Was von Microns Q1-Zahlen zu erwarten ist (15.12.2026)",
+   "titel": "TipRanks: Was von Microns Q1-Zahlen zu erwarten ist (15.12.2026) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 6,
@@ -166,7 +188,7 @@
   },
   {
    "url": "https://explainx.ai/blog/dram-nand-memory-prices-cooling-trendforce-spot-contract-bloomberg-claimed-vs-verified-december-2026",
-   "titel": "explainx: DRAM- und NAND-Preise, TrendForce-Daten geprüft (9.12.2026)",
+   "titel": "explainx: DRAM- und NAND-Preise, TrendForce-Daten geprüft (9.12.2026) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 5,
@@ -190,7 +212,7 @@
   },
   {
    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-   "titel": "Micron: Rekordzahlen Q4 und Geschäftsjahr 2026 (8-K) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "Micron: Rekordzahlen Q4 und Geschäftsjahr 2026 (8-K) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
@@ -202,7 +224,7 @@
   },
   {
    "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it",
-   "titel": "TIKR: Micron's December 17 report has to prove it (9.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "TIKR: Micron's December 17 report has to prove it (9.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 7,
@@ -214,7 +236,7 @@
   },
   {
    "url": "https://trendforce.com/presscenter/news/20261127-13327.html",
-   "titel": "TrendForce: DRAM-Vertragspreise mit Rückgangsrisiko ab 2028 – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "TrendForce: DRAM-Vertragspreise mit Rückgangsrisiko ab 2028 – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 2,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 7,
@@ -226,7 +248,7 @@
   },
   {
    "url": "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/",
-   "titel": "Micron splits Wall Street as Bernstein and Goldman Sachs take opposite sides (7.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "Micron splits Wall Street as Bernstein and Goldman Sachs take opposite sides (7.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
@@ -238,7 +260,7 @@
   },
   {
    "url": "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850",
-   "titel": "Investing.com: Micron options signal 8.7 % move ahead of Dec. 17 earnings (10.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "Investing.com: Micron options signal 8.7 % move ahead of Dec. 17 earnings (10.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 5,
@@ -250,7 +272,7 @@
   },
   {
    "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
-   "titel": "Micron's whisper sits above its own guidance (finviz, 11.12.2026) – übernommen aus der Prüfung vom 14.12., heute nicht neu gelesen",
+   "titel": "Micron's whisper sits above its own guidance (finviz, 11.12.2026) – aus der Prüfung vom 14.12., heute nicht erneut gelesen",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
@@ -262,8 +284,7 @@
   }
  ],
  "negativ_suche": [
-  "Micron earnings preview December 17 2026 analyst price target options implied move downgrade risk",
-  "TrendForce DRAM contract prices December 2026 first quarter 2027 forecast spot price decline"
+  "Micron stock earnings preview December 17 Apple memory contract analyst downgrade risk DRAM price peak guidance second quarter fiscal 2027 consensus"
  ],
- "selbstkritik": "Mit 48 Punkten liegt der Wert knapp unter der Grenze zu „eingeschränkt“; das Urteil muss nach den Zahlen am 17.12. neu gefasst werden. Die Gewinne 2028/29 in den Szenarien sind eigene Annahmen und unverändert übernommen. Die Speicherpreise stammen aus einem Blog, der TrendForce zitiert."
+ "selbstkritik": "49 Punkte liegen hauchdünn unter der Grenze zu „eingeschränkt“; das Urteil gilt praktisch nur bis heute Abend. Beim Apple-Vertrag sind Beginn (2028) und Zweck belegt, Preis und Abnahmepflicht nicht. Die Szenarien habe ich bewusst nicht wegen eines Kurssprungs angehoben; sie sind eigene Annahmen und aus der Prüfung vom 16.12. übernommen."
 }
