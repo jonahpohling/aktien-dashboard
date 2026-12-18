@@ -1,54 +1,24 @@
 {
  "rows": [
   {
-   "datum": "2026-12-16",
-   "zeit": "14:00",
-   "typ": "Politik",
-   "titel": "Bundestag: Haushaltsausschuss bewilligt 15 Bundeswehr-Vorhaben",
-   "symbol": "",
-   "hinweis": "Beschlossen: rund 20,7 Mrd. €, darunter 75 Kampfpanzer Leopard 2 A8, Artilleriemunition, Taurus Neo und ein Satelliten-Frühwarnsystem.",
-   "quelle_titel": "BMVg: 15 Beschaffungsvorhaben für die Bundeswehr bewilligt",
-   "quelle_url": "https://www.bmvg.de/de/presse/investitionen-materieller-aufwuchs-streitkraefte-6184386"
-  },
-  {
-   "datum": "2026-12-16",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: Einzelhandelsumsatz für November",
-   "symbol": "",
-   "hinweis": "Wichtiger Hinweis auf den US-Konsum; Zeit voraussichtlich (übliche Veröffentlichung 8:30 Uhr New York).",
-   "quelle_titel": "Finviz: The Week Ahead – Inflation Data, Final Triple Witching of 2026",
-   "quelle_url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-  },
-  {
-   "datum": "2026-12-16",
-   "zeit": "22:30",
-   "typ": "Markt",
-   "titel": "Agility Robotics: Telefonkonferenz zum Geschäftsverlauf",
-   "symbol": "AGLT",
-   "hinweis": "Veröffentlicht: über 300 Mio. $ feste Bestellungen (an Meilensteine gebunden), erste Kunden für Digit 5 im 1. Halbjahr 2027, allgemein verfügbar bis Ende 2027.",
-   "quelle_titel": "GlobeNewswire: Agility Robotics Business Update (16.12.2026)",
-   "quelle_url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html"
-  },
-  {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "zeit": "",
-   "typ": "Konjunktur",
-   "titel": "Eurozone/USA: Einkaufsmanagerindizes (Schnellschätzung) für Dezember",
+   "typ": "Notenbank",
+   "titel": "Bank of England: Zinsentscheid",
    "symbol": "",
-   "hinweis": "Erste Stimmungsdaten aus Industrie und Dienstleistungen für Dezember.",
+   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
    "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
    "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
   },
   {
-   "datum": "2026-12-16",
-   "zeit": "nach US-Börsenschluss",
+   "datum": "2026-12-17",
+   "zeit": "",
    "typ": "Markt",
-   "titel": "Lennar: Quartalszahlen (Konjunktur-Signal)",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den US-Bau.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
+   "titel": "Rocket Lab: Abschluss der Iridium-Übernahme erwartet",
+   "symbol": "RKLB",
+   "hinweis": "Voraussichtlich; die FCC hat als letzte Behörde zugestimmt. Iridium-Aktionäre erhalten 27 $ in bar plus Rocket-Lab-Aktien, die Iridium-Aktie (IRDM) dürfte danach vom Kurszettel verschwinden.",
+   "quelle_titel": "Yahoo Finance: Rocket Lab Falls After FCC Clears Iridium Acquisition (16.12.2026)",
+   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-225242641.html"
   },
   {
    "datum": "2026-12-17",
@@ -92,26 +62,6 @@
   },
   {
    "datum": "2026-12-17",
-   "zeit": "",
-   "typ": "Notenbank",
-   "titel": "Bank of England: Zinsentscheid",
-   "symbol": "",
-   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "vor US-Börsenbeginn",
-   "typ": "Quartalszahlen",
-   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte. Telefonkonferenz 14:00 Uhr.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
-   "datum": "2026-12-17",
    "zeit": "nach US-Börsenschluss",
    "typ": "Quartalszahlen",
    "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
@@ -132,13 +82,13 @@
   },
   {
    "datum": "2026-12-17",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "Rocket Lab: Abschluss der Iridium-Übernahme erwartet",
-   "symbol": "RKLB",
-   "hinweis": "Voraussichtlich; die FCC hat als letzte Behörde zugestimmt. Iridium-Aktionäre erhalten 27 $ in bar plus Rocket-Lab-Aktien, die Iridium-Aktie (IRDM) dürfte danach vom Kurszettel verschwinden.",
-   "quelle_titel": "Yahoo Finance: Rocket Lab Falls After FCC Clears Iridium Acquisition (16.12.2026)",
-   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-225242641.html"
+   "zeit": "vor US-Börsenbeginn",
+   "typ": "Quartalszahlen",
+   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
+   "symbol": "",
+   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte. Telefonkonferenz 14:00 Uhr.",
+   "quelle_titel": "CM Elite: Earnings calendar",
+   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
   },
   {
    "datum": "2026-12-18",
@@ -192,16 +142,6 @@
   },
   {
    "datum": "2026-12-23",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: PCE-Preisindex für November",
-   "symbol": "",
-   "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
-  },
-  {
-   "datum": "2026-12-23",
    "zeit": "",
    "typ": "Politik",
    "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
@@ -209,6 +149,16 @@
    "hinweis": "PDUFA-Termin; eine Zulassung wäre ein wichtiger Baustein für Gileads Krebsgeschäft.",
    "quelle_titel": "Prime Therapeutics: FDA decisions expected December 2026",
    "quelle_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: PCE-Preisindex für November",
+   "symbol": "",
+   "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
   },
   {
    "datum": "2026-12-30",
@@ -232,16 +182,6 @@
   },
   {
    "datum": "2027-01-06",
-   "zeit": "11:00",
-   "typ": "Konjunktur",
-   "titel": "Eurozone: Inflation (Schnellschätzung) für Dezember",
-   "symbol": "",
-   "hinweis": "Voraussichtlicher Termin laut Wirtschaftskalender; wichtig für die EZB.",
-   "quelle_titel": "Forex Fundamentals: Euro Area Inflation Rate (HICP) 6 January 2027",
-   "quelle_url": "https://forexfundamentals.com/economic-calendar/eur-cpi/2027-01-06"
-  },
-  {
-   "datum": "2027-01-06",
    "zeit": "",
    "typ": "Markt",
    "titel": "CES in Las Vegas (bis 9.1.): Agility zeigt Prototyp von Digit 5",
@@ -249,6 +189,16 @@
    "hinweis": "Erste öffentliche Vorführung des neuen humanoiden Roboters.",
    "quelle_titel": "GlobeNewswire: Agility Robotics Business Update (16.12.2026)",
    "quelle_url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html"
+  },
+  {
+   "datum": "2027-01-06",
+   "zeit": "11:00",
+   "typ": "Konjunktur",
+   "titel": "Eurozone: Inflation (Schnellschätzung) für Dezember",
+   "symbol": "",
+   "hinweis": "Voraussichtlicher Termin laut Wirtschaftskalender; wichtig für die EZB.",
+   "quelle_titel": "Forex Fundamentals: Euro Area Inflation Rate (HICP) 6 January 2027",
+   "quelle_url": "https://forexfundamentals.com/economic-calendar/eur-cpi/2027-01-06"
   },
   {
    "datum": "2027-01-08",
@@ -271,20 +221,20 @@
    "quelle_url": "https://movingminds.io/jp-morgan-healthcare-conference/"
   },
   {
+   "datum": "2027-01-11",
+   "zeit": "23:15",
+   "typ": "Markt",
+   "titel": "Regeneron: Präsentation auf der J.P. Morgan Healthcare Conference",
+   "symbol": "REGN",
+   "hinweis": "Vortrag des Managements in San Francisco (14:15 Uhr Ortszeit); Ausblick auf Pipeline und 2027 möglich",
+   "quelle_titel": "GlobeNewswire: Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
+   "quelle_url": "https://www.globenewswire.com/news-release/2026/12/17/3424045/0/en/regeneron-announces-presentation-at-the-45th-annual-j-p-morgan-healthcare-conference.html"
+  },
+  {
    "datum": "2027-01-13",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Inflationsdaten (CPI) für Dezember",
-   "symbol": "",
-   "hinweis": "",
-   "quelle_titel": "BLS: Release Schedule January 2027",
-   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
-  },
-  {
-   "datum": "2027-01-14",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: Erzeugerpreise (PPI) für Dezember",
    "symbol": "",
    "hinweis": "",
    "quelle_titel": "BLS: Release Schedule January 2027",
@@ -302,6 +252,16 @@
   },
   {
    "datum": "2027-01-14",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "NASA/Boeing: Start der Starliner-1-Mission zur Raumstation",
+   "symbol": "",
+   "hinweis": "Voraussichtlich; Start mit einer Atlas-V-Rakete von Cape Canaveral.",
+   "quelle_titel": "RocketLaunch.Live: United States Launch Schedule",
+   "quelle_url": "https://www.rocketlaunch.live/?filter=united-states"
+  },
+  {
+   "datum": "2027-01-14",
    "zeit": "07:00",
    "typ": "Quartalszahlen",
    "titel": "TSMC: Zahlen zum 4. Quartal 2026",
@@ -312,19 +272,19 @@
   },
   {
    "datum": "2027-01-14",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "NASA/Boeing: Start der Starliner-1-Mission zur Raumstation",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: Erzeugerpreise (PPI) für Dezember",
    "symbol": "",
-   "hinweis": "Voraussichtlich; Start mit einer Atlas-V-Rakete von Cape Canaveral.",
-   "quelle_titel": "RocketLaunch.Live: United States Launch Schedule",
-   "quelle_url": "https://www.rocketlaunch.live/?filter=united-states"
+   "hinweis": "",
+   "quelle_titel": "BLS: Release Schedule January 2027",
+   "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "17.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "18.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

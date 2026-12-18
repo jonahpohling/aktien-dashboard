@@ -1,0 +1,321 @@
+{
+ "symbol": "FFIV",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: F5 ist ein solides, sehr profitables Unternehmen mit Nettoliquidität, aber die Aktie ist nach dem Post-Quanten-Sprung (+18 % am 3.12.) teuer, obwohl der Gewinn je Aktie 2027 laut Firmenprognose kaum wächst. Die Post-Quanten-These ist unbelegt: F5 nennt keinen Umsatz damit. Zahlen voraussichtlich Ende Januar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 17.12.: 441,85 $, 17,7 % über der steigenden 200-Tage-Linie (375,41 $, +1,6 % Steigung) und deutlich über der 50-Tage-Linie (379,78 $); 50er über 200er, höhere Tagestiefs seit dem Tief vom 20.11. (303,99 $). Abzüge: keine höheren Wochentiefs (392 → 385 → 304 $), in 3 und 6 Monaten 24,5 bzw. 29,7 Prozentpunkte schwächer als der Cyber-Sektor im Dashboard, Volatilität 71 % p. a. gegen 47 % im Jahresmittel – getrieben von −20 % am 28.10. und +18 % am 3.12. Widerstand 479,83–483,30 $ (Hoch vom 9.10.).",
+   "quellen": [
+    "https://www.trefis.com/stock/ffiv/articles/631365/what-does-f5-stock-s-gain-rest-on/2026-12-04",
+    "https://www.trefis.com/stock/ffiv/articles/631458/why-is-f5-ffiv-stock-going-up/2026-12-04",
+    "https://www.marketbeat.com/instant-alerts/price-f5-nasdaq-ffiv-stock-jumps-63-time-to-buy-2026-12-16/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "KGV 35,3 (GAAP), Forward-KGV 25,1 (Dashboard) – das entspricht der bereinigten EPS-Prognose GJ27 von 17,25–17,55 $ (eigene Rechnung 441,85 ÷ 17,40 = 25,4). Problem: Die bereinigte EPS GJ26 lag bei 17,49 $, der Gewinn je Aktie soll also 2027 stagnieren (nach der Zenity-Übernahme sogar leicht sinken), Umsatz +9–10 %. Kurs/Umsatz lag Ende September bei 7,4 – höchster Quartalswert seit zehn Jahren (Trefis); vor einem Jahr ~4,5. Vor dem Sprung (Nov., Kurs ~300 $) lag das Forward-KGV bei 16,7 (stockanalysis). Konsens: „Halten“, Durchschnittsziel 433–445 $, also auf Kursniveau. Für ein Unternehmen mit einstelligem Gewinnwachstum ist das teuer.",
+   "quellen": [
+    "https://www.f5.com/company/news/press-releases/earnings-q4-fy26",
+    "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://www.trefis.com/stock/ffiv/articles/631365/what-does-f5-stock-s-gain-rest-on/2026-12-04",
+    "https://stockanalysis.com/stocks/ffiv/statistics",
+    "https://www.marketbeat.com/instant-alerts/price-f5-nasdaq-ffiv-stock-jumps-63-time-to-buy-2026-12-16/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "GJ26 (bis 30.9.): Umsatz 3,42 Mrd. $ (+11 %), Q4 +13 %, Produktumsatz +19 % (Hardware +31 %, Software +8 %), Bruttomarge 84 % (bereinigt), operative Marge GAAP 23,9 % / bereinigt 35,1 %. Freier Cashflow 869 Mio. $ (25 % Marge), Nettoliquidität 1,34 Mrd. $, Aktienanzahl −1,7 % zum Vorjahr, neues Rückkaufprogramm 1,5 Mrd. $ (stockanalysis/F5). Abzüge: Margen sinken (bereinigt Q4 33,7 % nach 37,0 %), GJ27-Marge am unteren Ende von 33–35 %, Wiederanstieg erst GJ29; der Hardware-Austauschzyklus läuft laut CFO im zweiten Halbjahr GJ27 aus; Zenity (700 Mio. $) wird teils mit einem neuen Kredit bis 500 Mio. $ bezahlt, Nettoliquidität sinkt grob auf ~0,6 Mrd. $ (eigene Schätzung).",
+   "quellen": [
+    "https://www.f5.com/company/news/press-releases/earnings-q4-fy26",
+    "https://stockanalysis.com/stocks/ffiv/statistics",
+    "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Gemischt. Negativ: Am 27.10. EPS-Wachstum GJ27 nur 3–5 % in Aussicht gestellt (Kurs −20 % am 28.10., Piper Sandler senkte auf Neutral); am 3.12. EPS-Prognose wegen Zenity auf 17,25–17,55 $ gesenkt (−4,1 % zur Mitte). Positiv: Umsatzprognose auf +9–10 % angehoben (davon ~20 Mio. $ Zenity), KI-Aufträge über 100 Mio. $ (+300 %), Evercore bestätigt „Outperform“ (4.12.), Barclays 428 $ und Morgan Stanley 448 $ (beide „Equal Weight“). Eine angebliche Hochstufung auf „Overweight“ mit Ziel 485 $ am 16.12. fand ich nur bei Finexus ohne Banknamen – unbestätigt. Insider verkauften Anfang November 8,4 Mio. $ nach 10b5-1-Plänen. Short-Quote 2,2 % des Streubesitzes (stockanalysis, Stand ≤22.11.).",
+   "quellen": [
+    "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/",
+    "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+    "https://www.marketbeat.com/instant-alerts/price-f5-nasdaq-ffiv-stock-jumps-63-time-to-buy-2026-12-16/",
+    "https://stockanalysis.com/stocks/ffiv/statistics",
+    "https://api.finexus.net/api/news/earnings/138732/html"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Post-Quanten-Rückenwind ist real, aber eine Erzählung: NSA, CISA und ONCD mahnten am 2.12. zur schnelleren Umstellung, betonten aber laut Alphio keine unmittelbare Bedrohung, ohne Frist oder Auftrag. Der ganze Sektor stieg mit (Palo Alto +14 %, Cloudflare +13 %), der Cyber-Handel ist überfüllt (Fortinet etwa verdoppelt). Teurere Speicherchips drücken die Hardwaremarge. Behördenkunden machen F5 abhängig von US-Budgets. Dollar-Risiko: Euro +10 % ≈ −9 % in EUR.",
+   "quellen": [
+    "https://alphio.ai/blog/cybersecurity-stocks-nsa-post-quantum-encryption-warning-investor-guide-2026",
+    "https://www.trefis.com/stock/ffiv/articles/631458/why-is-f5-ffiv-stock-going-up/2026-12-04",
+    "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen. Q1-Zahlen GJ27 voraussichtlich am 26.1.2027 (Vorjahr: Di., 27.1.2026, nach Börsenschluss; Datum noch nicht angekündigt, Schätzung). Die letzte Reaktion auf Zahlen war −20 %. Zenity-Abschluss im zweiten Geschäftsquartal (Jan.–März 2027) mit Behördenfreigaben. Offene Sammelklage von Aktionären wegen des Hackerangriffs chinesischer Staatshacker (bekannt seit Oktober 2025), Stand nicht geprüft.",
+   "quellen": [
+    "https://www.f5.com/company/news/press-releases/f5-to-report-first-quarter-fiscal-year-2026-financial-results",
+    "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/",
+    "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://www.yahoo.com/news/articles/f5-warns-breach-alarmed-governments-222849607.html"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Zahlen und Prognosen direkt aus F5-Pressemitteilungen (Tier 1), Kursreaktion auf die Prognose über GeekWire/Barron's (Tier 2), Hackerangriff über Reuters (Tier 2). Die beiden Quellen der Geheimtipp-These sind Tier 4 (Startup Fortune nicht abrufbar, Alphio mit eigener Werbung). Lücken: Termin der Q1-Zahlen geschätzt, Analystenrevisionen im Dezember nur aus MarketBeat, Stand der Sammelklage, Short-Quote älter als drei Wochen, keine Zahl zu Post-Quanten-Umsätzen auffindbar.",
+   "quellen": [
+    "https://www.f5.com/company/news/press-releases/earnings-q4-fy26",
+    "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+    "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/",
+    "https://www.yahoo.com/news/articles/f5-warns-breach-alarmed-governments-222849607.html"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "F5 ist mit BIG-IP seit Jahrzehnten Standard bei Lastverteilung und Web-Anwendungs-Firewalls in Rechenzentren großer Firmen und Behörden – hohe Wechselkosten, sehr hohe Bruttomarge, starke Cashflows, Rückkäufe statt Verwässerung. Das Wachstum hängt aber stark an einem Hardware-Austauschzyklus, der 2027 ausläuft; Software wächst nur einstellig. Ob F5 mit KI-Sicherheit (Zenity, KI-Firewall) und Post-Quanten-Verschlüsselung ein neues Wachstumsstandbein baut, ist offen – die Firma selbst rechnet erst ab GJ29 wieder mit steigenden Margen. Der Hackerangriff 2025 auf den BIG-IP-Quellcode zeigt das Reputationsrisiko.",
+ "pre_mortem": [
+  "Der Hardware-Zyklus läuft früher aus, die Q1- oder Q2-Zahlen zeigen sinkendes Produktwachstum, das Multiple fällt zurück auf das Vorjahresniveau (Forward-KGV ~15) – wie schon am 28.10. (−20 %)",
+  "Die Post-Quanten-Begeisterung verfliegt, der ganze Cyber-Sektor wird abverkauft, F5 als Nachzügler ohne eigenes Wachstum trifft es überproportional",
+  "Zenity-Integration und doppeltes KI-Vertriebsteam kosten mehr Marge als geplant, die EPS-Prognose wird erneut gesenkt"
+ ],
+ "bull_bedingungen": [
+  "Produktumsatz wächst auch nach dem Hardware-Zyklus zweistellig (Software und KI-Sicherheit übernehmen)",
+  "Messbare Aufträge für Post-Quanten- und KI-Sicherheit, die F5 in Zahlen nennt",
+  "Bewertung bleibt bei einem Forward-KGV über 25"
+ ],
+ "gegenthese": "F5 ist hochprofitabel, schuldenarm, kauft Aktien zurück und sitzt mit BIG-IP genau an der Stelle, an der Verschlüsselung in Rechenzentren umgestellt werden muss – Post-Quanten-Verschlüsselung unterstützt BIG-IP bereits. Gemessen an Cyber-Werten mit 50- bis 150-fachen Gewinnen ist ein Forward-KGV von 25 günstig, und die Umsatzprognose wurde gerade angehoben.",
+ "kill_kriterien": [
+  "Schlusskurs unter 375 $ (200-Tage-Linie und 50-Tage-Linie) → Sprung vom 3.12. vollständig abverkauft",
+  "Senkung der Umsatz- oder EPS-Prognose bei den Q1-Zahlen (voraussichtlich 26.1.2027)",
+  "Produktumsatzwachstum im Q1 GJ27 unter 10 % (eigene Schwelle; Q4 GJ26: +23 %)",
+  "Neuer schwerer Sicherheitsvorfall in BIG-IP"
+ ],
+ "bias_check": "Starke Story (Post-Quanten, NSA) und ein +18-%-Tag verleiten zum Hinterherkaufen; der Geheimtipp stützt sich auf zwei Tier-4-Seiten. Bewusst dagegen geprüft: Der Gewinn je Aktie stagniert laut Firmenprognose, F5 nennt keinen Post-Quanten-Umsatz, und am Tag des Sprungs kam zusätzlich die Zenity-Übernahme (nach Börsenschluss, also nicht Ursache).",
+ "dividende": null,
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Richtig ist: F5 stieg am 3.12. um rund 18 % (Trefis; Tipp nennt „fast 16 %“) und damit stärker als Palo Alto (+14 %) und andere Cyber-Werte, nach der gemeinsamen Mahnung von NSA, CISA und ONCD vom 2.12.; BIG-IP unterstützt seit 2025/2026 hybride Post-Quanten-Verfahren nach NIST-Standard (F5-Blog 11.3.2026, Tier 1). Nicht belegt ist der Kern der These, dass daraus Geschäft entsteht: F5 nennt in den Quartalszahlen keinen Post-Quanten-Umsatz, die Firmenprognose sieht 2027 stagnierenden Gewinn je Aktie, die Behörden setzten weder Frist noch Auftrag, und Wettbewerber bieten dasselbe. Beide Tipp-Quellen sind Tier 4 (Startup Fortune nicht abrufbar; Alphio wirbt für eigene Handelsprodukte). Der Kurs eilt der Fundamentalentwicklung voraus."
+ },
+ "kalibrierung_begruendung": "Spanne Bear–Bull entspricht rund 0,59 Jahres-σ bei der gemessenen 60-Tage-Volatilität (71 %), aber 0,90 σ beim Jahresmittel (47 %). Die 60-Tage-Werte sind durch zwei Ereignistage aufgebläht (−20 % am 28.10. nach Zahlen, +18 % am 3.12. nach der NSA-Mahnung). Ein noch tieferer Bear-Fall (Forward-KGV unter 14 bei Nettoliquidität und 25 % FCF-Marge) oder ein höherer Bull-Fall (KGV über 28 bei einstelligem Wachstum) halte ich für ein profitables, reifes Unternehmen für unplausibler als die gewählten Eckpunkte.",
+ "handelbarkeit": "Tradegate, L&S und Frankfurt (FFV); kein großer Xetra-Umsatz – Spread vermutlich 0,2–0,5 %, nicht geprüft; Order bevorzugt zu US-Handelszeiten (15:30–22:00)",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-01-26",
+  "typ": "Quartalszahlen",
+  "titel": "F5: Q1-Zahlen GJ2027 – Datum geschätzt (Vorjahr Di., 27.1., nach US-Börsenschluss)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 240,
+   "annahmen": {
+    "umsatz_gj28_mrd": "~3,85 (+3 %, Hardware-Zyklus vorbei)",
+    "marge": "bereinigte operative Marge ~32 %",
+    "eps": "GJ28 bereinigt 17,2 $ (Stagnation)",
+    "multiple": "Forward-KGV 14 (Niveau Ende 2025/Nov. 2026)",
+    "nettoliquiditaet": "~0,6 Mrd. $ ≈ 11 $/Aktie, im Multiple enthalten",
+    "aktienanzahl": "~56 Mio. (Rückkäufe ~2 % p. a.)",
+    "rechnung": "17,2 × 14 = 240,8 ≈ 240 $",
+    "verwaesserung": "keine; Rückkäufe senken Aktienzahl",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Q1/Q2-Zahlen zeigen nachlassendes Hardware-Geschäft, Post-Quanten-Rally verpufft, Bewertung fällt auf Vorjahresniveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 418,
+   "annahmen": {
+    "umsatz_gj28_mrd": "~4,05 (+8 %)",
+    "marge": "bereinigte operative Marge ~33 %",
+    "eps": "GJ28 bereinigt 19,0 $ (Schätzung: +9 % inkl. Rückkäufe)",
+    "multiple": "Forward-KGV 22",
+    "aktienanzahl": "~56 Mio.",
+    "rechnung": "19,0 × 22 = 418 $",
+    "verwaesserung": "keine",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Prognose wird erfüllt, Wachstum normalisiert sich auf hohe einstellige Raten, Bewertung sinkt leicht vom Hype-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 560,
+   "annahmen": {
+    "umsatz_gj28_mrd": "~4,2 (+11 %)",
+    "marge": "bereinigte operative Marge ~34 %",
+    "eps": "GJ28 bereinigt 20,0 $",
+    "multiple": "Forward-KGV 28",
+    "aktienanzahl": "~55 Mio.",
+    "rechnung": "20,0 × 28 = 560 $",
+    "verwaesserung": "keine",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "KI- und Post-Quanten-Sicherheit bringen messbare Aufträge, Software beschleunigt, Markt bewertet F5 als Sicherheits- statt Hardwarewert.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.f5.com/company/news/press-releases/earnings-q4-fy26",
+   "titel": "F5: Ergebnisse Q4 und GJ2026 (27.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz GJ26 3,42 Mrd. $ (+11 %), bereinigte EPS 17,49 $; Prognose GJ27 Umsatz +8–9 %, EPS 18,00–18,30 $; 1,5 Mrd. $ Rückkauf.",
+   "gegenargument": "Die starke Hardware-Nachfrage ist ein Austauschzyklus, kein dauerhaftes Wachstum."
+  },
+  {
+   "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity",
+   "titel": "Business Wire: F5 übernimmt Zenity (3.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "~700 Mio. $, bezahlt mit Cash und Kredit bis 500 Mio. $; Umsatzprognose GJ27 +9–10 %, EPS auf 17,25–17,55 $ gesenkt, Marge erst GJ29 wieder steigend.",
+   "gegenargument": "Zenity-Umsatz nicht genannt; der Zukauf kauft Wachstum auf Kosten der Marge."
+  },
+  {
+   "url": "https://geekwire.com/2026/f5-stock-suffers-worst-day-in-more-than-a-decade-as-ai-spending-shakes-investors/",
+   "titel": "GeekWire: F5 mit schlechtestem Tag seit über zehn Jahren (28.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "−20 % wegen schwacher Prognose (EPS +3–5 %), Hardware-Zyklus endet im zweiten Halbjahr GJ27, Piper Sandler senkt auf Neutral, William Blair: KI trägt noch nicht zum Umsatz bei.",
+   "gegenargument": "Ein Teil der Schwäche wurde mit dem Dezember-Anstieg wieder aufgeholt."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ffiv/articles/631365/what-does-f5-stock-s-gain-rest-on/2026-12-04",
+   "titel": "Trefis: Worauf beruht der Kursgewinn von F5? (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs/Umsatz Ende September 7,4 (10-Jahres-Hoch), Gewinn der letzten vier Quartale nur +4 %, operative Marge 24 % nach 26 %.",
+   "gegenargument": "Teils Werbung für eigene Produkte; Kennzahlen aber aus den Berichten nachvollziehbar."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ffiv/articles/631458/why-is-f5-ffiv-stock-going-up/2026-12-04",
+   "titel": "Trefis: Warum steigt F5? (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "+18 % am 3.12. im Sektor-Rally (Palo Alto +14 %, Cloudflare +13 %), Schluss ~392 $; Zenity-Kauf nach Börsenschluss.",
+   "gegenargument": "Nennt die NSA nicht ausdrücklich; Ursache nur indirekt."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-f5-nasdaq-ffiv-stock-jumps-63-time-to-buy-2026-12-16/",
+   "titel": "MarketBeat: F5 +6,3 % am 16.12.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens „Halten“ (3 Kaufen, 6 Halten, 1 Verkaufen), Ziel 433 $; Insider-Verkäufe 8,4 Mio. $ in 90 Tagen nach 10b5-1-Plänen.",
+   "gegenargument": "Automatisch erzeugte Meldung, Grund für den Anstieg nicht genannt."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/ffiv/statistics",
+   "titel": "stockanalysis: Kennzahlen FFIV (Stand 22.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "56,9 Mio. Aktien (−1,7 %), Nettoliquidität 1,34 Mrd. $, freier Cashflow 869 Mio. $, Short-Quote 2,2 %, Konsensziel 445 $.",
+   "gegenargument": "Stand vor dem Dezember-Anstieg und vor Zenity."
+  },
+  {
+   "url": "https://www.f5.com/company/blog/f5-extends-nist-compliant-pqc-cipher-support",
+   "titel": "F5-Blog: Ausweitung der NIST-konformen Post-Quanten-Verfahren (11.3.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BIG-IP unterstützt hybride Schlüsselaustausche mit ML-KEM (FIPS 203) und quantensichere VPN-Tunnel.",
+   "gegenargument": "Produktmarketing ohne Umsatzangabe; Wettbewerber bieten Gleiches."
+  },
+  {
+   "url": "https://alphio.ai/blog/cybersecurity-stocks-nsa-post-quantum-encryption-warning-investor-guide-2026",
+   "titel": "Alphio: Cyber-Aktien nach der NSA-Post-Quanten-Warnung (Dez. 2026, Tipp-Quelle 2)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "NSA/CISA/ONCD mahnten am 2.12. zur schnelleren Umstellung, ohne Frist und ohne akute Bedrohung; F5 nur mit „+18 %“ erwähnt.",
+   "gegenargument": "Werbeseite eines Handelsdienstes; trägt die F5-These nicht."
+  },
+  {
+   "url": "https://startupfortune.com/f5-stock-jumps-more-than-15-as-nsa-encryption-warning-lifts-cybersecurity-shares/",
+   "titel": "Startup Fortune: F5 +15 % nach NSA-Warnung (Dez. 2026, Tipp-Quelle 1) – nicht abrufbar",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Tipp-Titel stieg F5 nach der NSA-Warnung um mehr als 15 %; Inhalt nicht gelesen.",
+   "gegenargument": "Nicht prüfbar; Kurssprung selbst über Trefis bestätigt, die These nicht."
+  },
+  {
+   "url": "https://api.finexus.net/api/news/earnings/138732/html",
+   "titel": "Finexus: angebliche Hochstufung auf Overweight, Ziel 485 $ (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Eine ungenannte Großbank habe F5 am 16.12. hochgestuft.",
+   "gegenargument": "Kein Bankname, keine zweite Quelle; fließt nicht positiv ein."
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/f5-warns-breach-alarmed-governments-222849607.html",
+   "titel": "Reuters (via Yahoo): F5 warnt nach Staatshacker-Angriff vor Umsatzdelle (27.10.2025)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "China-nahe Hacker hatten langfristig Zugriff, auch auf BIG-IP-Quellcode; Behörden mahnten zum sofortigen Handeln.",
+   "gegenargument": "Ein Jahr alt; die Nachfrage hat sich laut GJ26-Zahlen nicht nachhaltig abgeschwächt."
+  }
+ ],
+ "negativ_suche": [
+  "F5 shares fall 20% October 28 2026 guidance analysts downgrade",
+  "F5 FFIV short interest lawsuit breach China nation-state hack 2026 risk",
+  "F5 securities class action motion to dismiss 2026 Hagens Berman status"
+ ],
+ "selbstkritik": "Erste volle Prüfung. Der Termin der Q1-Zahlen ist geschätzt (26.1.2027). Die Hochstufung vom 16.12. und der Grund für den Anstieg von ~387 $ (10.12.) auf 441,85 $ sind nicht belegt. Stand der Sammelklage nicht geprüft. Die GJ28-EPS in den Szenarien sind eigene Schätzungen (Konsens nicht gefunden). Die Szenarien sind enger als die aktuelle, durch zwei Ereignistage aufgeblähte Volatilität – begründet, aber eine echte Unsicherheit. Die Tipp-Quelle Startup Fortune war nicht abrufbar."
+}

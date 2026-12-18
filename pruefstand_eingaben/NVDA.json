@@ -1,0 +1,268 @@
+{
+ "symbol": "NVDA",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Der Sprung um 12 % am 17.12. beruht auf unbestätigten Berichten – einer chinesischen Darstellung zu mehr Chip-Exporten, die das Weiße Haus nicht bestätigt, und Kreditgesprächen von Anthropic über 17 Mrd. $ für Nvidia-Chips. Die Ermittlungen von SEC, Justiz- und Handelsministerium laufen weiter, und die Aktie liegt noch 31 % unter der fallenden 200-Tage-Linie.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 17.12. 137,77 $ (+11,8 % zum Vortag 123,28 $), aber weiter 30,8 % unter der fallenden 200-Tage-Linie (199,14 $, Steigung −1,9 %) und 22 % unter der 50-Tage-Linie (175,92 $). Tiefere Tiefs in Tages- und Wochenkursen (Jahrestief 119,22 $ am 15.12.), 3 Monate −40 %, 23,5 Prozentpunkte schwächer als der KI-Sektor. Schwankung 84,5 % p. a. gegen 47,7 % im Jahresmittel. Ein einzelner Erholungstag ist noch kein höheres Tief.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "KGV 14,8 und Forward-KGV 9,6 gegen Sektor-Median 41,8 und 19,7 (Dashboard); daraus implizit rund 14,40 $ Gewinn je Aktie fürs nächste Geschäftsjahr (eigene Rechnung). Evercore rechnet für 2028 mit 19 $ Gewinn je Aktie (nach −15 %). Auf dem Papier billig; der Abschlag spiegelt aber nicht bezifferbare Strafen, mögliche Lieferauflagen und Zweifel an der Finanzierung der KI-Kunden. Niedriges KGV bei Spitzenmargen kann auch ein Gipfel-KGV sein.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Operativ stark (10-Q/8-K, aus der Prüfung vom 10.12.): Q3-Umsatz 115,8 Mrd. $, Nettogewinn 65,3 Mrd. $, rund 97,7 Mrd. $ Barmittel gegen 32,4 Mrd. $ langfristige Schulden. Dagegen: 10-Q verspätet eingereicht, Offenlegungskontrollen zum 25.10. „nicht wirksam“, wesentliche Kontrollschwächen ohne Zeitplan zur Behebung; mögliche Strafen in Taiwan „könnten wesentlich sein“, nicht bezifferbar; acht Aktionärsklagen seit 9.11. Drei Direktkunden mit 14, 11 und 11 % des Umsatzes.",
+   "quellen": [
+    "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Am 14.12. senkten Evercore (184 → 151 $, „In Line“; 2028er Umsatz −12 %, Gewinn je Aktie −15 % auf 19 $) und BofA (280 → 180 $, „Kaufen“) ihre Kursziele – Gründe: Finanzierungsprobleme bei Neocloud-Kunden, Prüfung von Management und Berichterstattung, eigene Chips der Kunden. Positiv, aber unbestätigt: Laut Bloomberg (über TipRanks/IBTimes) spricht Anthropic mit Goldman Sachs, Apollo und Blackstone über rund 17 Mrd. $ Kredit für Nvidia-Chips; Gespräche vorläufig, Nvidia äußerte sich nicht. Der Reuters-Bericht über den Lieferstopp regelkonformer Chips nach China (15.12.) ist nicht widerrufen.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I",
+    "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+    "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Etwas besser: Chinas Außenministerium meldete nach dem Abendessen Trump–Xi, die USA wollten mehr Chips liefern; ein Vertreter des Weißen Hauses sagte dagegen, an der Exportpolitik ändere sich nichts. Lutnick verteidigte am 17.12. im Senat seine Exportkontrolle und erwartet baldige Anklagen gegen Megaspeed-Manager; neue Vorwürfe gegen Nvidia selbst nannte er laut CBS nicht. Ab 3.1.2027 haben die Demokraten Mehrheiten im Kongress und kündigen breitere Untersuchungen an. Dollar-Risiko bei EUR/USD 1,0732.",
+   "quellen": [
+    "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831",
+    "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+    "https://finviz.com/news/428977/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Die Lutnick-Anhörung ist vorbei, keine eigenen Zahlen in den nächsten fünf Handelstagen (Q4 voraussichtlich Ende Februar 2027, Datum geschätzt). Offen bleiben jederzeit mögliche Meldungen: Anklagen gegen Megaspeed-Manager, Ergebnisse der Behörden-Ermittlungen, Taiwan-Strafen, neue Ausschüsse ab Januar. Seltene, aber große Sprünge in beide Richtungen (+12 % an einem Tag).",
+   "quellen": [
+    "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+    "https://finviz.com/news/428977/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Ermittlungen und Kontrollschwächen aus dem 10-Q (Tier 1, über TNW-Zusammenfassung und Prüfung vom 10.12.), Anhörung über CBS (Tier 2). Die Auslöser des Kurssprungs (China-Signal, Anthropic-Kredit) nur über Tier-3-Seiten, die Bloomberg bzw. das chinesische Außenministerium zitieren – unbestätigt. Lücken: Höhe möglicher Strafen, Dauer des China-Lieferstopps, Konsens-Revisionen nach dem 14.12.; Yahoo-Marktbericht vom 17.12. nicht abrufbar; nur 60 Tageskurse, MA200 als 40-Wochen-Näherung.",
+   "quellen": [
+    "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+    "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+    "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte behördliche Ermittlungen (SEC, Justiz- und Handelsministerium, mehrere US-Bundesstaaten, Grand-Jury-Vorladung) zu Exportkontrollen, Offenlegung und Huangs Entscheidungen; Offenlegungskontrollen laut 10-Q nicht wirksam, 10-Q verspätet eingereicht. Stand 17.12.: kein Abschluss bekannt, Lutnick erwartet weitere Anklagen im Megaspeed-Komplex",
+  "Fallendes Messer: 30,8 % unter fallender 200-Tage-Linie, sinkende Schätzungen (Evercore, BofA am 14.12.), kein höheres Tief"
+ ],
+ "langfrist": "Der technische Vorsprung bei KI-Chips, Netzwerktechnik und der Software CUDA ist weiter groß, die Bilanz sehr stark. Schmaler wird der Burggraben durch eigene Chips der Cloud-Anbieter, strengere Exportregeln und wachsende Abhängigkeit von Kunden, die ihre Chipkäufe auf Kredit finanzieren (Neoclouds, Anthropic-Kreditgespräche). Ob ein dauerhafter Vertrauensabschlag bleibt, hängt davon ab, wie sauber Aufsichtsrat und Behörden die Megaspeed-Affäre aufarbeiten.",
+ "pre_mortem": [
+  "Hohe Strafen und Lieferauflagen für Asien, Kontrollschwächen weiten sich aus; Umsatz über Taiwan und Südostasien bricht ein",
+  "KI-Kunden bekommen keine Finanzierung mehr, Bestellungen werden 2027 gestrichen; das niedrige KGV erweist sich als Gipfel-KGV",
+  "Die neuen demokratischen Mehrheiten erzwingen strengere Exportregeln und weitere Anhörungen, das Management bleibt gebunden"
+ ],
+ "bull_bedingungen": [
+  "Ermittlungen enden mit überschaubaren Strafen ohne Lieferauflagen",
+  "KI-Investitionen der Großkunden bleiben 2027 hoch und finanzierbar",
+  "Kontrollschwächen sind bis zum Jahresabschluss behoben",
+  "China-Exporte werden tatsächlich gelockert statt verschärft"
+ ],
+ "gegenthese": "Nvidia verdient über 60 Mrd. $ im Quartal und kostet weniger als das Zehnfache des erwarteten Gewinns; schon zwei positive Schlagzeilen reichten für +12 %. Ein verkraftbarer Vergleich mit den Behörden oder eine echte Lockerung im China-Geschäft könnte die Aktie schnell um 30–50 % heben.",
+ "kill_kriterien": [
+  "Vergleich mit Justiz- und Handelsministerium mit bezifferter, verkraftbarer Strafe ohne Lieferauflagen → K.-o. entfällt, Neubewertung",
+  "Schlusskurs über 165 $ (höchster Schluss 20 Tage) mit höherem Tief über 119 $ → Trend neu prüfen",
+  "Schlusskurs unter 119 $ (Jahrestief 15.12.) → Abwärtstrend setzt sich fort, Bestand überdenken",
+  "Nvidia bestätigt Umsatzausfall aus dem China-Lieferstopp oder senkt die Q4-Prognose; Anklage gegen Nvidia oder Manager → Extremszenario"
+ ],
+ "bias_check": "+12 % an einem Tag und das „billige“ KGV erzeugen Kaufdruck (Recency). Die Auslöser sind aber unbestätigte Berichte; ich habe die Szenario-Wahrscheinlichkeiten nur leicht verschoben. Umgekehrt prüfe ich, ob ich zu stark am Negativ-Nachrichtenstrom festhalte: Die Bewertung bekommt deshalb weiter hohe Punkte.",
+ "dividende": "0,25 $ je Quartal laut 10-Q (aus der Prüfung vom 10.12.), rund 0,7 % Rendite beim Kurs von 137,77 $; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 % (Erfahrungswert, nicht einzeln geprüft); bei Nachrichten-Sprüngen außerhalb der US-Zeiten deutlich breiter",
+ "erwartete_haltedauer": "kein Kauf; für Bestand: 6–12 Monate bis zu einer Klärung der Ermittlungen",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen (geschätzt)",
+  "titel": "NVIDIA: Zahlen Q4 GJ 2027 – Ende Februar üblich, Tag geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 13,
+   "kursziel": 52,
+   "annahmen": {
+    "umsatz_wachstum": "−22 %",
+    "eps": 6.5,
+    "multiple": "KGV 8",
+    "aktienanzahl": "rund 24 Mrd., Rückkäufe ausgesetzt",
+    "rechnung": "6,5 × 8 = 52 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Hohe Strafen mit Lieferauflagen für Asien, Korrektur von Zahlen oder Führungschaos; KI-Kunden stornieren mangels Finanzierung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 85,
+   "annahmen": {
+    "umsatz_wachstum": "0 %",
+    "eps": 9.5,
+    "multiple": "KGV 9",
+    "aktienanzahl": "ca. −1 % durch Rückkäufe (im EPS)",
+    "rechnung": "9,5 × 9 ≈ 85 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "China bleibt zu, Ermittlungen ziehen sich hin, Neocloud-Kunden kürzen Bestellungen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 38,
+   "kursziel": 150,
+   "annahmen": {
+    "umsatz_wachstum": "+20 %",
+    "eps": 12.5,
+    "multiple": "KGV 12",
+    "aktienanzahl": "ca. −1,5 % (im EPS)",
+    "rechnung": "12,5 × 12 = 150 $",
+    "hinweis": "EPS bewusst unter dem impliziten Forward-EPS (~14,40 $), weil Strafen, Kontrollkosten und Preisdruck erwartet werden",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Überschaubare Strafen, KI-Nachfrage außerhalb Chinas hält, ein Vertrauensabschlag bleibt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 17,
+   "kursziel": 263,
+   "annahmen": {
+    "umsatz_wachstum": "+38 %",
+    "eps": 14.6,
+    "multiple": "KGV 18",
+    "aktienanzahl": "ca. −2 % (im EPS)",
+    "rechnung": "14,6 × 18 ≈ 263 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Weitgehende Entlastung, China-Lieferungen laufen wieder, Kundenfinanzierung (z. B. Anthropic) kommt zustande, Bewertung normalisiert sich.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+   "titel": "TipRanks: Why Nvidia stock is surging today (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Kurssprung wegen der chinesischen Darstellung zu mehr US-Chipexporten und eines Bloomberg-Berichts über rund 17 Mrd. $ Kredit für Anthropic zum Kauf von Nvidia-Chips; Finanzierung nicht abgeschlossen.",
+   "gegenargument": "Beide Auslöser sind unbestätigt; ein Kredit für einen Kunden schafft Umsatz auf Pump, kein freies Geld."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831",
+   "titel": "IBTimes AU: Nvidia-Aktie steigt nach Pekings Darstellung zu Chipexporten (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Chinas Außenministerium meldet Trumps Bereitschaft, mehr Chips zu liefern; das Weiße Haus sagt, die Exportpolitik ändere sich nicht; Anthropic-Gespräche vorläufig.",
+   "gegenargument": "Eine einseitige chinesische Erklärung ist keine Lizenz; Trump nannte nur weniger fortschrittliche Chips."
+  },
+  {
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "titel": "CBS News Live: Lutnick vor dem Senats-Bankenausschuss (17.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Lutnick verteidigt seine Exportaufsicht, zitiert Huangs Klage über 40 Mrd. $ entgangene Umsätze durch Lizenzen und erwartet baldige Anklagen gegen Megaspeed-Manager; keine neuen Vorwürfe gegen Nvidia.",
+   "gegenargument": "Lutnick spricht in eigener Sache; Anklagen im Megaspeed-Komplex können weitere Details über Nvidias Rolle öffentlich machen."
+  },
+  {
+   "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+   "titel": "TNW: Lutnick sagt am 17.12. unter Eid aus (Dezember 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Lutnick sagte erst nach Drohung mit Vorladung zu; Fokus Megaspeed, Senat will wissen, wie das Handelsministerium Nvidia-Exporte überwachte.",
+   "gegenargument": "Vorschau-Artikel; die Anhörung selbst brachte für Nvidia keine neue Belastung."
+  },
+  {
+   "url": "https://finviz.com/news/428977/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation",
+   "titel": "Finviz: Nvidia fällt nach Bericht über DOJ-Vorladungen (02.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Bloomberg erhielt Nvidia Vorladungen des Justizministeriums, wird aber als Zeuge, nicht als Hauptziel behandelt; Demokraten kündigen ab 3.1. breitere Untersuchungen an.",
+   "gegenargument": "„Zeuge“ beruht auf anonymen Quellen; das 10-Q nennt zugleich SEC- und Bundesstaaten-Ermittlungen gegen Nvidia selbst."
+  },
+  {
+   "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
+   "titel": "TNW: Nvidia legt im verspäteten 10-Q Ermittlungen von SEC, DOJ und Handelsministerium offen (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "SEC, Justiz-, Handelsministerium und mehrere Bundesstaaten ermitteln; Grand-Jury-Vorladung; mögliche wesentliche Strafen in Taiwan; Offenlegungskontrollen nicht wirksam; acht Aktionärsklagen.",
+   "gegenargument": "Keine Zahlen mussten korrigiert werden, und Nvidia kooperiert; Strafen könnten im Verhältnis zum Gewinn klein ausfallen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+   "titel": "NVIDIA Form 10-Q, Quartal bis 25.10.2026 – aus der Prüfung vom 10.12., heute nicht neu gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 115,8 Mrd. $, Nettogewinn 65,3 Mrd. $, rund 97,7 Mrd. $ Barmittel; Kontrollschwächen und laufende Ermittlungen offengelegt.",
+   "gegenargument": "Ein Quartal vor Ausbruch der Finanzierungssorgen bei Kunden; sagt wenig über 2027."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I",
+   "titel": "Stocktwits: Evercore und BofA senken Nvidia-Kursziele (14.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Evercore senkt auf 151 $ und den 2028er Gewinn je Aktie um 15 % auf 19 $, BofA auf 180 $ – wegen Kundenfinanzierung, Management-Prüfung und Konkurrenz durch eigene Chips.",
+   "gegenargument": "Kursziele folgen oft nur dem Kurs; auch gesenkt liegen beide über dem heutigen Kurs."
+  }
+ ],
+ "negativ_suche": [
+  "Nvidia downgrade price target cut lawsuit December 2026",
+  "Nvidia investigation DOJ SEC subpoena export controls December 2026",
+  "Nvidia material weakness disclosure controls not effective 10-Q SEC investigation Huang"
+ ],
+ "selbstkritik": "Die beiden Kurstreiber vom 17.12. konnte ich nur über Tier-3-Seiten lesen; der Yahoo-Marktbericht aus dem Dashboard war nicht abrufbar. Das 10-Q selbst habe ich heute nicht neu gelesen, sondern über die TNW-Zusammenfassung gegengeprüft. Die Szenarien sind gegenüber dem Vortag fast unverändert (Bear-Ziel 83 → 85 $, Tail etwas seltener); ob die Gewinnannahmen mit dem Konsens übereinstimmen, ist offen, weil ich keine aktuellen Konsenszahlen fand."
+}

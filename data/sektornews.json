@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "positiv",
-   "headline": "Chipwerte springen an: Apple-Auftrag für Micron und Hoffnung auf China-Exporte",
-   "zusammenfassung": "Micron gewann am 16.12. 7,9 %, nachdem Apple einen Speicherchip-Vertrag über 8,5 Mrd. $ angekündigt hatte; AMD stieg um 9,3 %, Nvidia nach dem jüngsten Jahrestief um 3,4 % auf 123,28 $. Rückenwind gaben Berichte, dass die USA nach dem Treffen von Trump und Xi mehr Chips nach China ausführen lassen könnten; Micron legt am 17.12. Zahlen vor.",
-   "stand": "2026-12-17"
+   "stimmung": "gemischt",
+   "headline": "Chip-Rally mit Dämpfer: Nvidia springt fast 12 %, Micron fällt trotz Rekordquartal",
+   "zusammenfassung": "Nvidia schloss am 17.12. mit einem Plus von rund 12 % bei 137,95 $, getragen von Berichten über neue Chip-Exportchancen nach China und eine geplante 17-Mrd.-$-Finanzierung von Anthropic für Nvidia-Chips; AMD und Broadcom stiegen um 11,6 bzw. 7,9 %. Micron übertraf nachbörslich mit 63,6 Mrd. $ Umsatz und 39,93 $ Gewinn je Aktie die Erwartungen und peilt für das nächste Quartal bis zu 69,5 Mrd. $ an, die Aktie gab nachbörslich dennoch knapp 5 % nach.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Tech",
    "stimmung": "positiv",
-   "headline": "Nasdaq erholt sich um 1,5 %, Oracle setzt seinen Lauf fort",
-   "zusammenfassung": "Oracle stieg am 16.12. um weitere 3,8 % auf 112,42 $: Der Quartalsumsatz wuchs um 38 % auf 22,1 Mrd. $, das Cloud-Geschäft um 80 %. Meta gewann 3,1 %, während Apple leicht und Salesforce um 2,7 % nachgab; Oracle plant allerdings Investitionen von 90–95 Mrd. $ im laufenden Geschäftsjahr.",
-   "stand": "2026-12-17"
+   "headline": "Nasdaq springt um 4 %: Apple beendet Verlustserie, Oracle legt weiter zu",
+   "zusammenfassung": "Der Nasdaq Composite stieg am 17.12. um 4,1 % auf 24.420 Punkte, der S&P 500 um 3,2 %; Apple gewann nach sechs Verlusttagen 0,7 % auf 328,73 $, unterstützt vom erweiterten Speicherchip-Vertrag mit Micron über 8,5 Mrd. $. Oracle eröffnete nach den Quartalszahlen mit starkem Cloud-Wachstum über 5 % höher, Analysten verweisen aber auf einen negativen freien Cashflow von 24,4 Mrd. $.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "GE Vernova verdoppelt die Dividende und springt um 8,6 %",
-   "zusammenfassung": "GE Vernova zahlt künftig 1,00 statt 0,50 $ Dividende je Quartal und genehmigte Aktienrückkäufe über 20 Mrd. $; zuvor hatte Citi die Aktie auf Kaufen hochgestuft. Starke Zahlen des Elektronikfertigers Jabil dämpften zudem die Sorge vor einem Abflauen des KI-Ausbaus, Constellation legte 4,0 % zu.",
-   "stand": "2026-12-17"
+   "headline": "GE Vernova klettert weiter, Siemens Energy mit kräftigem Tagesgewinn",
+   "zusammenfassung": "GE Vernova stieg am 17.12. um knapp 5 % auf rund 805 $ und hat in fünf Tagen fast 16 % gewonnen; Treiber sind die verdoppelte Dividende, Rückkäufe über 20 Mrd. $ und ein Auftragsbestand, der 2027 über 250 Mrd. $ steigen soll. Siemens Energy legte im Xetra-Handel gut 6 % auf rund 131 € zu, liegt aber weiter klar unter dem 52-Wochen-Hoch von knapp 192 €.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "gemischt",
-   "headline": "Laborausrüster ziehen an, große Pharmawerte treten auf der Stelle",
-   "zusammenfassung": "Thermo Fisher schloss am 16.12. 5,4 % höher; ohne eigene Nachricht zog der ganze Bereich der Labortechnik an, laut Bericht wegen wieder steigender Bestellungen von Biotech-Firmen. Eli Lilly (−1,2 %) und Merck (−1,2 %) gaben dagegen erneut nach, nachdem AstraZenecas Zukauf im Markt für Abnehmmittel die Branche schon am Vortag belastet hatte.",
-   "stand": "2026-12-17"
+   "stimmung": "positiv",
+   "headline": "FDA lässt Novos Kombi-Abnehmspritze Glemway zu",
+   "zusammenfassung": "Die FDA hat am 17.12. Glemway zugelassen, die erste Abnehmspritze mit zwei Wirkstoffen (Semaglutid und Cagrilintid); in Studien verloren Erwachsene nach 68 Wochen rund 23 % ihres Gewichts, der Start erfolgt ab Ende Dezember zu Selbstzahlerpreisen ab 149 $. Novo Nordisk wird mit einem KGV von etwa 10 deutlich niedriger bewertet als Eli Lilly, die Erholung des Geschäfts dürfte sich aber erst 2027 zeigen.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Pharma",
-   "stimmung": "gemischt",
-   "headline": "Novartis erhält wichtige US-Zulassung, Pfizer rutscht weiter ab",
-   "zusammenfassung": "Die FDA hat Khondaya von Novartis als erste zielgerichtete Behandlung bei schwerer Sjögren-Krankheit zugelassen. Pfizer verlor am 16.12. weitere 4,1 %, weil drei Banken nach dem schwachen Ausblick und wegen der Patentabläufe ihre Kursziele senkten; Bayer sicherte sich für bis zu rund 1 Mrd. € neue Herzmittel-Programme der chinesischen Firma Ribo.",
-   "stand": "2026-12-17"
+   "stimmung": "negativ",
+   "headline": "Pfizer rechnet 2027 mit Milliardenloch durch auslaufende Patente",
+   "zusammenfassung": "Pfizer erwartet für 2027 nur 58–61 Mrd. $ Umsatz und 2,70–2,90 $ Gewinn je Aktie, weil Patentabläufe 2027 rund 5 Mrd. $ und 2028 rund 7,5 Mrd. $ Umsatz kosten; die Aktie fiel am Folgetag um gut 4 %. Bei Novartis gab es mit der EU-Zulassung von Cosentyx für Jugendliche mit Hidradenitis suppurativa dagegen eine positive Meldung.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "gemischt",
-   "headline": "Große Sicherheitsfirmen legen zu, SEALSQ bricht nach Kapitalerhöhung um 25 % ein",
-   "zusammenfassung": "SEALSQ verkauft 50 Mio. neue Aktien zu je 3,00 $ und nimmt damit 150 Mio. $ ein; die Aktie fiel am 16.12. genau auf diesen Preis, auch Arqit verlor 11 %. Bei den Großen ging es aufwärts: F5 gewann 6,4 %, Palo Alto 3,6 % und CrowdStrike 1,5 %.",
-   "stand": "2026-12-17"
+   "headline": "CrowdStrike verspricht 1 Mrd. $ Zusatzumsatz aus der Zscaler-Übernahme",
+   "zusammenfassung": "CrowdStrike hat am 17.12. in einer Börsenaufsichtsmeldung Umsatzsynergien von 1 Mrd. $ pro Jahr innerhalb von 30 Monaten nach Abschluss der 43,9-Mrd.-$-Übernahme von Zscaler in Aussicht gestellt, unter anderem durch Querverkäufe an 8.000 Zscaler-Kunden. Die Prämie für Zscaler-Aktionäre ist mit rund 2 % gering, weil sie in hoch bewerteten CrowdStrike-Aktien bezahlt werden; der Sektor hatte nach der NSA-Warnung zur Verschlüsselung Anfang Dezember bereits stark zugelegt.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Defense",
    "stimmung": "negativ",
-   "headline": "Bundestag gibt 20,7 Mrd. € für Rüstung frei, die Aktien fallen trotzdem",
-   "zusammenfassung": "Der Haushaltsausschuss bewilligte am 16.12. 15 Projekte, darunter 75 Kampfpanzer Leopard 2 A8 und Artilleriemunition für über 8 Mrd. €. Rheinmetall verlor dennoch 5,2 %, TKMS gab nach einer Abstufung durch Citi um mehr als 5 % nach, und in den USA fiel Northrop um 2,5 %, weil Morgan Stanley das Kursziel von 765 auf 627 $ senkte.",
-   "stand": "2026-12-17"
+   "headline": "Rheinmetall ist mit rund 50 % Minus der schwächste DAX-Wert des Jahres",
+   "zusammenfassung": "Rheinmetall fiel am 17.12. um gut 1 % auf rund 782 € und liegt damit rund 62 % unter dem Rekord vom September 2025, obwohl Umsatz (8,4 Mrd. € nach neun Monaten) und operative Marge (14,1 %) weiter steigen. In den USA erhielten L3Harris, General Dynamics und Lockheed Martin in der Vorwoche Pentagon-Aufträge über mehr als 15 Mrd. $, die Kurse reagierten aber kaum.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Robotik",
-   "stimmung": "gemischt",
-   "headline": "Agility nennt Zeitplan für neuen Roboter, Teradyne springt mit den Chipwerten",
-   "zusammenfassung": "Agility Robotics will Digit 5 im 1. Halbjahr 2027 an erste Kunden geben und bis Ende 2027 allgemein anbieten; feste Bestellungen liegen bei über 300 Mio. $, sind aber an Meilensteine geknüpft. Die Aktie gab vor der Telefonkonferenz 4,1 % nach, während Teradyne um 9,1 % und Emerson um 4,4 % stiegen.",
-   "stand": "2026-12-17"
+   "stimmung": "positiv",
+   "headline": "Chip-Rally hebt Teradyne um 6 %, Siemens legt zu",
+   "zusammenfassung": "Teradyne stieg am 17.12. um 6,2 % auf rund 252 $, weil Testgeräte für KI-Chips gefragt sind und Berichte über mehr Chip-Exporte nach China den Sektor antrieben; der Umsatz war im 3. Quartal um 70 % auf 1,31 Mrd. $ gestiegen. Siemens gewann im Xetra-Handel gut 3 %, während Wells Fargo die Optimus-Pläne von Tesla bereits als im Kurs eingepreist sieht.",
+   "stand": "2026-12-18"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "negativ",
-   "headline": "Rocket Lab darf Iridium kaufen, Sorge vor Verwässerung drückt die Aktie",
-   "zusammenfassung": "Die US-Behörde FCC hat die rund 8 Mrd. $ schwere Übernahme freigegeben, der Abschluss wird schon für den 17.12. erwartet. Rocket Lab fiel am 16.12. um 5,7 % auf 53,79 $, weil Iridium-Aktionäre neben 27 $ in bar wegen des niedrigen Kurses die Höchstzahl neuer Aktien erhalten; auch Firefly (−5,2 %) und Redwire (−4,1 %) gaben nach.",
-   "stand": "2026-12-17"
+   "stimmung": "gemischt",
+   "headline": "SpaceX steigt nach Dementi zu KI-Chip-Bericht, Raumfahrt-Nebenwerte schwanken",
+   "zusammenfassung": "SpaceX schloss am 17.12. 3,5 % höher bei 152,41 $, nachdem Elon Musk einen Bericht über eine KI-Chip-Partnerschaft mit Broadcom zurückgewiesen hatte; seit dem Börsengang liegt die Aktie rund 5 % im Minus. Rocket Lab steigerte den Quartalsumsatz zuletzt auf 267,8 Mio. $ und gilt bei Berenberg wegen knapper Startkapazitäten als Top-Wert für 2027, während AST SpaceMobile und Planet Labs seit Jahresbeginn deutlich verloren haben.",
+   "stand": "2026-12-18"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "17.12.2026, 05:57 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "18.12.2026, 06:50 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

@@ -243,12 +243,12 @@
   {
    "symbol": "RGTI",
    "thema": "Quantencomputer",
-   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung stieg Rigetti am 3.12. um rund 16 %; am 15.12. folgte mit der Erholung der Quantenwerte ein Plus von rund 7 % auf 10,69 $. Rigetti baut supraleitende Quantenrechner.",
-   "risiko": "Kaum Umsatz, hohe Verluste und seit Jahresbeginn rund die Hälfte des Werts verloren; der Anstieg beruht auf Erwartungen, nicht auf neuen Aufträgen.",
+   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung stieg Rigetti am 3.12. um rund 16 %; am 17.12. legte die Aktie mit dem Techwerte-Rebound um rund 6 % auf gut 11 $ zu. Für das Gesamtjahr peilt Rigetti rund 20 Mio. $ Umsatz an, was von der Abnahme eines Systems durch das indische Forschungszentrum C-DAC im 4. Quartal abhängt.",
+   "risiko": "Der Umsatz im 3. Quartal sank um 27,5 % auf 1,41 Mio. $ und verfehlte die Erwartungen, die Verluste steigen; die Aktie hat seit Jahresbeginn rund die Hälfte verloren und hängt an der verzögerungsanfälligen C-DAC-Abnahme.",
    "quelle1_titel": "FinancialContent: Quantum stocks to watch as post-quantum cybersecurity gains attention",
    "quelle1_url": "https://www.financialcontent.com/article/abnewswire-2026-12-4-quantum-stocks-to-watch-zena-ionq-rgti-qbts-as-post-quantum-cybersecurity-gains-attention",
-   "quelle2_titel": "24/7 Wall St.: IonQ und Rigetti im Plus (15.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/15/ionq-gains-6-alongside-rigetti-but-is-still-down-33-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/"
+   "quelle2_titel": "24/7 Wall St.: Rigetti trotz 6 % Plus seit Jahresbeginn rund 50 % im Minus (17.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027"
   },
   {
    "symbol": "FFIV",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "17.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "18.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

@@ -1,0 +1,278 @@
+{
+ "symbol": "NVO",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens eine kleine Position: Die Zulassung der Kombi-Spritze Glemway am 17.12. ist ein Plus, war aber erwartet; sie nimmt bei gleichem Barpreis (299 $) wie Lillys Zepbound weniger ab als diese. Die Aktie ist billig (KGV rund 12), liegt aber unter einer fallenden 200-Tage-Linie, und ab 1. Januar sinken die US-Preise – die Prognose 2027 Anfang Februar ist der eigentliche Test.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 17.12.: 40,21 $, 5,5 % unter der fallenden 200-Tage-Linie (42,57 $, Steigung −0,7 %), knapp über der 50-Tage-Linie (39,97 $); 50-Tage-Linie unter 200-Tage-Linie. Nachbörslich nach der Zulassung +3,1 % auf 41,44 $ (Dow Jones über MarketScreener) – das wäre noch unter dem 60-Tage-Hoch 42,18 $. Wochentiefs leicht steigend (37,32 → 37,82 $), Tagestiefs nicht. Relative Stärke schwach (3 Monate −13,7 %, 10,5 Punkte hinter dem Sektor). Schwankung 27,8 % p. a., deutlich unter dem Jahresmittel 47,4 %.",
+   "quellen": [
+    "https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "KGV 10,95, Forward-KGV 12,22 (Dashboard) gegenüber einem Dashboard-Sektor-Median von 23,8 (Forward). Konsens-EPS 2027 rund 3,44 $ je ADR (Zacks, frühere Prüfung, ohne genaues Datum). Der Markt preist damit kaum Wachstum ein; das passt zum echten Risiko aus US-Preissenkungen ab 1.1.2027 (Wegovy-Listenpreis rund −50 %) und Wettbewerb. Fällt der Gewinn 2027 um 15 %, steigt das KGV auf rund 14 – immer noch günstig.",
+   "quellen": [
+    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 2026: Abnehm-Umsatz +22 %, Prognose 2026 dreimal angehoben, Free-Cashflow-Prognose 60–70 Mrd. DKK, Rückkauf bis 15 Mrd. DKK läuft (frühere Prüfung, Tier-3-Zusammenfassungen). Abzüge: hohe Pipeline-Abschreibungen (Q2 6,3, Q3 8,7 Mrd. DKK), Abhängigkeit von Semaglutid; Glemway enthält ebenfalls Semaglutid. Nettoverschuldung nicht primär geprüft (Lücke).",
+   "quellen": [
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+    "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Neu: FDA-Zulassung Glemway (CagriSema) am 17.12., US-Start Ende Dezember über Telemedizin, Anfang Januar in Apotheken; Barpreis 149 $ Einstieg, danach 299 $ – gleich wie Zepbound. Schwäche: In der direkten Vergleichsstudie nahm Glemway weniger ab als Zepbound (23 % vs. 25,5 %, Februar 2026); Lilly will Retatrutid Anfang 2027 einreichen. Bank of America seit 1.12. Underperform (Ziel 285 DKK). Konsens-EPS zuletzt leicht steigend (2027), 2026 leicht fallend. Short-Interest nicht gefunden.",
+   "quellen": [
+    "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+    "https://longbridge.com/en/news/309113283",
+    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html",
+    "https://www.biospace.com/drug-development/novos-cagrisema-falls-to-lillys-zepbound-in-daring-head-to-head-test",
+    "https://www.marketbeat.com/instant-alerts/analyst-novo-nordisk-as-nyse-nvo-downgraded-by-bank-of-america-to-underperform-2026-12-01/",
+    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Haupt-Gegenwind US-Preispolitik: Listenpreissenkungen ab 1.1.2027, Medicare-Preise, Preiskampf im Barverkauf (Glemway und Zepbound je 299 $). Patentabläufe für Semaglutid in Brasilien, Kanada, China. Währung: Die Krone ist an den Euro gekoppelt; über die B-Aktie in EUR handelbar, Dollar-Risiko der ADR gering. Wenig zinssensitiv.",
+   "quellen": [
+    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html",
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Zulassung ist erledigt. Marktstart der Wegovy-Pille in Dänemark am 21.12. ist nicht binär und umsatzmäßig klein. Der echte Test kommt mit Jahreszahlen und Prognose 2027 voraussichtlich Anfang Februar (Datum geschätzt): Am Prognosetag 2026 fiel die Aktie um 17 %. Ab Januar zeigen Wochenrezepte, ob Pille und Glemway die Preissenkung ausgleichen.",
+   "quellen": [
+    "https://www.euronews.com/2026/02/04/novo-nordisk-stock-sinks-by-17-after-bleak-2026-forecast"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Zulassung über Novo-Mitteilung (Tier 1), Preise über Bloomberg und NBC (Tier 2) bestätigt, Kursreaktion über Dow Jones. Schwach: Q3-Zahlen nur über Zusammenfassungen, Konsens ohne Datum, CNBC- und Investing-Seiten heute nicht abrufbar, stockanalysis gesperrt. Lücken: Nettoverschuldung, Short-Interest, Umsatzerwartungen für Glemway.",
+   "quellen": [
+    "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+    "https://longbridge.com/en/news/309113283",
+    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Novo hat mit Semaglutid (Ozempic, Wegovy, Wegovy-Pille) eine riesige Basis, verliert aber im Abnehmmarkt Anteile an Lilly, deren Mittel stärker wirken. Glemway erweitert das Angebot, ist aber nicht besser als Zepbound; Lillys Retatrutid (rund ein Viertel Gewichtsverlust) folgt 2027/28. Der Burggraben (Herstellung, Marktzugang) wird schmaler, weil Preise sinken und Patente in Schwellenländern auslaufen. In fünf Jahren entscheidet, ob Novo mit Pillen und neuen Wirkstoffen Menge gegen fallende Preise tauschen kann.",
+ "pre_mortem": [
+  "Prognose 2027 im Februar zeigt einen deutlichen Gewinnrückgang, weil die US-Preissenkung nicht durch Menge ausgeglichen wird",
+  "Glemway setzt sich gegen Zepbound nicht durch, Lilly gewinnt mit Foundayo (Pille) und Retatrutid weiter Anteile",
+  "Weitere Pipeline-Abschreibungen und eine erneute Prognosesenkung"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 mit stabilem oder steigendem bereinigtem Gewinn",
+  "Glemway und Wegovy-Pille gewinnen messbar Rezepte gegen Lilly",
+  "Keine weitere große Abschreibung"
+ ],
+ "gegenthese": "Bei einem KGV von rund 12, laufenden Rückkäufen und einer Dividende ist sehr viel Pessimismus eingepreist; schon ein stagnierender Gewinn rechtfertigt den Kurs. Mit Pille, Glemway und der ab 2027 billigeren Spritze hat Novo das breiteste Angebot, und niedrigere Preise können deutlich mehr Patienten bringen.",
+ "kill_kriterien": [
+  "Prognose 2027 (Anfang Februar) mit Rückgang des bereinigten operativen Gewinns zu konstanten Währungen um mehr als 10 % in der Mitte (eigene Schwelle)",
+  "Wochenschluss unter 37,30 $ (Wochentief 2.10.2026) → tiefere Tiefs",
+  "Deutlicher Verlust von Rezeptanteilen der Wegovy-Pille an Lillys Foundayo in den USA",
+  "Positiv-Kipp: Schluss über 42,60 $ (200-Tage-Linie) mit stabiler Prognose → Urteil neu prüfen"
+ ],
+ "bias_check": "Die gute Zulassungsnachricht und die niedrige Bewertung verleiten zu Optimismus; ich habe gegengehalten, dass Glemway erwartet war, im Direktvergleich unterlag und zum gleichen Preis wie Zepbound antritt. Die Punkte bleiben gegenüber der letzten Prüfung (55) fast gleich.",
+ "dividende": {
+  "hinweis": "Zwischendividende 3,75 DKK je Aktie (August 2026, 6-K Q2); Schlussdividende für 2026 wird im Februar beschlossen (Höhe offen). Dänische Quellensteuer 27 % (teilweise erstattbar, aufwendig). In den Szenarien nicht enthalten."
+ },
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "ADR an der NYSE; die B-Aktie ist in Kopenhagen und auf Xetra/Tradegate in EUR handelbar, Spread meist gering (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "naechstes_ereignis": {
+  "datum": "2027-02-04",
+  "typ": "Quartalszahlen",
+  "kurz": "Jahreszahlen + Prognose 2027 (geschätzt)",
+  "titel": "Novo Nordisk: Jahreszahlen 2026 und Prognose 2027 – Datum geschätzt nach Vorjahr (4.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 29.0,
+   "annahmen": {
+    "eps_ntm": 2.9,
+    "multiple": "KGV 10",
+    "umsatz_wachstum": "−8 % (Preissenkung nicht durch Menge ausgeglichen)",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "2,90 × 10 = 29,0 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Prognose 2027 mit deutlichem Gewinnrückgang, Lilly gewinnt weiter Anteile.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 46,
+   "kursziel": 42.9,
+   "annahmen": {
+    "eps_ntm": 3.3,
+    "multiple": "KGV 13",
+    "umsatz_wachstum": "−2 % bis 0 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "3,30 × 13 = 42,9 $",
+    "hinweis": "EPS leicht unter Konsens 2027 (3,44 $)",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Preissenkung wird über Menge, Pille und Glemway weitgehend aufgefangen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 58.4,
+   "annahmen": {
+    "eps_ntm": 3.65,
+    "multiple": "KGV 16",
+    "umsatz_wachstum": "+4 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "3,65 × 16 = 58,4 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Glemway und Pille starten stark, Prognose 2027 über Erwartung, Neubewertung.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+   "titel": "Novo Nordisk: FDA genehmigt Glemway (Unternehmensmitteilung, 17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Wöchentliche Kombi-Spritze aus Semaglutid und Cagrilintid zugelassen; 22,7 % Gewichtsverlust in REDEFINE 1, US-Start Anfang Januar 2027.",
+   "gegenargument": "Die 22,7 % gelten für die Wirksamkeitsschätzung; im Direktvergleich lag Zepbound vorn."
+  },
+  {
+   "url": "https://longbridge.com/en/news/309113283",
+   "titel": "Bloomberg (über Longbridge): Novo erhält Zulassung für Glemway (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Barpreis 149 $ zum Einstieg, dann 299 $; nachbörslich +1,3 %; das Ziel von 25 % Gewichtsverlust wurde nie erreicht; Lilly will Retatrutid Anfang 2027 einreichen.",
+   "gegenargument": "Ein niedriger Barpreis kann mehr Selbstzahler bringen; der Versicherungspreis ist noch offen."
+  },
+  {
+   "url": "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html",
+   "titel": "NBC News (über Yahoo): FDA genehmigt Kombi-Abnehmmittel von Novo (17.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "92 % der Nutzer melden Nebenwirkungen, rund 43 % der Höchstdosis-Nutzer endeten auf niedrigerer Dosis; Barpreis 299 $ wie Zepbound.",
+   "gegenargument": "Nebenwirkungsraten ähnlich wie bei Semaglutid allein; Verträglichkeit kein klarer Nachteil."
+  },
+  {
+   "url": "https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d",
+   "titel": "Dow Jones (über MarketScreener): Novo-Aktie steigt nach Zulassung (17.12.2026, 18:04 ET)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "ADR nachbörslich +3,1 % auf 41,44 $, seit Jahresbeginn −21 %.",
+   "gegenargument": "Nachbörsliche Kurse sind dünn gehandelt und können sich am Folgetag umkehren."
+  },
+  {
+   "url": "https://cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+   "titel": "CNBC: FDA genehmigt Novos Spritze Glemway (17.12.2026, Dashboard-News) – Seite nicht abrufbar, nur Schlagzeile",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Meldet die Zulassung; Inhalt über Novo-Mitteilung und Bloomberg bestätigt.",
+   "gegenargument": "Artikeltext nicht gelesen; Details (Analystenstimmen) unbekannt."
+  },
+  {
+   "url": "https://www.biospace.com/drug-development/novos-cagrisema-falls-to-lillys-zepbound-in-daring-head-to-head-test",
+   "titel": "BioSpace: CagriSema unterliegt Zepbound im Direktvergleich (23.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "REDEFINE 4: 23 % vs. 25,5 % Gewichtsverlust nach 84 Wochen, Nicht-Unterlegenheit verfehlt; Aktie damals −15 %.",
+   "gegenargument": "Studienunterschiede schrumpfen im Alltag; Ärzte entscheiden auch nach Preis und Verträglichkeit."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-novo-nordisk-as-nyse-nvo-downgraded-by-bank-of-america-to-underperform-2026-12-01/",
+   "titel": "MarketBeat: Bank of America stuft Novo auf Underperform (1.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Abstufung auf Underperform, Kursziel 285 DKK wegen schwer prognostizierbarem Wachstum und Preisunsicherheit.",
+   "gegenargument": "Der Kurs liegt bereits auf diesem Niveau; einzelne Abstufungen am Tief sind oft spät."
+  },
+  {
+   "url": "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
+   "titel": "Zacks: Novos Ausblick 2027 (Datum unklar, frühere Prüfung)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS 2027 3,44 $ (60 Tage leicht steigend), Forward-KGV 12,1 vs. 19,3 in der Branche.",
+   "gegenargument": "Konsens vor der Preissenkung könnte zu hoch sein; ohne Datum."
+  },
+  {
+   "url": "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
+   "titel": "Finviz/Reuters: Novo hebt Prognose 2026 an (4.11.2026) – frühere Prüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Abnehm-Umsatz +22 %, Prognose 2026 −2 % bis +2 %, Free Cashflow 60–70 Mrd. DKK, US-Listenpreissenkung ab 1.1.2027.",
+   "gegenargument": "Sekundärzusammenfassung; berichteter Gewinn wegen Abschreibungen schwächer."
+  },
+  {
+   "url": "https://www.euronews.com/2026/02/04/novo-nordisk-stock-sinks-by-17-after-bleak-2026-forecast",
+   "titel": "Euronews: Novo-Aktie −17 % nach trüber Prognose 2026 (4.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Am Prognosetag 2026 fiel die Aktie um 17 % – Hinweis auf das Risiko im Februar 2027.",
+   "gegenargument": "Die Erwartungen sind heute deutlich niedriger als vor einem Jahr."
+  }
+ ],
+ "negativ_suche": [
+  "Novo Nordisk downgrade OR \"price target cut\" December 2026",
+  "CagriSema REDEFINE 4 tirzepatide head-to-head result 2026 Novo shares"
+ ],
+ "selbstkritik": "Umsatzerwartungen für Glemway habe ich nicht gefunden, der Konsens 2027 ist alt und ohne Datum. Die Nettoverschuldung bleibt eine Lücke. Das Datum der Jahreszahlen ist nach dem Vorjahr geschätzt."
+}

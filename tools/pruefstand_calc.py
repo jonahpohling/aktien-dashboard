@@ -515,7 +515,10 @@ def waehle_ereignis(a, b, heute):
     else:
         b = None
     if a and b:
-        return a if d(a["datum"]) <= d(b["datum"]) else b
+        if d(a["datum"]) == d(b["datum"]):
+            # gleiches Ereignis aus termine.json und Claude-Eingabe: Binär-Markierung übernehmen
+            return dict(a, binaer=bool(a.get("binaer") or b.get("binaer")))
+        return a if d(a["datum"]) < d(b["datum"]) else b
     return a or b
 
 

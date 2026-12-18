@@ -1,0 +1,251 @@
+{
+ "symbol": "SPCX",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Noch nicht kaufen: SpaceX kostet rund das 40-Fache des Jahresumsatzes, und für KI-Chips laufen zusätzlich rund 44 Mrd. $ teure Leasing-Schulden außerhalb der Bilanz. Am Sonntag (20.12.) startet die Starship-Rakete zu einem riskanten Testflug – am Montag kann der Kurs deshalb stark schwanken.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 17.12.: 152,41 $ (+3,5 %, trotz Musks Dementi am Vorabend). Über der 50-Tage-Linie (142,16 $), höhere Tagestiefs (125,81 → 128,20 $), seit dem 7.12. rund +19 %. Nächster Widerstand ist das Wochenhoch vom 9.10. (162,57 $), das Rekordhoch (225,64 $) liegt 32 % höher. Eine 200-Tage-Linie gibt es seit dem Börsengang im Juni nicht; Wochentiefs sinken (148,68 → 127,79 $). Schwankung 63 % im Jahr.",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "Börsenwert rund 2,07 Bio. $ (Dashboard): etwa das 42-Fache des Umsatzes 2026 (Konsens rund 49 Mrd. $, frühere Prüfung) und Forward-KGV 49. Selbst die Firmenprognose für Q1 2027 (33–37 Mrd. $ Umsatz) ergibt hochgerechnet nur rund 140 Mrd. $ im Jahr, also rund das 15-Fache. Dazu kommt Leasing für KI-Chips von bis zu rund 44 Mrd. $ außerhalb der Bilanz, das den Unternehmenswert faktisch erhöht. Der Durchschnitt der Analystenziele (rund 252 $) stammt überwiegend von Konsortialbanken.",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
+    "https://www.tikr.com/blog/lenders-fear-spacex-could-shoot-the-valuable-chips-into-space-spacex-sinks-after-its-32-billion-debt-sale",
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "begruendung": "10-Q (30.9.): 89,9 Mrd. $ Cash und Wertpapiere gegen 38,0 Mrd. $ Schulden. In neun Monaten 13,1 Mrd. $ operativer Mittelzufluss gegen 48,1 Mrd. $ Investitionen; für Q4 sind 35–40 Mrd. $ Investitionen angekündigt. Neu eingerechnet: Die im November platzierte Chip-Finanzierung (32 Mrd. $ Anleihen, Paket insgesamt rund 44 Mrd. $; größte Tranche mit 8,26 % Rendite) läuft über eine Leasing-Gesellschaft und steht nicht als Schuld in der Bilanz. Zwei Kunden brachten 51 % des Q3-Umsatzes.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+    "https://www.tikr.com/blog/lenders-fear-spacex-could-shoot-the-valuable-chips-into-space-spacex-sinks-after-its-32-billion-debt-sale"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Reuters meldete am 16.12. einen eigenen KI-Chip mit Broadcom (Produktion frühestens Mitte 2028); Musk schrieb nur ‚Not true‘, ohne zu sagen, welcher Teil falsch ist. Für SpaceX inhaltlich wenig relevant, zeigt aber erneut, wie schwer Firmenaussagen zu prüfen sind. UBS bestätigte am 16.12. Kaufen; Ziel-Durchschnitt 252 $ (42 Analysten, Spanne 70–800 $), BNP Paribas weiter 100 $. Goldman lockert eine Sperrklausel ab 18.12. nur für Musks Aktiengeschenke an Kinderkonten, kein Verkauf. Schätzungsänderungen nicht belegt → ‚gemischt‘.",
+   "quellen": [
+    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
+    "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
+    "https://www.marketbeat.com/instant-alerts/analyst-spacex-nasdaq-spcx-stock-picked-up-by-analysts-at-td-cowen-2026-12-15/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Über die Hälfte des Umsatzes kommt aus KI-Rechenzentren; die Finanzierung solcher Projekte zweifelt der Markt seit November an (Nvidia-Einbruch am 20.11., SpaceX damals −7,7 %). Teure Schulden (8,26 %) machen die Aktie zinsempfindlich; Euro-Anleger tragen das Dollar-Risiko; starke politische Verflechtung des Gründers.",
+   "quellen": [
+    "https://www.tikr.com/blog/lenders-fear-spacex-could-shoot-the-valuable-chips-into-space-spacex-sinks-after-its-32-billion-debt-sale"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Starship-Flug 16 am Sonntag, 20.12., 22:00 Uhr MEZ (Ausweichtermine 21./22.12., danach 4.1.), FAA-Genehmigung liegt vor. Erstmals 24 Starlink-V3-Satelliten und Fangversuch beider Stufen am Turm – binär, Reaktion am Montag. Zwei Handelstage nach den Q4-Zahlen (Termin offen) werden weitere rund 352 Mio. Aktien frei, am 12.6.2027 Musks 6,4 Mrd. Aktien.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz",
+    "https://www.webull.com/news/15414125170107392"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Bilanz und Kunden aus dem 10-Q (frühere Prüfung), Flug, Dementi und Kurse aus mehreren unabhängigen Berichten, Sperrfristen aus einem Reuters-basierten Bericht. Schwach: nur sechs Monate Kurshistorie, Umsatzkonsens 2027 unklar, Bedingungen der Leasing-Finanzierung nur aus einem Sekundärbericht, Termin der Q4-Zahlen unbekannt. Der Dashboard-Artikel von fool.com war für mich nicht abrufbar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
+    "https://www.tikr.com/blog/lenders-fear-spacex-could-shoot-the-valuable-chips-into-space-spacex-sinks-after-its-32-billion-debt-sale"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "SpaceX hat bei Raketenstarts und Satelliten-Internet (Starlink) einen echten, breiter werdenden Burggraben durch Wiederverwendbarkeit und Größe; gelingt Starship, sinken die Startkosten weiter. Das Wachstum kommt aber inzwischen vor allem aus KI-Rechenzentren, wo kein Vorteil gegenüber Hyperscalern erkennbar ist und viel an wenigen Kunden hängt. Ob sich Investitionen von 35–40 Mrd. $ pro Quartal plus teures Chip-Leasing verzinsen, entscheidet die nächsten fünf Jahre.",
+ "pre_mortem": [
+  "KI-Nachfrage kühlt ab oder einer der zwei Großkunden kündigt – die Umsatzprognose für 2027 bricht weg, während Investitionen und Leasingraten bleiben.",
+  "Freigegebene Altaktien (nach Q4- und Q1-Zahlen, März, Mai, Juni 2027 mit Musks Paket) drücken den Kurs dauerhaft.",
+  "Starship-Rückschlag verzögert Starlink V3 und den Kostenvorteil; gleichzeitig muss teure neue Finanzierung aufgenommen werden."
+ ],
+ "bull_bedingungen": [
+  "Q1-2027-Umsatz am oberen Ende von 33–37 Mrd. $ und 2027 nahe oder über dem Konsens",
+  "KI-Kunden verlängern und verbreitern ihre Verträge",
+  "Starship fliegt regelmäßig und bringt Starlink V3 in Serie ins All",
+  "Investitionen beginnen Cashflow zu bringen, ohne neue Kapitalerhöhung"
+ ],
+ "gegenthese": "SpaceX hat netto über 50 Mrd. $ Cash, verdient operativ Geld und wächst um über 100 %. Der Verkaufsdruck nach den Freigaben im Dezember blieb aus, und ein gelungener Doppelfang am Sonntag wäre ein technischer Meilenstein, den kein Konkurrent erreicht.",
+ "kill_kriterien": [
+  "Zwei Schlusskurse über 162,57 $ (Wochenhoch vom 9.10.) nach erfolgreichem Starship-Flug → Urteil überprüfen",
+  "Schlusskurs unter 142 $ (50-Tage-Linie) → Erholung gebrochen; unter 125,81 $ → neuer Abwärtstrend",
+  "Q4-Zahlen bestätigen 33–37 Mrd. $ Umsatz für Q1 2027 und der Geldabfluss sinkt → Neubewertung nach oben",
+  "Verlust eines der zwei Großkunden oder neue Kapitalerhöhung → noch negativer"
+ ],
+ "bias_check": "Der Kursanstieg trotz Dementi und die Faszination für Starship erzeugen Kaufdruck. Ich habe das Chip-Leasing außerhalb der Bilanz neu als Belastung eingerechnet, das Dementi aber nicht negativ gewertet, weil der Bericht SpaceX kaum betrifft.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Auf deutschen Plätzen (u. a. Tradegate, L&S) nicht geprüft; bei sehr großem Handelsvolumen in den USA Spread vermutlich gering, außerhalb der US-Handelszeiten (15:30–22:00) breiter – besonders nach dem Starship-Wochenende.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 33.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 110,
+    "multiple": "EV/Umsatz 5",
+    "nettofinanzen_mrd": -100,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 % ggü. ~13,58 Mrd. (Börsenwert ÷ Kurs)",
+    "rechnung": "110 × 5 = 550 − 100 Nettoschulden inkl. Leasing = 450 Mrd. $ / 13,85 Mrd. Aktien ≈ 33 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "KI-Großkunde springt ab, Rechenzentren unterausgelastet, Leasingraten und teure Schulden belasten.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 70.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 140,
+    "multiple": "EV/Umsatz 7,5",
+    "nettofinanzen_mrd": -80,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "140 × 7,5 = 1.050 − 80 = 970 Mrd. $ / 13,85 ≈ 70 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Umsatz nur auf Höhe der hochgerechneten Q1-Prognose; der Markt hält die Investitionen für zu teuer.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 44,
+   "kursziel": 145.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 160,
+    "multiple": "EV/Umsatz 13",
+    "nettofinanzen_mrd": -70,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "160 × 13 = 2.080 − 70 = 2.010 Mrd. $ / 13,85 ≈ 145 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Umsatz etwas unter Konsens, Bewertung bleibt hoch; aus dem Geldpolster werden inklusive Leasing Nettoschulden.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 230.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 185,
+    "multiple": "EV/Umsatz 17,5",
+    "nettofinanzen_mrd": -50,
+    "aktien_mrd": 13.85,
+    "verwaesserung": "+2 %",
+    "rechnung": "185 × 17,5 = 3.237 − 50 = 3.187 Mrd. $ / 13,85 ≈ 230 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Konsens übertroffen, KI und Starlink wachsen weiter, Starship senkt die Kosten deutlich.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
+   "titel": "FinanceFeeds: SpaceX 147 $, Musk dementiert Broadcom-Bericht (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Reuters-Bericht über einen Broadcom-Chip, Musks knappes Dementi, Lockerung einer Sperrklausel nur für Aktiengeschenke, Analystendurchschnitt 252 $, Flug 16 am 20.12.",
+   "gegenargument": "Portal mit Broker-Werbung; die Kernfakten werden aber von anderen Quellen gestützt."
+  },
+  {
+   "url": "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
+   "titel": "StockAnalysis: Musk dementiert SpaceX-Broadcom-Chipbericht (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Reuters (zwei Insider) meldet einen KI-Chip mit Broadcom ab Mitte 2028; Musk nennt das ‚Not true‘; SpaceX schloss am 16.12. bei 147,21 $.",
+   "gegenargument": "Selbst wenn der Bericht stimmt, betrifft er Kosten ab 2028 und ändert kurzfristig nichts; der Kurs stieg am 17.12. sogar."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz",
+   "titel": "Stocktwits: FAA genehmigt Starship-Flug 16 mit Doppelfang (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "FAA-Lizenz für einen Start; Fenster 20.12., 16:00 Uhr ET, Ausweichtermine 21./22.12.; 24 Starlink-V3-Satelliten; Fang beider Stufen geplant.",
+   "gegenargument": "Starttermine verschieben sich oft; ein Fehlschlag bei einem Testflug ist bei SpaceX schon mehrfach ohne langfristigen Schaden geblieben."
+  },
+  {
+   "url": "https://www.tikr.com/blog/lenders-fear-spacex-could-shoot-the-valuable-chips-into-space-spacex-sinks-after-its-32-billion-debt-sale",
+   "titel": "TIKR: SpaceX fällt nach 32-Mrd.-$-Anleihe für KI-Chips (21.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Chip-Finanzierung über eine Leasing-Gesellschaft (rund 44 Mrd. $ gesamt, Haupttranche 8,26 %), nicht in der Bilanz; FT berichtet über Sorgen der Geldgeber.",
+   "gegenargument": "Leasing ist üblich und hält Kapital frei; die Chips dienen bereits vertraglich gebundenen KI-Kunden."
+  },
+  {
+   "url": "https://www.webull.com/news/15414125170107392",
+   "titel": "Motley Fool via Webull: Zeitplan der SpaceX-Sperrfristen (Oktober 2026, nach Reuters) – aus der Prüfung vom 9.12., heute erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nach den Q4-Zahlen werden 352 Mio., am 18.3. 176 Mio. und am 12.6.2027 Musks 6,4 Mrd. Aktien frei.",
+   "gegenargument": "Frühere Freigaben lösten keine Verkaufswelle aus; Musk hat kein Verkaufsinteresse signalisiert."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+   "titel": "SpaceX Form 10-Q, Quartal bis 30.9.2026 (SEC) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "89,9 Mrd. $ liquide Mittel gegen 38,0 Mrd. $ Schulden; Investitionen 48,1 Mrd. $ in neun Monaten; zwei Kunden mit 51 % des Q3-Umsatzes.",
+   "gegenargument": "Die hohen Investitionen können sich auszahlen; das KI-Segment ist operativ erstmals im Plus."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-spacex-nasdaq-spcx-stock-picked-up-by-analysts-at-td-cowen-2026-12-15/",
+   "titel": "MarketBeat: TD Cowen startet SpaceX, BNP mit 100 $ (15.12.2026) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Überwiegend Kaufempfehlungen, Durchschnitt rund 245 $; BNP Paribas Untergewichten mit 100 $.",
+   "gegenargument": "Viele Banken verdienen an SpaceX-Kapitalmaßnahmen; hohe Ziele sind vorsichtig zu lesen."
+  }
+ ],
+ "negativ_suche": [
+  "SpaceX SPCX downgrade OR \"price target cut\" OR \"debt offering\" OR lawsuit December 2026",
+  "SpaceX SPCX lock-up expiration fourth quarter earnings shares released date 2027",
+  "SpaceX Broadcom custom AI chip report Musk denies stock"
+ ],
+ "selbstkritik": "Den Dashboard-Artikel von fool.com zum 17.12. konnte ich nicht öffnen; die Kursreaktion (+3,5 %) stammt aus den Dashboard-Daten. Die Leasing-Finanzierung kenne ich nur aus einem Sekundärbericht; wie viel davon SpaceX tatsächlich als Verpflichtung trägt, ist unklar, die Nettofinanzen in den Szenarien sind grobe Annahmen. Der Umsatz 2027 stützt sich auf eine Quartalsprognose und einen unklaren Konsens."
+}

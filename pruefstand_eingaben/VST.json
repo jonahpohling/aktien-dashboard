@@ -1,0 +1,279 @@
+{
+ "symbol": "VST",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen, auch wenn das Signal ‚Einstieg denkbar‘ zeigt: Vistra ist günstig bewertet, aber die Gewinnschätzungen der Analysten sinken, die Aktie liegt unter der fallenden 200-Tage-Linie, und gleich zwei Ereignisse stehen an – das Ergebnis der Kraftwerks-Auktion des Netzbetreibers PJM am 22.12. (Vistra bekam dort zuletzt rund 1,3 Mrd. $ im Jahr) und der Amtsantritt der texanischen Gouverneurin am 19.1., die neue Rechenzentren stoppen will.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 17.12.: 135,50 $ (+4,0 %, GuruFocus), 8,4 % unter der fallenden 200-Tage-Linie (147,87 $, Steigung −2,9 %) und knapp unter der 50-Tage-Linie (135,69 $); Todeskreuz besteht. Nach dem Tief vom 20.11. (115,25 $) Erholung, die Tagestiefe fallen aber wieder (129,05 → 125,45 $). Schwankung 69 % im Jahr gegen 45,5 % im Jahresmittel – Warnsignal. Erster Widerstand 137,04 $.",
+   "quellen": [
+    "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "Forward-KGV 14,7 (Dashboard) gegen Sektor-Median 19,8; auf den Konsens 2027 von 9,82 $ (TIKR 9./15.12.) sind es 13,8, auf 2028 (11,11 $) 12,2. Prognose 2027: 7,7–8,5 Mrd. $ bereinigtes EBITDA und 4,3–5,1 Mrd. $ freier Cashflow vor Wachstum (8-K Q3), grob 10 % des Börsenwerts. Zyklus-Falle: ein Teil der Gewinne stammt aus hohen texanischen Strompreisen.",
+   "quellen": [
+    "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "8-K Q3: bereinigtes EBITDA 2,38 Mrd. $ (Vorjahr 1,58 Mrd. $), Erzeugung 2027 zu ~98 % abgesichert, 2028 zu ~78 %. Seit Nov. 2021 rund 6,7 Mrd. $ Aktien zurückgekauft, noch ~2,5 Mrd. $ bis 2028 (TIKR via Yahoo 15.12.). Abzüge: Schulden 21,1 Mrd. $, Nettoverschuldung/EBITDA ~2,8 (Trefis, frühere Prüfung), Cogentrix erhöht den Gas-Anteil. Fälligkeiten nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
+    "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
+    "https://www.trefis.com/stock/vst/articles/625559/vistra-stocks-21-billion-debt-should-holders-worry/2026-11-17"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Negativ: Konsens-Gewinn je Aktie 2027 von 10,37 $ (Ende Okt.) auf 9,82 $ gesunken, 2028 von 11,78 $ auf 11,11 $ (TIKR 9.12.); Konsensziel 197 $ nach 231 $ vor einem Jahr. Wells Fargo hielt am 11.12. 198 $ (nach 212 $), BMO senkte am 4.12. auf 190 $, Jefferies hob am 8.12. leicht auf 166 $. Insider verkauften in 12 Monaten für 27,5 Mio. $ und kauften für 1,2 Mio. $ (GuruFocus, nicht über Form 4 geprüft). Short-Interest 2,7 % (30.11., frühere Prüfung). Positiv nur der Westtexas-Vertrag vom 2.12.",
+   "quellen": [
+    "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
+    "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside",
+    "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued",
+    "https://www.marketbeat.com/stocks/NYSE/VST/short-interest/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Leicht besser: Die texanische Netzaufsicht ERCOT strich bei ihrer Prüfung nur 18 geplante Großverbraucher mit ~11,2 GW und ließ 344 mit ~180 GW zu (10.12., via TIKR/Yahoo). Die neue Gouverneurin Hinojosa hat aber ein Moratorium für neue Genehmigungen angekündigt (Newsweek 6.11.), Amtsantritt 19.1.; Bestandsanlagen wären laut Ankündigung nicht betroffen. Im PJM-Gebiet laufen Beschwerden gegen die hohen Kapazitätspreise. Dollar-Risiko bei EUR/USD 1,0732.",
+   "quellen": [
+    "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
+    "https://newsweek.com/texas-hits-brakes-on-data-centers-and-elon-musks-plans-12675796",
+    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Binäres Ereignis in 3 Handelstagen: PJM veröffentlicht am 22.12. nach US-Börsenschluss das Ergebnis der Auktion 2029/30 (PJM, Tier 1). Vistra erhielt in der Vorauktion 10.924 MW zu 325 $ je MW und Tag (8-K vom 14.7.), nach eigener Rechnung rund 1,3 Mrd. $ im Jahr. Erwartet wird der Höchstpreis; ein Ergebnis darunter wäre ein Rückschlag. Danach am 19.1. Amtsantritt der Gouverneurin, Q4-Zahlen voraussichtlich Ende Februar (nicht bestätigt).",
+   "quellen": [
+    "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
+    "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
+    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Zahlen und Absicherung aus dem 8-K Q3, PJM-Menge aus dem 8-K vom Juli, Auktionstermin bei PJM (alle Tier 1). Revisionen, Kursziele und Texas-Politik nur über TIKR, GuruFocus und Newsweek. Lücken: Fälligkeiten, Insider im Original, aktuelles Short-Interest, konkreter Gesetzesplan in Texas.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
+    "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
+    "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Vistra verbindet eine große, kostengünstige Kraftwerksflotte in Texas und im PJM-Gebiet (Gas plus die Kernkraftwerke von Energy Harbor und Comanche Peak) mit einem starken Endkundengeschäft; die hohe Absicherung macht die nächsten zwei Jahre gut planbar, und die Rückkäufe senken die Aktienzahl stetig. Ein Burggraben besteht vor allem in den Kernkraftwerken; das Gasgeschäft bleibt zyklisch. In fünf Jahren entscheidet, ob Rechenzentren in Texas trotz Politikwechsel kommen und ob die Kapazitätspreise im PJM-Gebiet hoch bleiben.",
+ "pre_mortem": [
+  "Die Gouverneurin setzt ein Moratorium durch, KI-Projekte in Texas werden abgesagt, die Terminpreise in ERCOT fallen und der Markt bewertet Vistra wieder mit KGV 8 wie 2022",
+  "Die PJM-Auktion räumt deutlich unter dem Deckel oder eine Reform senkt die Kapazitätspreise ab 2029",
+  "Die Gewinnschätzungen fallen weiter, die Prognose 2027 wird im Februar gesenkt"
+ ],
+ "bull_bedingungen": [
+  "Kein wirksames Moratorium in Texas",
+  "PJM-Auktion am Höchstpreis ohne Eingriff der Aufsicht",
+  "Prognose 2027 am oberen Ende (8,5 Mrd. $ EBITDA) und neue Großverträge, etwa für Comanche Peak",
+  "Rückkehr der KI-Strom-Begeisterung (KGV um 19)"
+ ],
+ "gegenthese": "Mit einem KGV von rund 14 auf die Gewinne 2027, fast vollständig verkauftem Strom für 2027 und rund 10 % freiem Cashflow-Ertrag ist viel Schlechtes eingepreist. Die ERCOT-Prüfung hat 94 % der geplanten Großverbraucher bestätigt; schon kleine gute Nachrichten können die Aktie schnell zur 200-Tage-Linie treiben.",
+ "kill_kriterien": [
+  "Schlusskurs unter 110 $ (52-Wochen-Tief 110,89 $) → Abwärtstrend bestätigt",
+  "PJM-Auktion 2029/30 klar unter dem Höchstpreis von 337,83 $ je MW und Tag",
+  "Wirksames Rechenzentrums-Moratorium in Texas nach dem 19.1. oder Senkung der EBITDA-Prognose 2027 unter 7,7 Mrd. $",
+  "Für ein besseres Urteil: Wochenschluss über 149 $ (200-Tage-Linie und Wochenhoch 4.9.) und steigende Schätzungen"
+ ],
+ "bias_check": "Die niedrige Bewertung verführt dazu, die sinkenden Schätzungen zu übersehen. Der Punktverlust gegenüber gestern stammt aus dem nun bei PJM bestätigten Auktionstermin und den gemessenen Revisionen, nicht aus Stimmung.",
+ "dividende": "Ziel laut Call mindestens 300 Mio. $ Dividende pro Jahr; bei ~339 Mio. Aktien rund 0,89 $ je Aktie bzw. ~0,7 % Rendite (eigene Rechnung aus früherer Prüfung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)",
+ "naechstes_ereignis": {
+  "datum": "2026-12-22",
+  "typ": "Auktionsergebnis",
+  "titel": "PJM veröffentlicht Ergebnis der Kapazitätsauktion 2029/30 nach US-Börsenschluss (Vistra: 10.924 MW in der Vorauktion); danach 19.1. Amtsantritt Gouverneurin Texas",
+  "binaer": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 60,
+   "annahmen": {
+    "eps": "2028e 7,5 $",
+    "multiple": "KGV 8 (Niveau 2022/23)",
+    "umsatz": "Texas-Moratorium, fallende ERCOT-Terminpreise, PJM-Preise unter Deckel",
+    "verwaesserung": "keine; Rückkäufe gebremst, ~330 Mio. Aktien",
+    "nettoverschuldung": "~20–21 Mrd. $, im KGV-Ansatz enthalten",
+    "rechnung": "7,5 × 8 = 60 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Wirksame Beschränkungen in Texas plus schwächere Kapazitätspreise; Markt preist Vistra als reinen Zykliker.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 142,
+   "annahmen": {
+    "eps": "2028e 10,5 $ (unter Konsens 11,11 $)",
+    "multiple": "KGV 13,5 (heute ~13,8 auf 2027)",
+    "umsatz": "EBITDA 2027 ~8,1 Mrd. $ (Prognosemitte)",
+    "verwaesserung": "keine; ~320 Mio. Aktien nach Rückkäufen",
+    "nettoverschuldung": "~2,8 × EBITDA, im KGV-Ansatz enthalten",
+    "rechnung": "10,5 × 13,5 ≈ 142 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Auktion wie erwartet, Texas-Politik bleibt unklar ohne harte Eingriffe, Prognose bestätigt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 211,
+   "annahmen": {
+    "eps": "2028e 11,1 $ (Konsens)",
+    "multiple": "KGV 19 (Sektor-Median Forward)",
+    "umsatz": "EBITDA 2027 am oberen Ende, neue Großverträge",
+    "verwaesserung": "keine; ~315 Mio. Aktien",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "rechnung": "11,1 × 19 ≈ 211 $",
+    "eurusd": 1.0732
+   },
+   "ausloeser": "Kein Moratorium, PJM-Höchstpreis, KI-Strom-Story kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
+   "titel": "PJM Inside Lines: Capacity auction for 2029/2030 delivery year opens (9.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ergebnis der Auktion 2029/30 am 22.12. nach 16 Uhr Ostküstenzeit.",
+   "gegenargument": "Nur Termin, keine Preisaussage."
+  },
+  {
+   "url": "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
+   "titel": "Vistra 8-K: Ergebnis PJM-Auktion 2028/29 (14.7.2026, über Boardroom Alpha)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "10.924 MW zu 325 $ je MW und Tag in allen Zonen.",
+   "gegenargument": "Wiedergabe über ein Portal; Umsatz von ~1,3 Mrd. $/Jahr ist eigene Rechnung."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
+   "titel": "Vistra 8-K: Ergebnisse Q3 2026 (6.11.2026) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "EBITDA Q3 2,38 Mrd. $, Prognose 2027 7,7–8,5 Mrd. $, 98 % der Erzeugung 2027 abgesichert.",
+   "gegenargument": "Prognosen sind Unternehmensaussagen; die Politik kann 2028 treffen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
+   "titel": "TIKR: Vistra has lost its spark – Jefferies (9.12., aktualisiert 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsens-EPS 2027 9,82 $ (Okt. 10,37 $), 2028 11,11 $ (Okt. 11,78 $); Jefferies Ziel 166 $ (Buy).",
+   "gegenargument": "Bereinigte Konsenswerte eines Datenanbieters; Rückgang könnte teils auf Zinsen aus dem Cogentrix-Kauf zurückgehen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside",
+   "titel": "TIKR: Vistra can't shake its 2026 slump – Wells Fargo (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo hält 198 $ (nach 212 $), Konsensziel 197 $ nach 231 $.",
+   "gegenargument": "Kursziele hinken dem Kurs hinterher und sind ein schwaches Signal."
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
+   "titel": "Yahoo Finance/TIKR: Vistra is down 23% in 2026. Texas just cut 11 GW (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "ERCOT strich 18 Großverbraucher (~11,2 GW), 344 (~180 GW) bleiben; Prüfung durch Aufsicht am 17.12.",
+   "gegenargument": "Die bestätigte Warteschlange übersteigt die heutige Spitzenlast weit; vieles bleibt spekulativ."
+  },
+  {
+   "url": "https://newsweek.com/texas-hits-brakes-on-data-centers-and-elon-musks-plans-12675796",
+   "titel": "Newsweek: Texas hits brakes on data centers (6.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Hinojosa kündigte ein Moratorium für neue Genehmigungen an, bis das Parlament Schutzregeln beschließt; Bestandsanlagen nicht betroffen.",
+   "gegenargument": "Wahlversprechen; Umsetzung braucht Behörden oder das Parlament."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued",
+   "titel": "GuruFocus: Vistra (VST) up 4.0% and still undervalued (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 135,50 $ (+4,0 %); Insider in 12 Monaten netto Verkäufer (27,5 Mio. $ verkauft, 1,2 Mio. $ gekauft).",
+   "gegenargument": "Bewertungsmodell des Anbieters; Insiderverkäufe können planmäßig sein."
+  },
+  {
+   "url": "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
+   "titel": "Pennsylvania Capital-Star: Decision to let PJM power auction proceed (14.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "FERC ließ die Auktion trotz Einwänden von Verbraucheranwälten laufen; Ergebnis 22.12.",
+   "gegenargument": "Wirkung auf Vistra nicht analysiert."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/VST/short-interest/",
+   "titel": "MarketBeat: VST Short Interest (Stichtag 30.11.2026) – aus früherer Prüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "2,7 % des Streubesitzes leerverkauft, 1,9 Tage.",
+   "gegenargument": "Niedrig, daher kaum Kursrisiko durch Eindeckungen."
+  }
+ ],
+ "negativ_suche": [
+  "Vistra downgrade OR \"short seller\" OR lawsuit OR \"price target\" December 2026",
+  "Hinojosa data center moratorium Texas legislature December 2026 Vistra"
+ ],
+ "selbstkritik": "Mit 49 Punkten knapp unter der Grenze; der Punktverlust kommt vor allem vom kurzfristigen Auktionstermin. Nach dem 22.12. kann das Urteil wieder auf ‚eingeschränkt‘ steigen. Die Revisionen stammen nur aus TIKR; ob die Senkung operativ oder buchhalterisch (Zinsen, Abschreibungen aus Cogentrix) ist, habe ich nicht geprüft. Den Anteil des PJM-Gebiets an Vistras Gewinn kenne ich nicht genau."
+}
