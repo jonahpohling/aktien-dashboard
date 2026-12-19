@@ -3,11 +3,11 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht voll kaufen: Gilead ist solide und nach dem Rückgang fairer bewertet, aber am 23.12. (in 3 Handelstagen) entscheidet die US-Behörde FDA über die Krebs-Zelltherapie Anito-cel. Für den Umsatz ist sie anfangs klein (rund 1 % im Jahr 2027), für das Vertrauen in die 7,8-Mrd.-$-Übernahme aber wichtig – vorher höchstens eine halbe Position.",
+ "urteil_kurz": "Höchstens eine halbe Position: Gilead ist solide und nach dem Rückgang fairer bewertet, aber am 23.12. entscheidet die US-Behörde FDA über die Krebs-Zelltherapie Anito-cel; vorher nicht voll einsteigen.",
  "teilscores": {
   "p1_trend": {
    "punkte": 7,
-   "begruendung": "Schluss 17.12.: 154,56 $, 6 % unter der 50-Tage-Linie (164,70 $), aber 7,3 % über der steigenden 200-Tage-Linie (144,01 $, Steigung +1,8 %). Wochentiefs steigen noch (142,92 → 144,74 → 166,43 $), Tagestiefs nicht: seit dem Hoch Anfang Dezember (178,29 $ Schluss) rund −13 %. Langfristig Aufwärtstrend, kurzfristig angeschlagen; Schwankung 29,9 % p. a. über dem Jahresmittel (25,2 %).",
+   "begruendung": "Schluss 18.12.: 156,56 $ (+1,3 % zum Vortag), 8,7 % über der steigenden 200-Tage-Linie (144,07 $, Steigung +1,8 %), aber 5 % unter der 50-Tage-Linie (164,89 $). Wochentiefs steigen noch, Tagestiefs nicht; die nächste Unterstützung ist das 20-Tage-Tief 154,43 $, danach die Zone 142,92–144,74 $. Langfristig Aufwärtstrend, kurzfristig Korrektur seit dem Hoch Anfang Dezember (178,29 $).",
    "quellen": []
   },
   "p2_bewertung": {
@@ -44,12 +44,13 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Binäres Ereignis am 23.12. (3 Handelstage): FDA-Entscheidung (PDUFA) zu Anito-cel bei Myelom ab der 4. Therapielinie. Umsatzbedeutung anfangs gering: Wells Fargo erwartet 2027 rund 306 Mio. $ (rund 1 % des Konzernumsatzes), GlobalData 658 Mio. $ bis 2032; Gilead selbst knüpft eine Zusatzzahlung von 5 $ je Arcellx-Aktie an 6 Mrd. $ kumulierten Umsatz bis 2029 – eine Ablehnung würde vor allem die Übernahme in Frage stellen. Zulassungschance schätze ich hoch (keine Parkinson-artigen Nebenwirkungen, Ansprechen 96 %), aber ohne Quelle für eine Wahrscheinlichkeit. Danach Jahreszahlen voraussichtlich Februar 2027 (Datum offen).",
+   "begruendung": "Binäres Ereignis in 3 Handelstagen: FDA-Entscheidung zu Anito-cel am 23.12. (Termin von Gilead genannt, laut LifeScience Daily vom 11.12. weder Zulassung noch Ablehnung signalisiert). Grundlage ist eine einarmige Phase-2-Studie (117 Patienten, Ansprechrate 96 %); eine Ablehnung oder eine dreimonatige Verlängerung ist möglich. Danach Jahreszahlen und Prognose 2027 im Februar.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/882095/000110465926018314/tm267044d1_ex99-1.htm",
     "https://www.fiercebiotech.com/biotech/gileads-car-t-data-divide-analysts-carvykti-showdown-looms",
     "https://www.pharmaceutical-technology.com/analyst-comment/gilead-doubles-down-on-cell-therapy-inside-the-7-8bn-arcellx-acquisition/",
-    "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116"
+    "https://www.boerse-global.de/gilead-sciences-aktie-wells-fargo-sieht-kaum-noch-luft-nach-oben/848116",
+    "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"
    ]
   },
   "p7_datenlage": {
@@ -82,17 +83,10 @@
   "Positiv-Kipp: Zulassung plus Schlusskurs über 165 $ (50-Tage-Linie) → Urteil neu prüfen"
  ],
  "bias_check": "Der Rückgang nach dem Allzeithoch verführt zum ‚Schnäppchen‘-Denken; ich habe keinen harten Grund für den Rückgang gefunden, aber auch keinen Beleg für Übertreibung. Positive Analystenziele stammen aus einer automatisch erstellten Quelle und fließen nur gering ein.",
- "dividende": {
-  "hinweis": "Quartalsdividende 0,82 $ (Zahlung 30.12.2026 laut Q3-Mitteilung), beim Kurs 154,56 $ rund 2,1 % im Jahr. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
- },
- "tipp_pruefung": null,
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
- "erwartete_haltedauer": "6–12 Monate (Schätzung)",
  "naechstes_ereignis": {
   "datum": "2026-12-23",
-  "typ": "FDA-Entscheidung",
-  "titel": "FDA-Entscheidung (PDUFA) zur Zelltherapie Anito-cel",
+  "typ": "Politik",
+  "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
   "binaer": true
  },
  "szenarien": [
@@ -143,6 +137,7 @@
    "schaetzung": true
   }
  ],
+ "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
    "url": "https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000037/exhibit991earningspressrel.htm",
@@ -239,11 +234,30 @@
    "eingepreist": "ja",
    "kernaussage": "Konsens-EPS 2027 9,97 $ (Spanne 9,19–11,44 $), in 90 Tagen gestiegen.",
    "gegenargument": "Fast zwei Monate alt; aktuelle Revisionen unbekannt."
+  },
+  {
+   "url": "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/",
+   "titel": "LifeScience Daily: Anito-cel Approval – When Will the FDA Decide? (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "FDA-Termin 23.12.; Zulassungsbasis iMMagine-1 (117 Patienten, Ansprechrate 96 %, Komplettremission 74 %); bisher kein Signal für Ablehnung oder Verschiebung.",
+   "gegenargument": "Einarmige Studie ohne direkten Vergleich mit Carvykti; Termin und Daten stammen letztlich aus Firmenangaben."
   }
  ],
  "negativ_suche": [
   "Gilead stock downgrade December 2026",
-  "Gilead anito-cel FDA delay OR \"complete response\" OR extension inspection"
+  "Gilead anito-cel FDA delay OR \"complete response\" OR extension inspection",
+  "Gilead downgrade OR lawsuit OR \"guidance cut\" OR CRL December 2026 (19.12.)"
  ],
- "selbstkritik": "Die Zulassungswahrscheinlichkeit ist meine Einschätzung ohne Quelle. Gesamtverschuldung und aktueller Konsens fehlen, weil stockanalysis heute nicht abrufbar war. Die Szenarien hängen an einem veralteten EPS-Konsens."
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,82 $ (Zahlung 30.12.2026 laut Q3-Mitteilung), beim Kurs 154,56 $ rund 2,1 % im Jahr. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "selbstkritik": "Heute keine neue Firmenmeldung gefunden; die Prüfung bestätigt vor allem den Stand vom Vortag. Den Ausgang der FDA-Entscheidung kann ich nicht besser als der Markt einschätzen – deshalb nur halbe Tranche.",
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)"
 }

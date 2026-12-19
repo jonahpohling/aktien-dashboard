@@ -1,0 +1,240 @@
+{
+ "symbol": "TSLA",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Tesla kostet rund das 185-Fache des erwarteten Gewinns, das Autogeschäft schwächelt, und laut Wells Fargo sind die Roboter-Pläne (Optimus) schon im Kurs; der Anstieg über die 200-Tage-Linie ändert die Bewertung nicht.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "begruendung": "Schluss 18.12.: 393,33 $, damit 3,8 % über der leicht fallenden 200-Tage-Linie (379,07 $) und über der 50-Tage-Linie (381,61 $); seit der letzten vollen Prüfung (14.12.: 362,57 $) +8,5 %. Keine bestätigten höheren Tiefs; Widerstände 399,81–407,76 $ und das Dezemberhoch 424,76 $. Schwankung 59 % im Jahr, über dem Jahresmittel (48 %).",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "KGV rund 398, auf den erwarteten Gewinn rund 170; Sektor-Median 31 bzw. 24 (Dashboard). Der Börsenwert von 1,43 Bio. $ steht rund 112 Mrd. $ Jahresumsatz gegenüber (Q3 × 4, Näherung). Der Kurs setzt einen großen Erfolg bei Robotaxi und Optimus voraus. Auch eine EU-weite Zulassung brächte zunächst nur Abo-Umsatz mit einem überwachten Assistenzsystem, kein fahrerloses Fahren.",
+   "quellen": [
+    "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Aus der Prüfung vom 09.12.: sehr starke Bilanz mit 45,4 Mrd. $ Cash und Anlagen. Im Q3 aber flacher Umsatz (28,05 Mrd. $), Auslieferungen −2,1 %, operative Marge nur 2,6 %, Nettogewinn −43 %. Free Cashflow +1,53 Mrd. $ bei Investitionen von rund 20 Mrd. $ im Jahr. Aktienvergütung von 1,17 Mrd. $ im Quartal belastet die Gewinnqualität.",
+   "quellen": [
+    "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+    "https://www.money365.market/articles/tesla-q3-2026-earnings-analysis"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Die Fusionsgespräche mit SpaceX endeten am 07.12. ohne Einigung, Baird stufte auf „Neutral“ ab und senkte das Ziel von 475 auf 375 $ (beides aus der Prüfung vom 09.12.). Die Erholung am 14.12. stützt sich laut Dashboard auf die neue FSD-Version 15 und Cybercab-Fahrten in Miami – Schlagzeilen ohne belegte Umsätze. Die heutige Negativsuche zeigte zudem Überschriften zu einer US-Prüfung rund um den Cybercab-Start; die Artikel wurden nicht gelesen.",
+   "quellen": [
+    "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/",
+    "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Sektorstimmung gemischt (Dashboard). Als Wert mit Gewinnen weit in der Zukunft leidet Tesla besonders unter steigenden Zinsen. Der Wettbewerb bei E-Autos, vor allem aus China, bleibt hart. Für Euro-Anleger kommt Dollarrisiko hinzu: Ein um 10 % stärkerer Euro kostet rund 9 % Rendite.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Heute, 15.12.: Der zuständige EU-Ausschuss (TCMV) berät über die Anerkennung der niederländischen Zulassung. Laut Reuters steht im Tagesordnungsentwurf der EU-Kommission nur „mit möglicher Abstimmung“ – eine Entscheidung ist also nicht sicher. Nötig sind mindestens 15 von 27 Staaten mit 65 % der Bevölkerung; knapp ein Dutzend hat national zugelassen. Laut electrive würde eine Ablehnung bestehende nationale Zulassungen ungültig machen. In den USA prüft die Behörde NHTSA Robotaxis (aus der Prüfung vom 09.12.).",
+   "quellen": [
+    "https://www.thestar.com.my/tech/tech-news/2026/11/27/eu-may-vote-on-authorising-tesla-assisted-driving-system-at-dec-15-meeting",
+    "https://www.electrive.com/2026/11/26/eu-postpones-discussion-on-tesla-assisted-driving/",
+    "https://news.bgov.com/artificial-intelligence/tesla-faces-us-probe-over-claim-robotaxis-speed-in-school-zones"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Der EU-Termin ist über Reuters und die Fachpresse belegt; das Originaldokument der EU-Kommission wurde nicht geöffnet. Quartalszahlen und Fusionsende stammen aus der Prüfung vom 09.12. und wurden heute nicht erneut gelesen. Analystendaten nur über Portale, aktuelle Auslieferungsschätzungen für das 4. Quartal fehlen. Nur 56 Tageskurse.",
+   "quellen": []
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Tesla hat Skalenvorteile bei Batterien und Fertigung, eine große Software-Flotte (1,74 Mio. FSD-Abos) und ein wachsendes Speichergeschäft. Der Burggraben im Autogeschäft wird aber schmaler (Preisdruck, chinesische Konkurrenz). Der Börsenwert hängt fast ganz an Robotaxi und Optimus – beides ist in fünf Jahren möglich, aber zeitlich und regulatorisch unsicher; Musks Zeitpläne wurden in der Vergangenheit oft verfehlt.",
+ "pre_mortem": [
+  "Der Robotaxi-Ausbau stockt (Behördenprüfungen, Unfälle) und Optimus bleibt ohne nennenswerten Umsatz – die Bewertungsprämie bricht ein.",
+  "Autoumsatz und Marge sinken weiter, Investitionen von rund 20 Mrd. $ drücken den Free Cashflow ins Minus.",
+  "Die EU lehnt die Fahrassistenz ab oder vertagt erneut, während Technologiewerte insgesamt fallen."
+ ],
+ "bull_bedingungen": [
+  "Robotaxi wächst in mehrere Städte ohne behördlichen Stopp",
+  "Optimus gewinnt zahlende Kunden in nennenswerter Stückzahl",
+  "Auslieferungen und Marge im Autogeschäft steigen wieder",
+  "EU-weite Zulassung der Fahrassistenz oder neue Fusionsgespräche mit SpaceX"
+ ],
+ "gegenthese": "Tesla ist mit über 45 Mrd. $ Cash finanziell sehr robust und fährt mit Robotaxis bereits öffentlich. Eine EU-weite Zulassung würde einen großen Markt für Software-Abos öffnen und könnte den Kurs rasch über die 200-Tage-Linie heben – die Aktie folgt seit Jahren eher der Erzählung als den Gewinnen.",
+ "kill_kriterien": [
+  "Schlusskurs über 424,76 $ (Hoch vom 03.12.) mit steigenden Gewinnschätzungen → Urteil überprüfen",
+  "EU-weite Zulassung und belegter Anstieg der Abo-Umsätze → neu bewerten",
+  "Schlusskurs unter 345,82 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
+  "Q4-Zahlen mit sinkendem Umsatz und negativem Free Cashflow → noch negativer"
+ ],
+ "bias_check": "Der Anstieg um 3,8 % und der EU-Termin verleiten dazu, vor einer guten Nachricht noch schnell einzusteigen. Gegenrichtung geprüft: Auch eine Zulassung ändert wenig an einer Bewertung von 170-mal Gewinn. Viele der genutzten Berichte stammen von Electrek, das Tesla oft kritisch sieht.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 192.0,
+   "annahmen": {
+    "eps_2027": 1.6,
+    "umsatz_wachstum": "0 %",
+    "multiple": "KGV 120",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Robotaxi verzögert sich, das Autogeschäft schrumpft weiter, die Bewertungsprämie schmilzt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 346.5,
+   "annahmen": {
+    "eps_2027": 2.1,
+    "umsatz_wachstum": "+8 %",
+    "herleitung_eps": "362,57 $ / Forward-KGV 170,49 = 2,13 $ (Dashboard)",
+    "multiple": "KGV 165",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Langsamer Fortschritt bei Robotaxi und Optimus, Autos stabil; die hohe Bewertung bleibt etwa gleich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 598.0,
+   "annahmen": {
+    "eps_2027": 2.6,
+    "umsatz_wachstum": "+15 %",
+    "multiple": "KGV 230",
+    "eurusd": 1.0754
+   },
+   "ausloeser": "Robotaxi wächst deutlich, Optimus-Bestellungen starten, EU-weite Zulassung, Fusionsfantasie kehrt zurück.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/27/eu-may-vote-on-authorising-tesla-assisted-driving-system-at-dec-15-meeting",
+   "titel": "Reuters via The Star: EU könnte am 15.12. über Teslas Fahrassistenz abstimmen (27.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Tagesordnungsentwurf der EU-Kommission sieht die Prüfung des niederländischen Antrags „mit möglicher Abstimmung“ vor; nötig sind 15 Staaten mit 65 % der Bevölkerung.",
+   "gegenargument": "Entwurf von Ende November; Vertagung oder Beratung ohne Beschluss bleibt möglich."
+  },
+  {
+   "url": "https://www.electrive.com/2026/11/26/eu-postpones-discussion-on-tesla-assisted-driving/",
+   "titel": "electrive: EU verschiebt Beratung über Tesla Assisted Driving (26.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Sitzung vom 1. auf den 15.12. verlegt; eine Ablehnung würde laut Bericht bestehende nationale Zulassungen ungültig machen.",
+   "gegenargument": "Fachmedium, das sich beim Termin auf Reuters stützt, also keine unabhängige Bestätigung."
+  },
+  {
+   "url": "https://abc13.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/",
+   "titel": "SpaceX, Tesla end merger talks after failing to agree on valuation (AP)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Beide Firmen meldeten am 07.12. per SEC-Pflichtmitteilung das Ende der Fusionsgespräche, weil man sich über Preis und Bedingungen nicht einigen konnte.",
+   "gegenargument": "Ein Analyst hält eine spätere Einigung weiter für möglich; das Aus muss nicht endgültig sein."
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "titel": "Tesla stock crashes as SpaceX merger talks end",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Der Kurssturz löscht fast die gesamte Fusions-Rally seit dem 20.11.; Teslas operative Marge der letzten vier Quartale liegt bei 3,5 %.",
+   "gegenargument": "Electrek ist Tesla gegenüber oft kritisch eingestellt; die Zahlen selbst sind aber nachprüfbar."
+  },
+  {
+   "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+   "titel": "Tesla Q3 2026 financial results",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3: Umsatz 28,05 Mrd. $ flach, operative Marge 2,6 %, Free Cashflow 1,53 Mrd. $, Cash 45,4 Mrd. $, Auslieferungen −2,1 %.",
+   "gegenargument": "Bereinigter Gewinn je Aktie lag über den Erwartungen und die Bruttomarge stieg – das Bild ist nicht nur negativ."
+  },
+  {
+   "url": "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/",
+   "titel": "Baird downgrades Tesla to neutral with $375 price target",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Baird senkte am 07.12. Einstufung und Kursziel (475 → 375 $); Konsens laut Portal rund 423 $.",
+   "gegenargument": "Einzelne Herabstufung am Tag des Kurssturzes läuft dem Kurs eher hinterher."
+  },
+  {
+   "url": "https://www.money365.market/articles/tesla-q3-2026-earnings-analysis",
+   "titel": "Tesla Q3 2026 Earnings: Capex Outlook Back to $20B",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Investitionen 2026 laut 10-Q über 20 Mrd. $; Optimus-Produktion in Fremont angelaufen, aber nach Musk mit flacher, holpriger Anlaufkurve.",
+   "gegenargument": "Unbekanntes Portal; die Kernzahl sollte direkt im 10-Q geprüft werden."
+  },
+  {
+   "url": "https://news.bgov.com/artificial-intelligence/tesla-faces-us-probe-over-claim-robotaxis-speed-in-school-zones",
+   "titel": "Tesla Faces US Probe Over Claim Robotaxis Speed in School Zones (Bloomberg)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "NHTSA hat im Oktober eine vorläufige Prüfung zu rund 1.000 Robotaxis wegen Tempoverstößen in Schulzonen eröffnet.",
+   "gegenargument": "Vorprüfungen enden oft ohne Rückruf; die Flotte ist noch klein."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-optimus-ambitions-already-priced-160927856.html",
+   "titel": "Yahoo Finance: Tesla's Optimus ambitions are already priced into the stock, Wells Fargo says (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo hält die Optimus-Hoffnungen für eingepreist; Kursziel laut Sektor-Zusammenfassung 345 $.",
+   "gegenargument": "Einzelmeinung eines Hauses, das seit Langem skeptisch ist; andere Häuser sehen deutlich höhere Ziele."
+  }
+ ],
+ "negativ_suche": [
+  "Tesla downgrade OR lawsuit OR investigation December 14 2026 robotaxi Cybercab Miami FSD v15 NHTSA delivery estimate cut",
+  "Tesla downgrade OR \"price target cut\" OR recall OR lawsuit December 2026 (19.12.)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "selbstkritik": "Die Suche zeigte weitere Herabstufungen und Zielsenkungen (Baird, JPMorgan, Stifel), deren Datum ich nicht sicher zuordnen konnte – sie gehen deshalb nicht in die Zahlen ein. Der Trend-Teilscore steigt, die Bewertung bleibt das Hauptproblem.",
+ "handelbarkeit": null,
+ "erwartete_haltedauer": null
+}

@@ -1,96 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-17",
-   "zeit": "",
-   "typ": "Notenbank",
-   "titel": "Bank of England: Zinsentscheid",
-   "symbol": "",
-   "hinweis": "Einer von drei Zinsentscheiden in dieser Woche (neben EZB und Bank of Japan); Uhrzeit nicht genannt.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "Rocket Lab: Abschluss der Iridium-Übernahme erwartet",
-   "symbol": "RKLB",
-   "hinweis": "Voraussichtlich; die FCC hat als letzte Behörde zugestimmt. Iridium-Aktionäre erhalten 27 $ in bar plus Rocket-Lab-Aktien, die Iridium-Aktie (IRDM) dürfte danach vom Kurszettel verschwinden.",
-   "quelle_titel": "Yahoo Finance: Rocket Lab Falls After FCC Clears Iridium Acquisition (16.12.2026)",
-   "quelle_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-225242641.html"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "10:00",
-   "typ": "Konjunktur",
-   "titel": "Deutschland: ifo-Geschäftsklima für Dezember",
-   "symbol": "",
-   "hinweis": "Wichtigster Stimmungsindikator für die deutsche Wirtschaft.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "11:00",
-   "typ": "Konjunktur",
-   "titel": "Eurozone: Inflation für November (endgültige Daten)",
-   "symbol": "",
-   "hinweis": "Bestätigung der Schnellschätzung kurz vor dem EZB-Zinsentscheid am selben Tag.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "14:15",
-   "typ": "Notenbank",
-   "titel": "EZB: Zinsentscheid mit Pressekonferenz",
-   "symbol": "",
-   "hinweis": "Erwartet wird eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 %; Pressekonferenz ab 14:45 Uhr.",
-   "quelle_titel": "cryptoticker.io: EZB-Zinserhöhung am 17. Dezember",
-   "quelle_url": "https://cryptoticker.io/de/ezb-zinserhoehung-dezember-krypto/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "15:00",
-   "typ": "Politik",
-   "titel": "USA: Handelsminister Lutnick vor dem Bankenausschuss des Senats",
-   "symbol": "NVDA",
-   "hinweis": "Senatoren fordern von ihm, Exportlizenzen für Nvidia-KI-Chips zurückzunehmen.",
-   "quelle_titel": "Yahoo Finance: Stock market today (14.12.2026)",
-   "quelle_url": "https://uk.finance.yahoo.com/news/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Quartalszahlen",
-   "titel": "Micron: Zahlen zum 1. Geschäftsquartal 2027",
-   "symbol": "MU",
-   "hinweis": "Termin bestätigt, Telefonkonferenz 22:30 Uhr; wichtiger Stimmungstest für Chip- und KI-Werte.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "nach US-Börsenschluss",
-   "typ": "Markt",
-   "titel": "Nike: Quartalszahlen (Konjunktur-Signal)",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Stimmungsindikator für den Konsum; Termin bestätigt, Telefonkonferenz 23:00 Uhr.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
-   "datum": "2026-12-17",
-   "zeit": "vor US-Börsenbeginn",
-   "typ": "Quartalszahlen",
-   "titel": "Accenture: Zahlen zum 1. Geschäftsquartal",
-   "symbol": "",
-   "hinweis": "Kein beobachteter Wert, aber Gradmesser für Ausgaben von Firmen für KI- und IT-Projekte. Telefonkonferenz 14:00 Uhr.",
-   "quelle_titel": "CM Elite: Earnings calendar",
-   "quelle_url": "https://www.cmelitegroup.com/knowledge-hub/earnings-calendar/"
-  },
-  {
    "datum": "2026-12-18",
    "zeit": "",
    "typ": "Politik",
@@ -284,7 +194,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "18.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "19.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

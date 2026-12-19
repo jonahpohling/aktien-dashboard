@@ -3,11 +3,11 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Die Aktie ist in einer Woche um 15 % auf 268 $ gestiegen, ohne neue Firmennachricht, und notiert damit etwa auf unserem fairen Wert. Am 22.12. nach US-Börsenschluss veröffentlicht der Netzbetreiber PJM das Ergebnis seiner Kraftwerks-Auktion (bei PJM bestätigt), das den Kurs stark bewegen kann. Danach und mit Abstand zum fairen Wert neu prüfen.",
+ "urteil_kurz": "Jetzt nicht kaufen: Die Aktie ist seit dem Tief vom 11.12. um gut 20 % gestiegen und notiert etwa auf unserem fairen Wert; am 22.12. nach US-Börsenschluss kommt das Ergebnis der Kraftwerks-Auktion von PJM, das den Kurs stark bewegen kann.",
  "teilscores": {
   "p1_trend": {
    "punkte": 6,
-   "begruendung": "Schluss 17.12.: 268,03 $, +6,4 % an einem Tag und rund +15 % in einer Woche (GuruFocus). Nur noch 2 % unter der 200-Tage-Linie (273,45 $), die aber weiter fällt (−1,5 % in 20 Tagen); über der 50-Tage-Linie (259,01 $). Ein höheres Tief ist noch nicht bestätigt (Tiefs 237,41 → 235,28 → 225,93 $). Schwankung 61 % im Jahr, über dem Jahresmittel (51 %). Besser als vor drei Tagen, aber noch keine Trendwende.",
+   "begruendung": "Schluss 18.12.: 273,67 $ (+2,1 %), genau an der weiter fallenden 200-Tage-Linie (273,16 $, Steigung −1,5 %) und über der 50-Tage-Linie (258,78 $). Seit dem Tief vom 11.12. rund +21 % ohne Firmenmeldung. Höhere Tiefs noch nicht bestätigt; nächster Widerstand 279,77 $ (Wochenhoch 13.11.) und 281,62 $. Schwankung 61 % im Jahr, über dem Jahresmittel (51 %).",
    "quellen": [
     "https://www.gurufocus.com/news/9262739/constellation-energy-ceg-jumps-64-gf-score-85100"
    ]
@@ -80,16 +80,11 @@
  "gegenthese": "Die Prognose wurde zweimal angehoben, die Verträge laufen 20 Jahre, und die großen Häuser (KeyBanc, Morgan Stanley, Barclays) raten weiter zum Kauf. Bestätigt die Auktion den Höchstpreis, ist die Erholung womöglich erst der Anfang – wer wartet, zahlt mehr.",
  "kill_kriterien": [
   "Schlusskurs unter 225,43 $ (52-Wochen-Tief) → Erholung gescheitert, Urteil widersprochen",
-  "PJM-Auktion 2029/30 räumt klar unter 337,83 $ je MW und Tag oder die FERC greift nachträglich ins Ergebnis ein",
+  "PJM-Auktion 2029/30 räumt klar unter dem Höchstpreis (337,83 $ je MW und Tag, kein Aktienkurs) oder die FERC greift nachträglich ins Ergebnis ein",
   "Prognose 2027 im Februar unter 13,00 $ je Aktie",
   "Für ein besseres Urteil: Wochenschluss über 281,62 $ (über der 200-Tage-Linie und dem Wochenhoch vom 14.08.) plus ein höheres Tief über 237 $"
  ],
  "bias_check": "Nach +15 % in einer Woche droht Aufspringen aus Angst, etwas zu verpassen. Umgekehrt habe ich vor drei Tagen ‚widersprochen‘ geurteilt und könnte daran festhalten. Der Score steigt nur, weil Trend und Datenlage besser sind; die Bewertung wurde durch den höheren Kurs schlechter.",
- "dividende": "Dividendenrendite laut früherer Prüfung (Trefis) rund 0,6–0,7 %; Höhe je Aktie nicht geprüft, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "tipp_pruefung": null,
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
- "erwartete_haltedauer": "6–12 Monate (bis zur Prognose 2027/28 im Februar und den ersten Vertragsrampen)",
  "naechstes_ereignis": {
   "datum": "2026-12-22",
   "typ": "Auktionsergebnis",
@@ -146,6 +141,7 @@
    "schaetzung": true
   }
  ],
+ "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
    "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
@@ -282,7 +278,12 @@
  ],
  "negativ_suche": [
   "Constellation Energy downgrade OR lawsuit OR \"price target cut\" December 2026",
-  "PJM capacity auction 2029/2030 results expected price cap Reuters December 2026 consumer advocates"
+  "PJM capacity auction 2029/2030 results expected price cap Reuters December 2026 consumer advocates",
+  "PJM capacity auction 2029/2030 results December 22 Vistra Constellation shares (19.12.)"
  ],
- "selbstkritik": "Warum die Aktie in einer Woche 15 % stieg, ist weiter nicht belegt – vermutlich Branchenstimmung und Vorfreude auf die Auktion. Freier Cashflow und Schulden habe ich heute nicht in der Primärquelle prüfen können (Firmenseite und stockanalysis gesperrt). 50 Punkte liegen genau an der Grenze; das Ergebnis vom 22.12. kann das Urteil in beide Richtungen kippen."
+ "tipp_pruefung": null,
+ "dividende": "Dividendenrendite laut früherer Prüfung (Trefis) rund 0,6–0,7 %; Höhe je Aktie nicht geprüft, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "selbstkritik": "Keine neuen Fakten seit gestern; der Score bleibt an der Grenze von 50. Hinweis: Das Kill-Kriterium ‚unter 337,83‘ bezieht sich auf den Auktionspreis je MW und Tag, nicht auf den Aktienkurs.",
+ "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate (bis zur Prognose 2027/28 im Februar und den ersten Vertragsrampen)"
 }

@@ -3,11 +3,11 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Höchstens eine kleine Position: Die Zulassung der Kombi-Spritze Glemway am 17.12. ist ein Plus, war aber erwartet; sie nimmt bei gleichem Barpreis (299 $) wie Lillys Zepbound weniger ab als diese. Die Aktie ist billig (KGV rund 12), liegt aber unter einer fallenden 200-Tage-Linie, und ab 1. Januar sinken die US-Preise – die Prognose 2027 Anfang Februar ist der eigentliche Test.",
+ "urteil_kurz": "Höchstens eine kleine Position: Die Zulassung von Glemway war erwartet, die Aktie fiel am Tag danach um gut 4 % und liegt nahe ihren Tiefs; der Marktstart der Wegovy-Pille in Dänemark am 21.12. ändert daran wenig.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 5,
-   "begruendung": "Schluss 17.12.: 40,21 $, 5,5 % unter der fallenden 200-Tage-Linie (42,57 $, Steigung −0,7 %), knapp über der 50-Tage-Linie (39,97 $); 50-Tage-Linie unter 200-Tage-Linie. Nachbörslich nach der Zulassung +3,1 % auf 41,44 $ (Dow Jones über MarketScreener) – das wäre noch unter dem 60-Tage-Hoch 42,18 $. Wochentiefs leicht steigend (37,32 → 37,82 $), Tagestiefs nicht. Relative Stärke schwach (3 Monate −13,7 %, 10,5 Punkte hinter dem Sektor). Schwankung 27,8 % p. a., deutlich unter dem Jahresmittel 47,4 %.",
+   "punkte": 4,
+   "begruendung": "Schluss 18.12.: 38,49 $ (−4,3 %, etwa 2,4 übliche Tagesschwankungen) – der Zulassungsgewinn vom Vortag ist mehr als aufgezehrt. 9,6 % unter der fallenden 200-Tage-Linie (42,57 $) und wieder unter der 50-Tage-Linie (39,98 $). Nächste Unterstützungen 37,82 $ (Tief 20.11.) und 37,32 $ (Tief 2.10.); die Wochentiefs steigen noch knapp. Einen Auslöser für den Rückgang habe ich nicht gefunden.",
    "quellen": [
     "https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d"
    ]
@@ -85,20 +85,10 @@
   "Positiv-Kipp: Schluss über 42,60 $ (200-Tage-Linie) mit stabiler Prognose → Urteil neu prüfen"
  ],
  "bias_check": "Die gute Zulassungsnachricht und die niedrige Bewertung verleiten zu Optimismus; ich habe gegengehalten, dass Glemway erwartet war, im Direktvergleich unterlag und zum gleichen Preis wie Zepbound antritt. Die Punkte bleiben gegenüber der letzten Prüfung (55) fast gleich.",
- "dividende": {
-  "hinweis": "Zwischendividende 3,75 DKK je Aktie (August 2026, 6-K Q2); Schlussdividende für 2026 wird im Februar beschlossen (Höhe offen). Dänische Quellensteuer 27 % (teilweise erstattbar, aufwendig). In den Szenarien nicht enthalten."
- },
- "tipp_pruefung": null,
- "kalibrierung_begruendung": null,
- "handelbarkeit": "ADR an der NYSE; die B-Aktie ist in Kopenhagen und auf Xetra/Tradegate in EUR handelbar, Spread meist gering (Erfahrungswert, nicht einzeln geprüft)",
- "erwartete_haltedauer": "6–12 Monate (Schätzung)",
  "naechstes_ereignis": {
-  "datum": "2027-02-04",
-  "typ": "Quartalszahlen",
-  "kurz": "Jahreszahlen + Prognose 2027 (geschätzt)",
-  "titel": "Novo Nordisk: Jahreszahlen 2026 und Prognose 2027 – Datum geschätzt nach Vorjahr (4.2.2026)",
-  "binaer": false,
-  "schaetzung": true
+  "datum": "2026-12-21",
+  "typ": "Markt",
+  "titel": "Novo Nordisk: Marktstart der Wegovy-Pille in Dänemark"
  },
  "szenarien": [
   {
@@ -148,6 +138,7 @@
    "schaetzung": true
   }
  ],
+ "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
    "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
@@ -272,7 +263,15 @@
  ],
  "negativ_suche": [
   "Novo Nordisk downgrade OR \"price target cut\" December 2026",
-  "CagriSema REDEFINE 4 tirzepatide head-to-head result 2026 Novo shares"
+  "CagriSema REDEFINE 4 tirzepatide head-to-head result 2026 Novo shares",
+  "Novo Nordisk shares fall December 18 2026 (19.12.)",
+  "Novo Nordisk stock drops Glemway approval reaction analysts (19.12.)"
  ],
- "selbstkritik": "Umsatzerwartungen für Glemway habe ich nicht gefunden, der Konsens 2027 ist alt und ohne Datum. Die Nettoverschuldung bleibt eine Lücke. Das Datum der Jahreszahlen ist nach dem Vorjahr geschätzt."
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Zwischendividende 3,75 DKK je Aktie (August 2026, 6-K Q2); Schlussdividende für 2026 wird im Februar beschlossen (Höhe offen). Dänische Quellensteuer 27 % (teilweise erstattbar, aufwendig). In den Szenarien nicht enthalten."
+ },
+ "selbstkritik": "Den Kursrückgang vom 18.12. kann ich nicht erklären (keine Meldung gefunden); womöglich Gewinnmitnahmen oder Lillys Pillenstart in Europa. Die Stopp-Marke liegt nah, das Limit nur wenig darunter.",
+ "handelbarkeit": "ADR an der NYSE; die B-Aktie ist in Kopenhagen und auf Xetra/Tradegate in EUR handelbar, Spread meist gering (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)"
 }

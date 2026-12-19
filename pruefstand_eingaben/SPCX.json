@@ -3,13 +3,14 @@
  "risikoklasse": "wachstum",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Noch nicht kaufen: SpaceX kostet rund das 40-Fache des Jahresumsatzes, und für KI-Chips laufen zusätzlich rund 44 Mrd. $ teure Leasing-Schulden außerhalb der Bilanz. Am Sonntag (20.12.) startet die Starship-Rakete zu einem riskanten Testflug – am Montag kann der Kurs deshalb stark schwanken.",
+ "urteil_kurz": "Noch nicht kaufen: SpaceX kostet rund das 40-Fache des Jahresumsatzes, und der Starship-Testflug ab Sonntag (20.12.) kann den Kurs in beide Richtungen stark bewegen; Kursziele der Banken wurden zuletzt gesenkt.",
  "teilscores": {
   "p1_trend": {
    "punkte": 9,
-   "begruendung": "Schluss 17.12.: 152,41 $ (+3,5 %, trotz Musks Dementi am Vorabend). Über der 50-Tage-Linie (142,16 $), höhere Tagestiefs (125,81 → 128,20 $), seit dem 7.12. rund +19 %. Nächster Widerstand ist das Wochenhoch vom 9.10. (162,57 $), das Rekordhoch (225,64 $) liegt 32 % höher. Eine 200-Tage-Linie gibt es seit dem Börsengang im Juni nicht; Wochentiefs sinken (148,68 → 127,79 $). Schwankung 63 % im Jahr.",
+   "begruendung": "Schluss 18.12.: 154,00 $ (+1,0 %). Über der 50-Tage-Linie (142,03 $), höhere Tagestiefs (125,81 → 128,20 $). Nächster Widerstand das Wochenhoch vom 9.10. (162,57 $); seit dem Börsengang im Juni laut Stocktwits rund 9 % im Minus. Eine 200-Tage-Linie gibt es mangels Historie nicht; Schwankung 62 % im Jahr.",
    "quellen": [
-    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/"
+    "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
+    "https://stocktwits.com/news-articles/markets/equity/space-x-s-starship-flight-16-targets-sunday-launch-as-2-m-trump-accounts-prepare-to-receive-shares/cN5UoHaRaG9"
    ]
   },
   "p2_bewertung": {
@@ -31,7 +32,7 @@
   },
   "p4_revisionen_news": {
    "punkte": 6,
-   "begruendung": "Reuters meldete am 16.12. einen eigenen KI-Chip mit Broadcom (Produktion frühestens Mitte 2028); Musk schrieb nur ‚Not true‘, ohne zu sagen, welcher Teil falsch ist. Für SpaceX inhaltlich wenig relevant, zeigt aber erneut, wie schwer Firmenaussagen zu prüfen sind. UBS bestätigte am 16.12. Kaufen; Ziel-Durchschnitt 252 $ (42 Analysten, Spanne 70–800 $), BNP Paribas weiter 100 $. Goldman lockert eine Sperrklausel ab 18.12. nur für Musks Aktiengeschenke an Kinderkonten, kein Verkauf. Schätzungsänderungen nicht belegt → ‚gemischt‘.",
+   "begruendung": "Reuters meldete am 16.12. einen eigenen KI-Chip mit Broadcom (Produktion frühestens Mitte 2028); Musk schrieb nur ‚Not true‘, ohne zu sagen, welcher Teil falsch ist. Für SpaceX inhaltlich wenig relevant, zeigt aber erneut, wie schwer Firmenaussagen zu prüfen sind. UBS bestätigte am 16.12. Kaufen; Ziel-Durchschnitt 252 $ (42 Analysten, Spanne 70–800 $), BNP Paribas weiter 100 $. Goldman lockert eine Sperrklausel ab 18.12. nur für Musks Aktiengeschenke an Kinderkonten, kein Verkauf. Schätzungsänderungen nicht belegt → ‚gemischt‘. Neu (Stocktwits 18.12.): Wells Fargo senkt das Kursziel von 274 auf 240 $ (Overweight), Goldman Buy mit 245 $ – Ziele sinken, liegen aber über dem Kurs.",
    "quellen": [
     "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
     "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
@@ -47,10 +48,11 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Starship-Flug 16 am Sonntag, 20.12., 22:00 Uhr MEZ (Ausweichtermine 21./22.12., danach 4.1.), FAA-Genehmigung liegt vor. Erstmals 24 Starlink-V3-Satelliten und Fangversuch beider Stufen am Turm – binär, Reaktion am Montag. Zwei Handelstage nach den Q4-Zahlen (Termin offen) werden weitere rund 352 Mio. Aktien frei, am 12.6.2027 Musks 6,4 Mrd. Aktien.",
+   "begruendung": "Starship-Flug 16 frühestens am 20.12. (Fenster 15:00 Uhr Ortszeit, Ersatztermine 21./22.12., sonst ab 4.1.), Ziel ist erstmals der Fang von Booster und Schiff. Ein Fehlschlag wäre ein Rückschlag für die Bewertungsstory, ein Erfolg ist teilweise eingepreist (Raumfahrtwerte stiegen am 18.12. vorab). Q4-Zahlen danach.",
    "quellen": [
     "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz",
-    "https://www.webull.com/news/15414125170107392"
+    "https://www.webull.com/news/15414125170107392",
+    "https://stocktwits.com/news-articles/markets/equity/space-x-s-starship-flight-16-targets-sunday-launch-as-2-m-trump-accounts-prepare-to-receive-shares/cN5UoHaRaG9"
    ]
   },
   "p7_datenlage": {
@@ -84,12 +86,11 @@
   "Verlust eines der zwei Großkunden oder neue Kapitalerhöhung → noch negativer"
  ],
  "bias_check": "Der Kursanstieg trotz Dementi und die Faszination für Starship erzeugen Kaufdruck. Ich habe das Chip-Leasing außerhalb der Bilanz neu als Belastung eingerechnet, das Dementi aber nicht negativ gewertet, weil der Bericht SpaceX kaum betrifft.",
- "dividende": null,
- "tipp_pruefung": null,
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Auf deutschen Plätzen (u. a. Tradegate, L&S) nicht geprüft; bei sehr großem Handelsvolumen in den USA Spread vermutlich gering, außerhalb der US-Handelszeiten (15:30–22:00) breiter – besonders nach dem Starship-Wochenende.",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "naechstes_ereignis": null,
+ "naechstes_ereignis": {
+  "datum": "2026-12-20",
+  "typ": "Markt",
+  "titel": "SpaceX: 16. Testflug der Starship-Rakete"
+ },
  "szenarien": [
   {
    "name": "tail",
@@ -156,6 +157,7 @@
    "schaetzung": true
   }
  ],
+ "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
    "url": "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/",
@@ -240,12 +242,29 @@
    "eingepreist": "ja",
    "kernaussage": "Überwiegend Kaufempfehlungen, Durchschnitt rund 245 $; BNP Paribas Untergewichten mit 100 $.",
    "gegenargument": "Viele Banken verdienen an SpaceX-Kapitalmaßnahmen; hohe Ziele sind vorsichtig zu lesen."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/space-x-s-starship-flight-16-targets-sunday-launch-as-2-m-trump-accounts-prepare-to-receive-shares/cN5UoHaRaG9",
+   "titel": "Stocktwits: Starship Flight 16 targets Sunday launch (18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Startfenster 20.–22.12., Ziel Fang von Booster und Schiff; Wells Fargo senkt Ziel auf 240 $, Goldman 245 $.",
+   "gegenargument": "Plattform-Artikel ohne Eigenrecherche; Startdaten verschieben sich häufig."
   }
  ],
  "negativ_suche": [
   "SpaceX SPCX downgrade OR \"price target cut\" OR \"debt offering\" OR lawsuit December 2026",
   "SpaceX SPCX lock-up expiration fourth quarter earnings shares released date 2027",
-  "SpaceX Broadcom custom AI chip report Musk denies stock"
+  "SpaceX Broadcom custom AI chip report Musk denies stock",
+  "SpaceX stock price target cut OR downgrade December 2026 (19.12.)"
  ],
- "selbstkritik": "Den Dashboard-Artikel von fool.com zum 17.12. konnte ich nicht öffnen; die Kursreaktion (+3,5 %) stammt aus den Dashboard-Daten. Die Leasing-Finanzierung kenne ich nur aus einem Sekundärbericht; wie viel davon SpaceX tatsächlich als Verpflichtung trägt, ist unklar, die Nettofinanzen in den Szenarien sind grobe Annahmen. Der Umsatz 2027 stützt sich auf eine Quartalsprognose und einen unklaren Konsens."
+ "tipp_pruefung": null,
+ "dividende": null,
+ "selbstkritik": "Der Testflug ist ein binäres Ereignis, das ich nicht bewerten kann; die Szenarien bleiben unverändert. Die Kurszielsenkung bei Wells Fargo stammt nur aus einer Tier-3-Quelle.",
+ "handelbarkeit": "Auf deutschen Plätzen (u. a. Tradegate, L&S) nicht geprüft; bei sehr großem Handelsvolumen in den USA Spread vermutlich gering, außerhalb der US-Handelszeiten (15:30–22:00) breiter – besonders nach dem Starship-Wochenende.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)"
 }

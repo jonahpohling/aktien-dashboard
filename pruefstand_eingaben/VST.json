@@ -3,11 +3,11 @@
  "risikoklasse": "wachstum",
  "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen, auch wenn das Signal ‚Einstieg denkbar‘ zeigt: Vistra ist günstig bewertet, aber die Gewinnschätzungen der Analysten sinken, die Aktie liegt unter der fallenden 200-Tage-Linie, und gleich zwei Ereignisse stehen an – das Ergebnis der Kraftwerks-Auktion des Netzbetreibers PJM am 22.12. (Vistra bekam dort zuletzt rund 1,3 Mrd. $ im Jahr) und der Amtsantritt der texanischen Gouverneurin am 19.1., die neue Rechenzentren stoppen will.",
+ "urteil_kurz": "Jetzt nicht kaufen: Vistra ist günstig bewertet, aber die Gewinnschätzungen sinken, der Kurs liegt unter der fallenden 200-Tage-Linie, und am 22.12. bringt das PJM-Auktionsergebnis ein Ereignis mit offenem Ausgang.",
  "teilscores": {
   "p1_trend": {
    "punkte": 4,
-   "begruendung": "Schluss 17.12.: 135,50 $ (+4,0 %, GuruFocus), 8,4 % unter der fallenden 200-Tage-Linie (147,87 $, Steigung −2,9 %) und knapp unter der 50-Tage-Linie (135,69 $); Todeskreuz besteht. Nach dem Tief vom 20.11. (115,25 $) Erholung, die Tagestiefe fallen aber wieder (129,05 → 125,45 $). Schwankung 69 % im Jahr gegen 45,5 % im Jahresmittel – Warnsignal. Erster Widerstand 137,04 $.",
+   "begruendung": "Schluss 18.12.: 139,86 $ (+3,2 %), 5,3 % unter der fallenden 200-Tage-Linie (147,73 $, Steigung −2,9 %), jetzt über der 50-Tage-Linie (135,37 $); die 50-Tage-Linie liegt aber unter der 200-Tage-Linie. Kein bestätigtes höheres Tief; Widerstände 147,73 $ und 149,06 $. Schwankung 69 % im Jahr, deutlich über dem Jahresmittel (46 %).",
    "quellen": [
     "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued"
    ]
@@ -88,11 +88,6 @@
   "Für ein besseres Urteil: Wochenschluss über 149 $ (200-Tage-Linie und Wochenhoch 4.9.) und steigende Schätzungen"
  ],
  "bias_check": "Die niedrige Bewertung verführt dazu, die sinkenden Schätzungen zu übersehen. Der Punktverlust gegenüber gestern stammt aus dem nun bei PJM bestätigten Auktionstermin und den gemessenen Revisionen, nicht aus Stimmung.",
- "dividende": "Ziel laut Call mindestens 300 Mio. $ Dividende pro Jahr; bei ~339 Mio. Aktien rund 0,89 $ je Aktie bzw. ~0,7 % Rendite (eigene Rechnung aus früherer Prüfung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "tipp_pruefung": null,
- "kalibrierung_begruendung": null,
- "handelbarkeit": "NYSE-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
- "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)",
  "naechstes_ereignis": {
   "datum": "2026-12-22",
   "typ": "Auktionsergebnis",
@@ -149,6 +144,7 @@
    "schaetzung": true
   }
  ],
+ "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
    "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
@@ -273,7 +269,12 @@
  ],
  "negativ_suche": [
   "Vistra downgrade OR \"short seller\" OR lawsuit OR \"price target\" December 2026",
-  "Hinojosa data center moratorium Texas legislature December 2026 Vistra"
+  "Hinojosa data center moratorium Texas legislature December 2026 Vistra",
+  "Vistra stock downgrade OR \"data center moratorium\" OR \"price target cut\" December 2026 (19.12.)"
  ],
- "selbstkritik": "Mit 49 Punkten knapp unter der Grenze; der Punktverlust kommt vor allem vom kurzfristigen Auktionstermin. Nach dem 22.12. kann das Urteil wieder auf ‚eingeschränkt‘ steigen. Die Revisionen stammen nur aus TIKR; ob die Senkung operativ oder buchhalterisch (Zinsen, Abschreibungen aus Cogentrix) ist, habe ich nicht geprüft. Den Anteil des PJM-Gebiets an Vistras Gewinn kenne ich nicht genau."
+ "tipp_pruefung": null,
+ "dividende": "Ziel laut Call mindestens 300 Mio. $ Dividende pro Jahr; bei ~339 Mio. Aktien rund 0,89 $ je Aktie bzw. ~0,7 % Rendite (eigene Rechnung aus früherer Prüfung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "selbstkritik": "Die Suche fand nur ältere Artikel zu Texas-Rechenzentren (ohne gesichertes Datum, nicht verwendet). Das Urteil hängt am Schätzungstrend, den ich heute nicht neu prüfen konnte.",
+ "handelbarkeit": "NYSE-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)"
 }

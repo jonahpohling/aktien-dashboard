@@ -1,0 +1,196 @@
+{
+ "symbol": "RXRX",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Recursion hat Geld bis 2029, verbrennt aber rund 360 Mio. $ im Jahr und hat im Oktober neue Aktien verkauft; die ersten entscheidenden Studiendaten kommen erst in der zweiten Hälfte 2027.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 18.12.: 3,25 $, 3,9 % unter der leicht fallenden 200-Tage-Linie (3,38 $, Steigung −1,9 %) und knapp unter der 50-Tage-Linie (3,37 $). Tagestiefs steigen, Wochentiefs nicht; Seitwärtsband etwa 2,93–3,67 $ seit dem Frühjahr. Schwankung 105 % im Jahr, deutlich über dem Jahresmittel (71 %). Das alte Signal zeigt ‚Einstieg denkbar‘, ein Trend ist aber nicht erkennbar.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "begruendung": "Börsenwert ~2,0 Mrd. $ (Dashboard) bei pro forma rund 749 Mio. $ Barmitteln (30.9. plus Oktober-Platzierung, Firmenmitteilung) → Unternehmenswert ~1,3 Mrd. $ (Schulden nicht geprüft). Dafür gibt es eine breite, aber frühe Pipeline und Partner (Sanofi u. a.); Umsatz Q3 18,6 Mio. $, davon 10 Mio. $ Meilensteinzahlung. Bewertung hängt vollständig an künftigen Studiendaten.",
+   "quellen": [
+    "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Q3 2026: Nettoverlust 119 Mio. $, operativer Mittelabfluss 77,4 Mio. $ im Quartal (264,5 Mio. $ in neun Monaten); Ziel für Cash-Betriebskosten unter 375 Mio. $ (2026) und unter 360 Mio. $ (2027). Reichweite laut Firma bis 2029 – kein K.-o. Im Oktober 2026 Platzierung mit ~187 Mio. $ Nettoerlös (rund 9 % mehr Aktien, eigene Überschlagsrechnung); weitere Verwässerung bis 2029 wahrscheinlich.",
+   "quellen": [
+    "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Keine aktuellen Schätzungsrevisionen gefunden. Bären-Analyse (Simply Wall St, 7.12.) setzt den fairen Wert bei 3 $ an; Yahoo-Artikel (18.12.) fragt, ob die Pipeline reif für späte Studien ist. Positiv: Sanofi-Option und Daten zu REC-4881/REC-1245 im Q3-Bericht. ‚Gemischt‘.",
+   "quellen": [
+    "https://www.webull.com/news/16049915936998400",
+    "https://finance.yahoo.com/healthcare/articles/recursion-pharmaceuticals-stock-faces-questions-231631353.html"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "KI-Medikamentenforschung ist ein Stimmungsthema, das mit Zinsen und Biotech-Index schwankt; Zinssenkungen helfen langlaufenden Werten. US-Arzneimittelpreispolitik trifft Recursion erst spät. Dollar-Risiko für Euro-Anleger.",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Kein binäres Ereignis in den nächsten 10 Handelstagen; J.P.-Morgan-Konferenz ab 11.1. (mögliche Updates). Entscheidende Daten erst H2 2027 (Start einer Zulassungsstudie für REC-4881 abhängig von FDA-Gesprächen, Zwischendaten REC-1245).",
+   "quellen": [
+    "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Q3-Zahlen aus der Firmenmitteilung (über Finviz, Tier 1); Bewertung, Schulden und aktuelle Aktienzahl nicht aus Primärquelle geprüft. Bären- und Pressestimmen nur Tier 3/4.",
+   "quellen": [
+    "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Recursion verbindet automatisierte Laborexperimente mit KI, um Wirkstoffe schneller zu finden, und hat dafür große Datenmengen und Partner wie Sanofi. Ob die Plattform bessere Medikamente hervorbringt als klassische Forschung, ist nach Jahren noch nicht durch Zulassungen belegt. Gegen das Modell sprechen hohe laufende Kosten, wiederholte Kapitalaufnahmen und Rückschläge einzelner Programme.",
+ "pre_mortem": [
+  "Ein führendes Programm (REC-4881 oder REC-1245) enttäuscht, die FDA verlangt mehr Daten, der Zulassungspfad verschiebt sich",
+  "Neue Kapitalerhöhung zu tiefem Kurs, weil der Mittelabfluss kaum sinkt",
+  "Das Thema KI in der Pharmaforschung verliert an der Börse an Reiz"
+ ],
+ "bull_bedingungen": [
+  "Positive Zwischendaten REC-1245 und klarer FDA-Pfad für REC-4881",
+  "Neue Partner-Meilensteine über 50 Mio. $",
+  "Mittelabfluss sinkt wie angekündigt unter 360 Mio. $"
+ ],
+ "gegenthese": "Mit rund 0,75 Mrd. $ Cash ist mehr als ein Drittel des Börsenwerts durch Geld gedeckt; der Unternehmenswert von ~1,3 Mrd. $ für eine breite Pipeline plus Pharma-Partnerschaften ist im Branchenvergleich nicht hoch. Ein einziger klarer Studienerfolg könnte die Bewertung vervielfachen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 2,93 $ (unteres Ende des Seitwärtsbands) → Abwärtstrend",
+  "Neue Aktienausgabe über 10 % → noch negativer",
+  "Positiv: klare FDA-Einigung zum Zulassungsdesign REC-4881 → Neubewertung",
+  "Positiv: Schlusskurs über 3,67 $ mit steigender 200-Tage-Linie → Trend neu prüfen"
+ ],
+ "bias_check": "Die ‚KI-Story‘ und Cathie-Wood-Bekanntheit verleiten zu Vorschusslorbeeren; ich habe die Plattform nicht positiv bewertet, solange keine späte Studie Erfolg zeigt.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 0.8,
+   "annahmen": {
+    "cash_in_12m": "~0,35 Mrd. $",
+    "ev": "0,2 Mrd. $ (Pipeline kaum bewertet)",
+    "verwaesserung": "Aktien ~700 Mio. (Kapitalerhöhung)",
+    "rechnung": "(0,2 + 0,35) / 0,70 ≈ 0,8 $",
+    "eurusd": 1.0672
+   },
+   "ausloeser": "Wichtiges Programm scheitert, Kapitalerhöhung zu sehr tiefem Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 1.6,
+   "annahmen": {
+    "cash_in_12m": "~0,4 Mrd. $ (749 Mio. minus ~360 Mio. Abfluss)",
+    "ev": "0,7 Mrd. $",
+    "verwaesserung": "Aktien ~680 Mio.",
+    "rechnung": "(0,7 + 0,4) / 0,68 ≈ 1,6 $",
+    "eurusd": 1.0672
+   },
+   "ausloeser": "Daten verzögern sich, Markt bewertet die Pipeline niedriger, weitere Platzierung.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 3.0,
+   "annahmen": {
+    "cash_in_12m": "~0,4 Mrd. $",
+    "ev": "1,5 Mrd. $ (heute ~1,3)",
+    "verwaesserung": "Aktien ~640 Mio. (Basis ~625 Mio. aus Börsenwert/Kurs, +2 %)",
+    "rechnung": "(1,5 + 0,4) / 0,64 ≈ 3,0 $",
+    "eurusd": 1.0672
+   },
+   "ausloeser": "Pläne laufen nach Plan, aber ohne entscheidende Daten; Geldabfluss drückt den Wert je Aktie leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 7.5,
+   "annahmen": {
+    "cash_in_12m": "~0,45 Mrd. $ (Partnerzahlungen)",
+    "ev": "4,5 Mrd. $",
+    "verwaesserung": "Aktien ~660 Mio.",
+    "rechnung": "(4,5 + 0,45) / 0,66 ≈ 7,5 $",
+    "eurusd": 1.0672
+   },
+   "ausloeser": "Überzeugende Zwischendaten und FDA-Einigung, neue große Partnerschaft.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq); Handel und Spread an deutschen Plätzen nicht einzeln geprüft – Order am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate und länger (Daten H2 2027)",
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair",
+   "titel": "Recursion: Third Quarter 2026 Financial Results and extended cash runway (Firmenmitteilung, 11/2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Cash 561,5 Mio. $ (30.9.), pro forma 748,7 Mio. $ nach Platzierung; Reichweite bis 2029; Q3-Umsatz 18,6 Mio. $, Verlust 119 Mio. $; Meilensteine H2 2027.",
+   "gegenargument": "Reichweite ist eine Firmenaussage und setzt sinkende Kosten voraus."
+  },
+  {
+   "url": "https://www.webull.com/news/16049915936998400",
+   "titel": "Simply Wall St (über Webull): Caught out by Recursion's fall? Here's what bears saw (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Bären sehen fairen Wert 3 $: hoher Cash-Burn, frühe Pipeline, Partnerabhängigkeit.",
+   "gegenargument": "Modellgetriebener Meinungsartikel; geht nur als Warnsignal ein."
+  },
+  {
+   "url": "https://in.investing.com/news/stock-market-news/recursion-at-citi-healthcare-conference-fda-win-lifts-fap-push-93CH-5733465",
+   "titel": "Investing.com: Recursion at Citi healthcare conference – FDA win lifts FAP push (2.12.2026) – laut Tipps-Datei",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Management meldet Fortschritt mit der FDA beim FAP-Programm.",
+   "gegenargument": "Die Firmenmitteilung zum Q3 spricht nur von laufenden FDA-Gesprächen; ein ‚Sieg‘ ist nicht belegt."
+  },
+  {
+   "url": "https://finance.yahoo.com/healthcare/articles/recursion-pharmaceuticals-stock-faces-questions-231631353.html",
+   "titel": "Yahoo Finance: Recursion faces questions over clinical progress (18.12.2026) – nur Titel",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Anleger fragen nach −36 % im Jahr, ob die Pipeline reif für späte Studien ist.",
+   "gegenargument": "Nur Titel und Sektor-Zusammenfassung gelesen; kein eigener Erkenntniswert."
+  }
+ ],
+ "negativ_suche": [
+  "Recursion Pharmaceuticals downgrade OR lawsuit OR \"price target cut\" OR dilution 2026 (19.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Der Wandel zum klinischen Entwickler ist durch die Q3-Mitteilung belegt (Phase-1/2-Programme, Zulassungsstudie REC-4881 geplant für H2 2027). Den ‚FDA-Fortschritt‘ bestätigt die Primärquelle nur als laufende Gespräche; die Umsatz- und Verlustzahlen der Tipps-Quelle (55 Mio. $ / >500 Mio. $) passen grob zu den Firmenangaben."
+ },
+ "dividende": null,
+ "selbstkritik": "Schulden und genaue Aktienzahl nach der Oktober-Platzierung habe ich nicht geprüft; der Unternehmenswert ist daher eine Näherung. Biotech-Szenarien sind kaum kalibrierbar – die Wahrscheinlichkeiten sind grobe Schätzungen."
+}
