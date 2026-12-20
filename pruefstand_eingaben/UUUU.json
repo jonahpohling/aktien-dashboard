@@ -1,0 +1,299 @@
+{
+ "symbol": "UUUU",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Die Aktie fällt seit Monaten, Analysten senken ihre Ziele, und der geplante Kauf des Magnetherstellers VAC braucht mehr Geld, als Energy Fuels nach Abzug der Schulden hat – neue Aktien sind wahrscheinlich.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 18.12.: 5,91 $, 56 % unter der fallenden 200-Tage-Linie (13,58 $, Steigung −10 %) und unter der 50-Tage-Linie (6,77 $). Tiefere Tiefs bei Tages- und Wochenkursen (Wochentief 4,96 $ am 20.11.), −54 % in drei Monaten. Schwankung 76 % im Jahr, über dem Jahresmittel (71 %). Der Sprung von rund 5,14 $ (Eröffnung 17.12., Daily Political) auf 5,91 $ ist bei 26 % leerverkauften Aktien noch keine Trendwende.",
+   "quellen": [
+    "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "Börsenwert 1,55 Mrd. $ (Dashboard). Ende September 856 Mio. $ Cash und Wertpapiere gegen 700 Mio. $ Wandelanleihe (0,75 %, Wandlungspreis 20,34 $ – weit über dem Kurs, also faktisch Schulden) → Unternehmenswert rund 1,4 Mrd. $. Dem stehen rund 117 Mio. $ Umsatz im Jahr gegenüber (Q3: 29,2 Mio. $, hochgerechnet) – also rund das 12-Fache, bei operativem Verlust. Nach dem VAC-Kauf (rund 410 Mio. € Jahresumsatz hochgerechnet, aber operativ 87 Mio. € Verlust in neun Monaten) sinkt das Umsatz-Multiple, die Verluste steigen. Forward-KGV 34 (Dashboard) ist bei Verlust-Schätzung −0,41 $ je Aktie für 2026 nicht aussagekräftig.",
+   "quellen": [
+    "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results",
+    "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/exhibit99-1.htm",
+    "https://www.quantisnow.com/insight/energy-fuels-inc-filed-sec-form-8-k-other-events-financial-6831801",
+    "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "begruendung": "Stark: Uran wird für rund 23 $/Pfund gefördert und für rund 89 $ verkauft (Bruttomarge Uran ~63 %, MarketBeat nach Firmenangaben); Working Capital 932 Mio. $ – keine Liquiditätsnot, kein K.-o. Schwach: VAC kostet 718 Mio. $ bar plus 65,9 Mio. neue Aktien (+25 %) plus 212 Mio. $ abzulösende VAC-Schulden; finanziert über 250-Mio.-$-Kredit von Goldman und Kasse. Ein ATM-Programm über bis zu 500 Mio. $ (Aktienverkauf über die Börse) ist eingereicht. Wachstums-Investitionen 400–450 Mio. $ bis 2028. Der 725-Mio.-$-Kredit des Pentagons (OSC) ist nur bedingt zugesagt und für White Mesa/Metallanlage gedacht, nicht für VAC. Ein Großkunde des VAC-Werks in South Carolina hat gekündigt; Schiedsverfahren läuft.",
+   "quellen": [
+    "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results",
+    "https://www.quantisnow.com/insight/energy-fuels-inc-filed-sec-form-8-k-other-events-financial-6831801",
+    "https://www.stocktitan.net/sec-filings/UUUU/8-k-energy-fuels-inc-reports-material-event-7ceef96a0d8c.html",
+    "https://www.marketbeat.com/articles/mining-margins-energy-fuels-million-pound-uranium-test/",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/energy-fuels-vac-purchase-hinges-on-a-disputed-supply-deal-not-on-its-500-million-equity-option/70379170"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Negativ: B. Riley senkt Ziel 19 → 13 $ (11.12.), H.C. Wainwright 29,25 → 22,50 $ (5.11.), Zacks auf ‚Strong Sell‘ (9.11.); Q3-Verlust −0,20 $ je Aktie gegen −0,10 $ erwartet (Daily Political). Leerverkaufte Aktien 68,3 Mio. = 26 % des Streubesitzes, +15 % in zwei Wochen, 6,8 Tage zur Eindeckung (MarketBeat, Stand 30.11.). Kanzleien (Johnson Fistel, Block & Leviton) prüfen die VAC-Angaben – noch keine Klage. Durchschnittsziel 18 $ (4 Analysten) liegt dreimal über dem Kurs und hinkt dem Absturz hinterher.",
+   "quellen": [
+    "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html",
+    "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/short-interest/",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/energy-fuels-sheds-5-prozent-as-law-firm-presses-on-with-vac-review-and-rare-earth-milestones-pile/70657407"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Uranpreis um 89 $ stabil (Firmenpreis Q3), aber Uranaktien leiden seit Oktober unter einem Liquiditätsschock (Sprott, nur Überschrift gelesen). US-Politik stützt heimische Uran- und Seltene-Erden-Produktion (bedingte OSC-Zusage); Pentagon-Ausnahmen für chinesische Rohstoffe und eine mögliche Entspannung mit China können Seltene-Erden-Preise drücken. Dollar-Risiko; VAC bringt zusätzlich Euro-Kosten in Deutschland.",
+   "quellen": [
+    "https://investors.energyfuels.com/Y-m-d-Energy-Fuels-Receives-Conditional-U-S-Government-Support-to-Accelerate-Growth-in-Rare-Earths-and-Critical-Materials",
+    "https://sprott.com/insights/uranium-miners-a-liquidity-shock-not-a-broken-thesis/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Keine Quartalszahlen in den nächsten 10 Handelstagen (Q4-Termin unbekannt, üblicherweise Ende Februar). Offene Ereignisse: VAC-Abschluss Anfang 2027 (Frist 22.3.2027, bei Behördenverzögerung 22.6.), Ausgang des Schiedsverfahrens, Investitionsentscheidung zum Donald-Projekt ‚bis Ende 2026‘, mögliche ATM-Verkäufe jederzeit.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/UUUU/8-k-energy-fuels-inc-reports-material-event-7ceef96a0d8c.html",
+    "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Q3-Zahlen, VAC-Bedingungen, Finanzierung und Wandelanleihe aus Firmenmitteilungen und 8-K (Tier 1, teils über Stocktitan/Quantisnow). Aktienzahl (264,8 Mio.) und Short-Quote nur aus MarketBeat; Details zum Kundenstreit und ATM-Nutzung nur aus Tier-4-Artikeln; operativer Cashflow 2026 und Q4-Termin nicht gefunden.",
+   "quellen": [
+    "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results",
+    "https://www.stocktitan.net/sec-filings/UUUU/8-k-energy-fuels-inc-reports-material-event-7ceef96a0d8c.html",
+    "https://www.quantisnow.com/insight/energy-fuels-inc-filed-sec-form-8-k-other-events-financial-6831801",
+    "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/short-interest/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Energy Fuels ist der größte US-Uranproduzent mit niedrigen Förderkosten und besitzt mit White Mesa die einzige US-Anlage, die Seltene Erden aus Monazit verarbeiten kann. Mit VAC will die Firma die ganze Kette bis zum Magneten abdecken – strategisch logisch, aber teuer, verlustreich und abhängig von einem umstrittenen Kundenvertrag. In fünf Jahren spricht die geopolitische Nachfrage nach westlichen Seltenen Erden dafür; dagegen sprechen Ausführungsrisiko, hohe Investitionen und Verwässerung.",
+ "pre_mortem": [
+  "Der VAC-Kauf schließt, der Kundenvertrag in South Carolina fällt endgültig weg, VAC verliert weiter Geld; das Loch wird über ATM-Aktienverkäufe zu 3–4 $ gestopft.",
+  "Uranpreis fällt deutlich unter 80 $, während die Kosten für Seltene Erden und Investitionen steigen.",
+  "Der Pentagon-Kredit wird nicht endgültig vergeben oder verzögert sich, die Seltene-Erden-Pläne werden gestreckt."
+ ],
+ "bull_bedingungen": [
+  "VAC schließt mit Kaufpreisminderung und Einigung im Kundenstreit",
+  "OSC-Kredit über 725 Mio. $ wird endgültig unterzeichnet",
+  "Uranverkäufe 2027 wie geplant (~1,11 Mio. Pfund) bei mindestens 85 $/Pfund",
+  "Keine großen ATM-Verkäufe unter 6 $"
+ ],
+ "gegenthese": "Der Börsenwert liegt kaum über den liquiden Mitteln; das profitable Urangeschäft und strategisch einzigartige US-Anlagen werden fast geschenkt, und 26 % Leerverkäufe können bei guten Nachrichten eine starke Eindeckungsrally auslösen. Der CEO hat laut MarketBeat nach der VAC-Ankündigung für rund 1 Mio. $ Aktien gekauft.",
+ "kill_kriterien": [
+  "Schlusskurs unter 4,73 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
+  "Meldung über ATM-Verkäufe von mehr als 10 % der Aktien oder neue Kapitalerhöhung → noch negativer",
+  "Positiv: VAC-Schiedsverfahren beigelegt und OSC-Kredit unterzeichnet → Neubewertung",
+  "Positiv: Schlusskurs über 6,77 $ (50-Tage-Linie) mit höherem Tief über 4,96 $ → Trend neu prüfen"
+ ],
+ "bias_check": "Die Geschichte ‚USA unabhängig von China machen‘ und der tiefe Kurs (−79 % vom Hoch) verleiten zum Schnäppchen-Denken. Ich habe den hohen Bargeldbestand gegen die Wandelanleihe und die VAC-Zahlungen gerechnet; netto bleibt nach dem Kauf eine Nettoverschuldung.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 1.0,
+   "annahmen": {
+    "umsatz_2027_mio_usd": 500,
+    "multiple": "EV/Umsatz 2,0",
+    "nettoverschuldung_mrd": 0.55,
+    "aktien_mio": 450,
+    "verwaesserung": "265 Mio. heute + 66 Mio. VAC + ~120 Mio. ATM zu ~3–4 $",
+    "rechnung": "0,5 × 2,0 = 1,0 Mrd. $ − 0,55 = 0,45 Mrd. $ / 450 Mio. ≈ 1,00 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Kundenvertrag VAC endgültig weg, Verluste steigen, Aktienverkäufe zu sehr tiefen Kursen, Uranpreis fällt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 2.35,
+   "annahmen": {
+    "umsatz_2027_mio_usd": 520,
+    "multiple": "EV/Umsatz 3,0",
+    "nettoverschuldung_mrd": 0.55,
+    "aktien_mio": 430,
+    "verwaesserung": "+66 Mio. VAC + ~100 Mio. ATM",
+    "rechnung": "0,52 × 3,0 = 1,56 Mrd. $ − 0,55 = 1,01 Mrd. $ / 430 Mio. ≈ 2,35 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "VAC schließt ohne Lösung im Kundenstreit; ATM wird weitgehend genutzt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 5.1,
+   "annahmen": {
+    "umsatz_2027_mio_usd": 540,
+    "umsatz_herleitung": "Uran 1,11 Mio. Pfund × ~85 $ ≈ 95 Mio. + VAC ~410 Mio. € ≈ 440 Mio. $ (hochgerechnet aus 9 Monaten)",
+    "multiple": "EV/Umsatz 4,8",
+    "nettoverschuldung_mrd": 0.5,
+    "nettoverschuldung_herleitung": "856 Mio. Cash − ~250 Mio. Burn/Investitionen − 718 VAC − 212 VAC-Schulden + 250 Kredit + 500 ATM ≈ 430 Mio. Cash gegen 950 Mio. Schulden",
+    "aktien_mio": 414,
+    "verwaesserung": "265 + 66 VAC + ~83 ATM (500 Mio. $ zu ~6 $)",
+    "rechnung": "0,54 × 4,8 = 2,6 Mrd. $ − 0,5 = 2,1 Mrd. $ / 414 Mio. ≈ 5,10 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "VAC schließt planmäßig, Uran läuft stabil, Finanzierung über ATM wie vorbereitet.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 10.0,
+   "annahmen": {
+    "umsatz_2027_mio_usd": 600,
+    "multiple": "EV/Umsatz 7,3",
+    "nettoverschuldung_mrd": 0.4,
+    "aktien_mio": 400,
+    "verwaesserung": "+66 Mio. VAC + ~70 Mio. ATM zu höheren Kursen",
+    "rechnung": "0,6 × 7,3 = 4,4 Mrd. $ − 0,4 = 4,0 Mrd. $ / 400 Mio. ≈ 10,00 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Einigung im Kundenstreit, OSC-Kredit unterzeichnet, Uranpreis steigt, Leerverkäufer decken ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (NYSE American, auch TSX); in Deutschland u. a. auf Tradegate gehandelt (Kurs in € laut ad-hoc-news); Spread nicht geprüft, bei Kurs um 5–6 $ vermutlich über 0,5 % – Order zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results",
+   "titel": "Energy Fuels: Q3-2026 Results (Firmenmitteilung, 4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 29,2 Mio. $ (fast nur Uran: 320.000 Pfund zu 88,90 $), Nettoverlust 52 Mio. $ vor allem durch Wertpapierverluste; 76 Mio. $ Cash plus 780 Mio. $ Wertpapiere; VAC-Abschluss Anfang 2027.",
+   "gegenargument": "Nennt weder Aktienzahl noch Cashflow noch Schulden – das Bild der Bilanz ist ohne 10-Q geschönt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/exhibit99-1.htm",
+   "titel": "Energy Fuels 8-K Exhibit: Wandelanleihe 0,75 % bis 2031 (1.10.2025, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Wandelanleihe (aufgestockt auf 700 Mio. $), Zins 0,75 %, fällig 2031, Wandlungspreis rund 20,34 $.",
+   "gegenargument": "Niedriger Zins und lange Laufzeit – kurzfristig keine Belastung."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/UUUU/8-k-energy-fuels-inc-reports-material-event-7ceef96a0d8c.html",
+   "titel": "Energy Fuels 8-K: VAC-Fusion, 250-Mio.-$-Kredit, OSC-Zusage (26.6.2026, über Stocktitan)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "VAC-Kauf wird aus Kasse und einem 250-Mio.-$-Kredit von Goldman bezahlt; die OSC-Zusage über 725 Mio. $ ist bedingt und für White Mesa und eine Metallanlage gedacht; Frist 22.3.2027.",
+   "gegenargument": "Bedingte Zusagen werden bei strategischen Projekten oft final; der Kredit wäre 20 Jahre lang günstig."
+  },
+  {
+   "url": "https://www.quantisnow.com/insight/energy-fuels-inc-filed-sec-form-8-k-other-events-financial-6831801",
+   "titel": "Quantisnow zu 8-K: VAC für rund 1,4 Mrd. $ – 718 Mio. $ bar plus 65,9 Mio. Aktien (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Kaufpreis ist durch den Kursverfall auf rund 1,4 Mrd. $ gefallen; VAC machte in neun Monaten 305,5 Mio. € Umsatz, aber 87 Mio. € operativen Verlust; 212 Mio. $ VAC-Schulden werden abgelöst.",
+   "gegenargument": "Der niedrigere Preis bedeutet auch, dass Energy Fuels weniger in Aktien zahlt als ursprünglich (1,9 Mrd. $)."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/short-interest/",
+   "titel": "MarketBeat: Energy Fuels Short Interest (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "68,3 Mio. Aktien leerverkauft (26 % des Streubesitzes, 6,8 Tage zur Eindeckung), Anstieg um 15 %; 264,8 Mio. Aktien ausstehend.",
+   "gegenargument": "Hohe Short-Quote kann zu einer schnellen Eindeckungsrally führen."
+  },
+  {
+   "url": "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html",
+   "titel": "Daily Political: Energy Fuels rated ‚Buy‘ by analysts (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens ‚Buy‘ (4 Analysten), Ziel 18,12 $; B. Riley senkt auf 13 $, H.C. Wainwright auf 22,50 $, Zacks auf ‚Strong Sell‘; Q3-Verlust schlechter als erwartet.",
+   "gegenargument": "Automatisch erzeugte Seite; Ziele weit über dem Kurs zeigen eher Trägheit der Analysten als Unterbewertung."
+  },
+  {
+   "url": "https://www.marketbeat.com/articles/mining-margins-energy-fuels-million-pound-uranium-test/",
+   "titel": "MarketBeat: Mining Margins – Energy Fuels' Million-Pound Uranium Test (24.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Förderkosten rund 23 $/Pfund, Uran-Bruttomarge ~63 %; Uranverkäufe 2027 +35 % auf ~1,11 Mio. Pfund; ATM über 500 Mio. $ eingereicht; Investitionen 400–450 Mio. $ bis 2028.",
+   "gegenargument": "Uranmarge ist hoch, aber das Urangeschäft ist zu klein, um VAC-Verluste und Investitionen zu tragen. (Seite enthält eine an KI-Assistenten gerichtete Anweisung – ignoriert.)"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/energy-fuels-vac-purchase-hinges-on-a-disputed-supply-deal-not-on-its-500-million-equity-option/70379170",
+   "titel": "ad-hoc-news: VAC-Kauf hängt am umstrittenen Liefervertrag (21.10.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Ein Kunde des VAC-Werks in Sumter (South Carolina) kündigte am 1.7. den Liefervertrag, VAC leitete am 7.7. ein Schiedsverfahren ein; Vertrag wurde angepasst (mögliche Preisminderung), ATM über 500 Mio. $ eingereicht.",
+   "gegenargument": "Nur Sekundärbericht ohne genaue Zahlen; geht ausschließlich als Warnsignal ein."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/energy-fuels-sheds-5-prozent-as-law-firm-presses-on-with-vac-review-and-rare-earth-milestones-pile/70657407",
+   "titel": "ad-hoc-news: Energy Fuels −5 %, Kanzlei prüft VAC-Angaben (8.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kanzlei Johnson Fistel prüft mögliche Wertpapierrechtsverstöße bei den VAC-Angaben; Pilot-Gadoliniumoxid hergestellt; 1,11 Mio. Pfund Uranverkäufe für 2027 geplant.",
+   "gegenargument": "Solche Kanzlei-‚Untersuchungen‘ sind oft Mandantenwerbung ohne Substanz; nur Warnsignal."
+  },
+  {
+   "url": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+   "titel": "OilPrice.com: Energy Fuels pausiert Seltene Erden für Uran-Kampagne (28.11.2026) – Quelle 2 der Tipps-Datei",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "White Mesa verarbeitet ab Dezember bis ins erste Quartal 2027 rund 1 Mio. Pfund Uran und pausiert dafür die Seltenen Erden.",
+   "gegenargument": "Die Uran-Kampagne bringt Umsatz erst bei Lieferung; die Pause verzögert den Seltene-Erden-Aufbau."
+  }
+ ],
+ "negativ_suche": [
+  "Energy Fuels VAC Vacuumschmelze acquisition price shares dilution stock plunge (20.12.)",
+  "Energy Fuels VAC cash consideration financing equity offering OR bridge loan OR dilution analyst concern (20.12.)",
+  "Energy Fuels UUUU short interest percent float December 2026 (20.12.)",
+  "Energy Fuels shares fall rare earth pause uranium campaign (20.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teilweise bestätigt, aber irreführend verkürzt: Die Uran-Kampagne (~1 Mio. Pfund bis Q1 2027) und ~35 % mehr Lieferungen 2027 stammen aus Firmenaussagen (über OilPrice/MarketBeat). Der ‚Pentagon-Kredit bis 725 Mio. $‘ ist laut 8-K nur eine bedingte Zusage, nicht ‚zugesagt‘ im Sinne von unterzeichnet. Die These verschweigt das größte Risiko: den VAC-Kauf mit Kundenstreit, Nettoverschuldung danach und einem 500-Mio.-$-Aktienprogramm."
+ },
+ "dividende": null,
+ "selbstkritik": "Den 10-Q für Q3 habe ich nicht direkt gelesen; Aktienzahl, ATM-Nutzung und operativer Cashflow sind daher nur aus Sekundärquellen bzw. Lücke. Die Szenarien unterstellen, dass VAC abschließt – scheitert der Kauf, wäre die Bilanz deutlich besser (netto rund 0,15 Mrd. $ Cash) und der Bear-Fall zu pessimistisch. Den CEO-Aktienkauf habe ich nur als Überschrift gesehen."
+}

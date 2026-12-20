@@ -41,8 +41,9 @@
   },
   "p5_makro_sektor": {
    "punkte": 3,
-   "begruendung": "Leicht besser: Die texanische Netzaufsicht ERCOT strich bei ihrer Prüfung nur 18 geplante Großverbraucher mit ~11,2 GW und ließ 344 mit ~180 GW zu (10.12., via TIKR/Yahoo). Die neue Gouverneurin Hinojosa hat aber ein Moratorium für neue Genehmigungen angekündigt (Newsweek 6.11.), Amtsantritt 19.1.; Bestandsanlagen wären laut Ankündigung nicht betroffen. Im PJM-Gebiet laufen Beschwerden gegen die hohen Kapazitätspreise. Dollar-Risiko bei EUR/USD 1,0732.",
+   "begruendung": "Texas: Die Netzaufsicht ERCOT ließ bei ihrer Prüfung 344 Großverbraucher-Projekte zu und strich 18 (~11,2 GW); am 17.12. sagte ERCOT der Aufsicht PUC aber, dass die Entwicklerangaben nicht unabhängig geprüft sind, rund zwei Drittel der geplanten Rechenzentren noch keinen Endkunden haben und die 177 GW bis 2032 ‚ambitioniert‘ sind. Die PUC beschloss am 17.12. einstimmig, dass Großverbraucher mehr Netzkosten tragen (Inkrafttreten unklar) – das dämpft Rechenzentrumsprojekte etwas, nimmt aber auch politischen Druck. Gouverneurin Hinojosa (Amtsantritt 19.1., Parlament ab 12.1.) bleibt bei ihrem Moratorium für neue Genehmigungen. Im PJM-Gebiet laufen Beschwerden gegen die hohen Kapazitätspreise. Dollar-Risiko bei EUR/USD 1,0732.",
    "quellen": [
+    "https://communityimpact.com/central-austin/texas-legislature/live-updates-ercot-presents-data-center-audit-to-state-regulators/",
     "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
     "https://newsweek.com/texas-hits-brakes-on-data-centers-and-elon-musks-plans-12675796",
     "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
@@ -50,11 +51,12 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Binäres Ereignis in 3 Handelstagen: PJM veröffentlicht am 22.12. nach US-Börsenschluss das Ergebnis der Auktion 2029/30 (PJM, Tier 1). Vistra erhielt in der Vorauktion 10.924 MW zu 325 $ je MW und Tag (8-K vom 14.7.), nach eigener Rechnung rund 1,3 Mrd. $ im Jahr. Erwartet wird der Höchstpreis; ein Ergebnis darunter wäre ein Rückschlag. Danach am 19.1. Amtsantritt der Gouverneurin, Q4-Zahlen voraussichtlich Ende Februar (nicht bestätigt).",
+   "begruendung": "Binäres Ereignis in 2 Handelstagen: PJM veröffentlicht am Dienstag, 22.12., nach US-Börsenschluss das Ergebnis der Auktion 2029/30 (PJM, Tier 1); die Kursreaktion kommt am 23.12. Vistra erhielt in der Vorauktion 10.924 MW zu 325 $ je MW und Tag (8-K vom 14.7.), nach eigener Rechnung rund 1,3 Mrd. $ im Jahr. Erwartet wird der Höchstpreis (Modo Energy); ein Ergebnis darunter wäre ein Rückschlag. Am 22.12. ist zudem Ex-Dividende-Tag (0,231 $). Danach 12.1. Parlament und 19.1. Amtsantritt der Gouverneurin in Texas, Q4-Zahlen voraussichtlich Ende Februar (nicht bestätigt).",
    "quellen": [
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
     "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
-    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
+    "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
+    "https://www.defenseworld.net/2026/12/19/vistra-corp-vst-what-are-brokerages-thinking-about-this-stock.html"
    ]
   },
   "p7_datenlage": {
@@ -265,16 +267,53 @@
    "eingepreist": "ja",
    "kernaussage": "2,7 % des Streubesitzes leerverkauft, 1,9 Tage.",
    "gegenargument": "Niedrig, daher kaum Kursrisiko durch Eindeckungen."
+  },
+  {
+   "url": "https://communityimpact.com/central-austin/texas-legislature/live-updates-ercot-presents-data-center-audit-to-state-regulators/",
+   "titel": "Community Impact: ERCOT presents data center reports to grid regulator (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "PUC beschließt höhere Netzkostenanteile für Großverbraucher; ERCOT: Entwicklerangaben ungeprüft, zwei Drittel der Rechenzentren ohne Endkunden, nächste Schritte Januar bis April.",
+   "gegenargument": "Lokale Nachrichtenseite; die Kostenregel betrifft Verbraucher, nicht direkt Vistras Erzeugungsmargen."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/19/vistra-corp-vst-what-are-brokerages-thinking-about-this-stock.html",
+   "titel": "MarketBeat-Syndikat: Vistra – Analystenübersicht (19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Durchschnittsziel 203,53 $ (19 Häuser, 18 Kaufen); keine neuen Analysten- oder Insidermeldungen 17.–19.12.; Dividende 0,231 $, ex 22.12.",
+   "gegenargument": "Automatisch erstellt, Kursziele veraltet; widerspricht nicht den sinkenden Gewinnschätzungen."
+  },
+  {
+   "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
+   "titel": "Energy News Beat: PJM's 2029/30 auction is expected to clear at the cap (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Modo Energy erwartet Räumung am Deckel 337,83 $ und erneute Unterdeckung.",
+   "gegenargument": "Weitergabe einer Prognose; die Erwartung ist eingepreist."
   }
  ],
  "negativ_suche": [
-  "Vistra downgrade OR \"short seller\" OR lawsuit OR \"price target\" December 2026",
-  "Hinojosa data center moratorium Texas legislature December 2026 Vistra",
-  "Vistra stock downgrade OR \"data center moratorium\" OR \"price target cut\" December 2026 (19.12.)"
+  "Vistra downgrade OR lawsuit OR \"price target cut\" OR \"data center moratorium\" Texas December 2026 (20.12.)",
+  "Vistra VST stock news December 19 2026 analyst (20.12.)",
+  "Hinojosa data center moratorium Texas news this week (20.12.)",
+  "Texas PUC December 17 ERCOT large load data center review findings (20.12.)"
  ],
  "tipp_pruefung": null,
- "dividende": "Ziel laut Call mindestens 300 Mio. $ Dividende pro Jahr; bei ~339 Mio. Aktien rund 0,89 $ je Aktie bzw. ~0,7 % Rendite (eigene Rechnung aus früherer Prüfung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "selbstkritik": "Die Suche fand nur ältere Artikel zu Texas-Rechenzentren (ohne gesichertes Datum, nicht verwendet). Das Urteil hängt am Schätzungstrend, den ich heute nicht neu prüfen konnte.",
+ "dividende": "Quartalsdividende 0,231 $ (ex 22.12., Zahlung 31.12.; MarketBeat-Syndikat 19.12.), aufs Jahr rund 0,92 $ bzw. ~0,7 % Rendite beim Kurs 139,86 $ (eigene Rechnung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "selbstkritik": "Seit 18.12. keine Herabstufung, Klage oder Prognoseänderung gefunden; die letzte Zielsenkung (BMO 4.12.) ist schon eingerechnet. Neu sind die PUC-Sitzung vom 17.12. (Kostenregel, Zweifel an der Rechenzentrums-Pipeline) und der Ex-Dividende-Tag 22.12. – beides bestätigt die bisherige Einschätzung, ohne Punkte zu verschieben. Scores und Szenarien unverändert, Countdown auf 2 Handelstage aktualisiert. Szenario-Check: Ziele als EPS 2028e × KGV hergeleitet, Spanne rund 0,92 Jahres-σ (zulässig 0,9–1,8). Kritisch: Der Bear-Fall (−57 %) kombiniert zwei harte Annahmen (EPS 7,5 $ statt Konsens 11,1 $ und KGV 8); bei Lognormal-Verteilung mit der heutigen Schwankung läge ein solcher Rückgang eher bei ~11 % statt 22 %. Er ist so breit, weil die Kalibrierung gegen die erhöhte 60-Tage-Schwankung (69 %, Jahresmittel 46 %) misst. Der gewichtete Wert (~142 $) liegt fast am Kurs – Hinweis auf Ankern. Das Urteil hängt weiter am Schätzungstrend, den ich heute nicht neu messen konnte.",
  "handelbarkeit": "NYSE-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
  "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)"
 }

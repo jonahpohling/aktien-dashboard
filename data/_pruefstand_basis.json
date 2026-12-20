@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-19",
- "eurusd": 1.0672,
- "eurusd_datum": "2026-12-19",
+ "stand": "2026-12-20",
+ "eurusd": 1.067,
+ "eurusd_datum": "2026-12-20",
  "rows": [
   {
    "symbol": "NVDA",
@@ -5131,7 +5131,7 @@
     "fpe": null,
     "eps": -1.71,
     "margin": null,
-    "rev_growth": null,
+    "rev_growth": 16.16,
     "mcap_mrd": 1.91,
     "chg_1y": -62.46,
     "high52": 32.8,
@@ -5251,10 +5251,9 @@
    "datencheck": {
     "status": "eingeschraenkt",
     "hinweise": [
-     "Lücken: rev_growth, margin, fpe, pe (pe fehlt meist bei Verlust)"
+     "Lücken: margin, fpe, pe (pe fehlt meist bei Verlust)"
     ],
     "luecken": [
-     "rev_growth",
      "margin",
      "fpe",
      "pe"
@@ -14505,7 +14504,7 @@
     "low52": 104.83
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -14646,7 +14645,7 @@
     "low52": 42.12
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -14804,7 +14803,7 @@
     "low52": 22.5
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -14965,7 +14964,7 @@
     "low52": 79.6
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -15107,39 +15106,39 @@
    "sector": "Raumfahrt",
    "kind": "Top",
    "currency": "USD",
-   "price": 48.65,
-   "datum": "2026-12-17",
+   "price": 48.46,
+   "datum": "2026-12-16",
    "kennzahlen": {
-    "pe": 31.93,
-    "fpe": 41.99,
+    "pe": 31.8,
+    "fpe": 36.75,
     "eps": 1.52,
     "margin": 18.06,
     "rev_growth": 3.59,
-    "mcap_mrd": 5.16,
+    "mcap_mrd": 5.14,
     "chg_1y": 176.42,
     "high52": 57.18,
     "low52": 16.3
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
-    "tage_d": 59,
+    "tage_d": 58,
     "wochen_w": 261,
     "hinweise": [
      "Keine Tageshochs/-tiefs: Volatilität aus Schlusskursen statt echter ATR."
     ],
-    "sigma_d": 0.01845,
-    "sigma_quelle": "Tagesschlusskurse (58 Renditen)",
-    "vola_jahr_pct": 29.3,
+    "sigma_d": 0.0186,
+    "sigma_quelle": "Tagesschlusskurse (57 Renditen)",
+    "vola_jahr_pct": 29.5,
     "vola_1j_mittel_pct": 51.7,
     "ma50": 45.22,
     "ma200_eigen": 43.82,
     "ma200_eigen_art": "40 Wochen (Näherung)",
     "ma200_steigung_pct": 5.08,
     "ma200": 43.56,
-    "abstand_ma200_pct": 11.69,
+    "abstand_ma200_pct": 11.25,
     "ma200_richtung": "steigend",
     "ueber_ma50": true,
     "ma50_ueber_ma200": true,
@@ -15173,8 +15172,8 @@
      ]
     ],
     "hoehere_tiefs_d": true,
-    "perf_3m_pct": 3.18,
-    "perf_6m_pct": 9.5,
+    "perf_3m_pct": 2.78,
+    "perf_6m_pct": 9.07,
     "unterstuetzungen": [
      {
       "name": "Wochen-Tief vom 18.09.2026",
@@ -15239,14 +15238,14 @@
       "kurs": 57.18
      }
     ],
-    "rs_3m_vs_sektor_pp": 16.7,
-    "rs_6m_vs_sektor_pp": 48.5,
+    "rs_3m_vs_sektor_pp": 16.3,
+    "rs_6m_vs_sektor_pp": 48.1,
     "rs_index": null
    },
    "datencheck": {
     "status": "eingeschraenkt",
     "hinweise": [
-     "Nur 59 Tageskurse vorhanden."
+     "Nur 58 Tageskurse vorhanden."
     ],
     "luecken": []
    },
@@ -15273,7 +15272,7 @@
     "low52": 32.06
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -15436,7 +15435,7 @@
     "low52": 9.71
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -15590,7 +15589,7 @@
     "low52": 14.45
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -15761,7 +15760,7 @@
     "low52": 8.01
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -15916,7 +15915,7 @@
     "low52": 5.4
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {
@@ -16067,7 +16066,7 @@
     "low52": 16.19
    },
    "sektor_median": {
-    "pe": 17.7,
+    "pe": 17.6,
     "fpe": 49.6
    },
    "technik": {

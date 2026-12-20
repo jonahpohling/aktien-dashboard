@@ -673,7 +673,7 @@
    "fpe": null,
    "ma200": 16.53,
    "mcap_mrd": 1.91,
-   "rev_growth": null,
+   "rev_growth": 16.16,
    "margin": null,
    "eps": -1.71,
    "high52": 32.8,
@@ -1966,13 +1966,13 @@
    "sector": "Raumfahrt",
    "kind": "Top",
    "currency": "USD",
-   "price": 48.65,
-   "datum": "2026-12-17",
+   "price": 48.46,
+   "datum": "2026-12-16",
    "chg_1y": 176.42,
-   "pe": 31.93,
-   "fpe": 41.99,
+   "pe": 31.8,
+   "fpe": 36.75,
    "ma200": 43.56,
-   "mcap_mrd": 5.16,
+   "mcap_mrd": 5.14,
    "rev_growth": 3.59,
    "margin": 18.06,
    "eps": 1.52,
@@ -2104,7 +2104,7 @@
  "meta": [
   {
    "label": "Gesammelt",
-   "value": "19.12.2026, 06:55 (Berlin), per Websuche"
+   "value": "20.12.2026, 05:45 (Berlin), per Websuche (Wochenende: Schlusskurse vom 18.12.2026; Stichprobe bestätigt unveränderte Werte)"
   },
   {
    "label": "Quelle",

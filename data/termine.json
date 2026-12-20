@@ -1,36 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-18",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA: BIOSECURE-Liste chinesischer Biotech-Firmen fällig",
-   "symbol": "",
-   "hinweis": "Die US-Regierung (OMB) muss bis spätestens zu diesem Tag ihre erste Liste bedenklicher Biotech-Firmen veröffentlichen; betrifft Lieferketten von Pharma- und Biotech-Konzernen.",
-   "quelle_titel": "Holland & Knight (19.11.2026)",
-   "quelle_url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
-  },
-  {
-   "datum": "2026-12-18",
-   "zeit": "",
-   "typ": "Notenbank",
-   "titel": "Bank of Japan: Zinsentscheid",
-   "symbol": "",
-   "hinweis": "Ein Zinsschritt in Japan kann den Yen und weltweit Technologiewerte bewegen; Uhrzeit nicht genannt.",
-   "quelle_titel": "ms-aktuell: DAX vor wichtiger Börsenwoche mit drei Zinsentscheidungen",
-   "quelle_url": "https://ms-aktuell.de/welt/dax-ausblick-12-12-2026/"
-  },
-  {
-   "datum": "2026-12-18",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "Großer Verfallstag (Hexensabbat) an den Terminbörsen",
-   "symbol": "",
-   "hinweis": "Letzter großer Verfall des Jahres; oft hohe Umsätze und Schwankungen.",
-   "quelle_titel": "Finviz: The Week Ahead – Inflation Data, Final Triple Witching of 2026",
-   "quelle_url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-  },
-  {
    "datum": "2026-12-20",
    "zeit": "",
    "typ": "Markt",
@@ -194,7 +164,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "19.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "20.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

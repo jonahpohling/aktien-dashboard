@@ -1,0 +1,266 @@
+{
+ "symbol": "RCAT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Red Cat hat sein Umsatzziel gestrichen, verbrennt viel Geld und will gleichzeitig für rund 205 Mio. € die österreichische Steyr Motors bar kaufen – woher das Geld danach kommt, ist offen, eine Kapitalerhöhung zu tiefen Kursen ist wahrscheinlich.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 0,
+   "begruendung": "Schluss 18.12.: 2,51 $, 71 % unter der stark fallenden 200-Tage-Linie (8,66 $, Steigung −11 %) und unter der 50-Tage-Linie (3,41 $). Keine höheren Tiefs (Tagestiefs 1,73 $ am 24.11., 1,83 $ am 16.12.); 6 Monate −78 %, deutlich schwächer als der Defense-Sektor. Jahresschwankung 141 %, über dem eigenen Mittel (122 %). Der Sprung der letzten zwei Tage (von 1,83 auf 2,51 $) ist noch keine Trendwende. Das Skript meldet technisch ‚fallendes Messer‘.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 6,
+   "begruendung": "Börsenwert ~0,38 Mrd. $ (Dashboard) bei 242,7 Mio. $ Cash und kaum Schulden (0,9 Mio. $) zum 30.9. (10-Q) → Unternehmenswert rund 0,14 Mrd. $ bei gut 47 Mio. $ Umsatz in neun Monaten. Das wirkt billig, ist es aber nur, solange das Geld nicht für Steyr (rund 205 Mio. € ≈ 219 Mio. $ bei vollständiger Annahme, eigene Umrechnung) und den laufenden Verlust abfließt. Nach der Übernahme fällt der Cash-Puffer weg; der Wert hängt dann an Aufträgen, die Red Cat zuletzt nicht liefern konnte.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000748268/000162828026074175/rcat-20260930.htm",
+    "https://www.panabee.com/news/red-cat-launches-eur-39-per-share-tender-offer-for-steyr-motors"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 3,
+   "begruendung": "Q3 2026 (10-Q): Umsatz 11,8 Mio. $ (Erwartung rund 40 Mio. $), Bruttomarge 0,6 %, Nettoverlust 40,4 Mio. $; operativer Mittelabfluss 156,8 Mio. $ in neun Monaten (davon 93,8 Mio. $ für Lagerbestände). Lager auf 127,3 Mio. $ aufgebläht – laut Roth rund 40 Mio. $ für einen erwarteten Auftrag, der nicht kam. Aktienzahl +53 % zum Vorjahr (153 Mio.), interne Kontrollen laut Management nicht wirksam. Cash 242,7 Mio. $ reicht laut Firma ‚mindestens 12 Monate‘, die Aussage berücksichtigt aber nicht erkennbar die Barzahlung für Steyr; die Finanzierungsquelle wird nirgends genannt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000748268/000162828026074175/rcat-20260930.htm",
+    "https://blockonomi.com/red-cat-holdings-rcat-stock-falls-30-after-pulling-2026-revenue-guidance/",
+    "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 1,
+   "begruendung": "Am 16.11. Umsatzziel 2026 (150–180 Mio. $) ersatzlos zurückgezogen. Kursziele am 17.11. massiv gesenkt: Needham 15 → 5 $, HC Wainwright 20 → 10 $, Piper Sandler 6 → 3 $ (neutral). Seit 7.12. Wertpapier-Sammelklage in Utah (Klasse 7.5.–16.11.2026), dazu ältere Klage in New Jersey. CEO verkauft monatlich 150.000 Aktien nach Handelsplan (zuletzt zu 1,87 $). Positiv nur Kleinigkeiten (150.000 $ Preisgeld Army-Wettbewerb). Short-Interest nicht gefunden – Lücke.",
+   "quellen": [
+    "https://www.thecerbatgem.com/2026/11/20/recent-investment-analysts-ratings-updates-for-red-cat-rcat.html",
+    "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/red-cat-s-steyr-bid-clears-key-hurdle-while-insider-selling-tests-investor-nerves/70688114"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Das Pentagon will viele günstige Drohnen kaufen, aber Gelder fließen langsamer als erwartet (Haushalt/NDAA hängt laut Sektor-News im Kongress), und Red Cat ging in der zweiten Runde des Drohnen-Programms (Gauntlet II) leer aus. Auch Steyr meldet, dass Rüstungsgeld langsamer ankommt. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+    "https://boerse-express.com/news/articles/red-cat-aktie-steyr-vorstand-raet-zum-barangebot-969545"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Endergebnis der Steyr-Annahmefrist am 22./23.12. (Mindestannahme 50 % + 1 Aktie bereits erreicht); Abschluss abhängig von Investitionsprüfungen in Österreich, Australien, Italien und Großbritannien bis 30.6.2027. Frist für den Hauptkläger der Sammelklage 5.2.2027. Q4-Zahlen voraussichtlich März 2027 (Termin nicht bestätigt). Jederzeit möglich: Kapitalerhöhung zur Finanzierung.",
+   "quellen": [
+    "https://www.stocktitan.net/news/RCAT/voluntary-public-purchase-offer-by-smot-acquisition-gmb-h-to-the-eq8gnojwvagf.html"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Kernzahlen aus dem 10-Q (Tier 1); Steyr-Angebot und Annahmequote aus Firmenmitteilungen (über Stocktitan/GlobeNewswire). Lücken: Finanzierung der Übernahme, Steyr-Umsatz und -Cash, Short-Interest, Analystenschätzungen 2027.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000748268/000162828026074175/rcat-20260930.htm",
+    "https://www.globenewswire.com/news-release/2026/10/19/3382970/0/en/index.html"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Finanzierung ungeklärt: Barkauf Steyr Motors (bis ~219 Mio. $) bei 242,7 Mio. $ Cash (30.9.) und rund 50 Mio. $ Mittelabfluss je Quartal – ohne belegte Finanzierung reicht das Geld nach dem Abschluss voraussichtlich keine 12 Monate",
+  "Ungeklärte Vorwürfe irreführender Angaben (Sammelklage Utah seit 7.12.2026) bei laut Management unwirksamen internen Kontrollen"
+ ],
+ "langfrist": "Red Cat baut Aufklärungsdrohnen (Teal) für die US-Army und Japan und will mit Steyr-Motoren in unbemannte Boote einsteigen. Der Markt für günstige Militärdrohnen wächst, doch Red Cat hat die versprochenen Stückzahlen nicht ausgeliefert, im wichtigsten Wettbewerb verloren und kämpft mit Produktionsproblemen (Ausschuss, Garantiefälle). Ein Burggraben ist nicht erkennbar; große Konkurrenten wie AeroVironment und Anduril sind finanzstärker.",
+ "pre_mortem": [
+  "Steyr wird abgeschlossen, das Geld wird knapp und Red Cat verkauft neue Aktien zu sehr tiefem Kurs",
+  "Weitere Quartale ohne große Aufträge, Abschreibungen auf das aufgeblähte Drohnenlager",
+  "Sammelklage und Kontrollschwächen führen zu Nachträgen in den Abschlüssen oder zu einem Wechsel im Management"
+ ],
+ "bull_bedingungen": [
+  "Großer, finanzierter Pentagon-Auftrag (deutlich über 50 Mio. $) in den nächsten Monaten",
+  "Finanzierung der Steyr-Übernahme ohne große Verwässerung (z. B. Bankkredit)",
+  "Bruttomarge zurück über 15 %, Lager wird verkauft statt abgeschrieben",
+  "Rüstungshaushalt wird zügig verabschiedet"
+ ],
+ "gegenthese": "Der Börsenwert liegt nur knapp über dem Cash-Bestand, Red Cat hat ein rund 440 Mio. $ großes Angebotsportfolio und mit Steyr ein profitableres Rüstungsgeschäft dazugekauft. Ein einziger großer Drohnen-Auftrag könnte das Lager zu Geld machen und den Kurs vervielfachen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 1,56 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
+  "Kapitalerhöhung über 15 % der Aktien oder teure Wandelanleihe → noch negativer",
+  "Positiv: Finanzierung Steyr durch Kredit ohne neue Aktien und fester Auftrag > 50 Mio. $ → neu prüfen",
+  "Positiv: Schlusskurs über 3,41 $ (50-Tage-Linie) mit höherem Tief → Trend neu prüfen"
+ ],
+ "bias_check": "Der 37-%-Sprung der letzten zwei Tage und die ‚Drohnen-Offensive‘-Story verleiten zum Einstieg; die Kursnähe zum Cash-Bestand wirkt wie eine Sicherheitsmarge, verschwindet aber mit der Steyr-Zahlung. Ich habe die Tipps-These nicht übernommen, weil Red Cat in der zweiten Programmrunde gerade nicht gewonnen hat.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-23",
+  "typ": "Endergebnis Annahmefrist Steyr-Übernahmeangebot",
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 0.45,
+   "annahmen": {
+    "umsatz": "0,12 Mrd. $ inkl. Steyr (Steyr-Umsatz nicht geprüft)",
+    "multiple": "EV/Umsatz 0,8",
+    "nettoverschuldung": "≈ 0 nach Steyr-Kauf und Notfinanzierung",
+    "verwaesserung": "Aktien ~350 Mio. (heute ~153 Mio., Notkapitalerhöhung zu sehr tiefem Kurs)",
+    "rechnung": "0,12 × 0,8 = 0,10 Mrd. $ + 0,06 Rest-Cash = 0,16 Mrd. $ / 350 Mio. ≈ 0,45 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Geld wird nach dem Steyr-Kauf knapp, keine großen Aufträge, Kapitalerhöhung zu Ramschkurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 1.3,
+   "annahmen": {
+    "umsatz": "0,15 Mrd. $ inkl. Steyr (Steyr-Anteil geschätzt)",
+    "multiple": "EV/Umsatz 1,5",
+    "nettoverschuldung": "Netto-Cash ~0,05 Mrd. $ nach Finanzierung",
+    "verwaesserung": "Aktien ~210 Mio. (+37 %, Kapitalerhöhung)",
+    "rechnung": "0,15 × 1,5 = 0,225 + 0,05 = 0,275 Mrd. $ / 210 Mio. ≈ 1,30 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Aufträge bleiben zäh, Steyr wird mit neuen Aktien bezahlt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 2.4,
+   "annahmen": {
+    "umsatz": "0,20 Mrd. $ inkl. Steyr (Schätzung)",
+    "multiple": "EV/Umsatz 2,0",
+    "nettoverschuldung": "Netto-Cash ~0,10 Mrd. $",
+    "verwaesserung": "Aktien ~210 Mio.",
+    "rechnung": "0,20 × 2,0 = 0,40 + 0,10 = 0,50 Mrd. $ / 210 Mio. ≈ 2,40 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Einige Drohnen-Aufträge kommen, Steyr wird integriert, aber eine Kapitalerhöhung ist nötig.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 6.0,
+   "annahmen": {
+    "umsatz": "0,35 Mrd. $ inkl. Steyr",
+    "multiple": "EV/Umsatz 3,5",
+    "nettoverschuldung": "Netto-Cash ~0,10 Mrd. $",
+    "verwaesserung": "Aktien ~220 Mio.",
+    "rechnung": "0,35 × 3,5 = 1,225 + 0,10 = 1,325 Mrd. $ / 220 Mio. ≈ 6,0 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Großauftrag aus dem Drohnen-Programm, Lager wird ausgeliefert, Margen erholen sich.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Nebenwert (Nasdaq), auch an deutschen Plätzen notiert (Kurs 2,165 € am 18.12. laut boerse-express); Spread nicht geprüft, bei Micro Caps oft > 1 % – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "Kein Einstieg; frühestens nach geklärter Steyr-Finanzierung neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000748268/000162828026074175/rcat-20260930.htm",
+   "titel": "Red Cat Holdings, Form 10-Q zum 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Cash 242,7 Mio. $, kaum Schulden, 153 Mio. Aktien, Nettoverlust 102 Mio. $ in neun Monaten, interne Kontrollen nicht wirksam; Steyr-Angebot als Folgeereignis ohne Angabe der Finanzierung.",
+   "gegenargument": "Die Firma erklärt, die Mittel reichten mindestens 12 Monate; eine Kreditzusage könnte existieren, ohne dass sie im 10-Q steht."
+  },
+  {
+   "url": "https://www.panabee.com/news/red-cat-earnings-q3-2026-2",
+   "titel": "Panabee: Red Cat withdraws 2026 revenue target as gross margin falls to 0.6% (11/2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 11,8 Mio. $, Bruttomarge 0,6 %, Umsatzziel 150–180 Mio. $ zurückgezogen wegen langsamer Finanzierung und Gauntlet II.",
+   "gegenargument": "KI-generierte Zusammenfassung; die Zahlen decken sich aber mit dem 10-Q."
+  },
+  {
+   "url": "https://blockonomi.com/red-cat-holdings-rcat-stock-falls-30-after-pulling-2026-revenue-guidance/",
+   "titel": "Blockonomi: Red Cat stock falls 30% after pulling 2026 revenue guidance (17.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz weit unter der Erwartung (39,5 Mio. $), Needham senkt das Kursziel von 15 auf 5 $, Lager auf 117 Mio. $ gestiegen.",
+   "gegenargument": "Nachrichtenseite ohne eigene Recherche; Kernzahlen aber über das 10-Q bestätigt."
+  },
+  {
+   "url": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+   "titel": "DroneXL: Red Cat securities class action over military sales pipeline (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Sammelklage in Utah seit 7.12. wegen angeblich irreführender Angaben zur Auftragspipeline; Northland: das 440-Mio.-$-Portfolio sind nur Ausschreibungen, keine finanzierten Aufträge.",
+   "gegenargument": "Sammelklagen nach Kursstürzen sind häufig und oft erfolglos; Red Cat bestreitet frühere Vorwürfe."
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/10/19/3382970/0/en/index.html",
+   "titel": "Red Cat: Proposed voluntary public purchase offer for Steyr Motors (19.10.2026, Firmenmitteilung)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Barangebot 39 € je Steyr-Aktie, laut Firma ‚voll finanziert‘, ohne Nennung der Geldquelle.",
+   "gegenargument": "‚Voll finanziert‘ kann einfach heißen, dass das vorhandene Cash reicht – dann fehlt es danach für den laufenden Betrieb."
+  },
+  {
+   "url": "https://www.stocktitan.net/news/RCAT/voluntary-public-purchase-offer-by-smot-acquisition-gmb-h-to-the-eq8gnojwvagf.html",
+   "titel": "Stocktitan: Steyr-Angebot – Mindestannahmeschwelle erreicht (19.12.2026, Firmenmitteilung)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "Mehr als 50 % der Steyr-Aktien wurden angedient; Endergebnis am 22./23.12.",
+   "gegenargument": "Die Annahmequote ist noch unbekannt; bei nur gut 50 % fällt die Barzahlung kleiner aus."
+  },
+  {
+   "url": "https://www.thecerbatgem.com/2026/11/20/recent-investment-analysts-ratings-updates-for-red-cat-rcat.html",
+   "titel": "Analystenänderungen Red Cat (20.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele am 17.11. halbiert bis gedrittelt (Needham 5 $, HC Wainwright 10 $, Piper 3 $); CEO verkauft nach 10b5-1-Plan.",
+   "gegenargument": "Automatisch erstellte Meldung; Kaufempfehlungen blieben teils bestehen."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/red-cat-s-steyr-bid-clears-key-hurdle-while-insider-selling-tests-investor-nerves/70688114",
+   "titel": "ad-hoc-news: Red Cat's Steyr bid clears key hurdle while insider selling tests investor nerves (19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "CEO verkaufte erneut 150.000 Aktien zu 1,87 $ nach Handelsplan; Abschluss Steyr im ersten Halbjahr 2027 erwartet.",
+   "gegenargument": "SEO-Nachrichtenseite; geht nur als Warnsignal ein, Verkäufe nach Plan sind wenig aussagekräftig."
+  }
+ ],
+ "negativ_suche": [
+  "Red Cat Holdings class action lawsuit December 2026 RCAT (20.12.)",
+  "Red Cat RCAT price target cut analyst short interest December 2026 (20.12.)",
+  "Red Cat Holdings 10-Q liquidity Steyr offer financing at-the-market (20.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "widerlegt",
+  "kommentar": "Red Cat war in der ersten Runde des Drohnen-Programms dabei, ging aber in Gauntlet II (Ergebnis 15.9.) leer aus; genau dieses Ergebnis nennt die Firma als Grund für das gestrichene Umsatzziel. Die These ‚Pentagon-Drohnenoffensive treibt Red Cat‘ trägt damit derzeit nicht; Quelle 1 der These ist zudem ein Motley-Fool-Artikel (Tier 4) vom Februar."
+ },
+ "dividende": null,
+ "selbstkritik": "Die Finanzierung der Steyr-Übernahme habe ich nicht gefunden; falls es eine Kreditzusage gibt, wäre das erste K.-o.-Kriterium schwächer. Steyr-Umsatz und -Cash fehlen, die Szenarien rechnen den Zukauf nur grob ein. Short-Interest nicht geprüft."
+}

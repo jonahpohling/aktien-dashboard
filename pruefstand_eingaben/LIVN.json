@@ -1,0 +1,234 @@
+{
+ "symbol": "LIVN",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Gutes Unternehmen, aber jetzt nicht hinterherlaufen: LivaNova hat die Prognose dreimal angehoben, die Aktie steht nach +54 % im Jahr aber fast am Jahreshoch und ist nach unserer Rechnung bereits fair bewertet – kaufen nur bei einem deutlichen Rücksetzer bis in die Nähe der 200-Tage-Linie.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 18.12.: 97,15 $, 25 % über der steigenden 200-Tage-Linie (77,62 $, Steigung +3,5 %) und über der 50-Tage-Linie (89,07 $); 50-Tage-Linie über 200-Tage-Linie. Relative Stärke zum Sektor +27,6 Prozentpunkte in 3 Monaten. Aber: Kurs nur 3 % unter dem 52-Wochen-Hoch (100,36 $), weder Tages- noch Wochentiefs zuletzt höher, Schwankung (41 % im Jahr) über dem Jahresmittel (35 %). Intakter, aber weit gelaufener Aufwärtstrend – das alte Signal ‚Nicht hinterherlaufen‘ passt.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "Bereinigter Gewinn 2026 laut Prognose 4,40–4,50 $ je Aktie (8-K, 4.11.) → KGV rund 21,8; Forward-KGV im Dashboard 21,2 (impliziert rund 4,59 $), knapp unter dem Sektor-Median (23,9). Nach GAAP ist das KGV wegen Rechtsrückstellungen höher (27,8). Nettokasse 30.9. rund 264 Mio. $ (563,5 Mio. Cash, 299,1 Mio. Schulden), aber die Umwelthaftung SNIA (383,6 Mio. $) soll im 4. Quartal gezahlt werden → danach leichte Nettoverschuldung. Analystenziele nach Q3: 111–120 $ (5 Häuser, 4.–9.11.) – nur 15–24 % über dem Kurs. Fair, kein Abschlag.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm",
+    "https://stockanalysis.com/stocks/livn/ratings"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q3 2026: Umsatz 393,1 Mio. $ (+9,9 %), Herz-Lungen-Sparte +10,9 %, Neuromodulation +11,1 %; bereinigtes EPS 1,23 $ (Vorjahr 1,11 $). Bereinigter freier Cashflow 2026 unverändert 140–160 Mio. $ (rund 10 % vom Umsatz), Investitionen gestiegen. Schwächen: GAAP-EPS im Q3 nur 0,11 $ wegen 34 Mio. $ Aufwand für die 3T-Heater-Cooler-Klagen; die SNIA-Zahlung von rund 0,4 Mrd. $ zehrt einen Großteil der Kasse auf. Aktienanzahl +1,8 % im Jahr (stockanalysis, Stand 13.10.) – geringe Verwässerung.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm",
+    "https://finviz.com/news/415567/livanova-beats-and-raises-a-third-time-as-epilepsy-accelerates-but-flat-cash-guidance-and-a-q4-reset-temper-the-upgrade",
+    "https://stockanalysis.com/stocks/livn/statistics/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 8,
+   "begruendung": "Q3 klar über den Erwartungen (EPS 1,23 $ vs. 1,03 $ Konsens; Umsatz 393 vs. 380 Mio. $), Prognose zum dritten Mal angehoben; danach fünf Kurszielerhöhungen (Jefferies, Needham, Mizuho, Baird, Barclays, 4.–9.11.). Gegenpunkte: Short-Quote rund 11 % des Streubesitzes, 9 Tage zum Eindecken (stockanalysis, Stand 13.10., veraltet); Cashflow-Prognose nicht angehoben; Management spricht von einem kurzfristig schwächeren Schlafapnoe-Markt. CEO wird ab 1.1.2027 zusätzlich Board-Vorsitzender (8-K, 14.12.) – Kontrolle durch den Aufsichtsrat wird schwächer.",
+   "quellen": [
+    "https://finviz.com/news/415567/livanova-beats-and-raises-a-third-time-as-epilepsy-accelerates-but-flat-cash-guidance-and-a-q4-reset-temper-the-upgrade",
+    "https://stockanalysis.com/stocks/livn/ratings",
+    "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000123/livanovaannouncesboardlead.htm"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 7,
+   "begruendung": "Medizintechnik mit wiederkehrendem Geschäft (Herz-Lungen-Maschinen, Epilepsie-Implantate) ist wenig konjunktur- und zinsabhängig. Erstattungsfragen in den USA (CMS-Regeln für Batteriewechsel, Schlafapnoe-Abrechnung erst ab 2028) sind ein Faktor. Dollar-Risiko für Euro-Anleger (EUR/USD 1,067).",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "begruendung": "Keine Zahlen in den nächsten Wochen; Jahreszahlen und Prognose 2027 voraussichtlich Ende Februar (Vorjahr 25.2., Datum nicht bestätigt). Offen: Zeitpunkt der SNIA-Zahlung, weitere 3T-Urteile, FDA-Prüfung der Ende November eingereichten Nachfolgesysteme (keine Fristen genannt).",
+   "quellen": [
+    "https://finviz.com/news/429100/livanova-advances-neuromodulation-innovation-with-two-us-fda-pma-supplement-submissions-for-next-generation-phgns-and-vns-therapy-systems"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Kernzahlen aus SEC-Dokumenten (Tier 1). Lücken: Konsens-Gewinn 2027 nicht gefunden (nur aus dem Dashboard-Forward-KGV abgeleitet), Short-Quote und Bilanzzahlen von stockanalysis mit Stand Oktober, Höhe der 3T-Rückstellung nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "LivaNova hat in Herz-Lungen-Maschinen und in der Nervenstimulation gegen Epilepsie (VNS) eine starke, schwer angreifbare Stellung mit wiederkehrenden Ersatzgeschäften. Das neue Schlafapnoe-Implantat (aura6000, seit März 2026 zugelassen) trifft auf den etablierten Marktführer Inspire und bekommt eigene Abrechnungscodes erst ab 2028. Belastend sind Altlasten (SNIA-Umwelthaftung in Italien, 3T-Klagen), die über Jahre Cash kosten.",
+ "pre_mortem": [
+  "Prognose 2027 im Februar enttäuscht (Wachstum unter 7 %, kein Margensprung), die hohe Bewertung nach +54 % bricht ein",
+  "Neue Rechtskosten (3T-Klagen) oder höhere SNIA-Zahlung belasten Cash und Gewinn",
+  "Rotation aus Medizintechnik bzw. Gewinnmitnahmen; hohe Short-Quote verstärkt den Abverkauf"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 mit zweistelligem Umsatzwachstum und bereinigtem EPS deutlich über 4,6 $",
+  "Epilepsie-Geschäft wächst weiter zweistellig (Batteriewechsel, CMS-Regeln)",
+  "Markt bewertet LivaNova mit einem KGV über 25 wie schnell wachsende Medtech-Werte"
+ ],
+ "gegenthese": "LivaNova wächst zweistellig, hebt laufend die Prognose an und trägt mit der SNIA-Zahlung seine größte Altlast ab; Analysten sehen 111–120 $. Wer auf einen Rücksetzer wartet, verpasst womöglich den weiteren Anstieg.",
+ "kill_kriterien": [
+  "Schlusskurs unter 89 $ (50-Tage-Linie) → kurzfristiger Trend gebrochen",
+  "Prognose 2027 mit Umsatzwachstum unter 7 % oder bereinigtem EPS unter 4,6 $",
+  "Neue Rückstellung für 3T/SNIA über 100 Mio. $",
+  "Positiv-Kipp: Rücksetzer in die Zone 78–85 $ bei unveränderter Prognose → Einstieg neu prüfen"
+ ],
+ "bias_check": "Starker Kurslauf und ‚Beat-and-raise‘-Story verleiten zum Nachkaufen (Recency). Ich habe bewusst gegen die Analystenziele (alle Kauf) gerechnet; dass fast nur Kaufempfehlungen vorliegen, ist für sich kein Beleg.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "titel": "LivaNova: Q4 2026 und Prognose 2027 (Datum geschätzt nach Vorjahr 25.2.2026, nicht bestätigt)",
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 24,
+   "kursziel": 67.0,
+   "annahmen": {
+    "eps_naechstes_jahr": 4.6,
+    "multiple": "KGV 15",
+    "umsatz_wachstum": "+5 %",
+    "nettoverschuldung": "nach SNIA-Zahlung rund 0,1 Mrd. $ plus neue Rechtskosten ≈ −2 $ je Aktie",
+    "verwaesserung": "Aktien ~57 Mio. (+1–2 %)",
+    "rechnung": "4,60 × 15 = 69 $ − 2 $ ≈ 67 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Schwache Prognose 2027, Wachstum fällt auf 5 %, Rechtskosten steigen, Bewertung sinkt auf Branchen-Durchschnitt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 51,
+   "kursziel": 106.0,
+   "annahmen": {
+    "eps_naechstes_jahr": 5.05,
+    "multiple": "KGV 21 (etwa heutiges Forward-KGV)",
+    "umsatz_wachstum": "+8 bis +9 %",
+    "nettoverschuldung": "nach SNIA-Zahlung ~0,1 Mrd. $, durch ~0,15 Mrd. $ freien Cashflow ausgeglichen ≈ 0",
+    "verwaesserung": "Aktien ~57 Mio. (+1–2 %)",
+    "rechnung": "5,05 × 21 ≈ 106 $ (EPS: Dashboard-Forward ~4,59 $ + 10 %)",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Prognose 2027 im Rahmen, Epilepsie und Herz-Lungen-Geschäft wachsen planmäßig, Bewertung bleibt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 145.75,
+   "annahmen": {
+    "eps_naechstes_jahr": 5.5,
+    "multiple": "KGV 26,5",
+    "umsatz_wachstum": "+11 bis +12 %",
+    "nettoverschuldung": "≈ 0",
+    "verwaesserung": "Aktien ~57 Mio.",
+    "rechnung": "5,50 × 26,5 ≈ 145,75 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Weitere Prognoseanhebungen, Margensprung, Schlafapnoe-Geschäft kommt schneller voran, Markt zahlt Wachstumsprämie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Notierung (Nasdaq), an deutschen Plätzen (Tradegate/L&S) üblicherweise handelbar; Spread nicht einzeln geprüft – Order zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm",
+   "titel": "LivaNova: Ergebnis Q3 2026 (8-K, 4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +9,9 % auf 393 Mio. $, bereinigtes EPS 1,23 $, Prognose 2026 auf 9–10 % Wachstum und 4,40–4,50 $ EPS angehoben; Cash 563,5 Mio. $, Schulden 299 Mio. $, SNIA-Haftung 383,6 Mio. $.",
+   "gegenargument": "Bereinigte Zahlen klammern 34 Mio. $ Rechtskosten im Quartal aus; nach GAAP verdiente LivaNova nur 0,11 $ je Aktie."
+  },
+  {
+   "url": "https://finviz.com/news/415567/livanova-beats-and-raises-a-third-time-as-epilepsy-accelerates-but-flat-cash-guidance-and-a-q4-reset-temper-the-upgrade",
+   "titel": "Earnings Whispers (über Finviz): LivaNova beats and raises a third time … (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q3 schlug Konsens deutlich, aber Cashflow-Prognose blieb, Margenplus kam vor allem aus niedrigeren Forschungskosten, Q4 schwächer erwartet.",
+   "gegenargument": "Teilweise automatisiert erstellt; Kritik an Q4 bezieht sich auf schwierige Vergleichswerte, nicht auf Nachfrage."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/livn/ratings",
+   "titel": "stockanalysis.com: LivaNova Analystenbewertungen (Stand 5.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nach Q3 hoben fünf Häuser ihre Ziele auf 111–120 $ (alle Kaufempfehlung); eine Halte-Einstufung mit 75 $ (August).",
+   "gegenargument": "Kursziele folgen oft dem Kurs; die Spanne liegt nur 15–24 % über dem aktuellen Kurs."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/livn/statistics/",
+   "titel": "stockanalysis.com: LivaNova Kennzahlen (Stand 13.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Short-Quote rund 11 % des Streubesitzes (9 Tage zum Eindecken), Aktienanzahl +1,8 % im Jahr, Forward-KGV 17 beim damaligen Kurs.",
+   "gegenargument": "Zwei Monate alt; Short-Positionen können sich seither verändert haben."
+  },
+  {
+   "url": "https://finviz.com/news/429100/livanova-advances-neuromodulation-innovation-with-two-us-fda-pma-supplement-submissions-for-next-generation-phgns-and-vns-therapy-systems",
+   "titel": "LivaNova: FDA-Einreichungen für Nachfolgesysteme Schlafapnoe und VNS (Business Wire, 2.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Zwei Zulassungsanträge für verbesserte Implantate (MRT-tauglich, Fernprogrammierung) eingereicht; Zeitplan offen.",
+   "gegenargument": "Ohne Zeitplan und Umsatzbeitrag; begrenzter Start erst 2027."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000123/livanovaannouncesboardlead.htm",
+   "titel": "LivaNova: Wechsel an der Spitze des Board (8-K, 14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "CEO Vlad Makatsaria übernimmt ab 1.1.2027 zusätzlich den Board-Vorsitz.",
+   "gegenargument": "In den USA üblich; ohne Hinweis auf Konflikte."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/livanova-shares-surge-after-earnings-beat-1877902",
+   "titel": "IBTimes: LivaNova stock jumps on third straight guidance raise (Tipp-Quelle, nur über Primärquelle geprüft)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurssprung nach dritter Prognoseanhebung.",
+   "gegenargument": "Nicht selbst gelesen; die Kernaussage ist durch das 8-K belegt, der Artikel bringt nichts Eigenes."
+  }
+ ],
+ "negativ_suche": [
+  "LivaNova 3T heater-cooler litigation verdict 2026 OR LivaNova short interest OR LivaNova insider selling (20.12.)",
+  "LivaNova December 2026 news SNIA payment OR sleep apnea OR downgrade (20.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Die dritte Prognoseanhebung (Umsatz +9–10 % währungsbereinigt, EPS 4,40–4,50 $) ist durch das 8-K vom 4.11. belegt. Der ‚zusätzliche Schub‘ aus Schlafapnoe ist dagegen nicht belegt: Abrechnungscodes gelten erst ab 2028, das Management nennt den Markt kurzfristig schwächer, ein Umsatz wird nicht ausgewiesen. Die These stimmt also für das Kerngeschäft, nicht für den Schlafapnoe-Teil. (Hauptprüfer 20.12.: auf „unbestätigt“ gesetzt, weil der Schlafapnoe-Teil der These durch keine Quelle belegt ist; die Prognoseanhebung ist per 8-K belegt.)"
+ },
+ "dividende": null,
+ "selbstkritik": "Konsens für 2027 habe ich nicht gefunden, das EPS 2027 ist aus dem Dashboard-Forward-KGV zurückgerechnet. Die Höhe künftiger Rechtskosten (3T) kann ich nicht beurteilen. Möglicherweise unterschätze ich, dass ein Qualitäts-Medtech mit Prognoseanhebungen dauerhaft ein KGV über 21 rechtfertigt."
+}

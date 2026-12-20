@@ -1,0 +1,233 @@
+{
+ "symbol": "VOYG",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Voyager wächst stark, verdient aber kaum etwas am Umsatz, hat mehr Wandelanleihen als Cash und hängt an zwei offenen Großereignissen – dem Mondlander Griffin-1 und der NASA-Vergabe für die Raumstation Starlab im Frühjahr 2027.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 3,
+   "begruendung": "Schluss 18.12.: 22,92 $, 25 % unter der fallenden 200-Tage-Linie (30,48 $, Steigung −2,1 %) und knapp unter der 50-Tage-Linie (23,42 $). Wochentiefs fallen (24,53 $ im Juli, 18,74 $ im November); auf Tagesbasis 18,46 $ am 16.12. leicht über 17,88 $ vom 24.11., das Skript wertet das noch nicht als höheres Tief. 6 Monate −39 %. Jahresschwankung 101 %. Technisch ‚fallendes Messer‘.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 6,
+   "begruendung": "Börsenwert ~1,42 Mrd. $ (Dashboard, ~62,1 Mio. Aktien) plus Nettoverschuldung ~0,29 Mrd. $ (Wandelanleihen 841,1 Mio. $ minus Cash 553,6 Mio. $, 30.9.) → Unternehmenswert ~1,7 Mrd. $ (eigene Rechnung). Bei Umsatzprognose 2026 von 285–305 Mio. $ sind das rund das 5,8-Fache – teuer für ein Geschäft mit 11,5 % Bruttomarge. Der Wert steckt in Optionen (Starlab, Mondlandungen), nicht im heutigen Geschäft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026068886/q32026-earningsreleasexex9.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "begruendung": "Q3 2026: Umsatz 88,7 Mio. $ (+124 %, davon ~31 Mio. $ aus der Astrobotic-Übernahme), Bruttomarge 11,5 % (Vorjahr 15,4 %; Jahresziel von ‚mittlerer‘ auf ‚niedrige zweistellige‘ Marge gesenkt), Nettoverlust 55,7 Mio. $, bereinigtes EBITDA −44,9 Mio. $, freier Cashflow −187,4 Mio. $ in neun Monaten. Liquidität 815,7 Mio. $ inkl. 262,1 Mio. $ Kreditlinie → Reichweite rund 3 Jahre, kein K.-o. Aber: 841,1 Mio. $ Wandelanleihen, davon 402,5 Mio. $ aus Sept. 2026 (0 % Zins, Fälligkeit 2032, Wandlungspreis ~40,82 $); Konditionen der übrigen Anleihen nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026068886/q32026-earningsreleasexex9.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026063717/ex993-pressrelease928.htm",
+    "https://finviz.com/news/414588/voyager-technologies-grows-revenue-124-but-a-gross-margin-shortfall-and-wider-loss-undercut-the-record-quarter"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Untere Umsatzprognose um 10 Mio. $ angehoben, aber Margenziel gesenkt und Verlust je Aktie (−0,87 $ bereinigt) schlechter als erwartet. Kursziele seit Oktober gesenkt: TD Cowen 42 → 36 $, KeyBanc 50 → 40 $, BTIG und Jefferies 55 → 50 $; Wells Fargo ‚Sell‘ mit 21 $, Morgan Stanley ‚Sell‘ mit 36 $ (stockanalysis, Stand 9.11.). Starlab-Vergabe von 2026 auf Frühjahr 2027 verschoben. Am 14.12. −8,7 % ohne Firmenmeldung. Short-Interest nicht gefunden – Lücke.",
+   "quellen": [
+    "https://stockanalysis.com/stocks/voyg/ratings/",
+    "https://finviz.com/news/414588/voyager-technologies-grows-revenue-124-but-a-gross-margin-shortfall-and-wider-loss-undercut-the-record-quarter",
+    "https://kalkine.ca/news/industrials/voyager-technologies-nysevoyg-shares-sink-874-to-1948-on-monday-even-with-a-record-backlog-and-higher-outlook-what-is-driving-it"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Raumfahrt-Stimmung zuletzt freundlich (Starship-Flug), aber der Sektor schwankt stark. Voyager hängt an NASA-Budgets (Starlab-Nachfolge der ISS, Mondprogramme) und Verteidigungsaufträgen; Übergangshaushalte (Continuing Resolution) verzögern Vergaben. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://finviz.com/news/414588/voyager-technologies-grows-revenue-124-but-a-gross-margin-shortfall-and-wider-loss-undercut-the-record-quarter"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Zwei binäre Ereignisse ohne festes Datum: Start und Landung des Mondlanders Griffin-1 (laut NASA im September ‚frühestens November 2026‘; aktueller Starttermin nicht gefunden – frühere Landungen anderer Firmen scheiterten oft) und NASA-Vergabe Phase 2 für kommerzielle Raumstationen (Starlab) im Frühjahr 2027. Q4-Zahlen voraussichtlich März 2027.",
+   "quellen": [
+    "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+    "https://www.morningstar.com/news/business-wire/20261013833033/voyagers-griffin-1-on-track-for-the-moon"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Finanzzahlen und Anleihekonditionen aus SEC-Unterlagen (Tier 1), Griffin-1-Zeitplan aus NASA-Aussage (über Aerospace America, Tier 2). Lücken: Konditionen der übrigen ~440 Mio. $ Wandelanleihen, aktueller Griffin-Starttermin, Konsensschätzungen 2027, Short-Interest.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026068886/q32026-earningsreleasexex9.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Voyager bündelt Raumstation (Starlab, mit Airbus u. a.), Mondlander (Astrobotic) und Verteidigungstechnik. Gewinnt Starlab die NASA-Vergabe, hätte Voyager eine Schlüsselrolle nach dem Ende der ISS; verliert es, fehlt der Kern der Bewertung. Die niedrige Bruttomarge, steigende Verluste und die hohe Wandelanleihen-Last sprechen dafür, dass das Geschäft auch in fünf Jahren noch kapitalhungrig ist.",
+ "pre_mortem": [
+  "Griffin-1 scheitert bei der Landung oder verschiebt sich erneut, Abschreibungen auf Astrobotic",
+  "NASA vergibt die Raumstation-Phase 2 an Konkurrenten oder verschiebt sie aus Budgetgründen",
+  "Margen bleiben niedrig, die Verluste wachsen und die Wandelanleihen belasten den Aktienwert"
+ ],
+ "bull_bedingungen": [
+  "Starlab gewinnt die NASA-Vergabe im Frühjahr 2027",
+  "Griffin-1 landet erfolgreich",
+  "Bruttomarge steigt in Richtung 20 %",
+  "Raumfahrt-Stimmung bleibt freundlich"
+ ],
+ "gegenthese": "Voyager hat Liquidität von über 800 Mio. $, einen Rekord-Auftragsbestand von 742 Mio. $ und rund 700 Mio. $ unterschriebene Starlab-Reservierungen; die Aktie ist nach −56 % vom Hoch schon viel Pessimismus eingepreist. Gewinnt Starlab, liegen die Analystenziele von 40–50 $ in Reichweite.",
+ "kill_kriterien": [
+  "Schlusskurs unter 17,88 $ (60-Tage-Tief) → Abwärtstrend bestätigt",
+  "Griffin-1-Fehlschlag oder erneute Verschiebung nach 2027",
+  "Positiv: Schlusskurs über 27,04 $ (Wochenhoch 13.11.) mit höherem Tief → Trend neu prüfen",
+  "Positiv: NASA-Zuschlag für Starlab → Neubewertung"
+ ],
+ "bias_check": "Die Starlab-Geschichte und der Rekord-Auftragsbestand erzeugen einen positiven Anker; der Auftragsbestand stieg aber zur Hälfte durch einen Zukauf. Ich habe Bilanz und Margen höher gewichtet als die Story.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 4.3,
+   "annahmen": {
+    "umsatz": "0,33 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 2,5",
+    "nettoverschuldung": "~0,55 Mrd. $ (Wandelanleihen minus schrumpfendes Cash)",
+    "verwaesserung": "Aktien ~64 Mio. (+3 %)",
+    "rechnung": "0,33 × 2,5 = 0,825 − 0,55 = 0,275 Mrd. $ / 64 Mio. ≈ 4,30 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Starlab verliert die NASA-Vergabe und Griffin-1 scheitert; die Anleihen drücken den Restwert der Aktie.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 12.1,
+   "annahmen": {
+    "umsatz": "0,36 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 3,5",
+    "nettoverschuldung": "~0,50 Mrd. $",
+    "verwaesserung": "Aktien ~63 Mio.",
+    "rechnung": "0,36 × 3,5 = 1,26 − 0,50 = 0,76 Mrd. $ / 63 Mio. ≈ 12,10 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Starlab-Vergabe verzögert oder geteilt, Margen bleiben schwach, Sektor kühlt ab.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 38,
+   "kursziel": 22.5,
+   "annahmen": {
+    "umsatz": "0,40 Mrd. $ (2027, eigene Schätzung; kein Konsens gefunden)",
+    "multiple": "EV/Umsatz 4,8",
+    "nettoverschuldung": "~0,50 Mrd. $",
+    "verwaesserung": "Aktien ~63 Mio. (heute ~62,1 Mio.)",
+    "rechnung": "0,40 × 4,8 = 1,92 − 0,50 = 1,42 Mrd. $ / 63 Mio. ≈ 22,50 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Wachstum hält, Griffin-1 fliegt, Starlab-Entscheidung bleibt offen oder fällt gemischt aus.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 45.7,
+   "annahmen": {
+    "umsatz": "0,45 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 7,5",
+    "nettoverschuldung": "~0,45 Mrd. $ (Meilensteinzahlungen)",
+    "verwaesserung": "Aktien ~64 Mio.; über 40,82 $ würde die Sept.-Anleihe in ~9,9 Mio. Aktien wandeln, die Schuld sänke entsprechend (Netto-Effekt ähnlich)",
+    "rechnung": "0,45 × 7,5 = 3,375 − 0,45 = 2,925 Mrd. $ / 64 Mio. ≈ 45,70 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "NASA-Zuschlag für Starlab und erfolgreiche Mondlandung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (NYSE, Börsengang 2025); Handel und Spread an deutschen Plätzen nicht einzeln geprüft – Order am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "Kein Einstieg; nach Griffin-1 bzw. Starlab-Vergabe neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026068886/q32026-earningsreleasexex9.htm",
+   "titel": "Voyager: Q3-2026-Ergebnis, 8-K Exhibit 99 (2.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 88,7 Mio. $ (+124 %), Bruttomarge 11,5 %, Nettoverlust 55,7 Mio. $, Cash 553,6 Mio. $, Wandelanleihen 841,1 Mio. $, Auftragsbestand 742 Mio. $, Prognose 285–305 Mio. $.",
+   "gegenargument": "Das Wachstum stammt zu einem großen Teil aus dem Astrobotic-Zukauf."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001788060/000162828026063717/ex993-pressrelease928.htm",
+   "titel": "Voyager: Abschluss Wandelanleihe 402,5 Mio. $ (28.9.2026, 8-K)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "0 % Zins, Laufzeit bis 2032, Wandlungspreis ~40,82 $, teilweise abgesichert durch Capped Calls.",
+   "gegenargument": "Zinsfreie Anleihe schont das Cash; Verwässerung erst weit über dem heutigen Kurs."
+  },
+  {
+   "url": "https://finviz.com/news/414588/voyager-technologies-grows-revenue-124-but-a-gross-margin-shortfall-and-wider-loss-undercut-the-record-quarter",
+   "titel": "Finviz: Voyager grows revenue 124%, but gross margin shortfall and wider loss undercut the record quarter (3.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Zweiter Margen-Rückschritt in Folge, Verlust je Aktie unter Erwartung, Starlab-Vergabe nach 2027 verschoben, Investor Day wegen Griffin-1 verschoben.",
+   "gegenargument": "Sekundärbericht; Umsatz übertraf die Erwartung um gut 10 %."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/voyg/ratings/",
+   "titel": "stockanalysis.com: Analystenbewertungen Voyager (Stand 9.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nach den Q3-Zahlen mehrere Zielsenkungen (KeyBanc 40 $, BTIG/Jefferies 50 $), zwei Verkaufsempfehlungen (Wells Fargo 21 $, Morgan Stanley 36 $).",
+   "gegenargument": "Stand Anfang November; spätere Änderungen fehlen."
+  },
+  {
+   "url": "https://aerospaceamerica.aiaa.org/nasa-expects-one-lunar-launch-this-year-moon-base-manager-says/",
+   "titel": "Aerospace America: NASA expects one lunar launch this year (15.9.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "NASA erwartet Griffin-1 frühestens im November 2026 als einzige der vier geplanten Mondlandungen 2026.",
+   "gegenargument": "Drei Monate alt; aktueller Termin unbekannt."
+  },
+  {
+   "url": "https://kalkine.ca/news/industrials/voyager-technologies-nysevoyg-shares-sink-874-to-1948-on-monday-even-with-a-record-backlog-and-higher-outlook-what-is-driving-it",
+   "titel": "Kalkine: Voyager sinks 8.74% to 19.48 despite record backlog (14.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kursrutsch am 14.12. ohne Firmenmeldung, im Sog der Raumfahrtwerte.",
+   "gegenargument": "SEO-Seite ohne eigene Recherche; geht nur als Warnsignal ein."
+  }
+ ],
+ "negativ_suche": [
+  "Voyager Technologies VOYG downgrade OR lawsuit OR short seller OR price target cut 2026 (20.12.)",
+  "Voyager Technologies stock falls December 2026 Griffin-1 delay investor day (20.12.)",
+  "Griffin-1 lunar lander launch slips 2027 (20.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Auftragsbestand 742 Mio. $ und Prognose 285–305 Mio. $ sind im 8-K belegt; die Starlab-Vergabe im Frühjahr 2027 bestätigen Sekundärquellen. Die These verschweigt, dass der halbe Auftragsbestand aus dem Astrobotic-Zukauf stammt, die Marge zweimal gesenkt wurde und 841 Mio. $ Wandelanleihen ausstehen; als Kaufargument reicht sie daher nicht."
+ },
+ "dividende": null,
+ "selbstkritik": "Die Konditionen der älteren Wandelanleihen (~440 Mio. $) und der aktuelle Griffin-1-Termin fehlen; beides kann das Bild deutlich ändern. Der Umsatz 2027 ist eine eigene Schätzung ohne Konsens."
+}

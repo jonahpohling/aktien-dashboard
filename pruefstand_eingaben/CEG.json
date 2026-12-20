@@ -39,18 +39,20 @@
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Die Aufsicht FERC ließ die Auktion laufen, obwohl Verbraucheranwälte aus mehreren Staaten eine Verschiebung forderten (Pennsylvania Capital-Star 14.12.; Beschwerde EL27-21 vom 27.11. laut PJM-Schriftsatz, PJM will bis 8.1. antworten). Die Beschwerde ist also noch nicht erledigt. Politischer Gegenwind gegen Rechenzentren und Strompreise (demokratischer Kongress, Moratoriums-Vorschläge) bleibt; KI-Stromwerte erholen sich gerade, ohne neue Fakten. Dollar-Risiko bei EUR/USD 1,0732.",
+   "begruendung": "Die Aufsicht FERC ließ die Auktion laufen, obwohl Verbraucheranwälte aus mehreren Staaten eine Verschiebung forderten (Pennsylvania Capital-Star 14.12.; Beschwerde EL27-21, PJM will bis 8.1. antworten) – die Beschwerde ist also noch offen. Neu, aber unbestätigt: Laut einem Newsletter (mit Verweis auf Bloomberg Law) hat die FERC am 17.12. PJMs Regeln für Rechenzentren direkt am Kraftwerk (Co-Location) abschließend genehmigt; das schafft Planungssicherheit für Verträge wie die mit Google und Microsoft, ich gewichte es aber mangels Primärquelle nicht positiv. Politischer Gegenwind gegen Rechenzentren und Strompreise bleibt. Dollar-Risiko bei EUR/USD 1,0732.",
    "quellen": [
     "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
-    "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf"
+    "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf",
+    "https://yadvaljournal.substack.com/p/december-18-2026-daily-newsletter"
    ]
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Binäres Ereignis in 3 Handelstagen: PJM veröffentlicht das Ergebnis der Kapazitätsauktion 2029/30 am 22.12. nach 16 Uhr US-Ostküstenzeit (PJM Inside Lines 9.12., Tier 1). Preisspanne laut PJM 181,91–337,83 $ je MW und Tag. Der Marktbeobachter erwartet den Höchstpreis (laut Capital-Star); das ist also weitgehend erwartet. Ein Ergebnis unter dem Deckel wäre ein Rückschlag, der Höchstpreis bringt wenig Zusatznutzen. Q4-Zahlen samt Prognose 2027/28 im Februar.",
+   "begruendung": "Binäres Ereignis in 2 Handelstagen: PJM veröffentlicht das Ergebnis der Kapazitätsauktion 2029/30 am Dienstag, 22.12., nach 16 Uhr US-Ostküstenzeit (22 Uhr MEZ, nach US-Börsenschluss; PJM Inside Lines 9.12., Tier 1); die Kursreaktion kommt also am 23.12. Preisspanne 181,91–337,83 $ je MW und Tag. Modo Energy und der Marktbeobachter erwarten den Höchstpreis und erneut eine Unterdeckung (Bedarf 158.712 MW) – das ist weitgehend eingepreist. Ein Ergebnis unter dem Deckel wäre ein Rückschlag, der Höchstpreis bringt wenig Zusatznutzen. Seit 18.12. keine neue Erwartung gefunden. Q4-Zahlen samt Prognose 2027/28 im Februar.",
    "quellen": [
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
+    "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
     "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
    ]
   },
@@ -274,16 +276,41 @@
    "eingepreist": "ja",
    "kernaussage": "Auktion 2028/29 räumte am Deckel von 325 $, Reserve-Lücke 6,8 GW.",
    "gegenargument": "Knappheit spricht für hohe Preise, Reformdruck dagegen."
+  },
+  {
+   "url": "https://yadvaljournal.substack.com/p/december-18-2026-daily-newsletter",
+   "titel": "Newsletter (mit Verweis auf Bloomberg Law): FERC-Sitzung 17.12.2026 – PJM-Co-Location",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "FERC akzeptierte PJMs dritte Umsetzungsvorlage und entschied über Einsprüche zu den Co-Location-Regeln (EL25-49-003).",
+   "gegenargument": "Nicht in der Primärquelle geprüft; ob Constellations Beschwerde zum Zeitplan Erfolg hatte, bleibt offen. Fließt nicht positiv ein."
+  },
+  {
+   "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
+   "titel": "Energy News Beat: PJM's 2029/30 auction is expected to clear at the cap (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Modo Energy erwartet Räumung am Deckel 337,83 $ und erneute Unterdeckung nach 6.832 MW 2028/29.",
+   "gegenargument": "Weitergabe einer Analystenprognose; genau diese Erwartung macht den Höchstpreis zum Nicht-Ereignis."
   }
  ],
  "negativ_suche": [
-  "Constellation Energy downgrade OR lawsuit OR \"price target cut\" December 2026",
-  "PJM capacity auction 2029/2030 results expected price cap Reuters December 2026 consumer advocates",
-  "PJM capacity auction 2029/2030 results December 22 Vistra Constellation shares (19.12.)"
+  "Constellation Energy downgrade OR lawsuit OR \"price target cut\" OR \"short seller\" December 2026 (20.12.; Treffer nur alt, z. B. Citi Juli 2026)",
+  "\"Constellation Energy\" news Crane restart OR Calpine OR analyst December 17 2026 (20.12.)",
+  "PJM base residual auction 2029/2030 price cap FERC complaint consumer advocates December 2026 (20.12.)",
+  "FERC December 17 2026 order PJM co-location Constellation complaint (20.12.)"
  ],
  "tipp_pruefung": null,
  "dividende": "Dividendenrendite laut früherer Prüfung (Trefis) rund 0,6–0,7 %; Höhe je Aktie nicht geprüft, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "selbstkritik": "Keine neuen Fakten seit gestern; der Score bleibt an der Grenze von 50. Hinweis: Das Kill-Kriterium ‚unter 337,83‘ bezieht sich auf den Auktionspreis je MW und Tag, nicht auf den Aktienkurs.",
+ "selbstkritik": "Seit 18.12. keine Herabstufung, Klage oder Prognosesenkung gefunden; die Treffer der Negativsuche (Citi-Zielsenkung, schwache Prognose) stammen aus dem Sommer. Neu ist nur die mögliche FERC-Entscheidung zur Co-Location vom 17.12., die ich mangels Primärquelle nicht einrechne. Scores und Szenarien daher unverändert, nur der Countdown (2 Handelstage) ist aktualisiert. Szenario-Check: Ziele sauber als EPS 2028e × KGV hergeleitet; Spanne rund 0,93 Jahres-σ (zulässig 0,9–1,8). Kritisch: Die Kalibrierung misst gegen die aktuelle 60-Tage-Schwankung (61 %), die über dem Jahresmittel (51 %) liegt; das zwingt einen Bear-Fall von −54 % (KGV 11 und EPS unter 2026er Niveau gleichzeitig), den ich für eine Kernkraftflotte mit 20-Jahres-Verträgen bei 22 % eher zu hoch gewichtet halte. Zusammen mit einem gewichteten Wert (~271 $) fast genau am Kurs deutet das auf Ankern an den Kurs. Das Auktionsergebnis selbst ist kein eigenes Szenario, sondern Teil von Bear/Base.",
  "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
  "erwartete_haltedauer": "6–12 Monate (bis zur Prognose 2027/28 im Februar und den ersten Vertragsrampen)"
 }
