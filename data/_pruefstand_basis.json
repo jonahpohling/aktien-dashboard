@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-20",
- "eurusd": 1.067,
- "eurusd_datum": "2026-12-20",
+ "stand": "2026-12-21",
+ "eurusd": 1.0686,
+ "eurusd_datum": "2026-12-21",
  "rows": [
   {
    "symbol": "NVDA",
@@ -664,7 +664,7 @@
     "mcap_mrd": 1660.0,
     "chg_1y": 28.2,
     "high52": 487.47,
-    "low52": 275.08
+    "low52": 281.75
    },
    "sektor_median": {
     "pe": 42.0,
@@ -748,7 +748,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 275.08
+      "kurs": 281.75
      }
     ],
     "widerstaende": [
@@ -802,7 +802,7 @@
     "datum": "2027-01-14",
     "typ": "Quartalszahlen",
     "titel": "TSMC: Zahlen zum 4. Quartal 2026",
-    "tage": 19
+    "tage": 18
    },
    "fallendes_messer_technisch": false
   },
@@ -2829,7 +2829,7 @@
     "datum": "2026-12-21",
     "typ": "Markt",
     "titel": "Novo Nordisk: Marktstart der Wegovy-Pille in Dänemark",
-    "tage": 1
+    "tage": 0
    },
    "fallendes_messer_technisch": false
   },
@@ -3323,7 +3323,7 @@
     "rev_growth": 30.29,
     "mcap_mrd": 400.2,
     "chg_1y": 165.73,
-    "high52": 487.45,
+    "high52": 503.5,
     "low52": 139.57
    },
    "sektor_median": {
@@ -3431,7 +3431,12 @@
       "kurs": 139.57
      }
     ],
-    "widerstaende": [],
+    "widerstaende": [
+     {
+      "name": "52-Wochen-Hoch",
+      "kurs": 503.5
+     }
+    ],
     "rs_3m_vs_sektor_pp": 11.9,
     "rs_6m_vs_sektor_pp": 18.6,
     "rs_index": null
@@ -3775,7 +3780,7 @@
     "rev_growth": 20.8,
     "mcap_mrd": 11.8,
     "chg_1y": 134.88,
-    "high52": 34.19,
+    "high52": 34.72,
     "low52": 11.81
    },
    "sektor_median": {
@@ -3886,7 +3891,7 @@
     "widerstaende": [
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 34.19
+      "kurs": 34.72
      }
     ],
     "rs_3m_vs_sektor_pp": 36.7,
@@ -3922,11 +3927,11 @@
     "rev_growth": 7.86,
     "mcap_mrd": 138.87,
     "chg_1y": 26.62,
-    "high52": 692.0,
-    "low52": 462.25
+    "high52": 692,
+    "low52": 464.88
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4015,7 +4020,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 462.25
+      "kurs": 464.88
      }
     ],
     "widerstaende": [
@@ -4037,11 +4042,11 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 692.0
+      "kurs": 692
      }
     ],
-    "rs_3m_vs_sektor_pp": 11.3,
-    "rs_6m_vs_sektor_pp": 4.2,
+    "rs_3m_vs_sektor_pp": 9.8,
+    "rs_6m_vs_sektor_pp": 3.9,
     "rs_index": null
    },
    "datencheck": {
@@ -4072,7 +4077,7 @@
     "low52": 170.78
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4186,8 +4191,8 @@
       "kurs": 226.88
      }
     ],
-    "rs_3m_vs_sektor_pp": -1.4,
-    "rs_6m_vs_sektor_pp": 1.0,
+    "rs_3m_vs_sektor_pp": -2.9,
+    "rs_6m_vs_sektor_pp": 0.7,
     "rs_index": null
    },
    "datencheck": {
@@ -4218,7 +4223,7 @@
     "low52": 470.06
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4340,8 +4345,8 @@
       "kurs": 774.0
      }
     ],
-    "rs_3m_vs_sektor_pp": 4.7,
-    "rs_6m_vs_sektor_pp": 0.0,
+    "rs_3m_vs_sektor_pp": 3.1,
+    "rs_6m_vs_sektor_pp": -0.3,
     "rs_index": null
    },
    "datencheck": {
@@ -4372,7 +4377,7 @@
     "low52": 306.77
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4498,8 +4503,8 @@
       "kurs": 400.0
      }
     ],
-    "rs_3m_vs_sektor_pp": 0.0,
-    "rs_6m_vs_sektor_pp": -5.6,
+    "rs_3m_vs_sektor_pp": -1.6,
+    "rs_6m_vs_sektor_pp": -5.9,
     "rs_index": null
    },
    "datencheck": {
@@ -4530,7 +4535,7 @@
     "low52": 692.3
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4644,8 +4649,8 @@
       "kurs": 1966.0
      }
     ],
-    "rs_3m_vs_sektor_pp": -25.4,
-    "rs_6m_vs_sektor_pp": -43.9,
+    "rs_3m_vs_sektor_pp": -27.0,
+    "rs_6m_vs_sektor_pp": -44.2,
     "rs_index": null
    },
    "datencheck": {
@@ -4678,7 +4683,7 @@
     "low52": 63.18
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4804,8 +4809,8 @@
       "kurs": 96.7
      }
     ],
-    "rs_3m_vs_sektor_pp": 13.8,
-    "rs_6m_vs_sektor_pp": 15.9,
+    "rs_3m_vs_sektor_pp": 12.3,
+    "rs_6m_vs_sektor_pp": 15.6,
     "rs_index": null
    },
    "datencheck": {
@@ -4836,7 +4841,7 @@
     "low52": 30.47
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -4958,8 +4963,8 @@
       "kurs": 66.9
      }
     ],
-    "rs_3m_vs_sektor_pp": -16.4,
-    "rs_6m_vs_sektor_pp": -30.8,
+    "rs_3m_vs_sektor_pp": -18.0,
+    "rs_6m_vs_sektor_pp": -31.1,
     "rs_index": null
    },
    "datencheck": {
@@ -5135,7 +5140,7 @@
     "mcap_mrd": 1.91,
     "chg_1y": -62.46,
     "high52": 32.8,
-    "low52": 4.46
+    "low52": 4.37
    },
    "sektor_median": {
     "pe": null,
@@ -5199,7 +5204,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 4.46
+      "kurs": 4.37
      }
     ],
     "widerstaende": [
@@ -5425,7 +5430,7 @@
     "mcap_mrd": 0.248,
     "chg_1y": -52.91,
     "high52": 26.9,
-    "low52": 3.215
+    "low52": 3.135
    },
    "sektor_median": {
     "pe": null,
@@ -5489,7 +5494,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 3.21
+      "kurs": 3.13
      }
     ],
     "widerstaende": [
@@ -6162,7 +6167,7 @@
     "fpe": null,
     "eps": -3.12,
     "margin": null,
-    "rev_growth": 104.91,
+    "rev_growth": 86.79,
     "mcap_mrd": 0.369,
     "chg_1y": -5.7,
     "high52": 30.98,
@@ -6483,14 +6488,14 @@
    "datum": "2026-12-18",
    "kennzahlen": {
     "pe": 7.27,
-    "fpe": 4.19,
+    "fpe": 4.2,
     "eps": 110.85,
     "margin": 69.31,
-    "rev_growth": 256.33,
-    "mcap_mrd": 915.18,
+    "rev_growth": 332.88,
+    "mcap_mrd": 911.73,
     "chg_1y": 257.56,
-    "high52": 1255.0,
-    "low52": 221.69
+    "high52": 1255,
+    "low52": 245
    },
    "sektor_median": {
     "pe": 42.0,
@@ -6582,7 +6587,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 221.69
+      "kurs": 245
      }
     ],
     "widerstaende": [
@@ -6616,7 +6621,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 1255.0
+      "kurs": 1255
      }
     ],
     "rs_3m_vs_sektor_pp": -0.3,
@@ -6648,7 +6653,7 @@
     "mcap_mrd": 552.91,
     "chg_1y": 41.26,
     "high52": 1999.96,
-    "low52": 1010.01
+    "low52": 1035.15
    },
    "sektor_median": {
     "pe": 42.0,
@@ -6736,7 +6741,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 1010.01
+      "kurs": 1035.15
      }
     ],
     "widerstaende": [
@@ -6786,7 +6791,12 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-27",
+    "typ": "Quartalszahlen",
+    "titel": "ASML: Zahlen zum 4. Quartal 2026",
+    "tage": 27
+   },
    "fallendes_messer_technisch": false
   },
   {
@@ -6802,7 +6812,7 @@
     "fpe": 13.4,
     "eps": 5.87,
     "margin": 22.8,
-    "rev_growth": 21.62,
+    "rev_growth": 27.52,
     "mcap_mrd": 378.18,
     "chg_1y": -32.5,
     "high52": 250.25,
@@ -7097,7 +7107,7 @@
     "rev_growth": 12.09,
     "mcap_mrd": 79.82,
     "chg_1y": -42.17,
-    "high52": 362.71,
+    "high52": 359.67,
     "low52": 190.12
    },
    "sektor_median": {
@@ -7208,7 +7218,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 362.71
+      "kurs": 359.67
      }
     ],
     "rs_3m_vs_sektor_pp": -2.2,
@@ -7837,7 +7847,12 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-26",
+    "typ": "Quartalszahlen",
+    "titel": "Johnson & Johnson: Zahlen zum 4. Quartal 2026",
+    "tage": 26
+   },
    "fallendes_messer_technisch": false
   },
   {
@@ -7857,7 +7872,7 @@
     "mcap_mrd": 335.32,
     "chg_1y": 37.15,
     "high52": 156.92,
-    "low52": 96.79
+    "low52": 98.86
    },
    "sektor_median": {
     "pe": 38.1,
@@ -7953,7 +7968,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 96.79
+      "kurs": 98.86
      }
     ],
     "widerstaende": [
@@ -8622,7 +8637,7 @@
     "low52": 232.34
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -8752,8 +8767,8 @@
       "kurs": 379.23
      }
     ],
-    "rs_3m_vs_sektor_pp": 3.1,
-    "rs_6m_vs_sektor_pp": -21.9,
+    "rs_3m_vs_sektor_pp": 1.5,
+    "rs_6m_vs_sektor_pp": -22.2,
     "rs_index": null
    },
    "datencheck": {
@@ -8784,7 +8799,7 @@
     "low52": 255.36
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -8906,8 +8921,8 @@
       "kurs": 460.0
      }
     ],
-    "rs_3m_vs_sektor_pp": 7.0,
-    "rs_6m_vs_sektor_pp": 0.6,
+    "rs_3m_vs_sektor_pp": 5.4,
+    "rs_6m_vs_sektor_pp": 0.3,
     "rs_index": null
    },
    "datencheck": {
@@ -8938,7 +8953,7 @@
     "low52": 98.86
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -9064,8 +9079,8 @@
       "kurs": 205.0
      }
     ],
-    "rs_3m_vs_sektor_pp": 4.4,
-    "rs_6m_vs_sektor_pp": 21.7,
+    "rs_3m_vs_sektor_pp": 2.9,
+    "rs_6m_vs_sektor_pp": 21.4,
     "rs_index": null
    },
    "datencheck": {
@@ -9096,7 +9111,7 @@
     "low52": 26.6
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -9214,8 +9229,8 @@
       "kurs": 134.0
      }
     ],
-    "rs_3m_vs_sektor_pp": -32.1,
-    "rs_6m_vs_sektor_pp": -46.7,
+    "rs_3m_vs_sektor_pp": -33.6,
+    "rs_6m_vs_sektor_pp": -47.0,
     "rs_index": null
    },
    "datencheck": {
@@ -9229,143 +9244,85 @@
    "fallendes_messer_technisch": true
   },
   {
-   "symbol": "RCAT",
-   "name": "Red Cat Holdings",
+   "symbol": "ONDS",
+   "name": "Ondas",
    "sector": "Defense",
    "kind": "Geheimtipp",
    "currency": "USD",
-   "price": 2.51,
+   "price": 4.68,
    "datum": "2026-12-18",
    "kennzahlen": {
-    "pe": null,
+    "pe": 50.34,
     "fpe": null,
-    "eps": -0.92,
-    "margin": -165.51,
-    "rev_growth": 889.58,
-    "mcap_mrd": 0.384,
-    "chg_1y": -63.57,
-    "high52": 18.78,
-    "low52": 1.56
+    "eps": 0.09,
+    "margin": 33.93,
+    "rev_growth": 1239.4,
+    "mcap_mrd": 2.77,
+    "chg_1y": -36.5,
+    "high52": 15.28,
+    "low52": 3.48
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
-    "tage_d": 60,
-    "wochen_w": 262,
+    "tage_d": 1,
+    "wochen_w": 0,
     "hinweise": [
      "Keine Tageshochs/-tiefs: Volatilität aus Schlusskursen statt echter ATR."
     ],
-    "sigma_d": 0.0888,
-    "sigma_quelle": "Tagesschlusskurse (59 Renditen)",
-    "vola_jahr_pct": 141.0,
-    "vola_1j_mittel_pct": 122.0,
-    "ma50": 3.41,
-    "ma200_eigen": 8.59,
-    "ma200_eigen_art": "40 Wochen (Näherung)",
-    "ma200_steigung_pct": -11.05,
-    "ma200": 8.66,
-    "abstand_ma200_pct": -71.02,
-    "ma200_richtung": "fallend",
-    "ueber_ma50": false,
-    "ma50_ueber_ma200": false,
-    "wochen_tiefs": [
-     [
-      "2026-07-31",
-      7.53
-     ],
-     [
-      "2026-11-20",
-      1.795
-     ]
-    ],
-    "hoehere_tiefs_w": false,
-    "tages_tiefs": [
-     [
-      "2026-11-24",
-      1.73
-     ],
-     [
-      "2026-12-08",
-      2.06
-     ],
-     [
-      "2026-12-16",
-      1.83
-     ]
-    ],
-    "hoehere_tiefs_d": false,
-    "perf_3m_pct": -68.47,
-    "perf_6m_pct": -78.06,
+    "sigma_d": null,
+    "sigma_quelle": null,
+    "vola_jahr_pct": null,
+    "vola_1j_mittel_pct": null,
+    "ma50": null,
+    "ma200_eigen": null,
+    "ma200_eigen_art": null,
+    "ma200_steigung_pct": null,
+    "ma200": 7.97,
+    "abstand_ma200_pct": -41.28,
+    "ma200_richtung": null,
+    "ueber_ma50": null,
+    "ma50_ueber_ma200": null,
+    "wochen_tiefs": [],
+    "hoehere_tiefs_w": null,
+    "tages_tiefs": [],
+    "hoehere_tiefs_d": null,
+    "perf_3m_pct": null,
+    "perf_6m_pct": null,
     "unterstuetzungen": [
      {
-      "name": "Wochen-Tief vom 20.11.2026",
-      "kurs": 1.79
-     },
-     {
-      "name": "Tiefster Schluss 60 Tage",
-      "kurs": 1.73
-     },
-     {
-      "name": "Tiefster Schluss 20 Tage",
-      "kurs": 1.73
-     },
-     {
       "name": "52-Wochen-Tief",
-      "kurs": 1.56
+      "kurs": 3.48
      }
     ],
     "widerstaende": [
      {
-      "name": "Höchster Schluss 20 Tage",
-      "kurs": 2.56
-     },
-     {
-      "name": "Höchster Schluss 60 Tage",
-      "kurs": 6.66
-     },
-     {
       "name": "200-Tage-Linie (von unten)",
-      "kurs": 8.66
-     },
-     {
-      "name": "Wochen-Hoch vom 14.08.2026",
-      "kurs": 11.13
-     },
-     {
-      "name": "Wochen-Hoch vom 29.05.2026",
-      "kurs": 14.5
-     },
-     {
-      "name": "Wochen-Hoch vom 13.03.2026",
-      "kurs": 15.86
-     },
-     {
-      "name": "Wochen-Hoch vom 23.01.2026",
-      "kurs": 16.06
+      "kurs": 7.97
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 18.78
+      "kurs": 15.28
      }
     ],
-    "rs_3m_vs_sektor_pp": -72.3,
-    "rs_6m_vs_sektor_pp": -86.5,
+    "rs_3m_vs_sektor_pp": null,
+    "rs_6m_vs_sektor_pp": null,
     "rs_index": null
    },
    "datencheck": {
     "status": "eingeschraenkt",
     "hinweise": [
-     "Lücken: fpe, pe (pe fehlt meist bei Verlust)"
+     "Lücken: fpe",
+     "Nur 1 Tageskurse vorhanden."
     ],
     "luecken": [
-     "fpe",
-     "pe"
+     "fpe"
     ]
    },
    "naechstes_ereignis": null,
-   "fallendes_messer_technisch": true
+   "fallendes_messer_technisch": false
   },
   {
    "symbol": "TKMS",
@@ -9387,7 +9344,7 @@
     "low52": 63.15
    },
    "sektor_median": {
-    "pe": 28.7,
+    "pe": 32.8,
     "fpe": 19.5
    },
    "technik": {
@@ -9529,8 +9486,8 @@
       "kurs": 108.8
      }
     ],
-    "rs_3m_vs_sektor_pp": -3.3,
-    "rs_6m_vs_sektor_pp": 4.5,
+    "rs_3m_vs_sektor_pp": -4.9,
+    "rs_6m_vs_sektor_pp": 4.2,
     "rs_index": null
    },
    "datencheck": {
@@ -9860,7 +9817,7 @@
     "mcap_mrd": 282.7,
     "chg_1y": 10.21,
     "high52": 170.46,
-    "low52": 131.77
+    "low52": 134.82
    },
    "sektor_median": {
     "pe": 26.5,
@@ -9944,7 +9901,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 131.77
+      "kurs": 134.82
      }
     ],
     "widerstaende": [
@@ -10474,7 +10431,7 @@
     "datum": "2026-12-23",
     "typ": "Politik",
     "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom)",
-    "tage": 3
+    "tage": 2
    },
    "fallendes_messer_technisch": false
   },
@@ -10625,7 +10582,7 @@
     "datum": "2027-01-11",
     "typ": "Markt",
     "titel": "Regeneron: Präsentation auf der J.P. Morgan Healthcare Conference",
-    "tage": 16
+    "tage": 15
    },
    "fallendes_messer_technisch": false
   },
@@ -10803,7 +10760,7 @@
     "rev_growth": -0.21,
     "mcap_mrd": 53.44,
     "chg_1y": 54.96,
-    "high52": 57.84,
+    "high52": 58.58,
     "low52": 32.96
    },
    "sektor_median": {
@@ -10930,7 +10887,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 57.84
+      "kurs": 58.58
      }
     ],
     "rs_3m_vs_sektor_pp": 3.4,
@@ -11472,7 +11429,7 @@
     "mcap_mrd": 7.67,
     "chg_1y": 59.14,
     "high52": 140.8,
-    "low52": 34.18
+    "low52": 38.36
    },
    "sektor_median": {
     "pe": 42.0,
@@ -11560,7 +11517,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 34.18
+      "kurs": 38.36
      }
     ],
     "widerstaende": [
@@ -11945,7 +11902,7 @@
     "mcap_mrd": 1.09,
     "chg_1y": -39.2,
     "high52": 6.53,
-    "low52": 2.6
+    "low52": 2.445
    },
    "sektor_median": {
     "pe": 38.1,
@@ -12009,7 +11966,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 2.6
+      "kurs": 2.44
      }
     ],
     "widerstaende": [
@@ -13478,7 +13435,7 @@
     "mcap_mrd": 38.33,
     "chg_1y": 32.54,
     "high52": 487.91,
-    "low52": 182.16
+    "low52": 189.27
    },
    "sektor_median": {
     "pe": 32.8,
@@ -13550,7 +13507,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 182.16
+      "kurs": 189.27
      }
     ],
     "widerstaende": [
@@ -13926,7 +13883,7 @@
     "mcap_mrd": 8.31,
     "chg_1y": 37.95,
     "high52": 72.88,
-    "low52": 34.6
+    "low52": 35.85
    },
    "sektor_median": {
     "pe": 32.8,
@@ -14006,7 +13963,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 34.6
+      "kurs": 35.85
      }
     ],
     "widerstaende": [
@@ -14171,7 +14128,7 @@
     "datum": "2027-01-06",
     "typ": "Markt",
     "titel": "CES in Las Vegas (bis 9.1.): Agility zeigt Prototyp von Digit 5",
-    "tage": 13
+    "tage": 12
    },
    "fallendes_messer_technisch": false
   },
@@ -14618,9 +14575,9 @@
     ]
    },
    "naechstes_ereignis": {
-    "datum": "2026-12-20",
+    "datum": "2026-12-21",
     "typ": "Markt",
-    "titel": "SpaceX: 16. Testflug der Starship-Rakete",
+    "titel": "SpaceX: neuer Versuch für den 16. Starship-Testflug",
     "tage": 0
    },
    "fallendes_messer_technisch": false
@@ -14940,7 +14897,7 @@
     "datum": "2026-12-30",
     "typ": "Markt",
     "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
-    "tage": 8
+    "tage": 7
    },
    "fallendes_messer_technisch": true
   },
@@ -15243,8 +15200,9 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "eingeschraenkt",
+    "status": "veraltet",
     "hinweise": [
+     "Kurs vom 2026-12-16 ist 3 Handelstage alt.",
      "Nur 58 Tageskurse vorhanden."
     ],
     "luecken": []

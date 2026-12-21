@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "gemischt",
-   "headline": "Micron-Prognose bremst Chip-Erholung, Palantir nahe Jahreshoch",
-   "zusammenfassung": "Micron übertraf zwar die Quartalserwartungen, die Umsatzprognose von 68 Mrd. $ für das nächste Quartal blieb aber unter den erhofften über 70 Mrd. $; die Aktie fiel am 18.12. um gut 6 %, Nvidia zeitweise um 1,5 %. Zuvor hatten Chipwerte einen Teil der rund 4 Billionen $ Börsenwert zurückgeholt, die der S&P 500 im Dezember verloren hatte.",
-   "stand": "2026-12-20"
+   "headline": "Nvidia holt 14,6 % in zwei Tagen auf, doch Zinssorgen und Chip-Regeln bremsen",
+   "zusammenfassung": "Nvidia gewann am Donnerstag und Freitag zusammen 14,6 % und schloss bei 141,22 $; zugleich arbeitet das US-Handelsministerium an einer Regel, nach der Chiphersteller den Standort ihrer Prozessoren prüfen und nach China gelangte Chips abschalten sollen. Laut Reuters bleiben KI-Sorgen und die US-Inflationsdaten am Mittwoch das Hauptrisiko, eine Fed-Zinserhöhung am 27.1. ist zu rund 83 % eingepreist.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Tech",
    "stimmung": "positiv",
-   "headline": "Oracle mit bester Woche seit April, Nasdaq schließt drei Tage im Plus",
-   "zusammenfassung": "Oracle legte in der Woche bis 18.12. um rund 23 % auf knapp 120 $ zu, nachdem der Cloud-Infrastruktur-Umsatz um 146 % auf 10 Mrd. $ gestiegen war; der freie Mittelabfluss von 24,4 Mrd. $ bleibt aber eine Last. Am Freitag stieg der Nasdaq um 1,9 % auf 24.888 Punkte, der S&P 500 um 1,5 %.",
-   "stand": "2026-12-20"
+   "headline": "Nasdaq gewinnt 5,5 % in einer Woche, jetzt folgt die kurze Weihnachtswoche",
+   "zusammenfassung": "Der Nasdaq legte vergangene Woche um 5,51 % zu, der S&P 500 um 3,33 %; Oracle war mit rund 23 % Wochenplus einer der stärksten Werte. In dieser Woche wird an der Wall Street nur dreieinhalb Tage gehandelt, am Mittwoch kommen die PCE-Inflationsdaten für November.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "KI-Strombedarf treibt GE Vernova und Siemens Energy wieder an",
-   "zusammenfassung": "GE Vernova stieg am 17.12. um rund 5,7 % auf etwa 810 $; der Auftragsbestand lag zuletzt bei 197 Mrd. $ und soll im 4. Quartal 200 Mrd. $ übersteigen. Siemens Energy gewann in der Woche 8,2 % und erreichte einen Börsenwert von rund 105 Mrd. €, während Solar- und Windwerte uneinheitlich handelten.",
-   "stand": "2026-12-20"
+   "headline": "KI-Stromrally: Constellation steigt in einer Woche um 21 %, Vistra um 11 %",
+   "zusammenfassung": "Auslöser war laut Yahoo Finance eine Rally der KI-Stromwerte am 17.12., keine Firmenmeldung; Constellation wird mit etwa dem 22-Fachen des erwarteten Gewinns bewertet, Vistra mit rund dem 15-Fachen. Belastend für Vistra wirkt, dass in Texas Großprojekte mit 11,2 Gigawatt Bedarf aus der Planung gefallen sind.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "gemischt",
-   "headline": "FDA lässt Novos Kombi-Abnehmspritze Glemway zu – Druck auf Lilly",
-   "zusammenfassung": "Die FDA genehmigte am 18.12. Glemway (Semaglutid plus Cagrilintid), mit dem Erwachsene in Studien nach 68 Wochen im Schnitt rund 23 % Gewicht verloren; der US-Start ist für Anfang Januar geplant. Die Lilly-Aktie gab daraufhin gut 2 % nach, denn Zepbound brachte im 3. Quartal etwa 22 % des Konzernumsatzes.",
-   "stand": "2026-12-20"
+   "stimmung": "positiv",
+   "headline": "Lillys Retatrutid schlägt Zepbound, Novo startet Glemway im Januar",
+   "zusammenfassung": "Im direkten Phase-3-Vergleich verloren Patienten mit Retatrutid nach 80 Wochen 28,9 % Gewicht gegenüber 23,5 % mit Zepbound, brachen wegen Nebenwirkungen aber häufiger ab (7,9 statt 3,9 %); der FDA-Antrag ist für Anfang 2027 geplant. Novo Nordisk bringt die frisch zugelassene Kombi-Spritze Glemway Anfang Januar in den USA auf den Markt, der Barzahlerpreis liegt bei 299 $.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Übernahmen im Abnehmmarkt, aber schwache Ausblicke drücken Pharmawerte",
-   "zusammenfassung": "AstraZeneca kauft Rhythm Pharmaceuticals für 10,1 Mrd. $ in bar (128 $ je Aktie) plus bis zu 1,1 Mrd. $ bei Erfolgen, Bayer schloss einen Lizenzdeal über bis zu rund 1,07 Mrd. $ mit Ribo Life Science. Dagegen belasten Pfizers schwacher Ausblick für 2027 und das Scheitern von BMS' Blutverdünner Milvexian in Phase 3 die Stimmung in der Branche.",
-   "stand": "2026-12-20"
+   "headline": "Patentabläufe treiben Pharma in Übernahmen, Gilead wartet auf die FDA",
+   "zusammenfassung": "GSK kauft Clement Therapeutics für rund 1,4 Mrd. $ und AstraZeneca Rhythm für bis zu 11,2 Mrd. $, weil umsatzstarke Mittel ihren Schutz verlieren; Pfizer rechnet deshalb mit rund 5 Mrd. $ weniger Umsatz. Am 23.12. läuft die FDA-Frist für Gileads Zelltherapie Anito-cel ab, das Scheitern von Milvexian bei Bristol Myers und J&J zeigt das Studienrisiko.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cyberwerte springen nach Wells-Fargo-Ausblick, Zscaler +8,8 %",
-   "zusammenfassung": "Wells Fargo nannte Cybersecurity in seinem Ausblick für 2027 ein Wachstumssegment und hob Kursziele an; Zscaler stieg am 18.12. um 8,8 % auf knapp 293 $. Zscaler wird zudem von CrowdStrike in einem Aktiendeal über rund 43,9 Mrd. $ übernommen (1,135 CrowdStrike-Aktien je Zscaler-Aktie).",
-   "stand": "2026-12-20"
+   "headline": "KI-Agenten beflügeln Cyberwerte, Wells Fargo hebt Kursziele an",
+   "zusammenfassung": "Wells Fargo zählt Cybersecurity zu den wachstumsstärksten Softwarebereichen für 2027 und erhöhte die Kursziele für CrowdStrike auf 280 $ und Palo Alto auf 540 $; beide Aktien stiegen am 18.12. im frühen Handel um rund 6 %. CrowdStrikes jährlich wiederkehrender Umsatz wuchs um 27 % auf 6,26 Mrd. $.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "L3Harris baut Raketenmotoren aus, Europas Rüstungswerte schwächeln",
-   "zusammenfassung": "L3Harris begann am 18.12. mit einem Ausbau seines Raketenmotoren-Standorts in Virginia für über 1 Mrd. $, der die Munitionsproduktion verdreifachen soll, während der US-Verteidigungshaushalt (NDAA) im Kongress feststeckt. Rheinmetall fiel trotz neuer Skyranger-Aufträge zeitweise um über 5 % auf rund 790 € und bleibt Schlusslicht im DAX.",
-   "stand": "2026-12-20"
+   "headline": "Trotz Milliardenaufträgen fallen Rüstungswerte, nur Ondas steigt",
+   "zusammenfassung": "Ein Gemeinschaftsunternehmen von RTX erhielt einen Nato-Auftrag für Patriot-Abwehrraketen über 2,67 Mrd. $, Ondas einen Rahmenvertrag zur Drohnenabwehr über bis zu 500 Mio. $. Weil Morgan Stanley Kursziele senkte und General Dynamics herabstufte, verloren Lockheed und RTX dennoch jeweils über 4 % und L3Harris mehr als 3 %.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Robotik",
-   "stimmung": "positiv",
-   "headline": "Humanoide Roboter: Agility meldet Aufträge, Optimus läuft an",
-   "zusammenfassung": "Agility Robotics nennt mehr als 300 Mio. $ an fest zugesagten Mehrjahresaufträgen für seinen Roboter Digit 5 und stieg nach dem Geschäftsupdate vom 16.12. deutlich. Teslas Optimus ist in Fremont in der frühen Produktion, externe Verkäufe plant Musk aber erst ab Ende 2027; China lieferte im ersten Halbjahr 2026 rund 97 % aller humanoiden Roboter aus.",
-   "stand": "2026-12-20"
+   "stimmung": "gemischt",
+   "headline": "Teslas Optimus-Linie fast fertig, externe Kunden erst Ende 2027",
+   "zusammenfassung": "Tesla hat den Großteil der Optimus-Fertigung in Fremont installiert, ausgelegt auf 1 Mio. Roboter pro Jahr, erwartet die ersten externen Industriekunden aber erst bis Ende 2027. Agility Robotics zeigt den Nachfolger Digit 5 Anfang Januar auf der CES und nennt über 300 Mio. $ an fest zugesagten Mehrjahresaufträgen.",
+   "stand": "2026-12-21"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "positiv",
-   "headline": "Raumfahrtwerte steigen vor Starships Doppel-Landeversuch",
-   "zusammenfassung": "Vor dem für Sonntag, 20.12., geplanten Starship-Testflug mit dem Versuch, beide Stufen aufzufangen, stiegen Rocket Lab am 18.12. um rund 6 %, Intuitive Machines um 15 % und Firefly um 12 %. Rocket Lab schloss zudem die rund 8 Mrd. $ schwere Übernahme von Iridium etwa sechs Monate früher als geplant ab; die Iridium-Aktie wurde vom Handel genommen.",
-   "stand": "2026-12-20"
+   "stimmung": "gemischt",
+   "headline": "Starship-Start wegen Treibstofflecks abgebrochen, neuer Versuch geplant",
+   "zusammenfassung": "SpaceX brach den 16. Testflug am 20.12. wegen eines Lecks im Treibstoffsystem ab und peilt nun den 21.12. an; geplant sind 24 Starlink-Satelliten und erstmals das Auffangen beider Raketenstufen. Klappt es bis Dienstag nicht, verschiebt sich der Versuch laut Investing.com auf den 4. Januar.",
+   "stand": "2026-12-21"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "20.12.2026, 05:46 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "21.12.2026, 05:46 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

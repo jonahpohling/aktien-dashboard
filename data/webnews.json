@@ -2,6 +2,30 @@
  "rows": [
   {
    "sector": "KI",
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+   "source": "investing.com",
+   "date": "2026-12-21",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "KI",
+   "title": "Stocks to watch in the week ahead: December 21–25, 2026",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
+   "source": "investing.com",
+   "date": "2026-12-20",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "KI",
    "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout",
    "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
    "source": "finance.yahoo.com",
@@ -10,7 +34,7 @@
    "aussage_typ": "fakt",
    "konfidenz": "C",
    "relevanz": "mittel",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
   },
   {
    "sector": "KI",
@@ -22,19 +46,7 @@
    "aussage_typ": "fakt",
    "konfidenz": "C",
    "relevanz": "hoch",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "KI",
-   "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/",
-   "source": "fool.com",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
   },
   {
    "sector": "KI",
@@ -42,23 +54,11 @@
    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64296383/palantir-stock-nears-52-week-high-as-chip-stocks-slide-whats-going-on",
    "source": "benzinga.com",
    "date": "2026-12-18",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "KI",
-   "title": "Stock market news for Dec. 18, 2026",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "source": "cnbc.com",
-   "date": "2026-12-18",
-   "quelle_tier": 2,
-   "aussage_typ": "fakt",
-   "konfidenz": "B",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
    "relevanz": "gering",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
   },
   {
    "sector": "Tech",
@@ -68,9 +68,9 @@
    "date": "2026-12-18",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
+   "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "unklar"
+   "eingepreist": "ja"
   },
   {
    "sector": "Tech",
@@ -81,8 +81,8 @@
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "teilweise"
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Tech",
@@ -93,20 +93,8 @@
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
-   "relevanz": "gering",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Tech",
-   "title": "US Stock Trends (December 19): U.S. Stocks Conclude With Three Consecutive Gains, Nasdaq Rises Nearly 2%",
-   "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6",
-   "source": "techflowpost.com",
-   "date": "2026-12-19",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "teilweise"
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Tech",
@@ -114,23 +102,47 @@
    "url": "https://www.benzinga.com/markets/market-summary/26/12/64325772/benzinga-bulls-and-bears-micron-nike-iridium",
    "source": "benzinga.com",
    "date": "2026-12-19",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "Tech",
+   "title": "US Stock Market Open For 3.5 Trading Days This Week: Wall Street's Weekly Outlook For Dec 21-24",
+   "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-december-21-24-santa-rally-dow-jones-nasdaq-s-p-500-3-5-trading-days-1555451.html",
+   "source": "goodreturns.in",
+   "date": null,
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
   },
   {
    "sector": "Green Energy",
-   "title": "GE Vernova Stocks Jump 5.7% as AI Power Names Rally",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-jump-5-175530395.html",
+   "title": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-21-week-while-115157479.html",
    "source": "finance.yahoo.com",
-   "date": "2026-12-17",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "date": "2026-12-20",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
    "relevanz": "mittel",
    "eingepreist": "ja"
+  },
+  {
+   "sector": "Green Energy",
+   "title": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+   "url": "https://www.fool.com/investing/2026/12/20/constellation-at-usd242-or-vistra-at-usd129-which-power-stock-could-turn-usd1-000-into-more-money-by-2036/",
+   "source": "fool.com",
+   "date": "2026-12-20",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar"
   },
   {
    "sector": "Green Energy",
@@ -139,22 +151,10 @@
    "source": "247wallst.com",
    "date": "2026-12-19",
    "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Green Energy",
-   "title": "Bull of the Day: GE Vernova (GEV)",
-   "url": "https://www.zacks.com/commentary/3047322/bull-of-the-day-ge-vernova-gev",
-   "source": "zacks.com",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
+   "aussage_typ": "bericht_unbestaetigt",
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "nein"
   },
   {
    "sector": "Green Energy",
@@ -170,25 +170,37 @@
   },
   {
    "sector": "Green Energy",
-   "title": "Green Energy Stocks Witness Mixed Trading As Solar And Wind Counters Face Selling Pressure",
-   "url": "https://solarquarter.com/2026/12/18/green-energy-stocks-witness-mixed-trading-as-solar-and-wind-counters-face-selling-pressure-18-december-2026/",
-   "source": "solarquarter.com",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
+   "title": "GE Vernova Stocks Jump 5.7% as AI Power Names Rally",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-jump-5-175530395.html",
+   "source": "finance.yahoo.com",
+   "date": "2026-12-17",
+   "quelle_tier": 3,
    "aussage_typ": "fakt",
-   "konfidenz": "D",
+   "konfidenz": "C",
    "relevanz": "mittel",
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "Healthcare",
+   "title": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
+   "url": "https://fool.com/investing/2026/12/20/eli-lillys-next-weight-loss-drug-just-beat-its-current-best-seller-heres-what-it-means-for-novo-nordisk-viking-and-pfizer",
+   "source": "fool.com",
+   "date": "2026-12-20",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "konfidenz": "D",
+   "relevanz": "hoch",
    "eingepreist": "teilweise"
   },
   {
    "sector": "Healthcare",
-   "title": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug",
-   "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329",
-   "source": "abcnews.com",
-   "date": "2026-12-18",
-   "quelle_tier": 2,
+   "title": "Novo-Nordisk-Aktie: Neue Abnehmspritze zugelassen – doch im Duell war Lilly besser",
+   "url": "https://de.investing.com/news/stock-market-news/novonordiskaktie-neue-abnehmspritze-zugelassen--doch-im-duell-war-lilly-besser-3817457",
+   "source": "de.investing.com",
+   "date": null,
+   "quelle_tier": 3,
    "aussage_typ": "fakt",
-   "konfidenz": "B",
+   "konfidenz": "C",
    "relevanz": "hoch",
    "eingepreist": "teilweise"
   },
@@ -198,9 +210,9 @@
    "url": "https://live.euronext.com/en/financial-news/novo-gets-us-approval-next-gen-obesity-drug-race-lilly",
    "source": "live.euronext.com",
    "date": "2026-12-18",
-   "quelle_tier": 3,
+   "quelle_tier": 2,
    "aussage_typ": "fakt",
-   "konfidenz": "C",
+   "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "teilweise"
   },
@@ -213,8 +225,8 @@
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise"
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Healthcare",
@@ -223,22 +235,46 @@
    "source": "qz.com",
    "date": "2026-12-18",
    "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Pharma",
+   "title": "Big Pharma Bets Billions on Early-Stage Drugs Before Patent Cliffs",
+   "url": "https://en.sedaily.com/business/2026/12/20/big-pharma-bets-billions-on-early-stage-drugs-before-patent",
+   "source": "en.sedaily.com",
+   "date": "2026-12-20",
+   "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
    "relevanz": "mittel",
    "eingepreist": "teilweise"
   },
   {
-   "sector": "Healthcare",
-   "title": "Pills, Premiums and Power: Why Wall Street's Health Care Giants Missed the Year-End Rally",
-   "url": "https://www.faf.ae/home/2026/12/19/pills-premiums-and-power-why-wall-streets-health-care-giants-missed-the-year-end-rally",
-   "source": "faf.ae",
+   "sector": "Pharma",
+   "title": "Weekly Buzz: NVO, GRAL Secure FDA Nod; PRAX Gets CRL; NMRA Cuts Jobs; XENE, RZLT Post Trial Wins",
+   "url": "https://www.nasdaq.com/articles/weekly-buzz-nvo-gral-secure-fda-nod-prax-gets-crl-nmra-cuts-jobs-xene-rzlt-post-trial-wins",
+   "source": "nasdaq.com",
+   "date": null,
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Pharma",
+   "title": "The FDA approved Novo's Glemway, AstraZeneca buys out Rhythm Pharmaceuticals, and Xenon won a Phase 3 trial in depression",
+   "url": "https://biotechbreakdowns.substack.com/p/the-fda-approved-novos-glemway-astrazeneca",
+   "source": "biotechbreakdowns.substack.com",
    "date": "2026-12-19",
    "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
+   "aussage_typ": "fakt",
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Pharma",
@@ -254,42 +290,6 @@
   },
   {
    "sector": "Pharma",
-   "title": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-   "source": "bloomberg.com",
-   "date": "2026-12-15",
-   "quelle_tier": 2,
-   "aussage_typ": "fakt",
-   "konfidenz": "B",
-   "relevanz": "hoch",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Pharma",
-   "title": "The FDA approved Novo's Glemway, AstraZeneca buys out Rhythm Pharmaceuticals, and Xenon won a Phase 3 trial in depression",
-   "url": "https://biotechbreakdowns.substack.com/p/the-fda-approved-novos-glemway-astrazeneca",
-   "source": "biotechbreakdowns.substack.com",
-   "date": "2026-12-19",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Pharma",
-   "title": "Recon: FDA approves drugs for four rare diseases; Pfizer signs $2.6B licensing deal in China for in vivo CAR-T",
-   "url": "https://www.raps.org/resource/recon-fda-approves-drugs-for-four-rare-diseases-pfizer-signs-2-6b-licensing-deal-in-china-for-in-vivo-car-t.html",
-   "source": "raps.org",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Pharma",
    "title": "ANALYSE-FLASH: Deutsche Bank Research hebt Ziel für Bayer auf 66 Euro",
    "url": "https://www.finanzen.net/nachricht/aktien/analyse-flash-deutsche-bank-research-hebt-ziel-fuer-bayer-auf-66-euro-buy-16124628",
    "source": "finanzen.net",
@@ -302,6 +302,18 @@
   },
   {
    "sector": "Cybersecurity",
+   "title": "Cybersecurity Stocks Rally as AI Agents Drive New Demand, PANW Rises 6%",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354633-cybersecurity-stocks-rally-ai-agents-drive-demand-panw-tradingkey",
+   "source": "tradingkey.com",
+   "date": "2026-12-18",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja"
+  },
+  {
+   "sector": "Cybersecurity",
    "title": "Zscaler stock jumps 8.8% as cybersecurity shares rally",
    "url": "https://unusualwhales.com/news/why-is-zscaler-stock-up-cybersecurity-rally-crowdstrike-deal-2026-12-18",
    "source": "unusualwhales.com",
@@ -309,8 +321,8 @@
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "konfidenz": "D",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise"
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Cybersecurity",
@@ -319,10 +331,10 @@
    "source": "roic.ai",
    "date": "2026-12-18",
    "quelle_tier": 4,
-   "aussage_typ": "fakt",
+   "aussage_typ": "meinung_spekulation",
    "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
   },
   {
    "sector": "Cybersecurity",
@@ -334,7 +346,7 @@
    "aussage_typ": "fakt",
    "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "unklar"
+   "eingepreist": "ja"
   },
   {
    "sector": "Cybersecurity",
@@ -342,11 +354,47 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rallying-why-jim-130332239.html",
    "source": "finance.yahoo.com",
    "date": null,
-   "quelle_tier": 3,
+   "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
    "konfidenz": "D",
    "relevanz": "gering",
    "eingepreist": "unklar"
+  },
+  {
+   "sector": "Defense",
+   "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lands-500m-deal-rtx-120000575.html",
+   "source": "finance.yahoo.com",
+   "date": "2026-12-19",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Defense",
+   "title": "L3Harris Starts $1 Billion Expansion to Triple Virginia Rocket Motor Campus",
+   "url": "https://thedefensepost.com/2026/12/19/l3harris-starts-1-billion-expansion-to-triple-virginia-rocket-motor-campus",
+   "source": "thedefensepost.com",
+   "date": "2026-12-19",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Defense",
+   "title": "RTX's Raytheon awards GM Defense contract for Tomahawk components",
+   "url": "https://rtx.com/news/news-center/2026/12/18/rtxs-raytheon-awards-gm-defense-contract-for-tomahawk-components",
+   "source": "rtx.com",
+   "date": "2026-12-18",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "teilweise"
   },
   {
    "sector": "Defense",
@@ -356,21 +404,9 @@
    "date": "2026-12-18",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
-   "konfidenz": "B",
+   "konfidenz": "C",
    "relevanz": "mittel",
    "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Defense",
-   "title": "Lockheed, L3Harris, General Dynamics win $15.3B in Pentagon contracts for jets, radios, tanks",
-   "url": "https://www.yahoo.com/news/articles/lockheed-l3harris-general-dynamics-win-170054132.html",
-   "source": "yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "unklar"
   },
   {
    "sector": "Defense",
@@ -385,26 +421,26 @@
    "eingepreist": "ja"
   },
   {
-   "sector": "Defense",
-   "title": "Rheinmetall Aktie: Marge steigt, Aktie bleibt DAX-Schlusslicht",
-   "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-marge-steigt-aktie-bleibt-dax-schlusslicht",
-   "source": "aktiencheck.de",
-   "date": null,
+   "sector": "Robotik",
+   "title": "Tesla, Broadcom, Palantir: The 2027 Tech Bets Analysts Expect To Scale",
+   "url": "https://benzinga.com/markets/tech/26/12/64327096/tesla-broadcom-palantir-the-2027-tech-bets-analysts-expect-to-scale",
+   "source": "benzinga.com",
+   "date": "2026-12-20",
    "quelle_tier": 4,
-   "aussage_typ": "fakt",
+   "aussage_typ": "analystenmeinung",
    "konfidenz": "D",
-   "relevanz": "mittel",
+   "relevanz": "gering",
    "eingepreist": "unklar"
   },
   {
-   "sector": "Defense",
-   "title": "Defense Stocks Wrap Up December 17, 2026",
-   "url": "https://menafn.com/1112135681/Defense-Stocks-Wrap-Up-December-17-2026",
-   "source": "menafn.com",
-   "date": "2026-12-17",
+   "sector": "Robotik",
+   "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+   "source": "globenewswire.com",
+   "date": "2026-12-15",
    "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
+   "aussage_typ": "unternehmensaussage",
+   "konfidenz": "C",
    "relevanz": "gering",
    "eingepreist": "ja"
   },
@@ -414,23 +450,11 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html",
    "source": "globenewswire.com",
    "date": "2026-12-16",
-   "quelle_tier": 1,
+   "quelle_tier": 4,
    "aussage_typ": "unternehmensaussage",
-   "konfidenz": "B",
-   "relevanz": "hoch",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Robotik",
-   "title": "Agility Robotics (AGLT) Climbs 22% Ahead of This Week's Business Updates",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-climbs-22-030931569.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
+   "konfidenz": "C",
    "relevanz": "mittel",
-   "eingepreist": "unklar"
+   "eingepreist": "ja"
   },
   {
    "sector": "Robotik",
@@ -439,18 +463,6 @@
    "source": "thecodew.com",
    "date": "2026-12-15",
    "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "ja"
-  },
-  {
-   "sector": "Robotik",
-   "title": "Musk: \"The Only Solution to Not Going Bankrupt Is Superintelligence Robots.\" Tesla's Optimus Has to Deliver",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/musk-only-solution-not-going-163903429.html",
-   "source": "finance.yahoo.com",
-   "date": null,
-   "quelle_tier": 3,
    "aussage_typ": "meinung_spekulation",
    "konfidenz": "D",
    "relevanz": "gering",
@@ -463,10 +475,46 @@
    "source": "gurufocus.com",
    "date": null,
    "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
+   "aussage_typ": "bericht_unbestaetigt",
+   "konfidenz": "D",
    "relevanz": "gering",
    "eingepreist": "unklar"
+  },
+  {
+   "sector": "Raumfahrt",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "source": "cnbc.com",
+   "date": "2026-12-20",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Raumfahrt",
+   "title": "Starship Flight 16 live updates: launch now set for Dec. 21 after abort",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+   "source": "space.com",
+   "date": "2026-12-20",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
+  },
+  {
+   "sector": "Raumfahrt",
+   "title": "Propellant-system leak causes scrub of Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "source": "spaceflightnow.com",
+   "date": "2026-12-20",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise"
   },
   {
    "sector": "Raumfahrt",
@@ -477,8 +525,8 @@
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise"
+   "relevanz": "mittel",
+   "eingepreist": "ja"
   },
   {
    "sector": "Raumfahrt",
@@ -486,69 +534,21 @@
    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64307644/space-stock-tracker-dec182026",
    "source": "benzinga.com",
    "date": "2026-12-18",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Raumfahrt",
-   "title": "Cathie Wood's Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship's Double-Catch Attempt",
-   "url": "https://247wallst.com/investing/2026/12/18/cathie-woods-flagship-fund-holds-more-spacex-than-anything-but-tesla-the-stock-is-up-9-this-week-ahead-of-starships-double-catch-attempt/",
-   "source": "247wallst.com",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "konfidenz": "E",
-   "relevanz": "gering",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Raumfahrt",
-   "title": "AST SpaceMobile stock climbs to $28 with one December deadline left",
-   "url": "https://startupfortune.com/ast-spacemobile-stock-climbs-to-28-with-one-december-deadline-left",
-   "source": "startupfortune.com",
-   "date": null,
    "quelle_tier": 4,
    "aussage_typ": "fakt",
    "konfidenz": "D",
    "relevanz": "mittel",
-   "eingepreist": "unklar"
-  },
-  {
-   "sector": "Raumfahrt",
-   "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
-   "url": "https://spaceq.ca/the-weekly-close-december-18-2026/",
-   "source": "spaceq.ca",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise"
-  },
-  {
-   "sector": "Raumfahrt",
-   "title": "Space Company News December 18, 2026",
-   "url": "https://newspaceeconomy.ca/2026/12/18/space-company-news-2026-12-18/",
-   "source": "newspaceeconomy.ca",
-   "date": "2026-12-18",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "teilweise"
+   "eingepreist": "ja"
   }
  ],
  "meta": [
   {
    "label": "Gesammelt",
-   "value": "20.12.2026, 05:44 (Berlin), per Websuche"
+   "value": "21.12.2026, 05:46 (Berlin), per Websuche"
   },
   {
    "label": "Suchanfragen",
-   "value": "Nvidia Palantir AMD Broadcom Micron stock news; Microsoft Apple Alphabet Amazon Meta Oracle stock news; NextEra First Solar GE Vernova Constellation Vistra Siemens Energy; Eli Lilly Novo Nordisk AbbVie Vertex Merck Intuitive Surgical; AstraZeneca Novartis Pfizer Amgen Gilead Regeneron BMS Bayer; CrowdStrike Palo Alto Fortinet Cloudflare Zscaler Okta; Lockheed RTX Northrop Rheinmetall Hensoldt L3Harris; humanoid robot stocks Tesla Optimus Teradyne Symbotic Agility; Rocket Lab AST SpaceMobile Planet Labs Firefly SpaceX NASA; Aktien Börse Nachrichten finanzen.net Handelsblatt; plus Nachsuchen zu Clean Energy, Lilly/Novo, FDA-Zulassungen, Pentagon-Aufträgen, Optimus, AstraZeneca/Rhythm, Agility"
+   "value": "Je Sektor eine Suche nach den Firmennamen (KI, Tech, Green Energy, Healthcare, Pharma, Cybersecurity, Defense, Robotik, Raumfahrt) mit Datum 20./21.12.2026; Aktien Börse Nachrichten finanzen.net Handelsblatt ARIVA; plus Nachsuchen zu Wochenausblick, Nvidia, Starship, Pharma-Nachrichten und Drohnenabwehr"
   }
  ]
 }

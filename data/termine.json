@@ -1,16 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-20",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "SpaceX: 16. Testflug der Starship-Rakete",
-   "symbol": "SPCX",
-   "hinweis": "Voraussichtlich; die Quelle nennt 21:00 Uhr ohne Zeitzone. Starttermine verschieben sich oft kurzfristig.",
-   "quelle_titel": "RocketLaunch.Live: United States Launch Schedule",
-   "quelle_url": "https://www.rocketlaunch.live/?filter=united-states"
-  },
-  {
    "datum": "2026-12-21",
    "zeit": "",
    "typ": "Markt",
@@ -19,6 +9,26 @@
    "hinweis": "Weiterer Baustein für die orale Abnehmpille außerhalb der USA.",
    "quelle_titel": "Investing.com: Novo Nordisk to launch Wegovy pill in Denmark on Dec. 21",
    "quelle_url": "https://www.investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067"
+  },
+  {
+   "datum": "2026-12-21",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "SpaceX: neuer Versuch für den 16. Starship-Testflug",
+   "symbol": "SPCX",
+   "hinweis": "Voraussichtlich; der Start am 20.12. wurde wegen eines Lecks im Treibstoffsystem abgebrochen. Weitere Chance am Dienstag, sonst laut Investing.com Pause bis 4.1.",
+   "quelle_titel": "Space.com: Starship launch now set for Dec. 21 after abort",
+   "quelle_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "16:00",
+   "typ": "Konjunktur",
+   "titel": "USA: Verbrauchervertrauen für Dezember",
+   "symbol": "",
+   "hinweis": "Stimmung der US-Verbraucher vor Weihnachten.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU/21. bis 27. Dezember (52. KW)",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-21-bis-27-dezember-52-kw-16113938"
   },
   {
    "datum": "2026-12-23",
@@ -39,6 +49,26 @@
    "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
    "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
    "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "14:30",
+   "typ": "Konjunktur",
+   "titel": "USA: BIP 3. Quartal (3. Veröffentlichung) und Aufträge für langlebige Güter",
+   "symbol": "",
+   "hinweis": "Erscheint zeitgleich mit den Konsum- und Inflationsdaten.",
+   "quelle_titel": "finanzen.net: WOCHENVORSCHAU/21. bis 27. Dezember (52. KW)",
+   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-21-bis-27-dezember-52-kw-16113938"
+  },
+  {
+   "datum": "2026-12-24",
+   "zeit": "19:00",
+   "typ": "Markt",
+   "titel": "US-Börsen schließen früher; am 25.12. geschlossen",
+   "symbol": "",
+   "hinweis": "Verkürzter Handel vor Weihnachten (Schluss 13:00 Uhr New York); dünner Handel kann Kurse stärker schwanken lassen.",
+   "quelle_titel": "Investing.com: Stocks to watch in the week ahead, December 21–25, 2026",
+   "quelle_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170"
   },
   {
    "datum": "2026-12-30",
@@ -159,12 +189,42 @@
    "hinweis": "",
    "quelle_titel": "BLS: Release Schedule January 2027",
    "quelle_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "datum": "2027-01-26",
+   "zeit": "12:45",
+   "typ": "Quartalszahlen",
+   "titel": "Johnson & Johnson: Zahlen zum 4. Quartal 2026",
+   "symbol": "JNJ",
+   "hinweis": "Vom Unternehmen bestätigt; Telefonkonferenz um 14:30 Uhr.",
+   "quelle_titel": "Business Wire: Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+   "quelle_url": "https://www.businesswire.com/news/home/20261216572140/en/Johnson-Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results"
+  },
+  {
+   "datum": "2027-01-27",
+   "zeit": "",
+   "typ": "Quartalszahlen",
+   "titel": "ASML: Zahlen zum 4. Quartal 2026",
+   "symbol": "ASML",
+   "hinweis": "Laut Terminkalender von MarketScreener; Uhrzeit nicht genannt.",
+   "quelle_titel": "MarketScreener: ASML Holding – Financial Calendar",
+   "quelle_url": "https://www.marketscreener.com/quote/stock/ASML-HOLDING-N-V-12012067/calendar/"
+  },
+  {
+   "datum": "2027-01-27",
+   "zeit": "20:00",
+   "typ": "Notenbank",
+   "titel": "USA: Zinsentscheid der Fed (Sitzung 26.–27.1.)",
+   "symbol": "",
+   "hinweis": "Laut Reuters preist der Markt eine Erhöhung mit rund 83 % ein (Stand 21.12.); Uhrzeit: übliche Veröffentlichung um 14:00 Uhr New York.",
+   "quelle_titel": "Investing.com/Reuters: Shares rise in Asia, inflation and Nvidia remain a risk",
+   "quelle_url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "20.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "21.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

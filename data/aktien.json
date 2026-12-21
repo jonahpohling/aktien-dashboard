@@ -97,7 +97,7 @@
    "margin": 51.12,
    "eps": 14.72,
    "high52": 487.47,
-   "low52": 275.08,
+   "low52": 281.75,
    "quelle": "https://stockanalysis.com/stocks/tsm/statistics/"
   },
   {
@@ -436,7 +436,7 @@
    "rev_growth": 30.29,
    "margin": 3.65,
    "eps": 0.57,
-   "high52": 487.45,
+   "high52": 503.5,
    "low52": 139.57,
    "quelle": "https://stockanalysis.com/stocks/panw/statistics/"
   },
@@ -496,7 +496,7 @@
    "rev_growth": 20.8,
    "margin": -27.77,
    "eps": -0.94,
-   "high52": 34.19,
+   "high52": 34.72,
    "low52": 11.81,
    "quelle": "https://stockanalysis.com/stocks/s/statistics/"
   },
@@ -516,8 +516,8 @@
    "rev_growth": 7.86,
    "margin": 8.23,
    "eps": 28.16,
-   "high52": 692.0,
-   "low52": 462.25,
+   "high52": 692,
+   "low52": 464.88,
    "quelle": "https://stockanalysis.com/stocks/lmt/statistics/"
   },
   {
@@ -677,7 +677,7 @@
    "margin": null,
    "eps": -1.71,
    "high52": 32.8,
-   "low52": 4.46,
+   "low52": 4.37,
    "quelle": "https://stockanalysis.com/stocks/usar/statistics/"
   },
   {
@@ -717,7 +717,7 @@
    "margin": null,
    "eps": -1.9,
    "high52": 26.9,
-   "low52": 3.215,
+   "low52": 3.135,
    "quelle": "https://stockanalysis.com/stocks/aloy/statistics/"
   },
   {
@@ -813,7 +813,7 @@
    "fpe": null,
    "ma200": 17.55,
    "mcap_mrd": 0.369,
-   "rev_growth": 104.91,
+   "rev_growth": 86.79,
    "margin": null,
    "eps": -3.12,
    "high52": 30.98,
@@ -850,14 +850,14 @@
    "datum": "2026-12-18",
    "chg_1y": 257.56,
    "pe": 7.27,
-   "fpe": 4.19,
+   "fpe": 4.2,
    "ma200": 802.42,
-   "mcap_mrd": 915.18,
-   "rev_growth": 256.33,
+   "mcap_mrd": 911.73,
+   "rev_growth": 332.88,
    "margin": 69.31,
    "eps": 110.85,
-   "high52": 1255.0,
-   "low52": 221.69,
+   "high52": 1255,
+   "low52": 245,
    "quelle": "https://stockanalysis.com/stocks/mu/statistics/"
   },
   {
@@ -877,7 +877,7 @@
    "margin": 34.14,
    "eps": 37.36,
    "high52": 1999.96,
-   "low52": 1010.01,
+   "low52": 1035.15,
    "quelle": "https://stockanalysis.com/stocks/asml/statistics/"
   },
   {
@@ -893,7 +893,7 @@
    "fpe": 13.4,
    "ma200": 148.74,
    "mcap_mrd": 378.18,
-   "rev_growth": 21.62,
+   "rev_growth": 27.52,
    "margin": 22.8,
    "eps": 5.87,
    "high52": 250.25,
@@ -936,7 +936,7 @@
    "rev_growth": 12.09,
    "margin": 27.37,
    "eps": 18.27,
-   "high52": 362.71,
+   "high52": 359.67,
    "low52": 190.12,
    "quelle": "https://stockanalysis.com/stocks/adbe/statistics/"
   },
@@ -1037,7 +1037,7 @@
    "margin": 3.64,
    "eps": 0.99,
    "high52": 156.92,
-   "low52": 96.79,
+   "low52": 98.86,
    "quelle": "https://stockanalysis.com/stocks/mrk/statistics/"
   },
   {
@@ -1201,24 +1201,24 @@
    "quelle": "https://stockanalysis.com/stocks/ktos/statistics/"
   },
   {
-   "symbol": "RCAT",
-   "name": "Red Cat Holdings",
+   "symbol": "ONDS",
+   "name": "Ondas",
    "sector": "Defense",
    "kind": "Geheimtipp",
    "currency": "USD",
-   "price": 2.51,
+   "price": 4.68,
    "datum": "2026-12-18",
-   "chg_1y": -63.57,
-   "pe": null,
+   "chg_1y": -36.5,
+   "pe": 50.34,
    "fpe": null,
-   "ma200": 8.66,
-   "mcap_mrd": 0.384,
-   "rev_growth": 889.58,
-   "margin": -165.51,
-   "eps": -0.92,
-   "high52": 18.78,
-   "low52": 1.56,
-   "quelle": "https://stockanalysis.com/stocks/rcat/statistics/"
+   "ma200": 7.97,
+   "mcap_mrd": 2.77,
+   "rev_growth": 1239.4,
+   "margin": 33.93,
+   "eps": 0.09,
+   "high52": 15.28,
+   "low52": 3.48,
+   "quelle": "https://stockanalysis.com/stocks/onds/statistics/"
   },
   {
    "symbol": "TKMS",
@@ -1297,7 +1297,7 @@
    "margin": 17.49,
    "eps": 5.02,
    "high52": 170.46,
-   "low52": 131.77,
+   "low52": 134.82,
    "quelle": "https://stockanalysis.com/stocks/nvs/statistics/"
   },
   {
@@ -1416,7 +1416,7 @@
    "rev_growth": -0.21,
    "margin": -3.16,
    "eps": -1.47,
-   "high52": 57.84,
+   "high52": 58.58,
    "low52": 32.96,
    "quelle": "https://stockanalysis.com/quote/etr/BAYN/statistics/"
   },
@@ -1497,7 +1497,7 @@
    "margin": -169.76,
    "eps": -4.5,
    "high52": 140.8,
-   "low52": 34.18,
+   "low52": 38.36,
    "quelle": "https://stockanalysis.com/stocks/hut/statistics/"
   },
   {
@@ -1557,7 +1557,7 @@
    "margin": -50.62,
    "eps": -0.81,
    "high52": 6.53,
-   "low52": 2.6,
+   "low52": 2.445,
    "quelle": "https://stockanalysis.com/stocks/alvo/statistics/"
   },
   {
@@ -1757,7 +1757,7 @@
    "margin": 27.46,
    "eps": 8.71,
    "high52": 487.91,
-   "low52": 182.16,
+   "low52": 189.27,
    "quelle": "https://stockanalysis.com/stocks/ter/statistics/"
   },
   {
@@ -1817,7 +1817,7 @@
    "margin": 21.5,
    "eps": 1.43,
    "high52": 72.88,
-   "low52": 34.6,
+   "low52": 35.85,
    "quelle": "https://stockanalysis.com/stocks/cgnx/statistics/"
   },
   {
@@ -2104,7 +2104,7 @@
  "meta": [
   {
    "label": "Gesammelt",
-   "value": "20.12.2026, 05:45 (Berlin), per Websuche (Wochenende: Schlusskurse vom 18.12.2026; Stichprobe bestätigt unveränderte Werte)"
+   "value": "21.12.2026, 05:46 (Berlin), per Websuche (Montag vor US-Handelsbeginn: letzte Schlusskurse vom 18.12.2026, aus dem Vorlauf übernommen; Stichprobe MU, ORCL, RHM stimmt bei den Kursen)"
   },
   {
    "label": "Quelle",
@@ -2112,7 +2112,7 @@
   },
   {
    "label": "52-Wochen-Hoch/Tief",
-   "value": "täglich mit dem Schlusskurs fortgeschrieben, montags neu von stockanalysis.com abgeglichen"
+   "value": "täglich mit dem Schlusskurs fortgeschrieben, montags neu von stockanalysis.com abgeglichen; am 21.12.2026 nur für 22 Werte mit möglicherweise überholter Spanne geprüft, Umsatzwachstum nur für 6 Werte"
   }
  ]
 }

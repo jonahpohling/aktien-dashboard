@@ -1,1 +1,19 @@
-{"rows": [{"paar": "EUR/USD", "kurs": 1.067, "datum": "2026-12-20"}], "meta": [{"label": "Quelle", "value": "Alpha Vantage, Devisenkurs vom 20.12.2026, 05:44 Uhr (Berlin)"}, {"label": "Umrechnung", "value": "Euro-Preis = Dollar-Preis / Kurs"}]}
+{
+ "rows": [
+  {
+   "paar": "EUR/USD",
+   "kurs": 1.0686,
+   "datum": "2026-12-21"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Quelle",
+   "value": "Alpha Vantage, Devisenkurs vom 21.12.2026, 05:42 Uhr (Berlin); Reuters nennt am selben Morgen 1,0679 $"
+  },
+  {
+   "label": "Umrechnung",
+   "value": "Euro-Preis = Dollar-Preis / Kurs"
+  }
+ ]
+}

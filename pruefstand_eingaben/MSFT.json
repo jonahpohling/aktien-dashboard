@@ -1,0 +1,246 @@
+{
+ "symbol": "MSFT",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht zum heutigen Kurs: Microsoft verdient glänzend und steht wieder knapp über der 200-Tage-Linie, aber die Erholung ist erst zwei Tage alt. Der Großkunde OpenAI liegt fast 20 % hinter seinem Umsatzplan – bis das geklärt ist, fehlt die Sicherheitsmarge.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "begruendung": "Schluss 18.12.: 452,15 $, +7,1 % seit dem Tief vom 15.12. (422,28 $) und wieder 0,6 % über der steigenden 200-Tage-Linie (449,39 $). Das ist erst ein Schlusskurs darüber, kein bestätigter Boden. Die Tagestiefs fallen noch (485, 450, 422 $), die 50-Tage-Linie (501,83 $) liegt 10 % höher. Positiv: 6 Monate +16 %, 3 Monate gut 7 Prozentpunkte besser als der Tech-Sektor im Dashboard.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "KGV 23,6 und Forward-KGV 21,8 (Dashboard) liegen nahe am Sektor-Median (21,4/21,2). Bei rund 18 % bereinigtem Gewinnwachstum fair, nicht billig. Grobe Rückrechnung (Schätzung): 13 % Gewinnwachstum über fünf Jahre und ein End-KGV von 20 ergäben rund 11 % Rendite im Jahr. Dagegen fiel der freie Cashflow im Q1 um 27 % auf 18,6 Mrd. $, weil sich die Investitionen verdoppelten.",
+   "quellen": [
+    "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Aus der Firmenmitteilung zum Q1 (bis 30.9.): operatives Ergebnis 45,9 Mrd. $ (+21 %), operativer Cashflow 58,0 Mrd. $, Investitionen 39,4 Mrd. $ (Vorjahr 19,4). Der Gewinn je Aktie stieg nach US-Regeln um 32 % auf 4,92 $, bereinigt um OpenAI-Effekte aber nur um 18 % auf 4,89 $: Der Vorjahreswert war durch OpenAI-Verluste gedrückt. Klumpenrisiko: OpenAI brachte rund 11 % des Quartalsumsatzes und schuldete 7,2 Mrd. $ (frühere Prüfung, 10-Q). Aktienzahl praktisch konstant.",
+   "quellen": [
+    "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+    "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Auslöser der Erholung: allgemeine KI- und Tech-Rally am 17./18.12.; eine firmeneigene Meldung fand ich nicht. JPMorgan setzte die Aktie am 15.12. auf seine Favoritenliste (Ziel 625 $), Morgan Stanley nannte sie am 17.12. einen Favoriten, warnt aber vor möglichen Enttäuschungen im Softwaresektor. Negativ: Stifel schätzt, dass die OpenAI-Flaute das Azure-Wachstum im laufenden Quartal um bis zu 2 Punkte (rund 500 Mio. $) drückt. Dazu kommen Gutschriften für den November-Ausfall (frühere Prüfung). Richtung der Gewinnschätzungen nicht belegt.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-microsoft-selloff-as-buying-opportunity-says-ai-related-azure-growth-risks-are-overblown-here-s-what-the-analyst-says/cN5ycduRabe",
+    "https://journalarta.com/en/2026/12/18/microsoft-named-a-morgan-stanley-software-standout-as-azure-forecast-points-to-40-50-growth/",
+    "https://stockanalysis.com/news/microsoft-outage-credits-365-cloud-growth"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Die KI-Finanzierung ist der wunde Punkt: OpenAI hat rund 750 Mrd. $ an Rechenleistung zugesagt, setzt aber auf Jahresbasis nur etwa 50 Mrd. $ um und tut sich laut Bericht mit einer 20-Mrd.-$-Finanzierungsrunde schwer. Die EU stufte Azure am 8.12. als Gatekeeper ein (frühere Prüfung), konkrete Auflagen sind offen. Dazu Fed-Zinserhöhungen und Dollar-Risiko.",
+   "quellen": [
+    "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+    "https://digital-strategy.ec.europa.eu/en/node/16993"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Nächste Zahlen erfahrungsgemäß Ende Januar 2027, Termin nicht bestätigt. Kein festes Ja-Nein-Ereignis bis dahin, aber OpenAI-Nachrichten, weitere Ausfälle und EU-Auflagen können den Kurs jederzeit bewegen.",
+   "quellen": []
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Gewinn, Cashflow und OpenAI-Effekt heute direkt aus der Firmenmitteilung geprüft. OpenAI-Zahlen beruhen auf einem Bericht des Wall Street Journal, gelesen nur über Datenportale. Offen: wie viel Sonderertrag aus OpenAI in den übrigen drei Quartalen des 12-Monats-Gewinns steckt.",
+   "quellen": [
+    "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+    "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+    "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-microsoft-selloff-as-buying-opportunity-says-ai-related-azure-growth-risks-are-overblown-here-s-what-the-analyst-says/cN5ycduRabe"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Microsoft hat mit Office/365, Windows und Azure hohe Wechselkosten und einen breiten Burggraben (schwer angreifbarer Wettbewerbsvorteil). Ob Investitionen von rund 40 Mrd. $ pro Quartal angemessene Renditen bringen, ist offen; ein großer Teil von Wachstum und Auftragsbestand hängt an OpenAI. Wiederholte Ausfälle und die EU-Einstufung können Kunden das Wechseln erleichtern – ein schleichendes, kein akutes Risiko.",
+ "pre_mortem": [
+  "OpenAI bekommt seine Finanzierung nicht zusammen und kürzt Azure-Abnahmen; Forderungen und Teile des Auftragsbestands (677 Mrd. $) fallen aus",
+  "Azure wächst deutlich langsamer, während Abschreibungen auf KI-Hardware die Marge drücken",
+  "KI-Werte werden allgemein niedriger bewertet (KGV Richtung 16), verstärkt durch steigende Zinsen"
+ ],
+ "bull_bedingungen": [
+  "Azure wächst weiter über 45 %",
+  "Der freie Cashflow stabilisiert sich trotz Investitionen",
+  "OpenAI schließt die Finanzierung ab und wächst wieder",
+  "Copilot bringt sichtbar zusätzlichen Umsatz"
+ ],
+ "gegenthese": "JPMorgan hält die Sorgen um Azure für übertrieben: Azure wuchs zuletzt um 48 %, und laut Morgan Stanley übersteigt die Nachfrage das Angebot – frei werdende OpenAI-Kapazität könnte also an andere Kunden gehen. Mit einem Forward-KGV knapp 22 bekommt man eines der besten Geschäftsmodelle der Welt zum Durchschnittspreis des Sektors.",
+ "kill_kriterien": [
+  "Schlusskurs unter 422,28 $ (Tief vom 15.12.) → Erholung gescheitert; unter 411,95 $ (Wochentief Mai) → Trendbruch",
+  "Azure-Wachstum im nächsten Bericht unter 45 % (Ausblick war 49–50 %) oder Senkung des Ausblicks",
+  "Meldung, dass OpenAI Azure-Abnahmen reduziert, Zahlungen verzögert oder die Finanzierungsrunde scheitert",
+  "positiv: mehrere Schlusskurse über 449,39 $ (200-Tage-Linie) und ein höheres Tief über 422 $ → bessere Trendbewertung"
+ ],
+ "bias_check": "Nach zwei starken Tagen und zwei prominenten Kaufempfehlungen droht Aufspringen; Kaufempfehlungen von Banken sind kein Beleg für eine Wende. Umgekehrt darf die OpenAI-Schlagzeile nicht überzeichnet werden: 500 Mio. $ sind gegen über 96 Mrd. $ Quartalsumsatz wenig.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 330,
+   "annahmen": {
+    "eps": "in 12 Monaten vorausschauend 20,0 $ (knapp unter dem heutigen Forward-Gewinn von rund 20,77 $)",
+    "multiple": "KGV 16,5",
+    "umsatz": "+10 bis 12 %, Azure bremst",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "Barmittel übersteigen Finanzschulden leicht (frühere Prüfung), dazu 71 Mrd. $ Leasing; im KGV enthalten",
+    "rechnung": "20,0 × 16,5 ≈ 330 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "OpenAI kürzt Abnahmen, Azure bremst, Abschreibungen steigen, KI-Werte werden niedriger bewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 494,
+   "annahmen": {
+    "eps": "in 12 Monaten vorausschauend 23,3 $ (+12 % auf 20,77 $)",
+    "multiple": "KGV 21,2 (Sektor-Median, etwas unter heute 21,8)",
+    "umsatz": "+15 bis 16 %",
+    "verwaesserung": "keine; Rückkäufe gleichen Mitarbeiteraktien aus",
+    "nettoverschuldung": "im KGV enthalten",
+    "rechnung": "23,3 × 21,2 ≈ 494 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Wachstum hält, Investitionen bleiben hoch, OpenAI bleibt Kunde, wächst aber langsamer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 637.5,
+   "annahmen": {
+    "eps": "in 12 Monaten vorausschauend 25,5 $ (+23 %)",
+    "multiple": "KGV 25",
+    "umsatz": "+20 %, Azure über 45 %",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "im KGV enthalten",
+    "rechnung": "25,5 × 25 ≈ 637,5 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Azure bleibt stark, Cashflow erholt sich, OpenAI-Finanzierung steht, Copilot setzt sich durch.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+   "titel": "Microsoft: Ergebnis Q1 GJ 2027, Investor Relations (28.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "EPS 4,92 $ (+32 %), bereinigt um OpenAI 4,89 $ (+18 %); operatives Ergebnis 45,9 Mrd. $ (+21 %); operativer Cashflow 58,0 Mrd. $, Investitionen 39,4 Mrd. $ nach 19,4 Mrd. $.",
+   "gegenargument": "Seit Ende Oktober bekannt; sagt nichts über die OpenAI-Flaute seither."
+  },
+  {
+   "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+   "titel": "stockanalysis: OpenAI hinter Umsatzziel für Q4, nach WSJ (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Umsatz auf Jahresbasis Ende November rund 50 Mrd. $, seit September kaum verändert und fast 20 % unter Plan; rund 750 Mrd. $ Rechenzusagen; Finanzierungsrunde über 20 Mrd. $ schleppend.",
+   "gegenargument": "OpenAI hatte Ende September über 130 Mrd. $ in der Bilanz, eine akute Zahlungsnot ist nicht belegt; Microsoft kommt im Bericht nicht vor."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-microsoft-selloff-as-buying-opportunity-says-ai-related-azure-growth-risks-are-overblown-here-s-what-the-analyst-says/cN5ycduRabe",
+   "titel": "Stocktwits: JPMorgan sieht Microsoft-Ausverkauf als Chance (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan: Übergewichten, Ziel 625 $, Favoritenliste; Stifel: OpenAI-Flaute könnte Azure bis zu 2 Punkte Wachstum kosten (rund 500 Mio. $).",
+   "gegenargument": "Banken haben Geschäftsinteressen; am Tag nach der Empfehlung blieb der Kurs unverändert."
+  },
+  {
+   "url": "https://journalarta.com/en/2026/12/18/microsoft-named-a-morgan-stanley-software-standout-as-azure-forecast-points-to-40-50-growth/",
+   "titel": "Journalarta: Morgan Stanley nennt Microsoft Software-Favoriten (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Nachfrage nach Azure über Angebot; zugleich Warnung vor Enttäuschungen bei Software-Zahlen im Dezemberquartal.",
+   "gegenargument": "Kleine Nachrichtenseite, Analystennotiz nicht im Original gelesen; fließt nicht positiv ein."
+  },
+  {
+   "url": "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf",
+   "titel": "Microsoft Form 10-Q, Quartal bis 30.09.2026 – aus früherer Prüfung (10.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 92,3 Mrd. $, EPS 4,92 $, operativer Cashflow 58,0 Mrd. $ bei 39,4 Mrd. $ Investitionen; Auftragsbestand 677 Mrd. $; OpenAI brachte 10,0 Mrd. $ Umsatz im Quartal, 7,2 Mrd. $ Forderungen offen.",
+   "gegenargument": "Die Zahlen sind seit Ende Oktober bekannt; der Kurs liegt trotzdem 23 % unter dem 52-Wochen-Hoch – der Markt zweifelt an der Rendite der Investitionen."
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/node/16993",
+   "titel": "EU-Kommission: Cloud-Dienste von Amazon und Microsoft unter dem DMA – aus früherer Prüfung (10.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nach der vorläufigen Einschätzung vom Juni hat die Kommission am 8.12. die ersten Gatekeeper für Cloud-Dienste benannt, darunter Azure.",
+   "gegenargument": "Seit Juni absehbar; konkrete Auflagen und Kosten sind noch unklar, nur die Kurzfassung gelesen."
+  },
+  {
+   "url": "https://stockanalysis.com/news/microsoft-outage-credits-365-cloud-growth",
+   "titel": "Microsoft: Gutschriften nach Ausfall bremsen Microsoft-365-Wachstum (2.12.2026) – aus früherer Prüfung (15.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Vertriebschef Althoff rechnet wegen Gutschriften für den Ausfall ab 12.11. mit 1 bis 2 Punkten weniger Wachstum bei Microsoft 365 Commercial Cloud; CNBC schätzt gut 200 bis knapp 500 Mio. $ Umsatzeinbuße.",
+   "gegenargument": "Einmalig und klein gegen den Quartalsumsatz; laut Althoff weder Cyberangriff noch KI als Ursache."
+  },
+  {
+   "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/",
+   "titel": "Microsoft Q1 GJ27: Azure +48 % – aus früherer Prüfung (10.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Azure wuchs um 48 %, Ausblick für das Q2 (96–97,1 Mrd. $ Umsatz, Azure +49–50 %) über Konsens.",
+   "gegenargument": "Ausblick ist eine Unternehmensaussage; seither sind Zweifel an OpenAI und Copilot gewachsen."
+  }
+ ],
+ "negativ_suche": [
+  "OpenAI revenue growth stalls WSJ December 2026 Microsoft Azure commitment funding (21.12.)",
+  "Microsoft stock rises December 18 2026 why analyst OpenAI Azure (21.12.; kein firmenspezifischer Auslöser, keine Herabstufung in den Treffern)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": "0,98 $ je Quartal (frühere Prüfung vom 10.12., 10-Q), rund 0,9 % Rendite; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+ "datenluecken": [
+  "OpenAI-Sondererträge in den drei übrigen Quartalen des 12-Monats-Gewinns (19,15 $); das bereinigte KGV kann höher als 23,6 sein",
+  "Richtung der Gewinnschätzungen der letzten 30/90 Tage",
+  "Bestätigter Termin der nächsten Zahlen",
+  "Folgekosten des Azure-Ausfalls vom 14.12."
+ ],
+ "selbstkritik": "Neu geprüft: Gewinnqualität im Q1 (OpenAI-Effekt nur 0,03 $), die OpenAI-Flaute und der Grund der Erholung. Der höhere Score (55 auf 59) kommt fast nur vom Trend: Fällt der Kurs wieder unter 449 $, ist er hinfällig. Bear- und Bull-Ziel habe ich überprüft, aber unverändert gelassen; das Basisziel ist neu hergeleitet und landet fast beim alten Wert. Rückgang und Erholung kamen ohne harte Firmenmeldung, die Ursachen sind also Deutung. Eine Suche gezielt nach Klagen gegen Microsoft habe ich nicht gemacht.",
+ "handelbarkeit": "Nasdaq-Standardwert; deutsche Handelsplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate"
+}

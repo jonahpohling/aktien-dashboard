@@ -3,154 +3,206 @@
  "risikoklasse": "wachstum",
  "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Vistra ist günstig bewertet, aber die Gewinnschätzungen sinken, der Kurs liegt unter der fallenden 200-Tage-Linie, und am 22.12. bringt das PJM-Auktionsergebnis ein Ereignis mit offenem Ausgang.",
+ "urteil_kurz": "Nicht hinterherlaufen: Amazon will laut Medienberichten in ein Kernkraftprojekt bei Vistra investieren – das hilft, ist aber nicht bestätigt. Gewinnschätzungen sinken weiter, und morgen (22.12.) nach US-Börsenschluss kommt das Ergebnis der PJM-Auktion. Höchstens eine kleine Position zu besseren Kursen.",
  "teilscores": {
   "p1_trend": {
    "punkte": 4,
    "begruendung": "Schluss 18.12.: 139,86 $ (+3,2 %), 5,3 % unter der fallenden 200-Tage-Linie (147,73 $, Steigung −2,9 %), jetzt über der 50-Tage-Linie (135,37 $); die 50-Tage-Linie liegt aber unter der 200-Tage-Linie. Kein bestätigtes höheres Tief; Widerstände 147,73 $ und 149,06 $. Schwankung 69 % im Jahr, deutlich über dem Jahresmittel (46 %).",
    "quellen": [
     "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued"
-   ]
+   ],
+   "max": 15
   },
   "p2_bewertung": {
    "punkte": 14,
-   "begruendung": "Forward-KGV 14,7 (Dashboard) gegen Sektor-Median 19,8; auf den Konsens 2027 von 9,82 $ (TIKR 9./15.12.) sind es 13,8, auf 2028 (11,11 $) 12,2. Prognose 2027: 7,7–8,5 Mrd. $ bereinigtes EBITDA und 4,3–5,1 Mrd. $ freier Cashflow vor Wachstum (8-K Q3), grob 10 % des Börsenwerts. Zyklus-Falle: ein Teil der Gewinne stammt aus hohen texanischen Strompreisen.",
+   "begruendung": "Forward-KGV 15,2 (Dashboard) gegen Sektor-Median 20,4. Beim Kurs 139,86 $ sind es auf den Konsens 2027 von 9,82 $ (TIKR 9./15.12., frühere Prüfung) 14,2 und auf 2028 (11,11 $) 12,6. Prognose 2027: 7,7–8,5 Mrd. $ bereinigtes EBITDA und 4,3–5,1 Mrd. $ freier Cashflow vor Wachstum (8-K Q3), grob 10 % des Börsenwerts. Zyklus-Falle: Ein Teil der Gewinne stammt aus hohen Strompreisen.",
    "quellen": [
     "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
     "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
-   ]
+   ],
+   "max": 20
   },
   "p3_qualitaet_bilanz": {
    "punkte": 13,
-   "begruendung": "8-K Q3: bereinigtes EBITDA 2,38 Mrd. $ (Vorjahr 1,58 Mrd. $), Erzeugung 2027 zu ~98 % abgesichert, 2028 zu ~78 %. Seit Nov. 2021 rund 6,7 Mrd. $ Aktien zurückgekauft, noch ~2,5 Mrd. $ bis 2028 (TIKR via Yahoo 15.12.). Abzüge: Schulden 21,1 Mrd. $, Nettoverschuldung/EBITDA ~2,8 (Trefis, frühere Prüfung), Cogentrix erhöht den Gas-Anteil. Fälligkeiten nicht geprüft.",
+   "begruendung": "8-K Q3 (frühere Prüfung): bereinigtes EBITDA 2,38 Mrd. $ (Vorjahr 1,58 Mrd. $), Erzeugung 2027 zu ~98 % abgesichert, 2028 zu ~78 %; laufende Rückkäufe. Abzüge: 21,8 Mrd. $ Schulden gegen 2,7 Mrd. $ Kasse und nur 2,6 Mrd. $ freier Cashflow der letzten zwölf Monate (24/7 Wall St. 20.12., Tier 4, nicht im Original geprüft). Fälligkeiten nicht geprüft.",
    "quellen": [
+    "https://247wallst.com/investing/2026/12/20/amazon-plans-to-back-12-small-nuclear-reactors-at-a-vistra-plant/",
     "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
     "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
     "https://www.trefis.com/stock/vst/articles/625559/vistra-stocks-21-billion-debt-should-holders-worry/2026-11-17"
-   ]
+   ],
+   "max": 20
   },
   "p4_revisionen_news": {
-   "punkte": 3,
-   "begruendung": "Negativ: Konsens-Gewinn je Aktie 2027 von 10,37 $ (Ende Okt.) auf 9,82 $ gesunken, 2028 von 11,78 $ auf 11,11 $ (TIKR 9.12.); Konsensziel 197 $ nach 231 $ vor einem Jahr. Wells Fargo hielt am 11.12. 198 $ (nach 212 $), BMO senkte am 4.12. auf 190 $, Jefferies hob am 8.12. leicht auf 166 $. Insider verkauften in 12 Monaten für 27,5 Mio. $ und kauften für 1,2 Mio. $ (GuruFocus, nicht über Form 4 geprüft). Short-Interest 2,7 % (30.11., frühere Prüfung). Positiv nur der Westtexas-Vertrag vom 2.12.",
+   "punkte": 4,
+   "begruendung": "Zwei neue Punkte: (1) Belegt: Die texanische Aufsicht PUC genehmigte am 11.12. einstimmig, dass Amazon bis zu 1,2 GW aus dem Kernkraftwerk Comanche Peak bezieht (20-Jahres-Vertrag, Hochlauf ab Q4 2027; ANS 18.12.) – mit Auflagen, u. a. Abschaltung binnen 30 Minuten im Netznotfall. (2) Unbestätigt: Laut Bloomberg und POWER Magazine (19.12.) will Amazon bis zu 12 Kleinreaktoren (960 MW) am Vistra-Kraftwerk Beaver Valley mitfinanzieren und Strom der bestehenden Reaktoren (rund 1.800 MW) 20 Jahre lang kaufen; kein Vertrag, kein Zeitplan, kein Kommentar der Firmen. Dagegen bleibt: Konsens-Gewinn 2027 von 10,37 auf 9,82 $ gesunken, 2028 von 11,78 auf 11,11 $ (TIKR 9.12.); Kursziele sinken; Insider verkauften netto. Darum nur +1 Punkt für die belegte Genehmigung; der unbestätigte Bericht zählt nicht positiv.",
    "quellen": [
+    "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+    "https://powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania",
+    "https://247wallst.com/investing/2026/12/20/amazon-plans-to-back-12-small-nuclear-reactors-at-a-vistra-plant/",
     "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
     "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside",
     "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued",
     "https://www.marketbeat.com/stocks/NYSE/VST/short-interest/"
-   ]
+   ],
+   "max": 10
   },
   "p5_makro_sektor": {
    "punkte": 3,
-   "begruendung": "Texas: Die Netzaufsicht ERCOT ließ bei ihrer Prüfung 344 Großverbraucher-Projekte zu und strich 18 (~11,2 GW); am 17.12. sagte ERCOT der Aufsicht PUC aber, dass die Entwicklerangaben nicht unabhängig geprüft sind, rund zwei Drittel der geplanten Rechenzentren noch keinen Endkunden haben und die 177 GW bis 2032 ‚ambitioniert‘ sind. Die PUC beschloss am 17.12. einstimmig, dass Großverbraucher mehr Netzkosten tragen (Inkrafttreten unklar) – das dämpft Rechenzentrumsprojekte etwas, nimmt aber auch politischen Druck. Gouverneurin Hinojosa (Amtsantritt 19.1., Parlament ab 12.1.) bleibt bei ihrem Moratorium für neue Genehmigungen. Im PJM-Gebiet laufen Beschwerden gegen die hohen Kapazitätspreise. Dollar-Risiko bei EUR/USD 1,0732.",
+   "begruendung": "Texas bleibt das Hauptrisiko: Gouverneurin Hinojosa (Amtsantritt 19.1., Parlament ab 12.1.) will vorerst keine neuen Rechenzentrums-Genehmigungen; die PUC lässt Großverbraucher mehr Netzkosten tragen, und laut Netzbetreiber ERCOT haben zwei Drittel der geplanten Rechenzentren noch keinen Endkunden (frühere Prüfung). Neu entlastend (schon bei den Nachrichten gezählt, hier ohne Zusatzpunkt): Der wichtigste texanische Vertrag, Amazon/Comanche Peak, ist genehmigt und damit weniger von neuen Regeln bedroht. Im PJM-Gebiet laufen Beschwerden gegen hohe Kapazitätspreise. Eine Fed-Zinserhöhung am 27.1. gilt als wahrscheinlich und belastet verschuldete Versorger. Dollar-Risiko bei EUR/USD 1,0686.",
    "quellen": [
+    "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
     "https://communityimpact.com/central-austin/texas-legislature/live-updates-ercot-presents-data-center-audit-to-state-regulators/",
     "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
     "https://newsweek.com/texas-hits-brakes-on-data-centers-and-elon-musks-plans-12675796",
     "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
-   ]
+   ],
+   "max": 10
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Binäres Ereignis in 2 Handelstagen: PJM veröffentlicht am Dienstag, 22.12., nach US-Börsenschluss das Ergebnis der Auktion 2029/30 (PJM, Tier 1); die Kursreaktion kommt am 23.12. Vistra erhielt in der Vorauktion 10.924 MW zu 325 $ je MW und Tag (8-K vom 14.7.), nach eigener Rechnung rund 1,3 Mrd. $ im Jahr. Erwartet wird der Höchstpreis (Modo Energy); ein Ergebnis darunter wäre ein Rückschlag. Am 22.12. ist zudem Ex-Dividende-Tag (0,231 $). Danach 12.1. Parlament und 19.1. Amtsantritt der Gouverneurin in Texas, Q4-Zahlen voraussichtlich Ende Februar (nicht bestätigt).",
+   "begruendung": "Heute kann der Kurs erstmals auf den Amazon-Bericht vom Wochenende reagieren – ein Sprung nach oben kann bei einem Dementi schnell verpuffen. Binäres Ereignis morgen: PJM veröffentlicht am Dienstag, 22.12., nach US-Börsenschluss das Ergebnis der Auktion 2029/30 (PJM, Tier 1); die Kursreaktion kommt am 23.12. Vistra erhielt in der Vorauktion 10.924 MW zu 325 $ je MW und Tag (8-K vom 14.7.), nach eigener Rechnung rund 1,3 Mrd. $ im Jahr. Erwartet wird der Höchstpreis (Modo Energy); ein Ergebnis darunter wäre ein Rückschlag. Am 22.12. ist zudem Ex-Dividende-Tag (0,231 $). Danach 12.1. Parlament und 19.1. Amtsantritt der Gouverneurin in Texas, Q4-Zahlen voraussichtlich Ende Februar (nicht bestätigt).",
    "quellen": [
+    "https://247wallst.com/investing/2026/12/20/amazon-plans-to-back-12-small-nuclear-reactors-at-a-vistra-plant/",
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
     "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
     "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
     "https://www.defenseworld.net/2026/12/19/vistra-corp-vst-what-are-brokerages-thinking-about-this-stock.html"
-   ]
+   ],
+   "max": 10
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Zahlen und Absicherung aus dem 8-K Q3, PJM-Menge aus dem 8-K vom Juli, Auktionstermin bei PJM (alle Tier 1). Revisionen, Kursziele und Texas-Politik nur über TIKR, GuruFocus und Newsweek. Lücken: Fälligkeiten, Insider im Original, aktuelles Short-Interest, konkreter Gesetzesplan in Texas.",
+   "begruendung": "Zahlen und Absicherung aus dem 8-K Q3, PJM-Menge aus dem 8-K vom Juli, Auktionstermin bei PJM (alle Tier 1, frühere Prüfungen); Genehmigung Comanche Peak über die Fachgesellschaft ANS, Beaver-Valley-Projekt über POWER Magazine (beide Tier 2). Zur Herkunft der Amazon-Unterlagen widersprechen sich die Berichte (Behördenakte bzw. von Bloomberg eingesehenes Dokument); Bloomberg selbst nicht gelesen. Revisionen nur über TIKR. Lücken: Fälligkeiten, Insider im Original, Vertragspreise.",
    "quellen": [
+    "https://powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania",
+    "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
     "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
     "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
-   ]
+   ],
+   "max": 15
   }
  },
  "ko_kriterien": [],
- "langfrist": "Vistra verbindet eine große, kostengünstige Kraftwerksflotte in Texas und im PJM-Gebiet (Gas plus die Kernkraftwerke von Energy Harbor und Comanche Peak) mit einem starken Endkundengeschäft; die hohe Absicherung macht die nächsten zwei Jahre gut planbar, und die Rückkäufe senken die Aktienzahl stetig. Ein Burggraben besteht vor allem in den Kernkraftwerken; das Gasgeschäft bleibt zyklisch. In fünf Jahren entscheidet, ob Rechenzentren in Texas trotz Politikwechsel kommen und ob die Kapazitätspreise im PJM-Gebiet hoch bleiben.",
+ "langfrist": "Vistra verbindet eine kostengünstige Kraftwerksflotte in Texas und im PJM-Gebiet (Gas plus vier Kernkraft-Standorte) mit einem starken Endkundengeschäft; hohe Absicherung macht die nächsten zwei Jahre planbar, Rückkäufe senken die Aktienzahl. Der Burggraben sind die Kernkraftwerke: Amazon ist in Texas schon Kunde und verhandelt laut Berichten auch über Beaver Valley. Neue Kleinreaktoren würden frühestens in vielen Jahren Strom liefern. Das Gasgeschäft bleibt zyklisch; Politik in Texas und im PJM-Gebiet entscheidet über die Preise.",
  "pre_mortem": [
   "Die Gouverneurin setzt ein Moratorium durch, KI-Projekte in Texas werden abgesagt, die Terminpreise in ERCOT fallen und der Markt bewertet Vistra wieder mit KGV 8 wie 2022",
   "Die PJM-Auktion räumt deutlich unter dem Deckel oder eine Reform senkt die Kapazitätspreise ab 2029",
   "Die Gewinnschätzungen fallen weiter, die Prognose 2027 wird im Februar gesenkt"
  ],
  "bull_bedingungen": [
+  "Amazon-Vertrag für Beaver Valley wird offiziell bestätigt, zu Preisen über dem Großhandelsmarkt",
   "Kein wirksames Moratorium in Texas",
   "PJM-Auktion am Höchstpreis ohne Eingriff der Aufsicht",
-  "Prognose 2027 am oberen Ende (8,5 Mrd. $ EBITDA) und neue Großverträge, etwa für Comanche Peak",
-  "Rückkehr der KI-Strom-Begeisterung (KGV um 19)"
+  "Prognose 2027 am oberen Ende (8,5 Mrd. $ EBITDA), die Schätzungen drehen nach oben"
  ],
- "gegenthese": "Mit einem KGV von rund 14 auf die Gewinne 2027, fast vollständig verkauftem Strom für 2027 und rund 10 % freiem Cashflow-Ertrag ist viel Schlechtes eingepreist. Die ERCOT-Prüfung hat 94 % der geplanten Großverbraucher bestätigt; schon kleine gute Nachrichten können die Aktie schnell zur 200-Tage-Linie treiben.",
+ "gegenthese": "Mit einem KGV von rund 14 auf 2027 und rund 10 % freiem Cashflow-Ertrag ist viel Schlechtes eingepreist. Bestätigt Amazon den Vertrag für Beaver Valley und räumt die Auktion am Deckel, könnte die Aktie schnell über die 200-Tage-Linie steigen – wer wartet, zahlt mehr.",
  "kill_kriterien": [
-  "Schlusskurs unter 110 $ (52-Wochen-Tief 110,89 $) → Abwärtstrend bestätigt",
-  "PJM-Auktion 2029/30 klar unter dem Höchstpreis von 337,83 $ je MW und Tag",
-  "Wirksames Rechenzentrums-Moratorium in Texas nach dem 19.1. oder Senkung der EBITDA-Prognose 2027 unter 7,7 Mrd. $",
-  "Für ein besseres Urteil: Wochenschluss über 149 $ (200-Tage-Linie und Wochenhoch 4.9.) und steigende Schätzungen"
+  "Schlusskurs unter 110,89 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "PJM-Auktion 2029/30 klar unter dem Höchstpreis von 337,83 $ je MW und Tag (kein Aktienkurs)",
+  "Amazon oder Vistra dementieren das Beaver-Valley-Projekt",
+  "Wirksames Rechenzentrums-Moratorium in Texas oder EBITDA-Prognose 2027 unter 7,7 Mrd. $",
+  "Für ein besseres Urteil: Wochenschluss über 149,06 $ (Wochenhoch 4.9., über der 200-Tage-Linie) und steigende Schätzungen"
  ],
- "bias_check": "Die niedrige Bewertung verführt dazu, die sinkenden Schätzungen zu übersehen. Der Punktverlust gegenüber gestern stammt aus dem nun bei PJM bestätigten Auktionstermin und den gemessenen Revisionen, nicht aus Stimmung.",
+ "bias_check": "Eine starke Schlagzeile (Amazon, 12 Reaktoren) verführt zum Aufspringen. Ich habe sie nur teilweise gezählt, weil sie unbestätigt ist und die Gewinne 2027/28 kaum berührt. Umgekehrt war ‚widersprochen‘ gestern mit 49 Punkten knapp; der Wechsel ist klein und kein Meinungsumschwung.",
  "naechstes_ereignis": {
   "datum": "2026-12-22",
   "typ": "Auktionsergebnis",
-  "titel": "PJM veröffentlicht Ergebnis der Kapazitätsauktion 2029/30 nach US-Börsenschluss (Vistra: 10.924 MW in der Vorauktion); danach 19.1. Amtsantritt Gouverneurin Texas",
+  "titel": "PJM veröffentlicht Ergebnis der Kapazitätsauktion 2029/30 nach US-Börsenschluss (Vistra: 10.924 MW in der Vorauktion)",
   "binaer": true
  },
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 22,
-   "kursziel": 60,
+   "wahrscheinlichkeit": 23,
+   "kursziel": 76.5,
    "annahmen": {
-    "eps": "2028e 7,5 $",
-    "multiple": "KGV 8 (Niveau 2022/23)",
-    "umsatz": "Texas-Moratorium, fallende ERCOT-Terminpreise, PJM-Preise unter Deckel",
-    "verwaesserung": "keine; Rückkäufe gebremst, ~330 Mio. Aktien",
-    "nettoverschuldung": "~20–21 Mrd. $, im KGV-Ansatz enthalten",
-    "rechnung": "7,5 × 8 = 60 $",
-    "eurusd": 1.0732
+    "eps": "2028e 8,5 $ (rund 23 % unter Konsens 11,11 $)",
+    "multiple": "KGV 9 (Zykliker-Bewertung)",
+    "umsatz": "Texas bremst Rechenzentren, Strom-Terminpreise und PJM-Preise fallen",
+    "verwaesserung": "keine; Rückkäufe gebremst",
+    "nettoverschuldung": "~19 Mrd. $ (21,8 Schulden − 2,7 Kasse), im KGV-Ansatz enthalten",
+    "rechnung": "8,5 × 9 = 76,5 $",
+    "eurusd": 1.0686
    },
-   "ausloeser": "Wirksame Beschränkungen in Texas plus schwächere Kapazitätspreise; Markt preist Vistra als reinen Zykliker.",
+   "ausloeser": "Wirksame Beschränkungen in Texas plus schwächere Kapazitätspreise; Amazon-Projekt kommt nicht.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 52,
-   "kursziel": 142,
+   "wahrscheinlichkeit": 51,
+   "kursziel": 141.8,
    "annahmen": {
     "eps": "2028e 10,5 $ (unter Konsens 11,11 $)",
-    "multiple": "KGV 13,5 (heute ~13,8 auf 2027)",
+    "multiple": "KGV 13,5 (heute rund 14,2 auf 2027)",
     "umsatz": "EBITDA 2027 ~8,1 Mrd. $ (Prognosemitte)",
-    "verwaesserung": "keine; ~320 Mio. Aktien nach Rückkäufen",
-    "nettoverschuldung": "~2,8 × EBITDA, im KGV-Ansatz enthalten",
-    "rechnung": "10,5 × 13,5 ≈ 142 $",
-    "eurusd": 1.0732
+    "verwaesserung": "keine; leichte Rückkäufe",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "rechnung": "10,5 × 13,5 ≈ 141,8 $",
+    "eurusd": 1.0686
    },
-   "ausloeser": "Auktion wie erwartet, Texas-Politik bleibt unklar ohne harte Eingriffe, Prognose bestätigt.",
+   "ausloeser": "Auktion wie erwartet, Texas ohne harte Eingriffe, Amazon-Gespräche dauern an.",
    "schaetzung": true
   },
   {
    "name": "bull",
    "wahrscheinlichkeit": 26,
-   "kursziel": 211,
+   "kursziel": 210.9,
    "annahmen": {
     "eps": "2028e 11,1 $ (Konsens)",
-    "multiple": "KGV 19 (Sektor-Median Forward)",
-    "umsatz": "EBITDA 2027 am oberen Ende, neue Großverträge",
-    "verwaesserung": "keine; ~315 Mio. Aktien",
+    "multiple": "KGV 19 (knapp unter Sektor-Median Forward 20,4)",
+    "umsatz": "EBITDA 2027 am oberen Ende, Vertrag für Beaver Valley",
+    "verwaesserung": "keine",
     "nettoverschuldung": "im KGV-Ansatz enthalten",
-    "rechnung": "11,1 × 19 ≈ 211 $",
-    "eurusd": 1.0732
+    "rechnung": "11,1 × 19 = 210,9 $",
+    "eurusd": 1.0686
    },
-   "ausloeser": "Kein Moratorium, PJM-Höchstpreis, KI-Strom-Story kehrt zurück.",
+   "ausloeser": "Amazon-Vertrag bestätigt, kein Moratorium, PJM-Höchstpreis; der Markt bewertet Vistra wie andere KI-Stromwerte.",
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": null,
+ "kalibrierung_begruendung": "Gemessen an der 60-Tage-Schwankung (69 %) ist die Spanne eng. Diese ist durch Einbruch und Erholung im November/Dezember stark überhöht; gegen das eigene Jahresmittel (45,5 %) liegt die Spanne bei rund 1,1 σ und damit im Band. Der gestrige Bear-Fall (60 $) war nur so tief, um die Formel zu erfüllen.",
  "quellenbewertung": [
   {
+   "url": "https://powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania",
+   "titel": "POWER Magazine: X-Energy SMRs touted for Amazon–Vistra nuclear project in Pennsylvania (19.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "Amazon will laut Dokumenten bis zu 12 Kleinreaktoren (960 MW) bei Beaver Valley mitfinanzieren und Strom der bestehenden 1.800-MW-Anlage 20 Jahre kaufen; Firmen ohne Kommentar.",
+   "gegenargument": "Kein Vertrag, kein Zeitplan, keine Finanzierung; Gewinne 2027/28 ändern sich dadurch kaum."
+  },
+  {
+   "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+   "titel": "ANS Nuclear Newswire: Texas commission approves Comanche Peak–Amazon agreement (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "PUC genehmigte am 11.12. einstimmig 1,2 GW für Amazon, Hochlauf ab Q4 2027 über vier Jahre, sechs Auflagen.",
+   "gegenargument": "Der Vertrag ist seit 2025 bekannt; die Abschaltpflicht im Netznotfall kann den Wert für Amazon mindern."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/20/amazon-plans-to-back-12-small-nuclear-reactors-at-a-vistra-plant/",
+   "titel": "24/7 Wall St.: Amazon plans to back 12 small nuclear reactors at a Vistra plant (20.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "Gibt den Bloomberg-Bericht wieder; Vistra sagte am 6.11., Beaver Valley sei noch nicht unter Vertrag; erste Kursreaktion am 21.12. möglich.",
+   "gegenargument": "Sekundärquelle mit Meinungsanteil; Bloomberg-Originaltext nicht gelesen."
+  },
+  {
    "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
-   "titel": "PJM Inside Lines: Capacity auction for 2029/2030 delivery year opens (9.12.2026)",
+   "titel": "PJM Inside Lines: Capacity auction for 2029/2030 delivery year opens (9.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 10,
@@ -162,7 +214,7 @@
   },
   {
    "url": "https://www.boardroomalpha.com/sec/vst-8-k-2026-07-14-0001140361-26-028454",
-   "titel": "Vistra 8-K: Ergebnis PJM-Auktion 2028/29 (14.7.2026, über Boardroom Alpha)",
+   "titel": "Vistra 8-K: Ergebnis PJM-Auktion 2028/29 (14.7.2026, über Boardroom Alpha) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
@@ -186,7 +238,7 @@
   },
   {
    "url": "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside",
-   "titel": "TIKR: Vistra has lost its spark – Jefferies (9.12., aktualisiert 15.12.2026)",
+   "titel": "TIKR: Vistra has lost its spark – Jefferies (9.12., aktualisiert 15.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
@@ -198,7 +250,7 @@
   },
   {
    "url": "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside",
-   "titel": "TIKR: Vistra can't shake its 2026 slump – Wells Fargo (15.12.2026)",
+   "titel": "TIKR: Vistra can't shake its 2026 slump – Wells Fargo (15.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 6,
@@ -210,7 +262,7 @@
   },
   {
    "url": "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
-   "titel": "Yahoo Finance/TIKR: Vistra is down 23% in 2026. Texas just cut 11 GW (15.12.2026)",
+   "titel": "Yahoo Finance/TIKR: Vistra is down 23% in 2026. Texas just cut 11 GW (15.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 6,
@@ -222,7 +274,7 @@
   },
   {
    "url": "https://newsweek.com/texas-hits-brakes-on-data-centers-and-elon-musks-plans-12675796",
-   "titel": "Newsweek: Texas hits brakes on data centers (6.11.2026)",
+   "titel": "Newsweek: Texas hits brakes on data centers (6.11.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 7,
@@ -234,7 +286,7 @@
   },
   {
    "url": "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued",
-   "titel": "GuruFocus: Vistra (VST) up 4.0% and still undervalued (17.12.2026)",
+   "titel": "GuruFocus: Vistra (VST) up 4.0% and still undervalued (17.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 5,
@@ -246,7 +298,7 @@
   },
   {
    "url": "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
-   "titel": "Pennsylvania Capital-Star: Decision to let PJM power auction proceed (14.12.2026)",
+   "titel": "Pennsylvania Capital-Star: Decision to let PJM power auction proceed (14.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 8,
@@ -257,20 +309,8 @@
    "gegenargument": "Wirkung auf Vistra nicht analysiert."
   },
   {
-   "url": "https://www.marketbeat.com/stocks/NYSE/VST/short-interest/",
-   "titel": "MarketBeat: VST Short Interest (Stichtag 30.11.2026) – aus früherer Prüfung",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "2,7 % des Streubesitzes leerverkauft, 1,9 Tage.",
-   "gegenargument": "Niedrig, daher kaum Kursrisiko durch Eindeckungen."
-  },
-  {
    "url": "https://communityimpact.com/central-austin/texas-legislature/live-updates-ercot-presents-data-center-audit-to-state-regulators/",
-   "titel": "Community Impact: ERCOT presents data center reports to grid regulator (17.12.2026)",
+   "titel": "Community Impact: ERCOT presents data center reports to grid regulator (17.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 7,
@@ -281,20 +321,8 @@
    "gegenargument": "Lokale Nachrichtenseite; die Kostenregel betrifft Verbraucher, nicht direkt Vistras Erzeugungsmargen."
   },
   {
-   "url": "https://www.defenseworld.net/2026/12/19/vistra-corp-vst-what-are-brokerages-thinking-about-this-stock.html",
-   "titel": "MarketBeat-Syndikat: Vistra – Analystenübersicht (19.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 3,
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "Durchschnittsziel 203,53 $ (19 Häuser, 18 Kaufen); keine neuen Analysten- oder Insidermeldungen 17.–19.12.; Dividende 0,231 $, ex 22.12.",
-   "gegenargument": "Automatisch erstellt, Kursziele veraltet; widerspricht nicht den sinkenden Gewinnschätzungen."
-  },
-  {
    "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
-   "titel": "Energy News Beat: PJM's 2029/30 auction is expected to clear at the cap (7.12.2026)",
+   "titel": "Energy News Beat: PJM's 2029/30 auction is expected to clear at the cap (7.12.2026) – aus früherer Prüfung (20.12.2026)",
    "quelle_tier": 4,
    "aussage_typ": "meinung_spekulation",
    "qualitaet_punkte": 4,
@@ -306,14 +334,20 @@
   }
  ],
  "negativ_suche": [
-  "Vistra downgrade OR lawsuit OR \"price target cut\" OR \"data center moratorium\" Texas December 2026 (20.12.)",
-  "Vistra VST stock news December 19 2026 analyst (20.12.)",
-  "Hinojosa data center moratorium Texas news this week (20.12.)",
-  "Texas PUC December 17 ERCOT large load data center review findings (20.12.)"
+  "\"Vistra Constellation Energy stock news December 20 2026 downgrade OR lawsuit OR Amazon OR PJM auction\" (21.12.)",
+  "\"Bloomberg Amazon Beaver Valley Vistra X-energy reactors document power purchase agreement report\" (21.12.; kein Dementi gefunden)",
+  "Vistra downgrade OR lawsuit OR \"price target cut\" OR \"data center moratorium\" Texas December 2026 (20.12.)"
  ],
  "tipp_pruefung": null,
  "dividende": "Quartalsdividende 0,231 $ (ex 22.12., Zahlung 31.12.; MarketBeat-Syndikat 19.12.), aufs Jahr rund 0,92 $ bzw. ~0,7 % Rendite beim Kurs 139,86 $ (eigene Rechnung). In den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "selbstkritik": "Seit 18.12. keine Herabstufung, Klage oder Prognoseänderung gefunden; die letzte Zielsenkung (BMO 4.12.) ist schon eingerechnet. Neu sind die PUC-Sitzung vom 17.12. (Kostenregel, Zweifel an der Rechenzentrums-Pipeline) und der Ex-Dividende-Tag 22.12. – beides bestätigt die bisherige Einschätzung, ohne Punkte zu verschieben. Scores und Szenarien unverändert, Countdown auf 2 Handelstage aktualisiert. Szenario-Check: Ziele als EPS 2028e × KGV hergeleitet, Spanne rund 0,92 Jahres-σ (zulässig 0,9–1,8). Kritisch: Der Bear-Fall (−57 %) kombiniert zwei harte Annahmen (EPS 7,5 $ statt Konsens 11,1 $ und KGV 8); bei Lognormal-Verteilung mit der heutigen Schwankung läge ein solcher Rückgang eher bei ~11 % statt 22 %. Er ist so breit, weil die Kalibrierung gegen die erhöhte 60-Tage-Schwankung (69 %, Jahresmittel 46 %) misst. Der gewichtete Wert (~142 $) liegt fast am Kurs – Hinweis auf Ankern. Das Urteil hängt weiter am Schätzungstrend, den ich heute nicht neu messen konnte.",
+ "selbstkritik": "Den Amazon-Bericht (19.12.) und die Genehmigung für Comanche Peak (11.12.) hatte die gestrige Prüfung übersehen. Das Urteil steigt nur von 49 auf 50 Punkte; die Grenze liegt bei 50, die Aussage bleibt also fast gleich: nicht zum aktuellen Kurs kaufen. Der Bear-Fall ist nun aus Annahmen statt aus der Kalibrierungsformel abgeleitet (60 → 76,50 $). Base und Bull blieben gleich, weil keine neuen Schätzungen vorliegen. Wie viel ein Beaver-Valley-Vertrag je Aktie bringt, kann ich ohne Preis nicht seriös beziffern. In der Gegenprüfung wurden zwei Punkte gestrichen (Doppelzählung der Comanche-Peak-Genehmigung, unbestätigter Amazon-Bericht).",
  "handelbarkeit": "NYSE-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
- "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)"
+ "erwartete_haltedauer": "6–12 Monate (Texas-Politik ab 19.1., Prognose im Februar)",
+ "datenluecken": [
+  "Schuldenfälligkeiten",
+  "Insidergeschäfte (Form 4)",
+  "Vertragspreise mit Amazon",
+  "Bloomberg-Originalbericht nicht gelesen",
+  "aktuelle Schätzungsrevisionen nach dem 9.12."
+ ]
 }

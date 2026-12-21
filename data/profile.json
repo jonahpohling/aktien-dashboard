@@ -313,10 +313,10 @@
    "profil": "Rüstungs-Technologiefirma mit unbemannten Kampfjets und Zieldrohnen, Hyperschall-Systemen, Raketenantrieben und Satellitenkommunikation."
   },
   {
-   "symbol": "RCAT",
-   "tv": "NASDAQ:RCAT",
-   "sitz": "San Juan, Puerto Rico",
-   "profil": "Kleine US-Drohnenfirma (Teal Drones), die Aufklärungsdrohnen für das US-Militär baut, etwa für das Short-Range-Reconnaissance-Programm der Army. Noch ohne Gewinn."
+   "symbol": "ONDS",
+   "tv": "NASDAQ:ONDS",
+   "sitz": "West Palm Beach (Florida), USA",
+   "profil": "Baut Drohnen, Systeme zur Drohnenabwehr und private Funknetze für Militär, Behörden und Industrie. Wächst vor allem durch Übernahmen, zuletzt die Drohnenfirma DZYNE, und verdient mit Geräten, Systemen und Dienstleistungen."
   },
   {
    "symbol": "MP",
@@ -453,10 +453,10 @@
    "patent": "Laut Leerink einer der am wenigsten betroffenen Konzerne bis 2030; größere Patentabläufe kommen erst danach.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Die Halbjahres-Spritze Lenacapavir zur HIV-Vorbeugung gilt als neuer Wachstumstreiber neben Biktarvy.",
-   "news": "Gilead setzt nach starken Labortests die KI-Plattform von Chai Discovery für das Design von Antikörpern in seiner gesamten frühen Forschung ein (Bekanntgabe 8.12.); finanzielle Details wurden nicht genannt.",
-   "news_url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html",
-   "news_datum": "2026-12-08"
+   "pipeline": "Die Halbjahres-Spritze Lenacapavir zur HIV-Vorbeugung gilt als neuer Wachstumstreiber neben Biktarvy. In der Krebsmedizin folgt als nächster Meilenstein die FDA-Entscheidung zur Zelltherapie Anito-cel am 23.12.2026.",
+   "news": "Am 23.12. läuft die FDA-Frist für die Zelltherapie Anito-cel der Gilead-Tochter Kite gegen Multiples Myelom ab. In einer mittleren Studie waren nach 18 Monaten geschätzt 69 % der Patienten am Leben und ohne Fortschreiten der Krankheit.",
+   "news_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
+   "news_datum": "2026-12-20"
   },
   {
    "symbol": "REGN",
@@ -702,7 +702,7 @@
    "symbol": "IRDM",
    "tv": "NASDAQ:IRDM",
    "sitz": "McLean (Virginia), USA",
-   "profil": "Betreibt ein weltweites Satellitennetz für Sprach- und Datenverbindungen, etwa für Schiffe, Flugzeuge, Militär und Geräte im Internet der Dinge. Verdient mit wiederkehrenden Gebühren."
+   "profil": "Betreibt ein weltweites Satellitennetz für Sprach- und Datenverbindungen, etwa für Schiffe, Flugzeuge, Militär und Geräte im Internet der Dinge. Verdient mit wiederkehrenden Gebühren. Seit Dezember 2026 gehört die Firma zu Rocket Lab; die Aktie wurde am 17.12.2026 vom Handel genommen, der angezeigte Kurs ist der letzte vor der Übernahme."
   },
   {
    "symbol": "VSAT",

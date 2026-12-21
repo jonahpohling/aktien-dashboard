@@ -1,0 +1,215 @@
+{
+ "symbol": "PANW",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "ko_urteil": "eingeschraenkt",
+ "urteil_kurz": "Jetzt nicht kaufen: Palo Alto ist ein starkes, sehr cashreiches Unternehmen, kostet aber rund das 114-Fache des erwarteten Gewinns; Insider verkaufen, und die Klage eines Ex-Managers wegen angeblich zu früh gebuchter Umsätze ist ungeklärt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 18.12.: 487,45 $, 3 % unter dem Rekord (503,50 $), 59 % über der steigenden 200-Tage-Linie (307,11 $) und 28 % über der 50-Tage-Linie (381,98 $). In 3 Monaten +46 %, 12 Prozentpunkte besser als der Sektor. Abzüge: stark überdehnt, noch kein höheres Tief (430,13 $ am 14.12. nach 455,14 $ am 7.12.), Jahresschwankung 66 %. Ein Rücksetzer nur bis zur 50-Tage-Linie wären −22 %.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "Börsenwert 400 Mrd. $, abzüglich 7,2 Mrd. $ Nettoliquidität also rund 393 Mrd. $: das 27-Fache des Jahresumsatzes (Prognose 14,52–14,57 Mrd. $), das 71-Fache des bereinigten freien Cashflows (38 % Marge) und das 114-Fache des bereinigten Gewinns (4,26–4,30 $ je Aktie). Laut TIKR lag das Forward-KGV im Fünfjahresschnitt bei 57, im Februar bei 38. Rückrechnung: Für 10 % Rendite pro Jahr müsste der Umsatz fünf Jahre lang um rund 29 % pro Jahr wachsen (Annahmen: 40 % Cashflow-Marge, danach 30-facher Cashflow) – ohne CyberArk waren es zuletzt 25 %.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis",
+    "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Quartal bis 31.10.: Umsatz 3,445 Mrd. $ (+39 %; ohne CyberArk +25 %), wiederkehrender Umsatz der neuen Produkte 9,73 Mrd. $ (+66 %, mit Zukäufen), bereinigter freier Cashflow 1,94 Mrd. $ (saisonal hohe 56 %). Schulden nur eine Wandelanleihe mit 1,93 Mrd. $ Buchwert, jetzt kurzfristig, gegen 9,1 Mrd. $ Cash und Anlagen. Schattenseiten: operative Marge nach US-Bilanzregeln nur 2,8 %; der Gewinn von 482 Mio. $ enthält einen einmaligen Steuervorteil von 369 Mio. $; aktienbasierte Vergütung 622 Mio. $ (18 % vom Umsatz); verwässerte Aktienanzahl +18 % auf 838 Mio. durch CyberArk; Firmenwert aus Zukäufen 22,6 Mrd. $.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Jahresprognose am 18.11. angehoben (Umsatz von 14,10–14,20 auf 14,52–14,57 Mrd. $, Gewinn von 4,16–4,19 auf 4,26–4,30 $); BTIG hob das Ziel auf 517 $, Wells Fargo laut Dashboard auf 540 $. Dagegen: Direktor Goetz verkaufte Ende November/Anfang Dezember 95.000 Aktien (rund 38 Mio. $, 30 % seines direkten Bestands), laut Quiver in sechs Monaten 95 Insider-Verkäufe und kein Kauf. Teile der Rally stützten sich auf ein unbestätigtes Gerücht über geknackte Verschlüsselung und die Behördenwarnung vom 2.12., die selbst keine unmittelbare Gefahr sieht. Short-Interest nicht gefunden.",
+   "quellen": [
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis",
+    "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run",
+    "https://www.quiverquant.com/news/Palo+Alto+Networks+slips+as+accounting-fraud+lawsuit+clouds+recent+strong+results"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Cybersecurity ist gefragt (KI-Agenten, Post-Quanten-Umstellung), aber sehr beliebt und damit anfällig für Enttäuschung. Steigende US-Zinsen treffen eine Aktie besonders, deren Gewinne weit in der Zukunft liegen. Neuer Gegenspieler: CrowdStrike plus Zscaler greift das Geschäft mit sicherem Netzzugang an. Israel-Standorte sind ein geopolitisches Risiko. Fällt der Dollar um 10 %, kostet das Euro-Anleger etwa 9 %.",
+   "quellen": [
+    "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run",
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten Tagen; nächster Bericht laut TIKR Ende Februar (Datum nicht bestätigt). Offen: Kartellfreigabe für den Kauf von Applied Compute (4,5 Mrd. $, bezahlt mit Aktien) und die Klage des Ex-Managers. Achtung Wachstumsbremse: Ab Februar zählt CyberArk schon im Vorjahr mit; aus der Prognose ergibt sich für das zweite Geschäftshalbjahr nur noch rund 18 % Wachstum (eigene Rechnung) nach 39 % zuletzt.",
+   "quellen": [
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis",
+    "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+    "https://news.bgov.com/litigation/palo-alto-networks-accused-by-ex-executive-of-accounting-fraud"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 12,
+   "begruendung": "Quartalszahlen und Prognose aus der SEC-Pflichtmitteilung (Tier 1); organisches Wachstum, Steuereffekt und Aktienanzahl aus einer Auswertung der SEC-Dokumente (Tier 3, Zahlen passen zur Pflichtmitteilung). Lücken: Klageschrift nicht gelesen, Quartalsbericht (10-Q) nicht selbst geöffnet, organisches Wachstum ohne beide Zukäufe, Short-Interest.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+    "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärter Bilanzvorwurf: Ex-Regionalchef klagt vor US-Bundesgericht wegen angeblich zu früh gebuchter Umsätze (Firma bestreitet)"
+ ],
+ "langfrist": "Palo Alto ist der größte reine Sicherheitsanbieter und verkauft immer mehr aus einer Hand: Firewalls, Cloud, Überwachung und seit CyberArk auch Identitäten. Hohe Wechselkosten und viel Cashflow sprechen für das Geschäft auch in fünf Jahren. Dagegen stehen Wachstum per Zukauf mit eigenen Aktien, die Konkurrenz durch CrowdStrike/Zscaler und Microsoft und eine Bewertung, die jahrelang nahezu fehlerfreies Wachstum voraussetzt.",
+ "pre_mortem": [
+  "Ab Februar fällt der CyberArk-Effekt weg, das Wachstum rutscht unter 20 % und die Aktie fällt auf das Bewertungsniveau vom Frühjahr 2026 zurück",
+  "Zinsanstieg und Ende der Quanten- und KI-Euphorie halbieren die Bewertung, obwohl das Geschäft gut läuft",
+  "Die Klage führt zu einer Untersuchung der Umsatzbuchung und kostet Vertrauen"
+ ],
+ "bull_bedingungen": [
+  "Wachstum bleibt auch ohne Zukäufe über 20 %",
+  "Quantensichere Verschlüsselung löst einen echten Austauschzyklus bei Firewalls aus",
+  "Die Klage bleibt folgenlos und die Bewertung sehr hoch"
+ ],
+ "gegenthese": "Palo Alto hebt die Prognose an, wandelt 38 % des Umsatzes in freien Cashflow um und wächst auch ohne CyberArk um 25 %. Wenn KI-Agenten und der Umstieg auf quantensichere Technik jahrelang neue Ausgaben erzwingen, kann der Marktführer in seine Bewertung hineinwachsen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 430,13 $ (Tagestief 14.12.) → Rally gebrochen; unter 381,98 $ (50-Tage-Linie) → Trend neu prüfen",
+  "Untersuchung durch Börsenaufsicht oder Wirtschaftsprüfer, Korrektur früherer Umsätze → Urteil widersprochen",
+  "Prognose für das Geschäftsjahr wird im Februar nicht bestätigt oder das Wachstum ohne Zukäufe fällt unter 20 %",
+  "Positiv: Klage abgewiesen oder beigelegt ohne Befund und Kurs deutlich günstiger → Einstieg neu prüfen"
+ ],
+ "bias_check": "Zwei Gefahren: dem Rekordkurs hinterherzulaufen (+166 % in einem Jahr) oder die Aktie nur wegen des Anstiegs abzulehnen. Entscheidend waren deshalb die Rückrechnung der nötigen Wachstumsraten und das Wachstum ohne Zukäufe. Die Klage ist eine einseitige Behauptung und wird nicht als erwiesen behandelt.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 178,
+   "annahmen": {
+    "umsatz": "Geschäftsjahr 2028: 16,3 Mrd. $ (+12 %)",
+    "multiple": "Unternehmenswert/Umsatz 9 (rund 38-facher Gewinn von ~4,7 $, wie im Februar 2026)",
+    "nettoverschuldung": "8 Mrd. $ Nettoliquidität",
+    "verwaesserung": "870 Mio. Aktien (heute 838 Mio. verwässert, plus Applied Compute und Mitarbeiteraktien)",
+    "rechnung": "(16,3 × 9 + 8) = 154,7 Mrd. $ / 870 Mio. ≈ 178 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Wachstum fällt nach dem CyberArk-Effekt unter 20 %, Zinsen steigen, die Bewertung kehrt auf das Niveau vom Februar 2026 zurück.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 445,
+   "annahmen": {
+    "umsatz": "Geschäftsjahr 2028: 17,2 Mrd. $ (+18 %)",
+    "multiple": "Unternehmenswert/Umsatz 22 (rund 56-facher freier Cashflow bei 39 % Marge)",
+    "nettoverschuldung": "9 Mrd. $ Nettoliquidität",
+    "verwaesserung": "870 Mio. Aktien",
+    "rechnung": "(17,2 × 22 + 9) = 387,4 Mrd. $ / 870 Mio. ≈ 445 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Das Geschäft läuft nach Plan, die Bewertung gibt etwas nach (von 27- auf 22-fachen Umsatz).",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 632,
+   "annahmen": {
+    "umsatz": "Geschäftsjahr 2028: 18,0 Mrd. $ (+24 %)",
+    "multiple": "Unternehmenswert/Umsatz 30",
+    "nettoverschuldung": "10 Mrd. $ Nettoliquidität",
+    "verwaesserung": "870 Mio. Aktien",
+    "rechnung": "(18,0 × 30 + 10) = 550 Mrd. $ / 870 Mio. ≈ 632 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Quanten- und KI-Sicherheit lösen einen mehrjährigen Investitionszyklus aus, Prognosen steigen weiter.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq); Handel und Spread an deutschen Plätzen nicht einzeln geprüft – Order am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "Kein Einstieg; nach den Zahlen Ende Februar oder bei Klärung der Klage neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+   "titel": "Palo Alto Networks: Ergebnis Q1 Geschäftsjahr 2027, 8-K Exhibit 99.1 (18.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 3,445 Mrd. $ (+39 %), bereinigter freier Cashflow 1,94 Mrd. $, verwässert 838 Mio. Aktien, Jahresprognose Umsatz 14,52–14,57 Mrd. $ und 4,26–4,30 $ Gewinn je Aktie.",
+   "gegenargument": "Bereinigte Zahlen lassen 622 Mio. $ aktienbasierte Vergütung weg; Zukäufe treiben das Wachstum."
+  },
+  {
+   "url": "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis",
+   "titel": "sec-api.io: Auswertung der SEC-Dokumente zu Q1 GJ 2027 (19.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Ohne CyberArk wuchs der Umsatz um 25 %; 369 Mio. $ einmaliger Steuervorteil; Applied Compute für 4,5 Mrd. $ in Aktien; Nettoliquidität 7,2 Mrd. $; Prognose angehoben.",
+   "gegenargument": "Sekundärquelle; auch die 25 % enthalten noch Umsatz aus dem Zukauf Chronosphere."
+  },
+  {
+   "url": "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run",
+   "titel": "TIKR: Palo Alto rose 31% in 6 days, director sold 30% of direct stake (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Rally durch Quanten-Gerücht und Behördenwarnung; Direktor Goetz verkaufte 95.000 Aktien für rund 38 Mio. $; Forward-KGV 107 gegen 57 im Fünfjahresschnitt.",
+   "gegenargument": "Der Direktor hält weiterhin rund 220.000 Aktien direkt; Gründe für den Verkauf sind unbekannt."
+  },
+  {
+   "url": "https://news.bgov.com/litigation/palo-alto-networks-accused-by-ex-executive-of-accounting-fraud",
+   "titel": "Bloomberg Government: Palo Alto Networks accused by ex-manager of accounting fraud (Ende Nov. 2026; nur Überschrift im Suchauszug)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ein früherer Manager wirft der Firma in einer Klage Bilanzbetrug vor.",
+   "gegenargument": "Einseitige Behauptung in einem Kündigungsstreit; nur die Überschrift gelesen."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Palo+Alto+Networks+slips+as+accounting-fraud+lawsuit+clouds+recent+strong+results",
+   "titel": "Quiver Quantitative: PANW slips as accounting-fraud lawsuit clouds results (27.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Klage: Händler sollten Bestellungen abgeben, bevor Kunden zugestimmt hatten; die Firma nennt das haltlos. 95 Insider-Verkäufe, kein Kauf in sechs Monaten.",
+   "gegenargument": "KI-erzeugter Artikel; dient nur als Warnsignal. Insider-Verkäufe können nach festem Plan laufen."
+  }
+ ],
+ "negativ_suche": [
+  "Palo Alto Networks PANW December 2026 downgrade valuation insider selling Arora sold shares short seller lawsuit (21.12.)",
+  "Palo Alto Networks former regional vice president federal lawsuit revenue recognition resellers purchase orders whistleblower (21.12.)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "datenluecken": [
+  "Klageschrift und möglicher Umfang der angeblich zu früh gebuchten Umsätze",
+  "Wachstum ohne CyberArk und Chronosphere",
+  "Short-Interest",
+  "Anteil der Insider-Verkäufe nach festem Handelsplan",
+  "Bestätigter Termin der nächsten Zahlen"
+ ],
+ "selbstkritik": "Erstprüfung. Der wichtigste Ermessensfall ist die Klage: Sie stammt von einem einzelnen Ex-Mitarbeiter; laut einer Überschrift geht es um ein Geschäft über 5 Mio. $, was bei 3,4 Mrd. $ Quartalsumsatz winzig wäre. Weil die Regeln bei ungeklärten Bilanzvorwürfen kein Kauflimit erlauben und ich die Klage nicht lesen konnte, wende ich das K.-o.-Kriterium an, belasse das Urteil aber bei eingeschränkt statt widersprochen. Umsätze für 2028 und Vielfache sind eigene Schätzungen. Der Artikel zum Kurssprung am 18.12. (tradingkey) war nicht abrufbar; das Ziel von Wells Fargo kommt nur aus der Dashboard-Zusammenfassung."
+}

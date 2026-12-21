@@ -1,0 +1,254 @@
+{
+ "symbol": "ONDS",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Vom 500-Mio.-$-Rahmenvertrag ist bisher nur ein Abruf über 0,87 Mio. $ bekannt, das KGV von 50 beruht auf Buchgewinnen, und operativ verlor Ondas in neun Monaten 395 Mio. $ bei 55 % mehr Aktien.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 18.12.: 4,68 $, 41 % unter der 200-Tage-Linie (7,97 $), 69 % unter dem 52-Wochen-Hoch (15,28 $) und 34 % über dem Tief (3,48 $); auf ein Jahr −36,5 %. Mehr lässt sich nicht sagen: Das Dashboard hat nur einen Tageskurs, daher sind Richtung der 200-Tage-Linie, Schwankung und Tiefs nicht prüfbar.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "begruendung": "Das KGV von 50 ist wertlos: Der Gewinn stammt aus Buchgewinnen auf Optionsscheine (siehe Bilanz). Sinnvoller ist der Umsatz: Börsenwert ~2,9 Mrd. $ (617,6 Mio. Aktien laut Q3-Durchschnitt) minus Geld und Anlagen (820 Mio. $), plus offene Kaufpreiszahlungen (268 Mio. $) → Unternehmenswert ~2,3 Mrd. $, rund das 4,3-Fache des Umsatzziels 2026 (≥ 550 Mio. $) und 2,1-Fache des Ziels 2027 (≥ 1,1 Mrd. $; eigene Rechnung). Das wäre günstig, wenn das Ziel erreicht wird; die GAAP-Bruttomarge fiel aber von 43,1 auf 21,8 %. Nicht enthalten: Ansprüche der Optionsscheine, die Ondas selbst mit 919 Mio. $ bilanziert.",
+   "quellen": [
+    "https://finviz.com/news/421595/ondas-posts-record-q3-2026-revenue-of-1675-million-on-strong-bookings-and-backlog-growth-raises-full-year-outlook",
+    "https://ir.ondas.com/all-sec-filings/content/0001193125-26-458517/onds-20260930.htm",
+    "https://fourweekmba.com/ai-ondas-q3-sales-rose-16x-new-add-backs-cut-ebitda-loss-17m/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "begruendung": "Q3: Umsatz 167,5 Mio. $ (Vorjahr 10,1), auf vergleichbarer Basis inklusive Zukäufen +64 %. Operativer Verlust 189,5 Mio. $, höher als der Umsatz. Nettoverlust 64,7 Mio. $ nur dank 125,1 Mio. $ Buchgewinn auf Optionsscheine. Neun Monate: operativ −395,1 Mio. $, trotzdem Nettogewinn 206,9 Mio. $ durch 581,4 Mio. $ sonstige Erträge. Operativer Geldabfluss 278 Mio. $ in neun Monaten; frei verfügbar sind 789 Mio. $, das reicht bei gleichem Tempo gut 2 Jahre (ohne Übernahmen) – kein K.-o. Aktienzahl seit Jahresanfang +55 % auf 590 Mio. (591,4 Mio. am 10.11.), dazu ~196 Mio. Optionsscheine. 63 % der Bilanzsumme sind Firmenwerte und immaterielle Werte. Kaum Bankschulden.",
+   "quellen": [
+    "https://ir.ondas.com/all-sec-filings/content/0001193125-26-458517/onds-20260930.htm",
+    "https://finviz.com/news/421595/ondas-posts-record-q3-2026-revenue-of-1675-million-on-strong-bookings-and-backlog-growth-raises-full-year-outlook",
+    "https://fourweekmba.com/ai-ondas-q3-sales-rose-16x-new-add-backs-cut-ebitda-loss-17m/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Positiv: Umsatzprognose 2026 von 525–550 auf mindestens 550 Mio. $ angehoben, Auftragsbestand 835 Mio. $. Negativ: Bereinigter Verlust im Q3 59,7 Mio. $, ohne neu eingeführte Herausrechnungen ~76,8 Mio. $ (Rechnung eines KI-gestützten Blogs auf Basis der Firmenmeldungen). Eine Überschrift nennt eine Leerverkaufsquote von 39,59 % (Seite nicht geöffnet, Datum unklar) – hohe Skepsis im Markt, zugleich Sprengstoff für plötzliche Kurssprünge. Kein konkreter Bericht eines Leerverkäufers gefunden. Analystenschätzungen nicht gefunden.",
+   "quellen": [
+    "https://finviz.com/news/421595/ondas-posts-record-q3-2026-revenue-of-1675-million-on-strong-bookings-and-backlog-growth-raises-full-year-outlook",
+    "https://fourweekmba.com/ai-ondas-q3-sales-rose-16x-new-add-backs-cut-ebitda-loss-17m/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Drohnenabwehr ist politisch gewollt: Die US-Armee vergab im September zehn Rahmenverträge über 4,2 Mrd. $. Genau das begrenzt aber den Wert des einzelnen Vertrags. Rüstungswerte standen zuletzt unter Druck, der US-Verteidigungshaushalt stockt, und höhere Zinsen treffen verlustreiche Wachstumswerte besonders. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Kein belegter Termin in den nächsten Tagen. Jahreszahlen vermutlich im März (Schätzung): Dann muss Q4 über 250 Mio. $ Umsatz und einen Gewinn auf Ebene der Geschäftseinheiten zeigen – eine hohe Hürde. Neue Aktienausgaben oder Übernahmen können jederzeit kommen.",
+   "quellen": [
+    "https://finviz.com/news/421595/ondas-posts-record-q3-2026-revenue-of-1675-million-on-strong-bookings-and-backlog-growth-raises-full-year-outlook"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Zahlen aus dem Quartalsbericht (10-Q) und der Ergebnismeldung, Vertrag durch zwei Fachmedien belegt, die die Pentagon-Bekanntmachung wiedergeben. Große Lücken: Ausübungspreise der Optionsscheine, Kaufpreis von DZYNE, Rechtsstreitigkeiten (10-Q nur zu gut einem Drittel gelesen), Analystenschätzungen, Kursverlauf.",
+   "quellen": [
+    "https://ir.ondas.com/all-sec-filings/content/0001193125-26-458517/onds-20260930.htm",
+    "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Drohnen und Drohnenabwehr wachsen stark, und Ondas hat mit DZYNE ein eingeführtes Produkt (Dronebuster). Aber der Konzern ist in kurzer Zeit zusammengekauft: sechs Übernahmen allein im berichteten Zeitraum, bezahlt mit Geld und neuen Aktien. Viele Anbieter haben ähnliche Rahmenverträge, ein dauerhafter Vorsprung ist nicht belegt. In fünf Jahren zählt, ob aus dem Paket ein Unternehmen mit Gewinn je Aktie wird.",
+ "pre_mortem": [
+  "Die Abrufe aus den Rahmenverträgen bleiben klein, das Umsatzziel von 1,1 Mrd. $ für 2027 wird gesenkt",
+  "Weitere Übernahmen und Aktienausgaben verwässern die Altaktionäre erneut kräftig",
+  "Abschreibungen auf die 1,5 Mrd. $ Firmenwerte, weil Zukäufe enttäuschen"
+ ],
+ "bull_bedingungen": [
+  "Umsatz 2027 erreicht mindestens 1,1 Mrd. $",
+  "Die Bruttomarge steigt wieder deutlich über 30 %",
+  "Der Konzern verdient ab Q3 2027 bereinigt Geld",
+  "Die Aktienzahl wächst kaum noch"
+ ],
+ "gegenthese": "Ondas hat über 800 Mio. $ Liquidität, kaum Bankschulden, 835 Mio. $ Auftragsbestand und hat die Prognose erhöht; gemessen am Umsatzziel 2027 ist die Aktie nach dem Kurssturz nicht teuer. Erste größere Abrufe könnten bei hoher Leerverkaufsquote einen kräftigen Kurssprung auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 3,48 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "Neue Aktienausgabe oder Übernahme mit mehr als 10 % zusätzlichen Aktien",
+  "Q4-Umsatz unter 250 Mio. $ oder Ziel 2027 unter 1,1 Mrd. $",
+  "Positiv: Schlusskurs über 7,97 $ (200-Tage-Linie) plus gemeldete Abrufe von zusammen über 50 Mio. $ aus dem DZYNE-Vertrag → neu prüfen"
+ ],
+ "bias_check": "Die große Zahl 500 Mio. $ und die Umsatzexplosion verführen zum Kauf, der Kurssturz zum Gegenteil. Ich habe mich auf Abrufe, Betriebsergebnis und Aktienzahl gestützt. Der niedrige Wert zum Umsatzziel 2027 ist ein echtes Gegenargument und mit Punkten berücksichtigt.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 13,
+   "kursziel": 0.65,
+   "annahmen": {
+    "umsatz": "0,65 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 0,8",
+    "nettoverschuldung": "kein Schuldenproblem; Netto-Geldbestand auf ~0 geschrumpft",
+    "verwaesserung": "Aktien ~800 Mio. (Notkapitalerhöhung)",
+    "rechnung": "0,65 × 0,8 = 0,52 Mrd. $ / 800 Mio. = 0,65 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Zukäufe scheitern, Abrufe bleiben aus, das Geld wird knapp und neue Aktien kommen zu Tiefstkursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 2.1,
+   "annahmen": {
+    "umsatz": "0,80 Mrd. $ (2027, deutlich unter Firmenziel)",
+    "multiple": "EV/Umsatz 1,7",
+    "nettoverschuldung": "Netto-Geldbestand ~0,15 Mrd. $",
+    "verwaesserung": "Aktien ~720 Mio.",
+    "rechnung": "0,80 × 1,7 = 1,36 + 0,15 = 1,51 Mrd. $ / 720 Mio. ≈ 2,10 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Umsatzziel 2027 gesenkt, Marge bleibt niedrig, Gewinnschwelle rückt nach hinten.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 36,
+   "kursziel": 4.49,
+   "annahmen": {
+    "umsatz": "0,95 Mrd. $ (2027; eigener Abschlag von 14 % auf das Firmenziel)",
+    "multiple": "EV/Umsatz 3,0 (heute ~4,3 auf 2026)",
+    "nettoverschuldung": "Netto-Geldbestand ~0,25 Mrd. $ (heute ~0,55 Mrd. $ nach offenen Kaufpreisen)",
+    "verwaesserung": "Aktien ~690 Mio. (heute ~618 Mio. inkl. vorfinanzierter Optionsscheine; vor allem Aktienvergütung)",
+    "rechnung": "0,95 × 3,0 = 2,85 + 0,25 = 3,10 Mrd. $ / 690 Mio. ≈ 4,49 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Starkes Wachstum, aber unter Firmenziel; bereinigter Gewinn erst zum Jahresende, moderate Verwässerung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 19,
+   "kursziel": 8.64,
+   "annahmen": {
+    "umsatz": "1,15 Mrd. $ (2027, leicht über Firmenziel)",
+    "multiple": "EV/Umsatz 5,0",
+    "nettoverschuldung": "Netto-Geldbestand ~0,30 Mrd. $",
+    "verwaesserung": "Aktien ~700 Mio.; mögliche Ausübung weiterer Optionsscheine nicht eingerechnet (Ausübungspreise nicht gefunden)",
+    "rechnung": "1,15 × 5,0 = 5,75 + 0,30 = 6,05 Mrd. $ / 700 Mio. ≈ 8,64 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Große Abrufe, Umsatzziel erreicht, Konzern bereinigt profitabel, Leerverkäufer decken sich ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": "Ohne Kurshistorie ist keine Jahresschwankung messbar. Die Spanne 0,65–8,64 $ ist bewusst weit; als grober Vergleich: Allein in den letzten 52 Wochen lag der Kurs zwischen 3,48 und 15,28 $.",
+ "handelbarkeit": "US-Wert (Nasdaq). Handel und Spread an deutschen Plätzen nicht geprüft – Order nur zu US-Handelszeiten (15:30–22:00) und mit Limit.",
+ "erwartete_haltedauer": "Kein Einstieg; nach den Jahreszahlen neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://ir.ondas.com/all-sec-filings/content/0001193125-26-458517/onds-20260930.htm",
+   "titel": "Ondas: Quartalsbericht 10-Q zum 30.9.2026 (nur die ersten 100.000 von 280.000 Zeichen gelesen)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "591,4 Mio. Aktien am 10.11., operativer Geldabfluss 278 Mio. $ in neun Monaten, 456 Mio. $ für Übernahmen, 959 Mio. $ aus Aktien- und Optionsscheinverkauf, ~196 Mio. Optionsscheine, größter Kunde 25 % des Umsatzes.",
+   "gegenargument": "Ein Teil des Abflusses ist Aufbau von Lager und Forderungen für das Wachstum."
+  },
+  {
+   "url": "https://finviz.com/news/421595/ondas-posts-record-q3-2026-revenue-of-1675-million-on-strong-bookings-and-backlog-growth-raises-full-year-outlook",
+   "titel": "Ondas: Ergebnismeldung Q3 2026 (12.11.2026, Pressemitteilung über Finviz)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 167,5 Mio. $, vergleichbar +64 %, operativer Verlust 189,5 Mio. $, Buchgewinn auf Optionsscheine 125,1 Mio. $, Auftragsbestand 835 Mio. $, Ziele ≥ 550 Mio. $ (2026) und ≥ 1,1 Mrd. $ (2027).",
+   "gegenargument": "Eigendarstellung mit vielen Bereinigungen; das Ziel 2027 verlangt eine Verdopplung."
+  },
+  {
+   "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+   "titel": "DefenseScoop: Army awards up to $500M contract to DZYNE (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Rahmenvertrag bis 500 Mio. $ bis Dezember 2029; bekannt ist ein erster Abruf über 865.716 $ für Dronebuster-Handgeräte.",
+   "gegenargument": "Rahmenverträge starten oft klein; weitere Abrufe können folgen."
+  },
+  {
+   "url": "https://news.clearancejobs.com/2026/12/17/dzyne-wins-500-million-army-counter-drone-contract-after-76-bids/",
+   "titel": "ClearanceJobs: DZYNE wins $500 million Army counter-drone contract after 76 bids (17.12.2026, Wiedergabe der amtlichen Vertragsliste)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Vertrag W912CH-27-D-A042, Festpreis, 76 Gebote; Arbeitsorte und Mittel werden erst mit jedem Abruf festgelegt.",
+   "gegenargument": "Gibt nur die Bekanntmachung wieder; Original beim Pentagon nicht selbst aufgerufen."
+  },
+  {
+   "url": "https://www.govconwire.com/articles/army-jiatf-401-counter-drone-idiq-awards-domestic-shield",
+   "titel": "GovConWire: Army awards 10 counter-drone IDIQs worth $4.2B (Sept. 2026) – nur Titel im Suchergebnis",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Zehn weitere Rahmenverträge zur Drohnenabwehr über zusammen 4,2 Mrd. $: DZYNE ist einer von vielen Anbietern.",
+   "gegenargument": "Nur der Titel gesehen; ein breites Programm zeigt auch große Nachfrage."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-ondas-q3-sales-rose-16x-new-add-backs-cut-ebitda-loss-17m/",
+   "titel": "FourWeekMBA: Ondas Q3 – new add-backs cut EBITDA loss $17M (Nov. 2026, KI-gestützt, nennt 8-K als Quelle)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Drei neu eingeführte Herausrechnungen (17,1 Mio. $) lassen den bereinigten Verlust kleiner aussehen; Bruttomarge fiel gegenüber Q2 von 43,1 auf 21,8 %.",
+   "gegenargument": "Blog ohne eigene Recherche; neue Posten können nach Übernahmen sachgerecht sein."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Ondas+Inc+Stock+Short+Interest+Falls+to+39.59%25",
+   "titel": "Quiver Quantitative: Short interest falls to 39.59% – nur Titel im Suchergebnis, Datum unklar",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Sehr hohe Leerverkaufsquote laut Überschrift; geht nur als Warnsignal ein.",
+   "gegenargument": "Quote war laut Titel rückläufig; Stichtag und Berechnung nicht geprüft."
+  }
+ ],
+ "negativ_suche": [
+  "Ondas ONDS short seller report OR lawsuit OR dilution OR resale registration OR warrants exercise price OR 10-Q operating cash used November December 2026 (21.12.)",
+  "Ondas 10-Q September 30 2026 warrants exercise price pre-funded at-the-market net cash used risk factors (21.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Vertrag, Laufzeit, 76 Gebote, Umsatz und Prognose stimmen. Fest bestellt ist bisher aber nur ein Abruf über 0,87 Mio. $, also 0,17 % der Obergrenze; weitere Anbieter haben ähnliche Verträge. Der scheinbare Widerspruch beim Gewinn ist geklärt: Fällt der Aktienkurs, sinkt der Wert der ausgegebenen Optionsscheine, und Ondas bucht das als Gewinn. Deshalb steht auf Jahressicht ein Plus von 0,09 $ je Aktie, obwohl das Geschäft hohe Verluste macht und Q3 selbst mit −0,10 $ endete. Fakten bestätigt, als Kaufargument reicht es nicht."
+ },
+ "dividende": null,
+ "datenluecken": [
+  "Ausübungspreise und Laufzeiten der ~196 Mio. Optionsscheine",
+  "Laufendes Programm für Aktienverkäufe über die Börse (ATM): im gelesenen Teil des 10-Q nichts gefunden, Rest ungeprüft",
+  "Kaufpreis von DZYNE und Umsatzanteil der Übernahmen in Dollar",
+  "Rechtsstreitigkeiten und Ereignisse nach dem Stichtag (10-Q nicht vollständig gelesen)",
+  "Analystenschätzungen und Forward-KGV",
+  "Kurshistorie: keine Schwankung, keine Limits",
+  "Garantierte Mindestabnahme im DZYNE-Vertrag"
+ ],
+ "selbstkritik": "Schwächster Punkt: Umsatz 2027 und Multiplikatoren sind eigene Schätzungen ohne Analystenkonsens, und die Wirkung der Optionsscheine auf den Wert je Aktie kann ich ohne Ausübungspreise nicht rechnen. Das Urteil hängt daran aber nicht: Es stützt sich auf operativen Verlust, Verwässerung und den winzigen ersten Abruf."
+}

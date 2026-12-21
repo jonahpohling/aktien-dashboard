@@ -23,22 +23,22 @@
   {
    "symbol": "MP",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das Pentagon ist über einen Milliarden-Deal größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert Mindestpreise für Magnetmaterial. Am 7.12. setzte sich der Rückgang fort (rund −5 % auf etwa 37,60 $), weil das Pentagon in dringenden Fällen Ausnahmen für chinesische Rohstoffe zulassen will.",
-   "risiko": "Die geplanten Ausnahmegenehmigungen könnten den Schutz vor chinesischer Konkurrenz aufweichen; kaum Gewinn (sehr hohes Forward-KGV).",
+   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt; im 3. Quartal brachte das 8,1 Mio. $. Ab 1.1.2027 gelten strengere US-Regeln gegen Magnete und Metalle chinesischer Herkunft in Rüstungsgütern.",
+   "risiko": "Laut Berichten sollen Rüstungsfirmen in dringenden Fällen weiter Ausnahmen für chinesische Ware bekommen, was den Schutz aufweicht. Kaum Gewinn (sehr hohes Forward-KGV), Kurs rund 31 % unter der 200-Tage-Linie.",
    "quelle1_titel": "Mining.com: MP Materials lands multi-billion Pentagon deal",
    "quelle1_url": "https://www.mining.com/mp-materials-lands-multi-billion-pentagon-deal/",
-   "quelle2_titel": "24/7 Wall St: Pentagon-Ausnahmen für chinesische Rohstoffe – USA Rare Earth fällt 10 %, MP Materials 5 % (07.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/07/trumps-crackdown-on-chinese-critical-minerals-reportedly-has-a-pentagon-escape-hatch-usa-rare-earth-is-sinking-10-as-rare-earth-stocks-extend-their-slide/"
+   "quelle2_titel": "Motley Fool: What the Pentagon's Reported Waiver Plan Means for MP Materials and USA Rare Earth (17.12.2026)",
+   "quelle2_url": "https://www.fool.com/investing/2026/12/17/what-the-pentagon-s-reported-waiver-plan-means-for-mp-materials-and-usa-rare-earth/"
   },
   {
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das US-Handelsministerium hat eine Absichtserklärung über 1,6 Mrd. $ Förderung unterschrieben und sich mit rund 10 % beteiligt. Geplant sind eine Mine in Texas und ein Magnetwerk in Oklahoma; mit der Kapitalerhöhung vom 14.12. (300 Mio. $) verfügt die Firma nach eigenen Angaben rechnerisch über rund 1,2 Mrd. $ und sieht ihr Programm für 2027 (rund 650 Mio. $) als finanziert an.",
-   "risiko": "Laut Bloomberg (4.12.) darf das Pentagon Rüstungsfirmen auch nach den strengeren Regeln ab 1.1.2027 in dringenden Fällen chinesische Rohstoffe erlauben; die Aktie verlor danach rund 13 % in einer Woche. Für das Jahresziel von 50,6 Mio. $ Umsatz fehlen im 4. Quartal rund 36 Mio. $, und beim Mittelabfluss des 3. Quartals (153 Mio. $) reicht das Geld nur etwa fünf Quartale.",
+   "these": "Das US-Handelsministerium hat eine Absichtserklärung über 1,6 Mrd. $ Förderung unterschrieben und sich mit rund 10 % beteiligt. Laut Motley Fool (17.12.) geht die erste Ausbaustufe der brasilianischen Mine über 15 Jahre an einen Abnehmer, hinter dem 750 Mio. $ des Verteidigungsministeriums stehen; ab 1.1.2027 gelten strengere Regeln gegen chinesische Rohstoffe in Rüstungsgütern.",
+   "risiko": "Das Pentagon will in dringenden Fällen weiter Ausnahmen für chinesische Ware zulassen. NPR berichtete am 16.12. kritisch über die Verbindung zu Handelsminister Lutnick und den wenig transparenten Abnehmer; die Aktie notiert mit 5,09 $ nahe ihrem Jahrestief von 4,37 $, und die Kapitalerhöhung vom 14.12. (300 Mio. $) verwässert.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
-   "quelle2_titel": "TIKR: USA Rare Earth fällt nach Bericht über Pentagon-Ausnahmen für chinesische Rohstoffe 13 % in einer Woche (aktualisiert 15.12.2026)",
-   "quelle2_url": "https://www.tikr.com/blog/usa-rare-earth-sinks-13-in-a-week-as-the-pentagon-reportedly-plans-waivers-on-chinese-minerals-time-to-buy"
+   "quelle2_titel": "Motley Fool: What the Pentagon's Reported Waiver Plan Means for MP Materials and USA Rare Earth (17.12.2026)",
+   "quelle2_url": "https://www.fool.com/investing/2026/12/17/what-the-pentagon-s-reported-waiver-plan-means-for-mp-materials-and-usa-rare-earth/"
   },
   {
    "symbol": "UUUU",
@@ -121,14 +121,14 @@
    "quelle2_url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program"
   },
   {
-   "symbol": "RCAT",
-   "thema": "Drohnen-Offensive des Pentagon",
-   "these": "Neben Kratos ist Red Cat das einzige börsennotierte US-Unternehmen in der ersten Runde des Drohnen-Programms. Das Pentagon will bis 2027 Hunderttausende günstige Angriffsdrohnen beschaffen.",
-   "risiko": "Red Cat zog am 16.11. sein Umsatzziel von 150–180 Mio. $ zurück, weil erwartete Drohnen-Lieferungen ausblieben; seit 7.12. läuft eine Aktionärs-Sammelklage. Micro Cap mit Verlusten.",
-   "quelle1_titel": "Motley Fool: Pentagon names its drone dominance winners",
-   "quelle1_url": "https://www.fool.com/investing/2026/02/21/pentagon-names-its-drone-dominance-winners",
-   "quelle2_titel": "DroneXL: AeroVironment books $1.2B in a quarter as Red Cat faces investor suit",
-   "quelle2_url": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued/"
+   "symbol": "ONDS",
+   "thema": "Drohnenabwehr der US-Armee",
+   "these": "Die Ondas-Tochter DZYNE erhielt laut Meldung vom 18.12. einen Rahmenvertrag der US-Armee zur Drohnenabwehr über bis zu 500 Mio. $ (Laufzeit bis Dezember 2029, ausgewählt aus 76 Angeboten). Der Umsatz stieg im 3. Quartal auf 167,5 Mio. $ nach 10,1 Mio. $ im Vorjahr; für 2026 peilt die Firma mindestens 550 Mio. $ an.",
+   "risiko": "Die 500 Mio. $ sind nur eine Obergrenze: Umsatz entsteht erst mit einzelnen Abrufen. Das Wachstum stammt großteils aus Übernahmen, die Altaktionäre verwässern; im 3. Quartal fiel ein Verlust von 0,10 $ je Aktie an, und die Aktie lag 2026 rund 55 % im Minus.",
+   "quelle1_titel": "24/7 Wall St.: Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract (18.12.2026)",
+   "quelle1_url": "https://247wallst.com/investing/2026/12/18/ondas-climbs-5-after-its-dzyne-unit-wins-a-500-million-army-counter-drone-contract-but-the-stock-is-still-down-55-in-2026/",
+   "quelle2_titel": "Yahoo Finance: Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure (19.12.2026)",
+   "quelle2_url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lands-500m-deal-rtx-120000575.html"
   },
   {
    "symbol": "TKMS",
@@ -203,12 +203,12 @@
   {
    "symbol": "QBTS",
    "thema": "Quantencomputer",
-   "these": "D-Wave profitiert wie die ganze Quantenbranche von der Warnung der US-Sicherheitsbehörden zur Verschlüsselung; die Aktie sprang am 3.12. zweistellig. Nach dem starken Rückgang im Jahresverlauf ist sie deutlich günstiger als im Hoch.",
-   "risiko": "Der Kurssprung beruht vor allem auf Stimmung: D-Waves Annealing-Rechner sind nicht dafür gebaut, Verschlüsselung zu knacken oder zu schützen, und Umsätze bleiben klein im Verhältnis zur Bewertung.",
+   "these": "D-Wave hat mit QuantumCT erstmals einen Kunden für einen Rechner nach dem Gate-Modell gewonnen (15 Mio. $, Aufbau in New Haven) und will mit Davidson Technologies eine Firma mit über 100 Mio. $ erwartetem Jahresumsatz übernehmen (vereinbart am 8.12.). Rückenwind kommt von der Warnung der US-Sicherheitsbehörden zur Verschlüsselung.",
+   "risiko": "Die Umsätze sind im Verhältnis zur Bewertung klein und zuletzt um 45 % geschrumpft; das bisherige Annealing-Verfahren taugt nicht zum Knacken oder Schützen von Verschlüsselung. Die Übernahme muss erst abgeschlossen und integriert werden.",
    "quelle1_titel": "The Motley Fool: Why D-Wave Quantum stock popped today",
    "quelle1_url": "https://fool.com/investing/2026/12/03/why-d-wave-quantum-stock-popped-today",
-   "quelle2_titel": "Motley Fool: D-Wave Stock Jumped on AI Encryption Fears. Here's Why I'm Not Buying (04.12.2026)",
-   "quelle2_url": "https://www.fool.com/investing/2026/12/04/d-wave-stock-jumped-on-ai-encryption-fears-here-s-why-i-m-not-buying/"
+   "quelle2_titel": "Benzinga: Quantum Stock Tracker – NSA Encryption Warning Sets Off a Month of Rallies (18.12.2026)",
+   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64310897/quantum-stock-tracker-nsa-encryption-warning-sets-off-a-month-of-rallies"
   },
   {
    "symbol": "ALVO",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "20.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "21.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

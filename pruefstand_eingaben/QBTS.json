@@ -1,0 +1,266 @@
+{
+ "symbol": "QBTS",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Der Sprung um 21 % kam aus einer allgemeinen Technik-Rally, nicht aus einer Nachricht von D-Wave. Geld ist für Jahre da, aber die Aktie kostet jetzt rund das 94-Fache des erwarteten Jahresumsatzes, und der Preis der Davidson-Übernahme ist weiter unbekannt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 18.12.: 10,42 $. Besser als am 12.12.: Die Aktie steht wieder über der 50-Tage-Linie (10,08 $) und hat auf Tagesbasis höhere Tiefs (6,52 $ am 20.11., 8,62 $ am 14.12.). Trotzdem 39 % unter der fallenden 200-Tage-Linie (17,20 $, Steigung −5,9 %); das Dezemberhoch von 10,64 $ ist noch nicht überwunden. 3 Monate −41 %, 25 Punkte schwächer als der Sektor. Schwankung 103 % pro Jahr.",
+   "quellen": [],
+   "max": 15
+  },
+  "p2_bewertung": {
+   "punkte": 1,
+   "begruendung": "Börsenwert 3,96 Mrd. $ minus geschätzt 0,46 Mrd. $ Geldbestand (503 Mio. $ am 30.9.) ergibt rund 3,5 Mrd. $ Unternehmenswert. Das ist etwa das 94-Fache des für 2026 erwarteten Umsatzes (37,1 Mio. $), am 12.12. war es das 75-Fache. Zum Vergleich: IonQ kostet laut TIKR etwa das 17- bis 19-Fache des erwarteten Umsatzes und wächst viel schneller. Kein Gewinn absehbar.",
+   "quellen": [
+    "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech",
+    "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day",
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   ],
+   "max": 20
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "begruendung": "Aus der Prüfung vom 12.12.: 503 Mio. $ Geldbestand am 30.9., 109 Mio. $ operativer Abfluss in neun Monaten – reicht rund drei Jahre. 2026 bis dahin keine Aktienverkäufe über das laufende Programm. Dagegen: Umsatz in neun Monaten −52 % auf 10,4 Mio. $, Bruttomarge 52,9 % nach 71,4 %. Preis und Bezahlung (Geld oder Aktien) der Davidson-Übernahme sind weiter nicht gefunden. Das ist das größte Verwässerungsrisiko.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm"
+   ],
+   "max": 20
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Für den Sprung vom 18.12. nennt TIKR keine eigene Nachricht; auch IonQ (+9 %), Rigetti und Quantinuum (je +14 %) stiegen. Die Sammelklage wegen der Umsatzverbuchung läuft weiter; die Frist für Hauptkläger endete am 15.12. Rund ein Viertel der Aktien war am 30.11. leer verkauft (93,6 Mio.) – Eindeckungen können den Sprung verstärkt haben, belegt ist das nicht. Aktuelle Schätzungsänderungen fand ich nicht, deshalb „gemischt“ statt bisher „negativ“.",
+   "quellen": [
+    "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech",
+    "https://www.webull.com/news/16030307208487936",
+    "https://massive.com/quote/qbts.md"
+   ],
+   "max": 10
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Quantenaktien laufen derzeit mit der Technik-Stimmung: Der Nasdaq gewann in der Woche 5,5 %. Das kann sich schnell drehen, denn eine Zinserhöhung am 27.1. gilt zu rund 83 % als sicher und am 23.12. kommen Inflationsdaten. Positiv bleibt die staatliche Förderung bis 100 Mio. $. Für Euro-Anleger kommt das Dollarrisiko dazu.",
+   "quellen": [
+    "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech"
+   ],
+   "max": 10
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen. Die Q4-Zahlen (vermutlich März 2027, nicht bestätigt) hängen am Verkauf eines rund 20 Mio. $ teuren Systems, dessen Verbuchung auch Thema der Klage ist. Der Davidson-Abschluss ist für das 1. Quartal 2027 geplant, mit offenem Preis.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm",
+    "https://www.webull.com/news/16030307208487936"
+   ],
+   "max": 10
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Bilanz und Kaufvertrag stammen aus Pflichtmeldungen, wurden aber aus der Prüfung vom 12.12. übernommen. Neu ist nur ein Marktbericht. Es fehlen: Davidson-Preis, frische Schätzungsänderungen, Leerverkaufsquote nach dem 30.11. Die Aktienzahl ist unklar: 380 Mio. aus dem Dashboard-Börsenwert, 369 Mio. in der Leerverkaufsstatistik.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm",
+    "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech"
+   ],
+   "max": 15
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "D-Wave ist ein Nischenanbieter für Optimierungsrechner und baut daneben universelle Quantenrechner auf. Gegen IBM, Google und besser finanzierte Rivalen ist kein dauerhafter Vorsprung erkennbar. Der Kauf von Davidson bringt Umsatz mit Rüstungsdiensten, sagt aber nichts über die Nachfrage nach Quantenrechnern.",
+ "pre_mortem": [
+  "Der große Systemverkauf verschiebt sich, der Q4-Umsatz liegt weit unter den nötigen rund 27 Mio. $",
+  "Davidson wird größtenteils mit neuen Aktien bezahlt, dazu neue Aktienverkäufe über die Börse",
+  "Die Technik-Rally endet und die Bewertung fällt in Richtung der Konkurrenz"
+ ],
+ "bull_bedingungen": [
+  "Q4-Umsatz über 25 Mio. $ mit Bruttomarge über 60 %",
+  "Davidson-Kauf überwiegend in bar zu vernünftigem Preis",
+  "Neue Aufträge im eigentlichen Quantengeschäft",
+  "Technik-Stimmung bleibt gut"
+ ],
+ "gegenthese": "Mit rund 0,5 Mrd. $ Geldbestand, Staatshilfe und einem profitablen Zukauf hat D-Wave Jahre Zeit. Weil rund ein Viertel der Aktien leer verkauft war, kann schon ein ordentliches Quartal den Kurs weit nach oben treiben.",
+ "kill_kriterien": [
+  "Q4-Umsatz über 25 Mio. $ mit steigender Marge → neu bewerten",
+  "Schlusskurs über 10,64 $ (Hoch der letzten 20 Tage) und danach höheres Wochentief → Trend neu prüfen",
+  "Schlusskurs unter 8,62 $ (Tief vom 14.12.) → Erholung gescheitert",
+  "Davidson-Preis in Aktien über 10 % der Aktienzahl oder neues Aktienverkaufsprogramm → noch negativer"
+ ],
+ "bias_check": "Ein Plus von 21 % in fünf Tagen verführt dazu, einen Grund zu erfinden. Belegt ist nur die Marktbewegung. Umgekehrt habe ich das K.-o. „Fallendes Messer“ gestrichen, weil es technisch nicht mehr zutrifft.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 1.45,
+   "annahmen": {
+    "umsatz_mio": 20,
+    "multiple": "EV/Umsatz 12,0",
+    "nettoliquiditaet_mio": 300,
+    "aktien_mio": 440,
+    "verwaesserung": "+16 % gegenüber ~380 Mio.",
+    "rechnung": "20 × 12,0 = 240 + 100 (Davidson) + 300 Nettoliquidität = 640 Mio. $ / 440 Mio. Aktien ≈ 1,45 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Die Quanten-Begeisterung endet, der Umsatz stagniert, Davidson wird teuer in Aktien bezahlt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 3.69,
+   "annahmen": {
+    "umsatz_mio": 35,
+    "multiple": "EV/Umsatz 30,0",
+    "nettoliquiditaet_mio": 350,
+    "aktien_mio": 420,
+    "verwaesserung": "+11 %",
+    "rechnung": "35 × 30,0 = 1050 + 150 (Davidson) + 350 Nettoliquidität = 1550 Mio. $ / 420 Mio. Aktien ≈ 3,69 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Der Systemverkauf verzögert sich, die Marge bleibt schwach, Davidson wird teils in Aktien bezahlt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 36,
+   "kursziel": 6.99,
+   "annahmen": {
+    "umsatz_mio": 50,
+    "multiple": "EV/Umsatz 45,0",
+    "nettoliquiditaet_mio": 380,
+    "aktien_mio": 405,
+    "verwaesserung": "+7 %",
+    "rechnung": "50 × 45,0 = 2250 + 200 (Davidson) + 380 Nettoliquidität = 2830 Mio. $ / 405 Mio. Aktien ≈ 6,99 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Der Quantenumsatz wächst moderat, die Bewertung sinkt, bleibt aber hoch.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 14,
+   "kursziel": 15.6,
+   "annahmen": {
+    "umsatz_mio": 80,
+    "multiple": "EV/Umsatz 70,0",
+    "nettoliquiditaet_mio": 400,
+    "aktien_mio": 400,
+    "verwaesserung": "+5 %",
+    "rechnung": "80 × 70,0 = 5600 + 250 (Davidson) + 400 Nettoliquidität = 6250 Mio. $ / 400 Mio. Aktien ≈ 15,60 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Starkes Q4, Aufträge über Davidson, neue Quanten-Begeisterung und Eindeckung von Leerverkäufen.",
+   "schaetzung": true
+  }
+ ],
+ "erwartete_haltedauer": "Kein Einstieg; nach Bekanntgabe des Davidson-Preises oder den Q4-Zahlen neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech",
+   "titel": "TIKR: Quantenaktien steigen mit der Technik-Rally (18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "D-Wave, IonQ, Rigetti und Quantinuum stiegen am 18.12. um 9 bis 14 % ohne eigene Nachrichten; IonQ kostet rund das 17- bis 19-Fache des erwarteten Umsatzes.",
+   "gegenargument": "Eindeckungen von Leerverkäufen oder eine übersehene Meldung sind nicht ausgeschlossen; das Plus von 9 % ist ein Zwischenstand des Tages."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+   "titel": "D-Wave: Q3-Zahlen 2026 (8-K, 10.11.2026) – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 4,5 Mio. $ (+21 %), 9M-Umsatz 10,4 Mio. $ nach 21,8 Mio. $, Bruttomarge 52,9 %, Liquidität 503 Mio. $, 2026 keine ATM-Verkäufe.",
+   "gegenargument": "Einzelquartale schwanken mit Systemverkäufen; Auftragsbestand 38 Mio. $ kann 2027 Umsatz bringen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/qbts-20261204.htm",
+   "titel": "8-K: Kaufvertrag Davidson Technologies (4.12., veröffentlicht 8.12.2026) – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "D-Wave kauft alle Anteile an Davidson, Abschluss im Q1 2027; laut Mitteilung über 100 Mio. $ Umsatz 2026 und positives EBITDA.",
+   "gegenargument": "Kaufpreis und Bezahlung fehlen – ohne sie lässt sich weder Verwässerung noch Wertbeitrag beurteilen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day",
+   "titel": "TIKR: D-Wave −7 % am 10.12. im Marktabverkauf – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursrückgang ohne Firmennachricht im breiten Ausverkauf; Konsens 2026 37,1 Mio. $ Umsatz verlangt ~27 Mio. $ im Q4.",
+   "gegenargument": "Erklärt nur den 10.12.; für den weiteren Rückgang am 11.12. fand sich keine Ursache."
+  },
+  {
+   "url": "https://www.webull.com/news/16030307208487936",
+   "titel": "Pomerantz: Sammelklage gegen D-Wave (3.12.2026) – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Klage (N.D. Cal., 26-cv-12155) wirft vor, D-Wave habe Dauer bis zur Umsatzrealisierung, u. a. beim 20-Mio.-$-FAU-System, untertrieben.",
+   "gegenargument": "Kanzleien reichen nach Kursrückgängen routinemäßig Klagen ein; Ausgang offen."
+  },
+  {
+   "url": "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/",
+   "titel": "Quantum Computing Report: Q3, Auftragsbestand 38,3 Mio. $, CHIPS-Vertrag – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Auftragsbestand auf 38,3 Mio. $ gestiegen, davon ~59 % in 12 Monaten; Handelsministerium erhält Minderheitsbeteiligung für bis zu 100 Mio. $.",
+   "gegenargument": "Der Großteil des Bestands ist das eine FAU-System; Staatsgeld kommt nur gegen Meilensteine."
+  },
+  {
+   "url": "https://massive.com/quote/qbts.md",
+   "titel": "Short-Interest D-Wave (Stand 30.11.2026) – aus früherer Prüfung (12.12.2026), heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "93,6 Mio. Aktien leerverkauft bei 368,8 Mio. ausstehenden Aktien, 5,2 Tage zur Deckung.",
+   "gegenargument": "Hohe Short-Quote kann auch Eindeckungsrallys auslösen."
+  }
+ ],
+ "negativ_suche": [
+  "D-Wave Quantum lawsuit OR dilution OR short interest OR downgrade QBTS mid-December 2026 (21.12.)",
+  "D-Wave Davidson Technologies acquisition purchase price cash stock consideration 8-K December 2026 (21.12.)",
+  "quantum stocks D-Wave Rigetti IonQ shares surge December 17 18 2026 (21.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teils belegt: Der Kaufvertrag mit Davidson und der erwartete Umsatz über 100 Mio. $ stehen in der Pflichtmeldung (Prüfung vom 12.12.), der Umsatz ist aber eine Firmenangabe. Den QuantumCT-Auftrag über 15 Mio. $ konnte ich nicht an einer Primärquelle prüfen, er stützt sich hier auf Motley Fool. Den Rückenwind durch die Verschlüsselungs-Warnung sehe ich nicht als Kaufgrund: Der jüngste Sprung kam aus der allgemeinen Rally."
+ },
+ "datenluecken": [
+  "Kaufpreis und Bezahlung der Davidson-Übernahme",
+  "Schätzungsänderungen der letzten 30/90 Tage",
+  "Leerverkaufsquote nach dem 30.11.",
+  "Aktuelle Aktienzahl (369 oder 380 Mio.)",
+  "Benzinga-Beitrag zum Quantensektor (18.12.) nicht abrufbar"
+ ],
+ "selbstkritik": "Umsätze, Multiplikatoren und Wahrscheinlichkeiten sind bis auf kleine Änderungen wie am 12.12., weil es keine neuen Firmenzahlen gibt; angepasst habe ich nur Aktienzahl und Gewichte. Der Wert von Davidson ist geraten. Selbst mein Basisfall unterstellt mit dem 45-Fachen eine viel höhere Bewertung als bei IonQ und könnte zu freundlich sein.",
+ "kalibrierung_begruendung": null,
+ "dividende": null,
+ "handelbarkeit": "US-Wert; Spread an deutschen Plätzen nicht geprüft – Orders am besten zu US-Handelszeiten (15:30–22:00)."
+}
