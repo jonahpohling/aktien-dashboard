@@ -1,0 +1,367 @@
+{
+ "symbol": "TKMS",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht nachkaufen, höchstens kleine Position bei deutlich tieferen Kursen: Nach einer Hochstufung durch MPCM ist die Aktie in zwei Tagen um rund 12 % gestiegen, kostet aber das 33-Fache des erwarteten Gewinns, und der große Kanada-Auftrag ist weiter nicht unterschrieben.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "max": 15,
+   "begruendung": "Schluss 21.12.: 87,50 €, nach +7,5 % am 18.12. (Hochstufung MPCM) und weiterem Plus am 21.12. jetzt 6,3 % über der 200-Tage-Linie (82,34 €) und über der 50-Tage-Linie (81,45 €) – daher der Signalwechsel. Aber die 200-Tage-Linie fällt weiter (Steigung −1,9 %), die 50-Tage-Linie liegt noch unter ihr, die Wochentiefs fallen (80,30 → 75,10 → 71,40 €), und ein höheres Tagestief fehlt (78,80 € am 17.12. unter 80,60 €). Direkt darüber Widerstände bei 88,80–89,60 €. 3 Monate +5 %, aber 3,3 Prozentpunkte schwächer als der Sektor. Schwankung 45 % im Jahr (unter dem Jahresmittel von 60 %).",
+   "quellen": [
+    "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "max": 20,
+   "begruendung": "Durch den Anstieg teurer als am 17.12.: KGV 52, auf den erwarteten Gewinn 33 gegenüber 20 im Sektor-Median. Unternehmenswert rund 4,6 Mrd. € (5,56 Mrd. € Börsenwert minus geschätzt ~1,0 Mrd. € Netto-Cash), etwa das 23-Fache des geschätzten Betriebsgewinns 2026/27 von ~200 Mio. € (Prognose: Marge über 7 % bei 2–5 % mehr Umsatz). Analystenziele: MPCM 108 €, Citi 100 € (Neutral), Bernstein 115 €; Durchschnitt laut aktiencheck ~104 €. Der Kurs liegt knapp über meinem Base-Wert.",
+   "quellen": [
+    "https://www.onvista.de/news/2026/12-18-analyse-flash-mpcm-hebt-tkms-auf-buy-ziel-hoch-von-82-auf-108-euro-0-10-26594390",
+    "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026",
+    "https://boersen-zeitung.de/unternehmen-branchen/tkms-uebertrifft-erwartungen-und-hofft-auf-rekordauftrag",
+    "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "Keine neuen Zahlen: 2025/26 Umsatz 2,7 Mrd. € (+24 %), bereinigtes EBIT 176 Mio. € (Marge 6,5 %), Auftragsbestand 24,6 Mrd. €, freier Cashflow 304 Mio. € (Vorjahr 784 Mio. €, damals hohe Anzahlungen für 212CD). Netto-Finanzposition 975 Mio. € (31.3.2026), großteils Kundenanzahlungen. Schwächen: niedrige Marge, Festpreisrisiken bei Großprojekten, Abhängigkeit von wenigen Staatsaufträgen.",
+   "quellen": [
+    "https://boersen-zeitung.de/unternehmen-branchen/tkms-uebertrifft-erwartungen-und-hofft-auf-rekordauftrag",
+    "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/",
+    "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf",
+    "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Neu seit 17.12.: MPCM (Dario Dickmann) stufte am 18.12. von Halten auf Kaufen, Ziel 82 → 108 €, weil der Auftragsbestand schneller abgearbeitet werden dürfte; die Schätzungen für 2027/28 liegen laut MPCM klar über dem Konsens (dpa-AFX). Dem steht die Citi-Abstufung vom 16.12. (Neutral, Ziel 100 €) gegenüber. Eine Unternehmensnachricht zum Anstieg gab es nicht. Damit Revisionen „gemischt“ mit leicht positiver Tendenz; Leerverkaufsquote nicht geprüft.",
+   "quellen": [
+    "https://www.onvista.de/news/2026/12-18-analyse-flash-mpcm-hebt-tkms-auf-buy-ziel-hoch-von-82-auf-108-euro-0-10-26594390",
+    "https://www.finanzen.net/analyse/tkms_thyssenkrupp_marine_systems_buy-mpcm_1125593",
+    "https://www.wallstreet-online.de/nachricht/21859308-blickpunkt-tkms-aktie-legt-staerker-wettbewerber",
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Deutsche Rüstungsausgaben steigen, die Branchenstimmung schwankt aber stark (Citi-Ausblick 16.12., Waffenruhe-Schlagzeilen). Der neue Bundeswehr-Rahmenvertrag vom 17.12. betrifft Artilleriemunition von Rheinmetall/Diehl, nicht TKMS; TKMS stieg am 18.12. trotzdem um über 8 %, getrieben von der Analystenstudie. Kein Währungsrisiko für Euro-Anleger; steigende Zinsen (EZB-Erhöhung 17.12.) belasten hoch bewertete Werte.",
+   "quellen": [
+    "https://finanzen.net/nachricht/aktien/rheinmetall-bundeswehr-unterzeichnet-rahmenvereinbarung-fuer-artillerie-munition-16124649",
+    "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Entscheidende Wette bleibt Kanada (bis zu zwölf U-Boote, laut CBC eventuell acht fest plus vier Optionen): bevorzugter Lieferant seit Juli 2026, Unterschrift laut Firmenchef im 1. Quartal 2027. Scheitern, Verkleinerung oder Verschiebung trifft den Kurs deutlich. Zahlen zum 1. Quartal und Hauptversammlung voraussichtlich im Februar 2027 (nicht bestätigt).",
+   "quellen": [
+    "https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol",
+    "https://www.it-boltwise.de/tkms-rechnet-2027-mit-abschluss-fuer-u-boot-grossauftrag-aus-kanada.html",
+    "https://www.boerse-express.com/news/articles/tkms-aktie-kanada-spielt-mit-gestueckeltem-u-boot-deal-959107",
+    "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Hochstufung über dpa-AFX (onvista, finanzen.net) belegt, Geschäftszahlen aus Halbjahresbericht und Börsen-Zeitung (frühere Prüfung). Kanada-Zeitplan nur über Firmenchef-Aussagen in Sekundärquellen. Lücken: Netto-Cash zum 30.9.2026, konkrete MPCM-Schätzungen, Leerverkaufsquote, Termin Q1-Zahlen.",
+   "quellen": [
+    "https://www.onvista.de/news/2026/12-18-analyse-flash-mpcm-hebt-tkms-auf-buy-ziel-hoch-von-82-auf-108-euro-0-10-26594390",
+    "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf",
+    "https://www.it-boltwise.de/tkms-rechnet-2027-mit-abschluss-fuer-u-boot-grossauftrag-aus-kanada.html"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "TKMS ist einer der weltweit führenden Hersteller konventioneller U-Boote (212CD für Deutschland und Norwegen, möglicherweise Kanada) und Hauptlieferant der neuen deutschen MEKO-A-200-Fregatten. Burggraben: Technik für außenluftunabhängige U-Boote, Werftkapazität und politische Nähe; Wettbewerber sind Naval Group, Hanwha Ocean und Saab Kockums. Der Auftragsbestand sichert Auslastung bis in die 2030er. Risiken: Werftprojekte sind anfällig für Verzug und Kostenüberschreitungen bei Festpreisen, die Marge ist niedrig, Thyssenkrupp bleibt Großaktionär.",
+ "pre_mortem": [
+  "Kanada vergibt den U-Boot-Auftrag doch nicht, verkleinert ihn oder verschiebt ihn um Jahre",
+  "Kostenüberschreitung oder Verzug bei 212CD/MEKO frisst die Marge, die Prognose wird gesenkt",
+  "Sektorweite Abwertung von Rüstungswerten nach Waffenruhe-Fortschritten in der Ukraine"
+ ],
+ "bull_bedingungen": [
+  "Unterschrift des Kanada-Vertrags im 1. Quartal 2027",
+  "Marge über 7 % und schnellere Abarbeitung des Auftragsbestands (These von MPCM)",
+  "Ehrgeizige Mittelfristziele am Kapitalmarkttag (9./10.6.2027)"
+ ],
+ "gegenthese": "Zwei von drei aktuellen Studien sehen deutlich mehr Potenzial (MPCM 108 €, Bernstein 115 €), und MPCM rechnet ausdrücklich mit Gewinnen über dem Konsens. Wird Kanada im 1. Quartal unterschrieben, steigt der Auftragsbestand laut TKMS um mehr als die Hälfte, und der heutige Kurs könnte im Rückblick günstig sein.",
+ "kill_kriterien": [
+  "Schlusskurs unter 78,80 € (Tagestief vom 17.12.) → Ausbruch gescheitert, unter 71,40 € (Tief vom 20.11.) → Abwärtstrend bestätigt",
+  "Kanada-Vertrag scheitert oder wird über Mitte 2027 hinaus verschoben",
+  "Prognosesenkung (Marge unter 7 %) bei den Q1-Zahlen",
+  "Positiv: Schlusskurs über 89,60 € mit steigender 200-Tage-Linie → Trend neu prüfen"
+ ],
+ "bias_check": "Ein Sprung von 12 % in zwei Tagen nach einer einzelnen Analystenstudie lädt zum Hinterherlaufen ein (Recency); die Studie enthält keine neuen Firmenfakten. Umgekehrt hatte ich die Citi-Abstufung am 17.12. ähnlich behandelt – beide Studien gleichen sich weitgehend aus.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q1 2026/27",
+  "titel": "Q1 2026/27 und Hauptversammlung voraussichtlich im Februar – Datum nicht bestätigt (Schätzung); Kanada-Unterschrift laut CEO im 1. Quartal 2027",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 50.0,
+   "annahmen": {
+    "umsatz": "2,75 Mrd. € (2026/27, +2 %)",
+    "marge": "bereinigte EBIT-Marge 6,8 %",
+    "multiple": "EV/EBIT 11,6",
+    "aktienanzahl": "63,5 Mio. (unverändert)",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. € (Schätzung aus Halbjahreswert 975 Mio. €)",
+    "rechnung": "2,75 Mrd. × 6,8 % = 187 Mio. × 11,6 = 2,17 Mrd. + 1,0 = 3,17 Mrd. € / 63,5 Mio. ≈ 50 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Kanada scheitert oder wird verschoben, Rüstungswerte werden weiter abgewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 85.5,
+   "annahmen": {
+    "umsatz": "2,79 Mrd. € (+3,5 %)",
+    "marge": "7,2 %",
+    "multiple": "EV/EBIT 22 (leicht über dem 17.12., weil schnellere Abarbeitung des Bestands plausibler geworden ist)",
+    "aktienanzahl": "63,5 Mio.",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. €",
+    "rechnung": "2,79 Mrd. × 7,2 % = 201 Mio. × 22 = 4,42 Mrd. + 1,0 = 5,42 Mrd. € / 63,5 Mio. ≈ 85,50 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Kanada wird im 1. Halbjahr 2027 unterschrieben, die Prognose wird erfüllt, die Bewertung bleibt etwa gleich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 115.0,
+   "annahmen": {
+    "umsatz": "2,85 Mrd. € (+6 %)",
+    "marge": "7,4 %",
+    "multiple": "EV/EBIT 30 (Wachstum ab 2028 eingepreist)",
+    "aktienanzahl": "63,5 Mio.",
+    "nettoverschuldung": "Netto-Cash ~1,0 Mrd. €",
+    "rechnung": "2,85 Mrd. × 7,4 % = 211 Mio. × 30 = 6,33 Mrd. + 1,0 = 7,33 Mrd. € / 63,5 Mio. ≈ 115 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Kanada unterschrieben, schnellere Abarbeitung des Bestands wie von MPCM erwartet, ehrgeizige Mittelfristziele im Juni 2027.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Deutscher MDax-Wert, Handel in Euro auf Xetra; andere Plätze und Spread nicht geprüft (bei MDax-Werten meist gering).",
+ "erwartete_haltedauer": "Kein Nachkauf auf aktuellem Niveau; bei Ausführung des Limits 6–12 Monate",
+ "dividende": {
+  "je_aktie_eur": 0.7,
+  "rendite_pct": 0.8,
+  "hinweis": "Erste Dividende 0,70 € je Aktie für 2025/26 vorgeschlagen, Beschluss auf der Hauptversammlung voraussichtlich Februar 2027 (nicht bestätigt). Rendite 0,70 / 87,50 € ≈ 0,8 %; deutsche Abgeltungsteuer, keine Quellensteuer. Nicht in den Szenarien enthalten.",
+  "quelle": "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.onvista.de/news/2026/12-18-analyse-flash-mpcm-hebt-tkms-auf-buy-ziel-hoch-von-82-auf-108-euro-0-10-26594390",
+   "titel": "onvista (dpa-AFX): MPCM hebt TKMS auf Buy, Ziel 82 → 108 € (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "MPCM erwartet eine schnellere Abarbeitung des Auftragsbestands und hat Umsatz- und Gewinnschätzungen für 2027/28 deutlich über den Konsens angehoben.",
+   "gegenargument": "Keine konkreten Zahlen veröffentlicht; der Kurs ist seitdem um rund 12 % gestiegen und hat einen Teil des Abstands zum Ziel schon aufgeholt."
+  },
+  {
+   "url": "https://www.finanzen.net/analyse/tkms_thyssenkrupp_marine_systems_buy-mpcm_1125593",
+   "titel": "finanzen.net: Analyse MPCM Buy (18.12.2026) mit Liste früherer Studien",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Zum Zeitpunkt der Studie stand die Aktie bei 81,70 €; Deutsche Bank (Buy, 8.12.) und Bernstein (Outperform, 7.12.) sind ebenfalls positiv.",
+   "gegenargument": "Gibt dieselbe dpa-AFX-Meldung wieder; keine unabhängige Bestätigung."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tkms-aktienanalyse-auftragsbestand-dividende-mpcm-citigroup-21-12-2026",
+   "titel": "aktiencheck: TKMS-Aktienanalyse, gespaltene Analysten (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Xetra-Schluss 18.12.: 84,10 € (+7,5 %); Durchschnittsziel rund 104 € (82–140 €); Kapitalmarkttag 9./10.6.2027, Q1-Zahlen und HV im Februar (unbestätigt).",
+   "gegenargument": "Börsenportal ohne eigene Recherche; Termine unbestätigt."
+  },
+  {
+   "url": "https://www.wallstreet-online.de/nachricht/21859308-blickpunkt-tkms-aktie-legt-staerker-wettbewerber",
+   "titel": "wallstreet-online: TKMS legt stärker zu als Wettbewerber (18.12.2026, KI-generiert)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kein konkreter Auslöser im Text; verlinkte Meldungen nennen die MPCM-Hochstufung.",
+   "gegenargument": "Automatisch erstellt und nicht redaktionell geprüft; nur als Bestätigung der Kursbewegung genutzt."
+  },
+  {
+   "url": "https://finanzen.net/nachricht/aktien/rheinmetall-bundeswehr-unterzeichnet-rahmenvereinbarung-fuer-artillerie-munition-16124649",
+   "titel": "finanzen.net (dpa-AFX): Rheinmetall – neuer Bundeswehr-Rahmenvertrag; Hensoldt, Renk und TKMS uneins (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Rahmenvertrag über SMArt155-Munition (Rheinmetall/Diehl) im hohen einstelligen Milliardenbereich; TKMS ist nicht beteiligt, stieg aber zeitweise um 8,3 % auf 84,70 €.",
+   "gegenargument": "Für TKMS ohne direkten Bezug; die Kursbewegung erklärt sich durch die Analystenstudie."
+  },
+  {
+   "url": "https://www.ariva.de/news/aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-12243132",
+   "titel": "ARIVA: TKMS rutschen weiter ab nach Abstufung (16.12.2026) – aus der Prüfung vom 17.12.",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi stuft wegen der Bewertung von Kaufen auf Neutral, Ziel bleibt 100 €; Favorit ist Renk.",
+   "gegenargument": "Bewertungsurteil, kein Problem im Geschäft; inzwischen durch die MPCM-Hochstufung gekontert."
+  },
+  {
+   "url": "https://boersen-zeitung.de/unternehmen-branchen/tkms-uebertrifft-erwartungen-und-hofft-auf-rekordauftrag",
+   "titel": "Börsen-Zeitung: TKMS übertrifft Erwartungen und zahlt erstmals Dividende (7.12.2026) – aus früherer Prüfung",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz knapp 2,7 Mrd. € (+25 %), bereinigtes EBIT 176 Mio. €, Dividende 0,70 €, Ausblick +2–5 % Umsatz und über 7 % Marge.",
+   "gegenargument": "Die Wachstumsverlangsamung wiegt für die hohe Bewertung schwer."
+  },
+  {
+   "url": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/",
+   "titel": "Defence Industry Europe: TKMS backlog hits record €24.6bn (7.12.2026) – aus früherer Prüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Auftragseingang 9,0 Mrd. €, Bestand 24,6 Mrd. €, freier Cashflow 304 Mio. €.",
+   "gegenargument": "Der Bestand wird über ein Jahrzehnt abgearbeitet; Festpreisrisiken bleiben."
+  },
+  {
+   "url": "https://ir-api.eqs.com//media/document/43141789-5751-4184-a48c-a89101e1374c/assets/TKMS_Halbjahresfinanzbericht_H1_25_26_DE_final_08.05.2026_1712.pdf",
+   "titel": "TKMS Halbjahresfinanzbericht H1 2025/26 (8.5.2026) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Netto-Finanzposition 975 Mio. € (31.3.2026), Vertragsverbindlichkeiten 2,35 Mrd. €, Pensionen 330 Mio. €.",
+   "gegenargument": "Veraltet; das Netto-Cash schwankt stark mit Anzahlungen."
+  },
+  {
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol",
+   "titel": "Premierminister Kanadas: TKMS bevorzugter Lieferant für U-Boote (6.7.2026) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Kanada wählte TKMS als bevorzugten Lieferanten.",
+   "gegenargument": "Bevorzugter Lieferant ist noch kein Vertrag; Umfang und Preis sind offen."
+  },
+  {
+   "url": "https://www.it-boltwise.de/tkms-rechnet-2027-mit-abschluss-fuer-u-boot-grossauftrag-aus-kanada.html",
+   "titel": "IT Boltwise: TKMS rechnet 2027 mit Abschluss für Kanada (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Firmenchef erwartet die Unterschrift im 1. Quartal 2027.",
+   "gegenargument": "Eigennützige Aussage, über eine Tech-Nachrichtenseite wiedergegeben; der Zeitplan ist bereits einmal verrutscht."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/tkms-aktie-kanada-spielt-mit-gestueckeltem-u-boot-deal-959107",
+   "titel": "Börse Express: Kanada spielt mit gestückeltem U-Boot-Deal (4.11.2026, KI-generiert, nach CBC)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut CBC erwägt Kanada acht feste U-Boote plus vier Optionen, Abschluss spätestens Ende 2027.",
+   "gegenargument": "Nur Wiedergabe eines Medienberichts; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://defence-network.com/ffrk",
+   "titel": "Defence Network: MEKO A-200 DEU – vier weitere Schiffe (17.11.2026) – aus früherer Prüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Option über vier weitere Fregatten gezogen, Programm acht Schiffe, erste Lieferung Dezember 2029.",
+   "gegenargument": "Umsatz verteilt sich bis ~2035 und ist im Bestand enthalten."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/tkms-winken-50-millionen-fuer-schnelle-fregattenlieferung",
+   "titel": "Börsen-Zeitung (Reuters): TKMS winken 50 Mio. € für schnelle Fregattenlieferung (28.1.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Damals rund 1 Mrd. € je MEKO-Fregatte und erstes Schiff bis Dezember 2029 geplant.",
+   "gegenargument": "Fast ein Jahr alt; heutige Vertragswerte können abweichen."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/tkms-aktie-auftragswelle-trifft-skepsis-930782",
+   "titel": "Börse Express: TKMS – Auftragswelle trifft Skepsis (Tipp-Quelle) – aus früherer Prüfung",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Fasst Fregatten-Nachbestellung und Kanada-Auswahl zusammen.",
+   "gegenargument": "Börsenbrief ohne eigene Recherche."
+  }
+ ],
+ "negativ_suche": [
+  "TKMS Probleme Verzögerung Kosten U-Boot 212CD Kritik Abstufung Verkaufen (22.12.)",
+  "TKMS Kanada U-Boot Vertrag Unterzeichnung Verhandlungen Dezember 2026 (22.12.)",
+  "thyssenkrupp TKMS Beteiligung verkaufen Platzierung Anteil 2026 (22.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These sind aus früheren Prüfungen über unabhängige Quellen belegt: vier weitere MEKO-A-200-Fregatten (insgesamt acht) und Kanadas Auswahl von TKMS als bevorzugtem Lieferanten. Den Wert von rund 11,6 Mrd. € (laut NDR) habe ich nur über eine Fachseite gesehen. Neu: MPCM hebt am 18.12. auf Kaufen, Citi hatte am 16.12. abgestuft – die im Tipp genannte Abstufung ist damit nur eine von zwei gegenläufigen Studien. Kanada ist weiter nicht unterschrieben; die These beschreibt gute Geschäfte, rechtfertigt aber keinen Kauf nach +12 % in zwei Tagen."
+ },
+ "datenluecken": [
+  "Netto-Cash zum 30.9.2026 (Geschäftsbericht nicht gelesen)",
+  "Konkrete Schätzungen von MPCM",
+  "Leerverkaufsquote",
+  "Termine Q1-Zahlen und Hauptversammlung",
+  "Stand der Kanada-Verhandlungen seit 7.12.",
+  "Thyssenkrupp-Anteil und mögliche Platzierungen nicht geprüft"
+ ],
+ "selbstkritik": "Die Szenarien sind gegenüber dem 17.12. fast unverändert; das Base-Multiple habe ich leicht angehoben (22 statt 21,5), weil MPCM eine schnellere Abarbeitung erwartet – das ist eine kleine, subjektive Änderung. Bear leicht gesenkt (50 statt 52 €), damit die Spanne zur Schwankung passt. Die Szenario-Gewinne beruhen auf dem EBIT, nicht auf dem Gewinn je Aktie, den das Dashboard-KGV unterstellt. Das Bull-Ziel liegt nahe den Zielen von Bernstein und Deutscher Bank (Verankerungsgefahr)."
+}

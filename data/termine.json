@@ -16,9 +16,9 @@
    "typ": "Markt",
    "titel": "SpaceX: neuer Versuch für den 16. Starship-Testflug",
    "symbol": "SPCX",
-   "hinweis": "Voraussichtlich; der Start am 20.12. wurde wegen eines Lecks im Treibstoffsystem abgebrochen. Weitere Chance am Dienstag, sonst laut Investing.com Pause bis 4.1.",
-   "quelle_titel": "Space.com: Starship launch now set for Dec. 21 after abort",
-   "quelle_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+   "hinweis": "Am 21.12. erneut verschoben (Wetter und Probleme an der Startrampe); ein neuer Termin war bei Redaktionsschluss noch nicht bekannt, voraussichtlich in den nächsten Tagen.",
+   "quelle_titel": "Elon Musk Pushed Back Starship's Double-Catch Flight (24/7 Wall St., 21.12.2026)",
+   "quelle_url": "https://247wallst.com/investing/2026/12/21/elon-musk-pushed-back-starships-double-catch-flight-citing-weather-and-launchpad-glitches-spacex-stock-has-jumped-8-in-a-week-anyway/"
   },
   {
    "datum": "2026-12-22",
@@ -79,6 +79,16 @@
    "hinweis": "Voraussichtlich; Starttermine können sich kurzfristig verschieben.",
    "quelle_titel": "Advanced Television: Dec 30th for AST SpaceMobile launch",
    "quelle_url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
+  },
+  {
+   "datum": "2027-01-01",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "Pentagon: Verbot von Magneten aus chinesischen Seltenen Erden in Rüstungsgütern tritt in Kraft",
+   "symbol": "USAR",
+   "hinweis": "Betrifft US-Rüstungslieferanten; mögliche Ausnahmegenehmigungen könnten die Wirkung abschwächen. Relevant auch für MP Materials.",
+   "quelle_titel": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1 (Motley Fool, 21.12.2026)",
+   "quelle_url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/"
   },
   {
    "datum": "2027-01-05",
@@ -224,7 +234,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "21.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "22.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

@@ -1,0 +1,369 @@
+{
+ "symbol": "HAG",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Hensoldt wächst kräftig und mehrere Banken haben ihre Ziele erhöht, aber die Aktie steht knapp unter ihrem Jahreshoch, kostet fast das Doppelte des Branchenschnitts und liegt schon beim mittleren Analystenziel – auf deutlich bessere Kurse warten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 12,
+   "max": 15,
+   "begruendung": "Schluss 21.12.: 94,16 € (+4,4 % an einem Tag ohne eigene Meldung), 16,6 % über der steigenden 200-Tage-Linie (80,73 €, Steigung +0,9 %) und 11 % über der 50-Tage-Linie (84,96 €), 50-Tage- über 200-Tage-Linie. 3 Monate +23 % und 14 Prozentpunkte besser als der Sektor, 6 Monate +30 %. Schwankung 43 % im Jahr, unter dem Jahresmittel (59 %). Abzüge: kein höheres Tief (Tagestief 89,64 € am 17.12. unter 90,54 €; Wochentief 75,12 € unter 75,86 €), Kurs direkt unter dem Widerstand 94,52–96,70 € (52-Wochen-Hoch), weit über der Kaufzone.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/warum-steigt-hensoldt-aktie-heute-21-dezember-2026",
+    "https://aktiencheck.de/artikel/warum-faellt-hensoldt-aktie-heute-16-dezember-2026"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "max": 20,
+   "begruendung": "Teurer als am 9.12.: KGV 68, auf den erwarteten Gewinn 39 gegenüber 20 im Sektor-Median. Börsenwert 10,9 Mrd. € plus geschätzt ~0,75 Mrd. € Nettoschulden ergibt ~11,6 Mrd. € Unternehmenswert – rund das 22-Fache des für 2026 erwarteten bereinigten EBITDA (2,8 Mrd. € × ~19 % ≈ 530 Mio. €) und das 18-Fache einer Schätzung für 2027. Das setzt voraus, dass das Ziel von 6 Mrd. € Umsatz bis 2030 (gut 20 % Wachstum pro Jahr) erreicht wird. Analystenziele: JPMorgan 115 €, Citi 108 €, Deutsche Bank 100 € (Halten), Morgan Stanley 81 €; der Konsens lag zuletzt bei rund 94,50 €, also beim heutigen Kurs.",
+   "quellen": [
+    "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO",
+    "https://www.boerse.de/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-Ziel-fuer-Hensoldt-auf-115-Euro-Overweight/38759827",
+    "https://www.stock-world.de/hensoldt-aktie-kursziel-klettert-von-99-auf-108-euro/",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/hensoldt-aktie-deutsche-bank-research-stuft-auf-hold-ab/70657814",
+    "https://aktiencheck.de/artikel/hensoldt-aktie-prognose-kurs-auf-konsens-kursziel-jpmorgan-sieht-115-euro"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "9M 2026: Umsatz 1.863 Mio. € (+21 %), bereinigtes EBITDA 281 Mio. € (+33 %), Q3-Marge 20,6 %, Auftragseingang 3.564 Mio. € (+77 %), Auftragsbestand 10.367 Mio. € (≈3,7 Jahresumsätze). Schwäche: bereinigter Free Cashflow 9M −104 Mio. € (Q3 +32 Mio. €), Zahlungsmittel von 933 auf 593 Mio. € gesunken; Ziel 50 % Cash-Conversion und Nettoverschuldung ~1,5× EBITDA (Nettoschulden selbst nicht gelesen). Abhängigkeit vom deutschen Staatshaushalt.",
+   "quellen": [
+    "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO",
+    "https://www.boersen-zeitung.de/unternehmen-branchen/hensoldt-erhoeht-prognose-nach-starkem-quartalsergebnis",
+    "https://www.hensoldt.net/news/hensoldt-raises-adjusted-free-cash-flow-guidance-for-2026-and-confirms-net-leverage-target"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Seit 9.12. gemischt: JPMorgan hob am 8.12. das Ziel von 105 auf 115 € (Overweight, Hensoldt einer der Favoriten 2027), Citi laut Börsenportal am 16.12. von 99 auf 108 € (Kaufen); dagegen stufte die Deutsche Bank am 8.12. wegen begrenzten Potenzials auf Halten (Ziel 100 €). Prognose 2026 im November angehoben. Keine eigene Unternehmensmeldung seit der letzten Prüfung; Leerverkaufsquote nicht aktuell geprüft.",
+   "quellen": [
+    "https://www.boerse.de/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-Ziel-fuer-Hensoldt-auf-115-Euro-Overweight/38759827",
+    "https://www.stock-world.de/hensoldt-aktie-kursziel-klettert-von-99-auf-108-euro/",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/hensoldt-aktie-deutsche-bank-research-stuft-auf-hold-ab/70657814",
+    "https://aktiencheck.de/artikel/warum-steigt-hensoldt-aktie-heute-21-dezember-2026"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Verteidigungsetat 2027 139,4 Mrd. € nach 108,2 Mrd. € (BMVg). Die Branchenstimmung schwankt aber stark: Am 16.12. fiel Hensoldt um 2,8 % mit dem Sektor nach einem vorsichtigeren Citi-Branchenausblick, am 21.12. stieg die Aktie mit dem Sektor um 4,4 %; Schlagzeilen zu befristeten Waffenruhen in der Ukraine (dpa-Roundup, nicht gelesen) bleiben ein Risiko. Der Bundeswehr-Rahmenvertrag vom 17.12. betrifft Munition von Rheinmetall/Diehl, nicht Hensoldt. Kein Währungsrisiko; steigende Zinsen belasten hoch bewertete Werte.",
+   "quellen": [
+    "https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878",
+    "https://aktiencheck.de/artikel/warum-faellt-hensoldt-aktie-heute-16-dezember-2026",
+    "https://aktiencheck.de/artikel/warum-steigt-hensoldt-aktie-heute-21-dezember-2026",
+    "https://finanzen.net/nachricht/aktien/rheinmetall-bundeswehr-unterzeichnet-rahmenvereinbarung-fuer-artillerie-munition-16124649"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "max": 10,
+   "begruendung": "Jahreszahlen 2026 laut MarketScreener am 24.2.2027 (nicht vom Unternehmen bestätigt), also außerhalb der nächsten Wochen. Erwartete PEGASUS-Aufträge Anfang 2027 sind eine Chance, Waffenruhe-Nachrichten ein Risiko; beide können den Sektor um ±10 % bewegen.",
+   "quellen": [
+    "https://de.marketscreener.com/kurs/aktie/HENSOLDT-AG-112902521/termine/",
+    "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Zahlen aus der Q3-Zusammenfassung (quartr) und Börsen-Zeitung/IR (frühere Prüfung), Haushalt aus BMVg (Tier 1), JPMorgan über dpa-AFX. Citi-Zielerhöhung nur über Börsenportale belegt. Lücken: Nettoschulden zum 30.9., aktuelle Leerverkaufsquote, Details der Mittelfristziele, Aktienanzahl-Entwicklung.",
+   "quellen": [
+    "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO",
+    "https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878",
+    "https://www.boerse.de/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-Ziel-fuer-Hensoldt-auf-115-Euro-Overweight/38759827"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Hensoldt ist Europas führender Spezialist für Radar, Optronik und elektronische Kampfführung, mit starker Stellung bei deutschen Programmen (Eurofighter-Radar, TRS-4D, Satellitensensorik). Der Burggraben aus Zulassungen und nationaler Beschaffung wird mit steigenden Etats breiter; das Ziel von 6 Mrd. € Umsatz bis 2030 und 10 Mrd. € bis 2035 ist ehrgeizig. Gegen das Modell sprechen die Abhängigkeit vom Bund und politisch stoppbare Programme (F126).",
+ "pre_mortem": [
+  "Fortschritte bei einer Waffenruhe in der Ukraine lassen die Bewertungsprämie des Sektors zusammenfallen",
+  "Kapazitätsengpässe verzögern Lieferungen, Cashflow und Marge 2027 enttäuschen bei den Jahreszahlen im Februar",
+  "Anleger tauschen den teuren Wert gegen günstigere Rüstungsaktien"
+ ],
+ "bull_bedingungen": [
+  "PEGASUS- und weitere Sensorik-Aufträge Anfang 2027",
+  "Marge 2027 über 20 % und deutlich positiver Free Cashflow",
+  "Bewertungsprämie gegenüber dem Sektor bleibt bestehen"
+ ],
+ "gegenthese": "Mit 10,4 Mrd. € Auftragsbestand, einem um 29 % steigenden Wehretat und einem Umsatzziel von 6 Mrd. € bis 2030 ist das Wachstum für Jahre sichtbar; JPMorgan (115 €) und Citi (108 €) sehen noch 15–22 % Luft. Qualitätswerte mit sicherem Wachstum sehen immer teuer aus.",
+ "kill_kriterien": [
+  "Schlusskurs über 96,70 € (52-Wochen-Hoch) mit Folgekäufen → Ausbruch, Bewertung neu prüfen",
+  "Schlusskurs unter 84,96 € (50-Tage-Linie) und dann unter 75 € (Tiefs 20.11./25.9.) → Aufwärtstrend gebrochen",
+  "Waffenstillstandsabkommen in der Ukraine",
+  "Prognoseverfehlung oder negativer Free Cashflow im Gesamtjahr 2026 (Zahlen 24.2.2027)"
+ ],
+ "bias_check": "Starke Story und gute Kursentwicklung (Recency) sowie zwei Zielerhöhungen verleiten zum Kauf; ich habe bewusst gegen die Bewertung und die Nähe zum Jahreshoch gewichtet. Andersherum ist die Gefahr, eine Qualitätsaktie ewig als „zu teuer“ abzulehnen.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Jahreszahlen 2026",
+  "titel": "Jahreszahlen 2026 – Termin laut MarketScreener, vom Unternehmen nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 53.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 3.0,
+    "ebitda_marge_pct": 18,
+    "ebitda_mio": 540,
+    "multiple": "EV/EBITDA 13",
+    "nettoschulden_mrd": 0.85,
+    "aktien_mio": 116,
+    "rechnung": "3,0 Mrd. × 18 % = 540 Mio. × 13 = 7,02 Mrd. − 0,85 Mrd. Nettoschulden = 6,17 Mrd. € / 116 Mio. ≈ 53 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Waffenstillstand oder Auftragsverzögerungen, die Sektorprämie verschwindet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 90.7,
+   "annahmen": {
+    "umsatz_2027_mrd": 3.3,
+    "ebitda_marge_pct": 19.5,
+    "ebitda_mio": 644,
+    "multiple": "EV/EBITDA 17,5 (zuvor 17)",
+    "nettoschulden_mrd": 0.75,
+    "aktien_mio": 116,
+    "rechnung": "3,3 Mrd. × 19,5 % = 644 Mio. × 17,5 = 11,27 Mrd. − 0,75 Mrd. = 10,52 Mrd. € / 116 Mio. ≈ 90,70 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Wachstum ~18 %, Bewertung normalisiert sich leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 24,
+   "kursziel": 130.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 3.5,
+    "ebitda_marge_pct": 20.5,
+    "ebitda_mio": 718,
+    "multiple": "EV/EBITDA 22",
+    "nettoschulden_mrd": 0.7,
+    "aktien_mio": 116,
+    "rechnung": "3,5 Mrd. × 20,5 % = 718 Mio. × 22 = 15,80 Mrd. − 0,7 Mrd. = 15,10 Mrd. € / 116 Mio. ≈ 130 €",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "PEGASUS und weitere Großaufträge, Marge über 20 %, die Prämie bleibt.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Deutscher TecDax-Wert, Handel in Euro auf Xetra und Tradegate (Kurse laut aktiencheck); Spread nicht geprüft, meist gering.",
+ "erwartete_haltedauer": "Kein Einstieg auf aktuellem Niveau; bei Ausführung des Limits 6–12 Monate",
+ "dividende": {
+  "hinweis": "Ausschüttungspolitik 30–40 % des bereinigten Nettogewinns (laut Q3-Zusammenfassung); Höhe für 2026 noch nicht vorgeschlagen, Rendite bei diesem Kurs voraussichtlich unter 1 % (Schätzung). Deutsche Abgeltungsteuer. Nicht in den Szenarien enthalten.",
+  "schaetzung": true,
+  "quelle": "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.boerse.de/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-Ziel-fuer-Hensoldt-auf-115-Euro-Overweight/38759827",
+   "titel": "boerse.de (dpa-AFX): JPMorgan hebt Ziel für Hensoldt auf 115 € – Overweight (8.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan zählt Hensoldt zu den Rüstungsfavoriten 2027 und sieht das Unternehmen als langfristigen strukturellen Gewinner.",
+   "gegenargument": "Keine Zahlen zur Begründung; zwei Wochen alt und im Kurs weitgehend verarbeitet."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/hensoldt-aktie-deutsche-bank-research-stuft-auf-hold-ab/70657814",
+   "titel": "ad-hoc-news: Deutsche Bank stuft Hensoldt auf Hold ab (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Christophe Menard senkt auf Halten wegen begrenzten Kurspotenzials, Ziel bleibt 100 €.",
+   "gegenargument": "Bewertungsurteil, kein operatives Problem."
+  },
+  {
+   "url": "https://www.stock-world.de/hensoldt-aktie-kursziel-klettert-von-99-auf-108-euro/",
+   "titel": "stock-world: Citigroup hebt Hensoldt-Ziel von 99 auf 108 € (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi bestätigt Kaufen und hebt das Ziel auf 108 €; nennt das Umsatzziel von 6 Mrd. € bis 2030.",
+   "gegenargument": "Börsenportal ohne Begründung der Bank; nicht über dpa-AFX bestätigt, daher nicht positiv gewertet."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/warum-steigt-hensoldt-aktie-heute-21-dezember-2026",
+   "titel": "aktiencheck: Rüstungsrally hievt Hensoldt über 92 € (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Xetra-Schluss 94,16 € (+4,4 %), getragen vom Sektor ohne eigene Meldung; Citi Kaufen 108 €.",
+   "gegenargument": "Kursbericht ohne Unternehmensnachricht; zeigt eher Sektorstimmung als Fundamentales."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/warum-faellt-hensoldt-aktie-heute-16-dezember-2026",
+   "titel": "aktiencheck: Warum fällt Hensoldt am 16.12.2026",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "−2,8 % auf 91,48 € mit dem Sektor nach Citis vorsichtigerem Branchenausblick.",
+   "gegenargument": "Nur Tagesbewegung; inzwischen mehr als aufgeholt."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/hensoldt-aktie-prognose-kurs-auf-konsens-kursziel-jpmorgan-sieht-115-euro",
+   "titel": "aktiencheck: Hensoldt-Kurs auf Konsens-Kursziel (10.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsensziel rund 94,50 € (14 Analysten), Spanne von Morgan Stanley 81 € bis JPMorgan 115 €.",
+   "gegenargument": "Konsens vom 20.11.; Ziele steigen tendenziell mit dem Kurs."
+  },
+  {
+   "url": "https://quartr.com/events/hensoldt-ag-hag-q3-2026_oq0gkunO",
+   "titel": "Quartr: Hensoldt Q3 2026 earnings summary",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "9M-Umsatz 1.863 Mio. € (+21 %), bereinigtes EBITDA 281 Mio. €, Auftragsbestand 10,4 Mrd. €, FCF 9M −104 Mio. €, Prognose ~2,8 Mrd. € Umsatz und ~19 % Marge; PEGASUS-Aufträge Anfang 2027 erwartet.",
+   "gegenargument": "Cashflow bleibt schwach, Zahlungsmittel deutlich gesunken."
+  },
+  {
+   "url": "https://de.marketscreener.com/kurs/aktie/HENSOLDT-AG-112902521/termine/",
+   "titel": "MarketScreener: Hensoldt Finanzkalender",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Jahreszahlen 2026 am 24.2.2027.",
+   "gegenargument": "Vom Unternehmen nicht bestätigt."
+  },
+  {
+   "url": "https://finanzen.net/nachricht/aktien/rheinmetall-bundeswehr-unterzeichnet-rahmenvereinbarung-fuer-artillerie-munition-16124649",
+   "titel": "finanzen.net (dpa-AFX): Neuer Bundeswehr-Rahmenvertrag – Hensoldt, Renk und TKMS uneins (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Rahmenvertrag über SMArt155-Munition für Rheinmetall/Diehl; Hensoldt zeitweise +1 % auf 90,52 €.",
+   "gegenargument": "Hensoldt ist nicht beteiligt."
+  },
+  {
+   "url": "https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878",
+   "titel": "BMVg: Verteidigungsetat 2027 beschlossen – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Verteidigungsausgaben 2027 rund 139,4 Mrd. € nach 108,2 Mrd. €.",
+   "gegenargument": "Mehr Geld heißt nicht schnellere Vergabe; Wachstum ist im Kurs vorweggenommen."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/hensoldt-erhoeht-prognose-nach-starkem-quartalsergebnis",
+   "titel": "Börsen-Zeitung: Hensoldt erhöht Prognose (5.11.2026) – aus früherer Prüfung",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "9M-Umsatz +21 %, Auftragseingang +77 %, Umsatzprognose auf ~2,8 Mrd. € angehoben.",
+   "gegenargument": "Free Cashflow 9M negativ."
+  },
+  {
+   "url": "https://www.hensoldt.net/news/hensoldt-raises-adjusted-free-cash-flow-guidance-for-2026-and-confirms-net-leverage-target",
+   "titel": "Hensoldt IR: FCF-Ziel angehoben, Verschuldungsziel bestätigt (1.6.2026) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Cash-Conversion-Ziel ~50 %, Nettoverschuldung ~1,5× EBITDA angestrebt.",
+   "gegenargument": "Hängt an Anzahlungen des Bundes."
+  },
+  {
+   "url": "https://esut.de/2026/07/meldungen/72401/folgen-fuer-hensoldt-aus-der-beendigung-des-f126-programms/",
+   "titel": "ESUT: Folgen des F126-Aus für Hensoldt – aus früherer Prüfung",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Das F126-Aus kostet einen Radarauftrag von rund 200 Mio. € ohne Wirkung auf die Prognose.",
+   "gegenargument": "Zeigt, dass politische Programmstopps Aufträge kosten können."
+  },
+  {
+   "url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-aktie-erholt-sich-weiter-rueckenwind-durch-bundeswehrauftrag-renk-und-hensoldt-im-plus-1036824429",
+   "titel": "finanzen.at: Rheinmetall erholt sich – Renk und Hensoldt im Plus (4.12.2026) – Tipp-Quelle, nicht selbst geöffnet",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Hensoldt stieg am 4.12. im Sog eines Rheinmetall-Auftrags.",
+   "gegenargument": "Kein eigener Auftrag von Hensoldt."
+  },
+  {
+   "url": "https://ms-aktuell.de/welt/rheinmetall-aktie-bundeswehrauftrag-04-12-2026/",
+   "titel": "ms-aktuell: Rheinmetall nach Bundeswehrauftrag an der DAX-Spitze – Tipp-Quelle, nicht selbst geöffnet",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Bericht über den Rheinmetall-Auftrag vom 4.12.",
+   "gegenargument": "Lokalportal ohne eigene Recherche zu Hensoldt."
+  }
+ ],
+ "negativ_suche": [
+  "Hensoldt Leerverkauf Netto-Leerverkaufsposition Bundesanzeiger Dezember 2026 OR Waffenstillstand Ukraine Rüstungsaktien fallen (22.12.)",
+  "Ukraine Waffenruhe Verhandlungen Dezember 2026 Rüstungsaktien (22.12.)",
+  "Hensoldt Auftrag gestrichen / Deutsche Bank Abstufung (über Suche 'Hensoldt Aktie Analyst Kursziel Dezember 2026', 22.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These stimmen: Verteidigungsetat 2026 laut BMVg 108,2 Mrd. € (2027: 139,4 Mrd. €), Hensoldt im Jahresvergleich +28 % (Dashboard) und deutlich stärker als Rheinmetall und Renk; der Anstieg am 4.12. folgte einem Rheinmetall-Auftrag, nicht einem eigenen. Auch das genannte Risiko trifft zu (KGV inzwischen 68; am 16.12. −2,8 % mit dem Sektor). Die These belegt gute Geschäfte, aber keinen günstigen Einstieg."
+ },
+ "datenluecken": [
+  "Nettoschulden zum 30.9.2026 (nur Zahlungsmittel 593 Mio. € bekannt)",
+  "Aktuelle Leerverkaufsquote",
+  "Citi-Zielerhöhung nur über Börsenportale",
+  "Details der Mittelfristziele (6 Mrd. € 2030) aus Primärquelle",
+  "Waffenruhe-Meldung (dpa-Roundup) nicht gelesen"
+ ],
+ "selbstkritik": "Base-Multiple leicht angehoben (17,5 statt 17), weil mehrere Banken ihre Ziele erhöht haben – Gefahr, dem Kurs hinterherzulaufen. Nettoschulden (0,7–0,85 Mrd. €) sind aus dem Verschuldungsziel geschätzt, nicht aus der Bilanz. Das Urteil hängt stark am angesetzten Multiple; bei einem Multiple von 20 läge das Base-Ziel schon über dem heutigen Kurs."
+}

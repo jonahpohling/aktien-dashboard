@@ -1,0 +1,256 @@
+{
+ "symbol": "PLTR",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht zum heutigen Kurs: Palantir wächst fast doppelt so schnell wie vor einem Jahr und verdient hervorragend, aber die Aktie steht knapp unter ihrem Rekordhoch und kostet rund das 37-Fache des für 2027 erwarteten Umsatzes – ein Kauf lohnt sich erst nach einem deutlichen Rücksetzer.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 21.12.: 207,04 $, 31 % über der steigenden 200-Tage-Linie (158,11 $) und über der 50-Tage-Linie (180,52 $), die ihrerseits über der 200-Tage-Linie liegt. Starke relative Stärke: 3 Monate +19 %, 6 Monate +62 %, deutlich besser als der KI-Sektor im Dashboard. Abzüge: Der Kurs ist nach dem Tief vom 20.11. (143,49 $) in vier Wochen um 44 % gestiegen und steht knapp unter dem Rekord von 209–213 $; die Wochentiefs sind nicht durchgehend steigend (167 $ im September, 143 $ im November). Kaufen in eine so steile Bewegung birgt Rückschlagrisiko.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "begruendung": "KGV 146 und Forward-KGV 90 (Dashboard) gegenüber einem Sektor-Median von 43 bzw. 20. Unternehmenswert rund 488 Mrd. $ (Börsenwert 499 Mrd. $ minus 10,6 Mrd. $ Barmittel und Wertpapiere laut 10-Q) – das sind etwa 57-mal der Umsatz 2026 (Ausblick 8,53 Mrd. $) und rund 37-mal der für 2027 erwartete Umsatz von etwa 13,2 Mrd. $ (TIKR). Grobe Rückrechnung (Schätzung): Selbst wenn der Umsatz bis 2031 auf rund 45 Mrd. $ steigt (gut 40 % pro Jahr) und die Nettomarge 45 % erreicht, ergäben sich bei einem End-KGV von 30 nur etwa 600 Mrd. $ Börsenwert – kaum mehr als heute. Der Kurs nimmt also mehrere Jahre Spitzenwachstum vorweg. Positiv: Die 'Rule of 40' (Wachstum plus Marge, Faustregel für Software) liegt bei 158 und damit extrem hoch.",
+   "quellen": [
+    "https://investors.palantir.com/files/2026 Q3 PLTR 10-Q.pdf",
+    "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/",
+    "https://www.tikr.com/blog/peter-thiel-bought-122-million-of-palantir-in-november-i-have-bad-news-for-anyone-celebrating"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 17,
+   "begruendung": "Laut 10-Q zum Q3 (bis 30.9.): Umsatz 2,31 Mrd. $ (+96 %), Nettogewinn 1,13 Mrd. $ (49 % Nettomarge), 9-Monats-Cashflow aus dem Geschäft 3,32 Mrd. $, keine Finanzschulden, 10,6 Mrd. $ Barmittel und Wertpapiere. Kein Kunde über 10 % des Umsatzes. US-Firmenkundengeschäft (984 Mio. $, +148 %) erstmals größer als das US-Behördengeschäft. Abzüge: aktienbasierte Vergütung 319 Mio. $ im Quartal (knapp 14 % des Umsatzes, +85 % zum Vorjahr); die verwässerte Aktienzahl blieb mit 2,574 Mrd. zwar praktisch konstant zum Vorjahr, ist aber seit 2021 um rund ein Drittel gestiegen (TIKR), und Rückkäufe finden kaum statt (1,5 Mio. $ in neun Monaten).",
+   "quellen": [
+    "https://investors.palantir.com/files/2026 Q3 PLTR 10-Q.pdf",
+    "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 8,
+   "begruendung": "Ausblick 2026 zum dritten Mal angehoben (Umsatz 8,53 Mrd. $, +91 %; Q4-Ausblick 2,65 Mrd. $ über der damaligen Erwartung von 2,46 Mrd. $). Gewinnschätzung 2027 stieg nach den Q3-Zahlen von 2,35 auf 2,57 $ je Aktie (TIKR, Stand 15.12.). Insider gemischt: Verwaltungsrat Peter Thiel kaufte am 20.11. für rund 122 Mio. $ zu etwa 144 $ (Form 4, nach Handelsplan vom 19.08.); CEO Karp (rund 75 Mio. $, überwiegend für Steuern auf zugeteilte Aktien) und Technikchef Sankar (rund 143 Mio. $ im Nov./Dez., Handelsplan) verkauften. Im Dezember mehrere positive Analystenstimmen (JPMorgan Favorit 2027, Citi, Goldman 235 $, Bernstein 274 $), aber Mizuho senkte das Ziel auf 230 $; Konsensziel 228 $ bei Spanne 130–274 $ (Benzinga, 21.12.). Leerverkaufsquote nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001321655/000121106026000012/form4-11252026_011156.xml",
+    "https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/",
+    "https://www.tikr.com/blog/peter-thiel-bought-122-million-of-palantir-in-november-i-have-bad-news-for-anyone-celebrating",
+    "https://www.benzinga.com/markets/tech/26/12/64333783/palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Höchstbewertete Wachstumsaktien reagieren am stärksten auf Zinsen; laut Reuters preist der Markt für den 27.01. eine Zinserhöhung der Fed mit rund 83 % ein (termine.json), nach US-Inflation von 3,7 %. KI-Software ist ein überfüllter Handel; am 20.11. fiel die Aktie in einem breiten Ausverkauf um 6,6 % an einem Tag. Rund 41 % des Umsatzes kommen von US-Behörden (953 Mio. $ von 2,31 Mrd. $) – Haushaltsstreit oder Prioritätenwechsel treffen direkt. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/",
+    "https://247wallst.com/investing/2026/11/21/alex-karp-wants-to-sell-100-million-of-palantir-stock-as-it-slides/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Nächste Quartalszahlen mit Ausblick 2027 voraussichtlich Anfang Februar 2027 (Termin nicht bestätigt, Schätzung). Bis dahin kein bekanntes Ja-Nein-Ereignis; die FAA hat am 16.12. nur die Absicht einer Direktvergabe angekündigt, Betrag unbekannt. Kursreaktionen auf Zahlen und Stimmungswechsel sind bei dieser Bewertung erfahrungsgemäß groß (Schwankung zuletzt 57 % auf Jahresbasis).",
+   "quellen": [
+    "https://www.benzinga.com/markets/tech/26/12/64333783/palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Kernzahlen (Umsatz, Gewinn, aktienbasierte Vergütung, Aktienzahl, Barmittel) direkt aus dem 10-Q, Thiel-Kauf aus dem Form 4 geprüft. Ausblick über SiliconANGLE (Tier 2). Konsensschätzungen und Kursziele nur über Datenportale/Blogs (Tier 3/4); die Prognoseseite von stockanalysis.com war heute nicht abrufbar. Leerverkaufsquote und Revisionen der letzten 30 Tage fehlen.",
+   "quellen": [
+    "https://investors.palantir.com/files/2026 Q3 PLTR 10-Q.pdf",
+    "https://www.sec.gov/Archives/edgar/data/0001321655/000121106026000012/form4-11252026_011156.xml"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Palantirs Software (Ontology/AIP) wird tief in die Abläufe von Behörden und Konzernen eingebaut; das schafft hohe Wechselkosten, und der Sprung vom Pilotprojekt zum Großvertrag gelingt derzeit schnell. Das US-Firmenkundengeschäft wächst mit knapp 150 % und macht die Firma unabhängiger vom Staat. Risiken in fünf Jahren: KI-Modellanbieter und große Softwarehäuser bauen ähnliche Agenten- und Datenplattformen, das Wachstum normalisiert sich, und dann trägt die Aktie eine Bewertung, die nur bei jahrelangem Ausnahmewachstum aufgeht.",
+ "pre_mortem": [
+  "Das Wachstum verlangsamt sich im Ausblick 2027 sichtbar (z. B. unter 40 %), und die Bewertung fällt Richtung 15–20-facher Umsatz – bei unveränderten Gewinnen reicht das für −50 %",
+  "Zinserhöhungen der Fed und ein Ende der KI-Euphorie treffen die teuersten Software-Werte zuerst (wie im November, als die Aktie binnen Wochen 31 % unter das Hoch fiel)",
+  "US-Haushaltsstreit oder Kürzungen bei Behördenaufträgen bremsen das Staatsgeschäft (rund 41 % des Umsatzes)"
+ ],
+ "bull_bedingungen": [
+  "Ausblick 2027 deutlich über dem Konsens von rund 13,2 Mrd. $ Umsatz",
+  "US-Firmenkundengeschäft wächst weiter über 100 %",
+  "Zinsumfeld und KI-Stimmung bleiben freundlich, sodass der Markt weiter über 30-fachen Umsatz zahlt"
+ ],
+ "gegenthese": "Palantir wächst bei fast 50 % Nettomarge und 2 Mrd. $ Quartalsumsatz noch um 96 % – so etwas gibt es sonst kaum, und die Schätzungen steigen seit Monaten. Wer beim Forward-KGV von rund 77 nahe dem unteren Ende der Dreijahresspanne (55–130 laut TIKR) einsteigt und dazu einen Großaktionär wie Thiel im Rücken hat, kauft Qualität, die selten billig wird.",
+ "kill_kriterien": [
+  "Ausblick 2027 bei den Q4-Zahlen (voraussichtlich Anfang Februar) unter etwa 50 % Umsatzwachstum → Bewertung nicht mehr gedeckt",
+  "Schlusskurs unter 158 $ (200-Tage-Linie) → Aufwärtstrend gebrochen",
+  "Aktienbasierte Vergütung steigt über 20 % des Umsatzes oder die Aktienzahl wächst wieder um mehr als 2 % im Jahr",
+  "positiv: Rücksetzer in den Bereich 145–160 $ bei intakter Wachstumsstory → Bewertung neu prüfen"
+ ],
+ "bias_check": "Die Aktie steht nach +44 % in vier Wochen nahe am Rekord, begleitet von einer Welle positiver Analystenkommentare – klassischer Recency- und Story-Effekt. Thiels Kauf erfolgte nach einem Plan von August und zu rund 144 $, also weit unter dem heutigen Kurs; er ist kein Signal für einen Einstieg bei 207 $. Umgekehrt darf die hohe Bewertung nicht dazu verleiten, das tatsächlich außergewöhnliche Wachstum kleinzureden.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-01",
+  "typ": "Quartalszahlen",
+  "titel": "Palantir: Zahlen zum 4. Quartal 2026 und Ausblick 2027 (Termin geschätzt, Anfang Februar laut TIKR)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 93.5,
+   "annahmen": {
+    "umsatz": "Umsatz in 12 Monaten vorausschauend (2028e) 16,5 Mrd. $ statt rund 18,5 Mrd. $; Wachstum fällt unter 30 %",
+    "marge_pct": "bereinigte operative Marge sinkt Richtung 50 %",
+    "multiple": "EV/Umsatz 14 (Wachstumswerte mit ~30 % Wachstum)",
+    "nettoverschuldung": "Netto-Cash ca. 12 Mrd. $ (10,6 Mrd. $ laut 10-Q plus Cashflow)",
+    "verwaesserung": "verwässerte Aktien 2,6 Mrd. (heute 2,574 Mrd., +1 %)",
+    "rechnung": "16,5 × 14 = 231 + 12 = 243 Mrd. $ ÷ 2,6 Mrd. ≈ 93,5 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Schwacher Ausblick 2027, steigende Zinsen und Ende der KI-Euphorie drücken die Bewertung auf ein Niveau wie bei anderen schnell wachsenden Softwarefirmen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 197,
+   "annahmen": {
+    "umsatz": "2028e 18,5 Mrd. $ (rund +40 % auf den Konsens 2027 von ca. 13,2 Mrd. $ laut TIKR)",
+    "marge_pct": "bereinigte operative Marge um 60 %",
+    "multiple": "EV/Umsatz 27 (heute rund 26 auf 2028e bzw. 37 auf 2027e)",
+    "nettoverschuldung": "Netto-Cash ca. 13 Mrd. $",
+    "verwaesserung": "2,6 Mrd. verwässerte Aktien",
+    "rechnung": "18,5 × 27 = 499,5 + 13 = 512,5 Mrd. $ ÷ 2,6 Mrd. ≈ 197 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Wachstum bleibt stark, normalisiert sich aber; der Markt zahlt in einem Jahr etwas weniger pro Umsatzdollar als heute.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 278,
+   "annahmen": {
+    "umsatz": "2028e 21,5 Mrd. $ (Ausblick 2027 klar über Konsens, Wachstum bleibt über 60 %)",
+    "marge_pct": "bereinigte operative Marge über 60 %",
+    "multiple": "EV/Umsatz 33",
+    "nettoverschuldung": "Netto-Cash ca. 14 Mrd. $",
+    "verwaesserung": "2,6 Mrd. verwässerte Aktien",
+    "rechnung": "21,5 × 33 = 709,5 + 14 = 723,5 Mrd. $ ÷ 2,6 Mrd. ≈ 278 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Firmenkundengeschäft wächst weiter dreistellig, große Behördenverträge (z. B. FAA) kommen hinzu, KI-Stimmung bleibt freundlich.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://investors.palantir.com/files/2026 Q3 PLTR 10-Q.pdf",
+   "titel": "Palantir Form 10-Q, Quartal bis 30.09.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 2,31 Mrd. $, Nettogewinn 1,13 Mrd. $, EPS 0,44 $; aktienbasierte Vergütung 319 Mio. $ im Quartal; verwässerte Aktien 2,574 Mrd. (Vorjahr 2,571 Mrd.); 10,6 Mrd. $ Barmittel und Wertpapiere, keine Finanzschulden; kein Kunde über 10 % des Umsatzes.",
+   "gegenargument": "Seit Anfang November bekannt; die konstante Aktienzahl im Jahresvergleich verdeckt, dass die Vergütung in Aktien stark steigt."
+  },
+  {
+   "url": "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/",
+   "titel": "SiliconANGLE: Palantir übertrifft Q3-Erwartungen (02.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Ausblick 2026 auf 8,53 Mrd. $ Umsatz (+91 %) angehoben, Q4-Ausblick 2,65 Mrd. $ deutlich über Erwartung; US-Firmenkunden +148 %; bereinigter freier Cashflow 2026 4,8–5,0 Mrd. $.",
+   "gegenargument": "Ausblick ist eine Unternehmensaussage; der Gesamtvertragswert stieg im Q3 nur um 6 %, was auf eine Abkühlung beim Neugeschäft hindeuten könnte."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000121106026000012/form4-11252026_011156.xml",
+   "titel": "SEC Form 4: Peter Thiel, Kauf vom 20.11.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Thiel kaufte über eine Gesellschaft 850.100 Aktien zu rund 143–145 $ (rund 122 Mio. $), nach einem Handelsplan vom 19.08.2026.",
+   "gegenargument": "Der Kauf war Monate vorher geplant und für Thiels Gesamtbestand (rund 69 Mio. Aktien) klein; er sagt wenig über den heutigen, 44 % höheren Kurs."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/",
+   "titel": "24/7 Wall St.: Thiel kauft, Sankar verkauft (04.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Technikchef Sankar verkaufte im November/Dezember rund 143 Mio. $ nach Handelsplan bzw. für Steuern; CEO Karp rund 75 Mio. $ überwiegend zur Steuerdeckung.",
+   "gegenargument": "Verkäufe nach Plan und für Steuern sind bei hoch vergüteten Managern üblich und kein starkes Warnsignal; Zahlen nur teilweise mit Form 4 abgeglichen."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/11/21/alex-karp-wants-to-sell-100-million-of-palantir-stock-as-it-slides/",
+   "titel": "24/7 Wall St.: Karp meldet geplante Verkäufe über rund 100 Mio. $ an (21.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Karp reichte Form-144-Meldungen für bis zu 675.000 Aktien ein; die Aktie fiel am 20.11. in einem breiten Ausverkauf um 6,6 % auf 143,49 $ bei 204-fachem Gewinn.",
+   "gegenargument": "Form 144 ist nur eine Absichtserklärung; tatsächlich verkauft wurden laut späterem Bericht rund 75 Mio. $."
+  },
+  {
+   "url": "https://www.tikr.com/blog/peter-thiel-bought-122-million-of-palantir-in-november-i-have-bad-news-for-anyone-celebrating",
+   "titel": "TIKR: Bewertung nach Thiels Kauf (08./15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsens 2027: rund 13,2 Mrd. $ Umsatz (+54 %) und 2,57 $ bereinigter Gewinn je Aktie (vor den Q3-Zahlen 2,35 $); Forward-KGV 77 bei 55–130 in drei Jahren; aktienbasierte Vergütung +85 %.",
+   "gegenargument": "Konsensdaten aus einem Datenportal-Blog, nicht in der Originaldatenbank geprüft; Forward-KGV auf bereinigten Gewinn wirkt günstiger als das KGV nach US-Regeln."
+  },
+  {
+   "url": "https://www.benzinga.com/markets/tech/26/12/64333783/palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand",
+   "titel": "Benzinga: Palantir nahe 52-Wochen-Hoch nach FAA-Meldung (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "FAA kündigte am 16.12. die Absicht einer Direktvergabe an Palantir an (ohne Betrag); Konsensziel 228 $ (Spanne 130–274 $), Mizuho senkt Ziel auf 230 $.",
+   "gegenargument": "Absichtserklärung ohne Betrag und ohne finalen Vertrag; Analystenziele laufen dem Kurs meist hinterher."
+  },
+  {
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354711-palantir-nears-record-analysts-bullish-ai-monetization-tradingkey",
+   "titel": "TradingKey: Palantir nahe Rekord, Analysten optimistisch (18.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Zählt Kursziele von Goldman (235 $), JPMorgan (262 $) und Bernstein (274 $) auf und nennt Beispiele für schnell wachsende Kundenverträge.",
+   "gegenargument": "Maschinell übersetzte Meinungsseite ohne Risiken; fließt nicht positiv ins Urteil ein."
+  }
+ ],
+ "negativ_suche": [
+  "Palantir short seller overvalued downgrade lawsuit stock-based compensation dilution 2026 (22.12.; nur ältere Citron/Burry- und Jefferies-Treffer aus 2025, kein neuer Leerverkäufer-Bericht gefunden)",
+  "Palantir downgrade underperform sell rating December 2026 valuation (22.12.; keine neue Herabstufung im Dezember gefunden, niedrigstes Kursziel 130 $ laut Benzinga)",
+  "Palantir insider selling Karp Form 4 December 2026 shares sold (22.12.)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "datenluecken": [
+  "Leerverkaufsquote und Days-to-Cover",
+  "Revisionen der Schätzungen der letzten 30 Tage aus einer Originaldatenbank (stockanalysis-Prognoseseite heute nicht abrufbar)",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Umfang und Wert des angekündigten FAA-Auftrags",
+  "Klageverfahren Cupat (Berufung beim Tenth Circuit, Anhörung März 2026) – Ausgang offen, laut 10-Q nicht wesentlich"
+ ],
+ "selbstkritik": "Erstprüfung. Die Szenarien hängen stark am gewählten Umsatzmultiple; schon 5 Punkte mehr oder weniger verschieben das Kursziel um rund 35 $. Mein Basis-Multiple (27-facher Umsatz) ist eine Annahme, keine Marktregel – Palantir wurde in den letzten Jahren meist deutlich höher bewertet, als jede klassische Rechnung rechtfertigt, und wer darauf gewettet hat, lag falsch. Der Abschlag im Basisfall bildet also auch mein eigenes Bewertungsurteil ab. Kurzfristige Stimmungsdaten (Leerverkäufe, Optionen) habe ich nicht geprüft.",
+ "handelbarkeit": "Nasdaq-Standardwert; in Deutschland auf Xetra, Tradegate und Lang & Schwarz in EUR sehr liquide gehandelt (Spread nicht einzeln geprüft, typischerweise gering). Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate"
+}

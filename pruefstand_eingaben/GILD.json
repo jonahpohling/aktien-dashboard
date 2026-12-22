@@ -3,11 +3,11 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Höchstens eine halbe Position: Gilead ist solide und nach dem Rückgang fair bewertet. Spätestens am 23.12. wird die Entscheidung der US-Behörde FDA über die Krebs-Zelltherapie Anito-cel erwartet; bis heute Morgen war keine Entscheidung zu finden.",
+ "urteil_kurz": "Höchstens eine halbe Position: Gilead ist solide und nach dem Rückgang fair bewertet. Morgen (23.12.) läuft die Frist der US-Behörde FDA für die Krebs-Zelltherapie Anito-cel ab; bis heute Morgen war keine Entscheidung zu finden.",
  "teilscores": {
   "p1_trend": {
    "punkte": 7,
-   "begruendung": "Schluss 18.12.: 156,56 $ (+1,3 % zum Vortag), 8,7 % über der steigenden 200-Tage-Linie (144,07 $, Steigung +1,8 %), aber 5 % unter der 50-Tage-Linie (164,89 $). Wochentiefs steigen noch, Tagestiefs nicht; die nächste Unterstützung ist das 20-Tage-Tief 154,43 $, danach die Zone 142,92–144,74 $. Langfristig Aufwärtstrend, kurzfristig Korrektur seit dem Hoch Anfang Dezember (178,29 $).",
+   "begruendung": "Schluss 21.12.: 155,66 $ (−0,6 %), 8,0 % über der steigenden 200-Tage-Linie (144,12 $, Steigung +1,8 %), aber 5,6 % unter der 50-Tage-Linie (164,98 $). Wochentiefs steigen noch, Tagestiefs nicht; die nächste Unterstützung ist das 20-Tage-Tief 154,43 $ (nur 0,8 % entfernt), danach die Zone 142,92–144,74 $. Langfristig Aufwärtstrend, kurzfristig Korrektur seit dem Hoch Anfang Dezember (178,29 $). Schwankung 29,5 % im Jahr, etwas über dem Jahresmittel (25 %). Unverändert 7.",
    "quellen": [],
    "max": 15
   },
@@ -33,8 +33,9 @@
   },
   "p4_revisionen_news": {
    "punkte": 6,
-   "begruendung": "Neu gemessen: Konsens-EPS 2027 in 90 Tagen von 9,89 auf 10,13 $ gestiegen, in den letzten 30 Tagen stabil (10,15 → 10,13); 20 Anhebungen gegen 4 Senkungen in 30 Tagen (Yahoo, 18.12.). Die 26 Senkungen für 2026 spiegeln die Übernahme-Sonderkosten, nicht das laufende Geschäft. Morgan Stanley hob das Ziel am 15.12. von 183 auf 198 $ (Overweight; nur über MarketBeat-Syndikat, Tier 4); Konsens 23 Kaufen / 5 Halten, Durchschnittsziel 174,85 $. Dagegen: Wells Fargo am 2.12. auf Equal Weight, Insiderverkäufe von 409.594 Aktien (rund 70,7 Mio. $) im Quartal, darunter Finanzchef Dickinson am 1.12. und Mercier am 15.12. (3.000 Aktien, beide 10b5-1-Plan), gespaltene Analystenreaktion auf die Anito-cel-Daten (Fierce, 14.12.). +1 Punkt, weil die Revisionen jetzt belegt statt unbekannt sind.",
+   "begruendung": "Seit gestern nur eine kleine Meldung: Gilead zahlte 80 Mio. $, um ein frühes Krebsprogramm von Tentarix zu übernehmen (Abschluss 17.12., gemeldet 21.12.; Investing.com) – für einen Konzern mit rund 194 Mrd. $ Börsenwert unwesentlich. Sonst unverändert: Konsens-EPS 2027 in 90 Tagen von 9,89 auf 10,13 $ gestiegen, in 30 Tagen stabil; 20 Anhebungen gegen 4 Senkungen (Yahoo, 18.12.). Morgan Stanley Ziel 198 $ (15.12., nur Syndikat). Dagegen Wells Fargo auf Equal Weight (2.12.), Insiderverkäufe im Quartal (planmäßig), gespaltene Analystenreaktion auf die Anito-cel-Daten (Fierce, 14.12.). Unverändert 6.",
    "quellen": [
+    "https://www.investing.com/news/company-news/gilead-pays-80m-to-acquire-tentarix-oncology-program-93CH-5098230",
     "https://finance.yahoo.com/quote/gild/analysis",
     "https://www.dailypolitical.com/2026/12/17/gilead-sciences-nasdaqgild-price-target-raised-to-198-00.html",
     "https://www.investing.com/news/insider-trading-news/gilead-sciences-officer-sells-472828-in-company-stock-93CH-5091715",
@@ -51,20 +52,25 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Binäres Ereignis in 2 Handelstagen: FDA-Frist für Anito-cel am 23.12. (Termin von Gilead genannt); die Behörde kann jederzeit früher entscheiden. Suche am 21.12.: keine Zulassung, keine Ablehnung und kein Hinweis auf eine Verschiebung gefunden. Marktschätzungen: Prognosemarkt Kalshi rund 85–88 % für eine Zulassung bis 31.12. (Umsatz nur rund 4.500 $, daher schwaches Signal), BPIQ (25.11.) 70–80 % Zulassung, 10–20 % Ablehnung mit geschätzt −2 bis −4 % Kursreaktion. Grundlage ist eine einarmige Phase-2-Studie (117 Patienten, Ansprechrate 96 %). Danach Jahreszahlen und Prognose 2027 im Februar sowie FDA-Entscheidung zur wöchentlichen Lenacapavir-Pille Anfang Februar.",
+   "begruendung": "Binäres Ereignis morgen: FDA-Frist für Anito-cel am 23.12. (von Gilead genannt; Investing.com-Wochenvorschau 20.12.). Suche am 22.12.: keine Zulassung, keine Ablehnung, keine Verschiebung; die Pressemitteilungsliste von Kite endet mit den Studiendaten vom 12.12. Kein Beratungsgremium angesetzt (TrialFriend 15.12.). Schätzungen: NextConsensus 75 % Zulassung bis zur Frist (Stand 15.10., Aktualisierung 19.12. ohne Änderung; nennt eine Inspektion vor Zulassung und den Eigentümerwechsel während der Prüfung als Risiken), Kalshi rund 85–88 % (geringer Umsatz), BPIQ 70–80 % mit −2 bis −4 % Kursreaktion bei Ablehnung. Grundlage ist eine einarmige Studie (117 Patienten, Ansprechrate 96 %, ein Todesfall durch Zytokinsturm). Aktiencheck nennt die Entscheidung für Gilead ‚nicht alles oder nichts‘. Danach Jahreszahlen und Prognose 2027 im Februar. Unverändert 3.",
    "quellen": [
+    "https://www.kitepharma.com/news/press-releases",
+    "https://nextconsensus.com/forecast/ff-030/",
+    "https://www.trialfriend.com/blog/anito-cel-vs-carvykti-abecma-myeloma-car-t-fda-december-23",
+    "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-161808933.html",
+    "https://aktiencheck.de/en/artikel/fda-entscheidungen-der-woche-21-12-2026",
     "https://www.sec.gov/Archives/edgar/data/882095/000110465926018314/tm267044d1_ex99-1.htm",
     "https://kalshi.com/markets/kxanitocabtagene/anitocabtagene/kxanitocabtagene-27",
     "https://www.bpiq.com/post/bpiq-ai-s-odds-and-stock-move-estimates-for-december-2026-pdufas-1",
-    "https://finance.yahoo.com/healthcare/articles/dates-could-move-gilead-stock-120132260.html",
-    "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"
+    "https://finance.yahoo.com/healthcare/articles/dates-could-move-gilead-stock-120132260.html"
    ],
    "max": 10
   },
   "p7_datenlage": {
    "punkte": 10,
-   "begruendung": "Quartalszahlen und Übernahmebedingungen aus SEC-Dokumenten (Tier 1), Anito-cel-Daten aus Fierce Biotech (Tier 2). Verbessert: aktuelle Konsens- und Revisionsdaten (Yahoo, 18.12.) und eine Schätzung der Nettoverschuldung (MarketScreener) schließen zwei Lücken, beide nur Tier 3. Schwach bleiben: Kursziele aus Syndikats- und automatisch erstellten Quellen, Zulassungschancen nur aus Prognosemarkt und Blog. Lücke: Short-Interest.",
+   "begruendung": "Quartalszahlen und Übernahmebedingungen aus SEC-Dokumenten (Tier 1), Anito-cel-Daten aus Fierce Biotech (Tier 2), Stand der Zulassung über die Kite-Pressemitteilungsliste (Tier 1, heute). Konsens und Revisionen nur Yahoo (Tier 3, 18.12.), Nettoverschuldung nur MarketScreener-Schätzung. Zulassungschancen nur aus Prognosemärkten und Blogs (Tier 4). Lücke: Short-Interest. Unverändert 10.",
    "quellen": [
+    "https://www.kitepharma.com/news/press-releases",
     "https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000037/exhibit991earningspressrel.htm",
     "https://finance.yahoo.com/quote/gild/analysis",
     "https://www.fiercebiotech.com/biotech/gileads-car-t-data-divide-analysts-carvykti-showdown-looms"
@@ -89,9 +95,9 @@
   "Ablehnung (Complete Response Letter) oder Verschiebung der FDA-Entscheidung zu Anito-cel am 23.12.",
   "Schlusskurs unter 142,90 $ (Wochentief 11.9. und unter der 200-Tage-Linie) → langfristiger Trend gebrochen",
   "Prognose 2027 mit bereinigtem EPS unter 9,50 $ in der Mitte (eigene Schwelle)",
-  "Positiv-Kipp: Zulassung plus Schlusskurs über 165 $ (50-Tage-Linie) → Urteil neu prüfen"
+  "Positiv-Kipp: Zulassung mit Etikett ohne Zusatzauflagen plus Schlusskurs über 165 $ (50-Tage-Linie) → Urteil neu prüfen"
  ],
- "bias_check": "Der Rückgang nach dem Hoch verführt zum ‚Schnäppchen‘-Denken; ich habe keinen harten Grund für ihn gefunden, aber auch keinen Beleg für Übertreibung. Hohe Zulassungschancen aus Prognosemarkt und Blog sind schwache Quellen und zählen nicht positiv.",
+ "bias_check": "Der Rückgang seit dem Hoch verführt zum ‚Schnäppchen‘-Denken; ich habe keinen harten Grund für ihn gefunden, aber auch keinen Beleg für Übertreibung. Hohe Zulassungschancen aus Prognosemärkten und Blogs sind schwache Quellen und zählen nicht positiv. Dass seit gestern nichts Neues kam, ist kein Grund, die Punkte zu ändern – ich habe bewusst nichts ‚aufgefrischt‘.",
  "naechstes_ereignis": {
   "datum": "2026-12-23",
   "typ": "Politik",
@@ -149,6 +155,66 @@
  ],
  "kalibrierung_begruendung": null,
  "quellenbewertung": [
+  {
+   "url": "https://www.kitepharma.com/news/press-releases",
+   "titel": "Kite (Gilead): Liste der Pressemitteilungen (abgerufen 22.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Letzte Mitteilung zu Anito-cel sind die Studiendaten vom 12.12.; keine Zulassungs- oder Ablehnungsmeldung.",
+   "gegenargument": "Abrufzeitpunkt der Seite nicht sicher; dass keine Meldung dasteht, beweist nicht, dass die FDA nicht entschieden hat."
+  },
+  {
+   "url": "https://www.investing.com/news/company-news/gilead-pays-80m-to-acquire-tentarix-oncology-program-93CH-5098230",
+   "titel": "Investing.com: Gilead pays $80M to acquire Tentarix oncology program (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Gilead übt eine Option aus und übernimmt für einmalig 80 Mio. $ ein frühes Immunonkologie-Programm von Tentarix.",
+   "gegenargument": "Programm im frühesten Stadium; für den Unternehmenswert unwesentlich."
+  },
+  {
+   "url": "https://www.trialfriend.com/blog/anito-cel-vs-carvykti-abecma-myeloma-car-t-fda-december-23",
+   "titel": "TrialFriend: Anito-cel vs Carvykti vs Abecma (aktualisiert 15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein Beratungsgremium, keine Fristverlängerung angekündigt; Zytokinsturm bei 85 %, ein Todesfall, keine Parkinson-artigen Nebenwirkungen; Etikett und Preis offen.",
+   "gegenargument": "Patientenportal ohne eigene Recherche; Vergleiche zwischen Studien sind nicht direkt zulässig."
+  },
+  {
+   "url": "https://nextconsensus.com/forecast/ff-030/",
+   "titel": "NextConsensus: Prognose FF-030 Zulassung Anito-cel (Stand 15.10., Schnappschuss 19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "75 % Zulassung bis zur Frist; Risiken: einarmige Studie, Inspektion vor Zulassung, Eigentümerwechsel während der Prüfung.",
+   "gegenargument": "Ein-Personen-Prognose mit neuer Methode, zwei Monate alt; nur Plausibilitätscheck."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-161808933.html",
+   "titel": "Yahoo/Investing.com: Stocks to watch in the week ahead, 21.–25.12.2026 (20.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "FDA-Frist für Anito-cel am Mittwoch (23.12.); 69 % der Patienten nach 18 Monaten ohne Fortschreiten.",
+   "gegenargument": "Termin stammt letztlich aus Firmenangaben; keine Einschätzung der Chancen."
+  },
   {
    "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures",
    "titel": "Gilead: Anito-cel shows durable disease control (11.12.2026) – nur Suchauszug, Text nicht gelesen",
@@ -295,6 +361,9 @@
   }
  ],
  "negativ_suche": [
+  "Gilead anito-cel \"complete response letter\" OR delay OR label OR REMS OR downgrade OR lawsuit December 2026 (22.12.; keine Ablehnung, keine Verschiebung, keine neue Herabstufung)",
+  "\"Gilead Kite anitocabtagene autoleucel FDA approves\" (22.12.; keine Entscheidung gefunden)",
+  "\"Gilead stock news December 21 2026\" (22.12.; nur Tentarix-Kauf)",
   "Gilead anito-cel FDA approval OR \"complete response letter\" OR lawsuit OR downgrade December 2026 (21.12.; weder Entscheidung noch neue Negativmeldung in den Treffern)",
   "\"FDA approves anito-cel anitocabtagene autoleucel Kite Gilead December 2026\" (21.12.; keine Entscheidung gefunden)",
   "Gilead downgrade OR lawsuit OR \"class action\" OR \"guidance cut\" OR \"complete response letter\" anito-cel (20.12.; seither kein Handel)",
@@ -302,15 +371,16 @@
  ],
  "tipp_pruefung": null,
  "dividende": {
-  "hinweis": "Quartalsdividende 0,82 $ (Zahlung 30.12.2026 laut Q3-Mitteilung), beim Kurs 156,56 $ rund 2,1 % im Jahr. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
+  "hinweis": "Quartalsdividende 0,82 $ (Zahlung 30.12.2026 laut Q3-Mitteilung), beim Kurs 155,66 $ rund 2,1 % im Jahr. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
  },
- "selbstkritik": "Seit gestern keine neue Tatsache gefunden; alle Teilpunkte unverändert (56). Heute gab es nur eine Suche nach der FDA-Entscheidung, die übrigen Fakten stammen vom 20.12. Korrigiert habe ich das Base-Szenario (161,70 → 164,20 $), weil die Gewinnannahme dem gestiegenen Konsens nicht gefolgt war. Der gewichtete Wert liegt knapp über dem Kurs; ein echter Abschlag fehlt. Ein belastbarer bereinigter Gewinnkonsens für 2028 fehlt weiter. Die FDA kann die Entscheidung jederzeit vor dem 23.12. veröffentlichen – vor jeder Order prüfen.",
+ "selbstkritik": "Seit gestern keine kursrelevante Tatsache: Kurs −0,6 %, ein kleiner Zukauf (80 Mio. $), weiter keine FDA-Entscheidung. Alle Teilpunkte und Szenarien unverändert (56). Die FDA kann heute oder morgen entscheiden – vor jeder Order prüfen. Ein belastbarer bereinigter Gewinnkonsens für 2028 fehlt weiter; die Zulassungschance beruht nur auf schwachen Quellen.",
  "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
  "erwartete_haltedauer": "6–12 Monate (Schätzung)",
  "datenluecken": [
   "Short-Interest",
   "Nettoverschuldung aus Primärquelle",
   "bereinigter Gewinnkonsens 2028",
-  "belastbare Zulassungswahrscheinlichkeit"
+  "belastbare Zulassungswahrscheinlichkeit",
+  "FDA-Entscheidung (erst nach dieser Prüfung)"
  ]
 }

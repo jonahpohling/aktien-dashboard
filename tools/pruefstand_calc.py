@@ -673,7 +673,7 @@ def finalize(data, eingaben, heute):
             "signal_alt": signal(b["technik"].get("abstand_ma200_pct")),
             "teilscores": ts, "ko_kriterien": ko, "langfrist": e.get("langfrist"),
             "pre_mortem": e.get("pre_mortem") or [], "bull_bedingungen": e.get("bull_bedingungen") or [],
-            "gegenthese": e.get("gegenthese"), "kill_kriterien": e.get("kill_kriterien") or [],
+            "gegenthese": e.get("gegenthese"), "kill_kriterien": e.get("kill_kriterien") or [], "ko_urteil": e.get("ko_urteil"),
             "bias_check": e.get("bias_check"), "naechstes_ereignis": ev, "warnchips": warn,
             "risikoklasse": e.get("risikoklasse"), "revisionen": e.get("revisionen"),
             "verwaesserungsrisiko": e.get("verwaesserungsrisiko", False),

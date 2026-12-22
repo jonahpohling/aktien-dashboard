@@ -1,0 +1,278 @@
+{
+ "symbol": "AGLT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Die Aktie stieg in drei Tagen um 57 % auf 16,17 $, ohne neue Firmenzahlen – Morgan Stanley hat Agility nur in eine Liste von 100 Humanoid-Robotern aufgenommen, keine Kaufempfehlung. Ein Großaktionär hat am 17.12. verkauft, und hält der Kurs über 12 $, dürfen Altaktionäre wohl schon ab etwa 8. Januar zwei Drittel aller Aktien verkaufen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 21.12.: 16,17 $ (+19,9 % am Tag, +57 % in drei Tagen, rund +80 % im Dezember laut Benzinga), höchster Schluss seit Börsenstart am 5.11. Die Tagestiefs steigen (5,39 → 10,28 $), aber der Kurs liegt 71 % über der 50-Tage-Linie (9,43 $) – extrem überdehnt, Benzinga nennt die Lage überkauft. Erst 61 Tageskurse, keine echte 200-Tage-Linie; Schwankung 130 % im Jahr. Nächste Haltemarken laut Benzinga 13,49 $ (Schluss 18.12.) und 12 $.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+    "https://www.insidermonkey.com/news/whats-behind-agility-robotics-aglt-eye-popping-57-rally-in-just-3-days-1880302/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 1,
+   "begruendung": "242,1 Mio. Aktien (SEC-Prospekt) × 16,17 $ ≈ 3,9 Mrd. $ Börsenwert; minus geschätzt rund 375 Mio. $ Cash ≈ 3,5 Mrd. $ Unternehmenswert. Umsatz 2026 laut Finanzchef „vernachlässigbar“, Analysten erwarten für 2027 rund 12,6 Mio. $ (frühere Prüfung) – also rund das 280-Fache. Der Kurs liegt über allen Analystenzielen (Citi und BTIG je 12 $, Durchschnitt 11,67 $ laut Benzinga). Seit dem 18.12. stieg der Preis um 20 %, die Substanz nicht.",
+   "quellen": [
+    "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "begruendung": "Laut Finanzchef rund 183 Mio. $ Ausgaben 2026 bei vernachlässigbarem Umsatz (The Robot Report, 16.12.). Cash nach der Fusion rechnerisch rund 400 Mio. $, heute geschätzt rund 375 Mio. $ → Reichweite grob 1,5–2 Jahre bei steigendem Verbrauch (Schätzung), also kein K.-o., aber Kapitalbedarf bis zur Serienreife von Digit 5 (Ende 2027) wahrscheinlich. 4,21 Mio. Optionsscheine zu 11,50 $ sind im Geld (+1,7 % Aktien, bis 48,4 Mio. $ Zufluss). Die 300 Mio. $ Bestellungen hängen an Meilensteinen und laut früherer Prüfung an einer nahestehenden Partei.",
+   "quellen": [
+    "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    "https://www.stocktitan.net/sec-filings/AGLT/s-1-churchill-capital-corp-xi-files-s-1-registration-statement-ed59117cb022.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Neu seit 18.12.: (1) Morgan Stanley hat Agility (und Unitree) in ihre „Top 100 Humanoid“-Liste aufgenommen und erwartet 2027 den Übergang von Vorführungen zu echten Einsätzen – das ist keine Analystenabdeckung, kein Rating und kein Kursziel (Benzinga, Insider Monkey). (2) Der 10-%-Aktionär DCVC verkaufte am 17.12. 400.000 Aktien zu 12,41–12,74 $ (Schnitt 12,57 $), ohne vorab festgelegten Verkaufsplan (Form 4); er hält noch rund 31,6 Mio. Aktien. Keine geänderten Umsatzschätzungen gefunden → „gemischt“.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000110465926139762/tm2632494-1_4seq1.xml",
+    "https://www.newsminimalist.com/articles/dcvc-funds-sell-dollar503-million-in-agility-robotics-shares-db5aa405"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Humanoide Roboter sind ein heißes, stimmungsgetriebenes Thema; die Morgan-Stanley-Liste zeigt das Interesse, nicht Umsätze bei Agility. Finanzstarke Konkurrenz (Tesla, Figure, Unitree/China). Als Firma ohne Gewinne sehr zinsempfindlich; dazu Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.insidermonkey.com/news/whats-behind-agility-robotics-aglt-eye-popping-57-rally-in-just-3-days-1880302/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 2,
+   "begruendung": "Jetzt im SEC-Prospekt bestätigt: Die Verkaufssperre der Altaktionäre endet nach 180 Tagen oder früher, sobald der Durchschnittskurs (VWAP) an 15 Handelstagen innerhalb von 180 Handelstagen mindestens 12 $ beträgt. Der 17.12. (Verkäufe nur zwischen 12,41 und 12,74 $), 18.12. und 21.12. zählen sehr wahrscheinlich bereits; bleibt der Kurs über 12 $, wäre Tag 15 etwa der 8.1.2027 (eigene Zählung). Bis zu 160,8 Mio. Aktien (66 % aller Aktien) sind zum Weiterverkauf registriert. Davor die CES-Premiere von Digit 5 am 6.1. – typisches „Kauf das Gerücht, verkauf die Nachricht“-Risiko.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+    "https://www.stocktitan.net/sec-filings/AGLT/s-1-churchill-capital-corp-xi-files-s-1-registration-statement-ed59117cb022.html",
+    "https://www.stocktitan.net/news/AGLT/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Sperrfrist-Regel, Aktienzahl und Großaktionärsverkauf jetzt aus SEC-Dokumenten (Tier 1). Der Grund für den Anstieg ist durch zwei Berichte belegt (Benzinga, Insider Monkey), die Morgan-Stanley-Liste selbst habe ich nicht gesehen. Aktuelles Cash und Analystenkonsens zum Umsatz sind nicht aus Primärquellen; ob die Sperrfrist-Regel für Altaktionäre (Satzung) genau gleich ist, bleibt offen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000110465926139762/tm2632494-1_4seq1.xml"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Agility hat mit Digit einen der wenigen humanoiden Roboter im zahlenden Einsatz (GXO, Schaeffler, Toyota Kanada, ab 2027 AGCO), starke Geldgeber und eine eigene Fabrik für bis zu 10.000 Roboter im Jahr. Dagegen stehen ein unerprobtes Mietmodell, finanzstarke Konkurrenz, hoher Kapitalbedarf bis zur Serienreife von Digit 5 (Ende 2027) und ein Großauftrag, der an Meilensteinen hängt. In fünf Jahren entscheidet, ob aus 40 Interessenten Serienaufträge mit Gewinn werden.",
+ "pre_mortem": [
+  "Die Verkaufssperre endet Anfang Januar vorzeitig, Altaktionäre und Sponsor verkaufen in die Euphorie nach der CES",
+  "Die CES-Vorführung enttäuscht oder Digit 5 verzögert sich, die bedingten Bestellungen werden kaum abgerufen",
+  "Kapitalerhöhung 2027, weil der Verbrauch mit Fertigungsstart deutlich steigt"
+ ],
+ "bull_bedingungen": [
+  "Digit 5 überzeugt auf der CES und startet im 1. Halbjahr 2027 pünktlich bei Kunden",
+  "Unabhängige Großkunden bestellen fest; Umsatz 2027 deutlich über 12,6 Mio. $",
+  "Altaktionäre verkaufen nach Ende der Sperre nur zögerlich",
+  "Keine größere Kapitalerhöhung vor 2028"
+ ],
+ "gegenthese": "Agility ist der einzige reine US-Humanoiden-Wert an der Börse, und eine Großbank erwartet 2027 den Durchbruch der Branche – Knappheit und Thema können den Kurs weit über Analystenziele treiben. Wer die vorzeitige Freigabe fürchtet, übersieht, dass Großaktionäre wie Nvidia- oder Amazon-nahe Geldgeber langfristig orientiert sein können.",
+ "kill_kriterien": [
+  "Fester Auftrag eines unabhängigen Kunden mit Betrag und Liefertermin oder eine Umsatzprognose 2027 über 50 Mio. $ → Neubewertung nach oben",
+  "Vorzeitiges Ende der Verkaufssperre (voraussichtlich um den 8.1.2027) mit größeren Verkäufen von Altaktionären, oder Kapitalerhöhung → noch negativer",
+  "Schlusskurs unter 13,49 $ → Ausbruch vom 21.12. gescheitert; unter 12,00 $ → Rally gebrochen",
+  "Verschiebung von Digit 5 über das 1. Halbjahr 2027 hinaus"
+ ],
+ "bias_check": "Drei Tage mit +57 % und ein großer Bankname in der Schlagzeile erzeugen Angst, etwas zu verpassen. Ich habe geprüft, was Morgan Stanley tatsächlich getan hat (Aufnahme in eine Themenliste, kein Rating) und den Score deshalb nicht erhöht; den Großaktionärsverkauf und die bestätigte Sperrfrist-Regel habe ich negativ gewertet. Gefahr in die Gegenrichtung: Ein Momentum-Thema kann länger laufen, als die Bewertung erlaubt.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-08",
+  "typ": "Lock-up",
+  "kurz": "Mögliches Sperrfrist-Ende",
+  "titel": "Vorzeitiges Ende der Verkaufssperre möglich, falls der Durchschnittskurs bis dahin an 15 Handelstagen ≥ 12 $ liegt (eigene Zählung)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 17,
+   "kursziel": 2.0,
+   "annahmen": {
+    "umsatz_2027_mio": 3,
+    "eigenkapitalwert_mrd": 0.6,
+    "aktien_mio": 300,
+    "verwaesserung": "+24 % gegenüber 242,1 Mio. (Kapitalerhöhung zu tiefen Kursen)",
+    "rechnung": "600 Mio. $ / 300 Mio. Aktien = 2,00 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Digit 5 verzögert sich, Notfinanzierung, massive Verkäufe nach Ende der Sperrfrist.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 5.0,
+   "annahmen": {
+    "umsatz_2027_mio": 8,
+    "eigenkapitalwert_mrd": 1.3,
+    "aktien_mio": 260,
+    "verwaesserung": "+7 % (Optionsscheine, Mitarbeiteraktien, kleine Kapitalerhöhung)",
+    "rechnung": "1.300 Mio. $ / 260 Mio. Aktien = 5,00 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Langsamer Hochlauf, das Thema kühlt ab, das vorzeitige Sperrfrist-Ende drückt den Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 34,
+   "kursziel": 9.8,
+   "annahmen": {
+    "umsatz_2027_mio": 15,
+    "eigenkapitalwert_mrd": 2.5,
+    "aktien_mio": 255,
+    "verwaesserung": "+5 % (Mitarbeiteraktien, Optionsscheine)",
+    "rechnung": "2.500 Mio. $ / 255 Mio. Aktien ≈ 9,80 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Digit 5 startet etwa im Plan, Umsatz nahe Konsens, Altaktionäre verkaufen teilweise; Bewertung knapp über dem Niveau vor dem Dezember-Anstieg.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 19,
+   "kursziel": 25.9,
+   "annahmen": {
+    "umsatz_2027_mio": 50,
+    "eigenkapitalwert_mrd": 6.6,
+    "aktien_mio": 255,
+    "verwaesserung": "+5 %",
+    "rechnung": "6.600 Mio. $ / 255 Mio. Aktien ≈ 25,90 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Starke CES, Digit 5 pünktlich, große Aufträge unabhängiger Kunden, die Humanoiden-Euphorie hält an.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "erwartete_haltedauer": "Kein Einstieg; nach CES und Klärung der Sperrfrist (Mitte Januar) neu prüfen",
+ "handelbarkeit": "US-Nebenwert seit 5.11.2026; Handel an deutschen Plätzen und Spread nicht geprüft, Spread vermutlich > 1 % – Orders nur zu US-Handelszeiten (15:30–22:00).",
+ "quellenbewertung": [
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+   "titel": "Benzinga: Agility auf Rekordhoch, Morgan Stanley rückt Humanoide in den Fokus (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Der Anstieg folgt auf die Aufnahme in die „Top 100 Humanoid“-Liste von Morgan Stanley; kein Rating, kein Ziel. Analystenschnitt 11,67 $ liegt unter dem Kurs, die Aktie gilt als überkauft.",
+   "gegenargument": "Eine Themenliste kann neue Anleger anziehen; Kursziele hinken bei Momentum-Werten oft hinterher."
+  },
+  {
+   "url": "https://www.insidermonkey.com/news/whats-behind-agility-robotics-aglt-eye-popping-57-rally-in-just-3-days-1880302/",
+   "titel": "Insider Monkey: Was steckt hinter der 57-%-Rally in drei Tagen? (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 16,17 $ (+19,87 %), drei Gewinntage mit zusammen 57 %, Auslöser die Morgan-Stanley-Liste; erwähnt einen Air-Force-Auftrag in Millionenhöhe.",
+   "gegenargument": "Werbelastige Seite ohne Risikoabwägung; geht nur als Bestätigung der Kursdaten ein, nicht positiv ins Urteil."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000110465926139762/tm2632494-1_4seq1.xml",
+   "titel": "SEC Form 4: DCVC-Fonds verkaufen 400.000 Agility-Aktien (Handel 17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ein 10-%-Aktionär verkaufte am ersten Tag über 12 $ rund 1,3 % seines Bestands zu 12,41–12,74 $ ohne festen Verkaufsplan.",
+   "gegenargument": "Kleine Menge; Risikokapitalfonds verkaufen planmäßig, das sagt wenig über das Geschäft."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+   "titel": "SEC S-1/A Wiederverkaufsprospekt (16.11.2026) – Abschnitt Registrierungsrechte",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Sperre bis 180 Tage nach Abschluss oder bis der VWAP an 15 von 180 Handelstagen ≥ 12 $ liegt; 242,1 Mio. Aktien ausstehend; für Altaktionäre gelten laut Satzung ähnliche Regeln.",
+   "gegenargument": "Ob Großaktionäre nach der Freigabe tatsächlich verkaufen, ist offen; die genauen Satzungsregeln habe ich nicht gelesen."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/AGLT/s-1-churchill-capital-corp-xi-files-s-1-registration-statement-ed59117cb022.html",
+   "titel": "StockTitan: Zusammenfassung S-1 (10.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bis zu 160,8 Mio. Aktien (66 %) zum Weiterverkauf registriert; 4,21 Mio. Optionsscheine zu 11,50 $.",
+   "gegenargument": "Registrierung heißt nicht Verkauf; viele Halter sind strategische Partner."
+  },
+  {
+   "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+   "titel": "The Robot Report: Agility erwartet 183 Mio. $ Ausgaben 2026 bei vernachlässigbarem Umsatz (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Finanzchef rund 183 Mio. $ Ausgaben 2026, Umsatz wegen des Kundenprogramms kaum nennenswert.",
+   "gegenargument": "Ein Teil der Ausgaben ist Aufbau der Fertigung, der sich später auszahlen kann."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/agility-robotics-shares-rise-btig-buy-rating-1879652",
+   "titel": "IBTimes: BTIG startet mit Kaufen, Ziel 12 $ (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "BTIG Kaufen mit Ziel 12 $; Spanne der Analystenziele damals 8–15 $; 52-Wochen-Hoch 19,69 $ stammt vom 6.7. (noch als SPAC).",
+   "gegenargument": "Ziele sind bereits weit überschritten."
+  },
+  {
+   "url": "https://www.stocktitan.net/news/AGLT/",
+   "titel": "StockTitan: Agility-Meldungen 15./16.12.2026 (CES-Ankündigung, Geschäftsupdate)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Digit 5 wird am 6.1.2027 auf der CES enthüllt, Vorführung bis 9.1.; über 300 Mio. $ bedingte Bestellungen, 40 Interessenten.",
+   "gegenargument": "Firmenmeldungen; Bestellungen hängen an Meilensteinen."
+  }
+ ],
+ "negativ_suche": [
+  "Agility Robotics AGLT overvalued OR \"short seller\" OR downgrade OR \"lock-up\" December 2026 (22.12.)",
+  "Agility Robotics lock-up $12.00 15 trading days sponsor shares release (22.12.)",
+  "Agility Robotics Form 4 December 2026 sale director 10% owner (22.12.)",
+  "Agility Robotics resale registration S-1 selling stockholders dilution offering (22.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Die Fakten der These stimmen: Börsenstart am 5.11. als reiner Humanoiden-Hersteller, CES-Premiere von Digit 5 am 6.1.2027, früher Kundenzugang im 1. Halbjahr 2027 (Firmenmeldung). Der Kaufgrund bleibt unbelegt: Umsatz praktisch null, Bestellungen bedingt. Das in der These genannte Risiko der 180-Tage-Sperre ist sogar untertrieben – laut SEC-Prospekt kann sie wegen Kursen über 12 $ schon Anfang Januar enden."
+ },
+ "datenluecken": [
+  "Aktuelles Cash (Stand nach Fusion nur geschätzt)",
+  "Genaue Sperrfrist-Regel der Satzung für Altaktionäre und tägliche VWAP-Werte",
+  "Original der Morgan-Stanley-Liste",
+  "Yahoo-Artikel „57 % Rally in 3 Tagen“ (webnews) und roboticsandautomationnews.com (Tipp-Quelle) nicht abrufbar",
+  "Spread an deutschen Börsen"
+ ],
+ "selbstkritik": "Die Zählung der Sperrfrist-Tage ist meine eigene Rechnung aus Schlusskursen und den Verkaufspreisen der Form 4; einzelne Tage mit VWAP unter 12 $ verschieben den Termin. Die Eigenkapitalwerte der Szenarien sind Setzungen ohne belastbare Umsatzbasis. Bei Momentum-Werten wie diesem kann der Kurs weit über jede Bewertung laufen – das Urteil sagt „nicht kaufen“, nicht „fällt morgen“.",
+ "dividende": null
+}

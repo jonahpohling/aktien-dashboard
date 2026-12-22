@@ -3,71 +3,75 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Die Aktie ist seit dem Tief vom 11.12. um gut 20 % gestiegen und kostet etwa so viel, wie wir für fair halten. Morgen (22.12.) nach US-Börsenschluss kommt das Ergebnis der PJM-Kraftwerksauktion, das den Kurs stark bewegen kann.",
+ "urteil_kurz": "Jetzt nicht kaufen: Nach rund 24 % Anstieg seit dem 11.12. kostet die Aktie etwas mehr, als wir für fair halten, und heute (22.12.) nach US-Börsenschluss kommt das Ergebnis der PJM-Kraftwerksauktion, das den Kurs morgen stark bewegen kann.",
  "teilscores": {
   "p1_trend": {
    "punkte": 6,
-   "begruendung": "Schluss 18.12.: 273,67 $ (+2,1 %), genau an der weiter fallenden 200-Tage-Linie (273,16 $, Steigung −1,5 %) und über der 50-Tage-Linie (258,78 $). Seit dem Tief vom 11.12. rund +21 % ohne Firmenmeldung. Höhere Tiefs noch nicht bestätigt; nächster Widerstand 279,77 $ (Wochenhoch 13.11.) und 281,62 $. Schwankung 61 % im Jahr, über dem Jahresmittel (51 %).",
+   "begruendung": "Schluss 21.12.: 280,73 $ (+2,6 %, im Sog der Vistra-Amazon-Meldung), 2,9 % über der weiter fallenden 200-Tage-Linie (272,96 $, Steigung −1,5 %) und über der 50-Tage-Linie (258,43 $); die 50-Tage-Linie liegt aber noch unter der 200-Tage-Linie. Der Kurs steht direkt unter dem Widerstand 281,62 $ (Wochenhoch 14.08.); seit dem Tief vom 11.12. (225,93 $) rund +24 % in sieben Handelstagen. Höhere Tiefs nicht bestätigt. Schwankung 61 % im Jahr, über dem Jahresmittel (51 %).",
    "quellen": [
-    "https://www.gurufocus.com/news/9262739/constellation-energy-ceg-jumps-64-gf-score-85100"
+    "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
    ],
    "max": 15
   },
   "p2_bewertung": {
-   "punkte": 10,
-   "begruendung": "Forward-KGV 22,7 (Dashboard) über dem Sektor-Median 20,4. Beim Kurs 273,67 $ sind es auf den Konsens 2027 von 13,41 $ (TIKR 10.12., frühere Prüfung) 20,4 und auf 2028 (16,85 $) 16,2 – die gestern genannten 20,0 und 15,9 waren etwas zu niedrig gerechnet. Fair, wenn neue Verträge und hohe Kapazitätspreise kommen; eine Sicherheitsmarge gibt es nicht, der gewichtete faire Wert liegt etwa beim Kurs.",
+   "punkte": 9,
+   "begruendung": "Forward-KGV 23,4 (Dashboard) über dem Sektor-Median 20,8. Beim Kurs 280,73 $ sind es auf den Konsens 2027 von 13,41 $ (TIKR 10.12.) rund 20,9 und auf 2028 (16,85 $) rund 16,7; Yahoo/TIKR nennt rund 23 auf Sicht von zwölf Monaten (21.12.). Der gewichtete faire Wert der Szenarien (~270 $) liegt jetzt unter dem Kurs – keine Sicherheitsmarge. Ein Punkt weniger als gestern, weil der Kurs ohne neue Firmenzahlen weiter gestiegen ist.",
    "quellen": [
     "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
-    "https://www.trefis.com/stock/ceg/articles/634474/is-constellation-energy-riskier-than-it-looks/2026-12-14"
+    "https://finance.yahoo.com/energy/articles/vistra-soars-6-20-amazon-143119816.html"
    ],
    "max": 20
   },
   "p3_qualitaet_bilanz": {
    "punkte": 14,
-   "begruendung": "Aus früheren Prüfungen (Firmenmitteilung Q3, heute nicht erneut lesbar): bereinigt 5,06 $ je Aktie im Q3, Jahresprognose 12,50–12,80 $ zweimal angehoben, 20-Jahres-Verträge mit Google und Amazon. TIKR (15.12.) bestätigt Umsatz Q3 +45 % auf 9,55 Mrd. $ (vor allem durch Calpine) und 3,0 Mrd. $ Aktienrückkäufe in neun Monaten. Dagegen rund 23 Mrd. $ Schulden nach Calpine (Trefis, frühere Prüfung). Freier Cashflow und Verschuldungsgrad weiter nicht aus Primärquelle geprüft.",
+   "begruendung": "Q3-Mitteilung (8-K, 9.11.) heute im Original gelesen: bereinigt 5,06 $ je Aktie (GAAP 5,19 $), Jahresprognose 12,50–12,80 $ mit angehobener Mitte. Bilanz 30.9.: langfristige Schulden 19,04 Mrd. $, kurzfristige Kredite 3,99 Mrd. $, binnen eines Jahres fällig 0,36 Mrd. $, Kasse 0,60 Mrd. $ – Nettoverschuldung rund 22,8 Mrd. $ (eigene Rechnung). Operativer Cashflow in neun Monaten 4,98 Mrd. $ minus Investitionen 3,46 Mrd. $ ergibt rund 1,5 Mrd. $ freien Cashflow (eigene Rechnung); dem stehen 3,0 Mrd. $ Aktienrückkäufe gegenüber – die Rückkäufe übersteigen den freien Cashflow und laufen teils auf Kredit. Stark: 20-Jahres-Verträge mit Google und Amazon. Unverändert 14.",
    "quellen": [
-    "https://www.tikr.com/blog/constellation-energy-is-down-36-in-2026-despite-a-66-earnings-jump-sell-or-load-up",
-    "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+    "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
+    "https://www.tikr.com/blog/constellation-energy-is-down-36-in-2026-despite-a-66-earnings-jump-sell-or-load-up"
    ],
    "max": 20
   },
   "p4_revisionen_news": {
    "punkte": 4,
-   "begruendung": "Seit gestern keine Firmenmeldung, Herabstufung oder Klage gefunden. Nur indirekt gut: Amazon plant laut POWER Magazine (19.12.) ein Kernkraftprojekt beim Konkurrenten Vistra und will dort Strom aus bestehenden Reaktoren für 20 Jahre kaufen – das zeigt Nachfrage nach vorhandener Kernkraft, der Auftrag ginge aber an Vistra, nicht an Constellation. Kursziele sanken zuletzt (KeyBanc 308 $, Konsensziel 338 $ nach 400 $; TIKR 10.12., frühere Prüfung). Der jüngste Anstieg hat keinen genannten firmeneigenen Auslöser. ‚Gemischt‘.",
+   "begruendung": "Keine eigene Firmenmeldung seit dem 18.12. Am 21.12. stieg die Aktie mit, als Vistra per Pflichtmitteilung einen 20-Jahres-Stromvertrag mit Amazon für das Kernkraftwerk Beaver Valley (fast 1.900 MW) bestätigte – ein Beleg, dass Großkunden lange Verträge für bestehende Kernkraft unterschreiben, der Auftrag ging aber an den Konkurrenten. Laut Yahoo hat Amazon schon seit September 690 MW aus Constellations Calvert Cliffs unter Vertrag (nicht in einer Primärquelle geprüft). Keine neue Herabstufung, Klage oder Kurszieländerung gefunden; zuletzt sanken die Kursziele (KeyBanc 308 $, Konsensziel 338 $ nach 400 $; TIKR 10.12.). ‚Gemischt‘, unverändert 4.",
    "quellen": [
-    "https://powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania",
-    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside",
-    "https://www.gurufocus.com/news/9262739/constellation-energy-ceg-jumps-64-gf-score-85100"
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm",
+    "https://finance.yahoo.com/energy/articles/vistra-soars-6-20-amazon-143119816.html",
+    "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
+    "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside"
    ],
    "max": 10
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Die Aufsicht FERC ließ die Auktion laufen, obwohl Verbraucheranwälte aus mehreren Staaten eine Verschiebung forderten (Pennsylvania Capital-Star 14.12.; Beschwerde EL27-21, PJM will bis 8.1. antworten) – die Beschwerde ist also noch offen. Ob die FERC am 17.12. PJMs Regeln für Rechenzentren direkt am Kraftwerk endgültig genehmigt hat, ist weiter nicht aus einer Primärquelle belegt und zählt nicht. Politischer Gegenwind gegen Rechenzentren und Strompreise bleibt. Dollar-Risiko bei EUR/USD 1,0686. Zusätzlich gilt eine Fed-Zinserhöhung am 27.1. als wahrscheinlich (rund 83 % eingepreist, Dashboard) – ungünstig für einen Konzern mit rund 23 Mrd. $ Schulden.",
+   "begruendung": "Jetzt belegt: Die FERC bestätigte am 17.12. im Kern ihre Regeln für Rechenzentren direkt am Kraftwerk im PJM-Gebiet (Holland & Knight, 21.12.): Eigene Erzeugung darf nur noch bis 50 MW je Standort mit dem Netzbezug verrechnet werden, darüber ist Netzdienstleistung zu bezahlen; drei Jahre Übergang, bestehende Verträge teils geschützt. Das schafft Klarheit, macht Direktanschluss-Modelle aber eher teurer. Außerdem klagen drei Verbraucheranwälte (Maryland, New Jersey, D.C.) vor einem Bundesberufungsgericht gegen PJMs Notfall-Beschaffung, und alle 13 PJM-Staaten plus D.C. forderten am 17.12. eine neue Führungsstruktur für PJM (mgrid 20.12.). Politischer Gegenwind bleibt. Eine Fed-Zinserhöhung am 27.1. gilt als wahrscheinlich – ungünstig bei rund 22,8 Mrd. $ Nettoschulden. Dollar-Risiko bei EUR/USD 1,0686. Unverändert 4.",
    "quellen": [
-    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/",
-    "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf"
+    "https://www.hklaw.com/en/insights/publications/2026/12/ferc-reworks-pjm-rules-for-on-site-generation",
+    "https://mgrid.org/2026/12/20/pjm-closes-2029-2030-capacity-auction-bids-as-three-consumer-advocates-go-to-a-federal-appeals-court/",
+    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
    ],
    "max": 10
   },
   "p6_ereignisrisiko": {
    "punkte": 2,
-   "begruendung": "Binäres Ereignis morgen: PJM veröffentlicht das Ergebnis der Kapazitätsauktion 2029/30 am Dienstag, 22.12., nach 16 Uhr US-Ostküstenzeit (22 Uhr MEZ, nach US-Börsenschluss; PJM Inside Lines 9.12., Tier 1); die Kursreaktion kommt also am 23.12. Preisspanne 181,91–337,83 $ je MW und Tag. Modo Energy und der Marktbeobachter erwarten den Höchstpreis und erneut eine Unterdeckung (Bedarf 158.712 MW) – das ist weitgehend eingepreist. Ein Ergebnis unter dem Deckel wäre ein Rückschlag, der Höchstpreis bringt wenig Zusatznutzen. Auch die Suche am 21.12. brachte keine neue Erwartung. Q4-Zahlen samt Prognose 2027/28 im Februar.",
+   "begruendung": "Binäres Ereignis heute: PJM veröffentlicht das Ergebnis der Kapazitätsauktion 2029/30 am 22.12. nach 16 Uhr US-Ostküstenzeit (22 Uhr MEZ, nach Börsenschluss; PJM, Tier 1) – die Kursreaktion kommt am 23.12. Bis zur Recherche am Morgen des 22.12. (MEZ) kein Ergebnis und keine Vorabmeldung gefunden. Preisspanne 181,91–337,83 $ je MW und Tag. Erwartungen: Aegean Intelligence (26.10.) rund 3 zu 4 für den Höchstpreis, Unterdeckung 3.000–11.000 MW (Mitte 7.000 MW), etwas über 10 % für einen Preis unter dem Deckel; Modo Energy ebenfalls Höchstpreis. Der Höchstpreis ist damit weitgehend eingepreist und bringt wenig; ein Preis darunter wäre ein Rückschlag, und nach +24 % in sieben Tagen ist die Fallhöhe gestiegen. Q4-Zahlen samt Prognose 2027/28 im Februar.",
    "quellen": [
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
-    "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/",
-    "https://penncapital-star.com/energy-environment/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
+    "https://aegeanintel.com/research/the-fourth-cap-pjm-s-december-2029-2030-capacity-auction/",
+    "https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783",
+    "https://energynewsbeat.co/electrical-generation/pjms-2029-30-auction-is-expected-to-clear-at-the-cap-and-fall-short-again/"
    ],
    "max": 10
   },
   "p7_datenlage": {
-   "punkte": 10,
-   "begruendung": "Auktionstermin und Preisspanne direkt bei PJM bestätigt (Tier 1, Prüfung vom 20.12.), Amazon-Bericht über POWER Magazine (Tier 2, heute). Lücken: Firmenmitteilung Q3 in den letzten Prüfungen nicht abrufbar, der Yahoo-Vergleich mit Vistra vom 20.12. heute ebenfalls nicht; freier Cashflow, Nettoverschuldung, Short-Interest und Insider weiter ungeprüft; Konsens nur über TIKR.",
+   "punkte": 11,
+   "begruendung": "Verbessert: Die Q3-Mitteilung (8-K, Tier 1) war heute lesbar – Schulden, Kasse und Cashflow sind jetzt belegt statt nur aus Sekundärquellen. Auktionstermin und Preisspanne direkt bei PJM (Tier 1), FERC-Entscheid über eine Anwaltskanzlei (Tier 3, nah am Original). Schwach: Erwartungen zum Auktionspreis nur aus Research-Blogs (Tier 4); Konsens nur über TIKR (10.12.). Lücken: Short-Interest, Insidergeschäfte.",
    "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
     "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
     "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
-    "https://www.gurufocus.com/news/9262739/constellation-energy-ceg-jumps-64-gf-score-85100"
+    "https://www.hklaw.com/en/insights/publications/2026/12/ferc-reworks-pjm-rules-for-on-site-generation"
    ],
    "max": 15
   }
@@ -87,16 +91,16 @@
  ],
  "gegenthese": "Die Prognose wurde zweimal angehoben, die Verträge laufen 20 Jahre, und die großen Häuser (KeyBanc, Morgan Stanley, Barclays) raten weiter zum Kauf. Bestätigt die Auktion den Höchstpreis, ist die Erholung womöglich erst der Anfang – wer wartet, zahlt mehr.",
  "kill_kriterien": [
+  "PJM-Auktion 2029/30 räumt klar unter dem Höchstpreis (337,83 $ je MW und Tag, kein Aktienkurs) oder die FERC bzw. ein Gericht greift nachträglich ins Ergebnis ein",
   "Schlusskurs unter 225,43 $ (52-Wochen-Tief) → Erholung gescheitert, Urteil widersprochen",
-  "PJM-Auktion 2029/30 räumt klar unter dem Höchstpreis (337,83 $ je MW und Tag, kein Aktienkurs) oder die FERC greift nachträglich ins Ergebnis ein",
   "Prognose 2027 im Februar unter 13,00 $ je Aktie",
-  "Für ein besseres Urteil: Wochenschluss über 281,62 $ (über der 200-Tage-Linie und dem Wochenhoch vom 14.08.) plus ein höheres Tief über 237 $"
+  "Für ein besseres Urteil: Wochenschluss über 281,62 $ (Wochenhoch 14.08.), Auktion am Deckel und danach ein höheres Tief über 237 $"
  ],
- "bias_check": "Nach +21 % seit dem 11.12. droht Aufspringen aus Angst, etwas zu verpassen. Die Punktzahl von genau 50 liegt auf der Grenze zu ‚widersprochen‘; ein einzelner Punkt weniger würde das Urteil drehen. Es darf deshalb nicht als Kaufsignal gelesen werden.",
+ "bias_check": "Nach +24 % in sieben Handelstagen, zuletzt im Sog einer Meldung über einen Konkurrenten, droht Aufspringen aus Angst, etwas zu verpassen. Die Punktzahl von genau 50 liegt auf der Grenze zu ‚widersprochen‘; ein Punkt weniger würde das Urteil drehen. Das ist kein Kaufsignal. Umgekehrt habe ich die heute neu belegten Bilanzzahlen nicht schlechter gemacht, als sie sind: Die Schulden waren schon bekannt.",
  "naechstes_ereignis": {
   "datum": "2026-12-22",
   "typ": "Auktionsergebnis",
-  "titel": "PJM veröffentlicht Ergebnis der Kapazitätsauktion 2029/30 nach 16 Uhr US-Ostküstenzeit (bei PJM bestätigt)",
+  "titel": "PJM veröffentlicht Ergebnis der Kapazitätsauktion 2029/30 nach 16 Uhr US-Ostküstenzeit (22 Uhr MEZ; bei PJM bestätigt)",
   "binaer": true
  },
  "szenarien": [
@@ -109,7 +113,7 @@
     "multiple": "KGV 12 (Versorger-Abschlag mit Politikrisiko)",
     "umsatz": "Kapazitäts- und Strompreise sinken durch Reformen, keine neuen Verträge",
     "verwaesserung": "keine; Rückkäufe gebremst",
-    "nettoverschuldung": "~23 Mrd. $ Schulden (frühere Prüfung), im KGV-Ansatz enthalten",
+    "nettoverschuldung": "rund 22,8 Mrd. $ netto am 30.9. (8-K Q3, eigene Rechnung), im KGV-Ansatz enthalten",
     "rechnung": "12,0 × 12 = 144 $",
     "eurusd": 1.0686
    },
@@ -125,7 +129,7 @@
     "multiple": "KGV 18 (heute rund 20 auf 2027)",
     "umsatz": "Verträge laufen planmäßig, Kapazitätspreis nahe Deckel",
     "verwaesserung": "keine; leichte Rückkäufe",
-    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "nettoverschuldung": "rund 22,8 Mrd. $ netto am 30.9. (8-K Q3, eigene Rechnung), im KGV-Ansatz enthalten",
     "rechnung": "15,0 × 18 = 270 $",
     "eurusd": 1.0686
    },
@@ -141,7 +145,7 @@
     "multiple": "KGV 23 (unter Dreijahresmittel ~26 laut TIKR)",
     "umsatz": "neue Hyperscaler-Verträge, Kapazitätspreise am Deckel",
     "verwaesserung": "keine",
-    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "nettoverschuldung": "rund 22,8 Mrd. $ netto am 30.9. (8-K Q3, eigene Rechnung), im KGV-Ansatz enthalten",
     "rechnung": "16,9 × 23 = 388,7 $",
     "eurusd": 1.0686
    },
@@ -149,8 +153,92 @@
    "schaetzung": true
   }
  ],
- "kalibrierung_begruendung": "Gemessen an der aktuellen 60-Tage-Schwankung (61 %) ist die Spanne etwas eng. Diese ist durch den Einbruch im November/Dezember und die schnelle Erholung überhöht; gegen das eigene Jahresmittel (51 %) liegt die Spanne bei rund 0,98 σ und damit im Band. Ein Bear-Fall wie gestern (125 $) brauchte gleichzeitig Gewinne deutlich unter 2026 und ein KGV von 11 – für eine Flotte mit 20-Jahres-Verträgen zu extrem.",
+ "kalibrierung_begruendung": "Gemessen an der aktuellen 60-Tage-Schwankung (61 %) ist die Spanne etwas eng. Diese ist durch den Einbruch im November/Dezember und die schnelle Erholung um +24 % überhöht; gegen das eigene Jahresmittel (51 %) liegt die Spanne bei rund 0,98 σ und damit im Band. Ein tieferer Bear-Fall bräuchte gleichzeitig Gewinne deutlich unter 2026 und ein KGV von 11 – für eine Flotte mit 20-Jahres-Verträgen zu extrem.",
  "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
+   "titel": "Constellation: Ergebnis Q3 2026 (8-K-Anlage, 9.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bereinigt 5,06 $ je Aktie, Prognose 2026 12,50–12,80 $; zum 30.9. rund 23,4 Mrd. $ Schulden gegen 0,6 Mrd. $ Kasse, 3,0 Mrd. $ Rückkäufe in neun Monaten.",
+   "gegenargument": "Freier Cashflow wird nicht ausgewiesen; nach eigener Rechnung (rund 1,5 Mrd. $) decken die Mittel die Rückkäufe nicht."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm",
+   "titel": "Vistra 8-K: Vereinbarungen mit Amazon und X-energy zu Beaver Valley (21.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Amazon kauft 20 Jahre Strom aus fast 1.900 MW bestehender Kernkraft bei Vistra und finanziert eine Prüfung für 960 MW Kleinreaktoren.",
+   "gegenargument": "Betrifft den Konkurrenten; für Constellation nur ein Indiz für die Nachfrage, die Aktie stieg trotzdem 2,6 %."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
+   "titel": "Yahoo Finance: Amazon's nuclear deal lights up Vistra and X-Energy stocks (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vistra schloss 6,5 % höher, Constellation stieg im Sog mit.",
+   "gegenargument": "Kursbericht ohne Analyse; der Mitzieh-Effekt kann sich schnell umkehren."
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/vistra-soars-6-20-amazon-143119816.html",
+   "titel": "Yahoo Finance/TIKR: Vistra soars 6% on 20-year Amazon nuclear deal (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Constellation wird mit rund 23-fachem Gewinn bewertet, Vistra mit rund 16; Amazon hat seit September 690 MW aus Calvert Cliffs von Constellation unter Vertrag.",
+   "gegenargument": "Bewertungen auf Basis eines Datenanbieters, der Calvert-Cliffs-Vertrag ist nicht in einer Primärquelle geprüft."
+  },
+  {
+   "url": "https://www.hklaw.com/en/insights/publications/2026/12/ferc-reworks-pjm-rules-for-on-site-generation",
+   "titel": "Holland & Knight: FERC reworks PJM rules for on-site generation (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "FERC-Beschluss vom 17.12.: Verrechnung eigener Erzeugung nur bis 50 MW je Standort, drei Jahre Übergang, neue Netzdienste für Großverbraucher mit begrenztem Netzbezug.",
+   "gegenargument": "Die Kanzlei nennt keine Auswirkungen auf einzelne Erzeuger; Constellations eigene Beschwerde wird nicht erwähnt."
+  },
+  {
+   "url": "https://mgrid.org/2026/12/20/pjm-closes-2029-2030-capacity-auction-bids-as-three-consumer-advocates-go-to-a-federal-appeals-court/",
+   "titel": "mgrid: PJM closes 2029-2030 capacity auction bids as consumer advocates go to appeals court (20.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Verbraucheranwälte aus Maryland, New Jersey und D.C. klagen gegen PJMs Notfall-Beschaffung; alle PJM-Staaten wollen eine neue PJM-Führung.",
+   "gegenargument": "Unbekannte Seite, Gericht und Aktenzeichen nicht genannt; die Klage richtet sich nicht direkt gegen das Auktionsergebnis."
+  },
+  {
+   "url": "https://aegeanintel.com/research/the-fourth-cap-pjm-s-december-2029-2030-capacity-auction/",
+   "titel": "Aegean Intelligence: The fourth cap – PJM's December 2029/2030 capacity auction (26.10.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 3 zu 4 für einen Preis am Deckel, Unterdeckung 3.000–11.000 MW, gut 10 % für einen Preis darunter.",
+   "gegenargument": "Zwei Monate alt, Methode und Autor unklar; nur Plausibilitätscheck, zählt nicht positiv."
+  },
   {
    "url": "https://powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania",
    "titel": "POWER Magazine: X-Energy SMRs touted for Amazon–Vistra nuclear project (19.12.2026)",
@@ -285,19 +373,24 @@
   }
  ],
  "negativ_suche": [
+  "Constellation Energy downgrade OR \"price target\" OR lawsuit OR \"short seller\" December 2026 (22.12.; nur ältere Kursziel-Senkungen, nichts Neues)",
+  "\"PJM base residual auction results December 22 2026 clearing price\" (22.12.; noch kein Ergebnis)",
+  "\"FERC December 17 2026 order PJM co-location Constellation complaint large loads\" (22.12.)",
+  "PJM capacity auction 2029/2030 results – Klage der Verbraucheranwälte gefunden (22.12.)",
   "\"Vistra Constellation Energy stock news December 20 2026 downgrade OR lawsuit OR Amazon OR PJM auction\" (21.12.)",
   "\"PJM capacity auction 2029/2030 results December 22 expectations Constellation Vistra analysts\" (21.12.)",
   "Constellation Energy downgrade OR lawsuit OR \"price target cut\" OR \"short seller\" December 2026 (20.12.)"
  ],
  "tipp_pruefung": null,
  "dividende": "Dividendenrendite laut früherer Prüfung (Trefis) rund 0,6–0,7 %; Höhe je Aktie nicht geprüft, in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
- "selbstkritik": "Seit gestern kein Handel und keine Firmenmeldung zu Constellation; alle Teilpunkte blieben gleich. Geändert: der Bear-Fall (125 → 144 $), weil er gestern vor allem an die Kalibrierungsformel angepasst war, und zwei Bewertungskennzahlen, die zu niedrig gerechnet waren. Base und Bull unverändert, weil mir neue Schätzungen fehlen. Der gewichtete Wert liegt weiter nahe am Kurs – das kann stimmen oder ein Zeichen für Ankern sein. Den Yahoo-Artikel vom 20.12. (Vergleich mit Vistra) konnte ich nicht abrufen.",
+ "selbstkritik": "Neu seit gestern: Kurs +2,6 % ohne eigene Meldung, Q3-Bilanz im Original gelesen (Schulden bestätigt, Rückkäufe größer als der freie Cashflow), FERC-Entscheid und Klage der Verbraucheranwälte belegt. Die Bewertung verliert einen Punkt, die Datenlage gewinnt einen – das Urteil bleibt bei 50, genau auf der Grenze. Szenarien unverändert, weil keine neuen Schätzungen vorliegen; der gewichtete Wert liegt jetzt unter dem Kurs. Das Auktionsergebnis kommt erst nach dieser Prüfung – morgen ist eine neue Prüfung nötig.",
  "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
  "erwartete_haltedauer": "6–12 Monate (bis zur Prognose 2027/28 im Februar und den ersten Vertragsrampen)",
  "datenluecken": [
-  "Freier Cashflow und Nettoverschuldung aus Primärquelle",
   "Short-Interest",
   "Insidergeschäfte (Form 4)",
-  "Marktgängige Erwartung zum Auktionspreis außer Modo Energy und Marktbeobachter"
+  "Aktueller Gewinnkonsens nach dem 10.12.",
+  "Auktionsergebnis 2029/30 (erst nach dieser Prüfung)",
+  "Constellations eigene FERC-Beschwerde und deren Ausgang"
  ]
 }

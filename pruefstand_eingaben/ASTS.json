@@ -1,0 +1,354 @@
+{
+ "symbol": "ASTS",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Das Plus von 17 % beruht auf einer unverbindlichen Grundsatzeinigung ohne Preise mit AT&T, T-Mobile und Verizon. Die Aktie liegt 50 % unter der fallenden 200-Tage-Linie, Analysten haben ihre Ziele auf rund 30 $ gesenkt, und ob der Satellitenstart am 30.12. wirklich stattfindet, ist unsicher.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "max": 15,
+   "quellen": [
+    "https://heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-22-2026"
+   ],
+   "begruendung": "Schluss 21.12.: 32,83 $ (+16,75 % bei 54,7 Mio. gehandelten Aktien, gut dreimal so viel wie üblich). Damit knapp unter der 50-Tage-Linie (32,95 $), aber 49,8 % unter der stark fallenden 200-Tage-Linie (65,40 $, Steigung −8 %). Tiefere Tiefs: Tagesschluss 22,98 $ am 15.12. unter dem Tief vom 20.11. (23,27 $). In 3 Monaten −45 %, 31 Prozentpunkte schlechter als der Raumfahrt-Sektor. Schwankung 109 % im Jahr, über dem eigenen Jahresmittel (92 %). Ein einzelner Sprung nach einer Nachricht ist noch keine Trendwende."
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "max": 20,
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
+    "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis",
+    "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/"
+   ],
+   "begruendung": "390,1 Mio. Aktien aller Klassen (10-Q, Stand 5.11.) × 32,83 $ ≈ 12,8 Mrd. $ Börsenwert; dazu Schulden von 4,16 Mrd. $ gegen 2,80 Mrd. $ freies Cash (ohne 0,43 Mrd. $ verpfändetes Cash) → Unternehmenswert rund 14 Mrd. $. Umsatzprognose 2026: 150–200 Mio. $ → rund das 70- bis 95-Fache. Bisher kein Umsatz mit Endkunden-Diensten, nur Geräte für Bodenstationen und Staatsaufträge. Der Kurs setzt voraus, dass ab 2027/28 Milliardenumsätze kommen; Barclays rechnet mit Großhandelsumsätzen von Netzbetreibern erst Mitte bis Ende 2028."
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "max": 20,
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
+    "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis",
+    "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006289/formfwp.htm"
+   ],
+   "begruendung": "10-Q (30.9.): 2,80 Mrd. $ Cash plus 0,43 Mrd. $ verpfändet; Schulden 4,16 Mrd. $, davon 3,70 Mrd. $ Wandelanleihen (Wandlungspreise rund 27–116 $). In neun Monaten 0,31 Mrd. $ operativer Abfluss plus 1,15 Mrd. $ Investitionen, Q4-Investitionen 0,4–0,5 Mrd. $ → Abfluss rund 2 Mrd. $ im Jahr; Cash reicht also gut ein Jahr, dazu japanische Förderung bis rund 0,94 Mrd. $; laut 10-Q finanziert für rund 90 Satelliten. Verwässerung hoch: Aktienprogramme brachten seit 2023 rund 1,79 Mrd. $, im Februar 2026 Direktplatzierung zu 96,92 $, Wandelanleihen entsprechen rund 40 Mio. Aktien (≈ 10 %), für die eigene Rakete Blacklift weitere 10–14 Mio. Aktien. Sammelklage seit September, Gründer hält rund 72 % der Stimmrechte."
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "quellen": [
+    "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+    "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30",
+    "https://stocktwits.com/news-articles/markets/equity/asts-stock-new-target-by-berenberg-shows-a-67-cut-analyst-says-satellite-launch-delays-hurt-revenue-ramp/cNbCHQXR9N6",
+    "https://www.marketbeat.com/stocks/NASDAQ/ASTS/short-interest/",
+    "https://kalkine.com/news/technology/how-a-december-30-falcon-9-launch-and-a-directors-share-purchase-frame-ast-spacemobile-nasdaqasts",
+    "https://247wallst.com/investing/2026/12/17/asts-stock-has-fallen-the-bigger-story-may-be-just-beginning/"
+   ],
+   "begruendung": "Positiv: Das Gemeinschaftsunternehmen von AT&T, T-Mobile und Verizon wählt AST als ersten Satellitenpartner (AT&T-Mitteilung 21.12.) – aber nur als Grundsatzeinigung, ohne Exklusivität und ohne Finanzangaben; verbindliche Verträge fehlen. Direktorin Cisneros kaufte am 20.11. für rund 1 Mio. $ zu 23,54 $. Negativ: Berenberg stufte am 27.11. auf Halten ab und senkte das Ziel von 92 auf 30 $, Barclays am 30.11. von 60 auf 30 $ (Umsätze erst 2028); Q3-Umsatz 42,3 Mio. $ unter den erwarteten 46 Mio. $. Leerverkaufsquote 25,5 % der frei handelbaren Aktien (30.11., +10 % zum Vormonat). Die Ziele und der Umsatzbeginn wurden nach hinten verschoben → Revisionen ‚negativ‘."
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "quellen": [
+    "https://www.tikr.com/blog/ast-spacemobile-slips-4-despite-att-handoff-win-now-down-67-in-2026",
+    "https://heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-22-2026",
+    "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis"
+   ],
+   "begruendung": "Satellitenfunk direkt aufs Handy ist ein Wachstumsmarkt, aber SpaceX (Starlink) ist gleichzeitig größter Konkurrent und wichtigster Startdienstleister von AST; T-Mobile hat bis 2027 einen exklusiven Vertrag mit Starlink. SpaceX bekämpft zudem AT&Ts Frequenzkauf bei der FCC; die Ligado-Frequenzen brauchen noch die FCC-Freigabe. Als Verlustfirma mit langer Durststrecke zinsempfindlich; Euro-Anleger tragen das Dollar-Risiko."
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 2,
+   "max": 10,
+   "quellen": [
+    "https://kalkine.com/news/technology/how-a-december-30-falcon-9-launch-and-a-directors-share-purchase-frame-ast-spacemobile-nasdaqasts",
+    "https://looktospace.com/launches/falcon-9-block-5-bluebird-14-16-block-2-9-11",
+    "https://heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-22-2026",
+    "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis"
+   ],
+   "begruendung": "Binär: Start der BlueBirds 14–16 mit einer Falcon 9 laut Medienberichten am 30.12. – vom Unternehmen nicht bestätigt gefunden; eine Startdatenbank führte ihn am 21.12. als ‚noch offen, frühestens Q1 2027‘, New Street Research erwartet Starts im Q1 2027. Die Satelliten stehen seit September am Startplatz. Bei Verschiebungen fiel die Aktie früher zweistellig; BlueBird 7 ging im April verloren. Weitere Starts hängen an Blue Origins New Glenn, die seit einer Explosion im Mai nicht geflogen ist. Termin der Q4-Zahlen unbekannt."
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "max": 15,
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
+    "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+    "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis"
+   ],
+   "begruendung": "Bilanz, Aktienzahl und Wandelanleihen aus dem 10-Q (Tier 1), Partnerschaft aus der AT&T-Mitteilung (Tier 1). Schwach: Starttermin widersprüchlich (30.12. nur aus Fach- und Kleinmedien, Startdatenbank sagt Q1 2027), kein Umsatzkonsens 2027, Leerverkaufsdaten vom 30.11., Konditionen der 2,00-%-Wandelanleihe 2036 nicht gefunden; die Quelle zum 30.12. war nicht abrufbar."
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AST baut als einziger neben Starlink ein Satellitennetz, das normale Handys ohne Zusatzgerät erreicht, und hat dafür Partnerschaften mit großen Netzbetreibern und eigene Frequenzrechte. Das ist ein echter, aber noch unbewiesener Vorsprung: Es fehlen Dutzende Satelliten, kommerzieller Dienst startet frühestens 2027, und Starlink ist Konkurrent und Startdienstleister zugleich. In fünf Jahren entscheidet, ob AST die Flotte ohne immer neue Aktien finanzieren und den Großhandel mit den Netzbetreibern in feste, bezahlte Verträge umwandeln kann.",
+ "pre_mortem": [
+  "Starts rutschen weiter (BlueBirds 14–16 erst im Frühjahr, New Glenn bleibt am Boden), der kommerzielle Start verschiebt sich auf 2028 und das Cash schmilzt",
+  "Eine neue Kapitalerhöhung oder Wandelanleihe zu niedrigen Kursen verwässert die Altaktionäre deutlich",
+  "Die Netzbetreiber-Partnerschaft bleibt ohne bezahlten Vertrag, während Starlink mit eigenen Frequenzen schneller Kunden gewinnt"
+ ],
+ "bull_bedingungen": [
+  "Starts im Monatsrhythmus ab Q1 2027 und rund 45 Satelliten bis Mitte 2027",
+  "Verbindlicher Vertrag mit dem Gemeinschaftsunternehmen der drei US-Netzbetreiber mit Umsatzangaben",
+  "Kommerzieller Dienst startet 2027 in den USA",
+  "Finanzierung ohne neue große Aktienausgabe (u. a. über Japan-Förderung und Vorauszahlungen)"
+ ],
+ "gegenthese": "Alle drei großen US-Netzbetreiber haben AST als ersten Partner gewählt – das ist eine Bestätigung der Technik, die es so noch nie gab, und die Leerverkaufsquote von über 25 % kann bei guten Nachrichten heftige Kurssprünge auslösen. Mit 2,8 Mrd. $ Cash ist AST für rund 90 Satelliten finanziert, und Analysten-Ziele um 30 $ liegen schon fast auf Höhe des Kurses.",
+ "kill_kriterien": [
+  "Start der BlueBirds 14–16 erfolgreich und zwei Wochenschlüsse über 40,97 $ (Wochenhoch 30.10.) → Urteil neu prüfen",
+  "Startverschiebung über Februar 2027 hinaus oder Satellitenverlust → noch negativer",
+  "Schlusskurs unter 22,98 $ (Tief 15.12.) → neues Tief im Abwärtstrend",
+  "Neue Aktienausgabe oder Wandelanleihe über 1 Mrd. $ → Verwässerung neu bewerten"
+ ],
+ "bias_check": "Der Tagesgewinn von 17 % und die Namen AT&T, Verizon und T-Mobile erzeugen eine starke Story (Recency, Autoritätsbonus). Ich habe bewusst geprüft, was tatsächlich vereinbart ist: nur eine Grundsatzeinigung ohne Geld. Umgekehrt könnte ich nach dem 50-%-Absturz zu pessimistisch sein; die Bewertung hängt an Zukunftsumsätzen, die ich nur grob schätzen kann.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-30",
+  "typ": "Markt",
+  "titel": "AST SpaceMobile: Start der BlueBirds 14–16 mit Falcon 9 (Termin unbestätigt, evtl. erst Q1 2027)",
+  "binaer": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 7.0,
+   "annahmen": {
+    "umsatz_2027_mio": 300,
+    "multiple": "EV/Umsatz 17",
+    "nettoschulden_mrd": 2.0,
+    "aktien_mio": 445,
+    "verwaesserung": "+14 % ggü. 390 Mio. (Notkapitalerhöhung, Blacklift-Aktien)",
+    "rechnung": "0,30 × 17 = 5,1 Mrd. $ − 2,0 Mrd. $ Nettoschulden = 3,1 Mrd. $ / 445 Mio. Aktien ≈ 7,0 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Startfehlschlag oder lange Startpause, kommerzieller Dienst rückt auf 2028+, Finanzierung nur noch zu Notkonditionen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 16.0,
+   "annahmen": {
+    "umsatz_2027_mio": 400,
+    "multiple": "EV/Umsatz 20",
+    "nettoschulden_mrd": 1.5,
+    "aktien_mio": 410,
+    "verwaesserung": "+5 % (Blacklift-Aktien, kleinere Aktienausgabe)",
+    "rechnung": "0,40 × 20 = 8,0 Mrd. $ − 1,5 = 6,5 Mrd. $ / 410 Mio. ≈ 15,9 → 16,0 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Starts verzögern sich ins Frühjahr, Netzbetreiber-Vertrag bleibt ohne Zahlen, neue Kapitalaufnahme.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 29.0,
+   "annahmen": {
+    "umsatz_2027_mio": 500,
+    "multiple": "EV/Umsatz 26",
+    "nettoschulden_mrd": 1.4,
+    "aktien_mio": 400,
+    "verwaesserung": "+3 % (Blacklift-Aktien)",
+    "rechnung": "0,50 × 26 = 13,0 Mrd. $ − 1,4 = 11,6 Mrd. $ / 400 Mio. = 29,0 $",
+    "eurusd": 1.0686,
+    "hinweis": "Umsatzannahme eigene Schätzung (kein Konsens gefunden); Analystenziele Berenberg und Barclays je 30 $"
+   },
+   "ausloeser": "Starts kommen mit Verzögerung im Q1/Q2 2027, Dienst startet Ende 2027, Bewertung bleibt sehr hoch, aber ohne neuen Schub.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 65.0,
+   "annahmen": {
+    "umsatz_2027_mio": 700,
+    "multiple": "EV/Umsatz 39",
+    "nettoschulden_mrd": 1.3,
+    "aktien_mio": 400,
+    "verwaesserung": "+3 %",
+    "rechnung": "0,70 × 39 = 27,3 Mrd. $ − 1,3 = 26,0 Mrd. $ / 400 Mio. = 65,0 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Starts im Monatsrhythmus, 45 Satelliten bis Mitte 2027, verbindlicher Vertrag mit den drei Netzbetreibern, Leerverkäufer müssen eindecken.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
+   "titel": "AST SpaceMobile Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "2,80 Mrd. $ Cash, rund 4,1 Mrd. $ Schulden, fünf Wandelanleihen, 390,1 Mio. Aktien aller Klassen; in neun Monaten 1,15 Mrd. $ Investitionen; Aktienprogramm über 800 Mio. $ im März beendet.",
+   "gegenargument": "Stand 30.9.; seither neue Zusagen (Blacklift, Rakuten) und Förderzusagen aus Japan, die die Lage in beide Richtungen ändern."
+  },
+  {
+   "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+   "titel": "AT&T: Gemeinschaftsunternehmen von AT&T, T-Mobile und Verizon wählt AST SpaceMobile als ersten Satellitenpartner (21.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Grundsatzeinigung, vorbehaltlich verbindlicher Verträge; nicht exklusiv, bestehende Satellitenverträge bleiben; Nutzung von Netzbetreiber-Frequenzen; AST erwartet kommerziellen Dienst 2027.",
+   "gegenargument": "Keine Zahlen, keine Exklusivität, keine Verbindlichkeit – der Kurs stieg an einem Tag um 17 %, mehr als 2 übliche Tagesschwankungen."
+  },
+  {
+   "url": "https://heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-22-2026",
+   "titel": "Gotrade News: AST steigt 16,7 % nach Partnerschaft (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 32,83 $ bei 54,7 Mio. Aktien Umsatz; T-Mobile hat bis 2027 einen exklusiven Vertrag mit Starlink; New Street Research erwartet sechs Satelliten-Starts im Q1 2027.",
+   "gegenargument": "Broker-Newsseite; die Startschätzung stammt aus einem Analystenhaus und ist kein bestätigter Plan."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/",
+   "titel": "Motley Fool: Ist AST nach der Wahl durch das Netzbetreiber-Gemeinschaftsunternehmen ein Kauf? (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "13 Satelliten im Orbit wie schon im August; die Aktie kostet rund das 90-Fache des Umsatzes; der Autor hält nur eine kleine spekulative Position für vertretbar.",
+   "gegenargument": "Werbefinanziertes Meinungsportal; die Fakten decken sich aber mit der AT&T-Mitteilung."
+  },
+  {
+   "url": "https://sec-api.io/insights/ast-spacemobile-asts-q3-2026-earnings-12-bluebirds-in-orbit-45-satellite-target-moved-to-mid-2027-42-3m-revenue-and-4-16bn-debt-sec-filing-analysis",
+   "titel": "sec-api.io: Analyse der Q3-Pflichtmeldungen von AST (11.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Wandelanleihen über 3,70 Mrd. $ entsprechen rund 40 Mio. Aktien; Aktienprogramme brachten seit 2023 rund 1,79 Mrd. $; Abfluss rund 1,8 Mrd. $ in zwölf Monaten; Sammelklage seit 14.9.",
+   "gegenargument": "Automatisierte Auswertung; ihre Modellkurse (2–89 $) sind keine Prognose."
+  },
+  {
+   "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30",
+   "titel": "TIKR: AST steigt 25 % in einer Woche, zwei Analysten senken auf 30 $ (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Berenberg (Halten) und Barclays (Equal Weight) senken ihre Ziele auf 30 $; Barclays erwartet Großhandelsumsätze erst ab Mitte/Ende 2028.",
+   "gegenargument": "Ziele folgen dem Kurs; nach dem Absturz könnten Analysten zu pessimistisch geworden sein."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-new-target-by-berenberg-shows-a-67-cut-analyst-says-satellite-launch-delays-hurt-revenue-ramp/cNbCHQXR9N6",
+   "titel": "Stocktwits: Berenberg senkt Ziel um 67 % (27.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Abstufung auf Halten, Ziel 92 → 30 $, weil Startverzögerungen den Umsatzhochlauf bremsen; ein gelungener New-Glenn-Flug könnte das Urteil ändern.",
+   "gegenargument": "Einzelne Analystenstimme; bestätigt durch TIKR, aber gleiche Ursprungsquelle."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/how-a-december-30-falcon-9-launch-and-a-directors-share-purchase-frame-ast-spacemobile-nasdaqasts",
+   "titel": "Kalkine: Falcon-9-Start am 30.12. und Aktienkauf einer Direktorin (9.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "unklar",
+   "kernaussage": "BlueBirds 14–16 sollen am 30.12. mit einer Falcon 9 starten; Direktorin Cisneros kaufte am 20.11. zu rund 23,54 $ (Form 4 vom 24.11.).",
+   "gegenargument": "Nennt keine Quelle für den Termin; eine Startdatenbank und New Street sehen den Start erst im Q1 2027."
+  },
+  {
+   "url": "https://looktospace.com/launches/falcon-9-block-5-bluebird-14-16-block-2-9-11",
+   "titel": "LookToSpace: Startseite Falcon 9 BlueBird 14–16 (aktualisiert 21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "unklar",
+   "kernaussage": "Start ohne festes Datum, frühestens Q1 2027 (Ziel März), Status ‚noch offen‘.",
+   "gegenargument": "Kleine Startdatenbank; solche Seiten hinken bei kurzfristigen Terminen oft hinterher."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ASTS/short-interest/",
+   "titel": "MarketBeat: Leerverkäufe ASTS (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "78,6 Mio. Aktien leerverkauft, 25,5 % der frei handelbaren Aktien, 3,7 Tage zum Eindecken, +10 % zum Vormonat.",
+   "gegenargument": "Drei Wochen alt; ein Teil der Leerverkäufe kann Absicherung von Wandelanleihen sein, nicht Wetten gegen die Firma."
+  },
+  {
+   "url": "https://www.tikr.com/blog/ast-spacemobile-slips-4-despite-att-handoff-win-now-down-67-in-2026",
+   "titel": "TIKR: AST fällt 4 % trotz AT&T-Übergabe-Erfolg (12.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Gespräche wechseln jetzt nahtlos zwischen Satellit und AT&T-Bodennetz; Ziel von 45 Satelliten auf Mitte 2027 verschoben; SpaceX bekämpft AT&Ts Frequenzkauf.",
+   "gegenargument": "Technische Tests sind kein Umsatz; die Abhängigkeit von SpaceX bleibt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006289/formfwp.htm",
+   "titel": "AST SpaceMobile FWP: Direktplatzierung von 4,48 Mio. Aktien zu 96,92 $ (11.2.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "AST gibt regelmäßig neue Aktien aus, hier rund 433 Mio. $, um Wandelanleihen zurückzukaufen.",
+   "gegenargument": "Diente dem Schuldenabbau zu einem hohen Kurs; kein Hinweis auf eine aktuelle Platzierung."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/17/asts-stock-has-fallen-the-bigger-story-may-be-just-beginning/",
+   "titel": "24/7 Wall St.: ASTS ist gefallen – die größere Geschichte beginnt vielleicht erst (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 42,3 Mio. $ verfehlte die erwarteten 46 Mio. $; Investitionen im Q4 0,4–0,5 Mrd. $; Auftragsbestand 1,3 Mrd. $.",
+   "gegenargument": "SEO-Seite mit eigenen Kurszielen; nur die Zahlen aus den Unternehmensangaben sind belastbar."
+  }
+ ],
+ "negativ_suche": [
+  "AST SpaceMobile downgrade OR \"short seller\" OR lawsuit OR \"price target cut\" December 2026 (22.12.; Abstufungen Berenberg/Barclays, Sammelklage Hunter v. AST)",
+  "AST SpaceMobile convertible notes offering OR at-the-market dilution 2026 (22.12.)",
+  "AST SpaceMobile announces offering December 22 2026 (22.12.; keine neue Platzierung nach dem Kurssprung gefunden)",
+  "\"ASTS\" short interest percent float days to cover December (22.12.)",
+  "BlueBird 14 15 16 Falcon 9 launch date December AST SpaceMobile (22.12.; Termin widersprüchlich)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "selbstkritik": "Erstprüfung. Der Kurssprung vom 21.12. ist durch eine Primärquelle belegt, sein Gehalt aber dünn. Die Szenarien hängen an meinen eigenen Umsatzschätzungen für 2027 (300–700 Mio. $), für die ich keinen Konsens fand; die Bewertungsmultiples sind bewusst hoch, weil der Markt AST nach Zukunftsumsätzen bewertet, und könnten bei einer Stimmungswende viel tiefer liegen. ‚Revisionen negativ‘ stütze ich auf Kursziel-Senkungen und den verschobenen Umsatzbeginn, nicht auf echte Schätzungsdaten – das löst das K.-o. ‚Fallendes Messer‘ aus. Den Starttermin 30.12. konnte ich nicht bei AST oder SpaceX bestätigen; die Quelle in termine.json (Advanced Television) war gesperrt.",
+ "handelbarkeit": "Klasse-A-Aktie an der Nasdaq (USD); deutsche Handelsplätze und Spread nicht geprüft. Bei der hohen Schwankung Orders nur zu US-Handelszeiten (15:30–22:00) und mit Limit.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "datenluecken": [
+  "Umsatzkonsens 2027/2028",
+  "Bestätigter Starttermin BlueBirds 14–16",
+  "Konditionen der 2,00-%-Wandelanleihe 2036",
+  "Aktuelle Leerverkaufsquote (Stand nur 30.11.)",
+  "Termin der Q4-Zahlen",
+  "Vertragsbedingungen mit dem Netzbetreiber-Gemeinschaftsunternehmen"
+ ]
+}

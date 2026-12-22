@@ -1,0 +1,273 @@
+{
+ "symbol": "FSLR",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht kaufen: Das KGV von knapp 9 wirkt billig, doch fast der ganze Gewinn stammt aus einer US-Steuergutschrift für heimische Fertigung, die Aufträge schrumpfen, und die Aktie fällt weiter unter einer sinkenden 200-Tage-Linie – vor einem Kauf sollten ein Boden und die Prognose für 2027 (Ende Februar) abgewartet werden.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 21.12.: 153,15 $, 25 % unter der fallenden 200-Tage-Linie (204,09 $; Steigung −3,2 %) und unter der 50-Tage-Linie (163,79 $). 3 Monate −25 %, 6 Monate −43 %, jeweils 17 bzw. 22 Prozentpunkte schwächer als der Green-Energy-Sektor im Dashboard. Kein höheres Tief: 137,59 $ (20.11.), 140,74 $ (10.12.), 138,19 $ (15.12.) – ein Boden um 138 $ wird getestet, ist aber nicht bestätigt. Das Skript meldet technisch ein „fallendes Messer“.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "KGV 8,9 und Forward-KGV 7,2 (Dashboard) gegen Sektor-Median 21,5/20,8 – auf den ersten Blick sehr billig. Aber: Laut UBS (über TIKR, 15.12.) stecken im Bruttogewinn-Ziel 2026 von 2,4–2,6 Mrd. $ allein 2,07–2,19 Mrd. $ Steuergutschrift nach Section 45X (Förderung für in den USA gefertigte Module). Ohne 45X bliebe kaum Gewinn; das niedrige KGV ist also vor allem eine Wette darauf, wie lange die Gutschrift läuft (Zyklus- bzw. Politikfalle). Dazu: Der freie Cashflow lag in vier Quartalen nur bei rund 0,2 Mrd. $ bei rund 1,9 Mrd. $ Gewinn (Trefis, 7.12.). Pluspunkte: rund 1,5 Mrd. $ Nettokasse (etwa 14 $ je Aktie) und ein Rückkaufprogramm über 500 Mio. $.",
+   "quellen": [
+    "https://www.tikr.com/blog/first-solar-is-down-44-in-2026-ubs-says-it-could-double-in-the-next-12-months",
+    "https://www.trefis.com/stock/fslr/articles/631745/how-much-further-could-first-solar-stock-fall/2026-12-07",
+    "https://www.pv-tech.org/first-solar-sales-down-23-year-on-year-cuts-full-year-revenue-guidance/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Q3 (bis 30.9.): Umsatz 1,23 Mrd. $ (−23 %), Gewinn 571 Mio. $, EPS 5,30 $ (+25 %), bereinigtes EBITDA 744 Mio. $ – hohe Marge dank 45X und höherer Preise. Nettokasse aber von 2,4 auf 1,5 Mrd. $ gefallen (Lager, Fabrikbau). Auftragsbestand von 50,1 GW (Ende 2025) auf 44,0 GW (30.9.) geschrumpft, Wert rund 13,5 Mrd. $, Lieferungen bis 2030. Neue US-Aufträge seit dem Vorquartal nur rund 1,4 GW, allerdings zu rund 0,36 $/W. Keine Verwässerung erkennbar, Schulden gering.",
+   "quellen": [
+    "https://www.pv-tech.org/first-solar-sales-down-23-year-on-year-cuts-full-year-revenue-guidance/",
+    "https://mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy",
+    "https://www.tikr.com/blog/first-solar-is-down-44-in-2026-ubs-says-it-could-double-in-the-next-12-months"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Am 29./30.10. Umsatzprognose 2026 auf 4,6–4,9 Mrd. $ (vorher 4,9–5,2) und Modulmenge auf 16–17 GW gesenkt; Bruttogewinn-Ziel blieb, EBITDA-Ziel leicht gekürzt. Q3-EPS lag über den Erwartungen (5,30 $ vs. 4,67 $ laut StockStory). Kursziele sinken: UBS 330 → 295 $ (10.11., Kaufen), Jefferies 199 → 168 $ (1.12., Halten), Bernstein Verkaufen mit 169 $; Konsens-Kursziel auf 244 $ gefallen. Leerverkaufsquote steigt (6,0 Mio. Aktien, 7,4 % des Streubesitzes, Benzinga, Datum unklar). Die Meldung, Goldman, JPMorgan und Deutsche Bank favorisierten Solar für 2027, konnte ich im Original nicht lesen (Seite gesperrt) – sie fließt nicht positiv ein. Gesamtbild: Umsatz-Revisionen negativ, Gewinn-Revisionen eher stabil → gemischt.",
+   "quellen": [
+    "https://www.pv-tech.org/first-solar-sales-down-23-year-on-year-cuts-full-year-revenue-guidance/",
+    "https://www.tikr.com/blog/first-solar-is-down-44-in-2026-ubs-says-it-could-double-in-the-next-12-months",
+    "https://stockstory.org/us/stocks/nasdaq/fslr/news/earnings-call/fslr-q3-deep-dive-bookings-slowdown-and-pricing-strength-amid-policy-uncertainty",
+    "https://benzinga.com/quote/FSLR/short-interest"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Zweischneidig. Rückenwind: Die Section-232-Maßnahme vom August (Mindestimportpreise und Zölle auf Polysilizium-Produkte) schützt US-Hersteller ohne chinesische Lieferkette; seit den Zwischenwahlen haben die Demokraten Mehrheiten in beiden Kammern, Roth Capital sieht 80 % Chance auf Verlängerung von ITC/45X. Gegenwind: Nach dem Gesetz von 2025 (OBBBA) bekommen Solarprojekte die Investitions-/Produktionsgutschrift nur noch bei Inbetriebnahme vor 2028 oder Baubeginn bis 4.7.2026 – danach droht eine Nachfragelücke bei US-Kunden. Ein Verlängerungsgesetz bräuchte die Unterschrift des Präsidenten. Offene FEOC-Regeln (Ausschluss von Firmen mit China-Bezug), örtlicher Widerstand gegen Solarparks, Zinsempfindlichkeit (−10 % am 24.9. bei steigenden Renditen), Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.pv-tech.org/us-policy-focus-solar-tax-credits-on-table-after-midterms/",
+    "https://www.businesswire.com/news/home/20260806572170/en/First-Solar-Applauds-Comprehensive-Section-232-Action-on-Polysilicon-and-Derivatives",
+    "https://stockstory.org/us/stocks/nasdaq/fslr/news/earnings-call/fslr-q3-deep-dive-bookings-slowdown-and-pricing-strength-amid-policy-uncertainty",
+    "https://www.tikr.com/blog/first-solar-has-lost-43-from-its-june-high-goldman-sachs-sees-51-upside?.tsrc=rss"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Kein Termin in den nächsten 5 Handelstagen. Wichtigstes Ereignis: Q4-Zahlen mit erster Prognose für 2027, laut Trefis/UBS Ende Februar 2027 (Datum nicht bestätigt). Daneben jederzeit möglich: endgültige FEOC-Leitlinien, Gesetzesinitiativen zur Verlängerung der Gutschriften, Entscheidung über das Werk in Malaysia (1. Halbjahr 2027) und Kundenentscheidungen über rund 4 GW Optionen (etwa die Hälfte binnen fünf Monaten ab Ende Oktober).",
+   "quellen": [
+    "https://mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy",
+    "https://www.trefis.com/stock/fslr/articles/631745/how-much-further-could-first-solar-stock-fall/2026-12-07"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Q3-Zahlen und Prognose über Fachpresse (PV Tech, Mercom) doppelt bestätigt; die Firmenmitteilung und das 10-Q selbst konnte ich nicht lesen. Die 45X-Höhe stammt nur aus einer Quelle (UBS über TIKR), passt aber zur Bruttogewinn-Prognose. Bankempfehlungen für 2027 (tokenpost) nicht prüfbar, Datenportal stockanalysis gesperrt. Konsens-EPS 2027 nur als älterer Wert (23,21 $, Stand Oktober).",
+   "quellen": [
+    "https://www.pv-tech.org/first-solar-sales-down-23-year-on-year-cuts-full-year-revenue-guidance/",
+    "https://mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "First Solar ist der größte US-Modulhersteller ohne chinesische Siliziumkette (eigene Dünnschicht-Technik) – ein echter, politisch geschaffener Vorteil durch Zölle, Section 232 und 45X. Genau das ist auch die Schwäche: Der Burggraben (schwer angreifbarer Wettbewerbsvorteil) hängt an Washington. Wird die Förderung nach 2030 zurückgefahren oder fällt die US-Nachfrage nach dem Auslaufen der Projektgutschriften, schrumpfen Gewinne deutlich. Chance: Stromhunger der Rechenzentren und mögliche Verlängerung durch den neuen Kongress.",
+ "pre_mortem": [
+  "Die Prognose für 2027 (Ende Februar) zeigt sinkende Mengen und Preise, weil US-Projektentwickler nach dem Auslaufen der Investitionsgutschrift weniger bauen; Auftragsbestand fällt unter 40 GW",
+  "Politik: FEOC-Regeln oder eine Gesetzesänderung schmälern 45X, oder der Präsident blockiert jede Verlängerung – der Markt bewertet dann nur noch Gewinne ohne Gutschrift",
+  "Allgemeiner Ausverkauf bzw. steigende Zinsen treffen die zinsempfindlichen Solarwerte (historisch fiel FSLR in Ausverkäufen im Schnitt rund 32 %)"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 mit stabilen Mengen (um 17 GW) und steigenden Preisen",
+  "Neue Aufträge ziehen wieder an (Auftragsbestand wächst)",
+  "Gesetzliche Verlängerung von 45X/ITC oder günstige FEOC-Regeln"
+ ],
+ "gegenthese": "Bei einem Forward-KGV um 7 und 1,5 Mrd. $ Nettokasse ist viel Schlechtes eingepreist; Section 232 schützt den Heimatmarkt, und Banken wie UBS (295 $) und Goldman sehen Verdopplungspotenzial. Selbst wenn 45X ab 2031 schrumpft, verdient First Solar bis dahin jedes Jahr Milliarden, die den heutigen Börsenwert von rund 16,5 Mrd. $ in wenigen Jahren abdecken.",
+ "kill_kriterien": [
+  "Schlusskurs unter 136,71 $ (52-Wochen-Tief) → Boden um 138 $ gescheitert",
+  "Prognose 2027 mit Umsatz oder Modulmenge unter dem Niveau 2026 (4,6–4,9 Mrd. $ bzw. 16–17 GW) oder Auftragsbestand unter 40 GW",
+  "Gesetz oder FEOC-Regel, die 45X für First Solar kürzt",
+  "positiv: Schlusskurs über 177,82 $ (Wochenhoch 9.10.) mit höherem Tief über 138 $ → bessere Trendbewertung"
+ ],
+ "bias_check": "Das niedrige KGV und die Bankempfehlungen erzeugen den Reflex „billig, also kaufen“ (Anker auf dem alten Hoch von 320 $). Dagegen steht, dass fast der ganze Gewinn eine politische Subvention ist. Umgekehrt darf ich den Absturz nicht als Beweis nehmen, dass alles schlecht ist: Gewinn je Aktie stieg zuletzt um 25 %.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-25",
+  "typ": "Quartalszahlen",
+  "titel": "Q4-Zahlen 2026 und erste Prognose für 2027 (laut Trefis/UBS Ende Februar, Datum geschätzt)",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 100,
+   "annahmen": {
+    "eps": "vorausschauend 16 $ (Rückgang statt Wachstum; Mengen und Preise 2027 schwächer)",
+    "multiple": "KGV 5,4 (Markt traut 45X nur noch wenige Jahre zu)",
+    "umsatz": "2027 unter 4,5 Mrd. $",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "Nettokasse rund 1,5 Mrd. $ (30.9.) ≈ 14 $ je Aktie bei rund 107,5 Mio. Aktien (Börsenwert ÷ Kurs)",
+    "rechnung": "16 × 5,4 + 14 ≈ 100 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Schwache Prognose 2027, Nachfragelücke nach Auslaufen der Projektgutschriften, keine Verlängerung von 45X.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 170,
+   "annahmen": {
+    "eps": "vorausschauend 21 $ (etwa das heutige Forward-Niveau: 153,15 ÷ 7,23 ≈ 21,2 $; unter dem älteren Konsens 2027 von 23,21 $)",
+    "multiple": "KGV 7,5 (leicht über heute, weit unter Sektor)",
+    "umsatz": "2027 etwa auf Niveau 2026 (4,6–4,9 Mrd. $)",
+    "verwaesserung": "keine; Rückkauf bis 500 Mio. $ nicht eingerechnet",
+    "nettoverschuldung": "Nettokasse ≈ 14 $ je Aktie",
+    "rechnung": "21 × 7,5 + 14 ≈ 171,5 → 170 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Prognose 2027 stabil, Politik bleibt unverändert, Boden um 138 $ hält.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 250,
+   "annahmen": {
+    "eps": "vorausschauend 24 $ (etwas über dem älteren Konsens 2027)",
+    "multiple": "KGV 9,8 (Rückkehr Richtung Niveau vom Herbst; Goldman-Ziel 272 $ entsprach rund 11,7× EPS 2027)",
+    "umsatz": "2027 über 5,2 Mrd. $, Aufträge ziehen an",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "Nettokasse ≈ 14 $ je Aktie",
+    "rechnung": "24 × 9,8 + 14 ≈ 249 → 250 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Verlängerung von 45X/ITC durch den neuen Kongress, starke Prognose 2027, Solar wird 2027 wieder gekauft.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.pv-tech.org/first-solar-sales-down-23-year-on-year-cuts-full-year-revenue-guidance/",
+   "titel": "PV Tech: First Solar Umsatz −23 %, Jahresprognose gesenkt (30.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 1,23 Mrd. $, Gewinn 571 Mio. $, EPS 5,30 $; Nettokasse 1,5 Mrd. $; Umsatzprognose 2026 auf 4,6–4,9 Mrd. $ und Menge auf 16–17 GW gesenkt; Rückkauf 500 Mio. $; Auftragsbestand 44 GW.",
+   "gegenargument": "Seit fast zwei Monaten bekannt; der Gewinnanstieg zeigt, dass die Ertragskraft (dank Gutschrift) intakt ist."
+  },
+  {
+   "url": "https://mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy",
+   "titel": "Mercom: First Solar senkt Prognose 2026, Q3-Umsatz −23 % (Ende Oktober 2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Neue US-Aufträge nur rund 1,4 GW zu etwa 0,36 $/W; Auftragswert 13,5 Mrd. $; rund 4 GW Kundenoptionen offen; Malaysia-Entscheidung im 1. Halbjahr 2027; FEOC und Section 232 als Unsicherheit genannt.",
+   "gegenargument": "Steigende Preise je Watt zeigen Preissetzungsmacht; schwache Aufträge können nach Klärung der Politik nachgeholt werden."
+  },
+  {
+   "url": "https://www.tikr.com/blog/first-solar-is-down-44-in-2026-ubs-says-it-could-double-in-the-next-12-months",
+   "titel": "TIKR: First Solar −46 % in 2026, UBS sieht Verdopplung (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "UBS Kaufen, Ziel 295 $ (von 330 $, 10.11.); Jefferies 168 $ (1.12.), Bernstein Verkaufen 169 $; Konsensziel 244 $; im Bruttogewinn 2026 stecken 2,07–2,19 Mrd. $ 45X-Gutschrift; Auftragsbestand 50,1 → 44,0 GW.",
+   "gegenargument": "Bankziele hinken dem Kurs hinterher; die 45X-Zahl stammt aus Analysten-/Firmenangaben, die ich nicht im Original gelesen habe."
+  },
+  {
+   "url": "https://www.trefis.com/stock/fslr/articles/631745/how-much-further-could-first-solar-stock-fall/2026-12-07",
+   "titel": "Trefis: Wie tief kann First Solar noch fallen? (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Freier Cashflow über vier Quartale nur rund 0,2 Mrd. $ bei rund 1,9 Mrd. $ Gewinn; Kurs mehr als halbiert seit Juni, ohne neue Firmenmeldung; in 15 Ausverkäufen seit 2007 fiel FSLR im Schnitt rund 32 %.",
+   "gegenargument": "Schwacher Cashflow kann an zeitverzögert ausgezahlten Gutschriften und Fabrikbau liegen, nicht an schwachem Geschäft."
+  },
+  {
+   "url": "https://www.pv-tech.org/us-policy-focus-solar-tax-credits-on-table-after-midterms/",
+   "titel": "PV Tech: Solar-Steuergutschriften nach den Zwischenwahlen wieder auf dem Tisch (15.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Demokraten haben Mehrheiten in beiden Kammern; Roth schätzt die Chance einer Verlängerung von ITC/45X auf 80 %, Branchenleute nur auf 40–50 %; nach dem Gesetz von 2025 gibt es die Projektgutschrift nur noch bei Inbetriebnahme vor 2028 oder Baubeginn bis 4.7.2026.",
+   "gegenargument": "Ein Gesetz braucht die Unterschrift des Präsidenten; der Artikel selbst nennt einen Deal „höchst spekulativ“."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260806572170/en/First-Solar-Applauds-Comprehensive-Section-232-Action-on-Polysilicon-and-Derivatives",
+   "titel": "First Solar begrüßt Section-232-Maßnahme zu Polysilizium (6.8.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die US-Regierung führte Mindestimportpreise und Wertzölle auf Polysilizium-Produkte ein; First Solar sieht sich mit rund 17 GW US-Kapazität bis 2027 ohne China-Abhängigkeit als Gewinner.",
+   "gegenargument": "Trotz der Maßnahme fiel die Aktie seither weiter, weil Kunden mit Bestellungen zögerten; Eigenlob der Firma."
+  },
+  {
+   "url": "https://stockstory.org/us/stocks/nasdaq/fslr/news/earnings-call/fslr-q3-deep-dive-bookings-slowdown-and-pricing-strength-amid-policy-uncertainty",
+   "titel": "StockStory: FSLR Q3 – Auftragsflaute, starke Preise, politische Unsicherheit (Ende Oktober 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 6 % unter Erwartung, EPS 5,30 $ über Erwartung (4,67 $); Chef nennt wachsenden örtlichen Widerstand gegen Solarparks; Kunden fehlt Klarheit für Lieferungen nach 2028.",
+   "gegenargument": "Zusammenfassung eines Datenportals, Telefonkonferenz nicht im Original gelesen."
+  },
+  {
+   "url": "https://www.tikr.com/blog/first-solar-has-lost-43-from-its-june-high-goldman-sachs-sees-51-upside?.tsrc=rss",
+   "titel": "TIKR: Goldman sieht 51 % Potenzial (8.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Goldman senkte das Ziel auf 272 $ (Kaufen); Konsens-EPS 2027 damals 23,21 $, in 90 Tagen kaum verändert; Rückgang kam vom Bewertungsmultiple, nicht von Schätzungen.",
+   "gegenargument": "Vor der Prognosesenkung Ende Oktober geschrieben; Kurs seither nochmals rund 15 % tiefer."
+  },
+  {
+   "url": "https://benzinga.com/quote/FSLR/short-interest",
+   "titel": "Benzinga: Leerverkäufe FSLR (Datum unklar)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "6,0 Mio. Aktien leerverkauft (vorher 5,0 Mio.), 7,4 % des Streubesitzes, 1,9 Tage zur Eindeckung, steigend.",
+   "gegenargument": "Stichtag nicht angegeben; nur als Warnsignal verwendet."
+  }
+ ],
+ "negativ_suche": [
+  "First Solar downgrade December 2026",
+  "First Solar 45X tax credit risk Congress 2026 repeal FEOC",
+  "First Solar Jefferies $168 target December 2026 bookings",
+  "First Solar short interest December 2026"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "datenluecken": [
+  "Firmenmitteilung und 10-Q zum Q3 nicht im Original gelesen (Bruttomarge, 45X-Betrag je Quartal, Forderungen aus 45X)",
+  "Meldung „Goldman, JPMorgan, Deutsche Bank favorisieren Solar für 2027“ (tokenpost.com) nicht lesbar – Kursziele und Datum unbestätigt",
+  "Aktuelle Konsens-Schätzungen 2027 und deren Richtung in den letzten 30/90 Tagen",
+  "Genauer Auslaufplan von 45X nach dem Gesetz von 2025 heute nicht geprüft",
+  "Termin der Q4-Zahlen nicht bestätigt"
+ ],
+ "selbstkritik": "Erstprüfung. Die Kernfrage – wie lange trägt 45X die Gewinne – kann ich nur grob beantworten; die Szenarien nehmen an, dass die Gutschrift im 12-Monats-Horizont läuft und nur die Bewertung schwankt. Revisionen habe ich als „gemischt“ eingestuft (Umsatz runter, Gewinn stabil); wer sie als „negativ“ liest, bekommt zusätzlich das K.-o. „fallendes Messer“. Die Bankempfehlungen für 2027 aus den News konnte ich nicht unabhängig bestätigen.",
+ "handelbarkeit": "Nasdaq-Standardwert; Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "9–15 Monate"
+}

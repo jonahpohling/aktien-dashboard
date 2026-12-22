@@ -1,0 +1,277 @@
+{
+ "symbol": "ARM",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht kaufen: Arm ist selbst nach dem Absturz mit dem rund 76-Fachen des erwarteten Gewinns sehr teuer, das Kerngeschäft mit Lizenzgebühren wächst kaum noch, fast ein Drittel des letzten Quartalsumsatzes kam von Firmen des Großaktionärs SoftBank, und ein Gerichtsentscheid im Streit mit Qualcomm steht noch aus.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 21.12.: 197,20 $, 17 % unter der noch leicht steigenden 200-Tage-Linie (238,91 $), aber knapp über der 50-Tage-Linie (191,67 $). 6 Monate −55 %, 3 Monate −26 %, schwächer als der KI-Sektor im Dashboard. Kein höheres Tief: 152,20 $ (20.11.), 151,90 $ (14.12.). Die Erholung um rund 24 % in einer Woche kam mit der allgemeinen Chip-Rally nach Oracle-Zahlen, nicht mit Firmennachrichten. Sehr hohe Schwankung (96 % im Jahr).",
+   "quellen": [
+    "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "KGV 224 (bereinigt laut 247 Wall St. 184) und Forward-KGV 76 gegen KI-Sektor-Median 42,9/20,2; rund 32-facher Umsatz, über 140-facher freier Cashflow (247 Wall St., 7.12.). Grobe Rückrechnung (Schätzung): Selbst wenn das bereinigte EPS wie erwartet von 1,77 $ (GJ 2026) auf 4,16 $ (GJ 2029) steigt, läge das KGV auf diesen Gewinn noch bei rund 47. Der Preis setzt also voraus, dass Arms eigener Server-Chip (AGI CPU) ein großes zweites Standbein wird – bisher erst bis 2 Mrd. $ Umsatz für GJ 27/28 in Aussicht gestellt, bei Bruttomargen von nur 38–42 %.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/07/arm-stock-is-down-64-from-its-high-is-it-time-to-buy-the-dip/",
+    "https://www.tikr.com/blog/arm-sinks-18-in-a-month-as-ai-chips-slide-and-softbank-questions-mount-time-to-buy",
+    "https://finviz.com/news/416425/arm-beats-and-doubles-its-agi-cpu-ambitions-but-a-sharp-royalty-slowdown-clouds-the-core-annuity"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Q2 GJ27 (bis 30.9.): Umsatz 1,443 Mrd. $ (+27 %), aber getragen von Lizenzen (773 Mio. $, +50 %); Lizenzgebühren pro Chip (Royalties, das wiederkehrende Kerngeschäft) nur +8 % auf 670 Mio. $, Ausblick Q3 niedrig einstellig. Bereinigte operative Marge 44 %, nach US-Regeln fiel der Gewinn aber auf 130 Mio. $ (Vorjahr 238 Mio. $), F&E stieg auf 857 Mio. $; freier Cashflow im Quartal −73 % auf 110 Mio. $. Klumpenrisiko: Umsatz mit SoftBank-Firmen 424 Mio. $ = 29 % des Quartals; im GJ 2026 704 Mio. $ (14 %), dazu 617 Mio. $ noch nicht abgerechnete Forderungen gegenüber SoftBank-Firmen. Qualcomm brachte rund 9 % des Umsatzes. Bilanz schuldenfrei (Kassenhöhe heute nicht geprüft).",
+   "quellen": [
+    "https://finviz.com/news/416425/arm-beats-and-doubles-its-agi-cpu-ambitions-but-a-sharp-royalty-slowdown-clouds-the-core-annuity",
+    "https://247wallst.com/investing/2026/12/07/arm-stock-is-down-64-from-its-high-is-it-time-to-buy-the-dip/",
+    "https://www.tikr.com/blog/softbank-falls-14-and-72-of-arms-shares-sit-pledged-behind-its-loans"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Q2 über Erwartungen (EPS 0,52 $ vs. 0,48 $), Q3-Ausblick 1,54 Mrd. $ Umsatz und 0,56 $ EPS; Royalty-Wachstum für das Gesamtjahr aber von rund 20 % auf „hohe Zehner“ gesenkt. Gewinnschätzungen laut TIKR stabil. Negativ: BofA senkte am 14.12. das Ziel von 230 auf 175 $ (Neutral) – unter dem heutigen Kurs. Leerverkäufer Hunterbrook ist seit 3./4.12. short und wirft SoftBank vor, Arms Wachstum mit Aufträgen und durch Übernahme von Entwicklungskosten bei Graphcore/Ampere zu stützen; Arm kommentiert die Verträge nicht. Chef Rene Haas ist seit 1.12. zugleich Vizechef von SoftBank (Interessenkonflikt). Positiv, aber ohne Umsatz: Robotik-Standard mit Anthropic (16.12.).",
+   "quellen": [
+    "https://finviz.com/news/416425/arm-beats-and-doubles-its-agi-cpu-ambitions-but-a-sharp-royalty-slowdown-clouds-the-core-annuity",
+    "https://www.tikr.com/blog/arm-sinks-18-in-a-month-as-ai-chips-slide-and-softbank-questions-mount-time-to-buy",
+    "https://www.asktraders.com/analysis/short-seller-hunterbrook-says-softbank-props-up-arm-growth-with-700m-of-sales/",
+    "https://247wallst.com/investing/2026/12/04/short-seller-hunterbrook-is-betting-against-arm-stock/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Arm hängt an der KI-Stimmung: Zweifel an der Finanzierung von OpenAI (WSJ, 3.12.), in das SoftBank 64,6 Mrd. $ investiert hat, belasten doppelt. SoftBank hat 72 % aller Arm-Aktien für einen Kredit über 25 Mrd. $ verpfändet, meldete für das Septemberquartal rund 7,1 Mrd. $ Verlust und verlor am 20.11. 14,5 % – ein Zwangsverkauf von Arm-Aktien ist das Schwanzrisiko. Nur rund 13,5 % der Aktien sind frei handelbar, was Bewegungen verstärkt. Dazu: neues US-Exportverbot für KI-Chips nach China (Senat 21.12., Sektor-News), hohe Zinsempfindlichkeit, Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.tikr.com/blog/softbank-falls-14-and-72-of-arms-shares-sit-pledged-behind-its-loans",
+    "https://www.tikr.com/blog/arm-sinks-18-in-a-month-as-ai-chips-slide-and-softbank-questions-mount-time-to-buy",
+    "https://247wallst.com/investing/2026/12/07/arm-stock-is-down-64-from-its-high-is-it-time-to-buy-the-dip/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Offen und binär: Im Streit mit Qualcomm stellte eine Jury am 13.10. zwei Vertragsverletzungen Arms fest; die Richterin entscheidet noch, ob Qualcomm deshalb fünf Jahre keine Lizenzgebühren auf bestimmte Produkte zahlen muss (geschätzt rund 300 Mio. $ im Jahr). Erwartet wurde das bis Jahresende, ein Urteil fand ich nicht. Zahlen für Q3 GJ27 Anfang Februar 2027 (Datum geschätzt) mit erster Prognose für den eigenen Chip im GJ 2028. Dazu jederzeit SoftBank-Nachrichten.",
+   "quellen": [
+    "https://futurumgroup.com/insights/qualcomm-wins-liability-verdict-against-arm-with-royalty-suspension-ruling-to-follow/",
+    "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Quartalszahlen nur über Datenportale (Finviz/Earnings Whispers, 247 Wall St.) gelesen; der Aktionärsbrief und das 6-K selbst waren nicht abrufbar (Arm-Newsroom nur Verweis). SoftBank-Anteile und Kreditdaten aus TIKR mit Verweis auf Filings, Hunterbrook-Vorwürfe über zwei Berichte, Arm-Gegenrede nur indirekt. Stand des Qualcomm-Verfahrens unklar. Gut die Hälfte der Quellen ist Tier 3, eine Tier 4.",
+   "quellen": [
+    "https://newsroom.arm.com/news/arm-holdings-plc-reports-results-for-the-second-quarter-of-the-fiscal-year-ending-2027"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte Vorwürfe zur Umsatz- und Kostenqualität: Leerverkäufer Hunterbrook (3./4.12.2026) wirft vor, SoftBank stütze Arms Wachstum mit Aufträgen (29 % des Q2-Umsatzes) und trage Entwicklungskosten bei Graphcore/Ampere; Arm hat die Verträge nicht offengelegt bzw. inhaltlich nicht widerlegt"
+ ],
+ "langfrist": "Arms Befehlssatz steckt in fast jedem Smartphone und gewinnt in Rechenzentren Anteile (laut Arm über 60 % der Server bei großen Cloud-Anbietern Ende 2026) – ein breiter Burggraben (schwer angreifbarer Wettbewerbsvorteil) durch Software-Ökosystem und Wechselkosten. Mit eigenen Chips wird Arm aber zum Konkurrenten seiner Kunden (Streit mit Qualcomm), und die freie RISC-V-Architektur ist eine langfristige Alternative. Die Kapitalstruktur – SoftBank hält 86 % und hat den Großteil verpfändet – bleibt ein Dauerrisiko für Kleinaktionäre.",
+ "pre_mortem": [
+  "SoftBank gerät wegen OpenAI-Zusagen und Verlusten in Geldnot, Kreditgeber oder SoftBank verkaufen Arm-Aktien in den dünnen Markt; SoftBank-Aufträge an Arm werden gekürzt",
+  "Die Richterin setzt die Lizenzgebühren von Qualcomm für fünf Jahre aus, und die Royalties wachsen wegen schwacher Smartphone-Nachfrage kaum noch",
+  "KI-Werte werden allgemein niedriger bewertet; ein Forward-KGV von 30–40 statt 76 halbiert den Kurs auch ohne Gewinnrückgang"
+ ],
+ "bull_bedingungen": [
+  "Eigener AGI-CPU-Chip liefert pünktlich und die Prognose für GJ 2028 übertrifft die bisher genannten bis 2 Mrd. $ deutlich",
+  "Royalties wachsen wieder zweistellig",
+  "Qualcomm-Urteil ohne Aussetzung der Gebühren",
+  "SoftBank-Finanzierung stabilisiert sich ohne Verkauf von Arm-Aktien"
+ ],
+ "gegenthese": "Arm wächst um 27 %, verdient bereinigt 44 % operative Marge und erobert mit Rechenzentren und eigenen Chips einen viel größeren Markt; das Forward-KGV liegt unter dem eigenen Dreijahresschnitt von 86. Die SoftBank-Zahlungen sind im 6-K offengelegt, und laut SoftBank zu Marktpreisen – ein Bilanzbetrug ist nicht belegt.",
+ "kill_kriterien": [
+  "Schlusskurs unter 151,90 $ (Tief vom 14.12.) → Erholung gescheitert",
+  "Gericht setzt Qualcomm-Lizenzgebühren aus oder Arm senkt den Ausblick (Royalties oder AGI-CPU-Umsatz)",
+  "Meldung über Verkauf/Verwertung verpfändeter Arm-Aktien durch SoftBank oder Kreditgeber",
+  "positiv: klare Widerlegung der Hunterbrook-Vorwürfe (Offenlegung der SoftBank-Verträge) und Schlusskurse über 238,91 $ (200-Tage-Linie) → Neubewertung"
+ ],
+ "bias_check": "Der Abstand zum Hoch von 452 $ verleitet zu „billig im Vergleich“ (Ankereffekt); gemessen am Gewinn ist die Aktie weiter teuer. Die Erholung der letzten Woche (Recency) kam vom Sektor. Umgekehrt stammt der Hauptvorwurf von einem Leerverkäufer mit eigener Short-Position – ich gewichte ihn als Warnsignal, nicht als Beweis.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-04",
+  "typ": "Quartalszahlen",
+  "titel": "Zahlen Q3 GJ 2027 mit erster Prognose für eigene Chips im GJ 2028 (laut TIKR Anfang Februar, Datum geschätzt); Gerichtsentscheid Qualcomm (Royalty-Aussetzung) ohne bekannten Termin",
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 72,
+   "annahmen": {
+    "eps": "vorausschauend 2,40 $ (unter heutigem Forward-EPS von rund 2,60 $ = 197,20 ÷ 75,88; Qualcomm-Gebühren fallen weg, SoftBank-Aufträge sinken)",
+    "multiple": "KGV 30 (KI-Abwertung, Zweifel an Gewinnqualität)",
+    "umsatz": "Wachstum unter 10 %",
+    "verwaesserung": "gering, aktienbasierte Vergütung nicht beziffert",
+    "nettoverschuldung": "schuldenfrei; Kasse nicht geprüft, bei rund 1,07 Mrd. Aktien je Aktie gering – im KGV enthalten",
+    "rechnung": "2,40 × 30 = 72 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Negatives Qualcomm-Urteil, SoftBank-Stress mit Aktienverkäufen, KI-Werte werden abgestraft.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 42,
+   "kursziel": 186,
+   "annahmen": {
+    "eps": "vorausschauend 2,90 $ (Wachstum gut 10 % auf das heutige Forward-EPS)",
+    "multiple": "KGV 64 (zwischen BofA-Ziel-Niveau und heutigem 76; unter dem Dreijahresschnitt 86)",
+    "umsatz": "+20 bis 25 %, getragen von Lizenzen und erstem Chip-Umsatz",
+    "verwaesserung": "gering",
+    "nettoverschuldung": "im KGV enthalten",
+    "rechnung": "2,90 × 64 ≈ 186 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "Chip-Prognose im Rahmen, Royalties wachsen einstellig, SoftBank bleibt ruhig.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 420,
+   "annahmen": {
+    "eps": "vorausschauend 3,50 $ (Chip-Umsatz deutlich über Plan)",
+    "multiple": "KGV 120 (Rückkehr Richtung Hochphase; im Juni lag es bei rund 200)",
+    "umsatz": "über +35 %",
+    "verwaesserung": "gering",
+    "nettoverschuldung": "im KGV enthalten",
+    "rechnung": "3,50 × 120 = 420 $",
+    "eurusd": 1.0686
+   },
+   "ausloeser": "AGI-CPU wird zum Erfolg, KI-Euphorie kehrt zurück, Qualcomm-Streit ohne Gebührenaussetzung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/416425/arm-beats-and-doubles-its-agi-cpu-ambitions-but-a-sharp-royalty-slowdown-clouds-the-core-annuity",
+   "titel": "Finviz/Earnings Whispers: Arm übertrifft Erwartungen, aber Royalties bremsen stark (Nov. 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,443 Mrd. $ (+27 %), Lizenzen +50 %, Royalties nur +8 %, Royalty-Ausblick Q3 niedrig einstellig; Ausblick Q3 1,54 Mrd. $ und EPS 0,56 $; AGI-CPU-Umsatz für GJ 27/28 bis 2 Mrd. $ bei 38–42 % Bruttomarge.",
+   "gegenargument": "Lizenzen laufen dem Royalty-Umsatz oft voraus; Rechenzentrums-Royalties haben sich verdoppelt."
+  },
+  {
+   "url": "https://newsroom.arm.com/news/arm-holdings-plc-reports-results-for-the-second-quarter-of-the-fiscal-year-ending-2027",
+   "titel": "Arm Newsroom: Ergebnis Q2 GJ 2027 (4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt Veröffentlichung der Zahlen am 4.11. für das Quartal bis 30.9.; Zahlen selbst nur im verlinkten Aktionärsbrief bzw. 6-K.",
+   "gegenargument": "Enthält keine Zahlen; Detailangaben stammen aus Sekundärquellen."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/07/arm-stock-is-down-64-from-its-high-is-it-time-to-buy-the-dip/",
+   "titel": "24/7 Wall St.: Arm 64 % unter Hoch – Zeit zum Kaufen? (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Gewinn nach US-Regeln 130 Mio. $ (Vorjahr 238), F&E 857 Mio. $, freier Cashflow im Quartal 110 Mio. $ (−73 %); Umsatz mit verbundenen Firmen 424 Mio. $ = 29 % des Quartals; Streubesitz rund 13,5 %.",
+   "gegenargument": "Zahlen stammen aus dem 6-K, wurden aber von einer Meinungsseite aufbereitet; nur als Warnsignal und Quartalsdaten verwendet."
+  },
+  {
+   "url": "https://www.asktraders.com/analysis/short-seller-hunterbrook-says-softbank-props-up-arm-growth-with-700m-of-sales/",
+   "titel": "AskTraders: Hunterbrook – SoftBank stützt Arms Wachstum mit 700 Mio. $ Umsatz (3.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Umsatz mit SoftBank-Firmen stieg von 4,4 Mio. $ auf rund 700 Mio. $ im Jahr (14 % des Umsatzes, 61 % des Wachstums); ohne ihn 9 % statt 23 % Wachstum; Vertrag mit 10 Tagen Frist kündbar; 769 Mio. Arm-Aktien für 25 Mrd. $ verpfändet.",
+   "gegenargument": "Autor ist short und profitiert vom Kursfall; die Zahlungen sind offengelegt, SoftBank nennt sie marktüblich."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/04/short-seller-hunterbrook-is-betting-against-arm-stock/",
+   "titel": "24/7 Wall St.: Leerverkäufer Hunterbrook wettet gegen Arm (4.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Das 6-K bestätigt SoftBank-Beratungsumsatz von 208,7 Mio. $ im Quartal (vorher 177,9) und 616,4 Mio. $ nicht abgerechnete Forderungen; Kurs schloss am Tag des Berichts sogar 3,3 % höher.",
+   "gegenargument": "Offenlegung heißt nicht Manipulation; der Markt reagierte kaum."
+  },
+  {
+   "url": "https://www.tikr.com/blog/softbank-falls-14-and-72-of-arms-shares-sit-pledged-behind-its-loans",
+   "titel": "TIKR: SoftBank −14 %, 72 % der Arm-Aktien verpfändet (21.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "SoftBank hält 86,4 % (922,7 Mio. Aktien), davon 769 Mio. verpfändet; 25 Mrd. $ Kredit gezogen; SoftBank-Quartalsverlust rund 7,1 Mrd. $; Arm fiel am 20.11. um 14 % auf 152,20 $.",
+   "gegenargument": "Rechnerisch rund 33 $ Schuld je verpfändeter Aktie – weit unter dem Kurs, ein Zwangsverkauf ist kurzfristig unwahrscheinlich."
+  },
+  {
+   "url": "https://www.tikr.com/blog/arm-sinks-18-in-a-month-as-ai-chips-slide-and-softbank-questions-mount-time-to-buy",
+   "titel": "TIKR: Arm −18 % in einem Monat (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BofA senkte das Ziel am 14.12. auf 175 $ (Neutral); Konsens-EPS 1,77 $ (GJ 26) bis 4,16 $ (GJ 29) unverändert; Haas seit 1.12. Vizechef von SoftBank.",
+   "gegenargument": "Gleichbleibende Gewinnschätzungen sprechen dafür, dass nur die Bewertung gefallen ist."
+  },
+  {
+   "url": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy",
+   "titel": "TIKR: Arm +24 % in einer Woche (19.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Erholung kam von der Chip-Rally nach Oracle-Zahlen; Robotik-Standard mit Anthropic ist eine Forschungsvorschau ohne Umsatz; Forward-KGV 75 am 17.12.",
+   "gegenargument": "Sektor-Rallys können schnell drehen; kein neuer Firmenbeleg."
+  },
+  {
+   "url": "https://futurumgroup.com/insights/qualcomm-wins-liability-verdict-against-arm-with-royalty-suspension-ruling-to-follow/",
+   "titel": "Futurum: Qualcomm gewinnt Haftungsurteil gegen Arm, Entscheid zur Gebührenaussetzung folgt (27.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "unklar",
+   "kernaussage": "Jury (13.10.) sah zwei Vertragsverletzungen Arms; die Richterin entscheidet, ob Qualcomm fünf Jahre keine Royalties auf bestimmte Produkte zahlt (geschätzt rund 300 Mio. $ im Jahr); Qualcomm war rund 9 % des Umsatzes GJ 2026.",
+   "gegenargument": "Arm gewann vier von sechs Punkten; Schadenersatz nur symbolisch; Berufung wahrscheinlich, Ausgang offen."
+  }
+ ],
+ "negativ_suche": [
+  "Hunterbrook Arm SoftBank short report accounting",
+  "Arm Holdings downgrade price target cut December 2026",
+  "SoftBank Arm shares margin loan sell stake December 2026",
+  "Arm Qualcomm lawsuit 2026 appeal ruling",
+  "Noreika ruling Qualcomm Arm royalty suspension Section 8.3 December 2026 (kein Urteil gefunden)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "datenluecken": [
+  "Aktionärsbrief bzw. 6-K zu Q2 GJ27 nicht im Original gelesen; Kasse, aktienbasierte Vergütung und Aktienzahl-Entwicklung nicht geprüft",
+  "Stand des Qualcomm-Verfahrens (Entscheid zur Royalty-Aussetzung) unbekannt",
+  "Konsens für GJ 2027/2028 und Richtung der Schätzungen der letzten 30/90 Tage",
+  "Bestätigter Termin der nächsten Zahlen",
+  "stockanalysis.com (Kennzahlen, Leerverkaufsquote) nicht abrufbar"
+ ],
+ "selbstkritik": "Erstprüfung. Das K.-o. wegen der Hunterbrook-Vorwürfe ist eine strenge Auslegung: Die Zahlungen sind offengelegt, ein Bilanzbetrug ist nicht belegt; das Urteil wäre aber auch ohne K.-o. wegen der Bewertung „widersprochen“. Die Szenario-Spanne ist wegen der extremen Schwankung sehr breit; das Bull-KGV von 120 ist kaum begründbar außer durch Rückkehr der KI-Euphorie. Quellenlage überwiegend Datenportale und Meinungsseiten.",
+ "handelbarkeit": "Nasdaq-Wert (ADS); Handel über deutsche Börsenplätze und Spread nicht einzeln geprüft. Sehr schwankungsanfällig – Order am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12+ Monate"
+}

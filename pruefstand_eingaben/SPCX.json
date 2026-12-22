@@ -3,12 +3,14 @@
  "risikoklasse": "spekulativ",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Noch nicht kaufen: SpaceX kostet rund das 40-Fache des Jahresumsatzes. Der Starship-Testflug wurde am 20.12. wegen eines Treibstofflecks an der Startanlage abgebrochen; der nächste Versuch ist heute ab 22 Uhr deutscher Zeit, also erst zum US-Börsenschluss.",
+ "urteil_kurz": "Noch nicht kaufen: Der Starship-Testflug ist am 21.12. doch gestartet, und der Booster wurde gefangen – das ist ein technischer Erfolg, ändert aber nichts daran, dass SpaceX rund das 40-Fache des Jahresumsatzes kostet. Der Fang des Schiffs ist heute gegen 20:45 Uhr deutscher Zeit geplant, also mitten im US-Handel.",
  "teilscores": {
   "p1_trend": {
    "punkte": 9,
-   "begruendung": "Schluss 18.12.: 154,00 $ (+1,0 %). Über der 50-Tage-Linie (142,03 $), höhere Tagestiefs (125,81 → 128,20 $). Nächster Widerstand das Wochenhoch vom 9.10. (162,57 $); seit dem Börsengang im Juni laut Stocktwits rund 9 % im Minus. Eine 200-Tage-Linie gibt es mangels Historie nicht; Schwankung 62 % im Jahr.",
-   "quellen": [],
+   "begruendung": "Schluss 21.12.: 151,77 $ (−1,45 % im regulären Handel, nachbörslich laut Stocktwits +1,3 % nach dem Booster-Fang). Über der 50-Tage-Linie (141,81 $), höhere Tagestiefs (125,81 → 128,20 $). Widerstände 154,00 $ (höchster Schluss 20 Tage) und 162,57 $ (Wochenhoch 9.10.). Eine 200-Tage-Linie gibt es mangels Historie nicht; in 6 Monaten −18 %, gegenüber dem Raumfahrt-Sektor aber +19 Prozentpunkte. Schwankung 62 % im Jahr.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN"
+   ],
    "max": 15
   },
   "p2_bewertung": {
@@ -32,11 +34,12 @@
   },
   "p4_revisionen_news": {
    "punkte": 6,
-   "begruendung": "Analysten überwiegend positiv, Ziele aber sinkend: Wells Fargo senkte am 14.12. von 274 auf 240 $ (Overweight, MarketBeat); TD Cowen bestätigte am 18.12. Kaufen mit 224 $; Goldman Kaufen 245 $; BNP Paribas Exane Underperform 100 $. MarketBeat-Konsens ‚Moderate Buy‘, Durchschnittsziel 245 $ (4 Strong Buy, 30 Buy, 8 Hold, 2 Sell). Viele dieser Banken verdienen an SpaceX-Kapitalmaßnahmen. Insider: COO Shotwell verkaufte am 22.9. rund 342.000 Aktien zu 153,57 $ nach 10b5-1-Plan (geplanter Verkauf). Reuters-Bericht zum Broadcom-Chip und Musks Dementi (16./17.12.) wenig relevant. Schätzungsänderungen nicht belegt → ‚gemischt‘. Neu laut Benzinga-Schlagzeile (18.12., Artikel nicht gelesen): Investor Bill Ackman unterstützt SpaceX – nicht gewertet, weil Umfang und Einstiegskurs unbekannt sind.",
+   "begruendung": "Neu seit gestern: Starship-Flug 16 startete am 21.12. um rund 22:14 Uhr deutscher Zeit; der Super-Heavy-Booster wurde nach rund 6,5 Minuten vom Startturm gefangen (erster Fang seit März 2025 und erster der neuen V3-Version), das Schiff erreichte die Umlaufbahn und setzte 24 Starlink-V3-Satelliten aus (Teslarati, Stocktwits, 21.12.). Das ist technisch positiv, aber für Umsatz und Gewinn 2027 kaum messbar. Analysten unverändert: Wells Fargo senkte am 14.12. auf 240 $ (Overweight), TD Cowen Kaufen 224 $ (18.12.), BNP Paribas Exane Underperform 100 $, MarketBeat-Konsens ‚Moderate Buy‘ mit rund 245 $. Viele dieser Banken verdienen an SpaceX-Kapitalmaßnahmen. Keine neuen Herabstufungen oder Klagen gefunden. Schätzungsänderungen weiterhin nicht belegt → ‚gemischt‘.",
    "quellen": [
+    "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+    "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN",
     "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-has-lowered-expectations-for-spacex-nasdaq-spcx-stock-price-2026-12-14/",
-    "https://www.investing.com/news/analyst-ratings/spacex-stock-buy-rating-reiterated-by-td-cowen-ahead-of-starship-flight-16-93CH-5094768",
-    "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/"
+    "https://www.investing.com/news/analyst-ratings/spacex-stock-buy-rating-reiterated-by-td-cowen-ahead-of-starship-flight-16-93CH-5094768"
    ],
    "max": 10
   },
@@ -50,10 +53,10 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 3,
-   "begruendung": "Der 16. Starship-Testflug wurde am 20.12. rund 20 Minuten vor dem Start wegen eines Lecks in der Betankungsanlage am Boden abgebrochen; die Rakete selbst war nicht betroffen. Neues Startfenster: heute, 21.12., 22:00–23:15 Uhr deutscher Zeit (ab US-Börsenschluss), Ersatz am 22.12. zur gleichen Zeit, sonst Pause bis 4.1. Der reguläre Handel heute läuft also noch ohne Ergebnis; auf Start und Booster-Fang (nach rund 6,5 Minuten) reagiert er erst am 22.12. Der Fang des Schiffs folgt rund 22,5 Stunden nach dem Start, bei Start um 22 Uhr also am 22.12. gegen 20:30 Uhr – mitten im Handel. Stand 21.12. vor US-Handelsbeginn kein Ergebnis gefunden. Q4-Zahlen (Termin unbekannt), danach Freigabe gesperrter Aktien. Angebotsdruck: Seit 9.12. dürfen bis zu 797,6 Mio. weitere Altaktien (rund 6 % aller Aktien) gehandelt werden; Musks rund 6,4 Mrd. Aktien bleiben bis 12.6.2027 gesperrt (TIKR 8.12.).",
+   "begruendung": "Der Start ist gelungen, die erste Hälfte des Doppelfangs auch. Offen ist der Fang des Schiffs (Ship 43) am Turm, laut SpaceX-Zeitplan heute, 22.12., gegen 14:45 Uhr Ostküstenzeit (rund 20:45 Uhr deutscher Zeit) – nur wenn Wiedereintritt und Landesysteme vorher als gesund bestätigt werden. Ein Fang wäre eine Weltpremiere, ein Verlust des Schiffs ein sichtbarer Rückschlag; beides fällt in den US-Handel. Danach: Q4-Zahlen (Termin unbekannt), anschließend Freigabe weiterer gesperrter Aktien (352 Mio. nach den Q4-Zahlen, 176 Mio. am 18.3., Musks rund 6,4 Mrd. am 12.6.2027).",
    "quellen": [
-    "https://cosmicherald.com/article/starship-flight-16-scrubbed-ground-propellant-leak-retry-december-2026",
-    "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
+    "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+    "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN",
     "https://www.webull.com/news/15414125170107392",
     "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died"
    ],
@@ -61,12 +64,11 @@
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Bilanz und Kunden aus dem 10-Q (Prüfung vom 16.12.), Startplan aus ABC News (Tier 2), Abbruch und neuer Termin aus mehreren übereinstimmenden Fachmeldungen. Schwach: nur sechs Monate Kurshistorie, keine 200-Tage-Linie, Umsatzkonsens 2027 unklar, Leasing-Bedingungen nur aus einem Sekundärbericht, Termin der Q4-Zahlen unbekannt. Die Live-Seite von Spaceflight Now lag nur in einer Fassung vor dem Abbruch vor.",
+   "begruendung": "Bilanz und Kunden aus dem 10-Q (Prüfung vom 16.12.). Start und Booster-Fang sind durch zwei voneinander unabhängige Berichte mit Uhrzeiten belegt (Teslarati, Stocktwits), Musks Begründung für die Verschiebung vom 20.12. durch Yahoo Finance. Widerspruch in den Dashboard-Daten: termine.json meldet für den 21.12. eine erneute Verschiebung – das betraf nur den 20.12.; am 21.12. ist die Rakete gestartet. Space.com und der 24/7-Wall-St.-Artikel waren nicht abrufbar. Schwach bleiben: sechs Monate Kurshistorie, keine 200-Tage-Linie, Umsatzkonsens 2027 unklar, Leasing-Bedingungen nur aus einem Sekundärbericht, Termin der Q4-Zahlen unbekannt.",
    "quellen": [
-    "https://cosmicherald.com/article/starship-flight-16-scrubbed-ground-propellant-leak-retry-december-2026",
-    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
-    "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
-    "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-has-lowered-expectations-for-spacex-nasdaq-spcx-stock-price-2026-12-14/"
+    "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+    "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html",
+    "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
    ],
    "max": 15
   }
@@ -84,19 +86,19 @@
   "Starship fliegt regelmäßig und bringt Starlink V3 in Serie ins All",
   "Investitionen beginnen Cashflow zu bringen, ohne neue Kapitalerhöhung"
  ],
- "gegenthese": "SpaceX hat netto über 50 Mrd. $ Cash (ohne Leasing), verdient operativ Geld und wächst um über 100 %. Der Verkaufsdruck nach den Freigaben im Dezember blieb aus, und ein gelungener Doppelfang wäre ein Meilenstein, den kein Konkurrent erreicht; der Abbruch lag nur an der Bodenanlage.",
+ "gegenthese": "SpaceX hat netto über 50 Mrd. $ Cash (ohne Leasing), verdient operativ Geld und wächst um über 100 %. Mit dem ersten Fang eines V3-Boosters ist Starship der vollen Wiederverwendbarkeit näher als jedes Konkurrenzsystem; gelingt heute auch der Schiffsfang, sinken die Startkosten für Starlink V3 deutlich.",
  "kill_kriterien": [
-  "Erfolgreicher Doppelfang und danach zwei Schlusskurse über 162,57 $ (Wochenhoch vom 9.10.) → Urteil neu prüfen",
-  "Schlusskurs unter 142,03 $ (50-Tage-Linie) → Erholung gebrochen; unter 125,81 $ (Tief 24.11.) → neuer Abwärtstrend",
+  "Schiffsfang gelingt und danach zwei Schlusskurse über 162,57 $ (Wochenhoch vom 9.10.) → Urteil neu prüfen",
+  "Schlusskurs unter 141,81 $ (50-Tage-Linie) → Erholung gebrochen; unter 125,81 $ (Tief 24.11.) → neuer Abwärtstrend",
   "Q4-Zahlen bestätigen 33–37 Mrd. $ Umsatz für Q1 2027 und der Geldabfluss sinkt → Neubewertung nach oben",
   "Verlust eines der zwei Großkunden oder neue Kapitalerhöhung → noch negativer",
-  "Explosion mit Schäden am Startturm → Starship-Zeitplan 2027 gefährdet"
+  "Schiff zerstört Teile des Startturms beim Fangversuch → Starship-Zeitplan 2027 gefährdet"
  ],
- "bias_check": "Die Rally der Raumfahrtwerte vor dem Wochenende und die Faszination für den Doppelfang erzeugen Kaufdruck. Das Urteil hängt bewusst nicht am Testflug: Auch ein Erfolg ändert nichts an der Bewertung. Gegenprobe: Meine Zielkurse liegen weit unter den Analystenzielen (rund 245 $); ich könnte das Wachstum unterschätzen.",
+ "bias_check": "Der gelungene Booster-Fang und die Aussicht auf eine Weltpremiere heute erzeugen starken Kaufdruck (Recency und starke Story). Das Urteil hängt bewusst nicht am Testflug: Auch ein vollständiger Erfolg ändert den Umsatz 2027 kaum und nichts an der Bewertung. Gegenprobe: Meine Zielkurse liegen weit unter den Analystenzielen (rund 245 $); ich könnte das Wachstum unterschätzen.",
  "naechstes_ereignis": {
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "typ": "Markt",
-  "titel": "SpaceX: neuer Versuch für den 16. Starship-Testflug (22:00–23:15 Uhr MEZ, Ersatz 22.12.)",
+  "titel": "SpaceX: Fangversuch des Starship-Schiffs (Flug 16) am Startturm, gegen 20:45 Uhr MEZ",
   "binaer": true
  },
  "szenarien": [
@@ -168,6 +170,42 @@
  ],
  "kalibrierung_begruendung": null,
  "quellenbewertung": [
+  {
+   "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+   "titel": "Teslarati: SpaceX fängt Starship-Booster bei Flug 16, Ship 43 erreicht die Umlaufbahn (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Start am 21.12. um 13:14 Uhr Pazifikzeit, Booster-Fang bestätigt um 13:21 Uhr, Schiff in rund 275 km Höhe, 24 Starlink-V3-Satelliten ausgesetzt; Schiffsfang rund 22,5 Stunden nach dem Start geplant.",
+   "gegenargument": "Fan-Seite mit Nähe zu Musk-Firmen; die Kernfakten sind aber mit Uhrzeiten belegt und decken sich mit Stocktwits."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-up-after-hours-space-x-catches-super-heavy-booster-after-21-months-on-flight-16/cNdWDWkRaEN",
+   "titel": "Stocktwits: SPCX steigt nachbörslich nach Booster-Fang bei Flug 16 (21.12.2026, 19:09 Uhr ET)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Regulärer Handel −1,45 % (Schluss rund 152 $), nachbörslich +1,28 %; Schiffsfang für Dienstag gegen 14:45 Uhr Ostküstenzeit geplant, SpaceX meldete ‚alle Systeme gut‘.",
+   "gegenargument": "Nachbörsliche Kurse sind dünn gehandelt; der eigentliche Test – der Schiffsfang – steht noch aus."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html",
+   "titel": "Yahoo Finance: Musk nennt Verschiebung ‚umsichtig‘, Versuch am Montag (20.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Musk begründete die Verschiebung vom 20.12. mit Wetter, Problemen an der Startanlage und Schiffen zu nah an der Flugbahn; Montag als neuer Termin, Dienstag Ersatz.",
+   "gegenargument": "Inzwischen überholt: Der Start am Montag hat geklappt."
+  },
   {
    "url": "https://cosmicherald.com/article/starship-flight-16-scrubbed-ground-propellant-leak-retry-december-2026",
    "titel": "Cosmic Herald: Starship Flight 16 scrubbed by a ground propellant leak (20.12.2026)",
@@ -290,6 +328,9 @@
   }
  ],
  "negativ_suche": [
+  "SpaceX SPCX stock downgrade OR \"price target\" OR lawsuit OR lockup December 21 2026 (22.12.; keine neue Herabstufung oder Klage, nur ältere Lockup- und Sell-Berichte)",
+  "\"Starship Flight 16 new launch date after December 21 delay\" (22.12.; ergab: Start am 21.12. erfolgt)",
+  "\"Starship Ship 43 tower catch Tuesday result\" (22.12.; Ergebnis noch offen)",
   "SpaceX SPCX stock downgrade OR lawsuit OR \"short seller\" OR \"lock-up\" December 2026 (21.12.; Haltefrist für Altaktien seit 9.12. ausgelaufen, Tesla-Fusionsgespräche beendet; in den Titeln keine neue Klage oder Herabstufung)",
   "\"Starship Flight 16 December 21 2026 launch catch result SpaceX stock SPCX\" (21.12.)",
   "\"Starship Flight 16 scrub propellant leak December 20 next attempt Monday live updates\" (21.12.)",
@@ -297,14 +338,15 @@
  ],
  "tipp_pruefung": null,
  "dividende": null,
- "selbstkritik": "Seit gestern neu ist nur der Startabbruch und dass der neue Versuch erst zum US-Börsenschluss beginnt. Punkte, Kursziele und Wahrscheinlichkeiten blieben gleich: Ein Testflug ändert den Umsatz 2027 kaum. Geändert habe ich die Risikoklasse auf ‚spekulativ‘, weil SpaceX unter dem Strich Verlust macht und ein Extremfall schon vorgesehen war. Der Umsatz 2027 in den Szenarien ist aus der Q1-Prognose hochgerechnet und nicht durch einen sauberen Konsens gedeckt. Die heutige Negativsuche ergab in den Titeln keine neue Klage oder Herabstufung; gelesen habe ich daraus nur den Bericht zur ausgelaufenen Haltefrist.",
- "handelbarkeit": "Auf deutschen Plätzen (u. a. Tradegate, L&S) nicht geprüft; bei sehr großem Handelsvolumen in den USA Spread vermutlich gering, außerhalb der US-Handelszeiten (15:30–22:00) breiter – besonders nach dem Starship-Wochenende.",
+ "selbstkritik": "Wichtigste Korrektur: Die Vorgabe und termine.json sprachen von einer erneuten Verschiebung am 21.12.; tatsächlich ist Flug 16 am 21.12. gestartet, und der Booster wurde gefangen. Die Verschiebung betraf nur den 20.12. Punkte, Kursziele und Wahrscheinlichkeiten blieben gleich, weil ein Testflug den Umsatz 2027 kaum verändert; die Punkte in P4/P6 bleiben trotz Erfolg gleich, weil der Schiffsfang als zweites binäres Ereignis heute noch aussteht. Der Umsatz 2027 in den Szenarien ist aus der Q1-Prognose hochgerechnet und nicht durch einen sauberen Konsens gedeckt. Den 24/7-Wall-St.-Artikel aus den Webnews konnte ich nicht abrufen.",
+ "handelbarkeit": "Auf deutschen Plätzen (u. a. Tradegate, L&S) nicht geprüft; bei sehr großem US-Volumen Spread vermutlich gering, außerhalb der US-Handelszeiten (15:30–22:00) breiter – heute besonders, weil der Schiffsfang gegen 20:45 Uhr in den US-Handel fällt.",
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "datenluecken": [
   "200-Tage-Linie (zu kurze Historie)",
   "Umsatzkonsens 2027",
   "Termin der Q4-Zahlen",
   "Short-Interest",
+  "Ergebnis des Schiffsfangs (heute, nach Redaktionsschluss)",
   "Details zum Einstieg von Bill Ackman"
  ]
 }

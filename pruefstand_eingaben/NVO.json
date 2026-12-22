@@ -3,74 +3,71 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Höchstens eine kleine Position: Novos neue Spritze Glemway ist zugelassen, aber Lillys nächstes Mittel Retatrutid wirkt deutlich stärker. Die Aktie ist billig, fällt aber weiter; der Start der Wegovy-Pille in Dänemark heute ändert daran wenig.",
+ "urteil_kurz": "Höchstens eine kleine Position zu deutlich tieferen Kursen: Die Aktie ist mit einem KGV von rund 11 billig, liegt aber jetzt über 10 % unter der fallenden 200-Tage-Linie. Lillys Abnehmpille Foundayo ist seit 16.12. auch in der EU zugelassen, und der eigentliche Test – die Prognose 2027 – kommt erst Anfang Februar.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 4,
-   "begruendung": "Schluss 18.12.: 38,49 $ (−4,3 %, gut 2 übliche Tagesschwankungen) trotz Zulassung. 9,6 % unter der fallenden 200-Tage-Linie (42,57 $) und unter der 50-Tage-Linie (39,98 $). Nächste Unterstützungen 37,82 $ (Tief 20.11.) und 37,32 $ (Tief 2.10.); die Wochentiefs steigen nur noch knapp. In drei Monaten 14 Prozentpunkte schlechter als der Sektor.",
-   "quellen": [
-    "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly"
-   ],
+   "punkte": 3,
+   "begruendung": "Schluss 21.12.: 38,14 $ (−0,9 %), damit 10,4 % unter der fallenden 200-Tage-Linie (42,57 $, Steigung −0,7 %) – der Signalwechsel. Unter der 50-Tage-Linie (39,97 $), 50-Tage- unter 200-Tage-Linie. Tagestiefs fallen (40,78 → 39,51 $), Wochentiefs steigen nur knapp (37,32 → 37,82 $). Nächste Unterstützungen 37,82 $ (20.11.) und 37,32 $ (2.10.), darunter 35,74 $ und das 52-Wochen-Tief 35,12 $. In 3 Monaten −18 %, 14 Prozentpunkte schlechter als der Sektor. −1 Punkt gegenüber gestern.",
+   "quellen": [],
    "max": 15
   },
   "p2_bewertung": {
    "punkte": 14,
-   "begruendung": "KGV 10,7, Forward-KGV 12,0 gegen Sektor-Median 23,9 (Dashboard). Auf den Konsens 2027 von rund 3,44 $ je ADR (Zacks, frühere Prüfung, ohne genaues Datum) sind es 11,2. Der Markt erwartet also kaum Wachstum. Das passt zum echten Risiko: US-Listenpreise sinken ab 1.1.2027, Lilly wächst schneller. Fällt der Gewinn 2027 um 15 % unter den Konsens, steigt das KGV auf rund 13 – immer noch niedrig. Billig allein ist aber kein Auslöser.",
+   "begruendung": "KGV 10,6, Forward-KGV 11,8 gegen Sektor-Median 38,3 bzw. 24,0 (Dashboard). Auf den Konsens 2027 von rund 3,44 $ je ADR (Zacks, ohne genaues Datum) sind es 11,1. Der Markt erwartet also kaum Wachstum. Das passt zum echten Risiko: US-Listenpreise für Wegovy und Ozempic sinken ab 1.1.2027 um rund 50 bzw. 35 %. Fällt der Gewinn 2027 um 15 % unter den Konsens, steigt das KGV auf rund 13 – immer noch niedrig. Durchschnittliches Analystenziel 57,48 $ (MarketBeat, 24 Analysten, Konsens ‚Halten‘). Billig allein ist kein Auslöser.",
    "quellen": [
     "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/",
-    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
+    "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/",
+    "https://www.marketbeat.com/stocks/NYSE/NVO/forecast/"
    ],
    "max": 20
   },
   "p3_qualitaet_bilanz": {
    "punkte": 13,
-   "begruendung": "Q3 2026: Abnehm-Umsatz +22 %, Prognose 2026 dreimal angehoben, Free-Cashflow-Prognose 60–70 Mrd. DKK, Rückkauf bis 15 Mrd. DKK läuft (frühere Prüfung, Tier-3-Zusammenfassungen). Abzüge: hohe Pipeline-Abschreibungen (Q2 6,3, Q3 8,7 Mrd. DKK), Abhängigkeit von Semaglutid; Glemway enthält ebenfalls Semaglutid. Nettoverschuldung nicht primär geprüft (Lücke).",
+   "begruendung": "Q3 2026: Umsatz 79,2 Mrd. DKK (+4 % zu konstanten Kursen), bereinigter operativer Gewinn +27 %, aber berichteter operativer Gewinn −3 % wegen 8,7 Mrd. DKK Abschreibungen; Prognose 2026 angehoben, Free Cashflow 60–70 Mrd. DKK (bis September schon 83,8 Mrd. DKK), Rückkauf läuft (frühere Prüfung). Abzüge: wiederholte Pipeline-Abschreibungen, Abhängigkeit von Semaglutid (auch Glemway enthält es). Nettoverschuldung nicht primär geprüft (Lücke).",
    "quellen": [
-    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts",
-    "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm"
+    "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/",
+    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
    ],
    "max": 20
   },
   "p4_revisionen_news": {
    "punkte": 4,
-   "begruendung": "Die Zulassung von Glemway (17.12.) half der Aktie nicht. Gegenwind: Im direkten Vergleich verloren Patienten mit Lillys Retatrutid nach 80 Wochen 28,9 % Gewicht gegenüber 23,5 % mit Zepbound (TIKR 20.12.; bei mehr Abbrüchen wegen Nebenwirkungen, 7,9 statt 3,9 % laut Dashboard). Glemway war schon Zepbound unterlegen (20,2 gegen 23,6 %, alle Teilnehmer gezählt) – der Abstand zu Lilly wächst damit eher; Lilly will den Antrag bis Ende Q1 2027 stellen. Bank of America seit 1.12. Underperform (Ziel 285 DKK). Gut: Telemedizin-Anbieter Hims & Hers und LifeMD nehmen Glemway auf. −1 Punkt gegenüber der letzten Prüfung.",
+   "begruendung": "Seit gestern nichts grundlegend Neues vom Unternehmen. Die Wegovy-Pille ist seit 21.12. in Dänemark erhältlich (Startdosis 1.374,40 DKK für 30 Tabletten, Euronews) – umsatzmäßig klein. Neu eingerechnet: Lillys Pille Foundayo wurde am 16.12. von der EU-Kommission zugelassen; Lilly will noch 2026 in ersten Ländern starten, und anders als die Wegovy-Pille muss sie nicht nüchtern eingenommen werden. Glemway-Zulassung (17.12.) half der Aktie nicht (−4,3 % am 18.12. bei fast doppeltem Volumen). Analysten: BofA am 1.12. auf Underperform (Ziel 41,85 $), BMO im Oktober 47 → 40 $, Scotiabank am 30.11. neu mit Outperform 50 $; Konsens ‚Halten‘ (5 Kaufen, 14 Halten, 5 Verkaufen). Schätzungstrend selbst nicht belegt → ‚gemischt‘.",
    "quellen": [
-    "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly",
-    "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
-    "https://longbridge.com/en/news/309113283",
-    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html",
-    "https://www.biospace.com/drug-development/novos-cagrisema-falls-to-lillys-zepbound-in-daring-head-to-head-test",
-    "https://www.marketbeat.com/instant-alerts/analyst-novo-nordisk-as-nyse-nvo-downgraded-by-bank-of-america-to-underperform-2026-12-01/",
-    "https://www.tradingview.com/news/zacks:ad01bde45094b:0-novo-s-2027-outlook-what-should-investors-expect-from-the-stock/"
+    "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+    "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+    "https://www.heygotrade.com/en/news/novo-nordisk-nvo-stock-news-december-21-2026/",
+    "https://www.marketbeat.com/stocks/NYSE/NVO/forecast/",
+    "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly"
    ],
    "max": 10
   },
   "p5_makro_sektor": {
    "punkte": 4,
-   "begruendung": "Haupt-Gegenwind ist der Preisverfall: US-Listenpreissenkungen ab 1.1.2027, Medicare-Preise und Barpreise von 299 $ für Glemway wie für Zepbound. Selbst bei Lilly fielen die erzielten Preise im Q3 um 15 %, dort aber bei 53 % mehr Menge (TIKR); Novos bereinigter Umsatz wuchs nur um 4 %. Patentabläufe für Semaglutid in Brasilien, Kanada, China. Lilly startet seine Pille Foundayo bald auch in Europa (Schlagzeile Quartz 18.12.). Krone an den Euro gekoppelt, daher wenig Dollar-Risiko im Geschäftssitz; wenig zinssensitiv.",
+   "begruendung": "Haupt-Gegenwind ist der Preisverfall: US-Listenpreissenkungen ab 1.1.2027, Medicare-Preise, Barpreise von 299 $ für Glemway wie für Zepbound. In Europa bekommt die Wegovy-Pille mit Foundayo (EU-Zulassung 16.12.) direkte Konkurrenz ohne Nüchtern-Regel. Patentabläufe für Semaglutid in Brasilien, Kanada, China. Krone an den Euro gekoppelt, daher für Euro-Anleger geringes Währungsrisiko beim Geschäft, beim ADR aber Dollar-Kursrisiko; wenig zinssensitiv.",
    "quellen": [
+    "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
     "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly",
-    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html",
-    "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
+    "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
    ],
    "max": 10
   },
   "p6_ereignisrisiko": {
    "punkte": 6,
-   "begruendung": "Die Zulassung ist erledigt, der heutige Marktstart der Wegovy-Pille in Dänemark ist kein Alles-oder-nichts-Ereignis und umsatzmäßig klein. Der breite US-Start von Glemway folgt Anfang Januar. Der echte Test sind Jahreszahlen und Prognose 2027, voraussichtlich Anfang Februar (Datum geschätzt): Am Prognosetag 2026 fiel die Aktie um 17 %.",
+   "begruendung": "Kein Alles-oder-nichts-Ereignis in den nächsten Wochen: Der Dänemark-Start ist erfolgt, der US-Start von Glemway folgt Anfang Januar. Der echte Test sind Jahreszahlen und Prognose 2027, laut MarketScreener am 3.2.2027 (von Novo selbst nicht bestätigt gefunden). Am Prognosetag 2026 fiel die Aktie um 17 %.",
    "quellen": [
-    "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly",
+    "https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/calendar/",
     "https://www.euronews.com/2026/02/04/novo-nordisk-stock-sinks-by-17-after-bleak-2026-forecast"
    ],
    "max": 10
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Zulassung über Novo-Mitteilung (Tier 1), Preise über Bloomberg und NBC (Tier 2, frühere Prüfung), Vergleichsdaten Retatrutid über TIKR und Dashboard. Schwach: Q3-Zahlen nur über Zusammenfassungen, Konsens ohne Datum, der genannte Artikel von Investing.com heute nicht abrufbar. Der Grund für den Kursrückgang vom 18.12. ist nur vermutet. Lücken: Nettoverschuldung, Short-Interest, Umsatzerwartungen für Glemway.",
+   "begruendung": "Zulassungen über Firmenmitteilungen (Novo, Lilly; Tier 1), Preise über Bloomberg und NBC (Tier 2, frühere Prüfung), Q3 über Sekundärzusammenfassungen. Neu belegt: Termin der Jahreszahlen (Tier 3) und Analystenkonsens (MarketBeat). Schwach: Konsens-EPS ohne Datum, Grund des Rückgangs vom 18.12. nur vermutet. Lücken: Nettoverschuldung, Short-Interest, Umsatzerwartungen für Glemway.",
    "quellen": [
     "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
-    "https://longbridge.com/en/news/309113283",
-    "https://www.yahoo.com/news/science/articles/fda-approves-combination-weight-loss-225545064.html"
+    "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+    "https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/calendar/"
    ],
    "max": 15
   }
@@ -78,8 +75,8 @@
  "ko_kriterien": [],
  "langfrist": "Novo hat mit Semaglutid (Ozempic, Wegovy, Wegovy-Pille) eine riesige Basis, verliert aber im Abnehmmarkt Anteile an Lilly, deren Mittel stärker wirken. Glemway erweitert das Angebot, war aber schwächer als Zepbound; Lillys Retatrutid schlägt nun auch Zepbound und könnte nach dem Antrag 2027 folgen. Der Burggraben (Herstellung, Marktzugang) wird schmaler, weil Preise sinken und Patente in Schwellenländern auslaufen. In fünf Jahren entscheidet, ob Novo mit Pillen und neuen Wirkstoffen Menge gegen fallende Preise tauschen kann.",
  "pre_mortem": [
-  "Prognose 2027 im Februar zeigt einen deutlichen Gewinnrückgang, weil die US-Preissenkung nicht durch Menge ausgeglichen wird",
-  "Glemway setzt sich gegen Zepbound nicht durch, Lilly gewinnt mit Foundayo (Pille) und Retatrutid weiter Anteile",
+  "Prognose 2027 am 3.2. zeigt einen deutlichen Gewinnrückgang, weil die US-Preissenkung nicht durch Menge ausgeglichen wird",
+  "Glemway setzt sich gegen Zepbound nicht durch, Lilly gewinnt mit Foundayo (jetzt auch in der EU) und Retatrutid weiter Anteile",
   "Weitere Pipeline-Abschreibungen und eine erneute Prognosesenkung"
  ],
  "bull_bedingungen": [
@@ -89,17 +86,22 @@
  ],
  "gegenthese": "Bei einem KGV von rund 11 bis 12, laufenden Rückkäufen und einer Dividende ist sehr viel Pessimismus eingepreist; schon ein stabiler Gewinn rechtfertigt den Kurs. Glemway ist jetzt verfügbar, Retatrutid erst nach Antrag und Zulassung, und es hat mehr Nebenwirkungen – Novo hat ein Zeitfenster.",
  "kill_kriterien": [
-  "Prognose 2027 (Anfang Februar) mit Rückgang des bereinigten operativen Gewinns zu konstanten Währungen um mehr als 10 % in der Mitte (eigene Schwelle)",
-  "Wochenschluss unter 37,32 $ (Tief vom 2.10.2026) → tiefere Tiefs",
-  "Deutlicher Verlust von Rezeptanteilen der Wegovy-Pille an Lillys Foundayo in den USA",
+  "Prognose 2027 (3.2.2027) mit Rückgang des bereinigten operativen Gewinns zu konstanten Währungen um mehr als 10 % in der Mitte (eigene Schwelle)",
+  "Wochenschluss unter 37,32 $ (Tief vom 2.10.2026) → tiefere Tiefs, das Fallende-Messer-Muster wäre komplett",
+  "Deutlicher Verlust von Rezeptanteilen der Wegovy-Pille an Lillys Foundayo in den USA oder Europa",
   "Positiv-Kipp: Schluss über 42,57 $ (200-Tage-Linie) mit stabiler Prognose → Urteil neu prüfen"
  ],
- "bias_check": "Die niedrige Bewertung verleitet dazu, einen Boden zu vermuten; ‚billig‘ war die Aktie auch auf dem Weg nach unten. Umgekehrt ist die Stimmung nach dem Lilly-Vergleich sehr schlecht, was Übertreibung nach unten möglich macht.",
- "naechstes_ereignis": null,
+ "bias_check": "Die niedrige Bewertung verleitet dazu, einen Boden zu vermuten; ‚billig‘ war die Aktie auch auf dem Weg nach unten. Der Signalwechsel (jetzt > 10 % unter der 200-Tage-Linie) könnte umgekehrt zu Überreaktion verleiten: Der Kurs ist seit gestern nur 0,9 % gefallen, die Fundamentaldaten sind unverändert.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-03",
+  "typ": "Quartalszahlen",
+  "titel": "Novo Nordisk: Jahreszahlen 2026 und Prognose 2027 (Termin laut MarketScreener)",
+  "schaetzung": true
+ },
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 33,
+   "wahrscheinlichkeit": 35,
    "kursziel": 29.0,
    "annahmen": {
     "eps_ntm": 2.9,
@@ -110,12 +112,12 @@
     "rechnung": "2,90 × 10 = 29,0 $",
     "eurusd": 1.0686
    },
-   "ausloeser": "Prognose 2027 mit deutlichem Gewinnrückgang, Lilly gewinnt weiter Anteile.",
+   "ausloeser": "Prognose 2027 mit deutlichem Gewinnrückgang, Lilly gewinnt mit Foundayo (USA und EU) und Retatrutid weiter Anteile.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 47,
+   "wahrscheinlichkeit": 46,
    "kursziel": 39.6,
    "annahmen": {
     "eps_ntm": 3.3,
@@ -132,7 +134,7 @@
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 20,
+   "wahrscheinlichkeit": 19,
    "kursziel": 58.4,
    "annahmen": {
     "eps_ntm": 3.65,
@@ -149,6 +151,78 @@
  ],
  "kalibrierung_begruendung": null,
  "quellenbewertung": [
+  {
+   "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+   "titel": "Eli Lilly: EU-Kommission genehmigt Foundayo (Orforglipron) (16.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Lillys tägliche Abnehmpille ist in der EU zugelassen, Starts ab Ende 2026 je nach Land; 12,4 % Gewichtsverlust nach 72 Wochen (Höchstdosis, Therapietreue), Einnahme ohne Nüchtern-Regel.",
+   "gegenargument": "Foundayo wirkt schwächer als die Wegovy-Pille in Studien; Preis und Erstattung entscheiden sich Land für Land und können lange dauern."
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+   "titel": "Euronews: Novos Abnehmpille ab 21. Dezember in Dänemark (7.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Startdosis 1,5 mg für 1.374,40 DKK je 30 Tabletten, höhere Dosen nach Neujahr; Einnahme nüchtern, in Deutschland seit September zugelassen.",
+   "gegenargument": "Dänemark ist ein kleiner Markt; wichtig ist die Wirkung als Vorbild für weitere europäische Starts."
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/novo-nordisk-nvo-stock-news-december-21-2026/",
+   "titel": "Gotrade News: Warum fiel die Novo-Aktie? −4,3 % nach FDA-Zulassung (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 18.12. bei 38,49 $ (−4,28 %) auf 20,2 Mio. Aktien gegenüber 11,5 Mio. im Schnitt; die Zulassung war erwartet, Glemway unterlag Zepbound im Direktvergleich.",
+   "gegenargument": "Broker-Newsseite, die Sekundärquellen zusammenfasst; der Grund des Rückgangs ist gedeutet, nicht belegt."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/NVO/forecast/",
+   "titel": "MarketBeat: Analystenkonsens Novo Nordisk (Stand 18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "24 Analysten: 5 Kaufen, 14 Halten, 5 Verkaufen; Durchschnittsziel 57,48 $, Spanne 38–175 $; zuletzt BofA Underperform 41,85 $ und Scotiabank Outperform 50 $.",
+   "gegenargument": "Das Durchschnittsziel enthält veraltete Ziele aus der Zeit vor den Preissenkungen und ist daher zu hoch."
+  },
+  {
+   "url": "https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/calendar/",
+   "titel": "MarketScreener: Finanzkalender Novo Nordisk (abgerufen 20.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Jahreszahlen 2026 am 3.2.2027, Q1 2027 am 5.5.2027.",
+   "gegenargument": "Novos eigener Kalender war ohne Termine abrufbar; das Datum ist nicht vom Unternehmen bestätigt."
+  },
+  {
+   "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/",
+   "titel": "StockAnalysis: Novo übertrifft Gewinnerwartung im Q3 und hebt Prognose an (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 79,2 Mrd. DKK, bereinigter operativer Gewinn +27 %, Abschreibungen 8,7 Mrd. DKK; US-Listenpreise für Wegovy/Ozempic ab 1.1. rund 50/35 % niedriger.",
+   "gegenargument": "Sekundärzusammenfassung; das starke Jahr 2026 sagt wenig über 2027 nach den Preissenkungen."
+  },
   {
    "url": "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly",
    "titel": "TIKR: The FDA approved Novo's Glemway, and Novo's stock still fell (20.12.2026)",
@@ -283,6 +357,8 @@
   }
  ],
  "negativ_suche": [
+  "Novo Nordisk downgrade OR \"price target\" OR \"cuts\" analyst December 2026 NVO (22.12.; keine neue Herabstufung nach dem 1.12. gefunden)",
+  "\"Novo Nordisk news Lilly Foundayo European Commission approval December 2026\" (22.12.; EU-Zulassung von Foundayo am 16.12. gefunden)",
   "\"Novo Nordisk shares fall retatrutide versus tirzepatide head-to-head Lilly December 18 2026 analyst\" (21.12.)",
   "\"Novo Nordisk stock Glemway approval Lilly retatrutide TRIUMPH-5 results shares drop December 2026\" (21.12.)",
   "Novo Nordisk downgrade OR \"price target cut\" December 2026 (19.12.)"
@@ -291,14 +367,14 @@
  "dividende": {
   "hinweis": "Zwischendividende 3,75 DKK je Aktie (August 2026, 6-K Q2); Schlussdividende für 2026 wird im Februar beschlossen (Höhe offen). Dänische Quellensteuer 27 % (teilweise erstattbar, aufwendig). In den Szenarien nicht enthalten."
  },
- "selbstkritik": "Die letzte volle Prüfung (19.12.) hatte die Retatrutid-Vergleichsdaten nicht berücksichtigt. Sie erklären den Rückgang vom 18.12. möglicherweise mit, belegt ist das nicht; auch Gewinnmitnahmen nach der erwarteten Zulassung passen. Ich habe das Base-Ziel gesenkt (42,90 → 39,60 $), weil das frühere KGV von 13 eine Neubewertung unterstellte, für die es keinen Beleg gibt. Es liegt nun nahe am Kurs, weil ich die heutige Bewertung fortschreibe – das ist eine bewusste Vorsicht, keine Prognose. Bear- und Bull-Ziel blieben unverändert. Die Verschuldung fehlt weiter.",
- "handelbarkeit": "ADR an der NYSE (USD) und B-Aktie in EUR an deutschen Plätzen; Spread nicht geprüft.",
+ "selbstkritik": "Seit gestern neu: Der Kurs liegt jetzt mehr als 10 % unter der fallenden 200-Tage-Linie (Signalwechsel), allerdings nach nur −0,9 % am 21.12. Ich habe P1 um einen Punkt gesenkt und die Wahrscheinlichkeiten leicht zum Bear-Fall verschoben (33/47/20 → 35/46/19), weil Lillys Pille Foundayo jetzt auch in der EU zugelassen ist – die Schlagzeile kannte ich gestern, das Ausmaß (EU-weit, ohne Nüchtern-Regel) habe ich erst heute aus der Primärquelle gelesen. Kursziele blieben gleich. Das Fallende-Messer-Muster ist noch nicht komplett, weil die Wochentiefs knapp steigen und die Schätzungsrichtung nicht belegt ist; ein Wochenschluss unter 37,32 $ würde das ändern. Die Nettoverschuldung fehlt weiter.",
+ "handelbarkeit": "ADR an der NYSE (USD) und B-Aktie in EUR an deutschen Plätzen; Handelsplätze und Spread nicht im Einzelnen geprüft (bei diesem Large Cap vermutlich gering).",
  "erwartete_haltedauer": "6–12 Monate (Schätzung)",
  "datenluecken": [
   "Nettoverschuldung",
   "Short-Interest",
   "Umsatzerwartungen für Glemway",
-  "Konsens-Datum",
-  "Termin der Jahreszahlen"
+  "Konsens-EPS mit Datum",
+  "Termin der Jahreszahlen nur über MarketScreener (3.2.2027)"
  ]
 }
