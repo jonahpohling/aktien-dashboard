@@ -390,9 +390,9 @@
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
    "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung. Mit Rhythm kommt nach Abschluss (erwartet im 1. Halbjahr 2027) das Mittel Imcivree gegen seltene Formen der Fettleibigkeit hinzu.",
-   "news": "AstraZeneca hat am 15.12. die Übernahme von Rhythm Pharmaceuticals bestätigt: 128 $ je Aktie in bar (rund 10,1 Mrd. $) plus bis zu 14 $ je Aktie bei einem Zulassungserfolg, zusammen bis zu 11,2 Mrd. $. Aktionäre und Behörden müssen noch zustimmen.",
-   "news_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
-   "news_datum": "2026-12-15"
+   "news": "AstraZeneca stellt laut Mitteilung vom 22.12. den bispezifischen Krebs-Antikörper Volrustomig in allen Tumorarten ein, nachdem eine Zwischenanalyse einer Phase-3-Studie bei Kopf-Hals-Krebs keine ausreichende Wirkung erwarten ließ. Das Mittel galt im Juli noch als Chance auf mehr als 5 Mrd. $ Spitzenumsatz.",
+   "news_url": "https://biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+   "news_datum": "2026-12-22"
   },
   {
    "symbol": "NVS",
@@ -406,9 +406,9 @@
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
    "pipeline": "Wachstum vor allem über Kisqali (Brustkrebs), Leqvio (Cholesterin) und Radioligand-Therapien wie Pluvicto; neu hinzu kommt das im Dezember 2026 in den USA zugelassene Khondaya gegen die Autoimmunkrankheit Sjögren.",
-   "news": "Die FDA hat am 15.12. Khondaya (Ianalumab) zugelassen, die erste zielgerichtete Behandlung in den USA für Erwachsene mit schwerer Sjögren-Krankheit. Grundlage sind zwei erfolgreiche Phase-3-Studien; bis zu ein Viertel der gut 500.000 diagnostizierten US-Patienten gilt als schwer erkrankt.",
-   "news_url": "https://pharmexec.com/view/fda-approves-khondaya-sj-gren-disease",
-   "news_datum": "2026-12-15"
+   "news": "Am 21.12. meldete Novartis, dass Ianalumab in der Phase-3-Studie VAYHIT1 bei neu diagnostizierter Immunthrombozytopenie das Hauptziel (stabile Blutplättchenwerte nach 12 Monaten ohne Notfalltherapie) verfehlt hat. Die zweite Studie VAYHIT2 bei bereits vorbehandelten Patienten war dagegen erfolgreich; die Sjögren-Zulassung vom 15.12. bleibt unberührt.",
+   "news_url": "https://biospace.com/drug-development/novartis-closes-out-2026-with-another-late-stage-failure-in-immune-thrombocytopenia",
+   "news_datum": "2026-12-21"
   },
   {
    "symbol": "PFE",
@@ -437,10 +437,10 @@
    "patent": "Laut Leerink stark betroffen bis 2030; das Osteoporose-Mittel Prolia verliert nach dem Start von Biosimilars bereits deutlich Umsatz.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Wichtigster Hoffnungsträger ist das Abnehm-Mittel MariTide in später Entwicklung.",
-   "news": "Am 4.12. ließ die FDA Alvotechs Nachahmer-Versionen von Amgens Knochenmitteln Prolia und Xgeva zu (Vertrieb durch Dr. Reddy's); damit wächst der Biosimilar-Wettbewerb für Amgen weiter.",
-   "news_url": "https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html",
-   "news_datum": "2026-12-04"
+   "pipeline": "Wichtigster Hoffnungsträger ist das Abnehm-Mittel MariTide in später Entwicklung; mit der Soufflé-Partnerschaft (bis zu 7,1 Mrd. $) baut Amgen zudem die siRNA-Forschung aus.",
+   "news": "Amgen hat am 21.12. eine mehrjährige Forschungs- und Lizenzpartnerschaft mit Soufflé Therapeutics für siRNA-Medikamente außerhalb der Leber vereinbart: 500 Mio. $ vorab, eine Beteiligung von 150–200 Mio. $ und Meilensteine, zusammen bis zu 7,1 Mrd. $ ohne Lizenzgebühren.",
+   "news_url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm",
+   "news_datum": "2026-12-21"
   },
   {
    "symbol": "GILD",
@@ -453,10 +453,10 @@
    "patent": "Laut Leerink einer der am wenigsten betroffenen Konzerne bis 2030; größere Patentabläufe kommen erst danach.",
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
-   "pipeline": "Die Halbjahres-Spritze Lenacapavir zur HIV-Vorbeugung gilt als neuer Wachstumstreiber neben Biktarvy. In der Krebsmedizin folgt als nächster Meilenstein die FDA-Entscheidung zur Zelltherapie Anito-cel am 23.12.2026.",
-   "news": "Am 23.12. läuft die FDA-Frist für die Zelltherapie Anito-cel der Gilead-Tochter Kite gegen Multiples Myelom ab. In einer mittleren Studie waren nach 18 Monaten geschätzt 69 % der Patienten am Leben und ohne Fortschreiten der Krankheit.",
-   "news_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
-   "news_datum": "2026-12-20"
+   "pipeline": "Die Halbjahres-Spritze Lenacapavir zur HIV-Vorbeugung gilt als neuer Wachstumstreiber neben Biktarvy. In der Krebsmedizin ist seit dem 22.12.2026 die Zelltherapie Zenddmya (Anito-cel) zugelassen und tritt gegen Carvykti von J&J und Legend an.",
+   "news": "Die FDA hat am 22.12. die Zelltherapie Zenddmya (Anito-cel) gegen Multiples Myelom nach mindestens drei Vortherapien zugelassen; sie ist das Kernstück der bis zu 7,8 Mrd. $ teuren Arcellx-Übernahme. Der Listenpreis liegt bei 618.000 $, Analysten von BMO trauen dem Mittel bis zu 4,6 Mrd. $ Jahresumsatz zu; die Aktie stieg um rund 4 %.",
+   "news_url": "https://investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
+   "news_datum": "2026-12-22"
   },
   {
    "symbol": "REGN",

@@ -1,0 +1,316 @@
+{
+ "symbol": "AMD",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Noch nicht kaufen, sondern einen tieferen Einstieg abwarten: AMD fiel am 22.12. um 5,8 % wegen des neuen Chip-Exportgesetzes, das AMD direkt wohl wenig kostet, doch die Bewertung bleibt hoch und neue Aktien für OpenAI und Meta können den Gewinn je Aktie verwässern.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 22.12.: 475,64 $ (−5,8 % zum Vortag 504,94 $), 4,5 % über der steigenden 200-Tage-Linie (455,28 $, Steigung +6 %; 40-Wochen-Näherung), aber wieder unter der 50-Tage-Linie (489,60 $), die über der 200-Tage-Linie liegt. Tagestiefs steigen leicht (404,40 → 406,03 → 407,45 $), Wochentiefs fallen noch (476 → 466 → 424 $). Über 3 und 6 Monate 20 bzw. 25 Prozentpunkte stärker als der KI-Sektor. Schwankung 99 % p. a. gegen 67 % im Jahresmittel. Ein Punkt weniger, weil der Kurs unter die 50-Tage-Linie zurückfiel.",
+   "quellen": [],
+   "max": 15
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "KGV 103 auf den ausgewiesenen Gewinn, Forward-KGV 31,5 (Dashboard) gegen Sektor-Median 19,7. Auf den Konsens-Gewinn 2027 von 17,61 $ (24/7 Wall St., 14.12.; vor 60 Tagen 15,72 $, Spanne 14,51–23,66 $) sind es rund 27 – das setzt mehr als eine Verdopplung des Gewinns voraus (Q3 bereinigt 2,09 $). Fünfjahresschnitt des Forward-KGV rund 34 (TIKR). Nach dem Rückgang etwas günstiger als vor fünf Tagen (+1); Bezugsrechte von OpenAI und Meta auf bis zu rund 19 % mehr Aktien würden den Gewinn je Aktie senken.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/amd-down-16-week-still-131711703.html",
+    "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html",
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   ],
+   "max": 20
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Unverändert aus Q3 2026 (8-K): Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum 8,5 Mrd. $ (+97 %), bereinigte Bruttomarge 56 %, Barmittel 15,8 gegen 7,1 Mrd. $ Schulden; Q4-Prognose rund 17 Mrd. $. Abzüge: freier Cashflow im Quartal nur 0,55 Mrd. $ (−71 %), Lager von 7,9 auf 11,5 Mrd. $, Bezugsrechte für OpenAI/Meta auf bis zu 320 Mio. Aktien, Abhängigkeit von wenigen KI-Großkunden; Rechenzentrumschef Norrod geht im September 2027.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/amd-down-16-week-still-131711703.html"
+   ],
+   "max": 20
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Gewinnschätzung 2027 in 60 Tagen von 15,72 auf 17,61 $ gestiegen (24/7 Wall St., 14.12.), 42 Kaufen und 6 starke Kaufempfehlungen, kein Verkaufen; Mizuho hob am 21.12. das Ziel von 610 auf 620 $ (Outperform). Dagegen: Hunterbrook-Vorwurf (AMD-Firmware bei der gesperrten IEIT) weiter ungeklärt, AMD bestreitet, das Handelsministerium hat sich nicht geäußert; mehrere Anwaltskanzleien werben Kläger an (bisher nur ‚Untersuchungen‘, keine eingereichte Klage gefunden). Short-Interest niedrig (2,7 % des Streubesitzes, 30.11.). Unverändert 6.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/amd-down-16-week-still-131711703.html",
+    "https://www.gurufocus.com/news/9267802/mizuho-lifts-amd-stock-target-to-620-as-congress-votes-on-chip-exports",
+    "https://www.nacionale.com/en/articles/did-amd-break-export-laws-hunterbrook-report-what-happens-next-commerce-entity-list",
+    "https://longbridge.com/news/308500107"
+   ],
+   "max": 10
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Kongress hat am 20./21.12. einstimmig das Exportgesetz beschlossen: keine Lizenzen für die stärksten KI-Chips nach China, ältere Chips nur mit 15 Tagen Vorab-Mitteilung und höchstens der Hälfte der US-Mengen, Cloud-Fernzugriff gilt binnen 60 Tagen als Export, Nachverfolgungspflicht für Rechenzentrumschips (Reuters, Investing.com). Für AMD direkt wohl begrenzt: Finanzchefin Hu sagte am 1.12., China-Umsatz mit Rechenzentrums-GPUs sei im Q2 und Q3 unwesentlich gewesen (TIKR); MI308/MI325 brauchen schon Lizenzen. China/Hongkong waren 2025 rund 22 % des Umsatzes, aber überwiegend PCs und Konsolen. Die China-Hoffnung vom 17.12. ist damit weitgehend vom Tisch (−1). Halbleiterindex −5,6 % am 22.12., Markt erwartet eine Fed-Erhöhung im Januar, Dollar-Risiko bei EUR/USD 1,069.",
+   "quellen": [
+    "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+    "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html",
+    "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html",
+    "https://www.gurufocus.com/news/9267802/mizuho-lifts-amd-stock-target-to-620-as-congress-votes-on-chip-exports"
+   ],
+   "max": 10
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Trump hat sich am 22.12. nicht festgelegt, ob er das Gesetz unterschreibt (‚Wir werden sehen‘, AFP/ABC); Frist 10 Tage ohne Sonntage, ein Veto bei 331:0 wohl überstimmbar. Am 10.1. laufen die US-Regel zu Tochterfirmen gesperrter Unternehmen und der Handelsfrieden mit China aus. Keine eigenen Zahlen in den nächsten fünf Handelstagen; Q4-Zahlen Anfang Februar (Tag nicht bestätigt). Ein Punkt weniger als zuletzt wegen der politischen Entscheidungen in den nächsten Tagen.",
+   "quellen": [
+    "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+    "https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/",
+    "https://www.nacionale.com/en/articles/did-amd-break-export-laws-hunterbrook-report-what-happens-next-commerce-entity-list"
+   ],
+   "max": 10
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Quartalszahlen aus dem 8-K (Tier 1), Gesetz und Marktreaktion über Reuters und ABC (Tier 2). Abzüge: AMD-spezifische Folgen nur über TIKR, GuruFocus und Trend&Ticker (Tier 3/4), Aussage der Finanzchefin nicht im Original gelesen, Konsens nur über 24/7 Wall St. (Stand 14.12.), Bezugsrechte nicht im Original, stockanalysis nicht abrufbar, nur 60 Tageskurse. Unverändert 9.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+    "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html"
+   ],
+   "max": 15
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AMD hat sich mit Instinct-Beschleunigern und Großaufträgen von OpenAI und Meta als zweiter großer KI-Chip-Lieferant neben Nvidia etabliert und gewinnt bei Server-Prozessoren weiter Anteile. Der Preis dafür sind Bezugsrechte, die die Aktienzahl um bis zu 19 % erhöhen können, und eine starke Abhängigkeit von wenigen, teils schuldenfinanzierten Kunden. China bleibt durch das neue Gesetz für Rechenzentrumschips weitgehend verschlossen; über fünf Jahre entscheidet, ob AMDs Software und Rack-Systeme (Helios) mit Nvidias Ökosystem mithalten.",
+ "pre_mortem": [
+  "Das Handelsministerium leitet wegen IEIT ein Verfahren ein, die Cloud-Fernzugriffsregel trifft AMD-Kunden in Asien; die Bewertung fällt Richtung Sektor-Mittel",
+  "OpenAI oder andere KI-Kunden strecken Bestellungen, weil die Finanzierung stockt; der MI450/Helios-Anlauf verzögert sich",
+  "Fed-Zinserhöhung und Sektor-Korrektur treffen AMD mit seiner hohen Schwankung doppelt"
+ ],
+ "bull_bedingungen": [
+  "Helios/MI450 läuft 2027 planmäßig an und der Umsatz wächst wie von Analysten erwartet um rund 80 %",
+  "OpenAI und Meta nehmen die zugesagten Mengen ab",
+  "Kein Exportverfahren wegen IEIT",
+  "Die Bewertung bleibt nahe dem Fünfjahresschnitt (Forward-KGV ~30)"
+ ],
+ "gegenthese": "Die Gewinnschätzungen für 2027 steigen auf breiter Front, das Rechenzentrumsgeschäft verdoppelt sich, und mit einem Forward-KGV um 27 ist AMD günstiger als im eigenen Fünfjahresschnitt. Das Exportgesetz trifft ein China-Rechenzentrumsgeschäft, das laut Finanzchefin schon zuletzt unwesentlich war – der Rückgang am 22.12. war daher womöglich übertrieben.",
+ "kill_kriterien": [
+  "Schlusskurs unter 450 $ (200-Tage-Linie) → Sprung vom 17.12. vollständig zurückgegeben, Urteil Richtung widersprochen",
+  "Schlusskurs unter 404 $ (dreifach getesteter Boden) → Abwärtstrend",
+  "Das US-Handelsministerium leitet wegen IEIT ein Verfahren gegen AMD ein oder eine Sammelklage wird tatsächlich eingereicht",
+  "Q4-Umsatz unter 16,5 Mrd. $ oder OpenAI/Meta kürzen ihre Kaufzusagen"
+ ],
+ "bias_check": "Nach −5,8 % an einem Tag liegt ‚Überreaktion, jetzt kaufen‘ nahe – diese Sicht stammt aber aus einer Tier-3-Quelle (TIKR) und gilt nur für das direkte China-Geschäft. Ich habe daher P5 gesenkt statt angehoben. Die positiven Schätzungsrevisionen stammen aus der Zeit vor dem Gesetz und sind davon unabhängig; neue Revisionen danach habe ich nicht gefunden.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-23",
+  "typ": "Politik",
+  "titel": "USA: Entscheidung Trumps über das Chip-Exportgesetz offen (Unterschrift, Veto oder Ablauf der 10-Tage-Frist ohne Sonntage)",
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 7,
+   "kursziel": 140,
+   "annahmen": {
+    "eps": "2028e 8 $ (etwa heutiges Tempo)",
+    "multiple": "KGV 17,5",
+    "aktienanzahl": "~1,68 Mrd. (heute rund 1,66 Mrd. laut Börsenwert/Kurs)",
+    "nettoliquiditaet": "rund 8,7 Mrd. $ (15,8 − 7,1 Mrd. $, 8-K Q3), im KGV-Ansatz enthalten",
+    "rechnung": "8 × 17,5 = 140 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "KI-Investitionen brechen ein, Kunden treten von Zusagen zurück, dazu ein Exportverfahren.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 266,
+   "annahmen": {
+    "eps": "2028e 14 $ (unter Konsens 2027 von 17,61 $)",
+    "multiple": "KGV 19 (Sektor-Median)",
+    "aktienanzahl": "~1,72 Mrd.",
+    "rechnung": "14 × 19 = 266 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Helios läuft langsamer an, Großkunden strecken Bestellungen, Cloud-Regel trifft Asien-Kunden, Bewertung fällt aufs Sektor-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 529,
+   "annahmen": {
+    "eps": "2028e 23 $ (Konsens 2027 17,61 $ laut 24/7 Wall St. + ~30 %)",
+    "multiple": "KGV 23",
+    "aktienanzahl": "~1,76 Mrd. (+6 % durch Bezugsrechte und Mitarbeiteraktien, im EPS enthalten)",
+    "rechnung": "23 × 23 = 529 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Wachstum wie geplant, ein Teil der Bezugsrechte wird ausgeübt, die Bewertung sinkt etwas; China bleibt für Rechenzentrumschips zu.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 840,
+   "annahmen": {
+    "eps": "2028e 28 $",
+    "multiple": "KGV 30 (unter Fünfjahresschnitt 34)",
+    "aktienanzahl": "~1,85 Mrd. (+11 %)",
+    "rechnung": "28 × 30 = 840 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "AMD wird dauerhaft zweiter großer KI-Chip-Lieferant, Helios übertrifft die Erwartungen; ohne China-Beitrag (wegen des Gesetzes nicht mehr unterstellt).",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+   "titel": "Reuters (via Yahoo): Analysis – New US chip bill threatens to widen tech war pain (22.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Gesetz sperrt Spitzenchips für China, begrenzt ältere Chips auf die Hälfte der US-Mengen; Nvidia und AMD rund −5 %, obwohl beide China weitgehend ausgeklammert haben.",
+   "gegenargument": "Der Hauptschaden liegt bei Ausrüstern; für AMD könnte der Rückgang übertrieben sein."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html",
+   "titel": "TIKR (via Yahoo): AMD sinks 8% as chip export bill clears House 331-0 (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Direktes China-Rechenzentrumsgeschäft laut Finanzchefin (1.12.) unwesentlich; die Cloud-Regel binnen 60 Tagen ist für AMD der eigentliche Unsicherheitsfaktor; Autor hält den Rückgang für übertrieben.",
+   "gegenargument": "Aussage der Finanzchefin nur zitiert; ‚Überreaktion‘ ist Autorenmeinung."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9267802/mizuho-lifts-amd-stock-target-to-620-as-congress-votes-on-chip-exports",
+   "titel": "GuruFocus: Mizuho lifts AMD target to $620 as Congress votes on chip exports (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Mizuho 610 → 620 $ (Outperform); China inkl. Hongkong 2025 7,75 Mrd. $ bzw. 22 % des Umsatzes; MI308/MI325 brauchen schon Lizenzen.",
+   "gegenargument": "Zielerhöhung vor dem Hausbeschluss; China-Anteil umfasst vor allem PCs und Konsolen."
+  },
+  {
+   "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-22/amd-amd-china-22-percent-sales-export-bill-falls",
+   "titel": "Trend & Ticker: AMD falls 6.9% as chip export bill heads to Trump (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schwellen im Gesetz: erfasst ab Rechenleistung 4.800, gesperrt ab 21.000; Fernzugriff gilt binnen 60 Tagen als Export.",
+   "gegenargument": "Unbekannte Seite; Schwellen nicht über eine zweite Quelle geprüft – nur Hintergrund, nicht gewertet."
+  },
+  {
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "titel": "ABC News: Trump noncommittal on signing chip export control bill (22.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Trump legt sich nicht fest, Bedenken wegen fallender Chipkurse; Gesetz verbietet Lizenzen für gesperrte Chips nach China.",
+   "gegenargument": "Bei einstimmigem Beschluss ist ein dauerhaft wirksames Veto unwahrscheinlich."
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html",
+   "titel": "Investing.com (via Yahoo): What’s in the chip export bill, who stands to lose (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "AMD erhielt im November Lizenzen für MI308/MI325 an bestimmte chinesische Kunden; Gesetz mit 15-Tage-Mitteilung, 50-%-Deckel, Cloud-Regeln, Nachverfolgung.",
+   "gegenargument": "Kein Umsatzbetrag für AMD genannt."
+  },
+  {
+   "url": "https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/",
+   "titel": "VLSI.kr: Will Trump sign chip export bill S.6088? (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Verfahren und Fristen: 10 Tage ohne Sonntage, Kongress endet 3.1.2027, Handelsfrieden mit China läuft am 10.1.2027 aus.",
+   "gegenargument": "Unbekannte Seite; keine AMD-Analyse."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-down-16-week-still-131711703.html",
+   "titel": "24/7 Wall St. (via Yahoo): AMD is down 16% this week (14.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS 2027 17,61 $ (vor 60 Tagen 15,72 $), 42 Kaufen + 6 starke Kaufen; freier Cashflow Q3 −71 %, Norrod geht 2027.",
+   "gegenargument": "Stand vor dem Kurssprung und dem Gesetz; Konsens kann nach den Q4-Zahlen springen."
+  },
+  {
+   "url": "https://www.nacionale.com/en/articles/did-amd-break-export-laws-hunterbrook-report-what-happens-next-commerce-entity-list",
+   "titel": "Nacionale: Hunterbrook report doesn’t show AMD broke export law (Stand Dezember 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein öffentliches Zeichen einer Untersuchung durch das Handelsministerium; AMD bestreitet; Hunterbrook hat einen zweiten Bericht zur Kundenfinanzierung veröffentlicht.",
+   "gegenargument": "Schwache Quelle; zweiter Hunterbrook-Bericht nicht gelesen – nur Warnsignal."
+  },
+  {
+   "url": "https://longbridge.com/news/308500107",
+   "titel": "Longbridge: AMD short interest falls from November peak (Stichtag 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "45,1 Mio. Aktien leerverkauft, 2,73 % des Streubesitzes, rund 1 Tag zur Deckung.",
+   "gegenargument": "Drei Wochen alt; Hunterbrook ist offen short."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+   "titel": "AMD Q3 2026 Ergebnis (8-K) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum 8,5 Mrd. $ (+97 %), Barmittel 15,8 Mrd. $, Schulden 7,1 Mrd. $.",
+   "gegenargument": "Freier Cashflow und Lageraufbau zeigen, dass Wachstum Kapital bindet."
+  }
+ ],
+ "negativ_suche": [
+  "AMD Hunterbrook IEIT Commerce OR downgrade OR lawsuit OR \"class action\" December 2026 (23.12.; nur Anwaltskanzlei-Werbung wegen IEIT, keine eingereichte Klage, keine Abstufung, kein Verfahren des Handelsministeriums gefunden)",
+  "Hunterbrook second report AMD customer financing (23.12.; Hinweis auf Short-Position und zweiten Bericht, nicht gelesen)",
+  "AMD stock December 22 2026 export bill drop analysts 2027 EPS estimate (23.12.; −7 bis −8 % im Tagesverlauf, keine Schätzungssenkung gefunden)",
+  "Nvidia AMD short interest percent float December 2026 (23.12.; AMD 2,73 % des Streubesitzes zum 30.11.)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "selbstkritik": "Wie stark das Gesetz AMD wirklich trifft, kann ich nur aus Sekundärquellen ableiten: Die Aussage der Finanzchefin (China-Rechenzentrum unwesentlich) stammt aus TIKR, die Lizenzen für MI308/MI325 aus Investing.com und GuruFocus. Neue Schätzungsrevisionen nach dem Gesetzesbeschluss fand ich nicht; ‚positiv‘ beruht auf Daten bis 14.12. bzw. Mizuho am 21.12. Die Szenarien sind gegenüber der letzten Prüfung fast gleich, das Bull-Ziel habe ich ohne China-Beitrag leicht gesenkt (870 → 840 $). stockanalysis.com war nicht abrufbar.",
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "datenluecken": [
+  "AMD-spezifisches Umsatzrisiko aus dem Gesetz (Cloud-Fernzugriff) nicht beziffert",
+  "Konsens-Revisionen nach dem 14.12.",
+  "Bedingungen der Bezugsrechte von OpenAI/Meta nicht im Original gelesen",
+  "zweiter Hunterbrook-Bericht nicht gelesen",
+  "Termin der Q4-Zahlen nicht bestätigt",
+  "nur 60 Tageskurse, 200-Tage-Linie als 40-Wochen-Näherung"
+ ]
+}

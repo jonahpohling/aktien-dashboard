@@ -1,0 +1,379 @@
+{
+ "symbol": "AZN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens eine kleine Position: Der Abbruch des Krebsmittels Volrustomig kostet AstraZeneca kaum Gewinn, aber weiteres Vertrauen in die Pipeline; die Aktie liegt knapp unter einer fallenden 200-Tage-Linie und ist nicht billig.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "max": 15,
+   "quellen": [],
+   "begruendung": "Schluss 22.12.: 175,61 $ (+1,0 % trotz Volrustomig-Aus), wieder knapp über dem Novembertief 174,35 $, aber 1,3 % unter der leicht fallenden 200-Tage-Linie (177,86 $, Steigung −0,9 %) und unter der 50-Tage-Linie (178,88 $). Wochentiefs steigen noch, Tagestiefs nicht (Tief 18.12.: 173,30 $). Über 6 Monate 30 Prozentpunkte schwächer als der Pharma-Durchschnitt im Dashboard. Schwankung 28 % im Jahr, normal. +1, weil das Novembertief zurückerobert ist; Abwärtstrend aber nicht beendet."
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "max": 20,
+   "quellen": [
+    "https://stockanalysis.com/stocks/azn/forecast/",
+    "https://www.tradingview.com/news/tradingview:bc601143dceb5:0-astrazeneca-plc-stock-12-month-price-target-cut-to-211-37-implies-13-upside/"
+   ],
+   "begruendung": "Auf das bereinigte EPS 2026 (Konsens 10,26 $, stockanalysis, Stand 25.11.) ein KGV von rund 17,1; Forward-KGV im Dashboard 15,8 gegen 14,1 im Sektor-Median. Durchschnittliches Kursziel rund 209–211 $ (vor Rhythm und Volrustomig). Citi nennt das 15-Fache des Gewinns 2028 attraktiv (The Inference, Tier 4). Volrustomig war in Analystenmodellen kaum enthalten (TD Cowen: 75 Mio. $ 2030), also kein Bewertungsabschlag aus dem Aus selbst. Unverändert 11."
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "max": 20,
+   "quellen": [
+    "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
+    "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html"
+   ],
+   "begruendung": "Unverändert: Umsatz 9M +7 %, Core-EPS 9M +14 % (Q3-Bericht). Nettoverschuldung 25,8 Mrd. $ zum 30.9.; durch den schuldenfinanzierten Rhythm-Kauf (10,1 Mrd. $) rechnerisch rund 36 Mrd. $. Eine Abschreibung wegen Volrustomig ist nicht gemeldet; da der Wirkstoff aus eigener Forschung (MedImmune) stammt, dürfte kein großer Bilanzposten betroffen sein (eigene Schlussfolgerung, nicht belegt). Freier Cashflow nicht geprüft."
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010717/a2171i.htm",
+    "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+    "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+    "https://squawknews.com/news/1135041-astrazeneca-loses-one-pillar-of-cancer-immunotherapy-strategy-market-talk",
+    "https://sg.finance.yahoo.com/news/astrazeneca-lupus-drug-meets-trial-080850081.html",
+    "https://theinference.org/article/astrazeneca-kills-volrustomig-six-days-after-citi-makes-it-top-pharma-pick-for-2027"
+   ],
+   "begruendung": "Neu am 22.12. (6-K, Tier 1): Aus für Volrustomig samt drei Phase-III-Studien nach einer Aussichtslosigkeits-Analyse; noch im Juli hatte AstraZeneca über 5 Mrd. $ Spitzenumsatz genannt. Finanziell klein (TD Cowen: 75 Mio. $ Umsatz 2030; RBC: Folgen ‚begrenzt‘), aber nach Wainua (Juli), SERENA-4 (September) und der Lungenkrebsstudie (August) der vierte große Rückschlag 2026 – die Glaubwürdigkeit des 80-Mrd.-$-Ziels 2030 leidet. Gegengewicht am selben Tag: Saphnelo erreicht in der Hautlupus-Studie alle Ziele; Citi Top Pick (16.12.). Messbare Schätzungsänderungen seit Mitte Dezember fehlen. −1."
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "quellen": [],
+   "begruendung": "Unverändert: defensiver Wert mit US-Preisdeal; Sektorstimmung gedämpft; offenes China-Strafverfahren (frühere Prüfung). Markt preist laut Reuters (termine.json, 21.12.) für Januar eine Fed-Zinserhöhung ein. Für Euro-Anleger Währungsrisiko in Dollar und Pfund; EUR/USD 1,069."
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "quellen": [
+    "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
+    "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap"
+   ],
+   "begruendung": "Kein Termin in den nächsten 5 Handelstagen bekannt. Offen: Zustimmung der Rhythm-Aktionäre und Behörden (Frist bis 14.6.2027, 405 Mio. $ Strafzahlung bei Blockade). Jahreszahlen mit Prognose 2027 voraussichtlich im Februar (Datum geschätzt). Wichtige Studiendaten (z. B. Saruparib) erst 2. Hälfte 2027. Unverändert 5."
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010717/a2171i.htm",
+    "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+    "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+    "https://stockanalysis.com/stocks/azn/forecast/"
+   ],
+   "begruendung": "Volrustomig-Aus aus dem 6-K (Tier 1) und von Fierce/BioPharma Dive (Tier 2) unabhängig bestätigt. Lücken: Abschreibungshöhe nicht genannt, Schätzungen für 2027 und Revisionen seit Mitte Dezember nicht zugänglich (Bezahlschranke), Londoner Kursreaktion nicht belegt, BioSpace-Artikel nicht abrufbar, freier Cashflow und Rating-Reaktion auf Rhythm weiter offen. Unverändert 11."
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AstraZeneca hat eine der breitesten Pipelines der Branche und ist in Krebsmedizin (Tagrisso, Enhertu, Imfinzi) und seltenen Krankheiten (Alexion, künftig Rhythm) stark. 2026 häufen sich aber Phase-III-Fehlschläge (Wainua, Camizestrant SERENA-4, Volrustomig), während Patentabläufe (Farxiga, Soliris, Brilinta) näher rücken. In der Immuntherapie ruht die Hoffnung nun auf Rilvegostomig und der Partnerschaft mit Summit (Ivonescimab, ohne eigene Rechte); in fünf Jahren entscheidet die Trefferquote der übrigen Spätphasen-Projekte (Baxdrostat, orale GLP-1/PCSK9, Saruparib, Antikörper-Wirkstoff-Konjugate), ob das 80-Mrd.-$-Ziel 2030 hält.",
+ "pre_mortem": [
+  "Weitere große Phase-III-Studien scheitern 2027 (z. B. Saruparib, Rilvegostomig), die Pipeline-Prämie bricht weg, KGV fällt Richtung 14",
+  "Prognose 2027 im Februar enttäuscht, auch wegen Rhythm-Verwässerung und Zinskosten; Rhythm-Mittel verkaufen sich schwächer als erhofft",
+  "China-Verfahren eskaliert, dazu US-Preisdruck und ein stärkerer Euro"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 (Februar) mit erneut zweistelligem Core-EPS-Wachstum",
+  "Mehrheit der großen Studienergebnisse 2027 positiv (orale PCSK9, Baxdrostat, Saruparib)",
+  "Kein Eskalationsschritt im China-Verfahren"
+ ],
+ "gegenthese": "Volrustomig steckte praktisch in keinem Analystenmodell, und am selben Tag gelang die Saphnelo-Studie; die Aktie stieg in New York sogar um 1 %. Ein Konzern, der im Kerngeschäft 14 % mehr je Aktie verdient und von Citi als Top Pick 2027 gesehen wird, ist mit KGV 17 auf 2026 nicht teuer.",
+ "kill_kriterien": [
+  "Schlusskurs unter 173,30 $ (Tagestief 18.12.) und danach unter 167,79 $ (Wochentief 17.7.) → Abwärtstrend bestätigt, Urteil neu prüfen",
+  "Prognose 2027 mit Core-EPS-Wachstum unter 5 % (eigene Schwelle)",
+  "Ein weiterer Phase-III-Abbruch eines großen Projekts oder Herabstufung des Kreditratings wegen Rhythm",
+  "Positiv-Kipp: Schlusskurs über 178,90 $ (50-Tage-Linie) und Wende der 200-Tage-Linie nach oben → Trendpunkte erhöhen"
+ ],
+ "bias_check": "Zwei Fallen: Die steigende Aktie am Meldetag verleitet dazu, das Aus als bedeutungslos abzutun – es ist finanziell klein, aber der vierte große Studienrückschlag des Jahres; deshalb −1 im Nachrichtenfluss. Umgekehrt habe ich die Bewertung nicht gesenkt, nur weil die Story schlechter klingt, denn in den Modellen steckte kaum Volrustomig-Umsatz.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-10",
+  "typ": "Quartalszahlen",
+  "titel": "Jahreszahlen 2026 und Prognose 2027 – Datum geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 31,
+   "kursziel": 137.0,
+   "schaetzung": true,
+   "annahmen": {
+    "umsatz": "+3 % 2027",
+    "eps": "Core-EPS 2027 9,80 $",
+    "multiple": "KGV 14",
+    "aktienanzahl": "~1,55 Mrd., keine Verwässerung",
+    "nettoverschuldung": "~37 Mrd. $ nach Rhythm, über Zinsen im EPS",
+    "rechnung": "9,80 × 14 ≈ 137 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Weitere Studienfehlschläge, schwache Prognose 2027, China-Eskalation."
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 185.0,
+   "schaetzung": true,
+   "annahmen": {
+    "umsatz": "+6 % 2027",
+    "eps": "Core-EPS 2027 10,90 $ (gekürzt um rund 3 % für Rhythm; Volrustomig ohne Einfluss, da kaum in Schätzungen)",
+    "multiple": "KGV 17",
+    "aktienanzahl": "~1,55 Mrd.",
+    "nettoverschuldung": "~36 Mrd. $",
+    "rechnung": "10,90 × 17 ≈ 185 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Planmäßiges Wachstum, gemischte Studienlage."
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 21,
+   "kursziel": 238.0,
+   "schaetzung": true,
+   "annahmen": {
+    "umsatz": "+9 % 2027",
+    "eps": "Core-EPS 2027 11,60 $",
+    "multiple": "KGV 20,5",
+    "aktienanzahl": "~1,55 Mrd.",
+    "nettoverschuldung": "~35 Mrd. $",
+    "rechnung": "11,60 × 20,5 ≈ 238 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Starke Prognose 2027 und mehrere positive Großstudien stellen das Vertrauen in die Pipeline wieder her."
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010717/a2171i.htm",
+   "titel": "AstraZeneca 6-K: Einstellung des Volrustomig-Programms (22.12.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "AstraZeneca beendet die Entwicklung des Krebs-Antikörpers Volrustomig samt drei Phase-III-Studien (Kopf-Hals, Gebärmutterhals, Mesotheliom); Auslöser war u. a. eine vorab geplante Aussichtslosigkeits-Analyse der Kopf-Hals-Studie.",
+   "gegenargument": "Keine Angaben zu Abschreibung oder finanziellen Folgen; die Firma stellt es als Priorisierung dar."
+  },
+  {
+   "url": "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+   "titel": "Fierce Biotech: AstraZeneca stoppt Volrustomig – vom 5-Mrd.-$-Hoffnungsträger zum Abbruch (22.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Im Juli noch über 5 Mrd. $ Spitzenumsatz, Ende Oktober 3–5 Mrd. $ in Aussicht gestellt; TD Cowen hatte nur 75 Mio. $ Umsatz 2030 und 125 Mio. $ 2032 eingerechnet; als nächster wichtiger Ersatz gilt Saruparib (Prostatakrebs, Phase-III-Daten 2. Hälfte 2027).",
+   "gegenargument": "Der Schaden liegt eher in der Glaubwürdigkeit der Umsatzversprechen als im Gewinn; die Analystenmodelle enthielten fast nichts."
+  },
+  {
+   "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "titel": "BioPharma Dive: AstraZeneca streicht bispezifischen Krebsantikörper (22.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "RBC hält die tatsächlichen Folgen für begrenzt; die Allianz mit Summit (Ivonescimab) sei strategisch wichtiger und gerate nun stärker unter Erwartungsdruck.",
+   "gegenargument": "RBC sieht zugleich eine Lücke in der Immuntherapie-Strategie (Squawk News); ‚begrenzt‘ ist ein Urteil, keine Zahl."
+  },
+  {
+   "url": "https://pharmaphorum.com/news/astrazeneca-drops-cancer-bispecific-volrustomig",
+   "titel": "Pharmaphorum: AstraZeneca gibt Volrustomig auf (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt die Einstellung und die zurückgenommenen Spitzenumsatz-Ziele (über 5 Mrd. $, danach 3–5 Mrd. $); Wirkstoff stammt aus eigener Forschung (MedImmune).",
+   "gegenargument": "Keine Angaben zu Kursreaktion oder Abschreibung."
+  },
+  {
+   "url": "https://theinference.org/article/astrazeneca-kills-volrustomig-six-days-after-citi-makes-it-top-pharma-pick-for-2027",
+   "titel": "The Inference: AstraZeneca beendet Volrustomig sechs Tage nach Citis ‚Top Pick‘ (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Citi hatte AstraZeneca am 16.12. zum Top-Pharmawert für 2027 erklärt (84 Mrd. $ Umsatz 2030, 7 % Umsatz- und 12 % Gewinnwachstum p. a.); Aktie am 22.12. vormittags in New York +0,45 %.",
+   "gegenargument": "Unbekannte Seite; Citi-Notiz nicht im Original gesehen; Kursangabe nur intraday."
+  },
+  {
+   "url": "https://sg.finance.yahoo.com/news/astrazeneca-lupus-drug-meets-trial-080850081.html",
+   "titel": "Yahoo Finance/Investing.com: AstraZeneca fällt nach Volrustomig-Aus, Saphnelo-Studie erfolgreich (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Am selben Morgen meldete AstraZeneca, dass Saphnelo (unter die Haut gespritzt) in der Phase-III-Studie LAVENDER bei Hautlupus Haupt- und alle wichtigen Nebenziele erreichte (339 Patienten).",
+   "gegenargument": "Hautlupus ist ein Zusatzmarkt eines bestehenden Mittels; der Umsatzbeitrag ist offen."
+  },
+  {
+   "url": "https://squawknews.com/news/1135041-astrazeneca-loses-one-pillar-of-cancer-immunotherapy-strategy-market-talk",
+   "titel": "Squawk News/Dow Jones Market Talk: AstraZeneca verliert einen Pfeiler der Immuntherapie-Strategie (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "RBC: Ohne Volrustomig fehlt einer von zwei Pfeilern der nächsten Immuntherapie-Generation; Hoffnung ruht nun auf Rilvegostomig.",
+   "gegenargument": "Nur Auszug lesbar; Rilvegostomig-Daten nicht geprüft."
+  },
+  {
+   "url": "https://biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+   "titel": "BioSpace: AstraZeneca streicht Volrustomig, einst als 5-Mrd.-$-Chance angepriesen (22.12.2026) – Abruf nicht freigegeben, nur Überschrift aus webnews.json",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Überschrift bestätigt das Aus nach Phase-III-Rückschlägen und die frühere 5-Mrd.-$-Erwartung.",
+   "gegenargument": "Artikel nicht gelesen; Inhalt über andere Quellen (6-K, Fierce) belegt."
+  },
+  {
+   "url": "https://www.fiercepharma.com/biotech/astrazeneca-scales-summits-pd-1xvegf-strategy-2b-investment-fuel-adc-combinations",
+   "titel": "Fierce Pharma: AstraZeneca investiert 2 Mrd. $ in Summit (29.9.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "12 % Beteiligung an Summit mit 18 % Aufschlag; gemeinsame Studien von Ivonescimab (PD-1×VEGF) mit einem eigenen Antikörper-Wirkstoff-Konjugat, beginnend bei Magen-Darm-Krebs.",
+   "gegenargument": "Keine Vermarktungsrechte an Ivonescimab; die Kombinationen sind frühe Forschung."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/azn/forecast/",
+   "titel": "stockanalysis.com: AZN Analystenprognosen (Stand 25.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens Kaufen (12 Analysten), Kursziel im Schnitt 208,99 $ (158–240 $), bereinigtes EPS 2026 10,26 $ (10,04–10,50 $), Umsatz 2026 63,4 Mrd. $.",
+   "gegenargument": "Vor dem Rhythm-Kauf und dem Volrustomig-Aus erstellt; 2027-Werte hinter Bezahlschranke."
+  },
+  {
+   "url": "https://www.tradingview.com/news/tradingview:bc601143dceb5:0-astrazeneca-plc-stock-12-month-price-target-cut-to-211-37-implies-13-upside/",
+   "titel": "TradingView: Durchschnittliches Kursziel auf 211,37 $ gesenkt (nach 3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Durchschnittsziel von 213,15 auf 211,37 $ (23 Analysten), 23 Kaufen, 6 Halten, 1 Verkaufen.",
+   "gegenargument": "Kleine Änderung, vor den Dezember-Nachrichten."
+  },
+  {
+   "url": "https://trendandticker.com/news/markets/pharma/2026-12-16/astrazeneca-azn-to-buy-rhythm-rytm-10-billion",
+   "titel": "Trend & Ticker: AstraZeneca kauft Rhythm für 10,1 Mrd. $ (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Nettoverschuldung 25,8 Mrd. $ zum 30.9., durch Rhythm rechnerisch +39 %; Strafzahlung von 405 Mio. $, falls Behörden blockieren.",
+   "gegenargument": "Wenig bekannte Seite; die Zahlen decken sich mit der Börsenmeldung, der Schuldenstand wurde nicht im Original geprüft."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/AZN/6-k-astrazeneca-plc-current-report-foreign-issuer-7c11c6847d3f.html",
+   "titel": "AstraZeneca 6-K: Übernahme von Rhythm (15.12.2026, über StockTitan) – aus der Prüfung vom 16.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "128 $ je Aktie (10,1 Mrd. $) plus bis 1,1 Mrd. $; voll schuldenfinanziert; Core-EPS bis 2029 leicht verwässert, ab 2030 positiv.",
+   "gegenargument": "Eigennützige Darstellung; Umsatzversprechen ohne Zahlen."
+  },
+  {
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html",
+   "titel": "AstraZeneca: Ergebnisse 9M und Q3 2026 (30.10.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +7 %, Core-EPS 9M +14 %, Prognose bestätigt; 12 positive Phase-III-Ergebnisse im Jahr.",
+   "gegenargument": "Prognose nur bestätigt, nicht erhöht; Fehlschläge werden in der Mitteilung nicht genannt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000110465926086846/azn-20260630x6k.htm",
+   "titel": "AstraZeneca 6-K: H1/Q2 2026 (SEC) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nettoverschuldung stieg auf 26,9 Mrd. $; Zwischendividende 1,06 $; US-Preisabkommen belastet die Bruttomarge.",
+   "gegenargument": "Stand Juni; Schuldenanstieg auch durch Zukäufe, die sich erst später auszahlen."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/china-indicts-astrazeneca-and-former-exec-leon-wang-over-data-trade-charges",
+   "titel": "Fierce Pharma: China klagt AZ-Tochter an (11.2.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Anklage wegen Datenerhebung und illegalem Handel; Steuerschaden rund 3,5 Mio. $, Strafe bis zum Fünffachen, China-Umsatz 5,5 Mrd. $.",
+   "gegenargument": "Finanziell klein; Risiko liegt eher in Geschäftsstörung, die bisher begrenzt blieb."
+  },
+  {
+   "url": "https://finviz.com/news/367620/astrazeneca-shares-slip-after-hsbc-cuts-rating-following-wainua-setback-azn",
+   "titel": "Finviz: HSBC senkt AZN nach Wainua-Fehlschlag (13.7.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wainua verfehlte das Phase-III-Ziel; HSBC senkte auf Halten, Ziel 16.500 → 13.750 p.",
+   "gegenargument": "Teilgruppe ohne Stabilisator zeigte nominal einen Effekt; Wert war nur ein Teil des Pipelinewerts."
+  }
+ ],
+ "negativ_suche": [
+  "AstraZeneca downgrade OR \"price target cut\" OR lawsuit OR China verdict December 2026 (23.12.; nur ältere Treffer: HSBC-Abstufung Juli, Deutsche Bank, Kursziel-Durchschnitt leicht gesenkt; nichts Neues im Dezember)",
+  "AstraZeneca shares volrustomig analysts impairment rilvegostomig Reuters December 22 2026 (23.12.; keine Abschreibung genannt; RBC ‚begrenzt‘, TD Cowen 75 Mio. $ 2030)",
+  "FTSE 100 AstraZeneca shares 22 December 2026 close (23.12.; keine Londoner Schlussmeldung für den 22.12. gefunden, nur ältere Rückschläge: Wainua −6,2 %, Fusionsgerücht BMS −9 % im August)",
+  "Rhythm Pharmaceuticals AstraZeneca acquisition shareholder investigation HSR December 2026 (23.12.; nur Proxy-Unterlagen von Rhythm, keine Klage oder Behördenblockade gefunden)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Erste Zwischendividende 2026: 1,06 $ je Stammaktie (6-K H1 2026); zweite Zwischendividende wird mit den Jahreszahlen im Februar festgelegt (Höhe nicht geprüft). Großbritannien erhebt keine Quellensteuer; seit dem Ende des ADR-Programms (Feb. 2026) entfallen ADR-Gebühren. Volle deutsche Abgeltungsteuer (26,375 % zzgl. ggf. KiSt). Dividende in den Szenarien nicht enthalten."
+ },
+ "selbstkritik": "Die Meldung des Tages ist eindeutig belegt, ihre finanzielle Wirkung aber nur über Analystenzitate (TD Cowen, RBC) eingeschätzt; eine Abschreibung kann mit den Jahreszahlen noch kommen. Die Szenarien sind gegenüber der letzten Prüfung nur in den Wahrscheinlichkeiten leicht verschoben (Bull −2, Bear +1, Base +1), die Kursziele unverändert, weil keine neue EPS-Schätzung zugänglich war – das kann zu träge sein.",
+ "handelbarkeit": "Stammaktie auch in Deutschland handelbar (Xetra, Tradegate, L&S in EUR); Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft). Die Dashboard-Kurse sind die New Yorker Notierung in USD.",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "datenluecken": [
+  "Konsens-EPS 2027 und Revisionen seit Mitte Dezember",
+  "Abschreibung wegen Volrustomig",
+  "Freier Cashflow",
+  "Rating-Reaktion auf die Rhythm-Finanzierung",
+  "Londoner Kursreaktion am 22.12.",
+  "Termin der Jahreszahlen (geschätzt)"
+ ]
+}

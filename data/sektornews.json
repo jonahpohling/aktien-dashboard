@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "gemischt",
-   "headline": "Chip-Werte zwischen China-Exportverbot und Schnäppchenjagd",
-   "zusammenfassung": "Der US-Senat hat am 21.12. ein Verbot für Exporte der stärksten KI-Chips nach China beschlossen; das Repräsentantenhaus sollte im Eilverfahren folgen, Peking drohte mit Gegenmaßnahmen. Nvidia legte trotzdem leicht zu und hatte in fünf Handelstagen über 15 % aufgeholt, während Micron (-0,8 %) und ASML (-1,8 %) nachgaben.",
-   "stand": "2026-12-22"
+   "stimmung": "negativ",
+   "headline": "US-Kongress verschärft Chip-Exporte nach China – Nvidia, AMD und Micron unter Druck",
+   "zusammenfassung": "Nach dem Senat hat am 21.12. auch das Repräsentantenhaus mit 331:0 Stimmen das Exportkontrollgesetz verabschiedet, das den Zugang Chinas zu modernen KI-Chips und Fertigungsanlagen weiter begrenzt; es liegt nun bei Präsident Trump. Am 22.12. fielen Nvidia (auf 134,93 $), AMD, Broadcom und Micron um rund 3 bis 6 %.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Tech",
-   "stimmung": "positiv",
-   "headline": "Alphabet steigt dank Lob für neues KI-Modell Gemini Helium",
-   "zusammenfassung": "Alphabet schloss am 21.12. rund 2,7 % höher bei 290,16 $, weil Tests das neue Gemini-Helium-Modell auf Augenhöhe mit führenden Konkurrenzmodellen sehen – bei etwa einem Drittel der Kosten. Der S&P 500 stieg um 0,66 % auf 7.349 Punkte, offen bleibt die Sorge um die hohen KI-Investitionen von Google Cloud, die den freien Mittelzufluss ins Minus drücken.",
-   "stand": "2026-12-22"
+   "stimmung": "gemischt",
+   "headline": "Vier Gewinntage dank Alphabet und Meta – dann bremst das Chip-Gesetz die Nasdaq",
+   "zusammenfassung": "Am 21.12. schloss die Wall Street den vierten Tag in Folge im Plus, angeführt von Alphabet und Meta, während Anthropic an seinem ersten Tag im Nasdaq 100 gut 4 % verlor. Am 22.12. gab die Nasdaq nach dem Beschluss zu den Chip-Exporten 1,1 % auf 24.746 Punkte nach, Apple und Amazon hielten sich mit rund 342 $ bzw. 273 $ stabil.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "Großbanken setzen 2027 auf Solar – Rückenwind vom neuen Kongress erwartet",
-   "zusammenfassung": "Goldman Sachs, JPMorgan und Deutsche Bank nennen First Solar, Nextpower und Enphase als Favoriten für 2027, nachdem der Solar-ETF TAN seit Mai fast 50 % verloren hatte; sie erwarten mehr Unterstützung durch den neu gewählten Kongress. Siemens Energy stieg am 21.12. um rund 2,6 % auf 134,50 €, und Oklo erweiterte am 17.12. seine Brennstoff-Kooperation mit Lightbridge um Recycling und Tests.",
-   "stand": "2026-12-22"
+   "headline": "KI-Stromwerte erholen sich: GE Vernova mit bester Woche seit dem Börsengang",
+   "zusammenfassung": "GE Vernova stieg in der Woche bis 21.12. um gut 19 % auf 817,66 $, liegt aber weiter rund 30 % unter dem Rekordhoch; die Aufträge wuchsen im 3. Quartal um 96 % auf 29 Mrd. $. Vistra legte am 21.12. nach einem Atomprojekt mit X-Energy um 6,5 % zu, und Analysten heben NextEra und Brookfield Renewable als Favoriten für 2027 hervor.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Novos neue Abnehmspritze Glemway zugelassen – beide Rivalen unter Druck",
-   "zusammenfassung": "Die FDA hat am 17.12. Novo Nordisks Glemway zugelassen, die erste Kombination aus GLP-1 und Amylin, mit im Schnitt rund 23 % Gewichtsverlust nach 68 Wochen; der US-Start ist für Anfang Januar geplant. Dennoch fiel Novo am 18.12. um 4,3 % auf 38,49 $, und Eli Lilly gab zeitweise 2,3 % nach, weil der Wettbewerb um Zepbound härter wird.",
-   "stand": "2026-12-22"
+   "headline": "Gileads Zenddmya-Zulassung trifft J&J und Legend – Lilly wartet auf Prognose",
+   "zusammenfassung": "Die FDA ließ am 22.12. Gileads Zelltherapie Zenddmya gegen Multiples Myelom zu, worauf die Aktie von Legend Biotech, Partner von J&J beim Konkurrenzmittel Carvykti, deutlich nachgab. Truist hob das Kursziel für Eli Lilly auf 1.708 $; entscheidend wird die Prognose für 2027 im Januar, für die Analysten einen Gewinn je Aktie von rund 51 $ erwarten.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Pharma",
-   "stimmung": "negativ",
-   "headline": "Novartis-Rückschlag mit Ianalumab, ruhiger Handel bei Bayer und Co.",
-   "zusammenfassung": "Novartis meldete am 21.12., dass Ianalumab in der Phase-3-Studie VAYHIT1 bei neu diagnostizierter Immunthrombozytopenie das Hauptziel verfehlt hat; die zweite Studie bei vorbehandelten Patienten war dagegen erfolgreich. Bayer verlor am 21.12. rund 0,5 % auf 54,14 € und gehörte zu den schwächeren DAX-Werten; neue Nachrichten zu US-Preisdeals oder Pharma-Zöllen gab es in den gelesenen Artikeln nicht.",
-   "stand": "2026-12-22"
+   "stimmung": "gemischt",
+   "headline": "Zulassung für Gilead, Milliarden-Deal für Amgen, Aus für AstraZenecas Volrustomig",
+   "zusammenfassung": "Gilead erhielt am 22.12. die FDA-Zulassung für Zenddmya (Listenpreis 618.000 $, Spitzenumsatz laut BMO bis 4,6 Mrd. $) und Amgen vereinbarte mit Soufflé eine siRNA-Partnerschaft über bis zu 7,1 Mrd. $. AstraZeneca stellt dagegen den Krebs-Antikörper Volrustomig nach Rückschlägen in Phase 3 ein, dem einst mehr als 5 Mrd. $ Spitzenumsatz zugetraut worden waren.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Welle KI-gestützter Angriffe treibt Cyber-Aktien auf neue Hochs",
-   "zusammenfassung": "Nach mutmaßlich KI-gestützten Angriffen auf Behörden und Hochschulen warnte Microsoft-Chef Nadella vor dauerhaft steigenden Sicherheitskosten; CrowdStrike, Zscaler und Palo Alto stiegen am 21.12. um je gut 3 %. Bereits am 18.12. hatten Palo Alto (+6 %, Rekordhoch), CrowdStrike und Zscaler kräftig zugelegt; in einer Umfrage der Deutschen Bank nennen 55 % digitale Bedrohungen als Risiko für 2027.",
-   "stand": "2026-12-22"
+   "headline": "Palo Alto, Fortinet und Okta steuern auf ihr bestes Börsenjahr zu",
+   "zusammenfassung": "Palo Alto (493 $, rund +168 % seit Jahresbeginn) und Fortinet (195 $, rund +146 %) erreichten am 21.12. Rekordstände, auch Okta liegt auf Rekordkurs; Treiber sind höhere Sicherheitsbudgets wegen KI-gestützter Angriffe. Die Bank of America erwartet bis 2030 fast eine Verdopplung des Marktes auf 412 Mrd. $, die hohen Bewertungen lassen aber wenig Spielraum für Enttäuschungen.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Defense",
-   "stimmung": "positiv",
-   "headline": "Drohnenabwehr und Bundeswehr-Munition bringen neue Milliardenaufträge",
-   "zusammenfassung": "Die US-Armee vergab an die Ondas-Tochter DZYNE einen Drohnenabwehr-Rahmenvertrag bis 500 Mio. $, Ondas stieg am 21.12. um rund 11 %; Rheinmetall erhielt mit Diehl einen Bundeswehr-Rahmenvertrag für SMArt155-Munition im hohen einstelligen Milliardenbereich. Rheinmetall erholte sich am 21.12. um rund 1,6 % auf etwa 789 €, nachdem US-Konzerne wie L3Harris, General Dynamics und Lockheed zuvor Pentagon-Aufträge über 15 Mrd. $ gemeldet hatten.",
-   "stand": "2026-12-22"
+   "stimmung": "gemischt",
+   "headline": "Neue Aufträge für Ondas und RTX, doch Kurszielsenkungen bremsen US-Rüstungswerte",
+   "zusammenfassung": "Die Ondas-Tochter DZYNE erhielt einen Drohnenabwehr-Auftrag der US-Armee über bis zu 500 Mio. $ und ein RTX-Gemeinschaftsunternehmen einen NATO-Patriot-Auftrag über 2,67 Mrd. $, während Morgan Stanley die Kursziele für Lockheed, L3Harris und General Dynamics senkte. In Deutschland gab der Haushaltsausschuss am 16.12. noch 15 Rüstungsprojekte über rund 20,7 Mrd. € frei, Rheinmetall liegt dennoch fast 50 % unter dem Vorjahr.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Robotik",
    "stimmung": "positiv",
-   "headline": "Humanoiden-Hoffnung: Agility springt um 57 % in drei Tagen",
-   "zusammenfassung": "Agility Robotics stieg am 21.12. um fast 20 % auf 16,17 $, nachdem Morgan Stanley die Firma in ihre Liste der wichtigsten Humanoiden-Werte aufgenommen hatte; genannt werden ein Auftrag über 300 Mio. $ für Digit 5 und ein Vertrag der US-Luftwaffe. Auf der CES am 6.1. will Agility den neuen Digit 5 erstmals öffentlich vorführen, während Tesla-Chef Musk Optimus langfristig 80 % des Konzernumsatzes zutraut.",
-   "stand": "2026-12-22"
+   "headline": "Humanoiden-Hoffnung: Agility-Aktie springt über alle Kursziele",
+   "zusammenfassung": "Die Aktie von Agility Robotics stieg in drei Handelstagen bis 21.12. um rund 57 % auf 16,17 $, nachdem die Firma Bestellungen für den Digit 5 über mehr als 300 Mio. $ und 40 interessierte Kunden gemeldet hatte. Dem stehen nur 0,4 Mio. $ Umsatz und rund 500 Mio. $ Verlust gegenüber; Tesla rechnet mit externen Optimus-Auslieferungen erst Ende 2027.",
+   "stand": "2026-12-23"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Starship-Doppelfang verschoben, Raumfahrtwerte weit unter Jahreshochs",
-   "zusammenfassung": "SpaceX hat den 16. Starship-Testflug mit dem geplanten Doppelfang von Booster und Schiff wegen Wetter und Problemen an der Startrampe erneut verschoben; die Aktie hatte binnen einer Woche dennoch rund 8 % zugelegt. Laut Motley Fool (21.12.) haben Rocket Lab, AST SpaceMobile, Intuitive Machines und Redwire ihre Gewinne seit dem SpaceX-Börsengang im Juni wieder abgegeben; Rocket Lab liegt mehr als 60 % unter dem Mai-Hoch.",
-   "stand": "2026-12-22"
+   "headline": "Starship landet beide Stufen, doch Raumfahrtwerte geben im Tech-Ausverkauf nach",
+   "zusammenfassung": "SpaceX holte beim jüngsten Starship-Flug erstmals Booster und Oberstufe zurück, die Aktie schloss am 22.12. dennoch 0,9 % tiefer bei 150,35 $, Rocket Lab und AST SpaceMobile verloren je rund 8 %. Die NASA vergab am 21.12. einen Mondauftrag über rund 160 Mio. $ an Voyager Technologies.",
+   "stand": "2026-12-23"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "22.12.2026, 07:10 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "23.12.2026, 06:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

@@ -1,0 +1,307 @@
+{
+ "symbol": "LAES",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Der Wechsel auf „Einstieg denkbar“ kommt nur daher, dass die Aktie seit dem 18.12. um rund 20 % gefallen ist und nun knapp über ihrer fallenden 200-Tage-Linie liegt. Die Aktie notiert unter dem Ausgabepreis der neuen Aktien von 3,00 $, und die Firma holt sich weiter regelmäßig Geld bei den Aktionären, während sie hohe Verluste macht.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 22.12.: 2,62 $ (−11 % gegenüber 2,95 $ am 21.12.; am 18.12. noch 3,26 $). Damit unter dem Ausgabepreis der Kapitalerhöhung (3,00 $) und unter der Kill-Marke der letzten Prüfung (2,93 $) – der Ausbruch ist gescheitert. Nur 2 % über der deutlich fallenden 200-Tage-Linie (2,57 $, Steigung −6,5 %), über der 50-Tage-Linie (2,00 $). Wochentiefs ohne höhere Tiefs; 6 Monate −16 %, 64 Prozentpunkte schwächer als der Sektor. Schwankung 171 % pro Jahr, deutlich über dem Jahresmittel (123 %). Der Signalwechsel ist rein rechnerisch (Abstand zur 200-Tage-Linie), kein Stabilisierungszeichen.",
+   "quellen": [
+    "https://kalkine.com/news/technology/sealsq-nasdaqlaes-stock-falls-6-today-as-chip-names-slide-after-150-million-offering",
+    "https://www.stocktitan.net/news/LAES/sealsq-issues-ceo-letter-to-fqe77dtwyz97.html"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Aktien: 224,56 Mio. (Euronext-Dokument, November) + 26 Mio. neue Aktien + 24 Mio. vorfinanzierte Optionsscheine (6-K vom 17.12.) ≈ 274,6 Mio.; Verkäufe über das Börsenprogramm seit November nicht erfasst. × 2,62 $ ≈ 719 Mio. $ Börsenwert. Cash laut CEO-Brief vom 18.12. rund 580 Mio. $ (Schätzung der Firma, nicht geprüft) → Unternehmenswert nur rund 140 Mio. $, knapp das 3-Fache des Umsatzziels 2027 (Mitte 50 Mio. $). Rund 2,11 $ Cash je Aktie stützen den Kurs. Aber: Die Börse bewertete den Cash im November nur mit rund der Hälfte, weil er in Verluste, Zukäufe und Geschäfte mit Schwesterfirmen fließen kann.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://live.euronext.com/sites/default/files/2026-11/SEALSQ%20CORP%20-%20Information%20Document.pdf",
+    "https://www.stocktitan.net/news/LAES/sealsq-issues-ceo-letter-to-fqe77dtwyz97.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Stark: Cash von geschätzt rund 580 Mio. $ reicht bei einem operativen Verlust von rund 32 Mio. $ im 1. Halbjahr viele Jahre – kein K.-o. Schwach: Verwässerung als Dauerzustand. Aktienzahl 100 Mio. (1.1.2025) → 224,6 Mio. (November) → rund 274,6 Mio. nach der Ausgabe (+22 %). Gebühr 6 % an Maxim (rund 9 Mio. $). Dazu 153,4 Mio. Optionsscheine; für 53,3 Mio. davon sank der Ausübungspreis von 9,25 auf 5,60 $. Operativer Verlust etwa dreimal so hoch wie der Umsatz; Mutter WISeKey kontrolliert die Stimmen, Geschäfte mit Schwesterfirmen (WISeSat.Space) sind ein Interessenkonflikt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://live.euronext.com/sites/default/files/2026-11/SEALSQ%20CORP%20-%20Information%20Document.pdf",
+    "https://finviz.com/news/391242/sealsq-reports-h1-2026-financial-and-operational-results-revenue-increases-131-to-112-million-fy2026-guidance-reaffirmed"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Neu seit 17.12.: Vollzug der Ausgabe bestätigt (6-K; Hauptinvestor ein Ableger von Heights Capital). CEO-Brief vom 18.12.: Umsatz 2026 mindestens 28,5 Mio. $, 4. Quartal rund 12 Mio. $, 2027 45–55 Mio. $ (bestätigt, nicht angehoben), Pipeline über 200 Mio. $ bis 2029, bindende Absichtserklärung über rund 15 Mio. $ in 18 Monaten mit der Schwesterfirma WISeSat.Space (Zahlungsrichtung offen). Die Aktie stieg am 18.12. um 12 % und verlor danach an zwei Tagen rund 20 %; am 22.12. fielen Chipwerte wegen des US-Chip-Exportgesetzes. Insider: in sechs Monaten nur Verkäufe (ein Vizepräsident, 130.000 Aktien). Keine Analystenrevisionen belegt → ‚gemischt‘.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://www.stocktitan.net/news/LAES/sealsq-issues-ceo-letter-to-fqe77dtwyz97.html",
+    "https://www.quiverquant.com/news/SEALSQ+Corp+Unveils+2027+Growth+Strategy,+Quantum+Security+Expansion+and+Revenue+Outlook+in+CEO+Letter+to+Shareholders",
+    "https://kalkine.com/news/technology/sealsq-nasdaqlaes-stock-falls-6-today-as-chip-names-slide-after-150-million-offering"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Quantensichere Verschlüsselung ist ein echter, politisch getriebener Trend (US-Pflicht bis 2030), aber die Aktie hängt an der Stimmung für Quanten- und Chipwerte; das US-Chip-Exportgesetz und Chinas Drohung belasten Halbleiter. Verlustwerte leiden unter hohen Zinsen; Euro-Anleger tragen das Dollar-Risiko.",
+   "quellen": [
+    "https://kalkine.com/news/technology/sealsq-nasdaqlaes-stock-falls-6-today-as-chip-names-slide-after-150-million-offering",
+    "https://en.sedaily.com/world/2026/12/23/us-china-chip-curbs-raise-fears-of-fallout-for-korea"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Kein bestätigter Zahlentermin. Risiken: Die Käufer der vorfinanzierten Optionsscheine (24 Mio. Aktien) können jederzeit wandeln und verkaufen; der Kauf von QuintessenceLabs ist weiter nur eine unverbindliche Absichtserklärung, teils in Aktien (bei 2,62 $ rund 17–19 Mio. Stück für 45–50 Mio. $); weitere „gezielte Zukäufe“ angekündigt. Offen, ob das 4. Quartal die rund 12 Mio. $ bringt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://www.generation-nt.com/communiques-presse/sealsq-provides-update-regarding-its-loi-to-acquire-quintessencelabs-2085533",
+    "https://www.stocktitan.net/news/LAES/sealsq-issues-ceo-letter-to-fqe77dtwyz97.html"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Bedingungen der Kapitalerhöhung jetzt aus dem SEC-6-K belegt (SEALSQ und Mutter WISeKey übereinstimmend). Cash 580 Mio. $ und Umsatzziele nur als Unternehmensaussage im CEO-Brief. Lücken: genaue Aktienzahl nach der Ausgabe (Börsenprogramm), Leerverkaufsquote, Zahlungsrichtung beim WISeSat-Vertrag, Zahlentermin, Grund des Kursrückgangs am 21.12. nur indirekt belegt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://www.sec.gov/Archives/edgar/data/1738699/000121390026130722/ea0315907-6k_wiseqey.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "SEALSQ baut Sicherheitschips mit quantensicherer Verschlüsselung; die Lizenz an Texas Instruments zeigt, dass die Technik etwas taugt, begrenzt aber den eigenen Markt (Vorkaufsrecht, zeitweises Verkaufsverbot an Server/PC, gedeckelte Umsatzbeteiligung). Über fünf Jahre entscheidet, ob aus rund 580 Mio. $ Cash echte Serienumsätze werden oder ob das Geld in Zukäufe und Geschäfte im Firmengeflecht rund um die Mutter WISeKey fließt.",
+ "pre_mortem": [
+  "Das Geld fließt in teure Zukäufe und Geschäfte mit Schwesterfirmen, die Verluste steigen, 2027 folgt die nächste Aktienausgabe",
+  "Das 4. Quartal verfehlt die 12 Mio. $, das Ziel 2027 wirkt unrealistisch, der Post-Quanten-Chip verzögert sich weiter",
+  "Die Quanten-Euphorie verfliegt, die Börse bewertet den Cash wieder nur mit rund der Hälfte"
+ ],
+ "bull_bedingungen": [
+  "Umsatz 2027 klar über 55 Mio. $ mit Serienumsätzen bei Post-Quanten-Chips",
+  "TI startet eigene Produkte und zahlt spürbare Umsatzbeteiligungen",
+  "Keine weitere große Kapitalerhöhung in zwölf Monaten",
+  "Neue Begeisterung für Quantenthemen"
+ ],
+ "gegenthese": "Bei 2,62 $ stehen geschätzt rund 2,11 $ Cash hinter jeder Aktie; für das wachsende Chipgeschäft samt TI-Lizenz zahlt man nur noch rund das 3-Fache des Umsatzziels 2027. Profis haben vor einer Woche 150 Mio. $ zu 3,00 $ investiert, die Finanzierung ist auf Jahre gesichert.",
+ "kill_kriterien": [
+  "ERREICHT am 21./22.12.: Schluss unter 2,93 $ und unter dem Ausgabepreis 3,00 $ → Ausbruch gescheitert",
+  "Schlusskurs unter 2,24 $ (Wochentief 18.9.) → nächste Abwärtswelle wahrscheinlich",
+  "Neue Aktienausgabe oder Zukauf in Aktien über 5 % der Aktien",
+  "Positiv: Umsatz 2026 von mindestens 30 Mio. $ und ein fester Auftrag mit Mindestmenge über 10 Mio. $ → Neubewertung"
+ ],
+ "bias_check": "Ein Kurs nahe am Cash wirkt wie ein Schnäppchen; das ist er nur, wenn der Cash bei den Aktionären bleibt – bei einer von der Mutter kontrollierten Firma mit wiederholten Ausgaben und Geschäften mit Schwesterfirmen ist das nicht gesichert. Die Bewertungspunkte steigen deshalb, Trend und Nachrichten sinken; der Signalwechsel selbst ist Rechenergebnis, kein Beleg.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 0.55,
+   "annahmen": {
+    "umsatz_2027_mio": 25,
+    "multiple": "EV/Umsatz 0",
+    "cash_mio": 400,
+    "cash_anrechnung_pct": 45,
+    "aktien_mio": 330,
+    "verwaesserung": "+20 % ggü. 274,6 Mio. (Zukäufe in Aktien, Platzierung zu tiefen Kursen)",
+    "rechnung": "400 × 45 % = 180 Mio. $ / 330 Mio. Aktien ≈ 0,55 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Umsatzziel verfehlt, viel Geld in Zukäufen gebunden, Börse bewertet den Cash wie im November mit großem Abschlag.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 1.2,
+   "annahmen": {
+    "umsatz_2027_mio": 36,
+    "multiple": "EV/Umsatz 1,5",
+    "cash_mio": 470,
+    "cash_anrechnung_pct": 65,
+    "aktien_mio": 300,
+    "verwaesserung": "+9 % ggü. 274,6 Mio.",
+    "rechnung": "36 × 1,5 = 54 + 470 × 65 % = 305,5 → 359,5 Mio. $ / 300 Mio. Aktien ≈ 1,20 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Wachstum enttäuscht, Quanten-Euphorie verfliegt, Cash nur mit Abschlag angerechnet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 39,
+   "kursziel": 2.46,
+   "annahmen": {
+    "umsatz_2027_mio": 50,
+    "multiple": "EV/Umsatz 6",
+    "cash_mio": 500,
+    "cash_anrechnung_pct": 85,
+    "aktien_mio": 295,
+    "verwaesserung": "+7 % ggü. 274,6 Mio. (QuintessenceLabs in Aktien, Vergütung)",
+    "rechnung": "50 × 6 = 300 + 500 × 85 % = 425 → 725 Mio. $ / 295 Mio. Aktien ≈ 2,46 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Umsatzziel 2027 wird etwa erreicht, Verluste und Zukäufe zehren am Cash.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 16,
+   "kursziel": 6.96,
+   "annahmen": {
+    "umsatz_2027_mio": 70,
+    "multiple": "EV/Umsatz 25",
+    "cash_mio": 520,
+    "cash_anrechnung_pct": 100,
+    "aktien_mio": 445,
+    "verwaesserung": "+62 % ggü. 274,6 Mio. inkl. aller 153,4 Mio. Optionsscheine (4,60–5,60 $) und QuintessenceLabs",
+    "rechnung": "70 × 25 = 1750 + 520 Cash + 827 aus Optionsscheinen = 3097 Mio. $ / 445 Mio. Aktien ≈ 6,96 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Post-Quanten-Chips und TI-Produkte laufen an, neue Euphorie; Ausübung der Optionsscheine bremst den Anstieg.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": "Die Spanne 0,55–6,96 $ entspricht nur rund 0,74 Jahres-σ, weil die 60-Tage-Schwankung (171 %) vom Quanten-Sprung 0,96 → 4,00 $ im November/Dezember und der Kapitalerhöhung aufgebläht ist (Jahresmittel 123 %). Nach unten begrenzt der Cash von rund 2 $ je Aktie den plausiblen Verlust; ein Tail unter 0,55 $ würde den Abfluss fast des gesamten Cash unterstellen, ein Bull über 7 $ eine Bewertung von über 40-fachem Umsatz.",
+ "erwartete_haltedauer": "Kein Einstieg; nach Q4-Zahlen oder bei Schluss über 3,00 $ mit höherem Tief neu prüfen",
+ "handelbarkeit": "Nasdaq und Euronext Growth Paris (EUR); Handel in Deutschland (Tradegate, L&S) und Spread heute nicht geprüft – Pennystock mit hoher Schwankung, Orders nur limitiert und zu US-Handelszeiten (15:30–22:00).",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+   "titel": "SEALSQ 6-K: Kapitalerhöhung und Änderung der Optionsscheine (17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "26 Mio. Aktien zu 3,00 $ und 24 Mio. vorfinanzierte Optionsscheine zu 2,9999 $, rund 150 Mio. $ brutto, 6 % Gebühr an Maxim; Ausübungspreis der 53,3 Mio. Optionsscheine Klasse D sinkt von 9,25 auf 5,60 $.",
+   "gegenargument": "Das Geld verlängert die Reichweite um Jahre."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea031574101ex99-1.htm",
+   "titel": "SEALSQ: Mitteilung zur 150-Mio.-$-Platzierung (15.12.2026, Anlage zum 6-K)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Hauptinvestor ein Ableger von Heights Capital; Geld für mögliche Zukäufe, Kasse und Ausbau Post-Quanten.",
+   "gegenargument": "Zukäufe können Wert schaffen, wenn sie günstig sind."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1738699/000121390026130722/ea0315907-6k_wiseqey.htm",
+   "titel": "WISeKey 6-K zur SEALSQ-Platzierung (18.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt Vollzug am 17.12. und Bedingungen; das Geld geht an SEALSQ, nicht an die Mutter.",
+   "gegenargument": "Kein Hinweis auf Abfluss an die Mutter – entkräftet einen Teil der Governance-Sorge."
+  },
+  {
+   "url": "https://www.stocktitan.net/news/LAES/sealsq-issues-ceo-letter-to-fqe77dtwyz97.html",
+   "titel": "SEALSQ: CEO-Brief an die Aktionäre (18.12.2026, über StockTitan)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Cash rund 580 Mio. $ (Schätzung), Umsatz 2026 mindestens 28,5 Mio. $, 4. Quartal rund 12 Mio. $, Ziel 2027 45–55 Mio. $, Pipeline über 200 Mio. $, 15-Mio.-$-Absichtserklärung mit Schwesterfirma WISeSat.Space.",
+   "gegenargument": "Eigennützige Aussage; Pipeline und Absichtserklärungen sind keine Aufträge, das Geschäft mit der Schwesterfirma ist ein Interessenkonflikt."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/SEALSQ+Corp+Unveils+2027+Growth+Strategy,+Quantum+Security+Expansion+and+Revenue+Outlook+in+CEO+Letter+to+Shareholders",
+   "titel": "Quiver Quant: CEO-Brief und Insider-/Fondsdaten (18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "In sechs Monaten fünf Insider-Verkäufe (ein Vizepräsident, 130.000 Aktien, ~0,3 Mio. $), keine Käufe; Anson Funds stieg im 2. Quartal komplett aus.",
+   "gegenargument": "Kleine Verkäufe eines einzelnen Managers sind kein starkes Signal."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64329183/sealsq-rf-industries-and-3-stocks-to-watch-heading-into-monday",
+   "titel": "Benzinga: Aktien für Montag (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "SEALSQ bestätigte 12 Mio. $ Umsatz im 4. Quartal und über 28,5 Mio. $ für 2026; nachbörslich 3,30 $.",
+   "gegenargument": "Nur Bestätigung, keine Anhebung."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/sealsq-nasdaqlaes-stock-falls-6-today-as-chip-names-slide-after-150-million-offering",
+   "titel": "Kalkine: SEALSQ fällt mit Chipwerten (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorbörslich −6 % auf 2,77 $ nach −9,5 % am Montag; Chipwerte fallen wegen des US-Exportgesetzes, die Aktie liegt unter dem Ausgabepreis.",
+   "gegenargument": "Werbefinanziertes Portal; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://www.tipranks.com/news/quantum-computing-news-sealsqs-580m-war-chest-d-waves-2027-plans",
+   "titel": "TipRanks: SEALSQ erwartet rund 580 Mio. $ Cash (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Gibt die Cash-Erwartung von rund 580 Mio. $ zum Jahresende aus dem CEO-Brief wieder.",
+   "gegenargument": "Keine eigene Prüfung, nur Wiedergabe."
+  },
+  {
+   "url": "https://live.euronext.com/sites/default/files/2026-11/SEALSQ%20CORP%20-%20Information%20Document.pdf",
+   "titel": "SEALSQ: Informationsdokument Euronext Growth Paris (November 2026) – aus früherer Prüfung, heute nicht erneut gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "224,56 Mio. Aktien, 153,4 Mio. Optionsscheine, 463 Mio. $ Cash am 30.9., WISeKey mit 51,32 % der Stimmen.",
+   "gegenargument": "Vom Emittenten selbst verfasst."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63929031/sealsq-stock-draws-fugazi-scrutiny-over-stock-sales-uninvestable-at-any-price-above-zero",
+   "titel": "Benzinga: Leerverkäufer Fugazi nennt SEALSQ nicht investierbar (7.12.2026) – aus früherer Prüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "554 Mio. $ Aktienverkäufe seit Januar 2025 gegenüber rund 29 Mio. $ Umsatz; Zertifizierung des Post-Quanten-Chips auf 2027 verschoben.",
+   "gegenargument": "Leerverkäufer profitiert vom Kursrückgang."
+  }
+ ],
+ "negativ_suche": [
+  "SEALSQ short seller OR lawsuit OR \"class action\" OR dilution December 2026 (23.12.): keine neue Klage, kein neuer Leerverkäuferbericht nach Fugazi (7.12.); Berichte über Kursverluste wegen Verwässerung",
+  "\"SEALSQ\" news December 21 OR December 22 2026 (23.12.): keine neue Firmennachricht; Rückgang mit Chipwerten nach US-Exportgesetz und unter Ausgabepreis",
+  "SEALSQ QuintessenceLabs acquisition definitive agreement (23.12.): weiter nur unverbindliche Absichtserklärung (Update 4.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Belegt sind: Kapitalerhöhung 150 Mio. $ zu 3,00 $ (6-K), Senkung des Ausübungspreises 9,25 → 5,60 $, Umsatzziele 2026/2027 (Firmenaussage im CEO-Brief, bestätigt, nicht angehoben). Dass die US-Pflicht zur Post-Quanten-Verschlüsselung und der TI-Vertrag zu wesentlichen SEALSQ-Umsätzen führen, ist nicht belegt: TI hat keine Mindestabnahme, und der Großteil der Pipeline sind Absichten. Neue Absichtserklärung mit Schwesterfirma WISeSat.Space ist ein Interessenkonflikt."
+ },
+ "datenluecken": [
+  "Aktienzahl nach der Ausgabe inkl. Börsenprogramm seit November",
+  "Cash zum 31.12. (nur Firmenschätzung 580 Mio. $)",
+  "Leerverkaufsquote",
+  "Zahlungsrichtung und Bedingungen der WISeSat.Space-Absichtserklärung",
+  "Termin der Jahreszahlen 2026",
+  "Analystenschätzungen und deren Revisionen",
+  "Manila-Times-Fassung des CEO-Briefs nicht abrufbar (Abruflimit), StockTitan-Fassung genutzt"
+ ],
+ "selbstkritik": "Gegenüber dem 17.12. gibt es Primärbelege für die Ausgabe und eine Cash-Schätzung der Firma; dadurch ist die Bewertung klarer und günstiger, was den Score in P2 hebt. Der Kursrückgang auf 2,62 $ erklärt sich nur indirekt (Chipwerte, Kurs unter Ausgabepreis, Gewinnmitnahmen nach dem CEO-Brief); einen eigenen Auslöser fand ich nicht. Die Aktienzahl 274,6 Mio. ist gerechnet; die Dashboard-Marktkapitalisierung (0,605 Mrd. $ = 231 Mio. Aktien) enthält die neuen Aktien noch nicht.",
+ "dividende": null
+}

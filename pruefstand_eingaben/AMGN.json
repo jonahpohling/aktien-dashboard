@@ -1,0 +1,299 @@
+{
+ "symbol": "AMGN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt eher nicht kaufen, höchstens klein: Amgen wächst solide und hat die Prognose angehoben, aber die Aktie steht nahe dem Rekordhoch, ist mit KGV um 20 teurer als üblich und über dem Durchschnittskursziel, und ein offener Steuerstreit über rund 10 Mrd. $ sowie die Abnehmstudien zu MariTide im ersten Halbjahr 2027 können den Kurs deutlich bewegen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 22.12.: 466,96 $, 18,7 % über der steigenden 200-Tage-Linie (393,52 $, Steigung +2,7 %) und knapp über der 50-Tage-Linie (459,69 $). Wochentiefs steigen (333,74 → 375,18 → 435,64 $), Tagestiefs zuletzt leicht tiefer (15.12.: 464,08 $ unter 30.11.: 466,52 $). Rund 4 % unter dem Rekordschluss 485,35 $ (4.12.). +24 % in 3 Monaten, relative Stärke zum Dashboard-Sektor +11,5 Prozentpunkte. Jahresschwankung 28,1 %, unter dem eigenen Mittel (30,7 %). Klarer Aufwärtstrend, aber weit von der 200-Tage-Linie entfernt – Rückschlagsrisiko bis zur Zone 435 $.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html"
+   ],
+   "max": 15
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Bereinigte Gewinnprognose 2026: 22,90–23,70 $ (8-K, 3.11.), beim Kurs 466,96 $ also KGV rund 20 auf 2026. Das Dashboard-Forward-KGV 19,2 entspricht einem Vorwärtsgewinn von rund 24,3 $ (eigene Rückrechnung, Konsens 2027 selbst nicht gefunden). 24/7 Wall St. (21.12.): Forward-KGV 20 gegenüber 13–15 zu den Jahresenden 2021–2025, KGV 28 % über dem 10-Jahres-Median; Durchschnittskursziel 445,71 $ liegt 4,5 % unter dem Kurs, Konsens ‚Halten‘. Gewinnwachstum mittel-einstellig (Management: keine sinkende Marge 2027) → PEG über 2. Im Kurs steckt bereits ein Teil Erfolg für MariTide. Dashboard-Sektor-Median Forward 14,1. Teuer gemessen an der eigenen Geschichte.",
+   "quellen": [
+    "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
+    "https://www.fool.com/earnings/call-transcripts/2026/11/04/amgen-amgn-q3-2026-earnings-call-transcript/"
+   ],
+   "max": 20
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Q3 2026 (3.11.): Umsatz 10,37 Mrd. $ (+8 %), mengengetrieben; Repatha +37 %, Evenity +39 %, Tezspire +43 %, Imdelltra +128 %, Uplizna +191 %. Patentabläufe wirken: Prolia −45 %, Xgeva −47 % (Biosimilars), Otezla −18 %, Enbrel mit Medicare-Preis (Netto-Preis −14 %), Otezla ab 1.1.2027 mit Medicare-Preis. Freier Cashflow Q3 3,7 Mrd. $ (Vorjahr 4,2), über 12 Monate rund −17 % (24/7 Wall St.). Schulden 54,0 Mrd. $, Kasse 13,2 Mrd. $ → Nettoverschuldung 40,8 Mrd. $, etwa 1,9 × EBITDA 2026e (21,8 Mrd. $, MarketScreener – eigene Überschlagsrechnung); Fälligkeiten 2027 nur rund 2,7 Mrd. $ (10-Q). Belastungen: Steuerstreit mit der IRS für 2010–2015 über rund 8,7 Mrd. $ Steuer plus Zinsen und 2,0 Mrd. $ Strafzuschläge (abzüglich bis 3,1 Mrd. $ anrechenbarer Steuer), Urteil frühestens Ende 2026/Anfang 2027, weitere Forderung für 2016–2018 angekündigt; Tavneos-Rücknahmeverfahren der FDA (Vorwurf manipulierter Studiendaten, 2,2 Mrd. $ Buchwert). Aktien: 541 Mio. ausstehend, verwässert 546 Mio. (+0,7 % zum Vorjahr), keine Rückkäufe in Q3.",
+   "quellen": [
+    "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://in.marketscreener.com/quote/stock/AMGEN-INC-4847/finances/",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html"
+   ],
+   "max": 20
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Prognose 2026 im November angehoben (bereinigtes EPS 22,90–23,70 $ statt 22,30–23,50 $), acht Quartale in Folge über Konsens (TheRightTrader). Wells Fargo stuft am 2.12. auf Übergewichten hoch (Ziel 550 $). Neu (21.12., 8-K): siRNA-Partnerschaft mit Soufflé – 500 Mio. $ vorab, 150–200 Mio. $ Beteiligung, bis 6,35 Mrd. $ Meilensteine, zusammen bis 7,1 Mrd. $; Ziel ist RNA-Wirkstoffe außerhalb der Leber. Für Amgen (~253 Mrd. $ Börsenwert) wenig belastend, aber die Vorabzahlung entspricht rund 0,9 $ je Aktie (eigene Rechnung) und kann als Sonderkosten anfallen; Nutzen erst in vielen Jahren. Gegen: Durchschnittskursziel unter Kurs, Konsens ‚Halten‘; Revisionsdaten (30/90 Tage) für 2027 nicht gefunden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm",
+    "https://unusualwhales.com/news/amgen-upgraded-wells-fargo-target-raised-2026-12-02",
+    "https://therighttrader.com/earnings-calendar/amgn/q4-2026",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html"
+   ],
+   "max": 10
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Wenig zins- und konjunkturempfindlich. Preisregulierung trifft Amgen bereits direkt (Enbrel seit 2026, Otezla ab 2027 mit Medicare-Preis). Pharma lief 2026 stark (Amgen +43 % in einem Jahr), Kommentatoren warnen vor einem überfüllten Handel. Abnehmmarkt wird von Lilly und Novo dominiert, MariTide muss sich bei Verträglichkeit beweisen. Dollar-Risiko für Euro-Anleger (EUR/USD 1,069).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html"
+   ],
+   "max": 10
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Mehrere große, schwer planbare Ereignisse: (1) Urteil des US-Steuergerichts im IRS-Streit, laut 10-Q frühestens Ende 2026/Anfang 2027 – kann jederzeit kommen, im Extremfall rund 10 Mrd. $ plus Zinsen (≈ 20 $ je Aktie und mehr, eigene Rechnung); (2) Phase-3-Daten zu MariTide (MARITIME-1/-2) im ersten Halbjahr 2027 – bestimmt die Obesity-Fantasie; (3) FDA-Beschluss zu Tavneos offen. Jahreszahlen mit Ausblick 2027 voraussichtlich 2.2.2027 (TheRightTrader, nicht bestätigt) – mehr als 5 Handelstage entfernt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/amgen-stock-fda-details-tavneos-withdrawal-case/70678162",
+    "https://therighttrader.com/earnings-calendar/amgn/q4-2026"
+   ],
+   "max": 10
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Quartalszahlen, Prognose, Schulden, Steuerstreit und Soufflé-Konditionen aus Primärquellen (Pressemitteilung, 10-Q, 8-K; Tier 1). Bewertung und Kursziele nur über 24/7 Wall St./Yahoo (Tier 3), Schätzungen MarketScreener vom 22.10. (Tier 3, GAAP, veraltet). Lücken: bereinigter Gewinnkonsens 2027/2028 und Revisionsrichtung, Short-Interest, Kursreaktion auf den Soufflé-Deal; MariTide-Termine nur grob (erstes Halbjahr 2027).",
+   "quellen": [
+    "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm"
+   ],
+   "max": 15
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Amgen hat den Verlust von Prolia/Xgeva an Biosimilars (Nachahmer biologischer Arzneien) durch ein breites Portfolio wachsender Marken aufgefangen: Repatha (Cholesterin), Evenity (Osteoporose), Tezspire (Asthma), Imdelltra (Lungenkrebs) und Uplizna wachsen stark, das Umsatzwachstum ist mengengetrieben. Die große Option ist MariTide, eine Abnehmspritze mit monatlicher oder seltenerer Gabe – Phase-3-Daten 2027. Mit Soufflé und früheren RNA-Deals baut Amgen eine siRNA-Plattform (Gen-Stummschaltung) auf. Gegen das Modell: weitere Patentabläufe und Medicare-Preise (Enbrel, Otezla), ein langjähriger Steuerstreit mit möglicher Milliardenbelastung, das Tavneos-Debakel als Imageschaden und ein Abnehmmarkt, in dem Lilly und Novo weit vorn liegen.",
+ "pre_mortem": [
+  "MariTide enttäuscht in Phase 3 (zu viel Übelkeit/Abbrüche oder Gewichtsverlust klar unter Tirzepatid); die Obesity-Prämie fällt weg und das KGV sinkt Richtung 14–15",
+  "Steuergericht gibt der IRS weitgehend recht: Nachzahlung plus Zinsen von über 10 Mrd. $, dazu Strafzuschläge und Folgeforderungen für 2016–2022",
+  "Ausblick 2027 im Februar schwach, weil Prolia/Xgeva und Otezla schneller wegbrechen; Pharma-Rotation nach starkem Jahr"
+ ],
+ "bull_bedingungen": [
+  "MariTide-Phase-3 mit Gewichtsverlust auf Tirzepatid-Niveau und guter Verträglichkeit",
+  "Steuerurteil überwiegend zugunsten Amgens oder deutlich unter der Rückstellung",
+  "Ausblick 2027 mit zweistelligem Wachstum der neuen Marken und stabiler Marge"
+ ],
+ "gegenthese": "Amgen liefert seit acht Quartalen über Erwartung, 17 Produkte wachsen zweistellig und das Wachstum kommt aus Menge, nicht Preis; Wells Fargo sieht die Biosimilar-Erosion bereits konservativ in den Schätzungen. Mit MariTide hält Amgen eine der wenigen echten Alternativen zu Lilly/Novo, und die Bilanz entschuldet sich planmäßig.",
+ "kill_kriterien": [
+  "Steuerurteil zugunsten der IRS mit Belastung über 5 Mrd. $ (eigene Schwelle) → Szenarien neu rechnen",
+  "MariTide-Phase-3 (MARITIME-1/-2) mit Gewichtsverlust unter 15 % oder Abbruchrate wegen Nebenwirkungen über 10 % (eigene Schwelle)",
+  "Schlusskurs unter 435 $ (Wochentief 20.11.) → kurzfristiger Trend gebrochen",
+  "Positiv-Kipp: Schlusskurs über 489 $ (52-Wochen-Hoch) mit Ausblick 2027 über Konsens → Urteil neu prüfen"
+ ],
+ "bias_check": "Starker Kursanstieg (+43 % in einem Jahr) und das Rekordhoch können Fortschreibung verleiten; gleichzeitig ist der Abnehm-Hype ein starkes Narrativ. Der Soufflé-Deal klingt mit 7,1 Mrd. $ groß, ist aber zu über 89 % bedingte Meilensteine – ich habe ihn nicht positiv gewertet. Die Steuer- und Tavneos-Risiken stehen in den Pflichtmitteilungen, werden in der Presse aber kaum diskutiert – ich gewichte sie bewusst.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "titel": "Amgen: Zahlen Q4 2026 und Ausblick 2027 (Termin laut TheRightTrader, nicht bestätigt)",
+  "binaer": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 329.0,
+   "annahmen": {
+    "eps_vorwaerts": 23.5,
+    "multiple": "KGV 14 (unteres Ende der Jahresend-Spanne 2021–2025 laut 24/7 Wall St.: 13–15)",
+    "umsatz_wachstum": "+2 %",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "40,8 Mrd. $ (30.9.2026); bei verlorenem Steuerstreit +10 Mrd. $ oder mehr – im niedrigen KGV pauschal enthalten",
+    "rechnung": "23,50 × 14 = 329,0 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "MariTide enttäuscht oder Steuerurteil zugunsten der IRS; schwacher Ausblick 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 459.0,
+   "annahmen": {
+    "eps_vorwaerts": 25.5,
+    "multiple": "KGV 18 (heute rund 19–20)",
+    "umsatz_wachstum": "+4 %",
+    "verwaesserung": "keine",
+    "rechnung": "25,50 × 18 = 459,0 $",
+    "hinweis": "In 12 Monaten preist der Markt den Gewinn 2028; 25,50 $ = aus Dashboard-Forward-KGV abgeleiteter Vorwärtsgewinn ~24,3 $ plus rund 5 % – eigene Schätzung, kein bereinigter Konsens 2027/2028 gefunden",
+    "eurusd": 1.069
+   },
+   "ausloeser": "MariTide solide, aber nicht überragend; Steuerstreit weiter offen oder in Höhe der Rückstellung; leichte Bewertungsnormalisierung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 556.5,
+   "annahmen": {
+    "eps_vorwaerts": 26.5,
+    "multiple": "KGV 21",
+    "umsatz_wachstum": "+7 %",
+    "verwaesserung": "keine",
+    "rechnung": "26,50 × 21 = 556,5 $",
+    "hinweis": "nahe dem Wells-Fargo-Ziel 550 $ (2.12.2026)",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Starke MariTide-Daten, Steuerurteil für Amgen, Ausblick 2027 über Konsens.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm",
+   "titel": "Amgen/Soufflé: siRNA-Partnerschaft (8-K-Anlage, 21.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "500 Mio. $ vorab, 150–200 Mio. $ Beteiligung, bis 6,35 Mrd. $ Meilensteine (zusammen bis 7,1 Mrd. $) für RNA-Wirkstoffe, die außerhalb der Leber wirken; Abschluss nach Kartellprüfung.",
+   "gegenargument": "Über 89 % des Volumens sind bedingte Meilensteine; Plattform im Forschungsstadium, keine Angaben zur Gewinnwirkung."
+  },
+  {
+   "url": "https://kelinresearch.substack.com/p/22122026-biotech-morning-brief-fda",
+   "titel": "Kelin Research (Substack): Biotech Morning Brief 22.12.2026 – nicht gelesen, Inhalt über 8-K geprüft",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Meldet den Soufflé-Deal über 7,1 Mrd. $; Kernaussage durch das 8-K bestätigt.",
+   "gegenargument": "Newsletter ohne eigene Recherche; nur die Primärquelle zählt."
+  },
+  {
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+   "titel": "Amgen: Ergebnis drittes Quartal 2026 (3.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +8 % mengengetrieben, neue Marken stark, Prolia/Xgeva −45/−47 %; Prognose 2026 angehoben; Schulden 54,0 Mrd. $, Kasse 13,2 Mrd. $; MariTide-Phase-3 läuft.",
+   "gegenargument": "Freier Cashflow sinkt, keine Rückkäufe in Q3; Prognose klammert Sonderkosten aus."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+   "titel": "Amgen: Quartalsbericht 10-Q zum 30.9.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "IRS fordert für 2010–2015 rund 8,7 Mrd. $ Steuer plus Zinsen und 2,0 Mrd. $ Strafen, Urteil frühestens Ende 2026/Anfang 2027; Folgeforderungen 2016–2018 angekündigt; Tavneos-Rücknahme droht; Otezla ab 2027 mit Medicare-Preis.",
+   "gegenargument": "Amgen hält die IRS-Position für unbegründet und kann bis zu 3,1 Mrd. $ bereits gezahlte Steuer anrechnen; Ausgang offen."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
+   "titel": "24/7 Wall St. via Yahoo: Amgen stock is up 45% and has passed Wall Street's average target (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Durchschnittsziel 445,71 $ unter Kurs, Konsens Halten; Forward-KGV 20 gegen 13–15 in den Vorjahren; MariTide-Phase-3 im ersten Halbjahr 2027; freier Cashflow −17 %.",
+   "gegenargument": "Bewertungsvergleich mit Jahren ohne Abnehm-Option greift zu kurz; Kursziele hinken Kursen oft hinterher."
+  },
+  {
+   "url": "https://unusualwhales.com/news/amgen-upgraded-wells-fargo-target-raised-2026-12-02",
+   "titel": "Unusual Whales: Wells Fargo stuft Amgen auf Übergewichten, Ziel 550 $ (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo sieht Uplizna, Repatha, Tezspire, Evenity und Imdelltra unterschätzt und die Biosimilar-Erosion bereits konservativ modelliert.",
+   "gegenargument": "Einzelstimme nach starkem Anstieg; Konsens bleibt bei Halten."
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amgen-amgn-q3-2026-earnings-call-transcript/",
+   "titel": "Motley Fool: Transkript Amgen-Telefonkonferenz Q3 2026 (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Keine sinkende operative Marge 2027 erwartet; Rückkäufe 2026 höchstens 3 Mrd. $; MariTide-Nebenwirkungen ‚meist mild‘, keine Zahlen.",
+   "gegenargument": "Managementaussagen ohne Zahlen zur Verträglichkeit; Transkript eines Drittanbieters."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amgen-stock-fda-details-tavneos-withdrawal-case/70678162",
+   "titel": "Ad-hoc-News: FDA details Tavneos withdrawal case (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "FDA wirft manipulierte Endpunktdaten in der Zulassungsstudie vor; EU hat die Zulassung widerrufen, Kanada und Schweiz ziehen zurück; US-Entscheid offen.",
+   "gegenargument": "Tavneos ist für Amgens Umsatz klein; Kern (FDA-Vorschlag, Buchwert 2,2 Mrd. $) steht auch im 10-Q."
+  },
+  {
+   "url": "https://in.marketscreener.com/quote/stock/AMGEN-INC-4847/finances/",
+   "titel": "MarketScreener: Amgen Schätzungen (Stand 22.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Nettoverschuldung 2026e 41,4 Mrd. $, 2027e 35,3 Mrd. $; EBITDA 2026e 21,8 Mrd. $; freier Cashflow 2027e 14,9 Mrd. $.",
+   "gegenargument": "Zwei Monate alt, GAAP-EPS nicht mit bereinigter Prognose vergleichbar; nur Größenordnung."
+  },
+  {
+   "url": "https://therighttrader.com/earnings-calendar/amgn/q4-2026",
+   "titel": "TheRightTrader: Amgen Q4-2026-Termin (abgerufen 18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Zahlen voraussichtlich 2.2.2027, Konsens Q4-EPS 5,50 $ (9 Analysten); acht Quartale in Folge über Konsens.",
+   "gegenargument": "Termin nicht ausdrücklich bestätigt; kleine Analystenzahl."
+  }
+ ],
+ "negativ_suche": [
+  "Amgen IRS tax court dispute 2026 OR Amgen lawsuit OR Amgen downgrade December 2026 (23.12.; Steuerstreit offen, Urteil ab Ende 2026 möglich; Sammelklage 2026 für 74 Mio. $ verglichen; keine neue Herabstufung)",
+  "Amgen Tax Court decision Puerto Rico transfer pricing ruling (23.12.; kein Urteil gefunden)",
+  "Amgen stock falls December 2026 MariTide concern OR Tavneos withdrawal OR tax court (23.12.; FDA-Details zur Tavneos-Rücknahme vom 14./16.12., kein neues MariTide-Negativ)",
+  "Amgen stock December 2026 MariTide MARITIME-1 topline readout timing analyst downgrade (23.12.; Durchschnittsziel unter Kurs, Phase-3-Daten erst im ersten Halbjahr 2027)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende 2,52 $ (Q3-Telefonkonferenz), also 10,08 $ im Jahr – beim Kurs 466,96 $ rund 2,2 %. Eine Anhebung für 2027 ist üblich, aber nicht bestätigt. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "selbstkritik": "Erstprüfung. Der bereinigte Gewinnkonsens für 2027/2028 fehlt; der Vorwärtsgewinn ist aus dem Dashboard-Forward-KGV zurückgerechnet. Der Steuerstreit ist das größte Einzelrisiko, seine Wahrscheinlichkeit kann ich nicht belastbar schätzen – er steckt pauschal im Bear-Fall. Die Spanne der Szenarien liegt mit 0,94 Jahres-σ am unteren Rand; MariTide-Daten und Steuerurteil könnten zusammen auch größere Ausschläge erzeugen. Die Kursreaktion auf den Soufflé-Deal ist unklar (Schluss 18.12. laut 24/7 Wall St. 475,54 $, 22.12. 466,96 $; 21.12. fehlt).",
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung)",
+ "datenluecken": [
+  "bereinigter Gewinnkonsens 2027/2028 und Revisionsrichtung",
+  "Short-Interest",
+  "Rückstellung für den Steuerstreit (Höhe)",
+  "genaue Termine der MariTide-Phase-3-Daten",
+  "Kursreaktion auf den Soufflé-Deal",
+  "bestätigter Zahlentermin"
+ ]
+}

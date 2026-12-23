@@ -1,0 +1,320 @@
+{
+ "symbol": "ISRG",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens eine kleine Position: Intuitive Surgical ist ein schuldenfreies Qualitätsunternehmen, das Wachstum der Operationen lässt aber seit vier Quartalen nach, die Aktie ist mit rund dem 35-Fachen des Gewinns 2027 nicht billig, und Mitte bis Ende Januar entscheidet die Prognose 2027 über die Richtung.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 22.12.: 431,72 $, knapp über der 50-Tage-Linie (430,23 $) und 2,9 % über der 200-Tage-Linie (419,51 $), die aber noch fällt (Steigung −1,7 %). Wochen- und Tagestiefs steigen (366,70 → 391,95 → 399,05 $; Tagestiefs 395,64 → 401,79 $), die 50-Tage-Linie liegt über der 200-Tage-Linie. Drei Monate +17,7 % (21,5 Prozentpunkte besser als der Sektor), sechs Monate nur +5,0 % (11,9 Punkte schlechter); ein Jahr −24,6 %. Direkt darüber liegt der Widerstand 434,46 $ (20-Tage-Hoch), dann 452,80 $. Schwankung 37,1 % im Jahr, etwas über dem Jahresmittel (34,8 %). Erholung im Gang, der langfristige Trend ist aber noch nicht gedreht.",
+   "quellen": [],
+   "max": 15
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "begruendung": "Forward-KGV laut Dashboard 35,7 (Sektor-Median 24,1), Trefis nennt am 25.11. das 33,2-Fache des Konsensgewinns 2027 und das 37,1-Fache für 2026 – daraus ergibt sich ein erwartetes Gewinnwachstum 2027 von rund 12 % (eigene Rechnung), also ein PEG um 3. Bereinigter Gewinn 2025: 8,93 $ je Aktie (8-K 22.1.2026); 2027 setze ich rund 12,40 $ an (Schätzung, abgeleitet aus Trefis-Multiples und Dashboard-Forward-KGV; kein direkter Konsenswert gefunden). Für Intuitive ist das historisch eher am unteren Rand, absolut aber teuer: Der Kurs unterstellt, dass die Operationen noch Jahre zweistellig wachsen. Nettokasse rund 6,8 Mrd. $ (rund 19 $ je Aktie) mildert etwas.",
+   "quellen": [
+    "https://www.trefis.com/articles/628737/is-intuitive-surgical-stock-worth-33-times-2027-profit/2026-11-25?from=section_article",
+    "https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22"
+   ],
+   "max": 20
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 17,
+   "begruendung": "Q3 2026 (Mitteilung 20.10.): Umsatz 3,05 Mrd. $ (+22 %), weltweite Operationen +15 % (da Vinci +14 %, Ion +31 %), 546 neue da-Vinci-Systeme (315 da Vinci 5), installierte Basis 12.094 (+12 %). Bruttomarge bereinigt 69,9 %, bereinigte operative Marge rund 42 % (eigene Rechnung). Keine Finanzschulden in der Bilanz; Kasse und Wertpapiere 6,80 Mrd. $ (Ende 2025: 9,03 Mrd. $), weil im Quartal 7,8 Mio. Aktien für 2,94 Mrd. $ zurückgekauft wurden – verwässerte Aktienzahl 351,6 Mio. nach 362,7 Mio. im Schnitt 2025 (rund −3 %). Abzüge: 450 Mio. $ Vergleichskosten für eine Kartell-Sammelklage (noch nicht gerichtlich genehmigt) und Preissenkungen bei Instrumenten (laut Management −3 bis −5 % Umsatz je Eingriff, Trefis 25.11.). Rund 60 % des Umsatzes kommen aus wiederkehrendem Instrumentengeschäft.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
+    "https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22",
+    "https://www.trefis.com/articles/628737/is-intuitive-surgical-stock-worth-33-times-2027-profit/2026-11-25?from=section_article"
+   ],
+   "max": 20
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Ursache des Rückgangs, Schritt für Schritt: Im Januar 2026 Prognose 13–15 % Operationswachstum, unter Konsens (15,2 %), Kurs mit dem größten Tagesverlust seit Oktober (Bloomberg); im Juli trotz Gewinnüberraschung keine Anhebung, Abverkauf (Fool); am 20.10. wurde die Spanne auf 14–15 % verengt (Obergrenze gesenkt), Kurs −8 % auf rund 402 $ (Medical Device Network). Begründung des Managements: Auslaufen der Obamacare-Zuschüsse in den USA, Ausschreibungen und Wettbewerb in China. Q3 war das vierte Quartal in Folge mit nachlassendem Wachstum (Bloomberg Government). Kursziele danach gemischt: Baird 550 $ (von 513), Barclays 500 $ (von 485), RBC 550 $ (von 575), Mizuho Neutral 400 $ (von 415; Benzinga 21.10.). Konsens-Revisionen der letzten 30/90 Tage konnte ich nicht belegen. Dezember: nur Kleinigkeiten (Insiderverkauf Brosius zu 422 $ am 7.12., Macroaxis, Tier 4).",
+   "quellen": [
+    "https://www.bloomberg.com/news/articles/2026-01-14/intuitive-surgical-falls-as-rivalry-slows-down-flagship-robot",
+    "https://www.fool.com/investing/2026/07/18/why-intuitive-surgical-stock-dropped-this-week/",
+    "https://www.medicaldevice-network.com/news/intuitive-shares-fall-8-after-tempering-2026-procedural-growth-outlook/",
+    "https://news.bgov.com/insurance/intuitive-cuts-target-as-surgical-robot-procedure-demand-weakens",
+    "https://www.benzinga.com/node/62495538",
+    "https://www.macroaxis.com/in-the-news/ISRG"
+   ],
+   "max": 10
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Drei Gegenwinde: (1) US-Gesundheitspolitik – ausgelaufene Obamacare-Zuschüsse und Medicaid-Kürzungen dämpfen planbare Eingriffe (Bloomberg, Unternehmensangabe); (2) Wettbewerb – J&J Ottava seit Juli 2026 in den USA zugelassen, erster Vertrag im November, Medtronic Hugo seit November auch für Allgemeinchirurgie freigegeben, Stryker steigt über CMR ein (MedTech Dive 7.12.); bisher ist aber kein messbarer Marktanteilsverlust belegt; (3) Zölle – laut Prognose rund 0,9 Prozentpunkte Bruttomarge 2026 (im Januar noch 1,2 Punkte). Hohe Bewertung macht die Aktie zinssensitiv. Dollar-Risiko für Euro-Anleger (EUR/USD 1,069).",
+   "quellen": [
+    "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+    "https://www.bloomberg.com/news/articles/2026-01-14/intuitive-surgical-falls-as-rivalry-slows-down-flagship-robot",
+    "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings"
+   ],
+   "max": 10
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Nächstes großes Ereignis: vorläufige Zahlen für Q4 (2026 kamen sie am 14.1.) und Jahreszahlen mit Prognose 2027 (2026 am 22.1.) – Termin 2027 nicht bestätigt (CME Elite Group 1.12.: Ende Januar erwartet). Rund 3–4 Wochen entfernt, also nicht in der Halbe-Tranche-Frist, aber die letzten drei Prognose-Termine (Januar, Juli, Oktober) lösten jeweils deutliche Kursverluste aus (Oktober −8 %). Kein binäres Zulassungs- oder Gerichtsereignis bekannt; die Genehmigung des 450-Mio.-$-Vergleichs ist bereits verbucht.",
+   "quellen": [
+    "https://www.cmelitegroup.com/knowledge-hub/intuitive-surgical-earnings-date/",
+    "https://www.nasdaq.com/press-release/intuitive-announces-preliminary-fourth-quarter-and-full-year-2025-results-2026-01-14",
+    "https://www.medicaldevice-network.com/news/intuitive-shares-fall-8-after-tempering-2026-procedural-growth-outlook/"
+   ],
+   "max": 10
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Geschäftszahlen und Prognosen aus Unternehmensmitteilungen (Tier 1, über Morningstar/Nasdaq wiedergegeben), Ursache des Rückgangs von Bloomberg und Bloomberg Government (Tier 2, teils hinter Bezahlschranke) und Fachpresse (Tier 3) übereinstimmend belegt. Schwach: kein belastbarer Gewinnkonsens mit Revisionstrend (Yahoo, Chartmill ohne Daten, stockanalysis-Seite blockiert), EPS 2027 nur aus Trefis-Multiples abgeleitet; kein Short-Interest; Kursziele nur vom 21.10.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
+    "https://news.bgov.com/insurance/intuitive-cuts-target-as-surgical-robot-procedure-demand-weakens",
+    "https://www.trefis.com/articles/628737/is-intuitive-surgical-stock-worth-33-times-2027-profit/2026-11-25?from=section_article"
+   ],
+   "max": 15
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Intuitive hat mit über 12.000 installierten da-Vinci-Systemen, ausgebildeten Chirurgen und einer großen Datenbasis einen breiten Burggraben (Wechselkosten für Kliniken); rund 60 % des Umsatzes kommen aus Instrumenten, die je Eingriff anfallen. Der Graben wird erstmals ernsthaft getestet: J&J (Ottava) und Medtronic (Hugo) sind seit 2026 in den USA zugelassen, in China drücken Ausschreibungen die Preise. Für das Modell spricht, dass robotische Chirurgie weltweit noch wenig verbreitet ist und neue Felder (Herz, Lunge mit Ion, Einzelzugang SP) dazukommen; dagegen sprechen sinkende Preise je Eingriff, ein abflachendes Wachstum im Kernmarkt USA und eine Bewertung, die wenig Fehler verzeiht. Kapitalallokation zuletzt aktionärsfreundlich (Rückkäufe von 2,94 Mrd. $ in Q3, keine Schulden).",
+ "pre_mortem": [
+  "Prognose 2027 im Januar sieht nur rund 10–12 % Operationswachstum und höhere Kosten; der Markt bewertet Intuitive nicht mehr als Wachstums-, sondern als reifen Medizintechnikwert (KGV in Richtung 25)",
+  "J&J Ottava oder Medtronic Hugo gewinnen erste große US-Klinikketten, Preiskampf bei Instrumenten und Systemen",
+  "US-Gesundheitspolitik (Medicaid-Kürzungen, fehlende Versicherungszuschüsse) senkt die Zahl planbarer Eingriffe deutlicher als erwartet"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 für da-Vinci-Operationen mindestens 13–15 %",
+  "Kein messbarer Marktanteilsverlust an Ottava/Hugo in den USA",
+  "Bruttomarge stabil bei rund 69–70 % trotz Zöllen und Preissenkungen"
+ ],
+ "gegenthese": "Intuitive wächst weiter mit über 20 % Umsatz und rund 25 % Gewinn, ist schuldenfrei und kauft massiv eigene Aktien zurück; das KGV ist auf dem niedrigsten Niveau seit Jahren. Die Konkurrenz ist erst am Anfang, ein Plattformwechsel dauert für Kliniken Jahre – der Rückgang um ein Viertel hat die Sorgen bereits großzügig eingepreist.",
+ "kill_kriterien": [
+  "Schlusskurs unter 391,95 $ (Wochentief 2.10. und 60-Tage-Tief) → Erholung gescheitert, Kurs klar unter der 200-Tage-Linie",
+  "Prognose 2027 für da-Vinci-Operationen in der Mitte unter 12 % (eigene Schwelle)",
+  "Bereinigte Bruttomarge-Prognose 2027 unter 67 % (eigene Schwelle) oder Hinweis auf messbaren US-Marktanteilsverlust",
+  "Positiv-Kipp: Schlusskurs über 452,80 $ (Wochenhoch 6.11.) und Prognose 2027 ≥ 13 % → Urteil neu prüfen"
+ ],
+ "bias_check": "Der Rückgang um ein Viertel lockt mit ‚Qualität im Ausverkauf‘ – das ist genau die Story, gegen die ich prüfen muss. Die Qualität ist belegt, die Bewertung ist es nicht: Auch nach dem Rückgang zahlt man rund das 35-Fache des Gewinns 2027. Die Erholung der letzten drei Monate (+18 %) kann Recency-Optimismus erzeugen; die 200-Tage-Linie fällt noch.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-21",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Q4-/Jahreszahlen 2026 und Prognose 2027 – Termin geschätzt (Vorjahr 22.1., vorläufige Zahlen schon 14.1.)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 296.4,
+   "annahmen": {
+    "eps_ntm": 11.4,
+    "multiple": "KGV 26",
+    "umsatz_wachstum": "+10 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "Nettokasse rund 6,8 Mrd. $ (Q3), im KGV-Ansatz nicht gesondert addiert",
+    "rechnung": "11,40 × 26 = 296,40 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Schwache Prognose 2027 (Operationswachstum ~10–11 %), erste Marktanteilsverluste und Preisdruck, Abwertung auf Medizintechnik-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 440.2,
+   "annahmen": {
+    "eps_ntm": 12.4,
+    "multiple": "KGV 35,5 (heute rund 35 auf 2027)",
+    "umsatz_wachstum": "+12 % (Konsens 2027 laut Trefis +11,9 %)",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "Nettokasse rund 6,8 Mrd. $, im KGV-Ansatz nicht gesondert addiert",
+    "rechnung": "12,40 × 35,5 = 440,20 $",
+    "hinweis": "EPS 2027 abgeleitet aus Trefis (37,1-fach 2026, 33,2-fach 2027, Stand 25.11.) und Dashboard-Forward-KGV 35,7 – kein direkter Konsenswert",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Prognose 2027 mit rund 12–14 % Operationswachstum, Margen stabil, Konkurrenz bleibt vorerst Randerscheinung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 580.8,
+   "annahmen": {
+    "eps_ntm": 13.2,
+    "multiple": "KGV 44",
+    "umsatz_wachstum": "+15 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "13,20 × 44 = 580,80 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Operationswachstum zieht 2027 wieder auf 15 % an (da Vinci 5, Herz, Ion), Wettbewerb ohne Wirkung, Rückkehr zur früheren Wachstumsbewertung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
+   "titel": "Intuitive: Third Quarter Earnings (GlobeNewswire über Morningstar, 20.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +22 % auf 3,05 Mrd. $, Operationen +15 %, bereinigtes EPS 3,00 $, Rückkäufe 2,94 Mrd. $, 450 Mio. $ Vergleichskosten, Operationsprognose 2026 auf 14–15 % verengt.",
+   "gegenargument": "Starke Zahlen, aber die Verengung der Prognose zeigt nachlassendes Wachstum; Rückkäufe senkten die Kasse um 1,8 Mrd. $."
+  },
+  {
+   "url": "https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22",
+   "titel": "Intuitive: Fourth Quarter Earnings 2025 (Nasdaq, 22.1.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 2025 10,06 Mrd. $, bereinigtes EPS 8,93 $, Kasse 9,03 Mrd. $, keine Schulden; Prognose 2026: Operationen +13–15 %, Bruttomarge 67–68 % inkl. 1,2 Punkte Zölle.",
+   "gegenargument": "Elf Monate alt; Prognose wurde seither präzisiert und die Marge besser als erwartet."
+  },
+  {
+   "url": "https://www.nasdaq.com/press-release/intuitive-announces-preliminary-fourth-quarter-and-full-year-2025-results-2026-01-14",
+   "titel": "Intuitive: Preliminary Q4 and Full Year 2025 Results (Nasdaq, 14.1.2026) – nur Suchtreffer, Text nicht gelesen",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Belegt nur, dass Intuitive vorläufige Jahreszahlen schon Mitte Januar veröffentlicht – Hinweis auf den Zeitpunkt des nächsten Ereignisses.",
+   "gegenargument": "Termin 2027 ist nicht bestätigt; Inhalt nicht gelesen."
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-01-14/intuitive-surgical-falls-as-rivalry-slows-down-flagship-robot",
+   "titel": "Bloomberg: Intuitive Surgical Falls as Rivalry, Funding Slows Growth (14.1.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Prognose 13–15 % Operationswachstum 2026 lag unter dem Konsens von 15,2 % und wäre das langsamste seit 2020; genannt werden Konkurrenz sowie Medicaid- und Obamacare-Kürzungen.",
+   "gegenargument": "Das tatsächliche Wachstum 2026 liegt mit 14–15 % am oberen Rand der ursprünglichen Prognose."
+  },
+  {
+   "url": "https://news.bgov.com/insurance/intuitive-cuts-target-as-surgical-robot-procedure-demand-weakens",
+   "titel": "Bloomberg Government: Intuitive Cuts Target as Surgical Robot Procedure Demand Weakens (20.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3 mit dem langsamsten Operationswachstum seit vier Jahren, viertes Quartal in Folge mit Abschwächung; Obergrenze der Prognose von 15,5 auf 15 % gesenkt; Konkurrenz durch J&J und Medtronic genannt.",
+   "gegenargument": "Nur Teiltext gelesen (Bezahlschranke); die Kürzung betrifft nur die Obergrenze um 0,5 Punkte."
+  },
+  {
+   "url": "https://www.medicaldevice-network.com/news/intuitive-shares-fall-8-after-tempering-2026-procedural-growth-outlook/",
+   "titel": "Medical Device Network: Intuitive shares fall 8 % after tempering 2026 procedural growth outlook (21.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs fiel um gut 8 % auf rund 402 $; Gründe laut Unternehmen: Obamacare-Zuschüsse in den USA sowie Ausschreibungen und Wettbewerb in China.",
+   "gegenargument": "Der Kurs hat sich seither um rund 7 % erholt; die Reaktion war womöglich übertrieben."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/07/18/why-intuitive-surgical-stock-dropped-this-week/",
+   "titel": "Motley Fool: Why Intuitive Surgical Stock Dropped This Week (18.7.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q2: Operationen +16 %, Umsatz +19 %, bereinigtes EPS 2,80 $ über Erwartung; Prognose nicht angehoben, daher Abverkauf und gesenkte Kursziele.",
+   "gegenargument": "Meinungsportal; Zahlen decken sich aber mit den Unternehmensangaben, die Prognose wurde später tatsächlich nur bestätigt."
+  },
+  {
+   "url": "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+   "titel": "MedTech Dive: Top surgical robotics news in the second half of 2026 (7.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "J&J Ottava seit Juli in den USA zugelassen (erster Vertrag November), Medtronic Hugo im November für Allgemeinchirurgie freigegeben, Stryker investiert 400 Mio. $ in CMR; US-Wachstum bei Intuitive im Q2 wegen ausgelaufener Zuschüsse schwächer.",
+   "gegenargument": "Analysten bezweifeln, dass Ottava kurzfristig nennenswerte Anteile gewinnt; ein Klinikwechsel dauert Jahre."
+  },
+  {
+   "url": "https://www.benzinga.com/node/62495538",
+   "titel": "Benzinga: Analysts revise forecasts on Intuitive Surgical after Q3 (21.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Baird 550 $ (von 513), Barclays 500 $ (von 485), RBC 550 $ (von 575), Mizuho Neutral 400 $ (von 415).",
+   "gegenargument": "Zwei Monate alt; Kursziele folgen oft dem Kurs und sagen wenig über Gewinnrevisionen."
+  },
+  {
+   "url": "https://www.trefis.com/articles/628737/is-intuitive-surgical-stock-worth-33-times-2027-profit/2026-11-25?from=section_article",
+   "titel": "Trefis: Is Intuitive Surgical Stock Worth 33 Times 2027 Profit? (25.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs-Gewinn-Verhältnis 37,1 auf den Konsens 2026 und 33,2 auf 2027, Umsatzkonsens 2027 13,4 Mrd. $ (+11,9 %); Preissenkungen bei Instrumenten kosten 3–5 % Umsatz je Eingriff.",
+   "gegenargument": "Bereinigte Gewinne mit zurückgerechneter Aktienvergütung; keine Dollarwerte des Konsenses angegeben."
+  },
+  {
+   "url": "https://www.cmelitegroup.com/knowledge-hub/intuitive-surgical-earnings-date/",
+   "titel": "CME Elite Group: Intuitive Surgical Earnings Date Q4 2026 (1.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Q4-Zahlen für Ende Januar 2027 erwartet, Termin nicht bestätigt.",
+   "gegenargument": "Nur Fortschreibung des üblichen Rhythmus; vorläufige Zahlen kamen 2026 schon Mitte Januar."
+  },
+  {
+   "url": "https://www.macroaxis.com/in-the-news/ISRG",
+   "titel": "Macroaxis: ISRG-Nachrichtenübersicht Dezember 2026 (abgerufen 22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Im Dezember keine Analystenaktionen gelistet; Insiderverkauf Brosius zu 422 $ am 7.12.; Kurs +3 % am 21.12. ohne benannten Anlass.",
+   "gegenargument": "Aggregator ohne eigene Recherche; Insiderangaben nicht im Form 4 geprüft – geht nur als Randnotiz ein."
+  }
+ ],
+ "negativ_suche": [
+  "Intuitive Surgical lawsuit OR downgrade OR \"short interest\" OR tariff December 2026 (22./23.12.; nur alte Sammelklage von 2013 und ältere Zollartikel, keine neue Herabstufung oder Klage gefunden)",
+  "Intuitive Surgical stock decline 2026 reason (23.12.; Ursachen: drei Prognose-Enttäuschungen Januar/Juli/Oktober, Konkurrenz J&J/Medtronic, US-Zuschüsse, China)",
+  "Medtronic Hugo FDA clearance Johnson & Johnson Ottava 2026 competition da Vinci (23.12.; beide Konkurrenten 2026 in den USA zugelassen, Wirkung noch unbelegt)",
+  "Intuitive Surgical news December 2026 (23.12.; keine kursrelevante Unternehmensmeldung im Dezember)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": null,
+ "selbstkritik": "Erstprüfung. Die Ursachen des Rückgangs sind gut belegt, der wichtigste Bewertungsbaustein – der Gewinnkonsens 2027 und dessen Revisionstrend – aber nicht: Ich habe ihn aus Trefis-Multiples und dem Dashboard abgeleitet (rund 12,40 $). Liegt der echte Konsens deutlich anders, verschieben sich alle Szenarien. Die Bear-Annahme (KGV 26) ist für Intuitive historisch ungewöhnlich niedrig, wurde aber auch zur Kalibrierung auf die hohe Schwankung (37 %) gewählt. Die Zahlen im Januar können das Bild schnell drehen.",
+ "handelbarkeit": "Xetra, Tradegate und L&S handelbar; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); hoher Stückpreis (~404 €)",
+ "erwartete_haltedauer": "12–24 Monate (Schätzung)",
+ "datenluecken": [
+  "Gewinnkonsens 2026/2027 in Dollar und Revisionstrend 30/90 Tage (Yahoo/Chartmill ohne Daten, stockanalysis blockiert)",
+  "Short-Interest",
+  "Aktuelle Kursziele nach dem 21.10.",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Free Cashflow 2026 aus Primärquelle"
+ ]
+}
