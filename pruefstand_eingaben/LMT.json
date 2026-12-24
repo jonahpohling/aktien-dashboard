@@ -1,0 +1,289 @@
+{
+ "symbol": "LMT",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht hinterherlaufen: Lockheed ist nach 7 % Anstieg seit dem 16.12. wieder fair bewertet und liegt 10 % über der 200-Tage-Linie, der Kongress hat den Wehretat 2027 nur bis 19. März übergangsweise finanziert, und Ende Januar kommen Zahlen mit Risiko einer F-35-Belastung – Rücksetzer Richtung 580–600 $ abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "max": 15,
+   "begruendung": "Schluss 23.12.: 620,56 $, 10,3 % über der leicht fallenden 200-Tage-Linie (562,73 $, Steigung −0,7 %) und 3,9 % über der 50-Tage-Linie (597,08 $); die 50-Tage- liegt über der 200-Tage-Linie. Seit dem Tief am 16.12. (578,30 $) +7,3 % in fünf Handelstagen, angeführt vom Sprung am 18.12. (+3,2 % bei doppeltem Volumen). Wochentiefs steigen (502 → 562 $), die Tagestiefs nicht (578,30 $ unter 599,25 $ vom 1.12.). 3 Monate +18,9 %, 6 Monate +16,3 %, besser als der Sektor (+10,3 bzw. +4,3 Prozentpunkte). Schwankung 35 % im Jahr, etwas unter dem Jahresmittel (37 %). Direkt über dem Kurs Widerstände bei 627,11 $, 633,15 $ und 643,59 $.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://journalarta.com/en/2026/12/20/lockheed-martin-stock-and-2-defense-contractors-with-long-term-revenue-visibility-lmt-jumps-3-18/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "max": 20,
+   "begruendung": "Prognose 2026: 30,35–30,75 $ je Aktie → KGV rund 20,3; Dashboard-Forward-KGV 19,4 (rund 32 $ je Aktie 2027) gegenüber 20,5 im Sektor-Median. Laut GuruFocus liegt das eigene 5-Jahres-Mittel bei rund 20,6 (frühere Prüfung). Freier Cashflow 2026 laut Prognose 7,8–8,0 Mrd. $, rund 5,5 % des Börsenwerts. Fair bewertet, aber ohne Abschlag für Haushalts- und F-35-Risiko; gegenüber der Prüfung vom 17.12. (578 $) ist die Aktie 7 % teurer, daher ein Punkt weniger. Durchschnittsziel laut MarketBeat 652,50 $ (16.12.).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000936468/000162828026066780/ex991q32026.htm",
+    "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-has-lowered-expectations-for-lockheed-martin-nyse-lmt-stock-price-2026-12-16/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "Q3-Mitteilung (8-K, 22.10.) im Original: Umsatz 20,71 Mrd. $ (+11 %), 7,97 $ je Aktie, freier Cashflow 3,0 Mrd. $, Rekordbestand 292 Mrd. $; Kasse 5,96 Mrd. $, langfristige Schulden 20,5 Mrd. $ → Nettoverschuldung rund 14,5 Mrd. $, keine Fälligkeiten binnen eines Jahres. Aktienzahl 230 Mio., 2026 bisher keine Rückkäufe (Vorjahr 2,25 Mrd. $ in neun Monaten). Risiken: Vorfinanzierte Kosten für das F-35-Los 20 übersteigen seit Q3 die bewilligten Mittel – ohne weitere Finanzierung drohen Belastungen; kleinere negative Anpassungen bei F-16, C-130 und Hubschraubern (zusammen 125 Mio. $ im Q3); 2025 Verluste von 950 Mio. $ bei geheimen Programmen. Fast vollständige Abhängigkeit von Staatsaufträgen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000936468/000162828026066780/ex991q32026.htm",
+    "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Dezember-Aufträge: F-35-Logistik-Option über 3,95 Mrd. $ (10.12., nur 362 Mio. $ sofort finanziert, Routine-Verlängerung), 193 Mio. $ für F-35-Umbauten der Navy (22.12., laut Dashboard-News, bei 80 Mrd. $ Jahresumsatz unwesentlich), Prototyp-Auftrag für die Raketenabwehr-Steuerung auf Guam (18.12., Höhe unbekannt). Analysten: Morgan Stanley senkte am 16.12. von 835 auf 696 $ (Übergewichten); in derselben Woche stufte Morgan Stanley General Dynamics doppelt auf Verkaufen ab (Bewertungsgründe) – Hinweis auf vorsichtigere Sicht auf den Sektor. Eigene Prognose zuletzt im Oktober bestätigt. Keine Schätzungsrevisionen mit Datum gefunden → gemischt.",
+   "quellen": [
+    "https://www.gurufocus.com/news/9259808/why-lockheed-martin-lmt-stock-is-down-today-morgan-stanley-cuts-price-target",
+    "https://thedefensepost.com/2026/12/10/lockheed-f35-logistics-support/",
+    "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/",
+    "data/sektornews.json"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Neu: Der Kongress hat nur einen Übergangshaushalt (CR) bis 19. März verabschiedet, den Präsident Trump unterschrieben hat (Navy Times, 14.12.). Er enthält 27 Mrd. $ Zusatzmittel fürs Militär, darunter 1,17 Mrd. $ für LRASM- und 967 Mio. $ für JASSM-Marschflugkörper – beides Lockheed-Produkte – sowie Mittel für das THAAD-Radar; Golden Dome fehlt. Ein voller Wehretat 2027 ist offen: Das Repräsentantenhaus plant 1,07 Bio. $, der Senat 1,1 Bio. $, das Pentagon wollte 1,5 Bio. $; nach den Kongresswahlen wollen die Demokraten deutlich weniger. Ein langer Übergangshaushalt bremst neue Programme und Lose. Für Euro-Anleger Dollarrisiko (Euro +10 % kostet rund 9 % Rendite).",
+   "quellen": [
+    "https://www.navytimes.com/news/pentagon-congress/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+    "https://www.yahoo.com/news/politics/articles/democrats-challenge-pentagons-1-5t-215100945.html"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen. Q4-Zahlen und Ausblick 2027 voraussichtlich Ende Januar (GuruFocus schätzt 26.1.; Vorjahr 29.1.), nicht bestätigt. Risiken dann: mögliche Belastung aus dem F-35-Los 20 und ein Ausblick 2027 unter Erwartung. Danach läuft der Übergangshaushalt am 19. März aus. Nach den Kongresswahlen fiel die Aktie am 4.11. an einem Tag um 6,9 %.",
+   "quellen": [
+    "https://www.navytimes.com/news/pentagon-congress/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+    "https://news.lockheedmartin.com/2026-01-29-Lockheed-Martin-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Geschäftszahlen und Bilanz aus dem Q3-8-K (Tier 1), Haushaltslage aus Navy Times (Tier 2), Kurszielsenkung in mehreren Berichten übereinstimmend. Schwach: Grund für den Sprung am 18.12. offen (nur Tier-4-Deutung), Dezember-Auftragsmeldungen aus webnews.json nicht abrufbar (Zugriff nicht freigegeben). Lücken: Schätzungsrevisionen 30/90 Tage, Leerverkaufsquote, bestätigter Q4-Termin.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000936468/000162828026066780/ex991q32026.htm",
+    "https://www.navytimes.com/news/pentagon-congress/2026/12/14/government-funding-bill-includes-27b-boost-for-military/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Lockheed hat mit F-35, PAC-3 und THAAD Programme mit jahrzehntelanger Laufzeit und Monopolcharakter; der Rekordbestand von 292 Mrd. $ sichert mehrere Jahre Umsatz, und Munition (LRASM, JASSM, PAC-3) wird gerade auf mehrjährige Rahmenverträge umgestellt. Der Burggraben ist politisch: Margen und Wachstum hängen an Haushaltsentscheidungen, Festpreisverträge haben 2024/25 Milliardenverluste verursacht. In 5 Jahren spricht der Raketenabwehr- und Munitionsbedarf dafür, ein Spar-Kongress und die Abhängigkeit vom alternden F-35-Programm dagegen.",
+ "pre_mortem": [
+  "Ganzjähriger Übergangshaushalt oder Wehretat deutlich unter 1 Bio. $, F-35-Lose werden gekürzt oder verschoben",
+  "Milliardenbelastung aus F-35-Los 20 oder geheimen Festpreisprogrammen bei den Q4-Zahlen, Ausblick 2027 unter 30 $ je Aktie",
+  "Waffenstillstände bzw. Entspannung (Ukraine, Nahost) lassen die Rüstungsprämie im Sektor schrumpfen"
+ ],
+ "bull_bedingungen": [
+  "Voller Wehretat 2027 von mindestens 1,07 Bio. $ bis Frühjahr",
+  "Q4-Zahlen ohne neue Programmbelastung und Ausblick 2027 über 32 $ je Aktie",
+  "Weitere große Munitions- und Raketenabwehr-Aufträge (PAC-3, THAAD, Golden Dome)"
+ ],
+ "gegenthese": "Lockheed verdient verlässlich rund 30 $ je Aktie, hat 292 Mrd. $ Auftragsbestand und bekommt im Übergangshaushalt sogar Zusatzgeld für seine Marschflugkörper; ein KGV um 20 ist für diese Sichtbarkeit angemessen. Wer auf 580 $ wartet, verpasst womöglich den Ausbruch über 644 $.",
+ "kill_kriterien": [
+  "Schlusskurs unter 578 $ (Tagestief 16.12.) → Erholung gescheitert, Ziel Richtung 562 $ (Wochentief 20.11.)",
+  "Schlusskurs über 644 $ (Hoch der letzten 60 Tage) bei bestätigtem Haushaltsfortschritt → Urteil neu prüfen",
+  "Neue Programmbelastung über 500 Mio. $ oder EPS-Ausblick 2027 unter der Prognose 2026 bei den Q4-Zahlen Ende Januar",
+  "Ganzjähriger Übergangshaushalt für 2027 oder Haushaltsrahmen unter 1 Bio. $"
+ ],
+ "bias_check": "Gefahr des Ankereffekts: Bei der letzten Prüfung lag der Kurs bei 578 $, jetzt wirkt 620 $ teuer – dabei hat sich mit dem Übergangshaushalt (Zusatzmittel für Lockheed-Raketen) auch die Nachrichtenlage leicht verbessert. Umgekehrt verleitet der Rekordbestand zur Überschätzung der Sicherheit, obwohl Festpreisverträge zuletzt Verluste brachten.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-26",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026 (geschätzt)",
+  "titel": "Lockheed Martin: Zahlen Q4 2026 und Ausblick 2027 – Datum geschätzt (GuruFocus; Vorjahr 29.1.), nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 420.5,
+   "annahmen": {
+    "eps_2027": 29.0,
+    "multiple": "KGV 14,5 (Haushaltskürzungen, Programmbelastungen, Sektor-Abwertung)",
+    "rechnung": "29,0 × 14,5 = 420,50 $ (Nettoschulden über Zinsaufwand im EPS enthalten)",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Langer Übergangshaushalt oder Spar-Etat, F-35-Belastung bei den Q4-Zahlen, schwacher Ausblick 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 624.0,
+   "annahmen": {
+    "eps_2027": 32.0,
+    "multiple": "KGV 19,5 (etwa heutiges Forward-KGV und 5-Jahres-Mittel)",
+    "rechnung": "32,0 × 19,5 = 624 $",
+    "hinweis": "EPS 2027 passend zum Dashboard-Forward-KGV: 620,56 / 19,37 ≈ 32,0 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Haushalt landet nahe Vorjahr plus Inflation, Prognosen werden erreicht, keine großen Belastungen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 816.0,
+   "annahmen": {
+    "eps_2027": 34.0,
+    "multiple": "KGV 24 (Rüstungsprämie wie bei Höchstständen)",
+    "rechnung": "34,0 × 24 = 816 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Voller Wehretat über 1 Bio. $, starke Munitions- und Raketenabwehr-Aufträge, Rückkäufe werden wieder aufgenommen.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE; in Deutschland über Tradegate und L&S handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate oder länger (Schätzung)",
+ "dividende": {
+  "je_quartal_usd": 3.6,
+  "jahr_usd": 14.4,
+  "rendite_pct": 2.32,
+  "hinweis": "Quartalsdividende 3,60 $ (Zahlung 31.12.2026, Stichtag 1.12. bereits vorbei; aus der Prüfung vom 13.12.). 15 % US-Quellensteuer (W-8BEN) anrechenbar, Rest abgeltungsteuerpflichtig. Rendite aus 4 × 3,60 $ / 620,56 $ berechnet. In den Szenarien nicht enthalten.",
+  "quelle": "https://news.lockheedmartin.com/2026-10-09-Lockheed-Martin-Declares-Fourth-Quarter-2026-Dividend"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000936468/000162828026066780/ex991q32026.htm",
+   "titel": "Lockheed Martin: Ergebnis Q3 2026 (8-K-Anlage, 22.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +11 %, 7,97 $ je Aktie, Bestand 292 Mrd. $, Prognose 2026 30,35–30,75 $ je Aktie und 7,8–8,0 Mrd. $ freier Cashflow; F-35-Los-20-Vorkosten übersteigen die bewilligten Mittel.",
+   "gegenargument": "Zwei Monate alt; die Warnung zum Los 20 ist ein Hinweis auf mögliche Belastungen im Q4."
+  },
+  {
+   "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+   "titel": "Navy Times: Übergangshaushalt mit 27 Mrd. $ Zusatzmitteln fürs Militär (14.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Unterschriebener Übergangshaushalt bis 19. März mit 27 Mrd. $ Zusatzmitteln, darunter 1,17 Mrd. $ für LRASM und 967 Mio. $ für JASSM; voller Etat 2027 weiter offen.",
+   "gegenargument": "Ein Übergangshaushalt erlaubt meist keine neuen Programme; das Problem wird nur bis März verschoben."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9259808/why-lockheed-martin-lmt-stock-is-down-today-morgan-stanley-cuts-price-target",
+   "titel": "GuruFocus: Warum Lockheed heute fällt – Morgan Stanley senkt Kursziel (16.12.2026) – aus der Prüfung vom 17.12.",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Morgan Stanley senkt das Ziel von 835 auf 696 $, bleibt bei Übergewichten; auch GD, RTX und GE Aerospace fielen.",
+   "gegenargument": "Das neue Ziel liegt immer noch 12 % über dem heutigen Kurs."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-has-lowered-expectations-for-lockheed-martin-nyse-lmt-stock-price-2026-12-16/",
+   "titel": "MarketBeat: Morgan Stanley senkt Erwartungen für Lockheed (16.12.2026) – aus der Prüfung vom 17.12.",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Durchschnittsziel 652,50 $, erwarteter Gewinn 2026 30,65 $ je Aktie.",
+   "gegenargument": "Automatisch erzeugte Seite; mehrere Einzelziele stammen noch aus dem Oktober."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/",
+   "titel": "24/7 Wall St.: General Dynamics doppelt abgestuft, Lockheed erhöht Dividende im 24. Jahr (18.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Morgan Stanley stufte GD doppelt auf Verkaufen ab (Bewertung); Lockheed-Risiken: Los-20-Kosten, 950 Mio. $ Verluste bei geheimen Programmen 2025, keine Rückkäufe 2026.",
+   "gegenargument": "Meinungsbeitrag; die GD-Abstufung betrifft Lockheed nur indirekt."
+  },
+  {
+   "url": "https://journalarta.com/en/2026/12/20/lockheed-martin-stock-and-2-defense-contractors-with-long-term-revenue-visibility-lmt-jumps-3-18/",
+   "titel": "Journalarta: Lockheed springt um 3,18 % (20.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Sprung am 18.12. auf 601,16 $ bei doppeltem Volumen ohne klar benannten Auslöser; Guam-Raketenabwehr-Prototyp und PAC-3-Edge-Test kamen erst nach Börsenschluss.",
+   "gegenargument": "Unbekannte Seite mit widersprüchlichen Bestandszahlen (230 statt 292 Mrd. $); nur Kursdaten verwertet."
+  },
+  {
+   "url": "https://thedefensepost.com/2026/12/10/lockheed-f35-logistics-support/",
+   "titel": "Defense Post: Pentagon verlängert F-35-Logistik mit 3,95-Mrd.-$-Option (10.12.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Option über 3,95 Mrd. $ für F-35-Wartung bis Dez. 2027, nur 362 Mio. $ bei Vergabe finanziert.",
+   "gegenargument": "Routine-Verlängerung, kaum neues Umsatzpotenzial."
+  },
+  {
+   "url": "https://www.yahoo.com/news/politics/articles/democrats-challenge-pentagons-1-5t-215100945.html",
+   "titel": "Demokraten wollen Pentagon-Budget unter 1 Bio. $ (5.11.2026) – aus der Prüfung vom 13.12., heute nicht erneut gelesen",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die Demokraten lehnen 1,5 Bio. $ ab und wollen unter 1 Bio. $ bleiben.",
+   "gegenargument": "Politische Ansage vor Verhandlungen; tatsächliche Haushalte landen meist nahe am Vorjahr plus Inflation."
+  },
+  {
+   "url": "https://gsmglobalnews.com/article/d20261222-mail-warcontracts1.html",
+   "titel": "War Department Dec. 22 Contracts: Navy fügt 193 Mio. $ für F-35-Umbauten hinzu (22.12.2026, aus data/webnews.json)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Überschrift und Dashboard-Sektornews 193 Mio. $ für F-35-Modifikationen an Lockheed (Seite selbst nicht abrufbar).",
+   "gegenargument": "Bei rund 80 Mrd. $ Jahresumsatz unwesentlich; Inhalt nicht verifiziert."
+  },
+  {
+   "url": "https://news.clearancejobs.com/2026/12/22/from-navy-vessels-to-domestic-chips-inside-a-5-5-billion-defense-contract-roundup-2/",
+   "titel": "ClearanceJobs: Lockheed, Boeing Sikorsky u. a. in 1,68-Mrd.-$-Auftragsübersicht (22.12.2026, aus data/webnews.json)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Sammelmeldung über Pentagon-Aufträge, in denen Lockheed vorkommt (Seite nicht abrufbar, nur Überschrift).",
+   "gegenargument": "Routinemeldungen ohne Einzelbeträge für Lockheed; nicht verifiziert."
+  }
+ ],
+ "negativ_suche": [
+  "Lockheed Martin downgrade OR charge OR program loss December 2026 (24.12.; keine neue Abstufung, aber Morgan Stanley stufte GD doppelt ab; Los-20-Risiko und 950 Mio. $ Verluste 2025 bei geheimen Programmen)",
+  "defense budget fiscal 2027 continuing resolution December 2026 (24.12.; nur Übergangshaushalt bis 19. März, Etat 2027 offen)",
+  "Lockheed Martin stock rises December 18 2026 why (24.12.; Grund des Sprungs nicht belegt)"
+ ],
+ "datenluecken": [
+  "Schätzungsrevisionen 30/90 Tage mit Datum",
+  "Leerverkaufsquote",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Höhe einer möglichen F-35-Los-20-Belastung",
+  "Dezember-Auftragsmeldungen aus webnews.json (gsmglobalnews, clearancejobs) nicht abrufbar"
+ ],
+ "selbstkritik": "Der Score (61) ist gleich hoch wie bei der Delta-Prüfung, aber die Begründung hat sich verschoben: weniger Bewertungsspielraum, dafür ist die Haushaltslage bis März geklärt und bringt Zusatzgeld für Lockheed-Raketen. Die Szenarien hängen an Annahmen zum Gewinn 2027, die ich nur aus dem Forward-KGV zurückgerechnet habe; eine Los-20-Belastung ist im Base-Fall nicht enthalten."
+}

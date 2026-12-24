@@ -23,12 +23,12 @@
   {
    "symbol": "MP",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt; im 3. Quartal brachte das 8,1 Mio. $. Ab 1.1.2027 gelten strengere US-Regeln gegen Magnete und Metalle chinesischer Herkunft in Rüstungsgütern.",
-   "risiko": "Laut Berichten sollen Rüstungsfirmen in dringenden Fällen weiter Ausnahmen für chinesische Ware bekommen, was den Schutz aufweicht. Kaum Gewinn (sehr hohes Forward-KGV), Kurs rund 31 % unter der 200-Tage-Linie.",
+   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt. Am 23.12. stieg die Aktie vorbörslich um rund 6 % auf gut 43 $, weil ab 1.1.2027 Rüstungslieferanten keine Magnete mit Material aus China, Russland, Iran oder Nordkorea mehr liefern dürfen.",
+   "risiko": "Laut Berichten sollen Rüstungsfirmen in dringenden Fällen weiter Ausnahmen für chinesische Ware bekommen, was den Schutz aufweicht. Bis Handelsschluss am 23.12. gab die Aktie den Gewinn wieder ab (rund 40 $); Analysten erwarten für das 4. Quartal noch einen kleinen Verlust.",
    "quelle1_titel": "Mining.com: MP Materials lands multi-billion Pentagon deal",
    "quelle1_url": "https://www.mining.com/mp-materials-lands-multi-billion-pentagon-deal/",
-   "quelle2_titel": "Motley Fool: What the Pentagon's Reported Waiver Plan Means for MP Materials and USA Rare Earth (17.12.2026)",
-   "quelle2_url": "https://www.fool.com/investing/2026/12/17/what-the-pentagon-s-reported-waiver-plan-means-for-mp-materials-and-usa-rare-earth/"
+   "quelle2_titel": "Benzinga: Why Is MP Materials Stock Trading Higher on Wednesday? (23.12.2026)",
+   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64399114/why-is-mp-materials-stock-trading-higher-on-wednesday"
   },
   {
    "symbol": "USAR",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. In drei Handelstagen bis zum 21.12. stieg die Aktie um gut 57 % auf 16,17 $ und liegt damit über allen Analysten-Kurszielen; auf der CES am 6.1.2027 zeigt die Firma den neuen Digit 5.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. Am 21.12. stieg die Aktie auf ein Rekordhoch, nachdem Morgan Stanley die Firma in ihre Liste der 100 wichtigsten Humanoiden-Werte aufnahm; dazu kommen feste mehrjährige Bestellungen für den Digit 5 über mehr als 300 Mio. $, erste Kunden sollen ihn im 1. Halbjahr 2027 erhalten.",
    "risiko": "Dem Börsenwert von rund 3,9 Mrd. $ stehen nur etwa 0,4 Mio. $ Umsatz und rund 500 Mio. $ Verlust in zwölf Monaten gegenüber. Die gemeldeten Digit-5-Bestellungen über mehr als 300 Mio. $ hängen an Meilensteinen, und frühere Geldgeber verkaufen bereits Aktien.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "24/7 Wall St.: Under-the-radar humanoid robot stock blew past Wall Street's price targets (22.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/22/1-new-under-the-radar-humanoid-robot-stock-just-blew-past-wall-streets-price-targets/"
+   "quelle2_titel": "Benzinga: Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus (21.12.2026)",
+   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on"
   },
   {
    "symbol": "OUST",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "23.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "24.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

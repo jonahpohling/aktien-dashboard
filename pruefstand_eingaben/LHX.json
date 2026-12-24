@@ -1,0 +1,250 @@
+{
+ "symbol": "LHX",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens eine kleine erste Position, besser Rücksetzer abwarten: L3Harris ist mit rund 21-fachem erwartetem Gewinn fair bewertet und hat Rekordaufträge bei Raketenantrieben, aber der Kurs liegt noch unter der fallenden 200-Tage-Linie, das Ziel für den freien Cashflow 2028 wurde gesenkt, und der US-Verteidigungshaushalt 2027 ist nur bis 19.3. per Übergangsgesetz gesichert.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 23.12.: 274,41 $, 4,9 % unter der fallenden 200-Tage-Linie (288,56 $, Steigung −2,8 %), aber über der 50-Tage-Linie (262,61 $); die 50-Tage-Linie liegt noch unter der 200-Tage-Linie. Wochentiefs steigen (235,51 $ im Oktober → 248,74 $ im November), Tagestiefs im Dezember fielen dagegen (266,46 → 256,42 $). Drei Monate +15 % (6,7 Prozentpunkte besser als der Rüstungssektor), sechs Monate −10 % (22 Punkte schwächer). Schwankung 31 % im Jahr, genau im eigenen Jahresmittel. Direkt über dem Kurs liegen Widerstände bei 276–279 $ und 288–289 $.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "KGV 25,6 (Sektor-Median 34), erwartetes KGV 20,9 (Sektor 20,5) – im Rüstungsvergleich durchschnittlich, nicht billig. Die Gewinnprognose 2026 (GAAP 12,25–12,35 $ je Aktie) ergibt ein KGV von rund 22. Freier Cashflow 2026 rund 3,0 Mrd. $ bei 51,1 Mrd. $ Börsenwert = rund 5,9 % Rendite; Nettoschulden rund 8 Mrd. $. Der Kurs setzt etwa 7–9 % Gewinnwachstum pro Jahr voraus – das passt zum organischen Umsatzwachstum von 9 % im dritten Quartal. Das mittlere Analystenziel liegt bei 334 $ (MarketBeat, 21.12.).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://www.defenseworld.net/2026/12/21/l3harris-technologies-inc-nyselhx-stock-now-rated-moderate-buy-by-sell-side-brokerages.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Drittes Quartal (bis 2.10.): Umsatz 6,06 Mrd. $ (+7 %, organisch +9 %), operative Marge 13,0 % (+2 Punkte), freier Cashflow 1,26 Mrd. $, Auftragsbestand Rekord 53,2 Mrd. $ (gut 2 Jahresumsätze), Auftragseingang das 3,2-Fache des Umsatzes. Die Raketensparte (Aerojet) erhielt Antriebsaufträge für THAAD (6,3 Mrd. $) und PAC-3 (4,7 Mrd. $) über sieben Jahre, aber noch ohne endgültig vereinbarte Preise. Schulden 11,0 Mrd. $, Cash 2,5 Mrd. $ plus 0,55 Mrd. $ Geldanlagen – tragbar. Schwächen: Das Ziel für den freien Cashflow 2028 sank von 3,5 auf 3,0 Mrd. $ (Betriebsrenten bar statt in Aktien, Investitionen von 3 Mrd. $ in Raketenkapazität); das Pentagon hält rund 1 Mrd. $ Vorzugsaktien an der Raketen-Tochter; Rückkäufe sanken auf 598 Mio. $ in neun Monaten (Vorjahr 998 Mio.).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://www.fool.com/earnings/call-transcripts/2026/10/29/l3harris-lhx-q3-2026-earnings-call-transcript/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Gemischt. Positiv: Gewinnprognose 2026 im Oktober angehoben (GAAP-EPS 11,80–12,00 → 12,25–12,35 $), Bank of America hob das Ziel am 3.11. auf 375 $, Citigroup startete am 9.11. mit Kaufen/348 $. Negativ: Morgan Stanley senkte das Ziel laut einer automatisierten Meldung um den 16.12. von 402 auf 307 $ (Übergewichten), TD Cowen am 9.10. von 370 auf 280 $; Argus und Melius stuften im September auf Halten ab; Cashflow-Ziel 2028 gesenkt. Eine Messreihe der Gewinnschätzungen habe ich nicht gefunden. Konsens ‚Moderate Buy‘ (11 Kaufen, 2 Starker Kauf, 7 Halten). Neues Risiko: Der US-Verkehrsminister ließ am 2.12. prüfen, ob L3Harris nach dem landesweiten Flugstopp vom 13.11. vertragliche Pflichten verletzt oder falsche Angaben gemacht hat; die Firma kooperiert.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/21/l3harris-technologies-inc-nyselhx-stock-now-rated-moderate-buy-by-sell-side-brokerages.html",
+    "https://baseballnewssource.com/2026/12/17/l3harris-technologies-nyselhx-shares-break-below-50-day-moving-average-on-analyst-downgrade/11385367.html",
+    "https://www.fool.com/earnings/call-transcripts/2026/10/29/l3harris-lhx-q3-2026-earnings-call-transcript/",
+    "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "begruendung": "Der Verteidigungshaushalt 2027 ist nicht verabschiedet: Ein Übergangsgesetz (unterzeichnet 12.12.) finanziert den Staat bis 19.3.2027; die Regierung beantragt 1,154 Billionen $ plus 350 Mrd. $ über ein Sondergesetz, 2026 waren es 838,7 Mrd. $. Nach den Zwischenwahlen im November zweifeln Anleger, ob ein von Demokraten mitbestimmter Kongress diese Summen bewilligt. Raketen und Munition gelten auch bei Kürzungen als vorrangig (Managementaussage). Für Euro-Anleger zählt der Dollar: Ein 10 % stärkerer Euro kostet 10 % Rendite.",
+   "quellen": [
+    "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+    "https://tickeron.com/blogs/l3harris-lhx-a-30-reset-a-53-2-billion-backlog-and-why-i-m-still-watching-order-flow-61613/",
+    "https://www.fool.com/earnings/call-transcripts/2026/10/29/l3harris-lhx-q3-2026-earnings-call-transcript/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen; die Jahreszahlen 2026 kamen im Vorjahr am 29.1., ein Termin für 2027 ist noch nicht veröffentlicht. Dann kommt erstmals ein Ausblick für 2027 – Kursrisiko in beide Richtungen. Weitere offene Punkte ohne festes Datum: Haushaltsfrist 19.3.2027, Ergebnis der Prüfung zum Flugstopp, geplanter Börsengang der Raketensparte (Ziel Mitte 2027; im Juli 2026 wurde er verschoben, die Aktie fiel an dem Tag rund 11 %).",
+   "quellen": [
+    "https://www.fool.com/investing/2026/07/30/why-l3harris-technologies-stock-is-plummeting-toda/",
+    "https://www.fool.com/earnings/call-transcripts/2026/10/29/l3harris-lhx-q3-2026-earnings-call-transcript/",
+    "https://www.crfb.org/blogs/appropriations-watch-fy-2027"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Zahlen, Prognose, Schulden und Cashflow direkt aus der Quartalsmitteilung (8-K, Tier 1) und dem Gesprächsprotokoll; Haushaltsstand aus CRFB, Flugstopp-Prüfung aus FlightGlobal. Dashboard-Kennzahlen stimmig (KGV 274,41/10,74 = 25,6). Schwach: Analystenziele nur über automatisierte Seiten (Morgan-Stanley-Senkung nicht unabhängig bestätigt), kein bereinigter Gewinn und keine Schätzungsreihe, Termin der Jahreszahlen offen, Handelbarkeit in Deutschland nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://www.crfb.org/blogs/appropriations-watch-fy-2027"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "L3Harris ist nach der Aerojet-Übernahme einer von nur zwei großen US-Herstellern fester Raketenmotoren und baut die Kapazität stark aus (Arkansas: sechsfache Menge großer Motoren, THAAD-Motoren 2027 verdreifacht) – ein Engpass-Geschäft mit hohen Eintrittsbarrieren. Dazu kommen Funkgeräte, Satelliten und Sensoren mit langfristigen Staatsverträgen. Gegen das Modell sprechen die Abhängigkeit vom US-Haushalt, Festpreisrisiken bei großen Programmen und eine Kapitalallokation, die Rückkäufe zugunsten von Investitionen zurückstellt. In fünf Jahren entscheidet, ob die neuen Raketenaufträge mit ordentlicher Marge geliefert werden.",
+ "pre_mortem": [
+  "Der Kongress kürzt den Verteidigungshaushalt 2027 deutlich unter den Antrag, Übergangsgesetze ziehen sich bis in den Sommer, neue Aufträge verzögern sich",
+  "Der Ausblick 2027 Ende Januar enttäuscht (Margendruck aus Festpreisverträgen und Anlaufkosten der Raketenwerke), Analysten senken die Ziele weiter",
+  "Die Prüfung zum Flugstopp findet Vertragsverletzungen, L3Harris verliert Ansehen und FAA-Geschäft; der Börsengang der Raketensparte wird erneut abgesagt"
+ ],
+ "bull_bedingungen": [
+  "Haushalt 2027 nahe am Antrag, mit viel Geld für Raketen und Raketenabwehr",
+  "Ausblick 2027 mit organischem Wachstum um 7–9 % und stabiler Marge",
+  "Erfolgreicher Börsengang der Raketensparte zu hoher Bewertung"
+ ],
+ "gegenthese": "Mit 53 Mrd. $ Auftragsbestand, Raketenantrieben als Engpassprodukt und einer Prognose, die 2026 zweimal angehoben wurde, ist ein KGV von gut 20 für einen Qualitätswert eher günstig; das mittlere Analystenziel liegt mehr als 20 % über dem Kurs. Die Aktie hat schon rund 28 % vom Hoch verloren, die Sorgen um Haushalt und Börsengang sind teilweise eingepreist.",
+ "kill_kriterien": [
+  "Zwei Wochenschlüsse über 290 $ (über der 200-Tage-Linie) → Trendwende, Urteil neu prüfen",
+  "Schlusskurs unter 248 $ (Wochentief November) → Erholung gescheitert; unter 232 $ (52-Wochen-Tief) → Abwärtstrend",
+  "Ausblick 2027 bei den Jahreszahlen Ende Januar mit Umsatz- oder Margenrückgang",
+  "Prüfbericht zum Flugstopp mit Vertragsverletzung oder falschen Angaben"
+ ],
+ "bias_check": "Die Story ‚Raketen werden immer gebraucht‘ ist stark und wird durch die großen THAAD- und PAC-3-Aufträge gestützt; ich habe geprüft, dass diese Aufträge über sieben Jahre laufen und noch ohne endgültige Preise sind. Die Erholung um 15 % in drei Monaten verleitet zum Einstieg, obwohl der Kurs noch unter der fallenden 200-Tage-Linie liegt. Umgekehrt habe ich die automatisierte Meldung zur Morgan-Stanley-Senkung nur als Warnsignal gewertet.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 195.0,
+   "annahmen": {
+    "eps_2027": 12.5,
+    "kgv": 15.6,
+    "rechnung": "12,50 $ (kaum Wachstum ggü. 2026-Prognose 12,25–12,35 $) × KGV 15,6 ≈ 195 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Haushalt 2027 deutlich gekürzt, schwacher Ausblick, Rüstungswerte weiter abgewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 49,
+   "kursziel": 290.0,
+   "annahmen": {
+    "eps_2027": 13.15,
+    "kgv": 22.0,
+    "rechnung": "13,15 $ (aus Kurs ÷ erwartetem KGV im Dashboard: 274,41 / 20,87) × KGV 22 ≈ 289 → 290 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Haushalt mit Verzögerung, aber stabil; Ausblick 2027 im Rahmen, Raketensparte wächst zweistellig.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 24,
+   "kursziel": 355.0,
+   "annahmen": {
+    "eps_2027": 14.0,
+    "kgv": 25.4,
+    "rechnung": "14,00 $ × KGV 25,4 ≈ 355 $ (nahe an Bank-of-America-Ziel 375 $)",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Haushalt nahe am Antrag inkl. Sondergesetz, starker Ausblick, erfolgreicher Börsengang der Raketensparte.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE-Wert (USD); an deutschen Plätzen (u. a. Tradegate, L&S) üblicherweise handelbar, Spread heute nicht geprüft – Order am besten zu US-Handelszeiten (15:30–22:00) mit Limit.",
+ "erwartete_haltedauer": "6–12 Monate bis zum Base-Ziel (Schätzung)",
+ "dividende": {
+  "betrag_jahr": 5.0,
+  "waehrung": "USD",
+  "rendite_pct": 1.8,
+  "hinweis": "1,25 $ je Quartal (zuletzt gezahlt 18.12.2026, laut Defense World); US-Quellensteuer 15 % mit W-8BEN anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+   "titel": "L3Harris 8-K: Ergebnisse drittes Quartal 2026 (29.10.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +7 % (organisch +9 %), freier Cashflow 1,26 Mrd. $, Auftragsbestand 53,2 Mrd. $, Prognose 2026 beim Gewinn angehoben, Schulden 11 Mrd. $.",
+   "gegenargument": "Die Rekordaufträge für Raketenantriebe sind noch nicht endgültig bepreist und laufen über sieben Jahre."
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/l3harris-lhx-q3-2026-earnings-call-transcript/",
+   "titel": "Gesprächsprotokoll L3Harris drittes Quartal 2026 (29.10.2026, via Motley Fool)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Cashflow-Ziel 2028 von 3,5 auf 3,0 Mrd. $ gesenkt, Segmentmarge 2028 rund 16 % statt 16,3 %, Börsengang der Raketensparte Ziel Mitte 2027, kein Ausblick für 2027.",
+   "gegenargument": "Die Senkung kommt teils aus bewusster Entscheidung gegen Verwässerung (Betriebsrenten in bar) – das ist für Aktionäre nicht nur schlecht."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/07/30/why-l3harris-technologies-stock-is-plummeting-toda/",
+   "titel": "Motley Fool: Warum die L3Harris-Aktie einbricht (30.7.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Aktie fiel rund 11 %, weil der Börsengang der Raketensparte auf frühestens 2027 verschoben wurde, obwohl die Quartalszahlen über den Erwartungen lagen.",
+   "gegenargument": "Alte Nachricht; der neue Zieltermin Mitte 2027 ist bekannt."
+  },
+  {
+   "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+   "titel": "CRFB: Stand der US-Haushaltsgesetze 2027 (aktualisiert 14.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Übergangsfinanzierung bis 19.3.2027; Verteidigungsgesetz nur im Haushaltsausschuss des Repräsentantenhauses beschlossen; Antrag 1,154 Bio. $ plus 350 Mrd. $ über Sondergesetz.",
+   "gegenargument": "Übergangsgesetze sind in den USA seit Jahren üblich und haben Rüstungsfirmen selten direkt Umsatz gekostet."
+  },
+  {
+   "url": "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/",
+   "titel": "FlightGlobal: Verkehrsministerium verlangt Prüfung von L3Harris nach Flugsicherungsausfall (Dezember 2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Verkehrsminister bat am 2.12. den Generalinspekteur zu prüfen, ob L3Harris beim FAA-Telekommunikationsvertrag Pflichten verletzt oder falsche Angaben gemacht hat; L3Harris begrüßt die Prüfung.",
+   "gegenargument": "Laut Washington Post hat die FAA die Reparaturarbeiten selbst beaufsichtigt und abgenommen – die Schuldfrage ist offen."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/21/l3harris-technologies-inc-nyselhx-stock-now-rated-moderate-buy-by-sell-side-brokerages.html",
+   "titel": "Defense World: L3Harris mit Konsens ‚Moderate Buy‘ (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "20 Analysten, mittleres Ziel 333,81 $; Dividende 1,25 $ je Quartal; einzelne Zielsenkungen und -erhöhungen seit September.",
+   "gegenargument": "Automatisch erzeugter Text aus MarketBeat-Daten; Kursziele folgen oft dem Kurs."
+  },
+  {
+   "url": "https://baseballnewssource.com/2026/12/17/l3harris-technologies-nyselhx-shares-break-below-50-day-moving-average-on-analyst-downgrade/11385367.html",
+   "titel": "BBNS: L3Harris fällt unter die 50-Tage-Linie nach Zielsenkung (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Morgan Stanley senkt das Ziel von 402 auf 307 $ und bleibt bei Übergewichten.",
+   "gegenargument": "Automatisierte Seite ohne Primärbeleg; nur als Warnsignal verwendet."
+  },
+  {
+   "url": "https://tickeron.com/blogs/l3harris-lhx-a-30-reset-a-53-2-billion-backlog-and-why-i-m-still-watching-order-flow-61613/",
+   "titel": "Tickeron: L3Harris – 30 % Rücksetzer, 53,2 Mrd. $ Auftragsbestand (13.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Der Rückgang vom Hoch über 379 $ kam aus der allgemeinen Abwertung von Rüstungswerten, Haushaltszweifeln nach den Zwischenwahlen und dem Flugstopp, nicht aus schwächeren Aufträgen.",
+   "gegenargument": "Blog mit Handelssignal-Geschäftsmodell; nur als Zusammenfassung genutzt, nicht positiv gewertet."
+  }
+ ],
+ "negativ_suche": [
+  "L3Harris FAA ground stop investigation OR lawsuit OR downgrade November December 2026 (24.12.) – Prüfung durch den Generalinspekteur des Verkehrsministeriums seit 2.12.",
+  "why L3Harris shares fell 2026 defense budget Golden Dome Missile Solutions IPO (24.12.) – Börsengang der Raketensparte im Juli verschoben (−11 %), Haushaltssorgen nach den Zwischenwahlen",
+  "L3Harris stock December 2026 news (24.12.) – Zielsenkung Morgan Stanley 402 → 307 $"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Bereinigter Gewinn je Aktie und Konsens für 2027 (nur aus Dashboard-Forward-KGV abgeleitet)",
+  "Termin der Jahreszahlen 2026 (vermutlich Ende Januar 2027, nicht veröffentlicht)",
+  "Morgan-Stanley-Zielsenkung nur aus automatisierter Quelle",
+  "Konditionen der Pentagon-Beteiligung an der Raketensparte (rund 1 Mrd. $ Vorzugsaktien, Wandlungsrecht)",
+  "Handelbarkeit und Spread in Deutschland",
+  "Nicht abrufbar: Investing.com-Protokoll des Q3-Gesprächs (Abruflimit)"
+ ],
+ "selbstkritik": "Erstprüfung. Die Szenarien hängen an einem aus dem Dashboard abgeleiteten Gewinn 2027 von 13,15 $, nicht an einem selbst gefundenen Konsens. Der Bezug auf GAAP-Gewinne kann die Bewertung leicht verzerren, weil Abschreibungen aus Übernahmen enthalten sind. Die Haushaltsrisiken sind politisch und schwer zu gewichten; ich habe sie eher vorsichtig angesetzt."
+}

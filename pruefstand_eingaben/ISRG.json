@@ -3,17 +3,17 @@
  "risikoklasse": "qualitaet",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Höchstens eine kleine Position: Intuitive Surgical ist ein schuldenfreies Qualitätsunternehmen, das Wachstum der Operationen lässt aber seit vier Quartalen nach, die Aktie ist mit rund dem 35-Fachen des Gewinns 2027 nicht billig, und Mitte bis Ende Januar entscheidet die Prognose 2027 über die Richtung.",
+ "urteil_kurz": "Nicht nachkaufen, höchstens eine kleine Position: Intuitive Surgical ist schuldenfrei und hochprofitabel, aber mit 436 $ kostet die Aktie rund das 36-Fache des erwarteten Gewinns, das Operationswachstum lässt seit vier Quartalen nach, und Mitte bis Ende Januar entscheidet die Prognose 2027.",
  "teilscores": {
   "p1_trend": {
    "punkte": 8,
-   "begruendung": "Schluss 22.12.: 431,72 $, knapp über der 50-Tage-Linie (430,23 $) und 2,9 % über der 200-Tage-Linie (419,51 $), die aber noch fällt (Steigung −1,7 %). Wochen- und Tagestiefs steigen (366,70 → 391,95 → 399,05 $; Tagestiefs 395,64 → 401,79 $), die 50-Tage-Linie liegt über der 200-Tage-Linie. Drei Monate +17,7 % (21,5 Prozentpunkte besser als der Sektor), sechs Monate nur +5,0 % (11,9 Punkte schlechter); ein Jahr −24,6 %. Direkt darüber liegt der Widerstand 434,46 $ (20-Tage-Hoch), dann 452,80 $. Schwankung 37,1 % im Jahr, etwas über dem Jahresmittel (34,8 %). Erholung im Gang, der langfristige Trend ist aber noch nicht gedreht.",
+   "begruendung": "Schluss 23.12.: 436,00 $ (+1,0 % zum 22.12.), über der 50-Tage-Linie (430,51 $) und 4,0 % über der 200-Tage-Linie (419,26 $), die aber noch fällt (Steigung −1,7 %). Dadurch wechselt das Dashboard-Signal von ‚Einstieg denkbar‘ auf ‚Auf Rücksetzer warten‘ – rein durch den Abstand, nicht durch neue Nachrichten. Wochen- und Tagestiefs steigen (366,70 → 391,95 → 399,05 $; Tagestiefs 395,64 → 401,79 $), die 50-Tage-Linie liegt über der 200-Tage-Linie. Drei Monate +9,1 % (7,4 Prozentpunkte besser als der Sektor), sechs Monate +6,1 % (11,6 Punkte schlechter); ein Jahr −24,8 %. Nächster Widerstand 452,80 $ (Wochenhoch 6.11.). Schwankung 37,1 % im Jahr, etwas über dem Mittel (34,8 %). Erholung im Gang, langfristiger Trend noch nicht gedreht.",
    "quellen": [],
    "max": 15
   },
   "p2_bewertung": {
-   "punkte": 8,
-   "begruendung": "Forward-KGV laut Dashboard 35,7 (Sektor-Median 24,1), Trefis nennt am 25.11. das 33,2-Fache des Konsensgewinns 2027 und das 37,1-Fache für 2026 – daraus ergibt sich ein erwartetes Gewinnwachstum 2027 von rund 12 % (eigene Rechnung), also ein PEG um 3. Bereinigter Gewinn 2025: 8,93 $ je Aktie (8-K 22.1.2026); 2027 setze ich rund 12,40 $ an (Schätzung, abgeleitet aus Trefis-Multiples und Dashboard-Forward-KGV; kein direkter Konsenswert gefunden). Für Intuitive ist das historisch eher am unteren Rand, absolut aber teuer: Der Kurs unterstellt, dass die Operationen noch Jahre zweistellig wachsen. Nettokasse rund 6,8 Mrd. $ (rund 19 $ je Aktie) mildert etwas.",
+   "punkte": 7,
+   "begruendung": "Forward-KGV laut Dashboard 36,1 (Sektor-Median 24,2); daraus Gewinn der nächsten 12 Monate rund 12,08 $ (eigene Rechnung, gestern noch 12,40 $ aus Trefis-Multiples angesetzt – ich nehme jetzt den niedrigeren Dashboard-Wert). Trefis nannte am 25.11. das 33,2-Fache des Konsens 2027; erwartetes Gewinnwachstum rund 12 % → PEG um 3. Der Kurs liegt jetzt leicht über meinem Base-Ziel (429,55 $). Nettokasse rund 6,8 Mrd. $ (rund 19 $ je Aktie) mildert etwas. Gegenüber gestern einen Punkt weniger, weil der Kurs ohne neue Fundamentaldaten gestiegen ist.",
    "quellen": [
     "https://www.trefis.com/articles/628737/is-intuitive-surgical-stock-worth-33-times-2027-profit/2026-11-25?from=section_article",
     "https://www.nasdaq.com/press-release/intuitive-announces-fourth-quarter-earnings-2026-01-22"
@@ -32,7 +32,7 @@
   },
   "p4_revisionen_news": {
    "punkte": 4,
-   "begruendung": "Ursache des Rückgangs, Schritt für Schritt: Im Januar 2026 Prognose 13–15 % Operationswachstum, unter Konsens (15,2 %), Kurs mit dem größten Tagesverlust seit Oktober (Bloomberg); im Juli trotz Gewinnüberraschung keine Anhebung, Abverkauf (Fool); am 20.10. wurde die Spanne auf 14–15 % verengt (Obergrenze gesenkt), Kurs −8 % auf rund 402 $ (Medical Device Network). Begründung des Managements: Auslaufen der Obamacare-Zuschüsse in den USA, Ausschreibungen und Wettbewerb in China. Q3 war das vierte Quartal in Folge mit nachlassendem Wachstum (Bloomberg Government). Kursziele danach gemischt: Baird 550 $ (von 513), Barclays 500 $ (von 485), RBC 550 $ (von 575), Mizuho Neutral 400 $ (von 415; Benzinga 21.10.). Konsens-Revisionen der letzten 30/90 Tage konnte ich nicht belegen. Dezember: nur Kleinigkeiten (Insiderverkauf Brosius zu 422 $ am 7.12., Macroaxis, Tier 4).",
+   "begruendung": "Ursache des Rückgangs, Schritt für Schritt: Im Januar 2026 Prognose 13–15 % Operationswachstum, unter Konsens (15,2 %), Kurs mit dem größten Tagesverlust seit Oktober (Bloomberg); im Juli trotz Gewinnüberraschung keine Anhebung, Abverkauf (Fool); am 20.10. wurde die Spanne auf 14–15 % verengt (Obergrenze gesenkt), Kurs −8 % auf rund 402 $ (Medical Device Network). Begründung des Managements: Auslaufen der Obamacare-Zuschüsse in den USA, Ausschreibungen und Wettbewerb in China. Q3 war das vierte Quartal in Folge mit nachlassendem Wachstum (Bloomberg Government). Kursziele danach gemischt: Baird 550 $ (von 513), Barclays 500 $ (von 485), RBC 550 $ (von 575), Mizuho Neutral 400 $ (von 415; Benzinga 21.10.). Konsens-Revisionen der letzten 30/90 Tage konnte ich nicht belegen. Dezember: nur Kleinigkeiten (Insiderverkauf Brosius zu 422 $ am 7.12., Macroaxis, Tier 4); auch am 23./24.12. keine neue Unternehmensmeldung, Analystenaktion oder Prognoseänderung gefunden.",
    "quellen": [
     "https://www.bloomberg.com/news/articles/2026-01-14/intuitive-surgical-falls-as-rivalry-slows-down-flagship-robot",
     "https://www.fool.com/investing/2026/07/18/why-intuitive-surgical-stock-dropped-this-week/",
@@ -55,7 +55,7 @@
   },
   "p6_ereignisrisiko": {
    "punkte": 5,
-   "begruendung": "Nächstes großes Ereignis: vorläufige Zahlen für Q4 (2026 kamen sie am 14.1.) und Jahreszahlen mit Prognose 2027 (2026 am 22.1.) – Termin 2027 nicht bestätigt (CME Elite Group 1.12.: Ende Januar erwartet). Rund 3–4 Wochen entfernt, also nicht in der Halbe-Tranche-Frist, aber die letzten drei Prognose-Termine (Januar, Juli, Oktober) lösten jeweils deutliche Kursverluste aus (Oktober −8 %). Kein binäres Zulassungs- oder Gerichtsereignis bekannt; die Genehmigung des 450-Mio.-$-Vergleichs ist bereits verbucht.",
+   "begruendung": "Nächstes großes Ereignis: vorläufige Q4-Zahlen (2026 am 14.1., zur J.P. Morgan Healthcare Conference, die 2027 vom 11. bis 14.1. läuft) und Jahreszahlen mit Prognose 2027 (2026 am 22.1.) – Termin 2027 weiterhin nicht bestätigt. Vorläufige Zahlen könnten schon in rund 13 Handelstagen kommen, also knapp außerhalb der Halbe-Tranche-Frist. Die letzten drei Prognose-Termine (Januar, Juli, Oktober) lösten jeweils deutliche Kursverluste aus (Oktober −8 %). Kein binäres Zulassungs- oder Gerichtsereignis bekannt.",
    "quellen": [
     "https://www.cmelitegroup.com/knowledge-hub/intuitive-surgical-earnings-date/",
     "https://www.nasdaq.com/press-release/intuitive-announces-preliminary-fourth-quarter-and-full-year-2025-results-2026-01-14",
@@ -65,7 +65,7 @@
   },
   "p7_datenlage": {
    "punkte": 9,
-   "begruendung": "Geschäftszahlen und Prognosen aus Unternehmensmitteilungen (Tier 1, über Morningstar/Nasdaq wiedergegeben), Ursache des Rückgangs von Bloomberg und Bloomberg Government (Tier 2, teils hinter Bezahlschranke) und Fachpresse (Tier 3) übereinstimmend belegt. Schwach: kein belastbarer Gewinnkonsens mit Revisionstrend (Yahoo, Chartmill ohne Daten, stockanalysis-Seite blockiert), EPS 2027 nur aus Trefis-Multiples abgeleitet; kein Short-Interest; Kursziele nur vom 21.10.",
+   "begruendung": "Geschäftszahlen und Prognosen aus Unternehmensmitteilungen (Tier 1), Ursache des Rückgangs von Bloomberg und Bloomberg Government (Tier 2) und Fachpresse übereinstimmend belegt. Schwach: weiterhin kein belastbarer Gewinnkonsens mit Revisionstrend (heute erneut gesucht: Zacks-Artikel vom 22.12. aus den Dashboard-News nicht abrufbar, Zacks-Seiten ohne Inhalt, Chartmill leer); kein Short-Interest; Kursziele nur vom 21.10.",
    "quellen": [
     "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
     "https://news.bgov.com/insurance/intuitive-cuts-target-as-surgical-robot-procedure-demand-weakens",
@@ -93,12 +93,12 @@
   "Bereinigte Bruttomarge-Prognose 2027 unter 67 % (eigene Schwelle) oder Hinweis auf messbaren US-Marktanteilsverlust",
   "Positiv-Kipp: Schlusskurs über 452,80 $ (Wochenhoch 6.11.) und Prognose 2027 ≥ 13 % → Urteil neu prüfen"
  ],
- "bias_check": "Der Rückgang um ein Viertel lockt mit ‚Qualität im Ausverkauf‘ – das ist genau die Story, gegen die ich prüfen muss. Die Qualität ist belegt, die Bewertung ist es nicht: Auch nach dem Rückgang zahlt man rund das 35-Fache des Gewinns 2027. Die Erholung der letzten drei Monate (+18 %) kann Recency-Optimismus erzeugen; die 200-Tage-Linie fällt noch.",
+ "bias_check": "Der Signalwechsel auf ‚Auf Rücksetzer warten‘ ist rein technisch (Abstand zur 200-Tage-Linie über 3 %), keine neue Information – ich habe das Urteil deshalb nicht verschoben. Die Erholung der letzten drei Monate kann Recency-Optimismus erzeugen; die 200-Tage-Linie fällt weiter, und die Qualität ist belegt, die Bewertung nicht.",
  "naechstes_ereignis": {
-  "datum": "2027-01-21",
+  "datum": "2027-01-14",
   "typ": "Quartalszahlen",
-  "kurz": "Zahlen (voraussichtlich)",
-  "titel": "Q4-/Jahreszahlen 2026 und Prognose 2027 – Termin geschätzt (Vorjahr 22.1., vorläufige Zahlen schon 14.1.)",
+  "kurz": "Vorläufige Zahlen (voraussichtlich)",
+  "titel": "Vorläufige Q4-/Jahreszahlen 2026 rund um die J.P. Morgan Healthcare Conference, ausführliche Zahlen mit Prognose 2027 etwa eine Woche später – Termine geschätzt (Vorjahr 14.1./22.1.)",
   "binaer": false,
   "schaetzung": true
  },
@@ -106,15 +106,15 @@
   {
    "name": "bear",
    "wahrscheinlichkeit": 28,
-   "kursziel": 296.4,
+   "kursziel": 282.5,
    "annahmen": {
-    "eps_ntm": 11.4,
-    "multiple": "KGV 26",
+    "eps_ntm": 11.3,
+    "multiple": "KGV 25",
     "umsatz_wachstum": "+10 %",
     "verwaesserung": "keine (Rückkäufe)",
     "nettoverschuldung": "Nettokasse rund 6,8 Mrd. $ (Q3), im KGV-Ansatz nicht gesondert addiert",
-    "rechnung": "11,40 × 26 = 296,40 $",
-    "eurusd": 1.069
+    "rechnung": "11,30 × 25 = 282,50 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Schwache Prognose 2027 (Operationswachstum ~10–11 %), erste Marktanteilsverluste und Preisdruck, Abwertung auf Medizintechnik-Niveau.",
    "schaetzung": true
@@ -122,16 +122,16 @@
   {
    "name": "base",
    "wahrscheinlichkeit": 50,
-   "kursziel": 440.2,
+   "kursziel": 429.55,
    "annahmen": {
-    "eps_ntm": 12.4,
-    "multiple": "KGV 35,5 (heute rund 35 auf 2027)",
+    "eps_ntm": 12.1,
+    "multiple": "KGV 35,5 (heute 36,1)",
     "umsatz_wachstum": "+12 % (Konsens 2027 laut Trefis +11,9 %)",
     "verwaesserung": "keine (Rückkäufe)",
     "nettoverschuldung": "Nettokasse rund 6,8 Mrd. $, im KGV-Ansatz nicht gesondert addiert",
-    "rechnung": "12,40 × 35,5 = 440,20 $",
-    "hinweis": "EPS 2027 abgeleitet aus Trefis (37,1-fach 2026, 33,2-fach 2027, Stand 25.11.) und Dashboard-Forward-KGV 35,7 – kein direkter Konsenswert",
-    "eurusd": 1.069
+    "rechnung": "12,10 × 35,5 = 429,55 $",
+    "hinweis": "EPS der nächsten 12 Monate aus Dashboard-Forward-KGV abgeleitet (436,00 / 36,08 = 12,08 $); Trefis (25.11.) nannte das 33,2-Fache des Konsens 2027 – kein direkter Konsenswert",
+    "eurusd": 1.0687
    },
    "ausloeser": "Prognose 2027 mit rund 12–14 % Operationswachstum, Margen stabil, Konkurrenz bleibt vorerst Randerscheinung.",
    "schaetzung": true
@@ -139,14 +139,14 @@
   {
    "name": "bull",
    "wahrscheinlichkeit": 22,
-   "kursziel": 580.8,
+   "kursziel": 572.0,
    "annahmen": {
-    "eps_ntm": 13.2,
+    "eps_ntm": 13.0,
     "multiple": "KGV 44",
     "umsatz_wachstum": "+15 %",
     "verwaesserung": "keine (Rückkäufe)",
-    "rechnung": "13,20 × 44 = 580,80 $",
-    "eurusd": 1.069
+    "rechnung": "13,00 × 44 = 572,00 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Operationswachstum zieht 2027 wieder auf 15 % an (da Vinci 5, Herz, Ion), Wettbewerb ohne Wirkung, Rückkehr zur früheren Wachstumsbewertung.",
    "schaetzung": true
@@ -297,24 +297,38 @@
    "eingepreist": "ja",
    "kernaussage": "Im Dezember keine Analystenaktionen gelistet; Insiderverkauf Brosius zu 422 $ am 7.12.; Kurs +3 % am 21.12. ohne benannten Anlass.",
    "gegenargument": "Aggregator ohne eigene Recherche; Insiderangaben nicht im Form 4 geprüft – geht nur als Randnotiz ein."
+  },
+  {
+   "url": "https://zacks.com/stock/news/3048739/intuitive-surgical-vs-zimmer-biomet-which-robotics-stock-wins",
+   "titel": "Zacks: Intuitive Surgical vs. Zimmer Biomet – Which Robotics Stock Wins? (22.12.2026, aus den Dashboard-News) – nicht abrufbar",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Nur der Titel ist bekannt: Vergleich zweier Robotik-Werte; Inhalt konnte nicht gelesen werden.",
+   "gegenargument": "Ungelesen – geht nicht in das Urteil ein."
   }
  ],
  "negativ_suche": [
   "Intuitive Surgical lawsuit OR downgrade OR \"short interest\" OR tariff December 2026 (22./23.12.; nur alte Sammelklage von 2013 und ältere Zollartikel, keine neue Herabstufung oder Klage gefunden)",
   "Intuitive Surgical stock decline 2026 reason (23.12.; Ursachen: drei Prognose-Enttäuschungen Januar/Juli/Oktober, Konkurrenz J&J/Medtronic, US-Zuschüsse, China)",
   "Medtronic Hugo FDA clearance Johnson & Johnson Ottava 2026 competition da Vinci (23.12.; beide Konkurrenten 2026 in den USA zugelassen, Wirkung noch unbelegt)",
-  "Intuitive Surgical news December 2026 (23.12.; keine kursrelevante Unternehmensmeldung im Dezember)"
+  "Intuitive Surgical news December 2026 (23.12.; keine kursrelevante Unternehmensmeldung im Dezember)",
+  "Intuitive Surgical ISRG stock December 23 2026 (24.12.; keine neue Meldung, Herabstufung oder Klage)",
+  "Intuitive Surgical 2027 EPS consensus estimate revisions Zacks December 2026 (24.12.; keine abrufbaren Konsenszahlen)"
  ],
  "tipp_pruefung": null,
  "dividende": null,
- "selbstkritik": "Erstprüfung. Die Ursachen des Rückgangs sind gut belegt, der wichtigste Bewertungsbaustein – der Gewinnkonsens 2027 und dessen Revisionstrend – aber nicht: Ich habe ihn aus Trefis-Multiples und dem Dashboard abgeleitet (rund 12,40 $). Liegt der echte Konsens deutlich anders, verschieben sich alle Szenarien. Die Bear-Annahme (KGV 26) ist für Intuitive historisch ungewöhnlich niedrig, wurde aber auch zur Kalibrierung auf die hohe Schwankung (37 %) gewählt. Die Zahlen im Januar können das Bild schnell drehen.",
- "handelbarkeit": "Xetra, Tradegate und L&S handelbar; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); hoher Stückpreis (~404 €)",
+ "selbstkritik": "Zweite Prüfung binnen eines Tages, ausgelöst durch den Signalwechsel. Neue Fundamentaldaten gab es nicht; geändert habe ich den Gewinnanker (12,08 $ aus dem Dashboard-Forward-KGV statt 12,40 $ aus Trefis), die Szenarien entsprechend gesenkt und die Bewertung um einen Punkt gekürzt. Der wichtigste Baustein – Konsens 2027 mit Revisionstrend – fehlt weiterhin. Die Bear-Annahme (KGV 25) ist historisch niedrig für Intuitive, ist aber zur Kalibrierung auf die hohe Schwankung (37 %) nötig.",
+ "handelbarkeit": "Xetra, Tradegate und L&S handelbar; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); hoher Stückpreis (~408 €)",
  "erwartete_haltedauer": "12–24 Monate (Schätzung)",
  "datenluecken": [
-  "Gewinnkonsens 2026/2027 in Dollar und Revisionstrend 30/90 Tage (Yahoo/Chartmill ohne Daten, stockanalysis blockiert)",
+  "Gewinnkonsens 2026/2027 in Dollar und Revisionstrend 30/90 Tage (Zacks/Chartmill ohne Daten, stockanalysis gesperrt)",
   "Short-Interest",
   "Aktuelle Kursziele nach dem 21.10.",
-  "Bestätigter Termin der Q4-Zahlen",
+  "Bestätigter Termin der vorläufigen und endgültigen Q4-Zahlen",
   "Free Cashflow 2026 aus Primärquelle"
  ]
 }

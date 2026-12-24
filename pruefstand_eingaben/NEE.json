@@ -1,0 +1,291 @@
+{
+ "symbol": "NEE",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: NextEra ist ein solider Versorger, kostet aber rund das 21-Fache des bereinigten Gewinns, während die Fed wohl im Januar erneut erhöht und Virginia bis 11.1. über die umstrittene Dominion-Übernahme entscheidet – erst diese beiden Termine abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "max": 15,
+   "begruendung": "Schluss 23.12.: 83,53 $, 3,3 % unter der leicht fallenden 200-Tage-Linie (86,34 $, Steigung −0,6 %) und genau auf der 50-Tage-Linie (83,52 $); 50-Tage- unter 200-Tage-Linie. Die Wochentiefs steigen (75,53 $ am 25.9. → 82,84 $ am 20.11.), die Tagestiefs nicht (79,20 $ am 15.12. unter 81,02 $ vom 28.10.). Seit dem Tief am 15.12. +5,5 %. 3 Monate +10,5 %, 6 Monate −1,4 %, deutlich besser als der schwache Dashboard-Sektor (+19,7 bzw. +17,6 Prozentpunkte). Schwankung 22 % im Jahr über dem eigenen Jahresmittel (18 %) – für einen Versorger erhöht. Widerstände 86,32–88,45 $.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Das Dashboard-KGV von 15 ist irreführend: Der GAAP-Gewinn enthält rund 3 Mrd. $ Buchgewinne aus Absicherungsgeschäften (Q3 GAAP 2,28 $ gegenüber bereinigt 1,24 $). Maßgeblich ist der bereinigte Gewinn: Prognose 2026 3,92–4,02 $ (oberes Ende angepeilt) → KGV rund 20,8; bei mindestens 8 % jährlichem Wachstum ab 2025 (3,71 $) rund 4,33 $ für 2027 → KGV gut 19 (eigene Rechnung). Das Dashboard-Forward-KGV 20,2 bestätigt die Größenordnung. Für einen Versorger mit rund 8 % Gewinnwachstum ist das eine Prämie, während zehnjährige US-Staatsanleihen rund 4,9 % rentieren und damit deutlich mehr als die Dividende (rund 3 %, Schätzung). Durchschnittliches Analystenziel 99 $ (MarketBeat, 15.12.), aber die Ziele werden gesenkt.",
+   "quellen": [
+    "https://energynewsbeat.co/earnings/nextera-energy-delivers-solid-q3-2026-adjusted-earnings-beat-reaffirms-high-end-guidance-amid-strong-renewables-backlog-growth/",
+    "https://kalkine.ca/news/energy/what-drove-utility-shares-down-434-in-the-week-as-treasury-yields-sat-near-49",
+    "https://www.marketbeat.com/instant-alerts/analyst-nextera-energy-nyse-nee-stock-price-target-cut-by-morgan-stanley-2026-12-15/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "max": 20,
+   "begruendung": "Stärken: regulierter Versorger Florida Power & Light plus größter Wind-/Solar-/Speicher-Entwickler der USA; Q3 bereinigt 1,24 $ je Aktie (+9,7 %), Auftragsbestand Erneuerbare/Speicher rund 36,7 GW, seit vier Quartalen jeweils über 3,5 GW neu. Schwächen: Gesamtschulden laut eigener Aufstellung 110,2 Mrd. $ (30.6.2026; nach S&P-Methode 76,0 Mrd. $), davon 5,8 Mrd. $ Pflichtwandel-Einheiten (Equity Units), die später zu neuen Aktien werden. Umsatz Q3 nur +1,6 % und unter Erwartung. Die Dominion-Übernahme (66,8 Mrd. $, reiner Aktientausch, 0,8138 NEE-Aktien je Dominion-Aktie) erhöht die Aktienzahl um rund ein Drittel (Altaktionäre halten danach 74,5 %); ob das den Gewinn je Aktie steigert, ist nicht beziffert. 150 Mio. $ Vergleich wegen mutmaßlicher politischer Einflussnahme in Florida. Freier Cashflow nicht geprüft (bei Versorgern wegen hoher Investitionen meist negativ).",
+   "quellen": [
+    "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/fixed-income-investors/download-library/03 - Q2 2026/Schedule of Debt and Equity Q2 2026 vf.pdf",
+    "https://energynewsbeat.co/earnings/nextera-energy-delivers-solid-q3-2026-adjusted-earnings-beat-reaffirms-high-end-guidance-amid-strong-renewables-backlog-growth/",
+    "https://www.power-technology.com/news/nextera-dominion-merger-shareholder-approval/",
+    "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Prognose 2026 bestätigt (oberes Ende angepeilt), aber die Kursziele sinken: Mizuho 95 → 80 $ (Neutral, 6.10.), Barclays 84 → 79 $ (Gleichgewichten, 23.10.), Morgan Stanley 117 → 115 $ (Übergewichten, 15.12.). Die Prognosespanne lag laut einem Portal unter dem Konsens von 4,04 $. Konsens laut MarketBeat 13 Kaufen, 5 Halten, 1 starkes Kaufen, Durchschnittsziel 99,06 $. Keine Insidergeschäfte oder Leerverkaufsquote geprüft. Gemischt mit leicht negativer Tendenz.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/analyst-nextera-energy-nyse-nee-stock-price-target-cut-by-morgan-stanley-2026-12-15/",
+    "https://scanx.trade/stock-market-news/companies/nextera-energy-fy26-results-guidance-3-92-4-02-misses-4-04-est/54129829"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Das Hauptrisiko: Versorger verhalten sich wie Anleihen-Ersatz. Die Fed hat am 9.12. auf 4,00–4,25 % erhöht, die Kern-PCE-Inflation stieg im November auf 3,4 % (höchster Wert seit November 2023), der Markt erwartet eine weitere Erhöhung am 27.1.2027. Zehnjährige Rendite rund 4,9 % (10.12.); der Versorgersektor fiel in der Woche bis 10.12. um 4,3 %, NEE von 87 $ auf 79 $. Höhere Zinsen verteuern zudem die schuldenfinanzierten Erneuerbaren-Projekte. Positiv: KI-Strombedarf, Speicher-Nachfrage. Währung: für Euro-Anleger zusätzlich Dollarrisiko (Euro +10 % kostet rund 9 % Rendite).",
+   "quellen": [
+    "data/termine.json",
+    "https://kalkine.ca/news/energy/what-drove-utility-shares-down-434-in-the-week-as-treasury-yields-sat-near-49"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Binäres Ereignis: Die Virginia State Corporation Commission muss bis 11.1.2027 über die Dominion-Übernahme entscheiden (11 Handelstage). Die SCC-Fachabteilung empfahl vor den Anhörungen eine Ablehnung, die Gouverneurin hält die angebotenen Stromrechnungs-Gutschriften (10 $ im Monat) für zu gering, die Firmen lehnten Teile des finanziellen „Ring-Fencing“ ab. Möglich sind Ablehnung, Genehmigung mit harten Auflagen oder Genehmigung. Danach Fed am 27.1. und Q4-Zahlen Ende Januar (Termin nicht bestätigt). Weitere Genehmigungen (Bund und andere Staaten) bis zum geplanten Abschluss im 2. Halbjahr 2027.",
+   "quellen": [
+    "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+    "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision",
+    "https://www.cmelitegroup.com/knowledge-hub/nextera-energy-earnings-date/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Erstprüfung. Kurs-Abgleich ok. Schulden aus der Schuldenaufstellung der Firma (Tier 1), Übernahme und Regulierungsverfahren aus mehreren unabhängigen Berichten (Virginia Mercury, Axios, Power Technology), Quartalszahlen nur aus Sekundärquellen (Q3-Mitteilung und 10-Q nicht selbst gelesen). Lücken: freier Cashflow, Aktienzahl-Entwicklung, aktuelle Dividende aus Primärquelle, Leerverkaufsquote, Q4-Termin; stockanalysis.com nicht abrufbar. Datencheck-Hinweis: Das Dashboard-KGV (15) basiert auf GAAP-Gewinn mit Sondergewinnen und unterschätzt die Bewertung.",
+   "quellen": [
+    "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/fixed-income-investors/download-library/03 - Q2 2026/Schedule of Debt and Equity Q2 2026 vf.pdf",
+    "https://www.power-technology.com/news/nextera-dominion-merger-shareholder-approval/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "NextEra verbindet einen wachsenden regulierten Versorger in Florida mit dem größten Erneuerbaren-Entwickler der USA; Größe, Finanzierungskosten und Netzzugang sind ein echter Vorteil, der KI-bedingte Strombedarf erweitert den Markt. Mit Dominion entstünde ein noch größerer, stärker regulierter Konzern (Ziel: rund 11 % Wachstum der regulierten Kapitalbasis und 9 %+ Gewinnwachstum bis 2035). Dagegen sprechen die hohe Verschuldung, politische Risiken (Förderung erneuerbarer Energien, Regulierer in Virginia, Florida-Affäre) und die Zinsabhängigkeit. Das Management hat Gewinnziele in der Vergangenheit meist erreicht.",
+ "pre_mortem": [
+  "Fed erhöht mehrfach, die zehnjährige Rendite steigt über 5,5 % und Versorger werden auf KGV 15 abgewertet",
+  "Die Dominion-Übernahme wird in Virginia nur mit teuren Auflagen genehmigt oder scheitert, und der Markt bestraft das zusätzliche Aktienangebot bzw. die verlorene Strategie",
+  "Politischer Gegenwind gegen Erneuerbare (Förderkürzungen, Zölle auf Solarmodule) senkt die Renditen der Projekt-Pipeline"
+ ],
+ "bull_bedingungen": [
+  "Zinsgipfel: Die Fed signalisiert nach Januar keine weiteren Erhöhungen, Anleiherenditen fallen",
+  "Virginia genehmigt die Übernahme mit tragbaren Auflagen",
+  "Q4-Zahlen bestätigen das Wachstumsziel von 8 %+ und neue Rechenzentrums-Verträge"
+ ],
+ "gegenthese": "NextEra ist ein Qualitäts-Versorger mit verlässlichem Gewinnwachstum von 8–10 % im Jahr, die Aktie steht 15 % unter dem Jahreshoch und die Analysten sehen im Schnitt rund 19 % Kurspotenzial. Zinssorgen sind nach zwei Erhöhungen weitgehend im Kurs, und der KI-Strombedarf verlängert das Wachstum um Jahre.",
+ "kill_kriterien": [
+  "Schlusskurs unter 79 $ (Tagestief 15.12.) → Erholung gescheitert, Ziel Richtung 74–76 $",
+  "Ablehnung der Übernahme durch die Virginia SCC oder Auflagen, die die Firmen als unzumutbar bezeichnen (Entscheidung bis 11.1.2027)",
+  "Zehnjährige US-Rendite dauerhaft über 5 % oder Fed signalisiert mehr als eine weitere Erhöhung",
+  "Für ein besseres Urteil: Schlusskurs über 88,50 $ (Hoch der letzten 60 Tage) bei Genehmigung in Virginia und stabilen Zinsen"
+ ],
+ "bias_check": "Gefahr des „sicherer Hafen“-Denkens: Versorger gelten als defensiv, sind aber bei steigenden Zinsen genau das Gegenteil. Umgekehrt könnte ich das niedrige Dashboard-KGV übervorsichtig korrigiert haben – die Bereinigung um Absicherungsgewinne ist aber methodisch nötig. Erste Prüfung, daher kein Ankereffekt aus früheren Urteilen.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-11",
+  "typ": "Regulierungsentscheid",
+  "kurz": "Virginia-Entscheid Dominion-Übernahme",
+  "titel": "Virginia State Corporation Commission entscheidet bis 11.1.2027 über die Übernahme von Dominion durch NextEra (Fachabteilung empfahl Ablehnung)",
+  "binaer": true,
+  "schaetzung": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 63.8,
+   "annahmen": {
+    "eps_2027_bereinigt": 4.25,
+    "multiple": "KGV 15 (Versorger-Abwertung bei Renditen über 5 %)",
+    "rechnung": "4,25 × 15 ≈ 63,80 $",
+    "hinweis": "Verwässerung durch Dominion-Aktientausch wirkt erst nach Abschluss (2. Hj. 2027); Schulden über Zinsaufwand im EPS enthalten",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Weitere Zinserhöhungen, Übernahme scheitert oder wird teuer, Gewinnwachstum am unteren Ende.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 84.8,
+   "annahmen": {
+    "eps_2027_bereinigt": 4.35,
+    "multiple": "KGV 19,5 (etwa heutiges Niveau)",
+    "rechnung": "4,35 × 19,5 ≈ 84,80 $",
+    "hinweis": "EPS 2027 = 3,71 $ (2025) × 1,08² ≈ 4,33 $ laut Wachstumsziel der Firma, leicht aufgerundet",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Gewinnziel wird erreicht, Zinsen bleiben hoch, aber steigen nicht weiter, Übernahme kommt mit Auflagen voran.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 102.4,
+   "annahmen": {
+    "eps_2027_bereinigt": 4.45,
+    "multiple": "KGV 23 (Bewertung wie zum Jahreshoch 98,75 $)",
+    "rechnung": "4,45 × 23 ≈ 102,40 $",
+    "eurusd": 1.069
+   },
+   "ausloeser": "Zinsgipfel erreicht, Genehmigung in Virginia, neue Rechenzentrums-Verträge treiben das Wachstum über 8 %.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Aktie, in Deutschland auf Tradegate, L&S und Xetra/Frankfurt handelbar; Spread bei großen US-Werten meist unter 0,2 %, außerhalb der US-Handelszeiten breiter (Erfahrungswert, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "12 Monate oder länger (Schätzung); Kursanstoß nur bei fallenden Zinsen",
+ "dividende": {
+  "hinweis": "Laut Firma rund 10 % jährliches Dividendenwachstum bis 2026 und rund 6 % jährlich 2026–2028; Rendite grob 3 % (eigene Schätzung, genaue aktuelle Quartalsdividende nicht in Primärquelle geprüft). 15 % US-Quellensteuer mit W-8BEN, anrechenbar. Nicht in den Szenarien enthalten.",
+  "quelle": "https://energynewsbeat.co/earnings/nextera-energy-delivers-solid-q3-2026-adjusted-earnings-beat-reaffirms-high-end-guidance-amid-strong-renewables-backlog-growth/"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/fixed-income-investors/download-library/03 - Q2 2026/Schedule of Debt and Equity Q2 2026 vf.pdf",
+   "titel": "NextEra Energy: Schedule of Debt and Equity Q2 2026 (30.6.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Gesamtschulden 110,2 Mrd. $ laut Bilanz (76,0 Mrd. $ nach Ratingagentur-Methode), davon 5,8 Mrd. $ Equity-Unit-Anleihen, die die Agentur als Eigenkapital zählt.",
+   "gegenargument": "Stand Juni, Kasse nicht ausgewiesen; Schuldenhöhe ist bei Versorgern normal und durch regulierte Erträge gedeckt."
+  },
+  {
+   "url": "https://energynewsbeat.co/earnings/nextera-energy-delivers-solid-q3-2026-adjusted-earnings-beat-reaffirms-high-end-guidance-amid-strong-renewables-backlog-growth/",
+   "titel": "Energy News Beat: NextEra mit solidem Q3 2026, Prognose am oberen Ende bestätigt (21.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bereinigt 1,24 $ je Aktie (+9,7 %), GAAP 2,28 $ durch rund 3 Mrd. $ Absicherungsgewinne; Prognose 2026 3,92–4,02 $, mindestens 8 % Wachstum bis 2032.",
+   "gegenargument": "Sekundärbericht; Umsatz verfehlte die Erwartung, und die langfristigen Ziele sind Unternehmensaussagen."
+  },
+  {
+   "url": "https://www.power-technology.com/news/nextera-dominion-merger-shareholder-approval/",
+   "titel": "Power Technology: Aktionäre billigen NextEra-Dominion-Fusion",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Reiner Aktientausch über 66,8 Mrd. $, 0,8138 NEE-Aktien je Dominion-Aktie, NEE-Altaktionäre halten danach 74,5 %; Abschluss 2. Hj. 2027 nach staatlichen und Bundesgenehmigungen.",
+   "gegenargument": "Wertsteigerung für NEE-Aktionäre ist nicht beziffert; Maine und Virginia melden politischen Widerstand an."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/article/nextera-energy-to-acquire-dominion-in-668-billion-deal-125549885.html",
+   "titel": "Yahoo Finance: NextEra übernimmt Dominion für 66,8 Mrd. $ (18.5.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "NEE fiel am Tag nach der Ankündigung um 4,6 %, Dominion stieg um 9,4 %.",
+   "gegenargument": "Alt; die Reaktion zeigt Skepsis gegenüber dem Deal, sagt aber nichts über den heutigen Stand."
+  },
+  {
+   "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+   "titel": "Virginia Mercury: Anhörungen zur Dominion-NextEra-Fusion beendet, Entscheidung bis 11. Januar (25.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "SCC-Fachabteilung hält die Fusion in der vorgelegten Form nicht für genehmigungsfähig; Firmen lehnen Teile des finanziellen Schutzes für Virginia ab; Entscheidung bis 11.1.2027.",
+   "gegenargument": "Regulierer genehmigen Versorger-Fusionen oft mit Auflagen statt sie abzulehnen; die Firmen haben bereits Zugeständnisse gemacht."
+  },
+  {
+   "url": "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision",
+   "titel": "Axios Richmond: Erkenntnisse aus den Fusions-Anhörungen in Virginia (1.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "10 $ Monatsgutschrift angeboten, Kommission fragt nach höherer, abschmelzender Variante über vier Jahre; Einsparungen konnten die Firmen nicht beziffern; Schriftsätze bis 14.12.",
+   "gegenargument": "Lokale Berichterstattung ohne Prognose des Ausgangs; höhere Gutschriften wären für einen Konzern dieser Größe verkraftbar."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-nextera-energy-nyse-nee-stock-price-target-cut-by-morgan-stanley-2026-12-15/",
+   "titel": "MarketBeat: Morgan Stanley senkt Kursziel für NextEra (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Morgan Stanley 117 → 115 $ (Übergewichten); zuvor Barclays 79 $, Mizuho 80 $; Konsens „Moderate Buy“, Durchschnittsziel 99,06 $.",
+   "gegenargument": "Automatisch erzeugter Datenportal-Text; das Ziel von Morgan Stanley liegt weit über allen anderen und verzerrt den Durchschnitt."
+  },
+  {
+   "url": "https://kalkine.ca/news/energy/what-drove-utility-shares-down-434-in-the-week-as-treasury-yields-sat-near-49",
+   "titel": "Kalkine: Versorger fallen 4,3 % in einer Woche, zehnjährige Rendite um 4,9 % (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Fed erhöhte am 9.12. auf 4,00–4,25 % und deutete bis zu zwei weitere Schritte 2027 an; Versorger verloren in der Woche 4,3 %.",
+   "gegenargument": "Werbefinanziertes Portal; die Zinszahlen decken sich aber mit dem Dashboard-Terminkalender."
+  },
+  {
+   "url": "https://scanx.trade/stock-market-news/companies/nextera-energy-fy26-results-guidance-3-92-4-02-misses-4-04-est/54129829",
+   "titel": "ScanX: NextEra-Prognose 3,92–4,02 $ unter Schätzung 4,04 $",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Die Gewinnprognose 2026 lag leicht unter dem damaligen Konsens.",
+   "gegenargument": "Nur Überschrift ausgewertet, Datum unklar; nur als schwaches Warnsignal verwendet."
+  },
+  {
+   "url": "https://www.cmelitegroup.com/knowledge-hub/nextera-energy-earnings-date/",
+   "titel": "CM Elite: NextEra Q4-2026-Termin (Stand 1.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Q4-Zahlen voraussichtlich Ende Januar 2027, nicht bestätigt.",
+   "gegenargument": "Keine Primärquelle; nur als Hinweis auf ein ungefähres Zeitfenster genutzt."
+  }
+ ],
+ "negativ_suche": [
+  "NextEra Energy downgrade OR price target cut December 2026 (24.12.; Morgan Stanley 117 → 115 $ am 15.12., Barclays 79 $ und Mizuho 80 $ im Oktober)",
+  "NextEra Dominion Virginia SCC hearing merger opposition (24.12.; Fachabteilung empfahl Ablehnung, Entscheidung bis 11.1.2027)",
+  "utilities stocks fall Treasury yields Fed rate hike December 2026 (24.12.; Versorger −4,3 % in der Woche bis 10.12., Rendite 4,9 %)",
+  "NextEra total debt equity units dilution (24.12.; 110 Mrd. $ Schulden, 5,8 Mrd. $ Equity Units)"
+ ],
+ "datenluecken": [
+  "Freier Cashflow und Investitionen 2026 (10-Q nicht gelesen)",
+  "Aktienzahl-Entwicklung und Wandlungstermine der Equity Units",
+  "Aktuelle Quartalsdividende aus Primärquelle",
+  "Leerverkaufsquote, Insidergeschäfte",
+  "Termin der Q4-Zahlen nicht bestätigt",
+  "Erwarteter Gewinneffekt der Dominion-Übernahme je Aktie",
+  "stockanalysis.com nicht abrufbar (Zugriff nicht freigegeben)"
+ ],
+ "selbstkritik": "Erste volle Prüfung; die Quartalszahlen stammen nur aus Sekundärquellen. Der Score von 49 liegt knapp unter der Grenze zu „eingeschränkt“ – das Urteil heißt hier vor allem „nicht vor dem 11.1. und dem 27.1.“, nicht „schlechte Firma“. Die Szenarien rechnen ohne die Dominion-Übernahme, deren Effekt je Aktie offen ist; Dividende (rund 3 %) ist nicht eingerechnet, wodurch der Base-Fall leicht zu niedrig wirkt."
+}

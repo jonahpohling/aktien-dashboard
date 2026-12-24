@@ -3,38 +3,36 @@
  "risikoklasse": "spekulativ",
  "revisionen": "negativ",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Jetzt nicht kaufen: Der Kurssprung kam von Microsofts neuer Frist für quantensichere Verschlüsselung (Ende 2027), in der Arqit gar nicht vorkommt; die Firma setzt nur rund 1 Mio. $ im Jahr um, verliert über 50 Mio. $ und kann jederzeit neue Aktien über ein 125-Mio.-$-Programm verkaufen.",
+ "urteil_kurz": "Signal ‚Einstieg denkbar‘ widersprochen: Der Kurs steht nur deshalb an der 200-Tage-Linie, weil der Dezember-Sprung fast verpufft ist; laut Jahresbericht gibt es schon 23,7 Mio. Aktien (deutlich mehr als bisher angenommen), die Firma setzt rund 1 Mio. $ im Jahr um, verbrennt gut 40 Mio. $ und kann jederzeit weitere Aktien über ein 125-Mio.-$-Programm verkaufen.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 6,
-   "begruendung": "Schluss 22.12.: 18,94 $, nach dem Hoch von 21,18 $ am 18.12. schon wieder −10,6 %. Der Kurs liegt 7,7 % über der leicht fallenden 200-Tage-Linie (17,59 $, Steigung −0,6 %) und über der 50-Tage-Linie (15,95 $), aber die 50-Tage-Linie liegt noch unter der 200-Tage-Linie. Tagestiefs steigen (9,95 → 13,97 $), Wochentiefs fallen (20,04 → 14,02 → 10,97 $). Über drei Monate −16 % und 52 Prozentpunkte schwächer als der Sektor. Die Schwankung (170 % im Jahr, Jahresmittel 130 %) ist so hoch, dass zwei gute Tage keinen Trend begründen.",
+   "punkte": 5,
+   "begruendung": "Schluss 23.12.: 17,65 $, praktisch auf der leicht fallenden 200-Tage-Linie (17,60 $, Steigung −0,6 %) – deshalb springt das Signal auf ‚Einstieg denkbar‘. Das ist kein Kaufsignal, sondern der Rückweg: Vom Schluss am 18.12. (21,18 $) sind es −16,7 % in drei Handelstagen. Über der 50-Tage-Linie (15,96 $), die aber unter der 200-Tage-Linie liegt. Tagestiefs steigen (9,95 → 13,97 $), Wochentiefs fallen (20,04 → 14,02 → 10,97 $). Drei Monate −24 % (51 Punkte schwächer als der Sektor). Schwankung 171 % im Jahr (Jahresmittel 130 %). Nächste Unterstützungen 16,65 $ und 15,96 $, dann 14,02 $.",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 1,
-   "begruendung": "Bei rund 17,4 Mio. Aktien (stockanalysis, Stand 6.12.) bis geschätzt rund 19 Mio. (wegen Aktienverkäufen im zweiten Halbjahr) ergibt der Kurs einen Börsenwert von etwa 330–360 Mio. $; das Dashboard zeigt 453 Mio. $ (Widerspruch, siehe Datenlücken). Minus rund 51 Mio. $ Cash (30.9.) bleiben etwa 280–400 Mio. $ Unternehmenswert bei 0,99 Mio. $ Jahresumsatz – das 280- bis 400-Fache des Umsatzes. Eine Umsatzprognose für 2027 gibt es nicht, nur die Aussage, der Umsatz solle schneller wachsen als die Kosten.",
+   "begruendung": "Neu aus dem Jahresbericht (20-F): 23,72 Mio. Aktien am 30.9.2026 – bisher hatte ich mit 17,4 Mio. (stockanalysis) gerechnet. Beim Kurs von 17,65 $ ergibt das rund 419 Mio. $ Börsenwert (passt zum Dashboard-Wert von 423 Mio. $), minus 50,8 Mio. $ Cash rund 368 Mio. $ Unternehmenswert bei 0,99 Mio. $ Jahresumsatz – rund das 370-Fache. Keine Umsatzprognose, keine belastbare Analystenabdeckung.",
    "quellen": [
-    "https://finviz.com/news/434660/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026",
-    "https://stockanalysis.com/stocks/arqq/statistics/",
-    "https://quartr.com/events/arqit-quantum-inc-arqq-h2-2026_F3QNOJ89"
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138101/arqq-20260930x20f.htm",
+    "https://finviz.com/news/434660/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 3,
-   "begruendung": "Geschäftsjahr bis 30.9.2026: Umsatz 0,99 Mio. $, operativer Verlust 54,9 Mio. $ (Vorjahr 38,5), operativer Mittelabfluss in zwölf Monaten rund 43 Mio. $ (stockanalysis). Cash stieg von 28,9 Mio. $ (31.3.) auf rund 51 Mio. $ (30.9.) – trotz Mittelabfluss, also durch Aktienverkäufe. Seit Januar 2026 läuft ein Verkaufsprogramm über die Börse (ATM, Verkauf neuer Aktien zum Tageskurs) über bis zu 125 Mio. $ mit Cantor und H.C. Wainwright; im ersten Halbjahr wurden 0,85 Mio. Aktien für rund 18 Mio. $ verkauft. Aktienzahl +16,5 % im Jahresvergleich. Reichweite laut Management etwa 20 Monate – kein K.-o., aber weitere Verwässerung ist der Normalfall.",
+   "punkte": 2,
+   "begruendung": "20-F Geschäftsjahr bis 30.9.2026: Umsatz 0,99 Mio. $, Nettoverlust 53,7 Mio. $, operativer Mittelabfluss 41,5 Mio. $, Cash 50,8 Mio. $ – bei gleichem Abfluss reicht das rund 15 Monate (eigene Rechnung); der Bericht selbst sagt nur, die Mittel reichten für die nächsten zwölf Monate (in der Telefonkonferenz waren es rund 20 Monate). Im Geschäftsjahr wurden 2,32 Mio. Aktien für 42,9 Mio. $ über das Börsenverkaufsprogramm (ATM) ausgegeben. Aktienzahl: 12,75 Mio. im Januar 2025 (Prospekt), 23,72 Mio. im September 2026 – fast verdoppelt in 20 Monaten. Weitere Verkäufe aus dem 125-Mio.-$-Rahmen sind der Normalfall. Kein K.-o. (Reichweite über 12 Monate plus ATM), aber nahe daran.",
    "quellen": [
-    "https://www.stocktitan.net/sec-filings/ARQQ/6-k-arqit-quantum-inc-current-report-foreign-issuer-cba0b62f3a16.html",
-    "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-006614/0001104659-26-006614.pdf",
-    "https://stockanalysis.com/stocks/arqq/statistics/",
-    "https://quartr.com/events/arqit-quantum-inc-arqq-h2-2026_F3QNOJ89"
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138101/arqq-20260930x20f.htm",
+    "https://quartr.com/events/arqit-quantum-inc-arqq-registration-filing_F3QNAQ0o",
+    "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-006614/0001104659-26-006614.pdf"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Neu seit 19.12.: Microsoft zog am 18.12. die Frist für den Umstieg seiner wichtigen Produkte auf hybride, quantensichere Verschlüsselung von 2029 auf Ende 2027 vor (Fahrplan Ende Januar). Arqit wird dabei nicht erwähnt; Microsoft setzt auf eigene Bibliotheken und offene Standards (Linux-Foundation-Allianz). Das stützt das Thema, aber nicht Arqits Umsatz. Umsatz lag deutlich unter der früheren Vorab-Schätzung von rund 2,5 Mio. $ (Prüfung 19.12.), keine Prognose, kaum Analystenabdeckung. Leerverkäufe: 2,04 Mio. Aktien = 29 % des Streubesitzes (30.11., MarketBeat) – das verstärkt Sprünge in beide Richtungen.",
+   "begruendung": "Seit der Prüfung am 23.12. keine neue Firmenmitteilung gefunden; der Rückgang von 21,18 auf 17,65 $ seit dem 18.12. ist nicht durch eine Nachricht erklärt (Abklingen des Microsoft-Impulses, mögliche ATM-Verkäufe – nicht belegt). Microsoft hat am 18.12. die Frist für quantensichere Verschlüsselung auf Ende 2027 vorgezogen, Arqit kommt darin nicht vor. Partnerprogramm mit drei britischen Beratungen (1.12.) ohne Beträge. Leerverkäufe 2,04 Mio. Aktien (30.11., MarketBeat); bezogen auf 23,7 Mio. Aktien rund 9 % – die bisher genannte Quote von 29 % des Streubesitzes hängt an der unsicheren Streubesitzzahl.",
    "quellen": [
     "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
-    "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+    "https://www.itiger.com/news/2688716467",
     "https://www.marketbeat.com/stocks/NASDAQ/ARQQ/short-interest"
    ]
   },
@@ -55,12 +53,11 @@
    ]
   },
   "p7_datenlage": {
-   "punkte": 6,
-   "begruendung": "Belegt aus Primärquellen: Jahresumsatz und Cash (Firmenmitteilung 17.12.), Halbjahreszahlen mit ATM-Nutzung (6-K, Mai), ATM-Rahmen 125 Mio. $ (Prospekt 26.1.2026). Nicht prüfbar: Aktienzahl zum 30.9. und ATM-Verkäufe im zweiten Halbjahr (20-F und SEC-Pressemitteilung heute nicht abrufbar). Der Dashboard-Börsenwert (453 Mio. $) passt nicht zu den 17,4 Mio. Aktien von stockanalysis (≈ 330 Mio. $). Warum die Aktie seit dem 18.12. um 10 % nachgab, ist nicht belegt.",
+   "punkte": 7,
+   "begruendung": "Verbessert: Aktienzahl, Cash, Nettoverlust, Mittelabfluss und ATM-Verkäufe jetzt aus dem 20-F (Primärquelle, teilweise gelesen). Ungeklärter Widerspruch: Der Halbjahresbericht (6-K, via StockTitan) nannte 16,58 Mio. Aktien am 31.3.; das 20-F nennt 23,72 Mio. am 30.9., aber nur 2,32 Mio. ATM-Aktien im ganzen Jahr – die Differenz konnte ich nicht auflösen (Optionsscheine, andere Ausgaben oder Fehler in der Sekundärquelle). Grund für −16,7 % seit 18.12. nicht belegt. Kein Analystenkonsens.",
    "quellen": [
-    "https://finviz.com/news/434660/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026",
-    "https://www.stocktitan.net/sec-filings/ARQQ/6-k-arqit-quantum-inc-current-report-foreign-issuer-cba0b62f3a16.html",
-    "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-006614/0001104659-26-006614.pdf"
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138101/arqq-20260930x20f.htm",
+    "https://www.stocktitan.net/sec-filings/ARQQ/6-k-arqit-quantum-inc-current-report-foreign-issuer-cba0b62f3a16.html"
    ]
   }
  },
@@ -68,7 +65,7 @@
  "langfrist": "Arqit verkauft Software für symmetrischen Schlüsselaustausch und Verschlüsselungsinventur an Behörden, Militär und Telekom-Firmen. Der Markt für quantensichere Verschlüsselung wächst sicher, wird aber großteils von Microsoft, Google, Cloudflare und Netzwerkausrüstern mit offenen NIST-Standards bedient; Arqits eigener Ansatz ist nicht Standard. Nach fünf Jahren an der Börse liegt der Umsatz bei rund 1 Mio. $, der Verlust steigt, der Gründer und frühere Chef wurde von der SEC belangt. Ohne große Behördenaufträge bleibt das Modell auf laufende Kapitalaufnahmen angewiesen.",
  "pre_mortem": [
   "Die Ausschreibungen bringen keine nennenswerten Aufträge, der Umsatz bleibt um 1–2 Mio. $",
-  "Arqit verkauft über das ATM-Programm massiv neue Aktien, die Aktienzahl steigt um 20 % oder mehr",
+  "Arqit verkauft über das ATM-Programm massiv neue Aktien, die Aktienzahl steigt von 23,7 Mio. um 20 % oder mehr",
   "Die Quanten-Sicherheits-Stimmung kühlt ab, Leerverkäufer setzen sich durch, der Kurs fällt unter 10,97 $ (Wochentief November)"
  ],
  "bull_bedingungen": [
@@ -77,28 +74,28 @@
   "Kapitalaufnahme nur zu hohen Kursen",
   "Anhaltende Quanten-Euphorie mit Eindeckung der Leerverkäufe"
  ],
- "gegenthese": "Arqit hat mit rund 51 Mio. $ Cash und 20 Monaten Reichweite Zeit, und die Zahl der zahlenden Kunden hat sich auf 15 verdoppelt; 14 laufende Verteidigungsausschreibungen und ein NATO-Konsortium zeigen echte Nachfrage. Bei 29 % Leerverkaufsquote im Streubesitz kann schon ein einzelner Zuschlag eine Eindeckungsrally auslösen.",
+ "gegenthese": "Arqit hat rund 51 Mio. $ Cash, Zugriff auf ein ATM-Programm und laut Management rund 20 Monate Reichweite; die Zahl der zahlenden Kunden hat sich auf 15 verdoppelt, 14 Verteidigungsausschreibungen und neue Vertriebspartner zeigen echte Nachfrage. Bei hoher Leerverkaufsposition und kleinem Streubesitz kann schon ein einzelner Zuschlag eine Eindeckungsrally auslösen.",
  "kill_kriterien": [
   "Zuschlag über mehr als 5 Mio. $ oder Umsatzprognose 2027 über 5 Mio. $ → Neubewertung nach oben",
-  "Schlusskurs unter 17,50 $ (200-Tage-Linie) → Sprung vom Dezember verpufft; unter 13,97 $ (Tagestief 16.12.) → Erholung gescheitert",
-  "Neue Aktienverkäufe über 10 % der Aktien (ca. 1,8 Mio. Stück) → noch negativer",
+  "Schlusskurs unter 15,95 $ (50-Tage-Linie) → Dezember-Sprung vollständig verpufft; unter 13,97 $ (Tagestief 16.12.) → Erholung gescheitert",
+  "Neue Aktienverkäufe über 10 % der Aktien (ca. 2,4 Mio. Stück) → noch negativer",
   "Cash-Reichweite laut Firma unter 12 Monaten → K.-o."
  ],
- "bias_check": "Microsoft, NSA und JPMorgan machen eine starke Geschichte; ich habe beide Microsoft-Berichte geprüft – Arqit kommt nicht vor. Recency: Der Kurs ist seit dem Tief vom 24.11. fast verdoppelt, das verleitet zum Hinterherlaufen. Umgekehrt habe ich darauf geachtet, die Firma nicht nur wegen der SPAC-Vergangenheit abzuwerten; sie geht nicht in die Punkte ein.",
+ "bias_check": "Der Signalwechsel auf ‚Einstieg denkbar‘ klingt nach Kaufgelegenheit – er entsteht aber nur, weil der Kurs nach dem Sprung wieder fällt. Neu und belastend ist die höhere Aktienzahl; ich habe geprüft, dass sie aus der Deckseite des 20-F stammt und zum Börsenwert im Dashboard passt. Die SPAC-Vergangenheit geht weiterhin nicht in die Punkte ein.",
  "naechstes_ereignis": null,
  "szenarien": [
   {
    "name": "tail",
-   "wahrscheinlichkeit": 15,
-   "kursziel": 1.33,
+   "wahrscheinlichkeit": 16,
+   "kursziel": 1.03,
    "annahmen": {
     "umsatz_mio": 1.0,
     "multiple": "EV/Umsatz 20",
     "cash_mio": 12,
-    "aktien_mio": 24,
-    "verwaesserung": "+38 % ggü. ~17,4 Mio. (Aktienverkäufe zu tiefen Kursen)",
-    "rechnung": "1,0 × 20 = 20 + 12 Cash = 32 Mio. $ / 24 Mio. Aktien ≈ 1,33 $",
-    "eurusd": 1.069
+    "aktien_mio": 31,
+    "verwaesserung": "+31 % ggü. 23,72 Mio. (Aktienverkäufe zu tiefen Kursen)",
+    "rechnung": "1,0 × 20 = 20 + 12 Cash = 32 Mio. $ / 31 Mio. Aktien ≈ 1,03 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Keine Zuschläge, Cash schmilzt, große Kapitalaufnahme zu sehr tiefen Kursen.",
    "schaetzung": true
@@ -106,31 +103,31 @@
   {
    "name": "bear",
    "wahrscheinlichkeit": 33,
-   "kursziel": 5.0,
+   "kursziel": 3.82,
    "annahmen": {
     "umsatz_mio": 2,
     "multiple": "EV/Umsatz 40",
     "cash_mio": 25,
-    "aktien_mio": 21,
-    "verwaesserung": "+21 %",
-    "rechnung": "2 × 40 = 80 + 25 Cash = 105 Mio. $ / 21 Mio. Aktien = 5,00 $",
-    "eurusd": 1.069
+    "aktien_mio": 27.5,
+    "verwaesserung": "+16 %",
+    "rechnung": "2 × 40 = 80 + 25 Cash = 105 Mio. $ / 27,5 Mio. Aktien ≈ 3,82 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Umsatz wächst langsam, das Thema kühlt ab, fortlaufende ATM-Verkäufe.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 35,
-   "kursziel": 11.95,
+   "wahrscheinlichkeit": 34,
+   "kursziel": 9.25,
    "annahmen": {
     "umsatz_mio": 3.5,
     "multiple": "EV/Umsatz 60",
     "cash_mio": 35,
-    "aktien_mio": 20.5,
-    "verwaesserung": "+18 %",
-    "rechnung": "3,5 × 60 = 210 + 35 Cash = 245 Mio. $ / 20,5 Mio. Aktien ≈ 11,95 $",
-    "eurusd": 1.069
+    "aktien_mio": 26.5,
+    "verwaesserung": "+12 %",
+    "rechnung": "3,5 × 60 = 210 + 35 Cash = 245 Mio. $ / 26,5 Mio. Aktien ≈ 9,25 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Einige kleinere Zuschläge, Bewertung bleibt extrem hoch, neue Aktien drücken den Wert je Aktie.",
    "schaetzung": true
@@ -138,24 +135,60 @@
   {
    "name": "bull",
    "wahrscheinlichkeit": 17,
-   "kursziel": 31.8,
+   "kursziel": 25.0,
    "annahmen": {
     "umsatz_mio": 8,
     "multiple": "EV/Umsatz 80",
     "cash_mio": 60,
-    "aktien_mio": 22,
-    "verwaesserung": "+26 % (Kapitalaufnahme zu hohen Kursen)",
-    "rechnung": "8 × 80 = 640 + 60 Cash = 700 Mio. $ / 22 Mio. Aktien ≈ 31,80 $",
-    "eurusd": 1.069
+    "aktien_mio": 28,
+    "verwaesserung": "+18 % (Kapitalaufnahme zu hohen Kursen)",
+    "rechnung": "8 × 80 = 640 + 60 Cash = 700 Mio. $ / 28 Mio. Aktien = 25,00 $",
+    "eurusd": 1.0687
    },
    "ausloeser": "Durchbruch bei Verteidigungsaufträgen, neue Post-Quanten-Euphorie, Eindeckung der Leerverkäufe.",
    "schaetzung": true
   }
  ],
  "kalibrierung_begruendung": null,
- "erwartete_haltedauer": "Kein Einstieg; nach ersten belegten Zuschlägen (ab Januar) oder den Halbjahreszahlen neu prüfen",
+ "erwartete_haltedauer": "Kein Einstieg; nach ersten belegten Zuschlägen (ab Januar) oder den Halbjahreszahlen (Mai) neu prüfen",
  "handelbarkeit": "US-Nebenwert (Nasdaq) mit kleinem Streubesitz (~6 Mio. Aktien); Handel an deutschen Plätzen und Spread heute nicht geprüft – Orders nur zu US-Handelszeiten (15:30–22:00) und nur mit Limit.",
  "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138101/arqq-20260930x20f.htm",
+   "titel": "Arqit 20-F Geschäftsjahr bis 30.9.2026 (SEC, Dezember 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "unklar",
+   "kernaussage": "23,72 Mio. Aktien am 30.9.2026, Cash 50,8 Mio. $, Umsatz 0,99 Mio. $, Nettoverlust 53,7 Mio. $, operativer Abfluss 41,5 Mio. $, 2,32 Mio. ATM-Aktien für 42,9 Mio. $; Mittel reichen laut Firma für zwölf Monate.",
+   "gegenargument": "Die Aktienzahl passt zum Börsenwert, den der Markt ohnehin zahlt – neu ist sie vor allem für meine bisherigen Szenarien."
+  },
+  {
+   "url": "https://www.itiger.com/news/2688716467",
+   "titel": "Arqit: Partnerprogramm für Post-Quanten-Bereitschaft (Firmenmitteilung via Tiger, 1.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Drei britische Beratungen vertreiben Arqits Software zur Verschlüsselungsinventur; Fristen in der Schweiz (Mitte 2027), Großbritannien (2028), EU/NIST (2030).",
+   "gegenargument": "Vertriebspartnerschaften ohne Beträge; Umsatzwirkung offen."
+  },
+  {
+   "url": "https://quartr.com/events/arqit-quantum-inc-arqq-registration-filing_F3QNAQ0o",
+   "titel": "Quartr: Arqit Registrierung (17.1.2025)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "12,75 Mio. Aktien am 15.1.2025 – Vergleichswert für die Verwässerung bis September 2026.",
+   "gegenargument": "Zusammenfassung einer Primärquelle; ältere Daten."
+  },
   {
    "url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
    "titel": "Quantum Computing Report: Microsoft zieht Post-Quanten-Umstieg auf Ende 2027 vor (19.12.2026)",
@@ -233,12 +266,12 @@
    "titel": "stockanalysis: ARQQ-Kennzahlen (Stand 6.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
    "relevanz": "mittel",
    "eingepreist": "ja",
    "kernaussage": "17,40 Mio. Aktien (+16,5 % zum Vorjahr), Streubesitz 6,1 Mio., Leerverkäufe 33,5 % des Streubesitzes, operativer Abfluss 42,8 Mio. $ in zwölf Monaten.",
-   "gegenargument": "Aktienzahl stammt vermutlich aus dem Halbjahresbericht und ist damit veraltet."
+   "gegenargument": "Aktienzahl 17,4 Mio. ist laut 20-F (23,72 Mio.) veraltet oder falsch; nur noch als Warnsignal genutzt."
   },
   {
    "url": "https://www.marketbeat.com/stocks/NASDAQ/ARQQ/short-interest",
@@ -249,7 +282,7 @@
    "konfidenz": "B",
    "relevanz": "mittel",
    "eingepreist": "teilweise",
-   "kernaussage": "2,04 Mio. Aktien leerverkauft = 29,4 % des Streubesitzes, 3,6 Tage zur Eindeckung, leicht rückläufig.",
+   "kernaussage": "2,04 Mio. Aktien leerverkauft (30.11.), laut MarketBeat 29,4 % des Streubesitzes, 3,6 Tage zur Eindeckung; bezogen auf 23,7 Mio. Aktien rund 9 %.",
    "gegenargument": "Hohe Leerverkaufsquote kann bei guten Nachrichten Kurssprünge verstärken."
   },
   {
@@ -302,24 +335,23 @@
   }
  ],
  "negativ_suche": [
-  "Arqit Quantum offering OR lawsuit OR downgrade OR \"short seller\" 2026 (23.12.) – nur alte Sammelklagen aus 2022, nichts Neues",
-  "Arqit ARQQ short interest dilution ATM sales stock falls (23.12.) – Short-Interest 29 % des Streubesitzes (30.11.)",
-  "Arqit F-3 $250 million shelf $125 million at-the-market sales agreement (23.12.) – ATM-Programm 125 Mio. $ seit Januar 2026 bestätigt",
-  "\"Arqit\" stock December 22 2026 (23.12.) – kein Grund für den Rückgang seit 18.12. gefunden"
+  "Arqit offering OR dilution OR \"registered direct\" OR downgrade December 2026 (24.12.) – keine neue Kapitalmaßnahme gefunden; nur alte Registrierungen (Jan. 2025: 75 Mio. $, ATM 125 Mio. $ seit Jan. 2026)",
+  "Arqit 20-F 2026 shares outstanding ATM (24.12.) – 23,72 Mio. Aktien, 2,32 Mio. ATM-Aktien im Geschäftsjahr",
+  "Arqit Quantum ARQQ news December 23 2026 (24.12.) – keine neue Firmennachricht, Grund für −16,7 % seit 18.12. nicht gefunden",
+  "Arqit Quantum offering OR lawsuit OR downgrade OR \"short seller\" 2026 (23.12.) – nur alte Sammelklagen aus 2022, nichts Neues"
  ],
  "tipp_pruefung": {
   "these_status": "unbestaetigt",
-  "kommentar": "Der politische Druck ist belegt und hat sich verstärkt: NSA-Aufruf (2.12.) und Microsofts vorgezogene Frist Ende 2027 (18.12., CyberScoop, Quantum Computing Report). Dass Arqit davon profitiert, belegt keine Quelle: Microsoft nennt nur eigene Verfahren und offene Standards, Arqits Umsatz liegt bei 0,99 Mio. $ und schrumpfte im zweiten Halbjahr wegen eines verlorenen Kunden. Die 15 Verträge und die erwarteten Zuschläge ab Januar sind Unternehmensaussagen ohne Beträge."
+  "kommentar": "Der politische Druck ist belegt (NSA-Aufruf 2.12., Microsoft-Frist Ende 2027, Fristen von FINMA, NCSC, EU/NIST). Dass Arqit davon messbar profitiert, belegt weiterhin keine unabhängige Quelle: Umsatz 0,99 Mio. $ laut 20-F, Microsoft nennt Arqit nicht, die erwarteten Rüstungszuschläge ab Januar und das Partnerprogramm sind Unternehmensaussagen ohne Beträge. Neu belastend: Die Aktienzahl hat sich seit Januar 2025 fast verdoppelt."
  },
  "datenluecken": [
-  "Aktienzahl zum 30.9.2026 und ATM-Verkäufe im zweiten Halbjahr (20-F nicht gelesen)",
-  "Dashboard-Börsenwert 453 Mio. $ passt nicht zu 17,4 Mio. Aktien (≈ 330 Mio. $)",
-  "Nettoverlust und Cashflow Geschäftsjahr 2026 aus Primärquelle (SEC-Pressemitteilung heute nicht abrufbar)",
+  "Widerspruch Aktienzahl: 16,58 Mio. (6-K, 31.3.) vs. 23,72 Mio. (20-F, 30.9.) bei nur 2,32 Mio. ATM-Aktien im Jahr – nicht aufgelöst",
+  "ATM-Verkäufe nach dem 30.9.2026",
+  "Streubesitz und damit Leerverkaufsquote",
   "Analystenkonsens und Schätzungsrevisionen",
-  "Grund für −10,6 % seit dem 18.12.",
-  "Handelbarkeit und Spread in Deutschland",
-  "Blockiert: https://www.stocktitan.net/sec-filings/ARQQ, https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm"
+  "Grund für −16,7 % seit dem 18.12.",
+  "Handelbarkeit und Spread in Deutschland"
  ],
- "selbstkritik": "Am Geschäft hat sich seit dem 19.12. nichts geändert; neu ist nur der Auslöser des Sprungs (Microsoft) und dass er Arqit nicht nennt. Die Aktienzahl in den Szenarien ist eine Schätzung, weil die Verwässerung im zweiten Halbjahr nicht belegt ist. Das Signal „Auf Rücksetzer warten“ verlangt einen Einstieg bei tieferen Kursen; ich sehe auch tiefer keinen fundamentalen Halt, solange der Umsatz bei rund 1 Mio. $ liegt.",
+ "selbstkritik": "Am Geschäft hat sich seit gestern nichts geändert, der Signalwechsel kommt allein vom Kursrückgang an die 200-Tage-Linie. Neu ist die Aktienzahl aus dem 20-F (23,72 statt 17,4 Mio.); ich habe die Szenarien darauf umgestellt, die Kursziele liegen dadurch rund ein Fünftel niedriger als gestern. Die Abweichung zur Halbjahreszahl kann ich nicht erklären – möglich, dass auch die 23,72 Mio. weitere Effekte enthalten. Das 20-F habe ich nur teilweise gelesen (rund ein Drittel).",
  "dividende": null
 }

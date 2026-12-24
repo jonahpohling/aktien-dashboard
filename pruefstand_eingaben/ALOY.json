@@ -1,0 +1,315 @@
+{
+ "symbol": "ALOY",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Der Sprung um rund 31 % seit dem 18.12. kam aus einer Branchenrally aller Seltene-Erden-Werte nach dem US-Chip-Exportgesetz und Chinas Gegendrohung, nicht aus einer Firmennachricht – REalloys macht weiter kaum Umsatz, zahlt Berater in Aktien, und der Short-Seller-Bericht zu Chef und Technik ist unbeantwortet.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "begruendung": "Schluss 23.12.: 4,68 $ (+18,5 % an einem Tag bei 6,4 Mio. gehandelten Aktien, gut dreimal so viel wie üblich; Vortag +15 % auf 3,95 $). Gegenüber dem Schluss vom 18.12. (3,56 $) +31 %; die zwei Handelstage 22. und 23.12. (von rund 3,43 $) entsprechen gut drei üblichen Zweitages-Schwankungen. Trotzdem 50 % unter der fallenden 200-Tage-Linie (9,40 $; eigene 40-Wochen-Näherung 9,91 $, Steigung −8 %) und unter der 50-Tage-Linie (5,26 $). Tiefere Tiefs: 52-Wochen-Tief 3,13–3,22 $ am 15./16.12. Drei Monate −45 %, sechs Monate −69 %. Ein Sprung aus dem Tief ohne höheres Tief ist keine Trendwende.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-realloys-nasdaq-aloy-stock-jumps-185-should-you-buy-2026-12-23/",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64406109/why-is-realloys-stock-rising-wednesday"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "69,97 Mio. Aktien (Prospekt 17.12.) × 4,68 $ ≈ 327 Mio. $ Börsenwert; minus rund 100 Mio. $ Cash (116 Mio. $ am 30.9., seither Abfluss; keine Finanzschulden) → Unternehmenswert rund 225 Mio. $. Dem stehen 1,9 Mio. $ Umsatz in neun Monaten (Kleinanlage in Ohio) gegenüber; die Metallanlage für schwere Seltene Erden soll Anfang bis Mitte 2027 anlaufen, größere Projekte frühestens 2028. Seit dem 18.12. ist der Unternehmenswert um rund 80 Mio. $ gestiegen, ohne dass sich am Geschäft etwas geändert hat.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526006118/realloys424b7121526.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+    "https://realloys.com/realloys-press-release/realloys-nasdaq-aloy-announces-fully-financed-buildout-of-the-largest-heavy-rare-earth-metallization-facility-outside-china-in-partnership-with-the-saskatchewan-research-council/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "begruendung": "Kurzfristig genug Geld: 116 Mio. $ Cash (30.9.), keine Finanzschulden, operativer Abfluss 23 Mio. $ in neun Monaten; kein Going-Concern-Hinweis – kein K.-o. Offene Zusagen an den Saskatchewan Research Council rund 56 Mio. $ bis 2028 → Reichweite grob 18–24 Monate (eigene Schätzung). Aktienzahl seit 9/2025 von 46,8 auf 69,97 Mio. gestiegen (+50 %). Aktienvergütung 139 Mio. $ in neun Monaten, davon rund 40 Mio. $ für Beratungsleistungen; neu: Am 25.11. erhielt die Beratungsfirma Castra Holdings (Mauritius) 300.000 Aktien für ‚Beratung‘, am 17.12. zur Hälfte sofort verkaufbar registriert (vorher schon 100.000 im September). Die 10-Q-Korrektur vom 1.12. betraf nur ein falsches Datum in den Bestätigungen, keine Zahlen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526006118/realloys424b7121526.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526005698/realloys10qa1093026.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Keine Firmennachricht zum Kurssprung: Benzinga und MarketBeat nennen keinen firmeneigenen Grund; seit dem 15.11. gab es laut MarketBeat nur drei Pflichtmeldungen (10-Q-Korrektur 1.12., Ersterklärung eines neuen Insiders Stephen duMont 8.12., Weiterverkaufsprospekt Castra 17.12.), keine Kapitalerhöhung. Analysten laut MarketBeat: Needham Kaufen/8 $ (4.12.), B. Riley Kaufen/10 $ (23.11.); eine Schätzungsreihe gibt es nicht. Leerverkäufe 13,5 Mio. Aktien = 24,2 % des Streubesitzes, 7,2 Tage zum Eindecken, steigend (30.11.) – das verstärkt Sprünge wie diesen. Short-Report von Pelican Way (29.7.) weiter ohne gefundene Antwort.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64406109/why-is-realloys-stock-rising-wednesday",
+    "https://www.marketbeat.com/instant-alerts/price-realloys-nasdaq-aloy-stock-jumps-185-should-you-buy-2026-12-23/",
+    "https://www.marketbeat.com/stocks/NASDAQ/ALOY/sec-filings/",
+    "https://www.marketbeat.com/stocks/NASDAQ/ALOY/short-interest/",
+    "https://activ8insights.com/report/aloy-pelican-way-research-07-29-26"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Grund der Bewegung: Am 21.12. schickte das Repräsentantenhaus ein Paket von Chip-Exportkontrollen mit 331:0 an den Präsidenten, China kündigte Gegenmaßnahmen an; Anleger spekulieren auf Beschränkungen bei Seltenen Erden vor dem Ende des Handelsfriedens am 10.1.2027 und auf das Pentagon-Verbot chinesischer Magnete ab 1.1.2027. MP Materials stieg am 22.12. um 11 %, Critical Metals um 9 % bzw. am 23.12. um 20 %, USA Rare Earth um 7 % – REalloys lief also im Rudel mit. Das Thema ist politisch echt, die Kursbewegung aber themengetrieben und kann ebenso schnell kippen (Einigung mit China). Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.tikr.com/blog/mp-materials-soars-11-on-rare-earth-retaliation-positioning-as-china-says-u-s-is-hurting-itself",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64406109/why-is-realloys-stock-rising-wednesday"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Kein Firmentermin in den nächsten fünf Handelstagen. Branchentermine mit Sprungrisiko in beide Richtungen: Pentagon-Magnetverbot 1.1.2027, Ende des US-China-Handelsfriedens 10.1.2027 (Verlängerung würde die Rally vermutlich umkehren). Offen ohne Datum: EXIM-Verlängerung, verbindlicher Pachtvertrag in Tooele, mögliche Kapitalerhöhung nach dem Kursanstieg. Zahlen voraussichtlich März 2027.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64406109/why-is-realloys-stock-rising-wednesday",
+    "https://www.army.mil/article/293503/army_announces_conditional_lease_awards_for_domestic_critical_mineral_processing_facilities_to_secure_defense_supply_chains"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Aktienzahl, Beratungsaktien und 10-Q-Korrektur direkt aus SEC-Dokumenten (Tier 1); Grund der Bewegung aus Benzinga und TIKR (Tier 3), übereinstimmend. Lücken: Die vollständige SEC-Meldungsliste war nicht abrufbar (nur über MarketBeat), ein von Investing.com gemeldetes Form 4 vom 19.12. konnte ich nicht öffnen, die Firmenantwort auf den Short-Report fehlt, die Analystenziele sind nur über MarketBeat belegt, Handelbarkeit in Deutschland unklar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526006118/realloys424b7121526.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526005698/realloys10qa1093026.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte Vorwürfe: Short-Report von Pelican Way (29.7.2026) zur Vorgeschichte des CEO und zu überhöhten Technikangaben; keine Widerlegung gefunden",
+  "Fallendes Messer (technisch): 50 % unter fallender 200-Tage-Linie, tiefere Tiefs; der Sprung vom 22./23.12. ist branchengetrieben und hat noch kein höheres Tief gebildet"
+ ],
+ "langfrist": "REalloys will Seltene Erden aus Kanada (Saskatchewan Research Council) und Grönland (Tanbreez-Abnahme) zu Metallen und Legierungen für US-Rüstungsmagneten verarbeiten; politisch ist das gewollt, und das Verbot chinesischer Magnete in Rüstungsgütern ab 2027 schafft Nachfrage. Belegt ist bisher nur eine kleine Anlage in Ohio mit wenigen Mio. $ Umsatz; die Metallanlage soll 2027 anlaufen, größere Projekte brauchen Hunderte Mio. $. Gegen das Modell sprechen die Governance (Stimmrechtsmehrheit des CEO, hohe Vergütung in Aktien, Aktien für Berater), die Vorwürfe des Short-Reports und viel stärker finanzierte Wettbewerber wie MP Materials.",
+ "pre_mortem": [
+  "USA und China verlängern den Handelsfrieden, die Seltene-Erden-Rally kehrt sich um, und REalloys fällt auf neue Tiefs",
+  "Kapitalerhöhung zu 1–2 $, weil Anlagen und Zusagen an den SRC das Geld aufbrauchen und EXIM nicht finanziert",
+  "Vorwürfe des Short-Reports bestätigen sich teilweise (z. B. Behördenanfrage), Vertrauen bricht weg"
+ ],
+ "bull_bedingungen": [
+  "Metallanlage läuft 2027 wie geplant an und liefert an Rüstungskunden",
+  "Verbindliche EXIM- oder Pentagon-Finanzierung",
+  "Bindender Army-Pachtvertrag in Tooele",
+  "Glaubwürdige Antwort auf den Short-Report"
+ ],
+ "gegenthese": "Mit rund 100 Mio. $ Cash ohne Schulden ist fast ein Drittel des Börsenwerts durch Geld gedeckt, die Metallanlage ist laut Firma finanziert, und ab 1.1.2027 brauchen Rüstungshersteller Magnete ohne China-Bezug. Zwei Analysten sehen 8–10 $, und bei 24 % Leerverkäufen kann eine echte Nachricht eine Eindeckungsrally auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 3,79 $ (Wochentief 20.11.) → Rally verpufft; unter 3,13 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
+  "Neue Kapitalerhöhung, ATM-Programm oder weitere Aktien für Berater → noch negativer",
+  "Kurs nähert sich 1 $ → Delisting-Risiko an der Nasdaq (K.-o.)",
+  "Positiv: verbindliche EXIM-Finanzierung, Anlauf der Metallanlage und Stellungnahme zum Short-Report → neu prüfen"
+ ],
+ "bias_check": "Ein Plus von 31 % in drei Handelstagen zieht an (Recency, Angst etwas zu verpassen). Ich habe den Auslöser gesucht und nur eine Branchenbewegung gefunden; die positiven Analystenziele stammen aus einer automatisierten Quelle. Die Beratungsaktien an eine Firma auf Mauritius sind ein Warnsignal für mögliche bezahlte Werbung, aber kein Beweis – ich habe keine Promotion-Kampagne gefunden.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 0.6,
+   "annahmen": {
+    "cash_in_12m_mio": 40,
+    "ev_mio": 20,
+    "aktien_mio": 100,
+    "verwaesserung": "+30 Mio. Aktien (Kapitalerhöhung zu sehr tiefem Kurs)",
+    "rechnung": "(20 + 40) / 100 Mio. ≈ 0,60 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Vorwürfe erhärten sich oder Finanzierung scheitert; Notfinanzierung, Delisting-Gefahr unter 1 $.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 1.35,
+   "annahmen": {
+    "cash_in_12m_mio": 60,
+    "ev_mio": 60,
+    "aktien_mio": 90,
+    "verwaesserung": "+20 Mio. Aktien",
+    "rechnung": "(60 + 60) / 90 Mio. ≈ 1,33 → 1,35 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Handelsfrieden verlängert, Rally kehrt sich um, Projekte verzögern sich, Kapitalerhöhung mit Abschlag.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 34,
+   "kursziel": 3.3,
+   "annahmen": {
+    "cash_in_12m_mio": 70,
+    "ev_mio": 210,
+    "aktien_mio": 85,
+    "verwaesserung": "+15 Mio. Aktien (Kapitalerhöhung plus Aktienvergütung)",
+    "rechnung": "(210 + 70) / 85 Mio. ≈ 3,29 → 3,30 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Metallanlage läuft langsam an, aber ohne verbindliche Großfinanzierung; Geldabfluss und Verwässerung drücken den Wert je Aktie.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 16,
+   "kursziel": 8.0,
+   "annahmen": {
+    "cash_in_12m_mio": 90,
+    "ev_mio": 600,
+    "aktien_mio": 86,
+    "verwaesserung": "+16 Mio. Aktien",
+    "rechnung": "(600 + 90) / 86 Mio. ≈ 8,02 → 8,00 $ (entspricht Needham-Ziel)",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "China schränkt Seltene Erden ein, EXIM-Kredit und Pachtvertrag werden verbindlich, Rüstungskunden unterschreiben, Leerverkäufer decken ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq, Micro Cap); Handel an deutschen Plätzen nicht geprüft, vermutlich dünn mit breitem Spread (> 1 %) – falls überhaupt, nur zu US-Handelszeiten (15:30–22:00) und mit Limit.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64406109/why-is-realloys-stock-rising-wednesday",
+   "titel": "Benzinga: Warum die REalloys-Aktie am Mittwoch steigt (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Keine Firmennachricht; die Aktie steigt mit der ganzen Seltene-Erden-Branche wegen des Chip-Exportgesetzes, des Endes des Handelsfriedens am 10.1.2027 und des Pentagon-Magnetverbots ab 1.1.2027.",
+   "gegenargument": "Die Ursachenzuordnung ist eine Deutung; Leerverkäufer-Eindeckungen könnten mitgewirkt haben."
+  },
+  {
+   "url": "https://www.tikr.com/blog/mp-materials-soars-11-on-rare-earth-retaliation-positioning-as-china-says-u-s-is-hurting-itself",
+   "titel": "TIKR: MP Materials +11 % nach Chinas Gegendrohung (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Repräsentantenhaus beschloss Chip-Exportkontrollen 331:0, China kündigte Gegenmaßnahmen an; MP +11 %, CRML +9 %, USAR +7 % – unabhängige Bestätigung der Branchenbewegung.",
+   "gegenargument": "China hat Seltene Erden noch nicht erwähnt; die Rally beruht auf Erwartungen."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-realloys-nasdaq-aloy-stock-jumps-185-should-you-buy-2026-12-23/",
+   "titel": "MarketBeat: REalloys springt 18,5 % (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 4,68 $ (Hoch 5,20 $) nach 3,95 $, 6,4 Mio. Aktien gehandelt (+234 % zum Schnitt); Needham Kaufen/8 $, B. Riley Kaufen/10 $.",
+   "gegenargument": "Automatisch erzeugt, ohne Ursache; Analystenziele nicht in Primärquelle geprüft."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526006118/realloys424b7121526.htm",
+   "titel": "REalloys 424B7: Weiterverkauf von 300.000 Beratungsaktien durch Castra Holdings (17.12.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "300.000 Aktien am 25.11. als Vergütung für Beratung an eine Firma auf Mauritius ausgegeben, 150.000 sofort verkaufbar; 69,97 Mio. Aktien ausstehend; Kurs am 17.12. 3,28 $.",
+   "gegenargument": "Mengenmäßig klein (0,4 % der Aktien); die Art der Beratung ist nicht beschrieben, eine Promotion ist nicht belegt."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526005698/realloys10qa1093026.htm",
+   "titel": "REalloys 10-Q/A zum dritten Quartal (1.12.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Korrektur eines falschen Periodendatums in den Bestätigungen von CEO und CFO; keine geänderten Zahlen; 69,67 Mio. Aktien am 30.11.",
+   "gegenargument": "Formfehler, aber Zeichen für schwache Sorgfalt in der Berichterstattung."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+   "titel": "REalloys Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "116 Mio. $ Cash, keine Finanzschulden, 1,9 Mio. $ Umsatz und 174 Mio. $ Verlust in neun Monaten (139 Mio. $ Aktienvergütung); SRC-Zusagen 56 Mio. $; CEO mit Stimmrechtsmehrheit.",
+   "gegenargument": "Stand 30.9.; der Cash-Bestand reicht noch länger als ein Jahr."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ALOY/sec-filings/",
+   "titel": "MarketBeat: Liste der SEC-Meldungen von REalloys (abgerufen 24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Seit 15.11. nur 10-Q/A (1.12.), Form 3 eines neuen Insiders (8.12.) und 424B7 (17.12.) – keine Kapitalerhöhung.",
+   "gegenargument": "Sekundärliste; ein von Investing.com gemeldetes Form 4 vom 19.12. taucht dort nicht auf – Liste womöglich unvollständig."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ALOY/short-interest/",
+   "titel": "MarketBeat: REalloys Short Interest (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "13,46 Mio. Aktien leerverkauft (24,2 % des Streubesitzes), 7,2 Tage zum Eindecken, +5 % zum Vormonat.",
+   "gegenargument": "Hohe Leerverkaufsquote kann Kurssprünge nach oben verstärken – wie am 22./23.12."
+  },
+  {
+   "url": "https://realloys.com/realloys-press-release/realloys-nasdaq-aloy-announces-fully-financed-buildout-of-the-largest-heavy-rare-earth-metallization-facility-outside-china-in-partnership-with-the-saskatchewan-research-council/",
+   "titel": "REalloys: Vollständig finanzierter Bau der Metallanlage mit dem SRC (11.3.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Anlage für rund 30 t Dysprosium und 15 t Terbium im Jahr, Kosten rund 40 Mio. $, Betrieb ab Anfang bis Mitte 2027; finanziert aus einer Aktienplatzierung über 50 Mio. $.",
+   "gegenargument": "Neun Monate alt, eigennützig; ‚finanziert‘ hieß neue Aktien."
+  },
+  {
+   "url": "https://www.army.mil/article/293503/army_announces_conditional_lease_awards_for_domestic_critical_mineral_processing_facilities_to_secure_defense_supply_chains",
+   "titel": "US Army: Bedingte Pachtzusagen für Rohstoffanlagen auf Stützpunkten (25.6.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "REalloys erhält eine bedingte Zusage für Flächen in Tooele (Utah); die Firmen tragen alle Kosten, Betrieb frühestens 2028.",
+   "gegenargument": "Bedingte Flächenzusage, kein Auftrag und kein Geld."
+  },
+  {
+   "url": "https://activ8insights.com/report/aloy-pelican-way-research-07-29-26",
+   "titel": "Activ8 Insights: Zusammenfassung des Short-Reports von Pelican Way (29.7.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Vorwürfe zur Vorgeschichte von CEO und Großaktionär, Hauptprojekt fast wertlos, Magnet-Leistungsangaben unrealistisch, Kapitalbedarf über 400 Mio. $.",
+   "gegenargument": "Leerverkäufer mit eigenem Interesse; nur als Warnsignal verwendet."
+  }
+ ],
+ "negativ_suche": [
+  "REalloys short seller OR lawsuit OR dilution OR promotion ALOY December 2026 (24.12.) – nur Short-Report Pelican Way (Juli) und Weiterverkaufsprospekt Beratungsaktien",
+  "REalloys 8-K December 2026 offering OR registered direct OR at-the-market OR warrants (24.12.) – keine neue Kapitalerhöhung gefunden",
+  "REalloys Pelican Way short report response (24.12.) – keine Firmenantwort gefunden",
+  "REalloys 10-Q/A amendment December 1 2026 restatement (24.12.) – nur Formfehler in den Bestätigungen"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Die bedingte Pachtzusage der Army für Tooele ist belegt (army.mil), aber unverbindlich; die Army zahlt nichts, Betrieb frühestens 2028. Das Verbot chinesischer Seltener Erden in Rüstungsgütern ab 2027 wird in der Presse als Grund der aktuellen Branchenrally genannt (Benzinga), ich habe die Vorschrift selbst nicht gelesen. Dass gerade REalloys daraus Umsatz macht, belegt keine Quelle; der Kurssprung im Dezember war eine Bewegung aller Seltene-Erden-Werte ohne Firmennachricht."
+ },
+ "datenluecken": [
+  "Vollständige SEC-Meldungsliste (EDGAR-Übersicht und data.sec.gov nicht abrufbar)",
+  "Inhalt des laut Investing.com am 19.12. gemeldeten Form 4",
+  "Wer ist Stephen duMont (Form 3 vom 8.12.) und welche Rolle hat er",
+  "Firmenantwort auf den Short-Report",
+  "Cash zum 31.12. und Kapitalbedarf bis 2028",
+  "Analystenschätzungen (nur Ziele über MarketBeat)",
+  "Handelbarkeit und Spread in Deutschland"
+ ],
+ "selbstkritik": "Den Grund der Kursbewegung belegen zwei Tier-3-Quellen übereinstimmend; eine bezahlte Werbekampagne habe ich nicht gefunden, aber auch nicht ausschließen können. Den Short-Report kenne ich nur aus einer Zusammenfassung. Die Szenarien sind grobe Schätzungen für ein Unternehmen ohne nennenswerten Umsatz; gegenüber der Vorprüfung habe ich Base und Bull leicht angehoben, weil die Metallanlage 2027 anlaufen soll und zwei Analysten 8–10 $ sehen."
+}

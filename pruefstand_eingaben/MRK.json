@@ -1,0 +1,260 @@
+{
+ "symbol": "MRK",
+ "risikoklasse": "qualitaet",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht jetzt kaufen, höchstens klein: Das KGV von 139 ist ein Buchungseffekt (bereinigt rund 15-fach Gewinn 2027), aber die Aktie ist 2026 um gut 30 % gestiegen, die Gewinnschätzungen für 2027 sinken und Keytruda verliert ab Ende 2028 den Patentschutz.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "max": 15,
+   "begruendung": "Schluss 23.12.: 137,88 $, 5,0 % über der steigenden 200-Tage-Linie (131,36 $, Steigung +1,7 %), aber unter der 50-Tage-Linie (142,65 $). Tages- und Wochentiefs fallen (Wochen: 145,27 → 133,72 $; Tage: 141,10 → 134,27 $). Drei Monate −3,6 % (5,3 Prozentpunkte schwächer als der Sektor), sechs Monate +21,8 % (4,2 Punkte besser). Schwankung 30,2 % im Jahr, im Rahmen des Mittels. Langfristtrend intakt, kurzfristig Konsolidierung nach der starken Rally.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "max": 20,
+   "begruendung": "Das Dashboard-KGV 139 ist verzerrt: Der bereinigte Gewinn 2026 (Prognose 2,77–2,82 $) enthält Einmalbelastungen für gekaufte Forschung von rund 6,05 $ je Aktie (Cidara 3,62 $, Terns 2,31 $, SciBrunch 0,12 $; 8-K 29.10.), ohne sie läge er bei rund 8,85 $ (eigene Rechnung). Konsens 2027 laut Zacks 9,06–9,12 $ → KGV rund 15 auf 2027, über dem eigenen 5-Jahres-Mittel (13,2–13,5) und knapp unter der Branche (19,2–19,4). Für einen Konzern, dessen Hauptprodukt (über 55 % des Pharmaumsatzes) ab Dezember 2028 Biosimilars bekommt, ist das kein Schnäppchen; RBC hält schon 150 $ für ‚beispiellos‘ für einen Wert vor dem Patentablauf. Nettoverschuldung 46,8 Mrd. $ (30.6., rund 19 $ je Aktie), seither durch Zukäufe vermutlich höher.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+    "https://zacks.com/stock/news/3026162/mrk-s-2027-outlook-challenging-long-term-prospects-promising",
+    "https://journalarta.com/en/2026/12/11/merck-shares-rise-2026-keytruda-patent-risk/",
+    "https://stocktwits.com/news-articles/markets/equity/merck-s-cancer-vaccine-trial-results-surpassed-expectations-so-why-did-rbc-downgrade-mrk-stock/cZYIq1ARJZ3?.tsrc=rss",
+    "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "max": 20,
+   "begruendung": "Q3 2026: Umsatz 18,1 Mrd. $ (+5 %), Keytruda inkl. Qlex 8,6 Mrd. $ (+6 %, davon 0,83 Mrd. $ Qlex), Gardasil +14 %, Winrevair 0,69 Mrd. $ (+93 %); bereinigtes EPS 2,49 $ (−3 %). Free Cashflow 16,1 Mrd. $ in zwölf Monaten bis Juni (sec-api-Auswertung des 10-Q). Aber: Nettoverschuldung 46,8 Mrd. $ (30.6.) nach Verona, Cidara und Terns kaum unter dem Dreifachen des Jahres-Cashflows; Klumpenrisiko Keytruda; Gardasil in China seit 2025 praktisch null (2024 noch 3,5 Mrd. $). Rückkäufe rund 3 Mrd. $ 2026, Aktienzahl rund 2,48 Mrd. (verwässert, Prognose). Umbaukosten 530 Mio. $ in neun Monaten.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+    "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Prognose 2026 am 29.10. angehoben (Umsatz 66,8–67,3 Mrd. $, bereinigtes EPS 2,77–2,82 $). Für 2027 sinken die Schätzungen jedoch: Zacks-Konsens 9,44 → 9,12 $ binnen sieben Tagen bzw. 9,27 → 9,06 $ in 60 Tagen (laut Journalarta, Zahlen von Zacks). Grund: Merck erwartet 2027 über 2 Mrd. $ Umsatzverlust durch Generika (Bridion, Januvia, Adempas), Ende eines CDC-Sondereffekts bei Gardasil (~250 Mio. $) und höhere Kosten. Positiv: Sieg gegen Halozyme vor dem US-Patentamt und in Deutschland (20.11.), eine niederländische Verfügung blockiert Keytruda Qlex aber weiter in acht europäischen Märkten. RBC stufte im August auf ‚Sector Perform‘ ab (Ziel 150 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+    "https://zacks.com/stock/news/3026162/mrk-s-2027-outlook-challenging-long-term-prospects-promising",
+    "https://journalarta.com/en/2026/12/11/merck-shares-rise-2026-keytruda-patent-risk/",
+    "https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight",
+    "https://stocktwits.com/news-articles/markets/equity/merck-s-cancer-vaccine-trial-results-surpassed-expectations-so-why-did-rbc-downgrade-mrk-stock/cZYIq1ARJZ3?.tsrc=rss"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Merck hat im Dezember 2025 ein dreijähriges Preisabkommen (Most Favored Nation) mit der US-Regierung geschlossen, im Gegenzug sind Zölle nach Section 232 drei Jahre aufgeschoben. Dagegen: Keytruda wird voraussichtlich 2027 für die Medicare-Preisfestsetzung ausgewählt (Preise ab 2029). Pharma war 2026 ein gesuchter ‚sicherer Hafen‘ – Merck +31,7 % in einem Jahr; ein Teil des Laufs ist Sektor-Rotation. US-Zinsen: Kerninflation 3,4 % (PCE November) stützt Zinserhöhungswetten, was hoch bewertete Defensivwerte weniger trifft. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis",
+    "https://www.trefis.com/stock/mrk/articles/634901/what-could-derail-merck-stock-s-big-run/2026-12-15"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Jahreszahlen und erste Prognose 2027 voraussichtlich Anfang Februar (Vorjahr 3.2.2026, Termin 2027 nicht bestätigt), also über fünf Handelstage entfernt. Die Prognose 2027 ist der kritische Punkt (Generika, Gardasil, Kosten). Weitere Termine: FDA-Entscheidung Enflonsia 22.3.2027, Sac-TMT (Gebärmutterkrebs) bis 15.6.2027 – beide nicht kursentscheidend. Patentstreit mit Halozyme läuft weiter.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+    "https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Quartalszahlen und Prognose aus dem 8-K (Tier 1), Patentdaten und Schulden aus einer Auswertung des 10-Q (sec-api, Stand 30.6.; Q3-Bilanz nicht gelesen). Gewinnschätzungen 2027 nur über Zacks und einen Zweitverwerter (Tier 3/4), aber in zwei Quellen übereinstimmend fallend. Lücke: Nettoverschuldung zum 30.9. nach Cidara/Terns; stockanalysis-Prognoseseite gesperrt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+    "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis",
+    "https://zacks.com/stock/news/3026162/mrk-s-2027-outlook-challenging-long-term-prospects-promising"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Merck lebt heute zu über der Hälfte des Pharmaumsatzes von Keytruda, dessen wichtigstes US-Patent im Dezember 2028 ausläuft; ab 2029 greift zusätzlich die Medicare-Preisfestsetzung. Die Antwort sind die unter die Haut gespritzte Keytruda Qlex (US-Patent bis 2031), Winrevair, der Cholesterinsenker Enlicitide, die Krebsimpfung mit Moderna und Zukäufe (Verona, Cidara, Terns). Der Burggraben wird schmaler, die Ersatzprodukte sind noch klein. Merck selbst rechnet nur mit einer ‚flachen Delle‘ nach dem Patentablauf; SocGen hatte früher einen Gewinnrückgang von bis zu 50 % zwischen 2028 und 2032 für möglich gehalten (älter, nur als Größenordnung).",
+ "pre_mortem": [
+  "Prognose 2027 im Februar liegt deutlich unter dem Konsens (Generika, Gardasil, steigende Kosten); der Markt preist den Keytruda-Patentablauf früher ein und das KGV fällt auf 11–12",
+  "Halozyme gewinnt in Europa oder den USA und bremst die Umstellung auf Keytruda Qlex",
+  "Sektor-Rotation aus Pharma zurück in Wachstumswerte nimmt die Bewertungsprämie von 2026 wieder weg"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 mit Gewinn je Aktie über 9,30 $",
+  "Schnelle Umstellung auf Keytruda Qlex und Ende des Halozyme-Streits",
+  "Positive Phase-3-Daten (Enlicitide, Krebsimpfung, Sac-TMT) und Zulassungen 2027"
+ ],
+ "gegenthese": "Merck verdient bereinigt rund 9 $ je Aktie, erzeugt über 16 Mrd. $ freien Cashflow und kostet nur das 15-Fache des Gewinns 2027; die Pipeline (Winrevair, Enlicitide, Krebsimpfung, Qlex) ist breiter als bei früheren Patentklippen. Das Unternehmen hat seine Prognose 2026 zweimal angehoben und die Patentfrage ist seit Jahren bekannt.",
+ "kill_kriterien": [
+  "Schlusskurs unter 131 $ (200-Tage-Linie, 131,36 $) und unter dem 60-Tage-Tief 132,81 $",
+  "Prognose 2027 mit bereinigtem EPS unter 8,70 $ (eigene Schwelle, rund 4 % unter Konsens)",
+  "Negatives Urteil im Halozyme-Streit in den USA mit Verkaufsstopp für Keytruda Qlex",
+  "Positiv-Kipp: Schlusskurs über 150,36 $ (60-Tage-Hoch) bei steigenden Schätzungen → neu prüfen"
+ ],
+ "bias_check": "Das extreme KGV von 139 verleitet zur Annahme ‚überteuert‘ – das ist falsch, bereinigt ist Merck günstiger als die Branche. Umgekehrt verführt die starke Jahresperformance (+31,7 %) zu Recency-Optimismus. Der Patentablauf ist seit Jahren bekannt; ich habe ihn nicht doppelt bestraft, aber das höhere KGV gegenüber dem eigenen 5-Jahres-Mittel als Warnung gewertet.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Merck: Q4- und Jahreszahlen 2026 mit Prognose 2027 – Termin geschätzt (Vorjahr 3.2.2026), nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 97.75,
+   "annahmen": {
+    "eps_2027": 8.5,
+    "multiple": "KGV 11,5 (Abschlag wie vor früheren Patentklippen)",
+    "umsatz_wachstum": "0 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "46,8 Mrd. $ (30.6.), im KGV-Ansatz nicht gesondert abgezogen",
+    "rechnung": "8,50 × 11,5 = 97,75 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Schwache Prognose 2027, Halozyme-Rückschlag bei Qlex und Rotation aus Pharma; der Markt bewertet den Patentablauf 2028 voll.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 135.0,
+   "annahmen": {
+    "eps_2027": 9.0,
+    "multiple": "KGV 15 (heute rund 15 auf Konsens 2027)",
+    "umsatz_wachstum": "+2 bis +3 % (‚moderates Wachstum‘ laut Merck)",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "46,8 Mrd. $, im KGV-Ansatz nicht gesondert abgezogen",
+    "rechnung": "9,00 × 15 = 135,00 $",
+    "hinweis": "Konsens 2027 laut Zacks 9,06–9,12 $ (fallend); KGV 139 im Dashboard durch Einmalaufwand für gekaufte Forschung verzerrt",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Prognose 2027 im Rahmen des Konsens, Qlex-Umstellung schreitet voran, Pipeline ohne große Überraschung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 175.75,
+   "annahmen": {
+    "eps_2027": 9.5,
+    "multiple": "KGV 18,5 (nahe Branchenschnitt)",
+    "umsatz_wachstum": "+5 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "9,50 × 18,5 = 175,75 $",
+    "eurusd": 1.0687
+   },
+   "ausloeser": "Prognose über Konsens, positive Phase-3-Daten und Zulassungen; Markt glaubt an eine nur flache Delle nach 2028.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm",
+   "titel": "Merck: Third-Quarter 2026 Financial Results (8-K, 29.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +5 %, Keytruda +6 %, bereinigtes EPS 2,49 $; Prognose 2026 angehoben auf 2,77–2,82 $ inkl. rund 6 $ Einmalaufwand für Cidara, Terns und SciBrunch.",
+   "gegenargument": "Bereinigtes EPS im Quartal −3 %; die Anhebung betrifft 2026, nicht das schwierigere Jahr 2027."
+  },
+  {
+   "url": "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis",
+   "titel": "sec-api.io: Merck Q3 2026 SEC-Filing-Analyse (31.10.2026; Bilanz Stand 30.6.)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Schulden 53,9 Mrd. $, Kasse 7,1 Mrd. $; Keytruda-Hauptpatent USA bis Dezember 2028, Qlex bis 2031; Medicare-Preisfestsetzung ab 2029; Gardasil China praktisch null; MFN-Abkommen mit Zollaufschub.",
+   "gegenargument": "Automatische Auswertung des Halbjahres-10-Q, Bilanz nach den Zukäufen in H2 nicht enthalten."
+  },
+  {
+   "url": "https://zacks.com/stock/news/3026162/mrk-s-2027-outlook-challenging-long-term-prospects-promising",
+   "titel": "Zacks: MRK's 2027 Outlook Challenging, Long-Term Prospects Promising (Nov./Dez. 2026, undatiert)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "2027: über 2 Mrd. $ Generika-Verlust, Gardasil-Gegenwind, Kosten steigen; Konsens 2027 von 9,44 auf 9,12 $ gesenkt; Forward-KGV 17,9 über dem 5-Jahres-Mittel 13,2.",
+   "gegenargument": "Ohne Datum; Zacks hat ein eigenes Rating-Geschäft, die Revisionen sind aber nachvollziehbar aus Mercks eigener Vorschau."
+  },
+  {
+   "url": "https://journalarta.com/en/2026/12/11/merck-shares-rise-2026-keytruda-patent-risk/",
+   "titel": "Journalarta: Merck shares rise nearly 32,5 % as Keytruda risks loom (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Keytruda über 55 % des Pharmaumsatzes; Konsens 2027 in 60 Tagen von 9,27 auf 9,06 $ gesenkt; Forward-KGV 16 vs. 5-Jahres-Mittel 13,5.",
+   "gegenargument": "Unbekannte Seite, offenbar Zweitverwertung von Zacks; nur als Bestätigung der Abwärtsrevision genutzt (Warnsignal)."
+  },
+  {
+   "url": "https://www.trefis.com/stock/mrk/articles/634901/what-could-derail-merck-stock-s-big-run/2026-12-15",
+   "titel": "Trefis: What Could Derail Merck Stock's Big Run? (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs-Umsatz-Verhältnis stieg in einem Jahr von 3,3 auf 5,3 bei nur 5 % Umsatzwachstum; 2027 Keytruda-Wachstum flacher, über 2 Mrd. $ Generika-Verlust.",
+   "gegenargument": "Kurs-Umsatz ignoriert die hohe Marge; der Anstieg kam aus einem sehr tiefen Ausgangsniveau (−43 % bis Mai 2025)."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/merck-s-cancer-vaccine-trial-results-surpassed-expectations-so-why-did-rbc-downgrade-mrk-stock/cZYIq1ARJZ3?.tsrc=rss",
+   "titel": "Stocktwits: Warum RBC Merck trotz guter Krebsimpfungs-Daten abstuft (20.8.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "RBC auf ‚Sector Perform‘, Ziel 150 $: Bewertung zu hoch für einen Konzern zwei Jahre vor dem Patentablauf.",
+   "gegenargument": "Vier Monate alt; Aktie seitdem nur leicht tiefer – nur als Warnsignal gewertet."
+  },
+  {
+   "url": "https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight",
+   "titel": "FiercePharma: Merck scores US, German wins over Halozyme in Keytruda Qlex patent fight (20.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "US-Patentamt erklärt zwei Halozyme-Patente für ungültig (14 von 14 Verfahren gewonnen), deutsche Verfügung aufgehoben; niederländische Verfügung gilt weiter in acht Märkten.",
+   "gegenargument": "Berufung möglich, Halozyme kündigt neue Klage in Deutschland an."
+  }
+ ],
+ "negativ_suche": [
+  "Merck MRK 2027 EPS consensus Keytruda loss of exclusivity 2028 analyst downgrade December 2026 (24.12.; Schätzungen 2027 sinken, RBC-Abstufung August, SocGen-Treffer von 2023 verworfen)",
+  "Merck Keytruda Halozyme Qlex lawsuit injunction Gardasil lawsuit 2026 (24.12.; Halozyme-Streit teils gewonnen, Verfügung in acht EU-Märkten offen)",
+  "Merck 2026 GAAP loss charge acquisition IPR&D (24.12.; Verlust in Q2, niedriges GAAP-KGV durch Einmalaufwand Cidara/Terns erklärt)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende rund 0,85 $ (laut sec-api-Auswertung), also rund 3,40 $ im Jahr bzw. rund 2,5 % Rendite (eigene Rechnung). US-Quellensteuer 15 % bei W-8BEN, anrechenbar. Nicht in den Szenarien enthalten.",
+  "quelle": "https://sec-api.io/insights/merck-co-mrk-q3-2026-earnings-sec-filing-analysis"
+ },
+ "selbstkritik": "Erstprüfung. Das KGV von 139 konnte ich sauber auf Einmalaufwand für gekaufte Forschung zurückführen; der Bewertungsanker (Konsens 2027 rund 9,1 $) stammt aber nur aus Zacks und einer Zweitverwertung. Die Nettoverschuldung ist vom 30.6. – nach den H2-Zukäufen dürfte sie höher sein. Den Q3-10-Q selbst habe ich nicht gelesen.",
+ "handelbarkeit": "Xetra, Tradegate und L&S handelbar (auch als MSD bekannt); Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "12–24 Monate (Schätzung)",
+ "datenluecken": [
+  "Nettoverschuldung zum 30.9.2026 (nach Cidara/Terns)",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Short-Interest",
+  "Aktuelle Analystenkursziele (Dezember)"
+ ]
+}

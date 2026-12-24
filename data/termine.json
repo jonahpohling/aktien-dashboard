@@ -1,44 +1,14 @@
 {
  "rows": [
   {
-   "datum": "2026-12-22",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "FDA-Entscheidung: Gilead/Arcellx-Zelltherapie Anito-cel (Multiples Myelom) – zugelassen als Zenddmya",
-   "symbol": "GILD",
-   "hinweis": "Die FDA hat die Therapie bereits am 22.12., einen Tag vor Fristende, beschleunigt zugelassen (Handelsname Zenddmya).",
-   "quelle_titel": "Investing.com/Reuters: US FDA approves Gilead's blood cancer cell therapy (22.12.2026)",
-   "quelle_url": "https://investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215"
-  },
-  {
-   "datum": "2026-12-22",
-   "zeit": "16:00",
-   "typ": "Konjunktur",
-   "titel": "USA: Verbrauchervertrauen für Dezember",
-   "symbol": "",
-   "hinweis": "Stimmung der US-Verbraucher vor Weihnachten.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU/21. bis 27. Dezember (52. KW)",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-21-bis-27-dezember-52-kw-16113938"
-  },
-  {
-   "datum": "2026-12-23",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA: Unterschrift von Präsident Trump unter das Chip-Exportgesetz (Export Controls Modernization Act) erwartet",
-   "symbol": "NVDA",
-   "hinweis": "Voraussichtlich; Senat und Repräsentantenhaus (331:0) haben das Gesetz am 20./21.12. verabschiedet, ein Termin für die Unterschrift ist nicht bekannt.",
-   "quelle_titel": "Yahoo Finance: House unanimously passes export control legislation, bill heads to Trump's desk",
-   "quelle_url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
-  },
-  {
    "datum": "2026-12-23",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: PCE-Preisindex für November",
    "symbol": "",
-   "hinweis": "Das von der Fed bevorzugte Inflationsmaß; nach der CPI-Rate von 3,7 % besonders beachtet.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU – Termine bis 24. Dezember 2026",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-24-dezember-2026-16112510"
+   "hinweis": "Ergebnis: Die Kernrate stieg auf 3,4 % zum Vorjahr, den höchsten Wert seit November 2023; das stützt Wetten auf eine Fed-Zinserhöhung im Januar.",
+   "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
+   "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
    "datum": "2026-12-23",
@@ -49,6 +19,16 @@
    "hinweis": "Erscheint zeitgleich mit den Konsum- und Inflationsdaten.",
    "quelle_titel": "finanzen.net: WOCHENVORSCHAU/21. bis 27. Dezember (52. KW)",
    "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-21-bis-27-dezember-52-kw-16113938"
+  },
+  {
+   "datum": "2026-12-24",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "USA: Unterschrift von Präsident Trump unter das Chip-Exportgesetz (Export Controls Modernization Act) erwartet",
+   "symbol": "NVDA",
+   "hinweis": "Voraussichtlich; nach dem Beschluss im Kongress (Repräsentantenhaus 331:0) stand die Unterschrift am 23.12. noch aus und belastete Chipwerte.",
+   "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
+   "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
    "datum": "2026-12-24",
@@ -186,9 +166,9 @@
    "typ": "Quartalszahlen",
    "titel": "TSMC: Zahlen zum 4. Quartal 2026",
    "symbol": "TSM",
-   "hinweis": "Voraussichtlich; Termin und Uhrzeit sind von TSMC noch nicht bestätigt.",
-   "quelle_titel": "days.to: When is TSMC Earnings Q4 2026?",
-   "quelle_url": "https://days.to/when-is/tsmc-earnings"
+   "hinweis": "Voraussichtlich; TSMC hat Termin und Uhrzeit noch nicht bestätigt, der Kalender von bullstory nennt den 13.1. vor US-Börsenbeginn.",
+   "quelle_titel": "bullstory: TSMC Q4 2026 earnings release",
+   "quelle_url": "https://bullstory.io/en/stocks/tsm/earnings/2026-q4"
   },
   {
    "datum": "2027-01-14",
@@ -236,15 +216,15 @@
    "typ": "Notenbank",
    "titel": "USA: Zinsentscheid der Fed (Sitzung 26.–27.1.)",
    "symbol": "",
-   "hinweis": "Laut Reuters preist der Markt eine Erhöhung mit rund 83 % ein (Stand 21.12.); Uhrzeit: übliche Veröffentlichung um 14:00 Uhr New York.",
-   "quelle_titel": "Investing.com/Reuters: Shares rise in Asia, inflation and Nvidia remain a risk",
-   "quelle_url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374"
+   "hinweis": "Nach zwei Zinserhöhungen seit September und einer Kern-PCE-Inflation von 3,4 % (höchster Wert seit November 2023) rechnet der Markt mit einer weiteren Erhöhung.",
+   "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
+   "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "23.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "24.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }
