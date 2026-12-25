@@ -1,26 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-23",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: PCE-Preisindex für November",
-   "symbol": "",
-   "hinweis": "Ergebnis: Die Kernrate stieg auf 3,4 % zum Vorjahr, den höchsten Wert seit November 2023; das stützt Wetten auf eine Fed-Zinserhöhung im Januar.",
-   "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
-   "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-  },
-  {
-   "datum": "2026-12-23",
-   "zeit": "14:30",
-   "typ": "Konjunktur",
-   "titel": "USA: BIP 3. Quartal (3. Veröffentlichung) und Aufträge für langlebige Güter",
-   "symbol": "",
-   "hinweis": "Erscheint zeitgleich mit den Konsum- und Inflationsdaten.",
-   "quelle_titel": "finanzen.net: WOCHENVORSCHAU/21. bis 27. Dezember (52. KW)",
-   "quelle_url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-21-bis-27-dezember-52-kw-16113938"
-  },
-  {
    "datum": "2026-12-24",
    "zeit": "",
    "typ": "Politik",
@@ -49,6 +29,16 @@
    "hinweis": "PDUFA-Termin laut FDA-Kalender von BiopharmaWatch; kein beobachteter Wert, aber Signal für Zulassungen am Jahresende.",
    "quelle_titel": "BiopharmaWatch: FDA Calendar Q1 2027 – key PDUFA dates",
    "quelle_url": "https://www.biopharmawatch.com/blog/fda-calendar-q1-2027-key-pdufa-dates-upcoming-approvals"
+  },
+  {
+   "datum": "2026-12-27",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "SpaceX: Falcon-9-Start der geheimen Space-Force-Mission USSF-494 von Vandenberg",
+   "symbol": "SPCX",
+   "hinweis": "Start laut Bericht für Sonntag, 27.12. (US-Westküstenzeit) geplant, Ersatztermin 28.12.; Booster soll auf einem Drohnenschiff landen",
+   "quelle_titel": "TradingKey: Falcon 9 to Launch US Space Force Mission After Christmas",
+   "quelle_url": "https://tradingkey.com/analysis/stocks/us-stocks/262361088-falcon-christmas-space-spacex-spcx-ussf-starlink-tradingkey"
   },
   {
    "datum": "2026-12-30",
@@ -224,7 +214,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "24.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "25.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

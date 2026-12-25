@@ -1,0 +1,358 @@
+{
+ "symbol": "CHKP",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt eher nicht nachkaufen: Check Point verdient sehr gut und kauft massiv eigene Aktien zurück, doch der Kurs ist seit dem Tief im Mai um rund 65 % gestiegen, vor allem weil die ganze Cybersecurity-Branche gefragt ist – der Umsatz stagniert, der Jahresausblick wurde 2026 dreimal gesenkt, und die entscheidenden Zahlen mit dem Ausblick 2027 kommen voraussichtlich Mitte Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 185,56 $, 32,9 % über der steigenden 200-Tage-Linie (139,66 $, Steigung +0,59 %) und 16,6 % über der 50-Tage-Linie (159,20 $); 50-Tage- über 200-Tage-Linie, höhere Tiefs in Tages- (143,96 → 162,77 → 165,20 $) und Wochenschlüssen (127,13 → 130,35 → 144,17 $). 3 Monate +41,4 %, 6 Monate +51,7 %, relativ zum Sektor +24,9 bzw. −0,4 Prozentpunkte. Volatilität 38,9 % p. a. (1-Jahres-Mittel 40,7 %). Abzüge: Der Abstand von 33 % zur 200-Tage-Linie ist überdehnt; allein in der Woche bis 23.12. +12 % (GuruFocus). Direkt darüber liegen Widerstände bei 192,67 $ (Wochenhoch Jan. 2026) und am 52-Wochen-Hoch (Dashboard 199,90 $, Pressequellen 195,41 $).",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://www.gurufocus.com/news/9269577/check-point-chkp-jumps-35-gf-score-95100"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Firmenprognose 2026 (2.11.): bereinigter Gewinn je Aktie 10,25–10,37 $, bereinigter freier Cashflow 1,136–1,166 Mrd. $. Beim Kurs 185,56 $ ergibt das ein bereinigtes KGV von rund 18 (GAAP-KGV 22,2 laut Dashboard, 5-Jahres-Median laut GuruFocus 20,8), Forward-KGV 17,3. Börsenwert 18,95 Mrd. $ minus Nettoliquidität von rund 2,1 Mrd. $ (4,12 Mrd. $ Barmittel minus 2,0 Mrd. $ Wandelanleihe, eigene Rechnung) ≈ 16,8 Mrd. $ Unternehmenswert, also etwa 14,6-mal freier Cashflow (Rendite ~6,9 %). Der Sektor-Median im Dashboard (KGV 89, Forward 57) ist kein fairer Vergleich, weil Check Point kaum wächst. Rückrechnung: Der heutige Kurs ist mit ~4–5 % Gewinnwachstum pro Jahr (vor allem durch Rückkäufe) und einem Endmultiple von ~17 vereinbar – das ist erreichbar, lässt aber keinen Puffer. Der Anstieg von 112 $ auf 186 $ ist fast vollständig eine Neubewertung (KGV von ~11 auf ~18), nicht Gewinnwachstum. Der Kurs liegt über dem Konsens-Kursziel von 160,19 $ (MarketBeat-Daten, 21.12.); Simply Wall St schätzt den Konsens-Fair-Value auf ~157 $.",
+   "quellen": [
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+    "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+    "https://www.defenseworld.net/2026/12/21/check-point-software-technologies-ltd-chkp-shares-sold-by-raymond-james-financial-inc.html",
+    "https://www.gurufocus.com/news/9269577/check-point-chkp-jumps-35-gf-score-95100",
+    "https://www.webull.com/news/16089221786092544",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "Stärken (Q3, Primärquelle): bereinigte operative Marge 37 %, bereinigter freier Cashflow 258 Mio. $ (38 % vom Umsatz), Barmittel 4,12 Mrd. $; Rückkäufe ~9 Mio. Aktien in zwölf Monaten (~1,4 Mrd. $), Q3 2,5 Mio. Aktien zu durchschnittlich rund 132 $ – also weit unter dem heutigen Kurs gekauft; die verwässerte Aktienzahl soll im Q4 um weitere ~2 Mio. sinken. Die 0-%-Wandelanleihe (Fälligkeit Dez. 2030) wandelt erst ab ~243,65 $, Capped Calls sichern bis ~334 $ ab → keine Verwässerung in den Szenarien. Schwächen: Umsatz Q3 −1 % (670 Mio. $), Produkte/Lizenzen −19 % (105,5 Mio. $), Wartung/Service −7 %, berechnete Billings −5 %; Wachstum kommt nur aus Abos (+11 %, 339 Mio. $). Die Dashboard-Angabe von +2,7 % Umsatzwachstum ist zu hoch: Prognose 2026 2,732–2,782 Mrd. $ gegenüber 2,725 Mrd. $ in 2025 = +0,3 bis +2,1 %. Bruttomarge durch Speicherkosten auf ~87 % gedrückt, Belastung soll 2027 anhalten.",
+   "quellen": [
+    "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+    "https://www.checkpoint.com/press-releases/check-point-software-announces-pricing-of-upsized-private-offering-of-1-75-billion-of-0-00-convertible-senior-notes-due-2030/",
+    "https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/",
+    "https://www.securities.io/check-point-q3-revenue-falls-1-as-security-subscriptions-climb-11/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Gemischt. Negativ: Umsatzprognose 2026 dreimal gesenkt (Feb. 2,83–2,95 Mrd. $ → 2,77–2,85 → 2,732–2,782 Mrd. $), EPS-Mittelwert von 10,45 auf 10,31 $ (2.11.); CEO: Erholung dauert länger als erwartet, große Erneuerungsaufträge rutschen nach 2027. Insider verkauften (Direktor Shavit 15.000 Aktien am 4.12. zu 179,68 $, 10b5-1-Plan; 16 Mio. $ in zwölf Monaten, keine Käufe). Positiv, aber dem Kurs hinterherlaufend: Truist 150 → 200 $ (Kaufen, 10.12.), JPMorgan 155 → 183 $ (Neutral, 16.12.), Wiederaufnahme mit Kaufen/200 $ (18.12., Haus nicht genannt), Jefferies auf 215 $ und Wells Fargo auf 165 $ (nur Schlagzeilen gesehen). Konsens: 10 Kaufen / 19 Halten. Eine Kanzlei-‚Untersuchung‘ nach dem Kurssturz vom 30.4. (−19,6 %) ist eine Werbe-Mitteilung ohne eingereichte Klage. Leerverkaufsquote nicht geprüft.",
+   "quellen": [
+    "https://finviz.com/news/413362/check-point-matches-consensus-but-misses-the-whisper-as-q4-rebound-slips-and-guidance-is-cut-again",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+    "https://www.defenseworld.net/2026/12/21/check-point-software-technologies-ltd-chkp-shares-sold-by-raymond-james-financial-inc.html",
+    "https://www.gurufocus.com/news/9269577/check-point-chkp-jumps-35-gf-score-95100",
+    "https://www.gurufocus.com/news/9264328/chkp-resumes-coverage-at-buy-200-target-on-ai-security",
+    "https://www.wboc.com/online_features/press_releases/securities-fraud-investigation-into-check-point-software-technologies-ltd-chkp-continues-shareholders-who-lost-money/article_bf0b7576-17f1-53d2-9fe4-f69bd3c7b1f2.html"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Haupttreiber des Anstiegs ist die Branche, nicht die Firma: am 3.12. +6,4 % nach NSA-Warnung zu KI-Risiken für Verschlüsselung (Branchenrally, Palo Alto/CrowdStrike je ~+13 %), am 18.12. +4,1 % in einer weiteren Cybersecurity-Rally, dazu Übernahmefantasie nach CrowdStrike/Zscaler (43,9 Mrd. $) und Analysten-These ‚Konsolidierung auf große Plattformen‘. Das Dashboard meldet Sektorstimmung positiv – das Thema ist inzwischen voll und kann schnell drehen (Hinweis im Sektortext: solche Sprünge lagen drei Monate später oft tiefer). Israel: Sitz und große Teile von F&E in Israel; der starke Schekel kostet 2027 bis zu 50 Mio. $ zusätzliche Betriebskosten, Sicherheitslage und Politik (neue Regierung) bleiben ein Abschlagfaktor. Niedriges Beta (0,38). Fed-Sitzung 26./27.1.; Euro +10 % würde die Euro-Rendite um ~9 % drücken.",
+   "quellen": [
+    "https://stockstory.org/us/stocks/nasdaq/chkp/news/why-up-down/why-is-check-point-software-technologies-stock-soaring-today",
+    "https://stockstory.org/us/stocks/nasdaq/chkp/news/why-up-down/check-point-software-technologies-a10-networks-rubrik-and-netskope-shares-skyrocket-what-you-need-to-know",
+    "https://www.gurufocus.com/news/9264328/chkp-resumes-coverage-at-buy-200-target-on-ai-security",
+    "data/sektornews.json",
+    "data/termine.json",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+    "https://en.globes.co.il/en/article-1001550933"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Q4-/Jahreszahlen 2026 mit erstem Ausblick 2027 voraussichtlich um den 11.2.2027 (Vorjahr: 12.2.2026; Termin noch nicht angekündigt, Schätzung), gut 30 Handelstage entfernt – kein Fünf-Tage-Fall. Die Reaktionen auf Zahlen waren 2026 heftig: 30.4. −19,6 %, 30.7. rund −7 % vorbörslich; nach Q3 (2.11.) dagegen Aufwärts. Nach +65 % seit dem Tief ist die Messlatte für den Ausblick 2027 (Management deutete Abo-Umsatz >1,5 Mrd. $ und beschleunigtes Wachstum im H1 an) hoch. Keine binären Ereignisse bekannt.",
+   "quellen": [
+    "https://www.checkpoint.com/press-releases/check-point-software-to-announce-2025-fourth-quarter-and-full-year-financial-results-on-february-12-2026/",
+    "https://www.wboc.com/online_features/press_releases/securities-fraud-investigation-into-check-point-software-technologies-ltd-chkp-continues-shareholders-who-lost-money/article_bf0b7576-17f1-53d2-9fe4-f69bd3c7b1f2.html",
+    "https://en.globes.co.il/en/article-1001550933",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Kernzahlen aus Primärquellen (Q3-Mitteilung, Wandelanleihe-Mitteilung, Q4-2025-Mitteilung) und Call-Mitschrift; Dashboard-Datencheck ok, Kurs plausibel (GuruFocus 23.12.: 185,06 $). Abweichungen: rev_growth 2,7 % passt nicht zu Q3 (−1 %) und Jahresprognose (+0,3 bis +2,1 %); 52-Wochen-Hoch 199,90 $ im Dashboard gegen 195,41 $ in Pressequellen (vermutlich Intraday- gegenüber Schlusskurs). Kursziele und Insider-Daten nur über Tier-3/4-Portale; Leerverkaufsquote, Schätzungsrevisionen 30/90 Tage und Zahlentermin nicht belegt.",
+   "quellen": [
+    "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+    "https://www.checkpoint.com/press-releases/check-point-software-announces-pricing-of-upsized-private-offering-of-1-75-billion-of-0-00-convertible-senior-notes-due-2030/",
+    "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+    "https://www.defenseworld.net/2026/12/21/check-point-software-technologies-ltd-chkp-shares-sold-by-raymond-james-financial-inc.html",
+    "https://www.gurufocus.com/news/9269577/check-point-chkp-jumps-35-gf-score-95100",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Check Point ist einer der ältesten Firewall-Anbieter mit großer installierter Basis, hohen Wechselkosten und außergewöhnlich hohen Margen; die Kapitalallokation ist seit Jahren ein massiver Rückkauf (Aktienzahl sinkt um ~7–8 % pro Jahr). Der Burggraben im klassischen Firewall-Geschäft wird aber schmaler: Produktumsatz und Wartung schrumpfen, Wachstum kommt nur aus Abos, E-Mail-Sicherheit, KI-Sicherheit und Angriffsflächen-Management (zusammen >38 % ARR-Wachstum, aber noch klein). Gegen das Modell spricht die Verlagerung zu Cloud-Plattformen (Palo Alto, Zscaler/CrowdStrike, Fortinet), für das Modell die Preis-Erhöhungen von 12–20 % seit Oktober und die Branchenkonsolidierung, die Check Point auch zum Übernahmeziel machen könnte. In fünf Jahren ist Check Point realistisch ein Wert mit niedrigem einstelligem Umsatz- und mittlerem einstelligem Gewinnwachstum je Aktie – solide, aber kein Wachstumswert.",
+ "pre_mortem": [
+  "Ausblick 2027 im Februar enttäuscht (Umsatzwachstum unter 3 %, Marge durch Speicherkosten und Schekel unter Druck) – die Aktie fällt wie am 30.4.2026 um 15–20 % an einem Tag und verliert die Branchenprämie",
+  "Die KI-Cybersecurity-Rally kehrt sich um (Branchenrotation, Zinserhöhungen), Check Point fällt auf das alte KGV von ~11–12 zurück, wo die Aktie im Mai und August stand",
+  "Eskalation der Sicherheitslage in Israel oder ein Rückschlag bei der Abwanderung von Firewall-Kunden zu Cloud-Plattformen"
+ ],
+ "bull_bedingungen": [
+  "Erneuerungswelle (verschobene Großaufträge) kommt 2027 an und die Preiserhöhungen von 12–20 % greifen – Produktumsatz wächst wieder",
+  "Ausblick 2027 mit mindestens 5–6 % Umsatzwachstum und Abo-Umsatz über 1,5 Mrd. $",
+  "Markt bewertet Check Point dauerhaft als KI-Sicherheits-Plattform mit KGV um 20"
+ ],
+ "gegenthese": "Eine schuldenfreie Firma mit 37 % operativer Marge, ~1,15 Mrd. $ freiem Cashflow und ~8 % jährlicher Aktienverringerung kostet nur gut 14-mal freien Cashflow, während die Branche wegen KI-Bedrohungen vor einem Investitionszyklus steht. Wenn das Management mit ‚Q3 war der Tiefpunkt‘ recht behält und die Preiserhöhungen greifen, ist ein KGV von 20 eher die Normalität als ein Übermut.",
+ "kill_kriterien": [
+  "Schlusskurs unter 159 $ (50-Tage-Linie, zugleich unter dem Tagestief 162,77 $) → Momentum gebrochen, Urteil Richtung widersprochen",
+  "Ausblick 2027 bei den Q4-Zahlen (voraussichtlich Mitte Februar) mit Umsatzwachstum unter 3 % oder Abo-Umsatz unter 1,5 Mrd. $",
+  "Q4-Umsatz unter dem unteren Ende der Prognose (720 Mio. $) oder deutlich gedrosselte Rückkäufe",
+  "Schlusskurs über 200 $ nach den Q4-Zahlen mit angehobenem Ausblick → Neubewertung Richtung bestätigt prüfen"
+ ],
+ "bias_check": "Recency-Gefahr: +12 % in einer Woche und +65 % seit dem Tief verführen zum Hinterherkaufen, obwohl sich am Geschäft seit dem 2.11. nichts Messbares verbessert hat. Die Kurszielanhebungen im Dezember folgen dem Kurs – ich habe sie bewusst nicht als echte Schätzungsrevisionen gewertet. Gegenrichtung: Die Skepsis gegenüber einer ‚langweiligen‘ Firma kann die Qualität von Cashflow und Rückkäufen unterbewerten.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026 (voraussichtlich)",
+  "titel": "Check Point: Q4-/Jahreszahlen 2026 und Ausblick 2027 – Termin noch nicht angekündigt, geschätzt nach Vorjahr (12.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 120.0,
+   "annahmen": {
+    "umsatzwachstum_2027": "0–2 %",
+    "eps_2027_bereinigt": 10.0,
+    "aktien_mio": 96,
+    "multiple": "KGV 12 (Niveau der Tiefs im Mai/August 2026, Branchenprämie weg)",
+    "rechnung": "10,0 $ × 12 = 120 $; Nettoliquidität ~2,1 Mrd. $ (~22 $/Aktie) steckt über Zinserträge bereits im Gewinn, daher nicht separat addiert; keine Verwässerung (Wandlungspreis 243,65 $)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Ausblick 2027 enttäuscht (Erneuerungen verschieben sich weiter, Speicherkosten und Schekel drücken die Marge) und die KI-Cybersecurity-Rally dreht.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 182.0,
+   "annahmen": {
+    "umsatzwachstum_2027": "3–5 %",
+    "eps_2027_bereinigt": 11.4,
+    "aktien_mio": 97,
+    "multiple": "KGV 16 (knapp unter heutigem Forward-KGV 17,3)",
+    "rechnung": "Gewinn 2026 ~10,31 $ × ~1,03 Nettogewinn-Wachstum × ~1,07 Rückkauf-Effekt ≈ 11,4 $; × 16 ≈ 182 $; keine Verwässerung",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Q3 war tatsächlich der Tiefpunkt, Ausblick 2027 im Rahmen der Erwartungen, Rückkäufe laufen weiter; die Branchenprämie bröckelt leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 245.0,
+   "annahmen": {
+    "umsatzwachstum_2027": "6–8 %",
+    "eps_2027_bereinigt": 12.4,
+    "aktien_mio": 96,
+    "multiple": "KGV ~19,8 (Niveau wie Ende 2025 ohne Steuer-Sondereffekt)",
+    "rechnung": "12,4 $ × 19,8 ≈ 245 $; knapp über dem Wandlungspreis 243,65 $, Capped Calls neutralisieren die Verwässerung bis ~334 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Erneuerungswelle plus Preiserhöhungen bringen Produktwachstum zurück, Abo-Umsatz >1,5 Mrd. $, Markt bewertet Check Point als KI-Sicherheits-Plattform.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "An Xetra, Tradegate und L&S handelbar (Nasdaq-Large-Cap, israelische Firma ohne ADR-Struktur, direkt notierte Stammaktien); Spread zu US-Handelszeiten meist unter 0,3 % (Erfahrungswert, heute nicht einzeln geprüft), außerhalb breiter.",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung); die Richtung entscheidet sich wohl mit dem Ausblick 2027 Mitte Februar",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+   "titel": "Check Point: Q3-2026-Ergebnis (2.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 670 Mio. $ (−1 %), Abos +11 %, bereinigtes EPS 2,49 $, freier Cashflow 258 Mio. $, Barmittel 4,12 Mrd. $, 2,5 Mio. Aktien für 325 Mio. $ zurückgekauft.",
+   "gegenargument": "Die Firma nennt Q3 den Tiefpunkt – das ist eine eigennützige Einschätzung, die Billings fielen weiter."
+  },
+  {
+   "url": "https://www.mitrade.com/insights/news/live-news/article-8-2223657-20261103",
+   "titel": "Mitschrift Q3-2026-Telefonkonferenz (3.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Prognose Q4 720–770 Mio. $ Umsatz und 2,71–2,83 $ EPS, Jahr 2,732–2,782 Mrd. $; 2027 Abo-Umsatz >1,5 Mrd. $, bis zu 50 Mio. $ Schekel-Gegenwind, Speicherkosten drücken die Marge weiter.",
+   "gegenargument": "Mitschrift über ein Drittportal; Ausblick 2027 ist nur qualitativ und das Management hat 2026 dreimal zu optimistisch geplant."
+  },
+  {
+   "url": "https://www.checkpoint.com/press-releases/check-point-software-announces-pricing-of-upsized-private-offering-of-1-75-billion-of-0-00-convertible-senior-notes-due-2030/",
+   "titel": "Check Point: Preisfestsetzung 0-%-Wandelanleihe 2030 (4.12.2025)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "1,75 Mrd. $ (plus Option 0,25 Mrd. $) zinslos bis 2030, Wandlungspreis ~243,65 $, Capped Calls bis ~334,43 $.",
+   "gegenargument": "Die Anleihe ist Schuld, die 2030 zurückgezahlt werden muss; sie mindert die Nettoliquidität von ~4,1 auf ~2,1 Mrd. $."
+  },
+  {
+   "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/",
+   "titel": "Check Point: Q4- und Jahreszahlen 2025 (12.2.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 2025 2,725 Mrd. $ (+6 %), Q4 2025 745 Mio. $; Rückkäufe 2025 ~6,8 Mio. Aktien für ~1,4 Mrd. $.",
+   "gegenargument": "Basisjahr für den Vergleich; das Wachstum hat sich seither auf ~0–2 % halbiert."
+  },
+  {
+   "url": "https://finviz.com/news/413362/check-point-matches-consensus-but-misses-the-whisper-as-q4-rebound-slips-and-guidance-is-cut-again",
+   "titel": "Earnings Whispers via Finviz: Konsens getroffen, Whisper verfehlt, Prognose erneut gesenkt (2.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatzprognose 2026 dreimal gesenkt (2,83–2,95 → 2,77–2,85 → 2,732–2,782 Mrd. $), EPS-Mitte 10,45 → 10,31 $; Großaufträge nach 2027 verschoben.",
+   "gegenargument": "Die Aktie stieg nach den Zahlen dennoch – der Markt hatte die Senkung offenbar erwartet."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/21/check-point-software-technologies-ltd-chkp-shares-sold-by-raymond-james-financial-inc.html",
+   "titel": "Defense World (MarketBeat-Daten): Analysten, Insider, Kennzahlen (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens Halten (10 Kaufen/19 Halten), Kursziel 160,19 $; Truist 200 $, JPMorgan 183 $; Direktor verkaufte am 4.12. 15.000 Aktien zu 179,68 $ (10b5-1).",
+   "gegenargument": "Automatisch erzeugter Text; Daten aus MarketBeat ohne eigene Prüfung, Kursziele zeitlich gemischt."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9269577/check-point-chkp-jumps-35-gf-score-95100",
+   "titel": "GuruFocus: CHKP +3,5 % (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 185,06 $, +12 % in einer Woche, ohne genannten Firmenanlass; KGV 22,3 gegen 5-Jahres-Median 20,8; Insider-Verkäufe 16 Mio. $ in zwölf Monaten.",
+   "gegenargument": "Hauseigene ‚Fair Value‘-Kennzahl (215 $) ist ein Modellwert ohne Transparenz und fließt nicht ein."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9264328/chkp-resumes-coverage-at-buy-200-target-on-ai-security",
+   "titel": "GuruFocus: Wiederaufnahme mit Kaufen, Ziel 200 $ (18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ein nicht genanntes Haus nimmt zehn Cybersecurity-Werte wieder auf und sieht Check Point als Plattform-Gewinner der KI-Konsolidierung.",
+   "gegenargument": "Analystenhaus ungenannt, nicht überprüfbar; nur als Erklärung für den Kursanstieg, nicht als positives Argument gewertet."
+  },
+  {
+   "url": "https://stockstory.org/us/stocks/nasdaq/chkp/news/why-up-down/why-is-check-point-software-technologies-stock-soaring-today",
+   "titel": "StockStory: Warum Check Point steigt (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "+6,4 % in einer Branchenrally nach NSA-Warnung zu KI-Risiken für Verschlüsselung; kein Firmenanlass.",
+   "gegenargument": "Branchenimpulse ohne Umsatzbezug verpuffen oft – laut Sektortext lagen ähnliche Sprünge drei Monate später häufig tiefer."
+  },
+  {
+   "url": "https://stockstory.org/us/stocks/nasdaq/chkp/news/why-up-down/check-point-software-technologies-a10-networks-rubrik-and-netskope-shares-skyrocket-what-you-need-to-know",
+   "titel": "StockStory: Check Point, A10, Rubrik, Netskope steigen (18.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "+4,1 % in einer zweiten Branchenrally wegen KI-gestützter Cyberangriffe.",
+   "gegenargument": "Bestätigt nur, dass der Anstieg breit und themengetrieben ist, nicht firmenspezifisch."
+  },
+  {
+   "url": "https://www.webull.com/news/16089221786092544",
+   "titel": "Simply Wall St via Webull: Neues Aufsichtsratsmitglied, Bewertung (14.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Guy Rosen (früher Meta-Sicherheitschef) im Board seit 9.12.; Kurs 170,31 $ über dem Konsens-Fair-Value von ~157 $.",
+   "gegenargument": "Modellwerte (DCF 92,56 $) stark annahmeabhängig; nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://en.globes.co.il/en/article-1001550933",
+   "titel": "Globes: Gemischte Q2-Zahlen enttäuschen (30.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q2-Umsatz +1,3 %, Produkte −14 %, Aktie vorbörslich −6,9 %; Rückkäufe zu ~130 $; CEO nennt Bedrohungslage in Israel real.",
+   "gegenargument": "Alte Nachricht; seither ist der Kurs um über 40 % gestiegen."
+  },
+  {
+   "url": "https://www.wboc.com/online_features/press_releases/securities-fraud-investigation-into-check-point-software-technologies-ltd-chkp-continues-shareholders-who-lost-money/article_bf0b7576-17f1-53d2-9fe4-f69bd3c7b1f2.html",
+   "titel": "Kanzlei Frank R. Cruz: ‚Untersuchung‘ wegen Kurssturz 30.4.2026",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kanzlei wirbt um Anleger nach dem Kurssturz um 19,6 % auf 112,47 $ am 30.4. wegen Vertriebsumstellung; keine Klage genannt.",
+   "gegenargument": "Typische Kanzlei-Werbung ohne Substanz; nur als Hinweis auf Klagerisiko."
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/check-point-sees-ai-security-spending-surge-2027-growth-setup-takes-shape",
+   "titel": "Nasdaq: Check Point erwartet KI-Sicherheitsboom 2027 (12.8.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "IR-Chef erwartet 2027 eigene KI-Sicherheitsbudgets; nicht angebundene Abos >30 % des Abo-Umsatzes.",
+   "gegenargument": "Werbende Managementaussage; die Q4-Produkterholung, die damals versprochen wurde, wurde im November zurückgenommen."
+  }
+ ],
+ "negativ_suche": [
+  "Check Point Software downgrade OR lawsuit OR price target cut OR short seller 2026 (25.12.: Kurszielsenkungen und Herabstufungen im Frühjahr – Piper Sandler auf Neutral, SMBC Nikko auf Underperform, Raymond James; Kanzlei-‚Untersuchung‘ nach −19,6 % am 30.4.; kein Short-Seller-Report gefunden)",
+  "Check Point Q4 2026 guidance cut (25.12.: Jahresprognose 2026 dreimal gesenkt, Großaufträge nach 2027 verschoben, Speicherkosten und Schekel belasten 2027)",
+  "Check Point Israel war risk shekel (25.12.: bis zu 50 Mio. $ Schekel-Gegenwind 2027; keine akute Eskalation mit Firmenbezug gefunden)"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Zahlentermin Q4 2026 noch nicht angekündigt (geschätzt 11.2.2027)",
+  "Leerverkaufsquote und Days-to-Cover",
+  "Schätzungsrevisionen EPS 2027 der letzten 30/90 Tage mit Datum; Konsens 2027",
+  "Genaue verwässerte Aktienzahl (Näherung 102 Mio. aus Börsenwert/Kurs)",
+  "Inhalte der Herabstufungen (SMBC Nikko, Piper Sandler, Raymond James) nur aus Suchtreffern, nicht gelesen",
+  "Aktuelle Sicherheitslage Israel nicht systematisch geprüft"
+ ],
+ "selbstkritik": "Ich habe den Anstieg überwiegend als Branchen-Neubewertung gedeutet; möglich ist auch, dass Anleger die Preiserhöhungen und die Erneuerungswelle 2027 früher sehen als die Zahlen. Die Szenarien hängen an meinen eigenen EPS-Annahmen, der Konsens für 2027 ist nicht belegt (Forward-KGV 17,3 impliziert rund 10,7 $). Die Bear-Spanne habe ich etwas weiter gewählt, um zur Volatilität von ~39 % zu passen – für eine schuldenfreie Firma mit niedrigem Beta mag das pessimistisch wirken, die Kursreaktionen von 2026 rechtfertigen es aber."
+}

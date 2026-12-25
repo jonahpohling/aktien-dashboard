@@ -1,0 +1,345 @@
+{
+ "symbol": "TSM",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: TSMC verdient glänzend, die Gewinnschätzungen für 2027 steigen und das Forward-KGV liegt bei knapp 17, aber die Aktie steht 13 % unter der 200-Tage-Linie, und bis Anfang Januar entscheidet Trump über ein neues Chip-Exportgesetz, während seine „Made in China“-Bemerkung das Taiwan-Risiko wieder ins Bewusstsein gerückt hat – höchstens kleine Position, Zahlen am 14.1. abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "max": 15,
+   "begruendung": "Schluss 24.12. (verkürzter Handel): 348,11 $, 13,4 % unter der 200-Tage-Linie (401,92 $; eigene 40-Wochen-Näherung 400,38 $), die seitwärts läuft (Steigung −0,12 %), und unter der 50-Tage-Linie (376 $); die 50-Tage- liegt unter der 200-Tage-Linie. Neu seit der Prüfung vom 13.12.: Tagestiefs steigen wieder (317,41 $ am 15.12. → 347,09 $ am 22.12.), die Zone um 318 $ (Wochentief 20.11.) hat zweimal gehalten – ein erstes Stabilisierungszeichen, Wochentiefs aber noch fallend. Drei Monate −22,8 %, sechs Monate −17,7 %; relativ zum KI-Sektor im Dashboard +1 bzw. +13 Prozentpunkte. Schwankung 62,6 % p. a. weit über dem Jahresmittel (39,5 %) – Warnsignal. Widerstand 371–378 $ (Februar-Hoch, 20-Tage-Hoch).",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "KGV 23,6, Forward-KGV 16,7 (Dashboard; Sektor-Median 42,8/20,2). Gewinnkonsens 2027 laut 247wallst 23,42 $ je ADR (vor 90 Tagen 21,92 $) – auf dieser Basis KGV knapp 15; TIKR nennt rund 16 gegenüber einem Fünfjahresschnitt von 18 (5.12.). PEG klar unter 1. Abzüge: Zyklus-Falle (Bruttomarge 66,4 %, Nettomarge 51 % sind Rekord), und die ADR notiert rund 12 % über der Taipeh-Aktie (eigene Rechnung: NT$ 2.065 × 5 ÷ 33,096 = 311,97 $ gegenüber 349,85 $ am 23.12.) – für Euro-Anleger, die die ADR kaufen, ist die Bewertung um diese Prämie teurer als die Taipeh-Kennzahlen.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/",
+    "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share",
+    "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/",
+    "https://focustaiwan.tw/business/202612230014"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 17,
+   "max": 20,
+   "begruendung": "Unverändert seit 13.12., Primärquelle geprüft: Q3 2026 Umsatz 46,72 Mrd. $ (+41 %), Bruttomarge 66,4 %, operative Marge 58,7 %, 4,60 $ je ADR; Q4-Guidance 52,3–54,3 Mrd. $ bei 65–67 % Bruttomarge. November-Umsatz NT$ 561,9 Mrd. (+63,5 % zum Vorjahr). Board vom 10.11.: Quartalsdividende NT$ 9,0 je Aktie, weiteres Investitionsbudget 40,9 Mrd. $; zusätzlich bis zu 500 Mio. $ für Beteiligungen an Anthropic und OpenAI (klein, aber ein Signal zunehmender Verflechtung mit Kunden). Keine Verwässerung, Nettoliquidität. Abzüge: Investitionen 60–64 Mrd. $ (2026) binden viel Kapital, Verwässerung der Marge durch Auslandswerke laut 247wallst von 2 % auf 3–4 %, Kundenkonzentration auf Hochleistungsrechnen (68 % vom Umsatz). Free Cashflow Q3 nicht neu geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+    "https://pr.tsmc.com/english/news/3361",
+    "https://pr.tsmc.com/chinese/news/3352",
+    "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Positiv: Gewinnkonsens 2027 binnen 90 Tagen von 21,92 auf 23,42 $ angehoben, mittleres Kursziel 592 $ (21 Analysten) laut 247wallst (23.12.); Goldman Sachs hob am 16.12. das ADR-Ziel von 660 auf 700 $ (über Economic Daily News/Stocktwits). Chef Wei am 4.12.: keine freien Wafer mehr. Negativ: Kongress hat am 21.12. das Exportkontroll-Gesetz S. 6088 einstimmig beschlossen (Taipeh-Aktie zwei Tage −5,9 %), Trump äußerte sich am 18.12. zu Taiwan-Chips als „made in China“. Keine Guidance-Senkung, keine Herabstufung gefunden. Bewertung „gemischt“, weil die Revisionsdaten nur aus Tier-3/4-Seiten stammen und der Nachrichtenfluss politisch negativ ist.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/",
+    "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
+    "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share",
+    "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Neu und belastend: (1) Exportkontroll-Gesetz (Export Controls Modernization Act, S. 6088): Lizenzverbot für die modernsten KI-Chips nach China, Nachverfolgung exportierter Chips, Druck auf Verbündete, ihre Ausrüstungskontrollen anzugleichen; TSMC wird nicht genannt, Analysten erwarten Lieferverzögerungen und höhere Prüfkosten. Trump hat laut Bloomberg Government 10 Tage zur Entscheidung, sagte „We'll see“ und warnte selbst vor fallenden Chipkursen. (2) Taiwan-Risiko: Trumps Bemerkung kam Tage nach einem Treffen mit Xi; Taipeh widersprach öffentlich, die US-Regierung sagt, die Taiwan-Politik bleibe unverändert – Sorge, Taiwan könne Verhandlungsmasse werden. (3) Zinsen: zehnjährige US-Rendite zeitweise über 5 % (247wallst). (4) Euro-Sicht: EUR/USD 1,0705; Euro +10 % kostet rund 9 % Rendite, dazu Risiko eines Abbaus der ADR-Prämie (rund 12 %). Chipzoll (Section 232, 25 % auf bestimmte Rechenchips) mit Freikontingenten für taiwanische Hersteller mit US-Werken.",
+   "quellen": [
+    "https://www.insideglobaltech.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/",
+    "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/",
+    "https://news.bgov.com/bloomberg-government-news/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
+    "https://scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+    "https://www.tikr.com/blog/trump-calls-taiwans-chips-made-in-china-tsmcs-288-billion-us-build-is-its-answer",
+    "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Q4-Zahlen jetzt von TSMC IR bestätigt: Telefonkonferenz Donnerstag 14.01.2027, 14:00 Uhr Taiwan (07:00 Uhr Berlin) – rund 12 Handelstage entfernt, also keine halbe Tranche nötig; dort kommt auch der Ausblick 2027 (Umsatzwachstum, Investitionen, Marge). Vorher: Trumps Entscheidung über S. 6088 (Unterschrift, Veto oder Liegenlassen; Frist laut Bloomberg Government 10 Tage ab Zuleitung, also etwa Anfang Januar) und Dezember-Umsatz um den 10.01. Tagesschwankungen von 4–11 % kamen zuletzt mehrfach vor (5.11. −10,8 %, 20.11. −9,5 %).",
+   "quellen": [
+    "https://investor.tsmc.com/english/quarterly-results/teleconference",
+    "https://news.bgov.com/bloomberg-government-news/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Termin, Quartalszahlen, November-Umsatz, Dividende aus Tier-1-Quellen (TSMC IR, 6-K, Pressemitteilungen); Gesetz aus Kanzlei-Blog (Covington) und ABC/Bloomberg Government bestätigt; ADR-Prämie selbst aus Focus-Taiwan-Devisenkurs und Taipeh-Schluss gerechnet. Schwach belegt: Konsens und Revisionen (nur 247wallst, Tier 4, und TIKR), Goldman-Ziel nur über Stocktwits. stockanalysis-Prognoseseite nicht abrufbar. Lücken: historische ADR-Prämie, Free Cashflow Q3, Short-Interest, genaue Betroffenheit von TSMC durch S. 6088. Datencheck ok.",
+   "quellen": [
+    "https://investor.tsmc.com/english/quarterly-results/teleconference",
+    "https://www.insideglobaltech.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/",
+    "https://focustaiwan.tw/business/202612230014"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "TSMC fertigt nahezu alle modernen KI-Chips und hat bei 3 und 2 nm kein gleichwertiges Gegenüber; der Burggraben aus Technik, Größe und Kundenvertrauen wird eher breiter, Kapazität ist laut Chef ausverkauft. Die hohen Investitionen (60–64 Mrd. $ 2026, Arizona und Texas zusammen rund 288 Mrd. $) sichern den Vorsprung, drücken aber die Marge durch teurere Auslandswerke. Dagegen sprechen in fünf Jahren ein mögliches Ende des KI-Investitionsbooms mit Überkapazitäten und die politische Lage um Taiwan – rund 80 % des Anlagevermögens standen Ende 2025 in Taiwan –, die einen dauerhaften Bewertungsabschlag rechtfertigt.",
+ "pre_mortem": [
+  "Die großen KI-Kunden kürzen 2027 ihre Investitionen, TSMC gibt am 14.1. einen schwachen Ausblick, Gewinn und KGV fallen gleichzeitig",
+  "Eskalation um Taiwan oder ein US-China-Deal, der Taiwan schwächt; dazu verschärfte Exportregeln, die Lieferungen über Taiwan verzögern – breiter Abverkauf mit Abbau der ADR-Prämie",
+  "Zinsanstieg (zehnjährige Rendite über 5 %) und Euro-Aufwertung verstärken den Kursverlust für Euro-Anleger"
+ ],
+ "bull_bedingungen": [
+  "Q4-Zahlen am 14.1. im oberen Guidance-Bereich und Ausblick 2027 mit mindestens 25 % Umsatzwachstum bei Bruttomarge über 62 %",
+  "Exportgesetz ohne direkte Folgen für TSMC-Lieferungen, keine Eskalation um Taiwan",
+  "KI-Investitionen der Hyperscaler bleiben 2027 hoch und das KGV kehrt über den Fünfjahresschnitt (18) zurück"
+ ],
+ "gegenthese": "TSMC wächst über 40 % bei Rekordmargen, die Kapazität ist ausverkauft, die Gewinnschätzungen für 2027 steigen und das KGV auf diese Schätzung liegt bei rund 15 – der Rückgang ist Politik- und Sektorpanik ohne Firmennachricht. Die Tagestiefs steigen bereits wieder; wer auf die 200-Tage-Linie wartet, zahlt womöglich 15 % mehr.",
+ "kill_kriterien": [
+  "Schlusskurs unter 317 $ (Tief 15.12. und Wochentief 20.11.) → Bodenbildung gescheitert, Urteil Richtung widersprochen",
+  "Ausblick 2027 am 14.1. mit Umsatzwachstum unter 15 % oder Bruttomarge-Guidance unter 60 % (eigene Schwellen)",
+  "Neue US-Regeln oder Gesetz in Kraft, die TSMC-Lieferungen direkt beschränken oder genehmigungspflichtig machen (mit bezifferten Umsatzfolgen), bzw. militärische Eskalation um Taiwan",
+  "Positiv-Kipp: Schlusskurs über 402 $ (200-Tage-Linie) bei sinkender Schwankung → Urteil kann auf bestätigt steigen"
+ ],
+ "bias_check": "Gefahr einer starken Story („bester Chipfertiger, steigende Schätzungen, billig“) und eines Ankers am Oktober-Hoch (487 $); die Konsensdaten stammen aus einer Tier-4-Seite, die zugleich ein Kursziel von 1.000 $ bewirbt. Dagegen stehen der klare Abwärtstrend, die hohe Schwankung und politische Risiken, die in zwei Wochen binär werden können. Den ersten höheren Tagestief habe ich nur mit einem Punkt honoriert, um nicht der Erholung der letzten Tage hinterherzulaufen.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 176.0,
+   "annahmen": {
+    "eps_2027": 16.0,
+    "umsatz": "Wachstum 2027 nur rund 10 % (KI-Kunden kürzen)",
+    "marge": "Bruttomarge Richtung 58 %",
+    "multiple": "KGV 11 (Taiwan-, Zyklus- und Politikabschlag, Abbau der ADR-Prämie)",
+    "aktienanzahl_verwaesserung": "ca. 4,77 Mrd. ADR-Äquivalente (Börsenwert 1.660 Mrd. $ ÷ 348,11 $), keine Verwässerung",
+    "nettoverschuldung": "Nettoliquidität, im Multiple enthalten",
+    "rechnung": "16,00 × 11 = 176,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Schwacher Ausblick 2027, verschärfte Exportregeln und Sorge um Taiwan; die ADR-Prämie schmilzt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 391.0,
+   "annahmen": {
+    "eps_2027": 23.0,
+    "umsatz": "Wachstum 2027 rund 25 %",
+    "marge": "Bruttomarge 63–65 %",
+    "multiple": "KGV 17 (knapp unter Fünfjahresschnitt 18 laut TIKR)",
+    "aktienanzahl_verwaesserung": "ca. 4,77 Mrd. ADR-Äquivalente, keine Verwässerung",
+    "nettoverschuldung": "Nettoliquidität, im Multiple enthalten",
+    "rechnung": "23,00 × 17 = 391,00 $ (EPS leicht unter Konsens 23,42 $)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Q4-Ziel erreicht, solider Ausblick 2027, Exportgesetz ohne direkte TSMC-Folgen, Politikrisiken bleiben latent.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 567.0,
+   "annahmen": {
+    "eps_2027": 27.0,
+    "umsatz": "Wachstum 2027 über 35 %",
+    "marge": "Bruttomarge um 66 %",
+    "multiple": "KGV 21",
+    "aktienanzahl_verwaesserung": "ca. 4,77 Mrd. ADR-Äquivalente, keine Verwässerung",
+    "nettoverschuldung": "Nettoliquidität, im Multiple enthalten",
+    "rechnung": "27,00 × 21 = 567,00 $ (unter mittlerem Analystenziel 592 $)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "KI-Nachfrage übertrifft weiter das Angebot, 2-nm-Hochlauf ohne Margenverlust, politische Entspannung, Bewertung über Fünfjahresschnitt.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "erwartete_haltedauer": "12–18 Monate bis zum Base-Ziel (Schätzung); Einstieg frühestens nach Trumps Entscheidung zum Exportgesetz bzw. den Zahlen am 14.1.",
+ "handelbarkeit": "ADR (WKN 909800) in Deutschland über Tradegate, Lang & Schwarz und Frankfurt handelbar; Spread zu US-Handelszeiten meist unter 0,3 % (Erfahrungswert, heute nicht geprüft), außerhalb deutlich breiter – Order nur 15:30–22:00 Uhr mit Limit. Hinweis: Die ADR notiert rund 12 % über der Taipeh-Aktie.",
+ "quellenbewertung": [
+  {
+   "url": "https://investor.tsmc.com/english/quarterly-results/teleconference",
+   "titel": "TSMC Investor Relations: Termin Telefonkonferenz Q4 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Q4-Konferenz findet am Donnerstag, 14.01.2027, 14:00–15:30 Uhr Taiwan-Zeit statt.",
+   "gegenargument": "In der englischen Tabelle steht versehentlich 2026; Wochentag und chinesische Fassung bestätigen 2027."
+  },
+  {
+   "url": "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/",
+   "titel": "FinanceFeeds: TSMC fällt 3,7 % auf NT$ 2.065, Taiex −1.396 Punkte wegen Chip-Exportgesetz (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Die Taipeh-Aktie verlor in zwei Tagen 5,9 %, weil der Kongress S. 6088 beschlossen hat; Folgen für TSMC sind noch nicht beziffert.",
+   "gegenargument": "Die Folgen sind laut Artikel nur möglich, nicht belegt; die Aktie erholte sich am 24.12. mit dem Markt teilweise."
+  },
+  {
+   "url": "https://focustaiwan.tw/business/202612230014",
+   "titel": "Focus Taiwan: US-Dollar schließt in Taipeh tiefer (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "USD/TWD schloss am 23.12. bei 33,096 – Grundlage der eigenen Rechnung zur ADR-Prämie (rund 12 %).",
+   "gegenargument": "Taipeh- und US-Schluss liegen zeitlich auseinander; die Prämie schwankt täglich."
+  },
+  {
+   "url": "https://www.insideglobaltech.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/",
+   "titel": "Inside Global Tech (Covington): Congress passes tighter chip export controls (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "S. 6088 verbietet Lizenzen für die modernsten KI-Chips nach China, verlangt Chip-Nachverfolgung und drängt Verbündete zu gleichen Ausrüstungskontrollen; TSMC und Foundries sind nicht genannt.",
+   "gegenargument": "Das Gesetz zielt auf Chipentwickler und Ausrüster; für TSMC sind vor allem indirekte Folgen (Nvidia-Lieferungen) zu erwarten."
+  },
+  {
+   "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/",
+   "titel": "ABC/AP: Trump noncommittal on signing chip export control bill (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Trump hat sich nicht festgelegt und warnt selbst, das Gesetz könne Chipaktien stark drücken.",
+   "gegenargument": "Ein Veto oder Liegenlassen würde die Belastung wieder entfernen – das Ereignis kann auch positiv ausgehen."
+  },
+  {
+   "url": "https://news.bgov.com/bloomberg-government-news/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
+   "titel": "Bloomberg Government: Trump Cornered Over Chip Curbs (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Trump hat zehn Tage, um zu unterschreiben oder ein Veto einzulegen; das Gesetz trifft vor allem Nvidia und ASML.",
+   "gegenargument": "Nur Auszug hinter Bezahlschranke gelesen; Einzelheiten zu Taiwan fehlen."
+  },
+  {
+   "url": "https://scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+   "titel": "SCMP: Verbal slip or signal to Xi? Trump's 'made in China' chips remark unsettles Taipei (21.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Trumps Bemerkung kurz nach einem Treffen mit Xi verunsichert Taipeh, das öffentlich widersprach; Washington sagt, die Politik sei unverändert.",
+   "gegenargument": "Die ADR stieg am folgenden Handelstag leicht (+0,8 %); der Markt wertet es bisher als Versprecher."
+  },
+  {
+   "url": "https://www.tikr.com/blog/trump-calls-taiwans-chips-made-in-china-tsmcs-288-billion-us-build-is-its-answer",
+   "titel": "TIKR: Trump Calls Taiwan's Chips 'Made in China' – TSMC's $288 Billion US Build Is Its Answer (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "US-Investitionen rund 288 Mrd. $ (Arizona 265, Texas 22,6); Section-232-Zoll 25 % mit Freikontingent für Hersteller mit US-Werken; 80 % des Anlagevermögens in Taiwan.",
+   "gegenargument": "US-Werke laufen erst ab 2027 in größerem Maßstab und senken die Marge."
+  },
+  {
+   "url": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share",
+   "titel": "TIKR: TSMC Is Down 26% From Its October High, but C.C. Wei Doesn't Have 'Any More Wafers to Share' (05.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kapazität ausverkauft; Forward-KGV rund 16 gegenüber 18 im Fünfjahresschnitt; normalisierter Gewinn soll bis 2028 auf 29,88 $ steigen.",
+   "gegenargument": "Ausverkaufte Kapazität ist typisch im Zyklushoch und schützt nicht vor Bestellkürzungen 2027."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
+   "titel": "Stocktwits: Goldman Sachs hebt TSMC-Ziele an (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Goldman bestätigt Kaufen, hebt das ADR-Ziel von 660 auf 700 $ und das Taipeh-Ziel auf NT$ 3.500; KGV auf Gewinn 2028 nur 10,8.",
+   "gegenargument": "Langfristige Modellannahmen (Waferpreise +20 % p. a. bis 2029); Goldman hat Investmentbanking-Interessen."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/",
+   "titel": "247wallst: Taiwan Semiconductor is Down 25% Over 3 Months (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Gewinnkonsens 2027 23,42 $ (vor 90 Tagen 21,92 $), mittleres Kursziel 592 $ von 21 Analysten; Risiken: Rendite über 5 %, Margenverwässerung durch Auslandswerke.",
+   "gegenargument": "Werbelastige Seite mit Ausreißer-Kursziel 1.000 $; Konsens nicht aus Tier 1/2 bestätigt."
+  },
+  {
+   "url": "https://pr.tsmc.com/chinese/news/3352",
+   "titel": "TSMC: Beschlüsse des Board vom 10.11.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Quartalsdividende NT$ 9,0 je Aktie (ex 11.03.2027), Investitionsbudget 40,9 Mrd. $, bis zu 500 Mio. $ für Anteile an Anthropic und OpenAI.",
+   "gegenargument": "Beteiligungen an Kunden erhöhen die Abhängigkeit von der KI-Finanzierung."
+  },
+  {
+   "url": "https://pr.tsmc.com/english/news/3361",
+   "titel": "TSMC November 2026 Revenue Report (10.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz November NT$ 561,9 Mrd. (+63,5 % zum Vorjahr, −4,3 % zum Oktober); Q4-Guidance gut erreichbar.",
+   "gegenargument": "Ein Monatsumsatz sagt wenig über 2027; die Aktie fiel danach weiter."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+   "titel": "TSMC 6-K: Ergebnisse Q3 2026 mit Guidance (15.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 46,72 Mrd. $ (+41 %), Bruttomarge 66,4 %, 4,60 $ je ADR; Q4-Guidance 52,3–54,3 Mrd. $.",
+   "gegenargument": "Rekordmargen im Zyklushoch sagen wenig über ihre Haltbarkeit."
+  }
+ ],
+ "negativ_suche": [
+  "TSMC price target cut OR downgrade analyst December 2026 (25.12.) – keine Herabstufung gefunden; stattdessen Anhebungen (Goldman 700 $, Konsens 2027 steigend)",
+  "TSMC lawsuit OR \"short seller\" OR \"guidance cut\" OR \"order cut\" December 2026 (25.12.) – kein Short-Report, keine Guidance-Senkung; nur der bekannte Rechtsstreit mit einem früheren Manager wegen Wechsel zu Intel (älter) und die SemiAnalysis-Meldung zu China-Stornierungen (1.12.)",
+  "TSMC stock December 2026 export bill chip MATCH Act Taiwan (25.12.) – Kongress beschließt S. 6088, Taipeh-Aktie −5,9 % in zwei Tagen",
+  "China Taiwan military drills tensions December 2026 (25.12.) – keine neuen Manöver im Dezember 2026 gefunden (Treffer betrafen Dezember 2025)"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Gewinnkonsens und Revisionen nur aus Tier-3/4-Seiten (stockanalysis-Prognoseseite nicht abrufbar)",
+  "Historischer Verlauf der ADR-Prämie (nur Momentaufnahme rund 12 % am 23.12.)",
+  "Konkrete Betroffenheit von TSMC durch S. 6088 und Entscheidung des Präsidenten",
+  "Free Cashflow Q3 2026 und Short-Interest",
+  "Taiwanische Quellensteuer auf ADR-Dividenden und Anrechenbarkeit in Deutschland"
+ ],
+ "selbstkritik": "Score unverändert bei 64: Der erste höhere Tagestief und steigende Schätzungen (+1/+1) werden vom neuen Politikrisiko (Exportgesetz, Trump-Bemerkung) aufgewogen (P5 −1, P6 −1). Die positiven Revisionen beruhen auf einer Tier-4-Seite; ich habe sie deshalb nur als „gemischt“ eingestuft. Die ADR-Prämie von rund 12 % ist eine Momentaufnahme mit leicht versetzten Schlusszeiten. Die Szenarien liegen mit rund 0,93 Jahres-σ am unteren Rand, weil die aktuelle Schwankung (62,6 %) vom November-Absturz aufgebläht ist.",
+ "dividende": {
+  "hinweis": "Quartalsdividende NT$ 9,0 je Aktie (Q3 2026, ex 11.03.2027, Zahlung 08.04.2027); je ADR (5 Aktien) rund 1,36 $ bei USD/TWD 33,096, aufs Jahr hochgerechnet rund 1,6 % Rendite (eigene Rechnung, Annahme vier gleich hohe Zahlungen). Taiwanische Quellensteuer und Anrechenbarkeit nicht neu geprüft; in den Szenarien nicht enthalten.",
+  "quelle": "https://pr.tsmc.com/chinese/news/3352"
+ }
+}

@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "gemischt",
-   "headline": "Chip-Exportgesetz drückt Halbleiter, Nvidia erholt sich am Folgetag",
-   "zusammenfassung": "Am 22.12. fiel der Halbleiterindex um 4,6 %, weil der Kongress schärfere Chip-Exportregeln für China beschloss (Repräsentantenhaus 331:0) und S&P das Kreditrating von Nvidia senkte; Nvidia verlor 4,6 % auf 134,93 $. Am 23.12. holte die Aktie mit plus 4,4 % auf 140,81 $ einen Großteil zurück, obwohl die Unterschrift des Präsidenten unter das Gesetz noch aussteht.",
-   "stand": "2026-12-24"
+   "headline": "TSMC als sicherer Gewinner im KI-Chip-Rennen, Nvidia bleibt Jahres-Schlusslicht",
+   "zusammenfassung": "TSMC verdient laut einer Analyse vom 24.12. unabhängig davon, welcher Chipentwickler sich durchsetzt: 68 % des Umsatzes stammen aus Hochleistungsrechnern, der Umsatz wuchs zuletzt um 41 %, das KGV liegt bei rund 22. Nvidia ist mit rund 25 % Minus der schwächste große Chipwert des Jahres, während Micron sich mehr als verdoppelt hat.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Tech",
    "stimmung": "positiv",
-   "headline": "Tech-Erholung vor Weihnachten: Nasdaq steigt, Anthropic legt fast 11 % zu",
-   "zusammenfassung": "Nach dem Rückschlag vom Dienstag schloss der Nasdaq am 23.12. 1,1 % höher bei 25.029 Punkten, der S&P 500 gewann 0,8 %. Anthropic stieg nach Analystenlob (Kursziel bis 200 $) um 10,9 % auf 152,91 $; zugleich hält eine Kern-PCE-Inflation von 3,4 % die Sorge vor einer Fed-Zinserhöhung im Januar wach.",
-   "stand": "2026-12-24"
+   "headline": "Weihnachtsrally: Handelsfrieden mit China verlängert, Meta vor bestem Dezember seit 2013",
+   "zusammenfassung": "Am verkürzten Handelstag 24.12. stiegen S&P 500 (+0,71 %) und Nasdaq (+0,63 %), nachdem die USA und China ihren Handelsfrieden bis 10.7.2027 verlängerten; das geplante Verbot von KI-Chip-Verkäufen nach China ruft aber Gegendrohungen Pekings hervor. Meta legte seit Ende November rund 15 % zu, getrieben vom KI-Agenten Muse, während KeyBanc für 2027 Kosten von 229 Mrd. $ erwartet.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "KI-Strombedarf treibt Energiewerte – GE Vernova mit bester Woche seit Börsengang",
-   "zusammenfassung": "GE Vernova legte in der Woche bis 21.12. um 19,4 % zu, liegt aber noch rund 30 % unter dem Rekord; der Auftragsbestand stieg auf 197 Mrd. $. Auch Solarwerte ziehen wieder an – Bloom Energy gewann binnen einer Woche gut 16 % –, Analysten erinnern aber an den Absturz nach dem Clean-Energy-Boom 2021.",
-   "stand": "2026-12-24"
+   "headline": "KI-Strombedarf: Bank of America sieht bei Vistra 45 % Potenzial",
+   "zusammenfassung": "Vistra liegt 2026 trotz Rekordergebnis (bereinigtes EBITDA im 3. Quartal 2,38 Mrd. $) rund 8 % im Minus, Bank of America hob das Kursziel auf 215 $. Analysten setzen wegen Rechenzentren und Netzengpässen auf NextEra, Brookfield Renewable (4,3 % Dividendenrendite) und Nextpower mit über 6 Mrd. $ Auftragsbestand.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Abnehm-Rennen: Novo bekommt Glemway, Lilly kontert mit stärkerem Retatrutid",
-   "zusammenfassung": "Die FDA hat Novos Kombimittel Glemway zugelassen, das in der Zulassungsstudie über 68 Wochen gut 20 % Gewichtsverlust brachte; die Novo-Aktie liegt 2026 trotzdem rund 21 % im Minus. Lilly zeigte, dass sein Kandidat Retatrutid im direkten Vergleich mit 28,9 % gegenüber 23,5 % mehr Gewicht abbaut als der eigene Bestseller Zepbound, und will Anfang 2027 die Zulassung beantragen.",
-   "stand": "2026-12-24"
+   "headline": "Preiskampf bei Abnehmspritzen: Novos Glemway unterbietet Lillys Zepbound",
+   "zusammenfassung": "Novo bietet die neu zugelassene Kombispritze Glemway Selbstzahlern für 149 bzw. 299 $ an und unterbietet damit Zepbound (ab 299 $); in Studien sank das Gewicht um 22,7 %, Novos Ziel von 25 % wurde aber verfehlt. Die Novo-Aktie liegt seit Jahresbeginn rund 25 % im Minus, der Markt für Abnehmmittel soll bis 2030 auf über 108 Mrd. $ wachsen.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Pharma",
-   "stimmung": "gemischt",
-   "headline": "Zulassung für Gilead, Studienpleiten bei Novartis und AstraZeneca",
-   "zusammenfassung": "Die FDA ließ Gileads Zelltherapie gegen Multiples Myelom zu (Aktie plus 4 %), Amgen vereinbarte eine siRNA-Partnerschaft im Wert von bis zu 7,1 Mrd. $ und AstraZeneca kauft Rhythm für 10,1 Mrd. $. Dagegen verfehlte Novartis' Ianalumab ein Studienziel, AstraZeneca stoppte den Krebs-Antikörper Volrustomig; Bayer ist mit rund 47 % Plus 2026 der beste DAX-Wert.",
-   "stand": "2026-12-24"
+   "stimmung": "positiv",
+   "headline": "Zulassung für Gilead, Studienerfolg für Regeneron, AstraZeneca lizenziert RNA-Therapie",
+   "zusammenfassung": "Gilead erhielt am 22.12. eine beschleunigte US-Zulassung für eine Zelltherapie gegen Blutkrebs, Regeneron meldete am 23.12. positive Phase-3-Daten gegen die Bluterkrankung PNH und will 2027 die Zulassung beantragen. AstraZeneca sichert sich für bis zu 440 Mio. $ eine inhalierbare RNA-Therapie von SpliSense gegen Atemwegserkrankungen.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cyberwerte vor Rekordjahr: Palo Alto, Fortinet und Okta auf Höchstständen",
-   "zusammenfassung": "Palo Alto (plus 168 %) und Fortinet (plus 146 %) erreichten am 21.12. Rekordhochs und steuern wie Okta auf ihr bestes Börsenjahr zu; neue Cyberangriffe und KI-Agenten treiben die Nachfrage. Die Bank of America erwartet, dass der Markt für Cybersicherheit von 209 Mrd. $ (2025) auf 412 Mrd. $ (2030) wächst, die hohen Bewertungen lassen aber wenig Spielraum.",
-   "stand": "2026-12-24"
+   "headline": "CrowdStrike will Zscaler für 43,9 Mrd. $ übernehmen",
+   "zusammenfassung": "CrowdStrike bietet 1,135 eigene Aktien je Zscaler-Aktie (rund 34 % Aufschlag) und erwartet nach Abschluss über 10 Mrd. $ wiederkehrenden Jahresumsatz; die Aktie hat sich binnen eines Jahres mehr als verdoppelt. Rückenwind kommt von Microsofts vorgezogener Frist für Post-Quanten-Verschlüsselung (Ende 2027), doch ähnliche Kurssprünge lagen drei Monate später oft wieder tiefer.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Defense",
-   "stimmung": "gemischt",
-   "headline": "Rheinmetall erholt sich leicht, Pentagon vergibt Milliardenaufträge",
-   "zusammenfassung": "Rheinmetall stieg am 23.12. auf gut 824 €, liegt aber weiter rund 47 % unter dem Vorjahr und fern vom Januar-Hoch bei 1.966 €. In den USA vergab das Pentagon im Dezember unter anderem knapp 913 Mio. $ an Boeing Sikorsky für Logistik und 193 Mio. $ an Lockheed Martin für F-35-Umbauten.",
-   "stand": "2026-12-24"
+   "stimmung": "positiv",
+   "headline": "Rheinmetall führt Dax-Weihnachtsrally an, US-Rüstung hofft auf bessere Verträge",
+   "zusammenfassung": "Rheinmetall stieg am 23.12. um 3,6 % und führte den Dax (26.306 Punkte) an, liegt seit Jahresbeginn aber rund 47 % im Minus. In den USA sollen neue Rahmenverträge über sieben bis zehn Jahre mit Inflationsausgleich und Vorauszahlungen Lockheed Martin, RTX und Boeing 2027 helfen.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Robotik",
    "stimmung": "positiv",
-   "headline": "Tesla holt sich Optimus-Zulieferer EMAG – Humanoiden-Branche sammelt Milliarden",
-   "zusammenfassung": "Das Bundeskartellamt hat am 23.12. erlaubt, dass Tesla Maschinen, Patente und Personal des schwäbischen Werkzeugmaschinenbauers EMAG übernimmt, der Präzisionsteile für die Optimus-Gelenke fertigt. Parallel trainiert Figure 400 Roboter rund um die Uhr, und Physical Intelligence soll über 1,5 Mrd. $ bei einer Bewertung von 20,6 Mrd. $ einsammeln.",
-   "stand": "2026-12-24"
+   "headline": "Agility Robotics springt um über 20 % – Digit-5-Aufträge über 300 Mio. $",
+   "zusammenfassung": "Agility Robotics stieg am 24.12. um bis zu 22 % auf ein Viermonatshoch, nachdem bedingte Mehrjahresaufträge für den humanoiden Roboter Digit 5 über mehr als 300 Mio. $ und acht neue Kundenstandorte bekannt wurden. Morgan Stanley nahm die Aktie in ihre Humanoiden-Liste auf und sieht 2027 als Jahr der Serienfertigung in Fabriken.",
+   "stand": "2026-12-25"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "SpaceX steigt nach Starship-Erfolg, Rocket Lab bleibt unter Druck",
-   "zusammenfassung": "SpaceX gewann am 23.12. gut 3 % auf 154,91 $, nach einem Starship-Test mit Fang von Booster und Oberstufe und Berichten über einen Chip-Deal mit Nvidia von rund 250 Mrd. $. Rocket Lab war am 22.12. um 8 % auf gut 56 $ gefallen, belastet von der Verschiebung der Neutron-Rakete auf 2027 und Verwässerung durch neue Aktien, trotz eines Auftragsbestands von 3,6 Mrd. $.",
-   "stand": "2026-12-24"
+   "headline": "Rocket Lab schließt Iridium-Kauf ab, SpaceX startet nach Weihnachten für die Space Force",
+   "zusammenfassung": "Rocket Lab hat die 8 Mrd. $ schwere Übernahme von Iridium (Umsatz 2025: 872 Mio. $) ein halbes Jahr früher als geplant abgeschlossen, die Aktie liegt dennoch rund 27 % unter Vorjahr. SpaceX (Schlusskurs 155,15 $, Börsenwert rund 2,1 Bio. $) will am 27.12. die geheime Space-Force-Mission USSF-494 starten.",
+   "stand": "2026-12-25"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "24.12.2026, 06:04 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "25.12.2026, 07:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

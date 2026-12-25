@@ -390,9 +390,9 @@
    "preis_level": "geklärt",
    "preis": "Hat einen Preisdeal (Most Favored Nation) mit der US-Regierung: Preissenkungen bei einzelnen Mitteln und neue Mittel nicht teurer als in anderen Industrieländern, im Gegenzug drei Jahre Schutz vor möglichen Pharma-Zöllen.",
    "pipeline": "Breite Krebs-Pipeline (u. a. Enhertu, Datroway, Orpathys plus Tagrisso mit FDA-Entscheidung voraussichtlich im 2. Quartal 2027) und ein Abnehm-Mittel in Tablettenform in Entwicklung. Mit Rhythm kommt nach Abschluss (erwartet im 1. Halbjahr 2027) das Mittel Imcivree gegen seltene Formen der Fettleibigkeit hinzu.",
-   "news": "AstraZeneca stellt laut Mitteilung vom 22.12. den bispezifischen Krebs-Antikörper Volrustomig in allen Tumorarten ein, nachdem eine Zwischenanalyse einer Phase-3-Studie bei Kopf-Hals-Krebs keine ausreichende Wirkung erwarten ließ. Das Mittel galt im Juli noch als Chance auf mehr als 5 Mrd. $ Spitzenumsatz.",
-   "news_url": "https://biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
-   "news_datum": "2026-12-22"
+   "news": "AstraZeneca hat laut STAT vom 23.12. von der israelischen Biotechfirma SpliSense eine inhalierbare RNA-Therapie im vorklinischen Stadium gegen Atemwegserkrankungen einlizenziert; der Vertrag ist bis zu 440 Mio. $ wert.",
+   "news_url": "https://statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases",
+   "news_datum": "2026-12-23"
   },
   {
    "symbol": "NVS",
@@ -469,10 +469,10 @@
    "patent": "Bis 2030 überschaubar, das Augenmittel Eylea leidet aber schon unter Biosimilars; laut Leerink größere Abläufe nach 2030.",
    "preis_level": "geklärt",
    "preis": "Gehört zu den 17 großen Herstellern, die laut US-Regierung alle einen Preisdeal (Most Favored Nation) unterschrieben haben; damit vorerst Schutz vor Pharma-Zöllen.",
-   "pipeline": "Dupixent (Entzündungen, mit Sanofi) wächst weiter; Hoffnungen ruhen auf Fettleibigkeit (Olatorepatid) und Genmedizin, während Fianlimab im Melanom in Phase 3 scheiterte.",
-   "news": "Laut STAT (15.12.) haben Patienten in den USA mehr als vier Dutzend Klagen eingereicht: Dupixent, das gemeinsam mit Sanofi vertriebene wichtigste Mittel, soll eine seltene Lymphom-Art auslösen oder verschlimmern können. Bewiesen ist das nicht; die Aktie stieg am 16.12. um 1,2 %.",
-   "news_url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/",
-   "news_datum": "2026-12-15"
+   "pipeline": "Dupixent (Entzündungen, mit Sanofi) wächst weiter; Hoffnungen ruhen auf Fettleibigkeit (Olatorepatid), Genmedizin und der PNH-Kombination Livsayis plus Pozelimab (US-Antrag 2027 geplant), während Fianlimab im Melanom in Phase 3 scheiterte.",
+   "news": "Regeneron meldete am 23.12. positive Phase-3-Daten (ACCESS-1) gegen die seltene Bluterkrankung PNH: Die Kombination aus dem siRNA-Mittel Livsayis und dem Antikörper Pozelimab war dem Standardmittel Eculizumab bei beiden Hauptzielen ebenbürtig; der US-Zulassungsantrag ist für 2027 geplant.",
+   "news_url": "https://gurufocus.com/news/9269048/regn-shares-in-focus-after-positive-pnh-phase-3-data",
+   "news_datum": "2026-12-23"
   },
   {
    "symbol": "BMY",

@@ -1,0 +1,335 @@
+{
+ "symbol": "S",
+ "risikoklasse": "spekulativ",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: SentinelOne wächst ordentlich (gut 20 %) und verdient bereinigt erstmals Geld, aber die Aktie hat sich seit April fast verdreifacht, liegt über dem durchschnittlichen Analystenziel und enthält eine Übernahmeprämie, für die es bisher kein Angebot gibt.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 34,57 $, 71 % über der steigenden 200-Tage-Linie (20,19 $; eigene 40-Wochen-Näherung 19,11 $) und 31 % über der 50-Tage-Linie (26,38 $). Saubere Aufwärtsstruktur: steigende Wochen- (19,75 → 21,58 → 21,77 $) und Tagestiefs (22,91 → 25,63 → 30,33 $), relative Stärke zum Sektor +38 Punkte (3 Monate) bzw. +81 Punkte (6 Monate). Abzug für extreme Überdehnung: Kurs direkt am 52-Wochen-Hoch (34,72 $), Schwankung 71,7 % im Jahr über dem eigenen Mittel (60 %); nächste Unterstützungen erst 26,38 $ und 25,29 $ (−24 bis −27 %).",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "max": 20,
+   "begruendung": "Verlust nach Rechnungslegung (GAAP-Gewinn je Aktie −0,94 $ über 12 Monate laut Dashboard), daher Umsatzbewertung: rund 376 Mio. verwässerte Aktien × 34,57 $ ≈ 13,0 Mrd. $, minus rund 0,5 Mrd. $ Nettokasse ≈ 12,5 Mrd. $ Unternehmenswert. Bei einem geschätzten Umsatz GJ 2028 von rund 1,44 Mrd. $ (Prognose GJ 2027 1,209 Mrd. $ plus rund 19 %, Schätzung) sind das knapp 9-fach – für 21–22 % Wachstum. ‚Rule of 40‘ (Wachstum plus Free-Cashflow-Marge): rund 22 + 9 = 31, unter 40. Forward-KGV 77 (Sektor-Median 57). Anfang Dezember lag das Kurs-Umsatz-Verhältnis bei 8,1 (Median seit Börsengang 9,5, 24/7 Wall St.), seither +30 %. Durchschnittliches Kursziel 29,81 $ (MarketBeat, 24.12.) liegt 14 % unter dem Kurs; nur BofA (40 $, 18.12.) liegt deutlich darüber. Ein Teil des Kurses ist Übernahmefantasie.",
+   "quellen": [
+    "https://last10k.com/sec-filings/s/0001583708-26-000062.htm",
+    "https://www.marketbeat.com/instant-alerts/price-sentinelone-nyse-s-hits-new-1-year-high-heres-what-happened-2026-12-24/",
+    "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-more-doubled-since-135347656.html",
+    "https://www.orcarouter.ai/blog/sentinelone-stock-has-the-bull-case-changed-after-cybersecurity-takeov"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "max": 20,
+   "begruendung": "Q3 GJ 2027 (8-K 3.12.): Umsatz 314,7 Mio. $ (+22 %), ARR 1,276 Mrd. $ (+21 %), Rekord-Netto-Neu-ARR 58 Mio. $, Kunden über 100.000 $ ARR 1.754. Bereinigte operative Marge 14,4 % (Vorjahr 6,8 %), GAAP −13,1 % (Vorjahr −28,3 %); Nettoverlust 40,8 Mio. $ im Quartal, 210 Mio. $ in neun Monaten. Bruttomarge sinkt leicht (GAAP 72,6 % nach 73,8 %). Aktienvergütung 238 Mio. $ in neun Monaten ≈ 27 % vom Umsatz – sehr hoch, der bereinigte Gewinn entsteht fast nur durch Herausrechnen. Free Cashflow 27,9 Mio. $ (9 %), in neun Monaten nur 45 Mio. $. Bilanz solide: 1,64 Mrd. $ Kasse und kurzfristige Anlagen plus 0,32 Mrd. $ langfristige, dagegen 1,4375 Mrd. $ zinslose Wandelanleihe bis 2031 (Oktober 2026). Keine Reichweitenfrage.",
+   "quellen": [
+    "https://last10k.com/sec-filings/s/0001583708-26-000062.htm",
+    "https://cryptobriefing.com/sentinelone-record-revenue-300-million-buyback/",
+    "https://stocktwits.com/news-articles/markets/equity/sentinel-one-stock-eyes-feb-2024-high-after-q3-beat-ceo-says-firm-on-track-for-record-net-new-arr-in-fy-27/cN54w7aR9rv",
+    "https://www.sec.gov/Archives/edgar/data/0001583708/000110465926116654/tm2627397d1_ex99-2.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Q3 übertraf Erwartungen (bereinigter Gewinn 0,11 $ vs. 0,09 $; Umsatz 314,7 vs. 310,2 Mio. $), Jahresprognose 1,209 Mrd. $, Aktie +12–14 %. Kursziele danach angehoben: Jefferies 35 $, TD Cowen 35 $, JPMorgan 33 $ (neutral), Wells Fargo 28 → 33 $ (equal weight, 19.12.), BofA Wiederaufnahme ‚Kaufen‘ 40 $ (18.12.). Gegenseite: Bernstein und FBN stuften im Herbst wegen Bewertung ab; Durchschnittsziel 29,81 $ unter Kurs; 16 Kaufen/13 Halten. Insider verkauften in 90 Tagen 815.825 Aktien für rund 21,4 Mio. $, kein Kauf (CEO 13,3 Mio. $ per 10b5-1-Plan am 5.10.). Short-Interest 27,9 Mio. Aktien (rund 8 % der Aktien, 2,8 Tage, Stand 30.11., Aggregator). Neues Rückkaufprogramm 300 Mio. $.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-sentinelone-nyse-s-hits-new-1-year-high-heres-what-happened-2026-12-24/",
+    "https://stocktwits.com/news-articles/markets/equity/sentinel-one-stock-eyes-feb-2024-high-after-q3-beat-ceo-says-firm-on-track-for-record-net-new-arr-in-fy-27/cN54w7aR9rv",
+    "https://www.defenseworld.net/2026/12/19/sentinelone-nyses-reaches-new-1-year-high-following-analyst-upgrade.html",
+    "https://www.timothysykes.com/news/sentinelone-inc-s-news-2026_10_13/",
+    "https://curvedtrading.com/stocks/s/short-interest/",
+    "https://www.orcarouter.ai/blog/sentinelone-stock-has-the-bull-case-changed-after-cybersecurity-takeov"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Cyber-Sektor im Rekordjahr; seit der angekündigten Übernahme von Zscaler durch CrowdStrike (43,9 Mrd. $, Aktientausch, rund 34 % Aufschlag; sektornews) handelt der Markt kleinere Anbieter als Übernahmeziele (Citizens, Oppenheimer laut Blog-Zusammenfassung). Das ist ein Stimmungs-, kein Fundamentaltreiber, und der Sektor ist überfüllt. Konsolidierung kann auch schaden: Ein größerer CrowdStrike mit Zscaler-Netzwerk drückt im Wettbewerb. Zinsen: Die Fed hat zweimal erhöht, Markt erwartet weitere Erhöhung am 27.1. (termine.json) – Gift für hoch bewertete Verlust-Software. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0705).",
+   "quellen": [
+    "https://www.orcarouter.ai/blog/sentinelone-stock-has-the-bull-case-changed-after-cybersecurity-takeov"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen. Q4-Zahlen GJ 2027 und Ausblick GJ 2028 voraussichtlich Mitte März 2027 (Vorjahr: Datum am 12.2.2026 angekündigt, Zahlen im März; Termin 2027 nicht bestätigt). Die letzten Reaktionen auf Zahlen waren heftig: Mai 2026 Kursrutsch (schwacher Ausblick, Stellenabbau), August −8 %, Dezember +12–14 %. Übernahmegerüchte sind ein zweiseitiges Lückenrisiko: Ein Dementi oder ein Bieter für einen Konkurrenten kann die Prämie über Nacht entfernen.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260212332478/en/SentinelOne-Announces-Date-of-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results/",
+    "https://www.timothysykes.com/news/sentinelone-inc-s-news-2026_10_13/",
+    "https://cryptobriefing.com/sentinelone-record-revenue-300-million-buyback/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Kernzahlen aus 8-K (Q3) und 8-K zur Wandelanleihe (Tier 1, über eine EDGAR-Kopie gelesen). Kursziele, Insider und Short-Interest aus Aggregatoren mit Datum. Nicht belegt: Konsens für Umsatz/Gewinn GJ 2028 (aus Forward-KGV abgeleitet: 34,57 ÷ 77,08 ≈ 0,45 $), Revisionstrend in Zahlen, Aktienanzahl im Jahresvergleich, CrowdStrike-Zscaler-8-K (Abruf blockiert). Übernahmegerüchte nur Tier 3/4 ohne Bestätigung – fließen nicht positiv ein. Datencheck ‚eingeschränkt‘ (200-Tage-Linie 5,7 % Abweichung zur Wochen-Näherung; KGV fehlt wegen Verlust).",
+   "quellen": [
+    "https://last10k.com/sec-filings/s/0001583708-26-000062.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001583708/000110465926116654/tm2627397d1_ex99-2.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "SentinelOne ist die Nummer drei bis vier im Markt für Endgeräteschutz (EDR/XDR) hinter CrowdStrike und Microsoft und baut mit KI-Funktionen (Purple AI), Daten-Plattform und Cloud-Schutz eine Plattform auf; Lenovo-Vorinstallation und Partner wie Ingram Micro verbreitern den Vertrieb. Der Burggraben ist schmaler als bei CrowdStrike: Microsoft bündelt Defender in seine Lizenzen, CrowdStrike wird durch Zscaler noch breiter. Das Management hat die Marge deutlich verbessert, aber nach Jahren der Verwässerung und mehreren Ausblick-Enttäuschungen (März 2025, Mai 2026) ist der Track Record durchwachsen. Langfristig ist SentinelOne eher Übernahmeziel als eigenständiger Sieger – das ist eine Option, kein Plan.",
+ "pre_mortem": [
+  "Kein Bieter kommt, die nach der CrowdStrike-Zscaler-Fusion eingepreiste Übernahmeprämie verschwindet, und die Aktie fällt auf die 200-Tage-Linie zurück",
+  "Ausblick GJ 2028 im März mit ARR-Wachstum unter 20 % oder enttäuschender Marge – wie schon im März 2025 und Mai 2026",
+  "Zinserhöhungen der Fed lösen eine Rotation aus teurer Verlust-Software aus; der überfüllte Cyber-Sektor korrigiert gemeinsam"
+ ],
+ "bull_bedingungen": [
+  "Ein konkretes Übernahmeangebot mit Aufschlag (oder glaubwürdiger Bericht einer Tier-1/2-Quelle über Gespräche)",
+  "Alternativ: Ausblick GJ 2028 mit ARR-Wachstum über 21 % und bereinigter operativer Marge deutlich über 15 %",
+  "Cyber-Sektor bleibt trotz steigender Zinsen bevorzugt"
+ ],
+ "gegenthese": "SentinelOne beschleunigt erstmals seit Jahren (Rekord-Netto-Neu-ARR, Margensprung auf 14 %), hat 1,6 Mrd. $ Kasse, kauft Aktien zurück und ist nach der CrowdStrike-Zscaler-Fusion der logische nächste Übernahmekandidat für Palo Alto, Cisco oder einen Finanzinvestor. Mit knapp 9-fachem Umsatz ist sie günstiger als CrowdStrike, Zscaler oder Cloudflare, die bei ähnlichem Wachstum deutlich teurer sind.",
+ "kill_kriterien": [
+  "Schlusskurs unter 25,29 $ (tiefster Schluss der letzten 20 Tage) → Ausbruch gescheitert",
+  "Ausblick im März 2027 mit ARR-Wachstum unter 18 % oder bereinigter operativer Marge unter 12 % für GJ 2028",
+  "Dementi von Übernahmegesprächen oder Kauf eines Konkurrenten (z. B. durch Palo Alto) – Prämie fällt weg",
+  "Positiv-Kipp: konkretes Übernahmeangebot oder Rücksetzer Richtung 21–22 $ (Wochentiefs Okt./Nov.) bei intakter Prognose → neu prüfen"
+ ],
+ "bias_check": "Recency: +134 % in einem Jahr und +190 % seit dem April-Tief, die Kursziele laufen dem Kurs hinterher. Die Übernahmestory ist eingängig, hat aber keine einzige bestätigte Quelle – ich habe sie bewusst nicht positiv gewertet. Umgekehrt nicht übersehen: Das Geschäft hat sich messbar verbessert (Marge, Netto-Neu-ARR), das habe ich in P3/P4 gewertet.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (geschätzt)",
+  "titel": "SentinelOne: Q4-Zahlen GJ 2027 und Ausblick GJ 2028 – Termin geschätzt (Mitte März, Vorjahresmuster), nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 12.57,
+   "annahmen": {
+    "umsatz_vorwaerts_mrd": 1.55,
+    "umsatz_wachstum": "+12 bis +14 %",
+    "multiple": "EV/Umsatz 2,8 (auf Umsatz der folgenden 12 Monate Ende 2027, ≈ GJ 2029)",
+    "nettoverschuldung": "Nettokasse rund 0,5 Mrd. $ (Kasse inkl. langfristiger Anlagen 1,955 Mrd. $ minus Wandelanleihe 1,4375 Mrd. $ Nennwert, 8-K 3.12.)",
+    "verwaesserung": "385 Mio. verwässerte Aktien (376,5 Mio. bereinigt verwässert Q3 plus rund 2 % netto Aktienvergütung nach Rückkäufen); Wandelanleihe (46 Mio. Aktien ab 31,21 $) bis 48,02 $ durch Capped Call weitgehend abgesichert, daher nicht gesondert addiert",
+    "rechnung": "1,55 Mrd. × 2,8 + 0,5 Mrd. = 4,84 Mrd. $ ÷ 385 Mio. = 12,57 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum bricht ein (Kundenverluste an CrowdStrike/Microsoft), Übernahmefantasie verschwindet, Cyber-Sektor wird bei steigenden Zinsen auf das Niveau vom April 2026 (Tief 11,81 $) zurückbewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 20.58,
+   "annahmen": {
+    "umsatz_vorwaerts_mrd": 1.65,
+    "umsatz_wachstum": "+15 bis +17 %",
+    "multiple": "EV/Umsatz 4,5 (auf Umsatz der folgenden 12 Monate Ende 2027, ≈ GJ 2029)",
+    "nettoverschuldung": "Nettokasse rund 0,5 Mrd. $ (Kasse inkl. langfristiger Anlagen 1,955 Mrd. $ minus Wandelanleihe 1,4375 Mrd. $ Nennwert, 8-K 3.12.)",
+    "verwaesserung": "385 Mio. verwässerte Aktien (376,5 Mio. bereinigt verwässert Q3 plus rund 2 % netto Aktienvergütung nach Rückkäufen); Wandelanleihe (46 Mio. Aktien ab 31,21 $) bis 48,02 $ durch Capped Call weitgehend abgesichert, daher nicht gesondert addiert",
+    "rechnung": "1,65 Mrd. × 4,5 + 0,5 Mrd. = 7,92 Mrd. $ ÷ 385 Mio. = 20,58 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Kein Bieter, Ausblick im März mit ARR-Wachstum unter 20 %, die Bewertung fällt auf das Niveau vor der Fusionswelle (Kurs um die 200-Tage-Linie).",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 43,
+   "kursziel": 30.17,
+   "annahmen": {
+    "umsatz_vorwaerts_mrd": 1.71,
+    "umsatz_wachstum": "+18 bis +20 %",
+    "multiple": "EV/Umsatz 6,5 (auf Umsatz der folgenden 12 Monate Ende 2027, ≈ GJ 2029)",
+    "nettoverschuldung": "Nettokasse rund 0,5 Mrd. $ (Kasse inkl. langfristiger Anlagen 1,955 Mrd. $ minus Wandelanleihe 1,4375 Mrd. $ Nennwert, 8-K 3.12.)",
+    "verwaesserung": "385 Mio. verwässerte Aktien (376,5 Mio. bereinigt verwässert Q3 plus rund 2 % netto Aktienvergütung nach Rückkäufen); Wandelanleihe (46 Mio. Aktien ab 31,21 $) bis 48,02 $ durch Capped Call weitgehend abgesichert, daher nicht gesondert addiert",
+    "rechnung": "1,71 Mrd. × 6,5 + 0,5 Mrd. = 11,62 Mrd. $ ÷ 385 Mio. = 30,17 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "SentinelOne liefert solide (ARR +19–21 %, Marge steigt), aber die Übernahmeprämie bröckelt ohne konkretes Angebot; Bewertung normalisiert sich leicht, nahe dem Analysten-Durchschnittsziel.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 47.53,
+   "annahmen": {
+    "umsatz_vorwaerts_mrd": 1.78,
+    "umsatz_wachstum": "+21 bis +23 %",
+    "multiple": "EV/Umsatz 10 (auf Umsatz der folgenden 12 Monate Ende 2027, ≈ GJ 2029)",
+    "nettoverschuldung": "Nettokasse rund 0,5 Mrd. $ (Kasse inkl. langfristiger Anlagen 1,955 Mrd. $ minus Wandelanleihe 1,4375 Mrd. $ Nennwert, 8-K 3.12.)",
+    "verwaesserung": "385 Mio. verwässerte Aktien (376,5 Mio. bereinigt verwässert Q3 plus rund 2 % netto Aktienvergütung nach Rückkäufen); Wandelanleihe (46 Mio. Aktien ab 31,21 $) bis 48,02 $ durch Capped Call weitgehend abgesichert, daher nicht gesondert addiert",
+    "rechnung": "1,78 Mrd. × 10 + 0,5 Mrd. = 18,3 Mrd. $ ÷ 385 Mio. = 47,53 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Konkretes Übernahmeangebot (z. B. eines Plattformanbieters) mit Aufschlag oder deutliche Wachstumsbeschleunigung mit Ausblick über Konsens; Cyber-Euphorie hält an.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "erwartete_haltedauer": "Kein Einstieg zum jetzigen Kurs; nach den Zahlen im März oder nach Rücksetzer Richtung 21–26 $ neu prüfen",
+ "handelbarkeit": "In Deutschland über Tradegate, Lang & Schwarz und Frankfurt handelbar (Erfahrungswert, heute nicht einzeln geprüft); Spread außerhalb der US-Handelszeit oft 0,5–1 %, Order besser 15:30–22:00",
+ "quellenbewertung": [
+  {
+   "url": "https://last10k.com/sec-filings/s/0001583708-26-000062.htm",
+   "titel": "SentinelOne 8-K, Exhibit 99.1: Ergebnisse Q3 GJ 2027 (3.12.2026, EDGAR-Kopie)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +22 %, ARR +21 %, bereinigte operative Marge 14,4 %, GAAP-Verlust 40,8 Mio. $, Aktienvergütung 71 Mio. $ im Quartal, Kasse 1,64 Mrd. $, Prognose GJ 2027 1,209 Mrd. $ Umsatz, Q4 412 Mio. verwässerte Aktien, Rückkauf 300 Mio. $.",
+   "gegenargument": "Bereinigte Gewinne klammern eine Aktienvergütung von rund einem Viertel des Umsatzes aus; nach GAAP bleibt ein Verlust."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001583708/000110465926116654/tm2627397d1_ex99-2.htm",
+   "titel": "SentinelOne 8-K, Exhibit 99.2: Preisfestsetzung Wandelanleihe 2031 (Oktober 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "1,25 Mrd. $ (plus Option 187,5 Mio. $) zinslose Wandelanleihe bis 2031, Wandlungspreis 31,21 $, Capped Call bis 48,02 $, 150 Mio. $ für Rückkauf zu 24,01 $.",
+   "gegenargument": "Der Capped Call neutralisiert die Verwässerung bis 48,02 $ weitgehend; darüber und bei Barbedarf 2031 wird es teuer."
+  },
+  {
+   "url": "https://cryptobriefing.com/sentinelone-record-revenue-300-million-buyback/",
+   "titel": "Crypto Briefing: SentinelOne Rekordumsatz, 300-Mio.-Rückkauf (Dez. 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt die Q3-Zahlen, 1.754 Kunden über 100.000 $ ARR und eine nachbörsliche Reaktion von +9–12 %.",
+   "gegenargument": "Nur Sekundärwiedergabe, inhaltlich deckungsgleich mit dem 8-K."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/sentinel-one-stock-eyes-feb-2024-high-after-q3-beat-ceo-says-firm-on-track-for-record-net-new-arr-in-fy-27/cN54w7aR9rv",
+   "titel": "Stocktwits: SentinelOne nach Q3-Übertreffen, Rekord-Netto-Neu-ARR (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "kernaussage": "Netto-Neu-ARR 58 Mio. $ (Q3-Rekord); TD Cowen und Jefferies je 35 $, Wells Fargo 28 $; vorbörslich +14 %.",
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "gegenargument": "Ein Rekordquartal nach schwachen Vorquartalen ist noch kein Trend."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-sentinelone-nyse-s-hits-new-1-year-high-heres-what-happened-2026-12-24/",
+   "titel": "MarketBeat: SentinelOne auf neuem Jahreshoch (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens ‚Moderate Buy‘ (16 Kaufen, 13 Halten), Durchschnittsziel 29,81 $; Insider verkauften in 90 Tagen 815.825 Aktien für 21,4 Mio. $.",
+   "gegenargument": "Durchschnittsziele enthalten veraltete Ziele aus dem Herbst und hinken nach Rallys hinterher."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/19/sentinelone-nyses-reaches-new-1-year-high-following-analyst-upgrade.html",
+   "titel": "Defense World: SentinelOne neues Jahreshoch nach Kurszielerhöhung (19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo hebt Ziel auf 33 $ (equal weight, keine Hochstufung), CAO verkaufte am 9.12. per 10b5-1-Plan zu 32,54 $.",
+   "gegenargument": "Automatisch erzeugter Text; die Überschrift ‚Upgrade‘ ist irreführend."
+  },
+  {
+   "url": "https://www.orcarouter.ai/blog/sentinelone-stock-has-the-bull-case-changed-after-cybersecurity-takeov",
+   "titel": "Orcarouter-Blog: SentinelOne-Übernahmegerede ohne Angebot (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Seit der CrowdStrike-Zscaler-Fusion wird SentinelOne als Ziel gehandelt (Citizens, Oppenheimer), es gibt aber laut EDGAR-Prüfung weder Bieter noch Angebot noch 13D; BofA nahm am 18.12. mit ‚Kaufen‘ und 40 $ wieder auf.",
+   "gegenargument": "Unbekannter Blog; nur als Warnsignal genutzt (Prämie ohne Grundlage), nicht positiv."
+  },
+  {
+   "url": "https://www.sdxcentral.com/news/palo-alto-networks-in-talks-to-acquire-sentinelone-report/",
+   "titel": "SDxCentral: Palo Alto in Gesprächen über SentinelOne (22.7.2025)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Ein israelischer Bericht nannte 2025 Gespräche mit Palo Alto bei 8–10 Mrd. $ Bewertung, ohne Bestätigung; der Kurs fiel danach zurück.",
+   "gegenargument": "17 Monate alt, nie bestätigt – zeigt, dass Gerüchte bei SentinelOne regelmäßig verpuffen."
+  },
+  {
+   "url": "https://www.timothysykes.com/news/sentinelone-inc-s-news-2026_10_13/",
+   "titel": "Timothy Sykes News: SentinelOne herabgestuft wegen Bewertung (13.10.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bernstein (auf Market Perform, Ziel 25 $) und FBN (auf Sector Perform, 24 $) stuften ab – ausdrücklich wegen Bewertung, nicht wegen des Geschäfts.",
+   "gegenargument": "Die Abstufungen kamen bei 24–25 $; seither hat das Q3 die Fundamentaldaten verbessert."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-more-doubled-since-135347656.html",
+   "titel": "24/7 Wall St. (Yahoo): SentinelOne mehr als verdoppelt seit April – Gewinne mitnehmen? (4.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Vor den Zahlen 8,1-facher Umsatz (Median seit Börsengang 9,5), Forward-KGV rund 67; Wandelanleihe kann verwässern, Q4-Verwässerte Aktien 412 Mio.",
+   "gegenargument": "Meinungsartikel mit Gewinnmitnahme-Tenor, nur für Zahlen genutzt."
+  },
+  {
+   "url": "https://curvedtrading.com/stocks/s/short-interest/",
+   "titel": "Curvedtrading: Short-Interest SentinelOne (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "27,9 Mio. Aktien leer verkauft, 2,8 Tage zur Eindeckung.",
+   "gegenargument": "Ein Teil der Leerverkäufe sind vermutlich Absicherungen von Wandelanleihe-Käufern, kein echter Negativ-Bet."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260212332478/en/SentinelOne-Announces-Date-of-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results/",
+   "titel": "Business Wire: SentinelOne kündigt Termin der Q4-Zahlen GJ 2026 an (12.2.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahresmuster: Terminankündigung Mitte Februar, Q4-Zahlen im März – Grundlage für den geschätzten Termin Mitte März 2027.",
+   "gegenargument": "Der Termin 2027 ist nicht angekündigt und kann abweichen."
+  }
+ ],
+ "negativ_suche": [
+  "SentinelOne downgrade OR lawsuit OR \"short seller\" OR \"guidance cut\" 2026 (25.12.) – Bewertungs-Abstufungen Bernstein/FBN (Herbst 2026), schwacher Ausblick mit Stellenabbau (Mai 2026), Gewinnprognose gekürzt (August 2026, −8 %); kein Short-Seller-Report, keine neue Klage gefunden",
+  "SentinelOne convertible notes offering 2031 (25.12.) – 1,4375 Mrd. $ Wandelanleihe im Oktober, Aktie fiel bei Ankündigung um 7 %; Wandlungspreis 31,21 $ ist inzwischen überschritten",
+  "SentinelOne takeover rumor 2026 (25.12.) – nur Spekulation (Analysten/Blogs) nach CrowdStrike-Zscaler, kein Bieter, keine Tier-1/2-Bestätigung; frühere Gerüchte 2023 und 2025 verpufften",
+  "SentinelOne insider selling (über MarketBeat/Defense World, 25.12.) – 21,4 Mio. $ Verkäufe in 90 Tagen, keine Käufe"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Analystenkonsens Umsatz/Gewinn GJ 2028 und Revisionstrend in Zahlen (nur aus Forward-KGV abgeleitet)",
+  "Aktienanzahl im Jahresvergleich (nur Quartalsdurchschnitt 345,8 Mio. Basis / 376,5 Mio. bereinigt verwässert)",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Blockiert/nicht gelesen: https://stockanalysis.com/stocks/s/forecast/, https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803d8k.htm (CrowdStrike-Zscaler-Fusionsvertrag), CNBC-Bericht Mai 2026 (Abruf fehlgeschlagen)"
+ ],
+ "selbstkritik": "Erstprüfung. Die Geschäftszahlen sind aus Primärquellen, die Szenarien beruhen auf geschätztem Umsatz und Multiples. Die Spanne von 12,57 bis 47,53 $ ist breit, entspricht aber der tatsächlichen Schwankung (Tief 11,81 $ im April). Score 49 liegt an der Grenze zu ‚eingeschränkt‘: Das Unternehmen ist klar besser als vor einem Jahr, das Urteil betrifft Preis, Überdehnung und eine nicht belegte Übernahmeprämie. Risikoklasse ‚spekulativ‘ wegen GAAP-Verlust und hoher Aktienvergütung, obwohl die Bilanz solide ist.",
+ "dividende": null
+}

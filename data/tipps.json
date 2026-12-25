@@ -194,11 +194,11 @@
    "symbol": "IONQ",
    "thema": "Quanten-Sicherheit (NSA-Warnung)",
    "these": "Die Warnungen von NSA, CISA und Weißem Haus vor der Verwundbarkeit heutiger Verschlüsselung treiben Quantenwerte; JPMorgan will bis 1.7.2027 quantensichere Verschlüsselung einführen. Im 3. Quartal wuchs IonQs Umsatz um 336 % auf 173,8 Mio. $.",
-   "risiko": "Am 22.12. fiel die Aktie um rund 9 % auf etwa 33 $, nachdem IonQ knapp 3,45 Mio. Aktien eines Altaktionärs zum Weiterverkauf registriert hatte und die neuen US-Chip-Exportbeschränkungen Technologiewerte belasteten. Der operative Verlust lag im 3. Quartal bei 433 Mio. $, die Kapitalerhöhung über 2 Mrd. $ vom Oktober verwässert.",
+   "risiko": "Am 22. und 23.12. fiel die Aktie zusammen mit anderen Quantenwerten auf rund 30,70 $ (seit Jahresbeginn etwa minus 32 %), belastet durch knapp 3,45 Mio. zum Weiterverkauf registrierte Aktien eines Altaktionärs und ein vom Repräsentantenhaus beschlossenes Gesetz gegen Chip-Exporte nach China. Trotz angehobener Umsatzprognose (505–515 Mio. $ für 2026) bleiben hohe operative Verluste und Verwässerung.",
    "quelle1_titel": "GuruFocus: IonQ jumps 12% as federal encryption warning lifts quantum names",
    "quelle1_url": "https://www.gurufocus.com/news/9238110/ionq-stocks-jump-1228-as-federal-encryption-warning-lifts-quantum-names",
-   "quelle2_titel": "24/7 Wall St.: IonQ sinks 9% after registering 3.45 million shares for resale (22.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/"
+   "quelle2_titel": "24/7 Wall St.: IonQ is down 32% this year and sliding 6% as quantum stocks sell off (23.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40"
   },
   {
    "symbol": "QBTS",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. Am 21.12. stieg die Aktie auf ein Rekordhoch, nachdem Morgan Stanley die Firma in ihre Liste der 100 wichtigsten Humanoiden-Werte aufnahm; dazu kommen feste mehrjährige Bestellungen für den Digit 5 über mehr als 300 Mio. $, erste Kunden sollen ihn im 1. Halbjahr 2027 erhalten.",
-   "risiko": "Dem Börsenwert von rund 3,9 Mrd. $ stehen nur etwa 0,4 Mio. $ Umsatz und rund 500 Mio. $ Verlust in zwölf Monaten gegenüber. Die gemeldeten Digit-5-Bestellungen über mehr als 300 Mio. $ hängen an Meilensteinen, und frühere Geldgeber verkaufen bereits Aktien.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. Am 24.12. sprang die Aktie um bis zu 22 % auf ein Viermonatshoch, getragen von bedingten mehrjährigen Digit-5-Bestellungen über mehr als 300 Mio. $, acht neuen Kundenstandorten und der Aufnahme in Morgan Stanleys Liste der 100 wichtigsten Humanoiden-Werte.",
+   "risiko": "Dem Börsenwert von rund 4 Mrd. $ stehen nur minimale Umsätze und hohe Verluste gegenüber. Die Bestellungen über mehr als 300 Mio. $ sind an Bedingungen geknüpft, und Insider haben im letzten Jahr Aktien für rund 10 Mio. $ verkauft.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "Benzinga: Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus (21.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on"
+   "quelle2_titel": "GuruFocus: AGLT Stock Jumps on $300M Digit 5 Robot Orders (24.12.2026)",
+   "quelle2_url": "https://www.gurufocus.com/news/9270770/aglt-stock-jumps-on-300m-digit-5-robot-orders"
   },
   {
    "symbol": "OUST",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "24.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "25.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

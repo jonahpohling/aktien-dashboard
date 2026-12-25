@@ -1,0 +1,352 @@
+{
+ "symbol": "USAR",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Die Erholung auf 6,10 $ ändert nichts daran, dass USA Rare Earth bisher kaum Umsatz macht, vom Staat noch keinen Dollar erhalten hat, Analysten ihre Ziele halbieren und das Pentagon-Verbot ab 1.1. durch Ausnahmen und die verlängerte Waffenruhe mit China an Schärfe verliert.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 6,10 $ (Dashboard), +37 % vom Rekordtief 4,46 $ (16.12.) in sechs Handelstagen, aber weiter 62 % unter der fallenden 200-Tage-Linie (16,26 $, −6,5 % Steigung) und unter der 50-Tage-Linie (7,64 $); 3 Monate −60 %, 6 Monate −75 %, schwächer als der Sektor. Der Sprung am 23.12. (Tageshoch 6,99 $ auf Gerüchte über ein chinesisches Exportverbot) brach noch am selben Tag ein (Schluss 5,82 $, nachbörslich ~5,42 $). Ein höheres Tief ist laut Basisdaten noch nicht bestätigt; Schwankung 109 % im Jahr über dem Jahresmittel (92 %).",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "max": 20,
+   "begruendung": "375,3 Mio. Aktien (10-Q, 6.11.) plus 55,4 Mio. neue Aktien (14.12.) ≈ 431 Mio. Aktien, bei 6,10 $ rund 2,6 Mrd. $ Börsenwert (Dashboard-Wert 2,29 Mrd. $ beruht vermutlich auf alter Aktienzahl). Rechnerische Barmittel ~1,18 Mrd. $ gegen ~306 Mio. $ Schuldscheine und ~362 Mio. $ Lizenz-/Royalty-Verpflichtungen → Unternehmenswert grob 2,1 Mrd. $ bei 16 Mio. $ Umsatz in zwölf Monaten. Die 2027-Ziele (Serra Verde 6.400 t, EBITDA-Exit 550–650 Mio. $) hat der Finanzchef im November nicht bestätigt; bezahlt wird ein Hochlauf, der noch nicht bewiesen ist.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-1.htm",
+    "https://finviz.com/news/419678/usa-rare-earth-misses-badly-as-the-serra-verde-production-pivot-arrives-alongside-slipping-timelines-and-an-unreaffirmed-2027-ebitda-target"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "max": 20,
+   "begruendung": "Q3: Umsatz 3,0 Mio. $, operativer Verlust 141 Mio. $; neun Monate operativer Abfluss 228 Mio. $ plus 183 Mio. $ Investitionen. Barmittel inkl. gebundener Mittel 1,16 Mrd. $ (30.9.) → 898 Mio. $ (4.12.) → pro forma ~1,18 Mrd. $ nach der Kapitalerhöhung. Gegen ~650 Mio. $ Investitionen 2027 plus geschätzt 250–350 Mio. $ operativen Abfluss reicht das rund 14–18 Monate (eigene Schätzung) – über der K.-o.-Grenze, aber Ende 2027 knapp. Aktienzahl laut 24/7 Wall St. +136 % in einem Jahr; Schutzklauseln senken Wandlungs-/Ausübungspreise von Vorzugsaktien und Optionsscheinen auf 5,42 $. Integration: William Blair nennt Rohstoffengpässe bei LCM, die Stillwater bremsen; Stillwater verkauft bisher nur Prototyp-Mengen, Linie 1b (insgesamt 1.200 t/Jahr) erst Q2 2027 statt Q1.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://finviz.com/news/419678/usa-rare-earth-misses-badly-as-the-serra-verde-production-pivot-arrives-alongside-slipping-timelines-and-an-unreaffirmed-2027-ebitda-target",
+    "https://stocktwits.com/news-articles/markets/equity/usar-stock-gets-a-downgrade-william-blair-sees-near-term-challenges-pushes-sales-and-margin-estimates-to-2028/cNb7NaHR9Xt",
+    "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 1,
+   "max": 10,
+   "begruendung": "Durchweg negative Revisionen: William Blair auf ‚Market Perform‘ (16.11.), Canaccord Ziel 32 → 10 $ (27.11.), StoneX auf Halten (1.12.), Northland 20 → 9,50 $ (17.12.), Roth 20 → 10 $ (21.12.); die Kaufempfehlungen bleiben, die Ziele schrumpfen. Handelsministerium: bisher 0 $ ausgezahlt (Lutnick laut CNBC, via 24/7 Wall St.), die Firma warnt selbst vor einem möglichen Verzugsfall. NPR (16.12.): Hauptabnehmer von Serra Verde ist eine Pentagon-finanzierte Firma mit unbekanntem Eigentümer; Demokraten untersuchen Lutnick-Verbindungen (Cantor war Platzierungsführer). Leerverkäufe laut 24/7 Wall St. 23,8 % des Streubesitzes.",
+   "quellen": [
+    "https://www.tikr.com/blog/roth-mkm-cut-its-usa-rare-earth-target-in-half-it-still-sees-93-upside",
+    "https://stocktwits.com/news-articles/markets/equity/usar-stock-gets-a-downgrade-william-blair-sees-near-term-challenges-pushes-sales-and-margin-estimates-to-2028/cNb7NaHR9Xt",
+    "https://www.opb.org/article/2026/12/16/rare-earth-firm-tied-to-lutnick-has-a-secretive-pentagon-funded-customer/",
+    "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Das Pentagon-Verbot (DFARS 252.225-7052) tritt am 1.1.2027 in Kraft, aber laut Bloomberg (via roic.ai, 4.12.) gibt es Ausnahmen in dringenden Fällen für bis zu zwei Jahre, verlängerbar; Fachleute erwarten Ausnahmen für viele Programme, weil Kapazität außerhalb Chinas fehlt (S&P Global). Am 23.12. verlängerten USA und China die Waffenruhe bis 10.7.2027 – China hält Exportkontrollen auf seltene Erden zurück, Preisdruck außerhalb Chinas bleibt. Gegenläufig: Reuters-Bericht über ein mögliches chinesisches Exportverbot wegen des Chip-Gesetzes S. 6088 (nicht bestätigt). Politisches Risiko (Lutnick-Untersuchung), hohe Zins- und Dollar-Empfindlichkeit für Euro-Anleger.",
+   "quellen": [
+    "https://www.roic.ai/news/pentagon-to-offer-waivers-for-chinese-critical-minerals-as-defense-restrictions-loom-12-04-2026",
+    "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101626-pentagon-magnet-ban-likely-to-require-waivers-as-2027-deadline-nears",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64435044/usa-rare-earth-stock-volatile-after-us-china-extend-trade-truce",
+    "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "1.1.2027 ist kein binäres Ereignis – Inkrafttreten bekannt, Ausnahmen angekündigt; eher ‚sell the news‘-Risiko. Offene Termine ohne Datum: Entscheidung über S. 6088 (Unterschrift/Veto) und mögliche chinesische Reaktion, Prüfung des Plans 2027 durch das Handelsministerium (Verzugsfall möglich), Zahlen für Q4 voraussichtlich März 2027 (Datum nicht bestätigt). Sperrfrist für neue Aktien der Firma 60 Tage ab 14.12. (mit Ausnahmen) – danach ist eine weitere Kapitalaufnahme jederzeit möglich.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64435044/usa-rare-earth-stock-volatile-after-us-china-extend-trade-truce",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Kern aus Primärquellen (10-Q Q3, 8-K vom 14.12. mit Präsentation), ergänzt um NPR (Tier 2) und mehrere Tier-3-Berichte zu Analysten und Politik. Lücken: exakte voll verwässerte Aktienzahl nach Schutzklauseln, Barmittel Ende Dezember, echte Magnetmengen aus Stillwater, Serra-Verde-Absatz Q4 (Ziel >325 t), Bestätigung des Schlusskurses 24.12. (Benzinga meldete mittags 5,78 $, Dashboard 6,10 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm",
+    "https://www.opb.org/article/2026/12/16/rare-earth-firm-tied-to-lutnick-has-a-secretive-pentagon-funded-customer/"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 62 % unter der fallenden 200-Tage-Linie, Schätzungen und Kursziele sinken, kein bestätigtes höheres Tief."
+ ],
+ "langfrist": "USA Rare Earth baut eine Kette von der Mine (Serra Verde in Brasilien, später Round Top in Texas) über Metallherstellung (LCM in England) bis zum Magneten (Stillwater, Oklahoma) auf. Strategisch ist das für den Westen wertvoll, und das Pentagon-Verbot schafft langfristig geschützte Nachfrage (laut Sprott 3.000–4.000 t im Jahr, bis 2030 rund 10.000 t). Wirtschaftlich ist noch nichts bewiesen: Zeitpläne rutschen, LCM hat Rohstoffengpässe, der Staat hat noch nichts gezahlt, und Chinas Preispolitik sowie Ausnahmen bestimmen, wie viel die Abschottung wert ist.",
+ "pre_mortem": [
+  "Serra Verde und Stillwater verfehlen die Hochlaufziele, das Handelsministerium erklärt den Plan 2027 für unvereinbar, und 2027 folgt eine weitere Kapitalerhöhung unter 5 $",
+  "Pentagon-Ausnahmen und die bis Juli 2027 verlängerte Waffenruhe halten chinesisches Material im Markt, die Preise außerhalb Chinas fallen Richtung Mindestpreis",
+  "Die Lutnick-/US-SIIE-Untersuchung führt zu politischem Gegenwind und gefährdet Förderung oder Abnahmevertrag"
+ ],
+ "bull_bedingungen": [
+  "Serra Verde erreicht Q2 2027 die 4.000-t-Rate und bis Ende 2027 6.400 t",
+  "Erste Auszahlung des Handelsministeriums ohne Verzugsstreit",
+  "Stillwater liefert Magnete in nennenswerter Menge (Linie 1b Q2 2027) und LCM löst die Rohstoffengpässe",
+  "China verschärft trotz Waffenruhe die Exportkontrollen oder das Pentagon vergibt kaum Ausnahmen"
+ ],
+ "gegenthese": "Bei rund 2,6 Mrd. $ Börsenwert stehen ~1,2 Mrd. $ Barmittel, eine liefernde Mine mit 15-jährigem Abnahmevertrag zu Mindestpreisen und ein staatlicher Förderrahmen von bis zu 1,6 Mrd. $ gegenüber; das Programm 2027 ist laut Firma ohne Staatsgeld finanziert. Ab 1.1. sind chinesische Magnete in Rüstungsgütern grundsätzlich verboten, und fünf Analysten sehen Kursziele von 9,50–10 $.",
+ "kill_kriterien": [
+  "Handelsministerium erklärt den Plan 2027 für unvereinbar mit den Förderverträgen → Extremszenario",
+  "Neue Kapitalerhöhung über 10 % der Aktien (rund 43 Mio. Stück) in den nächsten 12 Monaten → noch negativer",
+  "Schlusskurs unter 4,37 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "positiv: erste nennenswerte Auszahlung des Handelsministeriums und Serra Verde ≥ 325 t im Q4 belegt, Schlusskurs über 7,64 $ (50-Tage-Linie) → Neubewertung"
+ ],
+ "bias_check": "Der Termin 1.1. und die Erholung um 37 % erzeugen ein ‚jetzt oder nie‘-Gefühl; der Geheimtipp stützt sich auf Motley Fool. Ich habe deshalb gezielt nach Ausnahmen (gefunden: bis zu zwei Jahre) und Gegenwind (Waffenruhe, 0 $ Staatsgeld, Zielsenkungen) gesucht. Umgekehrt keine akute Geldnot – das Urteil beruht auf fehlendem Nachweis, nicht auf Insolvenzangst.",
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 0.34,
+   "annahmen": {
+    "umsatz_mio": 160,
+    "multiple": "EV/Umsatz 3",
+    "nettofinanzen_mio": -260,
+    "aktien_mio": 650,
+    "verwaesserung": "+51 % ggü. ~431 Mio. (Notkapitalerhöhung, Schutzklauseln)",
+    "rechnung": "160 × 3 = 480 − 260 = 220 Mio. $ / 650 Mio. Aktien ≈ 0,34 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Verzugsfall beim Handelsministerium, Hochlauf scheitert, Notkapitalerhöhung zu sehr tiefen Kursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 32,
+   "kursziel": 1.8,
+   "annahmen": {
+    "umsatz_mio": 280,
+    "multiple": "EV/Umsatz 4,5",
+    "nettofinanzen_mio": -250,
+    "aktien_mio": 560,
+    "verwaesserung": "+30 %",
+    "rechnung": "280 × 4,5 = 1.260 − 250 = 1.010 Mio. $ / 560 Mio. Aktien ≈ 1,80 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Hochlauf verzögert sich weiter, Ausnahmen und Waffenruhe drücken Preise, weitere Aktienausgabe 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 5.42,
+   "annahmen": {
+    "umsatz_mio": 400,
+    "multiple": "EV/Umsatz 7",
+    "nettofinanzen_mio": -200,
+    "aktien_mio": 480,
+    "verwaesserung": "+11 % (Schutzklauseln, Optionsscheine, kleinere Ausgabe)",
+    "rechnung": "400 × 7 = 2.800 − 200 = 2.600 Mio. $ / 480 Mio. Aktien ≈ 5,42 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Serra Verde läuft mit Verzug hoch, Staatsgelder fließen teilweise, Barmittel schmelzen bis Ende 2027 deutlich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 13.83,
+   "annahmen": {
+    "umsatz_mio": 650,
+    "multiple": "EV/Umsatz 10",
+    "nettofinanzen_mio": 0,
+    "aktien_mio": 470,
+    "verwaesserung": "+9 %",
+    "rechnung": "650 × 10 = 6.500 ± 0 = 6.500 Mio. $ / 470 Mio. Aktien ≈ 13,83 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Hochlauf nach Plan, Staatsauszahlung, wenige Pentagon-Ausnahmen, neue chinesische Exportsperren.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Hauptbörse Nasdaq (hohe Umsätze, z. B. 160 Mio. Aktien am 23.12.); Handel und Spread an deutschen Plätzen (Tradegate/L&S) heute nicht geprüft – Orders nur zu US-Handelszeiten (15:30–22:00) und nur mit Limit.",
+ "erwartete_haltedauer": "Kein Einstieg; nach den Q4-Zahlen (voraussichtlich März 2027) oder einer ersten Auszahlung des Handelsministeriums neu prüfen",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+   "titel": "USA Rare Earth 10-Q Q3 2026 (SEC, November 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "375,3 Mio. Aktien (6.11.), Barmittel inkl. gebundener 1,16 Mrd. $, 306 Mio. $ Schuldscheine und 362 Mio. $ Royalty-Verpflichtungen, neun Monate 228 Mio. $ operativer Abfluss und 183 Mio. $ Investitionen; kein Going-Concern-Hinweis im gelesenen Teil.",
+   "gegenargument": "Nur das erste Fünftel gelesen; Rechtsstreitigkeiten (Teil II) nicht geprüft."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm",
+   "titel": "USA Rare Earth 8-K Anlage 99.2: Plan 2027 und Liquidität (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "898 Mio. $ Barmittel am 4.12., pro forma ~1,2 Mrd. $; 650 Mio. $ Investitionen 2027 ohne Staatsgeld; Stillwater Linie 1b Q2 2027 (1.200 t/Jahr), Serra Verde >325 t im Q4, 4.000 t Rate Q2 2027, 6.400 t Ende 2027; Handelsministerium könnte Plan als unvereinbar ansehen.",
+   "gegenargument": "Zeitpläne sind eigennützige Firmenziele, die schon einmal verschoben wurden."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-1.htm",
+   "titel": "USA Rare Earth 8-K Anlage 99.1: Kapitalerhöhung 300 Mio. $ (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "55,4 Mio. neue Aktien zu 5,42 $, Platzierung angeführt von Cantor.",
+   "gegenargument": "Die Firma hat damit das Programm 2027 finanziert und muss kurzfristig nicht erneut an den Markt."
+  },
+  {
+   "url": "https://www.opb.org/article/2026/12/16/rare-earth-firm-tied-to-lutnick-has-a-secretive-pentagon-funded-customer/",
+   "titel": "NPR/OPB: Lutnick-nahe Firma mit verdecktem, Pentagon-finanziertem Abnehmer (16.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Abnehmer US SIIE (gegründet April 2026, Eigentümer unbekannt) erhielt 750 Mio. $ vom Pentagon und kauft Serra-Verde-Material zu Mindestpreisen; bis 30.9. kein Geld vom Handelsministerium; Staat hält ~8 % voll verwässert; Demokraten untersuchen.",
+   "gegenargument": "Ein staatlich finanzierter Abnehmer sichert gerade die Mindestpreise ab – politisch heikel, wirtschaftlich stützend."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
+   "titel": "24/7 Wall St.: USAR von +25 % auf −7 % nachbörslich (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Gerüchte über chinesisches Exportverbot trieben USAR am 23.12. auf 6,99 $, nach Verlängerung der Waffenruhe bis 10.7.2027 nachbörslich ~5,42 $; Lutnick nennt bisher gezahlte Staatsgelder ‚0 $‘; Leerverkäufe 23,8 % des Streubesitzes, Aktienzahl +136 % in einem Jahr.",
+   "gegenargument": "Sekundärbericht mit Datenbank-Kennzahlen; einzelne Zahlen (Cash 1,10 Mrd. $) sind Stand 30.9."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64435044/usa-rare-earth-stock-volatile-after-us-china-extend-trade-truce",
+   "titel": "Benzinga: USAR schwankt nach Verlängerung der Waffenruhe (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Waffenruhe bis 10.7.2027 (von China bestätigt), Reuters: China erwägt Exportverbot, nicht bestätigt; DFARS-Klausel ab 1.1. umfasst NdFeB- und SmCo-Magnete in allen Stufen.",
+   "gegenargument": "Ein chinesisches Exportverbot würde westliche Anbieter massiv aufwerten – das Gerücht ist nicht vom Tisch."
+  },
+  {
+   "url": "https://www.roic.ai/news/pentagon-to-offer-waivers-for-chinese-critical-minerals-as-defense-restrictions-loom-12-04-2026",
+   "titel": "roic.ai/Bloomberg: Pentagon bietet Ausnahmen für chinesische kritische Mineralien (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ausnahmen in dringenden Fällen (z. B. Raketen, F-35) für bis zu zwei Jahre, verlängerbar, mit Übergangsplan und Herkunftsnachweis.",
+   "gegenargument": "Übergangspläne mit Meilensteinen zwingen Auftragnehmer trotzdem zu Verträgen mit westlichen Lieferanten."
+  },
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101626-pentagon-magnet-ban-likely-to-require-waivers-as-2027-deadline-nears",
+   "titel": "S&P Global: Pentagon-Magnetverbot braucht wohl Ausnahmen (16.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Magnetproduktion außerhalb Chinas 20.000–25.000 t gegen 250.000 t Weltnachfrage; Pentagon braucht 3.000–4.000 t, bis 2030 ~10.000 t; Ausnahmen für bestimmte Programme nötig.",
+   "gegenargument": "Der Rüstungsbedarf ist klein, aber hochpreisig – er kann neue Anbieter tragen, wenn sie liefern."
+  },
+  {
+   "url": "https://www.tikr.com/blog/roth-mkm-cut-its-usa-rare-earth-target-in-half-it-still-sees-93-upside",
+   "titel": "TIKR: Roth halbiert Kursziel für USAR (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Roth 20 → 10 $, Northland 20 → 9,50 $ (17.12.), Canaccord 32 → 10 $ (27.11.), StoneX auf Halten; Durchschnittsziel ~20 $.",
+   "gegenargument": "Roth und Canaccord waren Platzierer der Kapitalerhöhung (Interessenkonflikt) – ihre Kaufempfehlungen zählen nicht positiv."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/usar-stock-gets-a-downgrade-william-blair-sees-near-term-challenges-pushes-sales-and-margin-estimates-to-2028/cNb7NaHR9Xt",
+   "titel": "Stocktwits: William Blair stuft USAR ab (16.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Abstufung auf ‚Market Perform‘ wegen Rohstoffengpässen bei LCM, die Stillwater treffen; Umsatz- und Margenschätzungen nach 2028 verschoben.",
+   "gegenargument": "Engpässe können sich mit Serra-Verde-Material lösen."
+  },
+  {
+   "url": "https://finviz.com/news/419678/usa-rare-earth-misses-badly-as-the-serra-verde-production-pivot-arrives-alongside-slipping-timelines-and-an-unreaffirmed-2027-ebitda-target",
+   "titel": "Earnings Whispers via Finviz: Q3 verfehlt, Zeitpläne rutschen (9.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 3,0 statt 6,5 Mio. $ erwartet, bereinigter Verlust 0,44 $ je Aktie; Stillwater 1b auf Q2 2027, Round Top auf Q3 2027 verschoben; EBITDA-Ziel 2027 nicht bestätigt.",
+   "gegenargument": "Die Hauptziele für Serra Verde wurden am 14.12. bestätigt."
+  },
+  {
+   "url": "https://kalkine.ca/news/mining/what-pushed-usa-rare-earth-nasdaqusar-up-596-on-heavy-trading-after-a-harsh-december",
+   "titel": "Kalkine: USAR +5,96 % auf 5,51 $ (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Themenkauf wegen Chip-Gesetz und Pentagon-Regel, nicht wegen Firmennachrichten.",
+   "gegenargument": "Nur als Beleg für Themenhandel genutzt."
+  },
+  {
+   "url": "https://rareearthexchanges.com/news/usa-rare-earth-usar-stock-downgrades/",
+   "titel": "Rare Earth Exchanges: 2,84 Mrd. $ Börsenwert weg, Wall Street noch zu optimistisch (13.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Analysten senken Umsatzprognosen 2027; Branchenportal rät zu ‚Meiden‘ (großteils hinter Bezahlschranke).",
+   "gegenargument": "Nur als Warnsignal; Inhalt nicht vollständig lesbar."
+  }
+ ],
+ "negativ_suche": [
+  "USA Rare Earth class action lawsuit OR short seller OR downgrade December 2026 (25.12.) – kein neuer Short-Seller-Report, keine neue Sammelklage gefunden; Zielsenkungen und ‚Avoid‘ von Rare Earth Exchanges",
+  "USAR price target cut analyst December 2026 (25.12.) – Roth 20→10 $, Northland 20→9,50 $, Canaccord 32→10 $, StoneX Halten, William Blair Market Perform",
+  "Lutnick USA Rare Earth \"$0\" CNBC (25.12.) – NPR-Recherche zu verdecktem Pentagon-finanziertem Abnehmer und Lutnick/Cantor-Verbindungen; bisher keine Staatsgelder",
+  "Pentagon ban Chinese rare earth magnets January 1 2027 waiver (25.12.) – Ausnahmen bis zu zwei Jahre, verlängerbar (Bloomberg via roic.ai)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Bestätigt: Das DFARS-Verbot gilt ab 1.1.2027 (Benzinga/Reuters, S&P Global), LCM und Serra Verde gehören zu USA Rare Earth (Serra Verde seit September), Stillwater hat erste Magnete verkauft. Abgeschwächt: Die Magnetfertigung liefert nur Prototyp-Mengen, Linie 1b erst Q2 2027, LCM hat Rohstoffengpässe; die 1,6 Mrd. $ sind ein Höchstbetrag, ausgezahlt wurden 0 $, und die Firma warnt vor einem Verzugsfall; die Staatsbeteiligung liegt laut NPR bei ~8 % voll verwässert, nicht ‚rund 10 %‘. Nicht belegt: dass USAR Hauptprofiteur ist – das Pentagon erlaubt Ausnahmen bis zu zwei Jahre, und die Waffenruhe bis Juli 2027 hält chinesisches Material im Markt."
+ },
+ "datenluecken": [
+  "Voll verwässerte Aktienzahl nach Anpassung der Vorzugsaktien und Optionsscheine auf 5,42 $",
+  "Barmittel und Mittelabfluss im 4. Quartal (Rückgang 1,16 → 0,90 Mrd. $ nicht aufgeschlüsselt)",
+  "Tatsächliche Magnetmengen Stillwater und Serra-Verde-Absatz Q4",
+  "Termin der Q4-Zahlen",
+  "Schlusskurs 24.12. (Dashboard 6,10 $ vs. Benzinga mittags 5,78 $) nicht unabhängig bestätigt",
+  "Handel und Spread an deutschen Börsenplätzen",
+  "Rechtsstreitigkeiten (Teil II des 10-Q nicht gelesen, Streit mit MP Tech im Juli erwähnt)"
+ ],
+ "selbstkritik": "Gegenüber der Prüfung vom 16.12. hat sich der Kurs um rund 30 % erholt, die Fundamentaldaten aber nicht; ich habe die Szenarien fast unverändert gelassen und das Base-Ziel nur leicht auf 5,42 $ angehoben (höheres Multiple wegen Pentagon-Regel), sodass der gewichtete Wert (~5,0 $) unter dem Kurs liegt. Umsatz 2027 und Multiples sind grobe Schätzungen; ein chinesisches Exportverbot könnte den Kurs kurzfristig weit über mein Bull-Ziel treiben. Die Reichweite von 14–18 Monaten hängt am nicht aufgeschlüsselten Q4-Abfluss.",
+ "dividende": null
+}

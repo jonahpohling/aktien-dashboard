@@ -1,0 +1,334 @@
+{
+ "symbol": "JNJ",
+ "risikoklasse": "qualitaet",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt höchstens eine kleine Position: J&J ist ein solider Konzern, aber mit gut 23-mal Gewinn 2027 nicht billig, die Gewinnschätzungen werden gesenkt, ein Blutverdünner-Hoffnungsträger hat eine Studie verfehlt und der Kurs hat sich noch nicht stabilisiert – besser tiefere Kurse oder die Zahlen am 26.1. abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 257,76 $, 1,9 % über der steigenden 200-Tage-Linie (253,06 $, Steigung +1,2 %), aber 3,5 % unter der 50-Tage-Linie (267,22 $); die 50-Tage-Linie liegt noch über der 200-Tage-Linie (kein Death Cross). Tagestiefs fallen weiter (264,38 → 257,19 → 252,92 $ am 17.12.), seitdem nur leichte Erholung; auch Wochentiefs ohne höhere Tiefs. Drei Monate −5,0 % (7,0 Punkte schwächer als der Sektor), sechs Monate +14,0 % (5,5 Punkte schwächer). Schwankung 26,1 % p. a. über dem Jahresmittel (23,4 %). Seit dem Hoch von 290,25 $ (16.11.) −11 %, laut TIKR großteils im Gleichlauf mit einem breiten Marktrückgang. Langfristtrend intakt, kurzfristig Abwärtsbewegung ohne Bodenbildung – 1 Punkt weniger als am 12.12., weil die relative Schwäche anhält.",
+   "quellen": [
+    "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "KGV rund 23,4 auf die Mitte der Prognose 2027 (10,90–11,10 $, eigene Rechnung), rund 18,8 auf das Mindestziel 2028 (13,70 $). Das 5-Jahres-Mittel des Forward-KGV liegt laut TIKR bei rund 17; der Dashboard-Sektormedian (Forward-KGV 24,4) ist selbst hoch. Das GAAP-KGV 39 ist durch die Talkum-Rückstellung von 5,5 Mrd. $ in Q3 verzerrt. Der wahrscheinlichkeitsgewichtete Wert meiner Szenarien (rund 253 $) liegt leicht unter dem Kurs. Analystenziele: Durchschnitt 281,50 $ (MarketBeat, 22.12.), aber Stifel senkte auf 252 $ (Halten). 1 Punkt weniger als zuvor, weil die Schätzungen sinken und das Base-Ziel nicht mehr über dem Kurs liegt.",
+   "quellen": [
+    "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up",
+    "https://www.marketbeat.com/instant-alerts/estimates-fy2027-earnings-estimate-for-jnj-issued-by-erste-group-bank-2026-12-22/",
+    "https://www.defenseworld.net/2026/12/23/johnson-johnson-nysejnj-price-target-cut-to-252-00-by-analysts-at-stifel-nicolaus.html",
+    "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 16,
+   "max": 20,
+   "begruendung": "Q3 2026: Umsatz 25,4 Mrd. $ (+5,9 %), Innovative Medicine +7,7 % trotz Stelara −54,4 % (716 Mio. $; neun Monate −56,4 %), Tremfya +68 % auf knapp 2,4 Mrd. $, Darzalex +15 % auf 4,24 Mrd. $; MedTech nur +2,5 %. Bereinigtes EPS 2,59 $ (−7,5 %), GAAP-EPS 0,09 $ wegen der Talkum-Rückstellung von 5,5 Mrd. $. Nettoverschuldung zum 27.9. rund 27,5 Mrd. $ (Schulden 44,7 Mrd. $, Kasse und Wertpapiere 17,2 Mrd. $), gering bei rund 21 Mrd. $ Free Cashflow (Plan 2026). Aktienzahl stabil bei 2,41 Mrd. Abzüge: Free Cashflow 2027 laut Investorentag nur flach (Talkum-Zahlungen, Zukäufe), Ergebnisverwässerung durch Zukäufe 1,43 $ je Aktie 2027. Der Stelara-Einbruch ist weitgehend verdaut, ab 2027 wird die Vergleichsbasis klein.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+    "https://www.biospace.com/j-js-innovative-medicines-carried-q3-as-medtech-disappoints-but-newer-medicines-absent",
+    "https://www.tikr.com/blog/johnson-johnson-is-up-22-6-in-2026-despite-milvexians-stroke-miss-take-profits-or-buy-more"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Schätzungen sinken: Konsens EPS 2027 laut TIKR Mitte September 12,29 $, vor dem Investorentag 11,29 $ (Reuters/LSEG: 11,55 $), die Prognose liegt mit 10,90–11,10 $ darunter; Erste Group senkte am 16.12. von 11,31 auf 11,10 $ (Kaufen bleibt), Stifel senkte das Kursziel von 260 auf 252 $ (Halten, ca. 22.12.). Dagegen JPMorgan 305 $ (Neutral) und Guggenheim 281 $ (Kaufen) am 9.12. leicht erhöht. Neu negativ: Milvexian (Blutverdünner mit BMS) verfehlte am 14.12. das Hauptziel der Phase-3-Studie LIBREXIA Stroke; die Vorhofflimmern-Studie (Librexia AF) folgt im 1. Quartal 2027. Positiv: Tecvayli+Talvey-Daten beim Myelom (−89 % Progressionsrisiko, 12.12.). Insider: EVP Forminard verkaufte am 12.11. 13.072 Aktien zu 284,39 $ (43 % ihres Bestands). Short-Interest nicht aktuell gefunden.",
+   "quellen": [
+    "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up",
+    "https://www.marketbeat.com/instant-alerts/estimates-fy2027-earnings-estimate-for-jnj-issued-by-erste-group-bank-2026-12-22/",
+    "https://www.defenseworld.net/2026/12/23/johnson-johnson-nysejnj-price-target-cut-to-252-00-by-analysts-at-stifel-nicolaus.html",
+    "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+    "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Laut TIKR fiel der S&P 500 im Monat bis Mitte Dezember um 8,8 % – J&J ist als Defensivwert eher relativ stabil, aber nicht immun. MFN-Preisabkommen mit der US-Regierung (Januar 2026) mit Zollaufschub senkt das Politikrisiko. Pharma lief 2026 stark (J&J +25 % in einem Jahr), die Branche ist eher voll bewertet. Währung: EUR/USD 1,0705 (25.12.), der stärkere Dollar kostet J&J 2027 laut Prognose rund 0,25 $ je Aktie, hilft aber Euro-Anlegern beim Bestand; Euro +10 % würde die Euro-Rendite um rund 9 % drücken.",
+   "quellen": [
+    "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Q4-Zahlen am 26.1.2027 vom Unternehmen bestätigt (Business Wire, 16.12.), rund 20 Handelstage entfernt – kein Halbe-Tranche-Fall. Offene Ereignisse: Librexia-AF-Ergebnisse im 1. Quartal 2027 (Termin offen; nach dem Schlaganfall-Fehlschlag fällt die Erwartung niedrig, für J&J ein Teilaspekt). Talkum: Der Vergleich über 5,5 Mrd. $ (rund 76.500 Kläger) gilt nur bei mindestens 95 % Teilnahme; im 10-Q (Stand 27.9.) und in Rechtsportalen (Stand bis 9.12.) keine Meldung, dass die Schwelle erreicht ist. Mesothelioma-Fälle laufen außerhalb des Vergleichs weiter (z. B. 1,5 Mrd. $ Baltimore, Dez. 2025, in Berufung). Orthopädie-Abspaltung bis Mitte 2027; Rücktritt des MedTech-Chefs Schmid am 14.12.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20261216572140/en/Johnson-Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results",
+    "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+    "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+    "https://settlementinsight.com/research/talcum-powder-settlements",
+    "https://www.torhoermanlaw.com/johnson-and-johnson-talcum-powder-lawsuit/",
+    "https://www.fiercebiotech.com/medtech/big-changes-johnson-johnson-medtech-chair-tim-schmid-exits"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Kern aus Tier 1 (8-K Q3, 10-Q mit Stelara-Zahlen, Talkum-Rückstellung und Bilanz, J&J-Mitteilung zu Milvexian, Business-Wire-Termin) und Tier 2 (Reuters, FierceBiotech); Revisionen nur über TIKR und MarketBeat-Ableger (Tier 3/4). Lücken: aktueller Konsens EPS 2027 nach dem Investorentag, Short-Interest (nur Stand 2025 gefunden), Teilnahmequote am Talkum-Vergleich, stockanalysis-Prognoseseite nicht abrufbar. 65 Tageskurse für σ.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+    "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+    "https://www.businesswire.com/news/home/20261216572140/en/Johnson-Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "J&J hat den Stelara-Patentablauf (Umsatz −54 % im Quartal) dank Tremfya, Darzalex, Carvykti und neuer Mittel wie Icotyde und Inlexzo ohne Umsatzrückgang verkraftet; der Burggraben in Immunologie und Onkologie ist breit. Die Medizintechnik wächst langsam, die Orthopädie wird bis Mitte 2027 abgespalten. Gegen die Langfristziele (7–9 % Umsatzwachstum bis 2029) sprechen der Tremfya-Patentablauf um 2030, die US-Preispolitik und die Talkum-Altlast; der Milvexian-Rückschlag nimmt eine mögliche Milliarden-Option aus der Pipeline, falls auch die AF-Studie scheitert.",
+ "pre_mortem": [
+  "Talkum-Vergleich verfehlt die 95-%-Schwelle, neue Milliardenurteile bei Mesotheliom-Fällen und zusätzliche Rückstellungen",
+  "Prognose 2027 wird bei den Q4-Zahlen oder im Jahresverlauf gesenkt (MedTech-Schwäche, Zukaufskosten, Dollar), das KGV fällt Richtung 5-Jahres-Mittel von rund 17",
+  "Breiter Marktabschwung plus Rotation aus Pharma: J&J verliert die 2026 aufgebaute Bewertungsprämie"
+ ],
+ "bull_bedingungen": [
+  "Q4-Zahlen am 26.1. bestätigen die Ziele 2027 und 2028 ohne Abstriche",
+  "Talkum-Vergleich erreicht die 95-%-Zustimmung",
+  "Neueinführungen (Icotyde, Inlexzo, Tecvayli+Talvey) wachsen schneller als geplant; optional positives Librexia AF"
+ ],
+ "gegenthese": "J&J wächst trotz des größten Patentablaufs seiner Geschichte mit rund 6 %, erzeugt über 20 Mrd. $ Free Cashflow und ist nach −11 % vom Hoch auf das Gewinnziel 2028 nur noch rund 19-fach bewertet. Die Prognose 2027 ist laut Citi vorsichtig, und ein Großteil des Rückgangs folgte dem Gesamtmarkt, nicht J&J-eigenen Problemen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 252 $ (200-Tage-Linie 253,06 $ und 20-Tage-Tief 252,92 $), verschärft unter 248,61 $ (60-Tage-Tief)",
+  "Senkung der Ziele 2027 (unter 10,90 $ EPS) oder 2028 bei den Q4-Zahlen am 26.1.2027",
+  "Talkum-Vergleich scheitert an der 95-%-Schwelle oder neue Rückstellung über 3 Mrd. $",
+  "Positiv-Kipp: Schluss über 275,51 $ (20-Tage-Hoch) bei bestätigter Prognose → neu prüfen"
+ ],
+ "bias_check": "Gefahr eines Anker-Effekts: Das Hoch von 290 $ und das starke Jahr lassen den Rücksetzer wie ein Schnäppchen wirken – gemessen an der eigenen Bewertungshistorie (Forward-KGV rund 17) ist J&J das nicht. Umgekehrt habe ich den Milvexian-Fehlschlag nicht überbewertet, weil er nur ein Pipeline-Projekt mit Partner betrifft. Die Abwärtsrevisionen stammen größtenteils aus der Anpassung an die eigene Prognose, nicht aus neuen Problemen.",
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 192.0,
+   "annahmen": {
+    "eps_2028": 12.8,
+    "multiple": "KGV 15 (unter dem 5-Jahres-Mittel von rund 17)",
+    "umsatz_wachstum": "+3–4 %",
+    "verwaesserung": "keine (Aktienzahl stabil 2,41 Mrd.)",
+    "nettoverschuldung": "rund 27,5 Mrd. $ (27.9.2026), im KGV-Ansatz über die Zinsen im EPS enthalten",
+    "rechnung": "12,80 × 15 = 192,00 $",
+    "eurusd": 1.0705,
+    "hinweis": "Bewertung in 12 Monaten auf EPS 2028; Orthopädie-Abspaltung wertneutral angenommen"
+   },
+   "ausloeser": "Prognose-Senkung, Talkum-Rückschlag oder Scheitern von Librexia AF bei schwachem Gesamtmarkt; J&J wird wieder wie vor dem Lauf bewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 258.4,
+   "annahmen": {
+    "eps_2028": 13.6,
+    "multiple": "KGV 19",
+    "umsatz_wachstum": "+5–6 % (Prognose 2027)",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "rund 27,5 Mrd. $, im KGV-Ansatz enthalten",
+    "rechnung": "13,60 × 19 = 258,40 $",
+    "eurusd": 1.0705,
+    "hinweis": "EPS knapp unter dem Mindestziel 2028 (13,70 $), weil die Schätzungen zuletzt sanken"
+   },
+   "ausloeser": "Ziele werden bei den Q4-Zahlen bestätigt, Talkum bleibt ungeklärt, Bewertung leicht unter dem heutigen Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 319.5,
+   "annahmen": {
+    "eps_2028": 14.2,
+    "multiple": "KGV 22,5",
+    "umsatz_wachstum": "+7 %",
+    "verwaesserung": "keine",
+    "rechnung": "14,20 × 22,5 = 319,50 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Ziele übertroffen, Talkum-Vergleich gesichert, Neueinführungen stark; Markt preist zweistelliges Wachstum ab 2029 ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+   "titel": "J&J: Q3-2026-Ergebnis, Prognose 2026 angehoben (8-K, 13.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +5,9 %, Innovative Medicine +7,7 % trotz rund 690 Basispunkten Stelara-Belastung, MedTech +2,5 %; bereinigtes EPS −7,5 %, Prognose 2026 auf 11,05–11,15 $ angehoben.",
+   "gegenargument": "Die Anhebung betrifft 2026; für 2027 liegt die Prognose unter dem früheren Konsens."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000197/jnj-20260927.htm",
+   "titel": "J&J 10-Q Q3 2026 (Stichtag 27.9.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Stelara 716 Mio. $ (−54,4 %), Talkum-Rückstellung 5,5 Mrd. $ für rund 76.500 Klagen, 95-%-Teilnahme als Bedingung, Schulden 44,7 Mrd. $, Kasse 17,2 Mrd. $, 2,41 Mrd. Aktien.",
+   "gegenargument": "Stand Ende September; Teilnahmequote und Zahlungen nach dem Stichtag offen."
+  },
+  {
+   "url": "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+   "titel": "J&J: Update zur LIBREXIA-Stroke-Studie (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Milvexian verfehlte bei Schlaganfall-Patienten den Nachweis der Überlegenheit gegenüber Placebo, bei gleicher Blutungsrate; AF-Daten im 1. Quartal 2027.",
+   "gegenargument": "Nur ein Anwendungsgebiet, mit BMS geteilt; die größere AF-Indikation ist noch offen."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261216572140/en/Johnson-Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results",
+   "titel": "Business Wire: J&J lädt zur Telefonkonferenz zu den Q4-Zahlen (16.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q4-Zahlen am 26.1.2027 bestätigt.",
+   "gegenargument": "Reiner Termin, keine Inhaltsaussage."
+  },
+  {
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/",
+   "titel": "Reuters (via BNN Bloomberg): Gewinnausblick 2027 verfehlt Erwartungen (8.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "EPS-Ziel 2027 unter dem LSEG-Konsens (11,55 $), schnelleres Wachstum erst ab 2029.",
+   "gegenargument": "Zweieinhalb Wochen alt, im Kurs verarbeitet; Belastung kommt aus wachstumsfördernden Zukäufen."
+  },
+  {
+   "url": "https://www.fiercebiotech.com/medtech/big-changes-johnson-johnson-medtech-chair-tim-schmid-exits",
+   "titel": "FierceBiotech: Umbau bei J&J MedTech, Tim Schmid geht (15.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "MedTech-Chef und Technikchefin gehen in Ruhestand, CFO Wolk wird Vize-Vorsitzender, MedTech-Gruppen berichten direkt an CEO Duato; Orthopädie-Abspaltung bis Mitte 2027.",
+   "gegenargument": "Ein Führungswechsel kann die schwache MedTech auch beleben; kein Hinweis auf Verzögerung der Abspaltung."
+  },
+  {
+   "url": "https://www.biospace.com/j-js-innovative-medicines-carried-q3-as-medtech-disappoints-but-newer-medicines-absent",
+   "titel": "BioSpace: Innovative Medicine trägt Q3, MedTech enttäuscht (13.10.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Tremfya +68 % auf knapp 2,4 Mrd. $, Darzalex +15 % auf 4,24 Mrd. $, MedTech rund 2 % unter Konsens.",
+   "gegenargument": "Zehn Wochen alt; neue Mittel noch klein."
+  },
+  {
+   "url": "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up",
+   "titel": "TIKR: J&J −11 % in einem Monat – verkaufen oder nachkaufen? (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rückgang vom Hoch 290,25 $ folgt großteils dem Markt (S&P −8,8 %); Konsens 2027 fiel von 12,29 $ (Sept.) auf 11,29 $, Forward-KGV rund 24 gegenüber 5-Jahres-Mittel 17.",
+   "gegenargument": "Datenportal mit Abo-Geschäft; Konsenszahlen nicht unabhängig geprüft."
+  },
+  {
+   "url": "https://www.tikr.com/blog/johnson-johnson-is-up-22-6-in-2026-despite-milvexians-stroke-miss-take-profits-or-buy-more",
+   "titel": "TIKR: J&J trotz Milvexian-Fehlschlag 2026 im Plus (19.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 18.12. 254,11 $, Umsatzprognose 2026 rund 101,2 Mrd. $, Wachstum 2027 5–6 %; Talkum-Zahlungen belasten den Cashflow.",
+   "gegenargument": "Wiederholt Unternehmensangaben, keine eigene Recherche."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/estimates-fy2027-earnings-estimate-for-jnj-issued-by-erste-group-bank-2026-12-22/",
+   "titel": "MarketBeat: Erste Group senkt EPS-Schätzung 2027 (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Erste senkt EPS 2027 von 11,31 auf 11,10 $ (Kaufen); Durchschnittsziel 281,50 $, Konsens ‚Moderate Buy‘.",
+   "gegenargument": "Die Senkung ist nur die Anpassung an die Unternehmensprognose, keine neue Schwäche."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/23/johnson-johnson-nysejnj-price-target-cut-to-252-00-by-analysts-at-stifel-nicolaus.html",
+   "titel": "DefenseWorld (MarketBeat-Ableger): Stifel senkt Kursziel auf 252 $ (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Stifel senkt das Ziel von 260 auf 252 $ (Halten); Insider-Verkauf EVP Forminard am 12.11. zu 284,39 $; Dividende 1,34 $ je Quartal.",
+   "gegenargument": "Automatisch erzeugte SEO-Seite; nur als Warnsignal verwendet."
+  },
+  {
+   "url": "https://settlementinsight.com/research/talcum-powder-settlements",
+   "titel": "SettlementInsight: Talkum-Vergleiche (Stand 14.8., geändert 9.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Vergleich nur gültig bei 95 % Teilnahme, bis August nicht angenommen, keine Fristen veröffentlicht.",
+   "gegenargument": "Veralteter Stand eines Rechtsportals; Fehlen einer Meldung ist kein Beleg für Scheitern."
+  },
+  {
+   "url": "https://www.torhoermanlaw.com/johnson-and-johnson-talcum-powder-lawsuit/",
+   "titel": "TorHoerman Law: Talkum-Klagen (aktualisiert 9.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Neueste Einträge von Juli/August 2026: 95-%-Bedingung, Gericht verlangt Kausalitätsgutachten der Kläger; keine neuen Großurteile genannt.",
+   "gegenargument": "Klägerkanzlei mit Eigeninteresse; nur zur Bestätigung, dass keine neue Meldung vorliegt."
+  }
+ ],
+ "negativ_suche": [
+  "Johnson & Johnson stock downgrade OR price target cut December 2026 (25.12.; Stifel senkt Ziel auf 252 $/Halten, Erste senkt EPS 2027, Leerink-Abstufung von 2025 verworfen)",
+  "J&J talc news December 2026 verdict OR settlement participation (25.12.; keine Meldung zur 95-%-Schwelle, keine neuen Großurteile seit Juni 2026 gefunden)",
+  "jury verdict Johnson & Johnson talc mesothelioma million November 2026 (25.12.; nur ältere Urteile 2025/Juni 2026)",
+  "milvexian Librexia results December 2026 (25.12.; Schlaganfall-Studie am 14.12. gescheitert, AF-Daten Q1 2027)",
+  "JNJ short interest December 2026 (25.12.; nur veraltete Daten von 2025 gefunden)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende 1,34 $ (zuletzt gezahlt 8.12.2026), also 5,36 $ im Jahr bzw. rund 2,1 % Rendite beim Kurs von 257,76 $ (eigene Rechnung); übliche Erhöhung im April. Nicht in den Szenarien enthalten. US-Quellensteuer 15 % bei W-8BEN, anrechenbar. Ausschüttungsquote auf GAAP-Basis durch die Talkum-Rückstellung verzerrt. Bei der Orthopädie-Abspaltung steuerliche Behandlung in Deutschland vorab prüfen.",
+  "quelle": "https://www.defenseworld.net/2026/12/23/johnson-johnson-nysejnj-price-target-cut-to-252-00-by-analysts-at-stifel-nicolaus.html"
+ },
+ "handelbarkeit": "Xetra, Tradegate und L&S handelbar; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); Order am besten zu US-Handelszeiten",
+ "erwartete_haltedauer": "12–24 Monate (Schätzung)",
+ "datenluecken": [
+  "Aktueller Konsens EPS 2027/2028 nach dem Investorentag (stockanalysis-Prognoseseite nicht abrufbar)",
+  "Teilnahmequote bzw. Frist des Talkum-Vergleichs",
+  "Aktuelles Short-Interest",
+  "Genauer Termin der Librexia-AF-Daten (nur ‚1. Quartal 2027‘)"
+ ],
+ "selbstkritik": "Gegenüber dem 12.12. sind die Szenarien leicht nach unten angepasst (Milvexian-Fehlschlag, sinkende Schätzungen, Stifel-Senkung); der gewichtete Wert liegt nun knapp unter dem Kurs. Den Stand der Talkum-Zustimmung konnte ich wieder nicht klären – das ist das größte Einzelrisiko und eine echte Lücke. Die Revisionsdaten stammen aus Tier-3/4-Quellen. Ich habe ‚negativ‘ gewählt, obwohl die Senkungen großteils nur die Anpassung an die bekannte Prognose sind."
+}

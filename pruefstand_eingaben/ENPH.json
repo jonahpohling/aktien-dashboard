@@ -1,0 +1,355 @@
+{
+ "symbol": "ENPH",
+ "risikoklasse": "wachstum",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht kaufen: Enphase liegt 41 % unter der fallenden 200-Tage-Linie, der Umsatz bricht nach dem Wegfall der US-Steuergutschrift für Hausdach-Solar um rund 30 % ein, die Analysten senken ihre Ziele, und vor einem Einstieg sollten die Zahlen samt Ausblick 2027 Anfang Februar abgewartet werden.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 21,76 $, 41,5 % unter der fallenden 200-Tage-Linie (37,20 $; eigene 40-Wochen-Näherung 38,51 $, Steigung −5,7 %) und 12 % unter der 50-Tage-Linie (24,83 $); 50-Tage-Linie unter 200-Tage-Linie (Death Cross). Wochentiefs fallen (32,40 → 25,65 → 19,63 $). Einziges Stabilisierungszeichen: eine flache Bodenbildung bei 19,6–19,7 $ (Schlüsse 20.11., 10.12., 15.12.) und +10 % seit dem 15.12.; das ist kein höheres Tief im Sinne der Regel. 3 Monate −32,8 %, 6 Monate −60,1 %, relativ zum Sektor −25,6 bzw. −41,2 Prozentpunkte. Schwankung 72 % im Jahr (1-Jahres-Mittel 82 %).",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Forward-KGV 20,7 entspricht dem Sektor-Median (20,7), KGV 31,9 auf schrumpfende Gewinne. Börsenwert 2,88 Mrd. $ minus Nettoliquidität rund 0,36 Mrd. $ (931,8 Mio. $ Cash und Wertpapiere abzüglich 575 Mio. $ Wandelanleihe 2028, Stand 30.9.) ergibt rund 2,5 Mrd. $ Unternehmenswert, rund 2,5-mal den Umsatz, den das Management als Planungsrahmen für 2027 nennt (rund 1 Mrd. $: ~200 Mio. $ Kerngeschäft je Quartal plus ~200 Mio. $ aus Batterien, Gewerbe, E-Auto-Laden). Mein Base-Fall (bereinigtes EPS 2027 rund 1,09 $ × KGV 19) landet knapp unter dem Kurs – im Kurs steckt also schon die Erholung, nicht der Abschlag. Bereinigtes EPS blendet hohe aktienbasierte Vergütung aus (GAAP-Gewinn deutlich niedriger). Deutsche Bank (7.10.) hielt den Konsens 2027 schon vor dem Absturz für zu hoch (EPS 1,73 $ statt Konsens rund 2,19 $). Pluspunkt: Bilanz mit Nettoliquidität begrenzt das Abwärtsrisiko gegenüber verschuldeten Solarwerten.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm",
+    "https://www.tradingkey.com/news/transcripts/262244229-tradingkey",
+    "https://finance.yahoo.com/energy/articles/enphase-energy-faces-downward-reset-134125973.html",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Q3 2026 (8-K vom 27.10.): Umsatz 293,3 Mio. $ (−28,5 % ggü. Vorjahr), darin 85 Mio. $ vorgezogene Safe-Harbor-Umsätze; US-Endkundenabsatz −35 % ggü. Vorjahr; Bruttomarge GAAP 43,3 % (−4,5 Pp.); operativer Gewinn GAAP nur 6,5 Mio. $; Free Cashflow im Quartal −11,4 Mio. $ (9 Monate +97,5 Mio. $). Ausblick Q4: 225–255 Mio. $ inkl. 51,2 Mio. $ Safe Harbor (Vorjahr 343,3 Mio. $, also rund −30 %), Bruttomarge bereinigt 40–43 % inkl. 2 Pp. Zollbelastung. Bilanz solide: 931,8 Mio. $ Cash/Wertpapiere, Wandelanleihe 2026 (632,5 Mio. $) bezahlt, einzige Schuld: 575 Mio. $ Nullkupon-Wandelanleihe fällig 1.3.2028, Wandlungspreis 284,87 $ – wird also bar zurückgezahlt und ist aus der Kasse gedeckt, verbraucht aber rund 60 % der Liquidität. Keine Aktienrückkäufe 2026 (Ermächtigung 268,7 Mio. $ offen). 20.11.: Abbau von rund 320 Stellen (12 %), 25–28 Mio. $ Kosten, operative Kosten ab Q1 2027 nur noch 60–65 Mio. $ je Quartal (Q3: 78,4 Mio. $). Neues Risiko: Patentklage von Tigo (19.8.2026, zehn Patente).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000102/enph-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000112/enph-20261120.htm",
+    "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000008/a2025q4exx991pressrelease.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "max": 10,
+   "begruendung": "Klar negativ: Nach den Q3-Zahlen (Verfehlung: 0,41 $ statt 0,51 $ EPS, Umsatz 293 statt 304 Mio. $) senkten am 28.10. u. a. Barclays (44 → 26 $), JPMorgan (35 → 29 $), Mizuho (45 → 34 $), Goldman (47 → 40 $, weiter Kaufen) und Wells Fargo (44 → 34 $); Oppenheimer stufte auf Neutral ab, Morgan Stanley nennt 16 $ (alle laut Stocktwits/Motley Fool, nicht einzeln geprüft). Goldman bleibt laut CNBC-Zusammenfassung (21.12.) bei Kaufen. Short-Interest 15.12.: 27,2 Mio. Aktien = 20,6 % der ausstehenden Aktien, Days-to-Cover 7,7 (steigend von 3,6 am 13.11.) – erhebliche Wetten gegen die Aktie, zugleich Potenzial für Short-Squeeze-Rallyes. Laufende Wertpapier-Sammelklage (Frist für Hauptkläger April 2026) und Aktionärsklage in Delaware (30.4.2026) wegen angeblich verschwiegener Nachfrageschwäche, Insiderverkäufen von 58,8 Mio. $ und Rückkäufen zu überhöhten Kursen. Schätzungsrevisionen der letzten 30 Tage nicht prüfbar.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/enph-stock-tumbles-to-six-year-lows-over-multiple-price-cuts-on-poor-results-and-guidance/cZU9VL5R9Gj",
+    "https://www.fool.com/investing/2026/10/28/why-enphase-energy-stock-crashed-on-wednesday/",
+    "https://www.fool.com/investing/2026/11/02/why-did-enphase-energy-stock-bounce-back-today/",
+    "https://equibles.com/stocks/enph/shortinterest",
+    "https://finscans.com/news/2026/12/21/goldman-jpmorgan-and-deutsche-bank-signal-2027-solar",
+    "https://law360.com/articles/2471989"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Strukturbruch: Die 30-%-Steuergutschrift 25D für Hausbesitzer ist am 31.12.2025 ausgelaufen; Kauf- und Kreditmarkt für Hausdach-Solar in den USA sind laut Management weitgehend weggebrochen, das Geschäft verlagert sich zu Leasing-Anbietern (Third-Party-Ownership), wo Enphase laut Mizuho Marktanteile verliert. Die vorgezogenen Safe-Harbor-Umsätze für Leasing-Anbieter (Förderung nach 48E) laufen aus – im Planungsrahmen 2027 sind sie nicht mehr enthalten. Hohe Zinsen (Fed hat im Dezember erhöht, laut Dashboard-Terminen) belasten Finanzierungen; Europa schwach (Frankreich), Zölle drücken die Marge. Die positive Sektorstimmung im Dashboard betrifft KI-Strom, Kernkraft und Netze, nicht Hausdach-Solar. Euro-Sicht: Umsatz und Kurs in USD, Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://wallstreetobserver.com/articles/enphase-layoffs-enph-restructuring",
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm",
+    "https://www.tradingkey.com/news/transcripts/262244229-tradingkey",
+    "data/sektornews.json",
+    "https://www.streetinsider.com/Investing/Mizuho+downgrades+Enphase+on+weak+residential+solar+demand/25492765.html"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Nächste Zahlen (Q4/Gesamtjahr 2026) voraussichtlich Anfang Februar 2027 – Vorjahrestermin 3.2.2026, Termin 2027 noch nicht angekündigt (Schätzung 2.2.2027, rund 25 Handelstage). Dort kommt auch der erste Ausblick auf Q1 2027 ohne Safe-Harbor-Umsätze – das eigentliche Risiko. Zuletzt heftige Kursreaktionen: −15,5 % am Tag nach den Q3-Zahlen (28.10.), −10,8 % nach dem Stellenabbau (20.11.), +10 % ohne Nachricht am 2.11. Hohes Short-Interest verstärkt Ausschläge in beide Richtungen. Weitere offene Punkte: Tigo-Patentklage, politische Änderungen bei 48E/FEOC-Regeln.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000008/a2025q4exx991pressrelease.htm",
+    "https://www.fool.com/investing/2026/10/28/why-enphase-energy-stock-crashed-on-wednesday/",
+    "https://wallstreetobserver.com/articles/enphase-layoffs-enph-restructuring",
+    "https://www.fool.com/investing/2026/11/02/why-did-enphase-energy-stock-bounce-back-today/",
+    "https://equibles.com/stocks/enph/shortinterest"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Kernzahlen aus Primärquellen (8-K Q3, 10-Q Q3, 8-K Restrukturierung, 8-K Q4 2025), Dashboard-Datencheck ok (MA200-Abweichung 3,4 %). Kursziele nur über Tier-3/4-Portale (Stocktwits, Motley Fool, FinScans), Short-Interest aus Datenportal (Equibles) mit Datum. Lücken: Analystenkonsens und Schätzungsrevisionen 30/90 Tage (stockanalysis-Prognoseseite und CNBC-Original nicht abrufbar), Stand der Sammelklage, genauer Termin der Q4-Zahlen, Q4-Endkundenabsatz.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000102/enph-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000112/enph-20261120.htm",
+    "https://equibles.com/stocks/enph/shortinterest"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 41,5 % unter der fallenden 200-Tage-Linie, Analysten senken Kursziele und Schätzungen (negative Revisionen), Wochentiefs fallen weiter – die flache Bodenbildung bei 19,6–19,7 $ ist noch kein höheres Tief."
+ ],
+ "langfrist": "Enphase ist Weltmarktführer bei Mikro-Wechselrichtern mit starker Marke bei Installateuren, Software-Plattform und wachsendem Batteriegeschäft; der Burggraben wird aber schmaler, weil chinesische und europäische Anbieter (u. a. Tigo, SolarEdge, Hoymiles) und der Wechsel der USA zu Leasing-Modellen mit preisgetriebenem Einkauf Druck machen. Wachstum soll aus Batterien (Ziel ~675 MWh 2027), Gewerbe-Wechselrichtern (IQ9, > 100 Mio. $ 2027), E-Auto-Laden und langfristig Halbleiter-Transformatoren für Rechenzentren (IQ SST, Serie frühestens Ende 2027) kommen – Letzteres ist bisher nur Demonstrator. Kapitalallokation zuletzt schwach: rund 907 Mio. $ Rückkäufe zu deutlich höheren Kursen (laut Klage), heute 21,76 $. Nettoliquidität und Kostensenkung geben Zeit, aber das Kerngeschäft schrumpft ohne Förderung.",
+ "pre_mortem": [
+  "Q1-2027-Ausblick im Februar deutlich unter 200 Mio. $, weil der US-Kaufmarkt ohne 25D weiter schrumpft und die Safe-Harbor-Umsätze ganz wegfallen; Analysten kappen 2027 auf unter 0,8 Mrd. $ Umsatz.",
+  "Preis- und Margenkrieg mit asiatischen Anbietern drückt die Bruttomarge unter 38 %, die Gewinne verschwinden trotz Stellenabbau.",
+  "Kasse schmilzt durch Rückzahlung der 575-Mio.-$-Wandelanleihe 2028 und schwachen Cashflow; Markt fürchtet Refinanzierung oder Kapitalerhöhung."
+ ],
+ "bull_bedingungen": [
+  "Q1-2027-Ausblick zeigt Kernumsatz stabil bei ~200 Mio. $ je Quartal ohne Safe Harbor",
+  "Batterien (G5) und Gewerbe (IQ9) liefern die angekündigten ~200 Mio. $ Zusatzumsatz 2027",
+  "Bruttomarge bleibt über 42 % trotz Zöllen",
+  "Short-Eindeckung und Zinssenkungen heben die Bewertung zurück auf KGV > 20"
+ ],
+ "gegenthese": "Die Aktie ist um 70 % vom 52-Wochen-Hoch gefallen, notiert bei etwa dem 2,5-Fachen des Umsatzes mit Nettoliquidität, und die Kosten sinken ab Q1 2027 um rund ein Fünftel – das Schlimmste könnte eingepreist sein. Bei 20 % Short-Quote kann schon ein „weniger schlechter“ Ausblick im Februar eine heftige Eindeckungsrally auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 19,08 $ (52-Wochen-Tief) → Bodenbildung gescheitert, Urteil bleibt widersprochen, Bestand prüfen",
+  "Zwei Wochenschlüsse über 25 $ (über der 50-Tage-Linie) mit höherem Tief über 19,7 $ → Messer-Kriterium neu prüfen",
+  "Q1-2027-Umsatzprognose bei den Q4-Zahlen (Anfang Februar) unter 190 Mio. $ oder bereinigte Bruttomarge unter 40 %",
+  "Ankündigung einer Kapitalerhöhung oder neuen Wandelanleihe zur Refinanzierung der 2028-Anleihe"
+ ],
+ "bias_check": "Gefahr eines Anker-Effekts: Der Absturz von 73,74 $ lässt 21,76 $ „billig“ wirken, obwohl der Umsatz strukturell (Förderwegfall) und nicht nur zyklisch sinkt. Umgekehrt nicht von der negativen Nachrichtenlage mitreißen lassen: Bilanz ist gesund, keine Insolvenzgefahr. Kursziele und Short-Daten stammen überwiegend aus Portalen (Konfidenz C/D) und fließen nur als Warnsignal ein.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026",
+  "titel": "Enphase: Zahlen Q4/Gesamtjahr 2026 und Ausblick Q1 2027 (Termin geschätzt nach Vorjahr 3.2.2026, noch nicht angekündigt)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 10.0,
+   "annahmen": {
+    "umsatz_2027_mrd": 0.85,
+    "bruttomarge_pct": 38,
+    "multiple": "EV/Umsatz 1,2 (Abschlag wie für schrumpfenden Hardware-Anbieter)",
+    "nettoliquiditaet_mrd": 0.35,
+    "aktien_mio": 137,
+    "verwaesserung": "+3,5 % ggü. 132,3 Mio. (aktienbasierte Vergütung)",
+    "rechnung": "0,85 × 1,2 = 1,02 Mrd. $ + 0,35 Mrd. $ Nettoliquidität = 1,37 Mrd. $ / 137 Mio. Aktien ≈ 10,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Q1-Ausblick enttäuscht, US-Kaufmarkt schrumpft weiter, Batterie- und Gewerbegeschäft wachsen langsamer, Marge fällt unter 40 %.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 20.7,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.0,
+    "bruttomarge_pct": 41,
+    "opex_mio": 255,
+    "zinsertrag_mio": 25,
+    "steuerquote_pct": 17,
+    "nettogewinn_bereinigt_mio": 149,
+    "aktien_mio": 137,
+    "eps_bereinigt": 1.09,
+    "multiple": "KGV 19 (bereinigt, ~Sektor-Median)",
+    "rechnung": "1,0 Mrd. × 41 % = 410 − 255 Opex + 25 Zinsen = 180 × 0,83 ≈ 149 Mio. $ / 137 Mio. Aktien = 1,09 $ × 19 ≈ 20,70 $ (Nettoliquidität über Zinsertrag enthalten)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Management erreicht den Planungsrahmen von rund 1 Mrd. $ Umsatz 2027, Kostensenkung greift, Marge stabil bei rund 41 %.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 42.5,
+   "annahmen": {
+    "umsatz_2027_mrd": 1.2,
+    "bruttomarge_pct": 44,
+    "opex_mio": 260,
+    "zinsertrag_mio": 25,
+    "steuerquote_pct": 17,
+    "nettogewinn_bereinigt_mio": 243,
+    "aktien_mio": 137,
+    "eps_bereinigt": 1.77,
+    "multiple": "KGV 24 (Wachstumsprämie bei Wiederbeschleunigung)",
+    "rechnung": "1,2 Mrd. × 44 % = 528 − 260 Opex + 25 Zinsen = 293 × 0,83 ≈ 243 Mio. $ / 137 Mio. Aktien = 1,77 $ × 24 ≈ 42,50 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Batterien, Gewerbe und Leasing-Produkt Propel übertreffen die Pläne, Zinssenkungen beleben die Nachfrage, Short-Eindeckung treibt die Bewertung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "In Deutschland auf Tradegate, Lang & Schwarz und Frankfurt handelbar (ISIN US29355A1079, WKN A1JC82); Spread außerhalb der US-Handelszeiten typischerweise 0,3–1 % (Erfahrungswert, nicht geprüft) – Orders besser zwischen 15:30 und 22:00 Uhr.",
+ "erwartete_haltedauer": "Kein Einstieg; für Bestand: Richtung entscheidet sich mit den Zahlen Anfang Februar 2027 (Schätzung).",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm",
+   "titel": "Enphase 8-K: Ergebnis Q3 2026 (27.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 293 Mio. $ (−28,5 %), Q4-Ausblick 225–255 Mio. $ inkl. 51 Mio. $ Safe Harbor, Marge sinkt; Wandelanleihe 2026 bezahlt, 932 Mio. $ Liquidität.",
+   "gegenargument": "Die Zahlen sind zwei Monate alt; Kostensenkung und neue Produkte sind darin noch nicht sichtbar."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000102/enph-20260930.htm",
+   "titel": "Enphase 10-Q Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "575 Mio. $ Nullkupon-Wandelanleihe fällig 1.3.2028, Wandlungspreis 284,87 $; 132,3 Mio. Aktien; Rückkauf-Ermächtigung 268,7 Mio. $; Patentklage von Tigo.",
+   "gegenargument": "Die Anleihe ist aus der Kasse gedeckt, eine Refinanzierung ist nicht zwingend."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000112/enph-20261120.htm",
+   "titel": "Enphase 8-K: Restrukturierung (20.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 320 Stellen (12 %) fallen weg, operative Kosten ab Q1 2027 60–65 Mio. $ je Quartal, Q4-Ausblick sonst unverändert.",
+   "gegenargument": "Kostensenkung zeigt, dass das Management selbst nicht mit schneller Nachfrageerholung rechnet."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000008/a2025q4exx991pressrelease.htm",
+   "titel": "Enphase 8-K: Ergebnis Q4 2025 (3.2.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q4-2025-Umsatz 343,3 Mio. $ als Vergleichsbasis; Termin der Zahlen Anfang Februar als Anhaltspunkt für 2027.",
+   "gegenargument": "Der Vorjahrestermin garantiert nicht den Termin 2027."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/transcripts/262244229-tradingkey",
+   "titel": "TradingKey: Zusammenfassung Earnings Call Q3 2026",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Management skizziert für 2027 rund 200 Mio. $ Kernumsatz je Quartal plus rund 200 Mio. $ aus Wachstumsfeldern, keine Q1-Prognose.",
+   "gegenargument": "Planungsrahmen ist keine Prognose und eigennützig; Enphase hat die eigenen Erwartungen 2026 mehrfach verfehlt."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/enph-stock-tumbles-to-six-year-lows-over-multiple-price-cuts-on-poor-results-and-guidance/cZU9VL5R9Gj",
+   "titel": "Stocktwits: ENPH auf Sechsjahrestief nach Kurszielsenkungen (28.10.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Mehrere Banken senkten nach Q3 die Kursziele deutlich (u. a. Barclays auf 26 $, JPMorgan auf 29 $), Oppenheimer stufte ab.",
+   "gegenargument": "Kursziele folgen dem Kurs; nach dem Absturz können erste Hochstufungen kommen."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/10/28/why-enphase-energy-stock-crashed-on-wednesday/",
+   "titel": "Motley Fool: Warum Enphase am Mittwoch einbrach (28.10.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs −15,5 % nach Verfehlung der Erwartungen (0,41 $ statt 0,51 $ EPS).",
+   "gegenargument": "Einmalige Reaktion, seither weiter gefallen und teils erholt."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/11/02/why-did-enphase-energy-stock-bounce-back-today/",
+   "titel": "Motley Fool: Warum Enphase sich erholte (2.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "+10 % ohne Nachricht; Morgan Stanley nennt 16 $, Northland 36 $.",
+   "gegenargument": "Kurzfristige Bewegung ohne fundamentale Ursache."
+  },
+  {
+   "url": "https://wallstreetobserver.com/articles/enphase-layoffs-enph-restructuring",
+   "titel": "Wall Street Observer: Enphase streicht 12 % der Stellen (20.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs fiel am 20.11. um 10,8 % auf 19,62 $; CEO nennt Wegfall der 25D-Gutschrift, Zinsen und Wettbewerb.",
+   "gegenargument": "Fiel an einem Tag mit −3,7 % im S&P 500, nicht nur firmenspezifisch."
+  },
+  {
+   "url": "https://equibles.com/stocks/enph/shortinterest",
+   "titel": "Equibles: Short-Interest ENPH (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "27,2 Mio. Aktien leerverkauft (20,6 % der Aktien), Days-to-Cover 7,7.",
+   "gegenargument": "Hohe Short-Quote kann eine Eindeckungsrally auslösen."
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/enphase-energy-faces-downward-reset-134125973.html",
+   "titel": "Yahoo/Investing.com: Deutsche Bank sieht Abwärtsreset 2027 (7.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Deutsche Bank schätzte 2027 EPS 1,73 $ und Umsatz 1,1 Mrd. $ unter Konsens, weil Safe-Harbor-Umsätze wegfallen.",
+   "gegenargument": "Die Warnung hat sich bereits erfüllt und ist im Kurs."
+  },
+  {
+   "url": "https://finscans.com/news/2026/12/21/goldman-jpmorgan-and-deutsche-bank-signal-2027-solar",
+   "titel": "FinScans (nach CNBC): Banken sehen Solar-Erholung 2027 (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Goldman (Brian Lee) bleibt bei Kaufen für Enphase, verweist auf niedrigere Bewertung und politischen Rückenwind.",
+   "gegenargument": "Zweitverwertung ohne Kursziel, CNBC-Original nicht geprüft; fließt nicht positiv ein."
+  },
+  {
+   "url": "https://law360.com/articles/2471989",
+   "titel": "Law360: Aktionärsklage gegen Enphase-Führung (30.4.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Klage in Delaware wirft Führung vor, Nachfrageschwäche verschwiegen zu haben, während Insider 58,8 Mio. $ Aktien verkauften.",
+   "gegenargument": "Vorwürfe unbewiesen; solche Klagen folgen fast jedem Kursabsturz."
+  }
+ ],
+ "negativ_suche": [
+  "Enphase downgrade price target cut November December 2026 – Welle von Kurszielsenkungen am 28.10. (Barclays 26 $, JPM 29 $, MS 16 $), Oppenheimer-Abstufung",
+  "Enphase lawsuit OR class action OR short seller 2026 – Wertpapier-Sammelklage (Anfang 2026) und Aktionärsklage Delaware (April 2026), kein Short-Seller-Report gefunden",
+  "Enphase ENPH short interest December 2026 – 20,6 % der Aktien leerverkauft, Days-to-Cover 7,7 (15.12.)",
+  "Enphase layoffs restructuring – 8-K 20.11.2026: 12 % Stellenabbau, Kurs −10,8 %"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Analystenkonsens und Schätzungsrevisionen 30/90 Tage (stockanalysis-Prognoseseite nicht freigegeben)",
+  "CNBC-Original vom 21.12.2026 (Goldman-Einschätzung) nicht abrufbar",
+  "Termin der Q4-Zahlen 2026 noch nicht angekündigt (Schätzung 2.2.2027)",
+  "Q4-Endkundenabsatz und Lagerbestände bei Distributoren",
+  "Stand der Sammelklage; Höhe der aktienbasierten Vergütung 2026",
+  "Inhalt des angeblichen „politischen Rückenwinds“ für Solar/Speicher im Kongress"
+ ],
+ "selbstkritik": "Die flache Bodenbildung bei 19,6–19,7 $ über fünf Wochen und die +10 % seit Mitte Dezember sind ein erstes Stabilisierungszeichen; die Regel verlangt aber ein höheres Tief, und das liegt nicht vor. Szenarien beruhen auf bereinigten Gewinnen und dem Planungsrahmen des Managements, das 2026 die Erwartungen mehrfach verfehlt hat; der Bear-Fall könnte zu mild sein, falls die Marge stärker fällt. Die hohe Short-Quote macht eine kurzfristige Rally um 20–30 % jederzeit möglich – das Urteil gilt für einen Einstieg jetzt, nicht als Leerverkaufsempfehlung."
+}
