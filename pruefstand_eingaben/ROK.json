@@ -1,0 +1,308 @@
+{
+ "symbol": "ROK",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch kein Kauf: Rockwell steht 5 % unter einer seitwärts laufenden 200-Tage-Linie, kostet mit rund 27-mal Gewinn 2027 mehr als der Sektor bei nur rund 12 % Gewinnwachstum, und die nächsten Zahlen kommen voraussichtlich Anfang Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 404,33 $, 4,9 % unter der 200-Tage-Linie (425,35 $; eigene 40-Wochen-Näherung 423,24 $), die seitwärts läuft (Steigung −0,05 %). Kurs genau auf der 50-Tage-Linie (404,59 $), die unter der 200-Tage-Linie liegt – also kein Aufwärtstrend. Positiv: Die Tagestiefs steigen (370,62 $ am 15.12. → 397,36 $ am 22.12.), die Wochentiefs fallen aber noch (414 → 362 $). 3 Monate −6,9 %, 6 Monate −14,1 % (5 Punkte schwächer als der Robotik-Sektor im Dashboard). Jahresschwankung 46 % gegenüber 33 % im 1-Jahres-Mittel, aufgebläht durch den Kurssturz von rund 14 % am 5.11.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://247wallst.com/investing/2026/11/10/rockwells-ceo-is-buying-the-14-crash-and-his-last-dip-buy-is-up-37/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "KGV 32,2 auf den ausgewiesenen Gewinn (12,54 $), Forward-KGV 26,9 (Dashboard) – etwas über dem Robotik-Median (25,9). Auf die Firmenprognose für das Geschäftsjahr bis Sept. 2027 (bereinigt 14,50–15,50 $) zahlt man rund 27-mal (eigene Rechnung 404,33 / 15,00); laut TIKR entspricht das etwa dem 5-Jahres-Schnitt (27-mal). Erwartetes Gewinnwachstum rund 12 % (Konsens 14,97 $, +11,6 % laut Barchart) → PEG (KGV geteilt durch Wachstum) gut 2, für einen zyklischen Industriewert nicht günstig. Die Margen (Konzern 22,2 %, Ziel 23 %) liegen nahe am Rekord, ein Abschwung würde das KGV also nicht schützen.",
+   "quellen": [
+    "data/aktien.json",
+    "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm",
+    "https://www.tikr.com/blog/rockwell-automation-sinks-13-as-tariff-refunds-to-customers-drag-q4-sales-below-estimates",
+    "https://www.webull.com/news/15978901117182976"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "GJ 2026 (8-K): Umsatz 8,99 Mrd. $ (+8 %, organisch +8 %), bereinigter Gewinn je Aktie 13,42 $ (+27 %), freier Cashflow 1,70 Mrd. $ (+25 %, rund 19 % vom Umsatz). Segmentmargen hoch (Software & Control 33,8 %). Nettoverschuldung rund 2,85 Mrd. $ (2,57 Mrd. lang- + 0,71 Mrd. kurzfristige Schulden − 0,43 Mrd. Cash, eigene Rechnung), grob 1,2-mal das operative Ergebnis vor Abschreibungen (Schätzung) – solide. Aktienrückkäufe 1,25 Mrd. $ im Jahr, Aktienzahl sinkt (Q4 verwässert 111,1 Mio. gegenüber 112,0 Mio. im Jahresschnitt). Schwächen laut Finsee: wiederkehrender Umsatz nur noch +5 % (schwächster Wert seit zwei Jahren), Lifecycle Services mit Auftragseingang unter Umsatz (0,97) und sinkender Marge, Lateinamerika in jedem Quartal rückläufig, Bergbau und Chemie je rund −10 %.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm",
+    "https://finsee.ai/earnings/rok/2026/q4/en/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Gemischt. Die Prognose 2027 (bereinigt 14,50–15,50 $) umschließt den Konsens von 14,92 $; ohne die einmalige Zollrückerstattung liegt das organische Wachstum nur bei 5–8 %. Positiv: CEO Blake Moret kaufte nach dem Kurssturz am 9.11. 4.000 Aktien zu durchschnittlich 386,36 $ (rund 1,55 Mio. $, laut 247wallst aus Form 4; nicht selbst in EDGAR geprüft). Negativ: JPMorgan stufte am 7.12. laut goldesel.de auf Underweight ab (Kursziel 400 → 378 $) wegen leicht gesenkter Gewinnschätzungen und Vorsicht bei kurzzyklischen Industriewerten. Konsensziel rund 451–453 $ (Barchart 24.11., Fintel), aber Kaufempfehlungen gingen von 10 auf 9 von 25 zurück. Leerverkaufsquote 2,9 % des Streubesitzes, 5,8 Tage zur Deckung (Fintel, ohne Datum) – unauffällig.",
+   "quellen": [
+    "https://www.tikr.com/blog/rockwell-automation-sinks-13-as-tariff-refunds-to-customers-drag-q4-sales-below-estimates",
+    "https://247wallst.com/investing/2026/11/10/rockwells-ceo-is-buying-the-14-crash-and-his-last-dip-buy-is-up-37/",
+    "https://goldesel.de/aktien/news/rockwell-automation-aktie-jpmorgan-stuft-auf-underweight-ab-und-senkt-kursziel",
+    "https://www.webull.com/news/15978901117182976",
+    "https://fintel.io/s/us/ROK"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Rockwell ist ein klassischer Frühzykliker der US-Industrie (diskrete Fertigung, Auto, Verpackung). Rückenwind durch Halbleiter- und Rechenzentrumskunden (+25 % im GJ 2026, für 2027 mittleres Zehnerwachstum geplant, laut Finsee) und Rückverlagerung von Produktion in die USA. Gegenwind: hohe US-Zinsen (Fed hat 2026 erhöht), schwache Prozessindustrie (Bergbau, Chemie), Lateinamerika. Die Sektorstimmung im Dashboard (positiv) betrifft vor allem humanoide Roboter und ist für Rockwell kaum aussagekräftig. Euro-Anleger tragen das volle Dollar-Risiko: ein um 10 % stärkerer Euro kostet rund 10 % Rendite.",
+   "quellen": [
+    "https://finsee.ai/earnings/rok/2026/q4/en/",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Nächste Quartalszahlen (Q1 GJ 2027) voraussichtlich Anfang Februar 2027, vor US-Börsenbeginn; Rockwell hat den Termin noch nicht genannt (Vorjahr: Donnerstag 5.2.2026, angekündigt am 22.1.). Daraus geschätzt: Donnerstag 4.2.2027, rund 26 Handelstage entfernt – kein Fünf-Tage-Fall. Die letzte Zahlenvorlage löste einen Tagesverlust von rund 14 % aus, die Kursreaktionen sind also groß. Der AGILOX-Kauf (Hersteller autonomer Lagerfahrzeuge, rund 250 Mitarbeiter, Preis nicht genannt) soll im 2. Geschäftsquartal (Jan.–März 2027) abschließen und ist im Verhältnis zu 9 Mrd. $ Umsatz klein.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260122534371/en",
+    "https://www.rockwellautomation.com/en-be/company/investor-relations/quarterly-reports.html",
+    "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+    "https://247wallst.com/investing/2026/11/10/rockwells-ceo-is-buying-the-14-crash-and-his-last-dip-buy-is-up-37/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Kernzahlen aus dem 8-K (Tier 1) und der AGILOX-Pressemitteilung. Kurs (404,33 $) und 200-Tage-Linie (425,35 $ vs. eigene Näherung 423,24 $) stimmen überein, Datencheck ok. Schwächer: Analystenaktionen und Insiderkauf nur aus Tier-3/4-Quellen (goldesel, 247wallst, Fintel), Konsensschätzungen ohne Revisionsverlauf, das Datenportal stockanalysis war nicht abrufbar. Zahlentermin nur geschätzt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm",
+    "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+    "data/_pruefstand_basis.json",
+    "https://goldesel.de/aktien/news/rockwell-automation-aktie-jpmorgan-stuft-auf-underweight-ab-und-senkt-kursziel",
+    "https://247wallst.com/investing/2026/11/10/rockwells-ceo-is-buying-the-14-crash-and-his-last-dip-buy-is-up-37/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Rockwell hat mit der Steuerungsplattform Logix/Allen-Bradley in Nordamerika einen breiten Burggraben: Wer seine Fabrik darauf programmiert hat, wechselt selten (hohe Wechselkosten). Wachstum kommt aus Rückverlagerung von Fertigung in die USA, Rechenzentren und Software; AGILOX und das zugekaufte OTTO sollen den Schritt in mobile Lagerrobotik bringen, dort ist Rockwell aber noch kein Marktführer. Risiko auf fünf Jahre: Siemens und offene, software-definierte Steuerungen (auch KI-gestützt) könnten die Plattform aufweichen – Jefferies nannte im März 2026 genau diese Sorge. Kapitalallokation solide: Rückkäufe aus freiem Cashflow, kleine Zukäufe.",
+ "pre_mortem": [
+  "US-Industrie rutscht 2027 in einen Abschwung (hohe Zinsen, schwächere Investitionen); Rockwell senkt die Prognose, der Markt zahlt statt 27- nur noch 20-mal den Gewinn",
+  "Die Zollrückerstattung und der Rechenzentrumsboom haben 2026 die Schwäche im Kerngeschäft verdeckt; wiederkehrende Umsätze wachsen weiter nur einstellig, Margenziele werden verfehlt",
+  "Zukäufe (AGILOX, OTTO) verwässern die Marge, während Siemens und Software-Anbieter Marktanteile in der Steuerungstechnik holen"
+ ],
+ "bull_bedingungen": [
+  "Organisches Wachstum im Q1 und Q2 GJ 2027 im oberen Bereich der Prognose (über 7 %) und Bestätigung oder Anhebung der Gewinnprognose",
+  "Belebung der US-Industrieinvestitionen (Einkaufsmanagerindex über 50) bei sinkenden Zinsen",
+  "Konzernmarge steigt Richtung 23–24 %, Rückkäufe laufen weiter"
+ ],
+ "gegenthese": "Der Kurssturz vom 5.11. lag vor allem an einer einmaligen Rückerstattung an Kunden; bereinigt wuchs der Umsatz rund 7 %, der Gewinn je Aktie stieg 27 %, und der Chef hat danach privat nachgekauft. Ein Qualitätswert mit hohem freien Cashflow nahe dem 5-Jahres-Durchschnittsmultiple ist kein teurer Kauf, wenn die US-Industrie 2027 anzieht.",
+ "kill_kriterien": [
+  "Schlusskurs unter 361,93 $ (Wochentief vom 20.11.) → Erholungsversuch gescheitert, Urteil Richtung widersprochen",
+  "Senkung der Gewinnprognose 2027 (bereinigt unter 14,50 $ am unteren Ende) oder organisches Wachstum im Q1 unter 4 %",
+  "positiv: Schlusskurs nachhaltig über 425 $ (200-Tage-Linie) mit höherem Wochentief über 397 $ → Trend neu bewerten"
+ ],
+ "bias_check": "Gefahr eines Ankereffekts: Das 52-Wochen-Hoch von 497 $ lässt den heutigen Kurs günstig wirken, obwohl die Bewertung nur auf Durchschnittsniveau liegt. Der Insiderkauf ist ein starkes Signal, wiegt aber mit 1,55 Mio. $ wenig gegenüber einem Börsenwert von 44 Mrd. $. Die negative JPMorgan-Meldung stammt aus einer Tier-4-Quelle und geht nur als Warnsignal ein.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-04",
+  "typ": "Quartalszahlen",
+  "kurz": "Q1 GJ 2027",
+  "titel": "Rockwell Automation: Zahlen zum 1. Quartal GJ 2027 (voraussichtlich vor US-Börsenbeginn; Termin noch nicht bestätigt, geschätzt aus dem Vorjahr 5.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 283.5,
+   "annahmen": {
+    "eps": 13.5,
+    "eps_hinweis": "bereinigter Gewinn je Aktie der folgenden 12 Monate Ende 2027 von 13,50 $ statt rund 16 $ (Prognosesenkung, Industrieabschwung)",
+    "umsatz": "organisch 0 bis +2 %",
+    "multiple": "KGV 21 (unter dem 5-Jahres-Schnitt von rund 27)",
+    "nettoschulden": "rund 2,9 Mrd. $, im KGV enthalten",
+    "aktien_mio": 110,
+    "verwaesserung": "keine; Rückkäufe gebremst",
+    "rechnung": "13,5 × 21 = 283,5 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "US-Industrie schwächt sich ab, Rockwell senkt die Prognose, das Bewertungsmultiple fällt.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 408.0,
+   "annahmen": {
+    "eps": 16.0,
+    "eps_hinweis": "Konsens GJ 2027 14,97 $ plus rund 10 % Wachstum für das Folgejahr, auf 12 Monate gemittelt",
+    "umsatz": "organisch +6 bis +7 %",
+    "multiple": "KGV 25,5 (knapp unter 5-Jahres-Schnitt)",
+    "nettoschulden": "rund 2,9 Mrd. $, im KGV enthalten",
+    "aktien_mio": 109,
+    "verwaesserung": "keine; Rückkäufe senken die Aktienzahl leicht",
+    "rechnung": "16,0 × 25,5 = 408 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Prognose wird erfüllt, Wachstum bleibt mittel einstellig, Bewertung leicht unter dem Durchschnitt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 527.0,
+   "annahmen": {
+    "eps": 17.0,
+    "eps_hinweis": "über Konsens durch Industrieerholung und Margenanstieg",
+    "umsatz": "organisch +9 bis +10 %",
+    "multiple": "KGV 31 (wie vor dem Kurssturz im Herbst 2026)",
+    "nettoschulden": "im KGV enthalten",
+    "aktien_mio": 108,
+    "verwaesserung": "keine",
+    "rechnung": "17,0 × 31 = 527 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "US-Investitionszyklus dreht nach oben, Rockwell hebt die Prognose an, Markt zahlt wieder das Hoch-Multiple.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": "Die Spanne Bear–Bull (283,5–527 $) entspricht nur rund 0,67 Jahres-σ, weil die 60-Tage-Schwankung (46 %) durch den einmaligen Kurssturz von rund 14 % am 5.11. aufgebläht ist. Gemessen am 1-Jahres-Mittel der Schwankung (33 %, data/_pruefstand_basis.json) liegt die Spanne bei rund 0,94 σ und damit im Zielbereich. Ein Bear-Fall unter 280 $ (über −30 %) wäre für einen profitablen Large Cap mit Nettoverschuldung von rund 1,2-mal Ergebnis nur bei einer tiefen Rezession plausibel.",
+ "handelbarkeit": "In Deutschland über Tradegate, Lang & Schwarz und weitere Plätze in Euro handelbar (nicht einzeln geprüft); Spread bei einem US-Large-Cap typischerweise unter 0,3 % (Erfahrungswert). Am besten zu US-Handelszeiten (15:30–22:00) ordern.",
+ "erwartete_haltedauer": "9–15 Monate (Schätzung); Richtung entscheidet sich mit den Zahlen im Februar und dem US-Industriezyklus",
+ "dividende": {
+  "hinweis": "Rockwell zahlt eine Quartalsdividende; die aktuelle Höhe wurde in dieser Prüfung nicht aus einer Primärquelle verifiziert (Rendite grob gut 1 %, Schätzung). Nicht in den Szenarien enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+  "quelle": null
+ },
+ "datenluecken": [
+  "Zahlentermin Q1 GJ 2027 nicht bestätigt (Schätzung 4.2.2027 aus Vorjahresmuster)",
+  "Schätzungsrevisionen 30/90 Tage nicht verfügbar (stockanalysis und chartmill nicht abrufbar)",
+  "Kaufpreis und Umsatz von AGILOX nicht veröffentlicht",
+  "Insiderkauf und JPMorgan-Abstufung nicht in Tier-1/2-Quelle geprüft",
+  "Auftragseingang und Auftragsbestand auf Konzernebene nicht veröffentlicht; Dividendenhöhe nicht verifiziert"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm",
+   "titel": "Rockwell Automation 8-K: Ergebnis Q4 und GJ 2026, Prognose GJ 2027 (5.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "GJ 2026: Umsatz 8,99 Mrd. $ (+8 %), bereinigter Gewinn je Aktie 13,42 $, freier Cashflow 1,70 Mrd. $; Prognose 2027 bereinigt 14,50–15,50 $ bei 6–9 % organischem Wachstum; 85 Mio. $ Zollrückerstattung an Kunden drückte den Q4-Umsatz.",
+   "gegenargument": "Die Prognose ist eine Unternehmensaussage; rund 1 Punkt des Wachstums 2027 stammt aus dem Wegfall der einmaligen Rückerstattung."
+  },
+  {
+   "url": "https://rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+   "titel": "Rockwell Automation: Vertrag zur Übernahme von AGILOX (18.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Rockwell übernimmt den österreichischen Hersteller autonomer Lagerfahrzeuge (über 2.500 ausgelieferte Fahrzeuge, gut 250 Mitarbeiter); Abschluss im 2. Geschäftsquartal 2027.",
+   "gegenargument": "Kein Preis, kein Umsatz genannt; für 9 Mrd. $ Konzernumsatz unwesentlich, Integrationsrisiko klein, aber Nutzen offen."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260122534371/en",
+   "titel": "Business Wire: Rockwell kündigt Zahlen zum Q1 GJ 2026 an (22.1.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Vorjahrestermin der Q1-Zahlen: Donnerstag 5.2.2026 vor Börsenbeginn; Grundlage für die Terminschätzung 2027.",
+   "gegenargument": "Ein Vorjahrestermin ist kein bestätigter Termin für 2027."
+  },
+  {
+   "url": "https://www.tikr.com/blog/rockwell-automation-sinks-13-as-tariff-refunds-to-customers-drag-q4-sales-below-estimates",
+   "titel": "TIKR: Rockwell fällt 13 % wegen Zollrückerstattung an Kunden (5.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ohne die Rückerstattung wäre der Q4-Umsatz leicht über Konsens gewesen; Prognosemitte 15,00 $ knapp über Konsens 14,92 $; Bewertung nach dem Kurssturz rund 27-mal, etwa 5-Jahres-Schnitt.",
+   "gegenargument": "Deutung eines Analyseportals; die bereinigte Sicht blendet aus, dass die Rückerstattung real Geld kostet."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/11/10/rockwells-ceo-is-buying-the-14-crash-and-his-last-dip-buy-is-up-37/",
+   "titel": "24/7 Wall St.: Rockwell-Chef kauft nach dem Kurssturz (10.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "CEO Moret kaufte über seinen Familientrust 4.000 Aktien zu 386,36 $ (rund 1,55 Mio. $); Kurs fiel am Zahlentag von 443,88 auf 381,05 $.",
+   "gegenargument": "Kein Original-Form-4 gelesen; der Betrag ist klein gemessen an Vergütung und Börsenwert."
+  },
+  {
+   "url": "https://goldesel.de/aktien/news/rockwell-automation-aktie-jpmorgan-stuft-auf-underweight-ab-und-senkt-kursziel",
+   "titel": "goldesel.de: JPMorgan stuft Rockwell auf Underweight ab (7.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "JPMorgan senkt auf Underweight, Kursziel 400 → 378 $, wegen leicht gesenkter Schätzungen und Vorsicht bei kurzzyklischen Industriewerten.",
+   "gegenargument": "Nicht in Tier-1/2-Quelle bestätigt; geht nur als Warnsignal ein."
+  },
+  {
+   "url": "https://fintel.io/s/us/ROK",
+   "titel": "Fintel: Rockwell Automation Übersicht (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Durchschnittliches Kursziel 452,93 $, Leerverkaufsquote 2,86 % des Streubesitzes, 5,8 Tage zur Deckung; im November nur bestätigte Ratings.",
+   "gegenargument": "Kein Datum für Kursziel und Leerverkaufsdaten; JPMorgan-Abstufung fehlt in der Liste."
+  },
+  {
+   "url": "https://www.webull.com/news/15978901117182976",
+   "titel": "Barchart/Webull: Analystenschätzungen Rockwell (24.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens Gewinn je Aktie GJ 2027 14,97 $ (+11,6 %), Konsensziel 451,35 $, 9 von 25 Analysten mit starkem Kaufen (vor drei Monaten 10).",
+   "gegenargument": "Stand vor der JPMorgan-Abstufung; Konsens folgt oft dem Kurs."
+  },
+  {
+   "url": "https://finsee.ai/earnings/rok/2026/q4/en/",
+   "titel": "Finsee: Rockwell Q4 GJ 2026 Auswertung (November 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wiederkehrender Umsatz nur +5 %, Lifecycle Services mit Auftrags-/Umsatzverhältnis 0,97, Bergbau und Chemie je −10 %, Rechenzentren +25 %; Konzernmarge 2027 rund 23 % geplant.",
+   "gegenargument": "KI-gestützte Auswertung ohne Transkript; Detailzahlen nicht selbst im Primärdokument geprüft."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/03/31/rockwell-automation-downgraded-by-jefferies-key-price-target-drops-to-380/",
+   "titel": "24/7 Wall St.: Jefferies stuft Rockwell auf Hold ab, Ziel 380 $ (31.3.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Jefferies sorgt sich, dass KI-Werkzeuge Rockwells Steuerungs- und Middleware-Rolle umgehen könnten, und hielt die Bewertung für zu hoch.",
+   "gegenargument": "Neun Monate alt; der Kurs stieg danach bis fast 500 $. Nur als langfristiges Warnsignal verwendet."
+  }
+ ],
+ "negativ_suche": [
+  "Rockwell Automation stock falls November 2026 guidance analysts downgrade (26.12.; Kurssturz ~14 % am 5.11. wegen 85 Mio. $ Zollrückerstattung an Kunden, Umsatz unter Konsens)",
+  "Rockwell Automation downgrade OR lawsuit OR price target cut December 2026 (26.12.; JPMorgan-Abstufung auf Underweight, Ziel 378 $, 7.12. laut goldesel.de; Jefferies-Abstufung vom März 2026; keine Klage gefunden)",
+  "Rockwell Automation Q4 FY2026 Schwächen (Finsee: wiederkehrender Umsatz nur +5 %, Lifecycle Services schrumpfender Bestand, Lateinamerika rückläufig)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste Prüfung des Werts. Das Urteil hängt stark an der Frage, ob 27-mal Gewinn für einen Zykliker nahe Rekordmargen angemessen ist – das ist eine Ermessensfrage. Negative Analystenmeldungen (JPMorgan) konnte ich nur über eine Tier-4-Seite finden; Schätzungsrevisionen fehlen ganz, daher revisionen = gemischt statt einer belastbaren Richtung. Die Szenarien sind enger als die aktuelle 60-Tage-Schwankung; das ist begründet, aber eine Annahme."
+}

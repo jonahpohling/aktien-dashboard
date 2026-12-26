@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "eurusd": 1.0705,
- "eurusd_datum": "2026-12-25",
+ "eurusd_datum": "2026-12-26",
  "rows": [
   {
    "symbol": "NVDA",
@@ -2665,7 +2665,12 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-27",
+    "typ": "Quartalszahlen",
+    "titel": "Intuitive Surgical: Zahlen zum 4. Quartal 2026",
+    "tage": 23
+   },
    "fallendes_messer_technisch": false
   },
   {
@@ -4318,7 +4323,12 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-26",
+    "typ": "Quartalszahlen",
+    "titel": "Northrop Grumman: Zahlen zum 4. Quartal und Gesamtjahr 2026",
+    "tage": 22
+   },
    "fallendes_messer_technisch": false
   },
   {

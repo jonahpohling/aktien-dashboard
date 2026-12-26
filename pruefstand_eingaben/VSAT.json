@@ -1,0 +1,332 @@
+{
+ "symbol": "VSAT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Viasat ist auf 60,96 $ gefallen und liegt gut 10 % unter der noch steigenden 200-Tage-Linie, die Tiefs werden tiefer, das Fluglinien-Geschäft verliert Kunden an Starlink, und die Firma ist mit 4,8 Mrd. $ netto verschuldet – vor einem Einstieg Stabilisierung über 64 $ und die Zahlen Anfang Februar abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 60,96 $ (−4,6 % am verkürzten Handelstag), 10,4 % unter der 200-Tage-Linie (68,04 $; eigene 40-Wochen-Näherung 67,69 $), die noch steigt (+2,7 %). Auch unter der 50-Tage-Linie (66,84 $), die bereits unter der 200-Tage-Linie liegt. Tiefere Tiefs auf Wochenbasis (67,37 → 58,83 → 56,26 $) und Tagesbasis (71,39 → 62,54 → 62,50 $). Seit dem Hoch Anfang Dezember (76,67 $ am 1.12.) −20 %, 3 Monate −16,5 %, aber 6 Monate noch 33,7 Prozentpunkte besser als der Raumfahrt-Schnitt im Dashboard. Schwankung 87,5 % im Jahr und damit über dem eigenen Jahresmittel (72,7 %) – steigende Unruhe im Abwärtsschwung ist ein Warnsignal. Nächste Unterstützungen 58,83 und 56,26 $, darunter erst 43,79 $. Kein ‚fallendes Messer‘ im Sinne der Regel, weil die 200-Tage-Linie noch steigt.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Kein sinnvolles KGV (Verlust, Q2-Ergebnis je Aktie −0,93 $ laut Aktionärsbrief). Unternehmenswert rund 13,2 Mrd. $ (Börsenwert 8,48 Mrd. $ laut Dashboard + Nettoschulden 4,80 Mrd. $) ≈ 8,9-mal das hochgerechnete bereinigte EBITDA (4 × 369,9 Mio. $ ≈ 1,48 Mrd. $; eigene Rechnung). Für ein Geschäft mit +3 % Umsatz, ‚etwa flachem‘ EBITDA 2026/27 und angekündigtem Rückgang im Flugverkehrsgeschäft ab dem Geschäftsjahr 2028 ist das nicht billig. Freier Cashflow-Ziel über 225 Mio. $ ≈ 2,7 % des Börsenwerts. GuruFocus nennt einen ‚GF Value‘ von rund 19,50 $ – automatisierte Kennzahl (Konfidenz D), nur Warnsignal. Kursziele der Analysten deutlich höher (Schnitt 98,56 $ laut MarketBeat, Stand 9.11.), aber nach den Zahlen gesenkt. Die Wertfantasie hängt an einer Aufspaltung bzw. Höherbewertung der Verteidigungssparte, die nicht beschlossen ist.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm",
+    "https://www.marketbeat.com/instant-alerts/analyst-viasat-nasdaq-vsat-price-target-cut-to-12000-by-analysts-at-jpmorgan-chase-co-2026-11-09/",
+    "https://www.gurufocus.com/news/9253641/viasat-inc-vsat-shares-fall-52-what-gf-score-of-65-tells-investors",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Q2 GJ 2027 (bis 30.9.2026, Aktionärsbrief im SEC-8-K): Umsatz 1,18 Mrd. $ (+3 %), davon Kommunikationsdienste 814,5 Mio. $ (−3 %), Verteidigung/Hochtechnologie 365,5 Mio. $ (+20 %, Auftragsbestand Rekord 1,4 Mrd. $). Nettoverlust 128,7 Mio. $ (Vorjahr 61,4 Mio. $). Bereinigtes EBITDA 369,9 Mio. $ (−4 %). Operativer Cashflow 285 Mio. $, Investitionen 206,7 Mio. $, freier Cashflow 78,3 Mio. $. Schulden 6,56 Mrd. $, Kasse 1,76 Mrd. $ → Nettoschulden 4,80 Mrd. $ = 3,2-faches EBITDA (Vorjahr 3,5), Liquidität rund 2,9 Mrd. $. Im Halbjahr floss eine einmalige Ligado-Zahlung von 420 Mio. $ zu – ohne sie wäre die Entschuldung langsamer. Investitionen 850–900 Mio. $ im Jahr bleiben hoch. Verwässerung: verwässerte Aktienzahl 138,6 Mio. nach 135,1 Mio. ein Jahr zuvor (+2,6 %); dazu Eigenkapitalzusage bis 400 Mio. $ für das Satelliten-Gemeinschaftsunternehmen Equatys. Altman-Z-Wert 0,99 laut GuruFocus (Warnzone, Tier 3). Schuldenfälligkeiten der nächsten 24 Monate nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm",
+    "https://www.gurufocus.com/news/9248052/viasat-vsat-wins-up-to-26b-equatys-satellite-contract-as-shares-rise",
+    "https://www.gurufocus.com/news/9253641/viasat-inc-vsat-shares-fall-52-what-gf-score-of-65-tells-investors"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Bei den Zahlen am 5.11.: Ziel für freien Cashflow auf über 225 Mio. $ angehoben (vorher rund 180 Mio. $ laut Kalkine), EBITDA-Ziel nur ‚etwa flach‘, Umsatz unter Erwartung (1,18 statt 1,20 Mrd. $). Belastend: Der Flugzeug-Auftragsbestand fiel auf rund 660 Maschinen (Vorquartal rund 850); der Finanzchef sagte, Kundenankündigungen würden über die Zeit 15–20 % des Fluglinienumsatzes treffen, und kündigte für das Geschäftsjahr 2028 einen Rückgang dieses Umsatzes an. Danach senkten JPMorgan (130 → 120 $, Übergewichten) und Needham (105 → 85 $, Kaufen) ihre Ziele. Insider verkauften in 90 Tagen rund 3,6 Mio. $ (u. a. Finanzchef 4.000 Aktien zu 58,86 $ am 20.10.), Käufe keine. Positiv: Auftrag über bis zu 2,6 Mrd. $ für 160 Satelliten von Equatys (9.12.), Space-Force-Auswahl (10.11.), aber Equatys ist ein Gemeinschaftsunternehmen, an dem Viasat selbst beteiligt ist; der Kurs fiel nach der Meldung weiter. Konsens-Revisionen 30/90 Tage nicht gefunden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm",
+    "https://www.fool.com/earnings/call-transcripts/2026/11/06/viasat-inc-vsat-q2-2027-earnings-call-transcript/",
+    "https://www.marketbeat.com/instant-alerts/analyst-viasat-nasdaq-vsat-price-target-cut-to-12000-by-analysts-at-jpmorgan-chase-co-2026-11-09/",
+    "https://kalkine.com/news/technology/viasat-nasdaqvsat-stock-falls-5-with-26-billion-equatys-prime-contract-in-focus",
+    "https://www.gurufocus.com/news/9248052/viasat-vsat-wins-up-to-26b-equatys-satellite-contract-as-shares-rise"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Wettbewerb: Starlink gewinnt im Bordinternet laufend Fluglinien (American Airlines 500+ Maschinen, Mai 2026; Emirates rüstet neue A350 von Viasat auf Starlink um, Juli 2026; ANA wählt am 25.12. Starlink für die 787-Flotte, behält Viasat aber auf den Langstrecken-787-9). Das trifft das profitabelste Wachstumsfeld. Rückenwind gibt die US-Verteidigung (Sparte +20 %), allerdings läuft der US-Haushalt bis 19.3.2027 nur als Übergangshaushalt auf Vorjahresniveau. Hohe Verschuldung macht den Wert zinsempfindlich. Raumfahrtwerte schwankten im Dezember stark (Dashboard-Sektornews). Dollarrisiko: Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://www.cnbc.com/2026/05/26/american-airlines-spacex-starlink.html",
+    "https://simpleflying.com/emirates-quietly-ripping-viasat-off-new-airbus-a350s-standarize-starlink/",
+    "https://teslanorth.com/2026/12/25/ana-starlink-boeing-787-fleet/",
+    "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Nächste Zahlen (Q3 GJ 2027) voraussichtlich Anfang Februar 2027 – Vorjahrestermin war der 5.2.2026; Termin 2027 noch nicht angekündigt (Schätzung 4.2.2027, rund 26 Handelstage). Bei den letzten Zahlen fiel die Aktie binnen zwei Tagen von 75,24 auf 59,38 $ (−21 %), erholte sich dann wieder – die Reaktionen sind heftig. Weitere offene Ereignisse: Ergebnis des Strategie-Ausschusses (mögliche Abspaltung oder Verkauf von Teilen, nichts beschlossen), weitere Fluglinien-Entscheidungen, Finanzierung von Equatys.",
+   "quellen": [
+    "https://www.barchart.com/story/news/37307195/viasat-sets-february-5-2026-for-third-quarter-fiscal-year-2026-financial-results-conference-call-and-webcast",
+    "https://www.fool.com/earnings/call-transcripts/2026/11/06/viasat-inc-vsat-q2-2027-earnings-call-transcript/",
+    "data/verlauf.json"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Kerngeschäft und Bilanz aus dem Aktionärsbrief im SEC-8-K (Tier 1), Telefonkonferenz-Mitschrift (Fool, als Wortlaut-Quelle genutzt), Wettbewerb aus CNBC und Fachpresse. Schwächen: Grund für den Rückgang im Dezember (72 → 61 $) nicht gefunden; Kursziele nur über MarketBeat (automatisch erzeugt); Leerverkaufsquote, Schuldenfälligkeiten, Konsens-EPS und Revisionen fehlen (stockanalysis-Statistikseite nicht abrufbar); KGV/Forward-KGV im Dashboard leer (Verlust). Datencheck der Basis: ‚eingeschränkt‘ wegen fehlendem KGV.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm",
+    "https://www.cnbc.com/2026/05/26/american-airlines-spacex-starlink.html",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Viasat besitzt mit Inmarsat ein weltweites Netz aus großen geostationären Satelliten, wertvolle L-Band-Frequenzen und eine wachsende Verteidigungssparte (Verschlüsselung, taktische Datenlinks) – diese Sparte ist der eigentliche Burggraben und wächst zweistellig. Im Bordinternet und im Breitband wird der Graben dagegen schmaler, weil Starlink mit niedrig fliegenden Satelliten schneller und oft günstiger ist. Ob Equatys (gemeinsames Netz mit Space42 ab Ende 2029) gegen Starlink und Amazon bestehen kann, ist offen. In fünf Jahren entscheidet, ob die Schulden deutlich sinken und ob der Wert der Verteidigungssparte über eine Aufspaltung gehoben wird.",
+ "pre_mortem": [
+  "Weitere große Fluglinien wechseln zu Starlink, der Ausblick für das Geschäftsjahr 2028 zeigt einen zweistelligen Rückgang im Fluggeschäft, das EBITDA sinkt und die Verschuldung steigt wieder über das 3,5-Fache",
+  "Der Strategie-Ausschuss liefert keine Aufspaltung, der Markt verliert die Geduld, und die Bewertung fällt auf das 6–7-Fache des EBITDA",
+  "Refinanzierung teurer als erwartet oder Mehrkosten bei Equatys zwingen zu Kapitalmaßnahmen"
+ ],
+ "bull_bedingungen": [
+  "Beschluss zur Abspaltung oder zum Teilverkauf der Verteidigungssparte zu einem hohen Bewertungsmultiple",
+  "Fluglinienverluste bleiben im angekündigten Rahmen (15–20 % des Fluggeschäfts, gestreckt), keine weiteren großen Kunden gehen",
+  "Verschuldung sinkt bis Frühjahr 2027 sichtbar unter das 3-Fache des EBITDA"
+ ],
+ "gegenthese": "Die Verteidigungssparte wächst um 20 % und würde allein womöglich so hoch bewertet wie heute der ganze Konzern; dazu kommen Frequenzrechte, die Ligado-Zahlungen und ein neuer Satellitenauftrag über bis zu 2,6 Mrd. $. Der Rückfall auf 61 $ nach einem Hoch von 93 $ könnte eine Einstiegschance vor einer Aufspaltung sein, die aktivistische Aktionäre seit 2025 fordern.",
+ "kill_kriterien": [
+  "Schlusskurs unter 56 $ (Wochentief 20.11.) → nächste Unterstützung erst 43,79 $, Urteil bleibt negativ",
+  "Mehrere Schlusskurse über 68 $ (200-Tage-Linie) mit Rückkehr über die 50-Tage-Linie → Trend neu prüfen",
+  "Beschluss zur Abspaltung oder zum Verkauf der Verteidigungssparte → Bewertung komplett neu rechnen",
+  "Zahlen Anfang Februar: Nettoverschuldung wieder über dem 3,5-Fachen des EBITDA oder weiterer Rückgang des Flugzeug-Auftragsbestands unter 600 Maschinen (eigene Schwellen)"
+ ],
+ "bias_check": "Die Aktie hat sich in einem Jahr fast verdoppelt (+70 %); das kann dazu verleiten, den Rückgang als bloße Verschnaufpause zu sehen. Umgekehrt könnte ich die Starlink-Gefahr überschätzen, weil die Schlagzeilen dazu laut sind – ANA etwa behält Viasat auf Teilen der Flotte. Das Urteil stützt sich vor allem auf Trend (tiefere Tiefs, Kurs unter beiden Durchschnittslinien), Verschuldung und die vom Unternehmen selbst angekündigte Schwäche im Fluggeschäft, nicht auf GuruFocus-Kennzahlen.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-04",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q3 GJ 2027",
+  "titel": "Viasat: Zahlen Q3 Geschäftsjahr 2027 (Oktober–Dezember 2026), voraussichtlich Anfang Februar 2027 nach US-Börsenschluss; Termin noch nicht angekündigt, Vorjahr 5.2.2026",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 19.8,
+   "annahmen": {
+    "ebitda_mrd": 1.3,
+    "multiple": "EV/EBITDA 5,9 (Krisenbewertung wie hochverschuldete Satellitenbetreiber)",
+    "nettoschulden_mrd": 4.9,
+    "aktien_mio": 140,
+    "verwaesserung": "+1 % (Aktienvergütung)",
+    "rechnung": "1,3 Mrd. $ × 5,9 = 7,67 Mrd. $ − 4,9 Mrd. $ = 2,77 Mrd. $ / 140 Mio. ≈ 19,80 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Mehrere große Fluglinien kündigen, EBITDA fällt um rund 12 %, Verschuldung steigt über das 3,7-Fache, Refinanzierung nur zu hohen Zinsen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 36.0,
+   "annahmen": {
+    "ebitda_mrd": 1.4,
+    "multiple": "EV/EBITDA 7",
+    "nettoschulden_mrd": 4.8,
+    "aktien_mio": 139,
+    "verwaesserung": "+0,5 %",
+    "rechnung": "1,4 Mrd. $ × 7 = 9,8 Mrd. $ − 4,8 Mrd. $ = 5,0 Mrd. $ / 139 Mio. ≈ 36,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Fluggeschäft schrumpft schneller als angekündigt, keine Aufspaltung, Markt bewertet Viasat wieder als verschuldeten Satellitenbetreiber.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 62.0,
+   "annahmen": {
+    "ebitda_mrd": 1.48,
+    "multiple": "EV/EBITDA 9 (etwa heutiges Niveau)",
+    "nettoschulden_mrd": 4.7,
+    "aktien_mio": 139,
+    "verwaesserung": "+0,5 %",
+    "rechnung": "1,48 Mrd. $ × 9 = 13,32 Mrd. $ − 4,7 Mrd. $ = 8,62 Mrd. $ / 139 Mio. ≈ 62,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "EBITDA etwa flach wie angekündigt, Verteidigung wächst weiter, Fluggeschäft sinkt gestreckt, Schulden gehen leicht zurück.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 100.7,
+   "annahmen": {
+    "ebitda_mrd": 1.55,
+    "multiple": "EV/EBITDA 12 (Aufschlag durch Abspaltung bzw. Teilverkauf der Verteidigungssparte)",
+    "nettoschulden_mrd": 4.6,
+    "aktien_mio": 139,
+    "verwaesserung": "+0,5 %",
+    "rechnung": "1,55 Mrd. $ × 12 = 18,6 Mrd. $ − 4,6 Mrd. $ = 14,0 Mrd. $ / 139 Mio. ≈ 100,70 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Strategie-Ausschuss beschließt Aufspaltung oder Teilverkauf der Verteidigungssparte, Fluggeschäft stabiler als befürchtet.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Frankfurt/Tradegate und L&S handelbar, Spread nicht geprüft und bei dieser Schwankung eher breit – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "unklar; kein Einstieg vor Stabilisierung (Schätzung: 12 Monate oder länger bis zu einer Aufspaltungsentscheidung)",
+ "dividende": null,
+ "datenluecken": [
+  "Grund für den Kursrückgang im Dezember (72 → 61 $) und für −4,6 % am 24.12.",
+  "Schuldenfälligkeiten der nächsten 24 Monate und Zinskosten",
+  "Leerverkaufsquote (stockanalysis-Statistikseite nicht abrufbar)",
+  "Konsens-EBITDA/EPS und Revisionen 30/90 Tage mit Datum",
+  "Ausgestaltung des Equatys-Auftrags (fester Anteil vs. Optionen, Viasat-Anteil am Gemeinschaftsunternehmen)",
+  "Stand und Zeitplan des Strategie-Ausschusses",
+  "Herkunft der von GuruFocus genannten Insiderverkäufe über 85,8 Mio. $ in 12 Monaten (nicht in Form 4 geprüft)"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm",
+   "titel": "Viasat: Aktionärsbrief Q2 Geschäftsjahr 2027 (Anlage zum 8-K, 5.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +3 %, Verteidigung +20 %, Nettoverlust 128,7 Mio. $, Nettoschulden 4,8 Mrd. $ (3,2-fach), Ziel freier Cashflow über 225 Mio. $, EBITDA etwa flach.",
+   "gegenargument": "Sieben Wochen alt; die Entschuldung wurde durch eine einmalige Ligado-Zahlung begünstigt."
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/viasat-inc-vsat-q2-2027-earnings-call-transcript/",
+   "titel": "Mitschrift der Telefonkonferenz Q2 GJ 2027 (6.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Flugzeug-Auftragsbestand rund 660 Maschinen; Kundenankündigungen treffen über Zeit 15–20 % des Fluggeschäfts, Rückgang im GJ 2028 erwartet; Strategie-Ausschuss bleibt.",
+   "gegenargument": "Wortlaut über eine Tier-4-Plattform gelesen; Management könnte das Tempo der Kundenverluste beschönigen oder übertreiben."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/viasat-nasdaqvsat-stock-falls-5-with-26-billion-equatys-prime-contract-in-focus",
+   "titel": "Kalkine: Viasat fällt 5 % (24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 60,96 $ (−4,63 %) ohne genannten Auslöser; Überblick über Dezember-Meldungen, Flugzeugbestand 850 → 660.",
+   "gegenargument": "Automatisch wirkende Zusammenfassung ohne eigenen Befund zum Kursrückgang; nur als Warnsignal verwendet."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9248052/viasat-vsat-wins-up-to-26b-equatys-satellite-contract-as-shares-rise",
+   "titel": "GuruFocus: Viasat erhält Equatys-Auftrag über bis zu 2,6 Mrd. $ (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "160 Satelliten plus Bodentechnik für das Gemeinschaftsunternehmen mit Space42, Viasat-Eigenanteil bis 400 Mio. $, Dienst ab Ende 2029.",
+   "gegenargument": "‚Bis zu‘ heißt nicht fest; Auftraggeber ist ein Unternehmen, an dem Viasat selbst beteiligt ist; der Kurs fiel danach um 14 %."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-viasat-nasdaq-vsat-price-target-cut-to-12000-by-analysts-at-jpmorgan-chase-co-2026-11-09/",
+   "titel": "MarketBeat: JPMorgan senkt Kursziel auf 120 $ (9.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan 130 → 120 $, Needham 105 → 85 $; Konsens ‚Moderate Buy‘, Schnitt 98,56 $; Insiderverkäufe 3,6 Mio. $ in 90 Tagen.",
+   "gegenargument": "Automatisch erzeugte Seite; Ziele aus der Zeit vor dem Dezember-Rückgang."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9253641/viasat-inc-vsat-shares-fall-52-what-gf-score-of-65-tells-investors",
+   "titel": "GuruFocus: Viasat fällt 5,2 % (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kein Auslöser genannt; Altman-Z 0,99, GF Value 19,49 $, Insiderverkäufe 85,8 Mio. $ in 12 Monaten.",
+   "gegenargument": "Automatisierte Kennzahlen; der GF Value ist für ein kapitalintensives Satellitengeschäft kaum aussagekräftig. Nur als Warnsignal."
+  },
+  {
+   "url": "https://www.cnbc.com/2026/05/26/american-airlines-spacex-starlink.html",
+   "titel": "CNBC: American Airlines wählt Starlink für über 500 Flugzeuge (26.5.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ein weiterer großer US-Kunde für Starlink im Bordinternet.",
+   "gegenargument": "Sieben Monate alt; nicht klar, wie viele dieser Maschinen vorher Viasat nutzten."
+  },
+  {
+   "url": "https://simpleflying.com/emirates-quietly-ripping-viasat-off-new-airbus-a350s-standarize-starlink/",
+   "titel": "Simple Flying: Emirates ersetzt Viasat auf neuen A350 durch Starlink (30.7.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Emirates will auf einen Anbieter vereinheitlichen und baut auf neuen A350 Starlink statt Viasat ein.",
+   "gegenargument": "Keine Stückzahl genannt; Viasat bestätigt keine einzelnen Kundenverluste."
+  },
+  {
+   "url": "https://teslanorth.com/2026/12/25/ana-starlink-boeing-787-fleet/",
+   "titel": "Tesla North: ANA wählt Starlink für 787-Flotte (25.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "ANA rüstet ab 2028 787-Maschinen mit Starlink aus, die Langstrecken-787-9 bleiben bei Viasat.",
+   "gegenargument": "Fan-Seite ohne Primärquelle; nur als Warnsignal, nicht urteilstragend."
+  },
+  {
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+   "titel": "Breaking Defense: Senat beschließt Übergangshaushalt bis 19.3.2027 (11.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Verteidigungsausgaben bis 19.3. auf Vorjahresniveau, einige Sonderposten.",
+   "gegenargument": "Für Viasats Verteidigungssparte nur indirekt relevant."
+  },
+  {
+   "url": "https://www.barchart.com/story/news/37307195/viasat-sets-february-5-2026-for-third-quarter-fiscal-year-2026-financial-results-conference-call-and-webcast",
+   "titel": "Viasat legt Zahlentermin Q3 GJ 2026 auf 5.2.2026 (Unternehmensmitteilung via Barchart)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahrestermin als Anhaltspunkt für die Zahlen Anfang Februar 2027.",
+   "gegenargument": "Termin 2027 ist noch nicht angekündigt; Abweichung um einige Tage möglich."
+  }
+ ],
+ "negativ_suche": [
+  "Viasat notes offering OR convertible OR downgrade OR \u201eprice target\u201c December 2026 (26.12.; keine neue Anleihe/Kapitalerhöhung im Dezember gefunden; JPMorgan 130 → 120 $ und Needham 105 → 85 $ am 9.11.)",
+  "Viasat stock plunges aviation backlog fiscal 2028 decline (26.12.; Flugzeugbestand 850 → 660, Rückgang des Fluggeschäfts im GJ 2028 angekündigt)",
+  "airline drops Viasat switches to Starlink 2026 (26.12.; Emirates-A350, American Airlines, ANA 787 ab 2028)",
+  "Viasat shares fall December 10/11 2026 (26.12.; −5,2 % am 11.12. ohne genannten Auslöser, Altman-Z 0,99)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Den Grund für den Rückgang von 72 auf 61 $ im Dezember habe ich nicht gefunden – möglicherweise Gewinnmitnahmen im Raumfahrtsektor, möglicherweise eine Nachricht, die ich übersehe. Die EBITDA- und Multiple-Annahmen sind eigene Schätzungen; ich habe kein Konsens-EBITDA gesehen. Den Wert einer Aufspaltung der Verteidigungssparte kann ich nicht seriös beziffern, deshalb steckt diese Möglichkeit nur pauschal im Bull-Fall. Die Einstufung als ‚spekulativ‘ beruht auf Verschuldung, Verlust und 87 % Jahresschwankung, nicht auf der Unternehmensgröße."
+}

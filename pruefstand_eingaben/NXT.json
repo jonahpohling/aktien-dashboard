@@ -1,0 +1,307 @@
+{
+ "symbol": "NXT",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Nextpower verdient gut, hat keine Bankschulden und kostet rund das 16-Fache des erwarteten Gewinns, doch der Kurs liegt 26 % unter der fallenden 200-Tage-Linie, Analysten senken weiter ihre Kursziele und die Margen sinken. Vor einem Kauf die Zahlen um den 27.1.2027 abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 3,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 74,98 $, 25,7 % unter der fallenden 200-Tage-Linie (100,94 $, Steigung −3,65 %) und unter der 50-Tage-Linie (80,45 $). Die 50-Tage-Linie liegt unter der 200-Tage-Linie (Death Cross, also ein bärisches Kreuzungssignal). Wochentiefs fallen weiter (80,47 → 78,89 → 67,13 $). Die Tagestiefs steigen erstmals leicht (65,76 $ am 24.11., 68,25 $ am 10.12.), seit Ende November pendelt der Kurs zwischen 68 und 79 $. Das ist ein erstes Stabilisierungszeichen, aber noch keine Trendwende. Über 6 Monate −40 % (21 Punkte schlechter als der Sektor), über 3 Monate gleichauf. Die Jahresschwankung liegt bei 78 % und damit über dem eigenen Mittel von 73 %.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 13,
+   "max": 20,
+   "begruendung": "Das Forward-KGV liegt bei 15,6 (Dashboard), der Sektor-Median bei 20,7. Auf die Mitte der angehobenen Firmenprognose für das GJ 2027 (bereinigter Gewinn je Aktie 4,61–4,87 $, 8-K vom 28.10.) zahlt man rund das 15,8-Fache (eigene Rechnung). Hinzu kommen rund 1,03 Mrd. $ Barmittel ohne Bankschulden. Davon gehen eine Steuerausgleichsverpflichtung von 374 Mio. $ (TRA, eine Zahlungspflicht an frühere Eigentümer) und der Zimmermann-Kauf ab, netto also grob 4–5 $ je Aktie (Schätzung). Abzug: Das Ziel für GJ 2030 (Gewinn je Aktie über 8 $) ist nur eine Unternehmensaussage. Nach dem Investorentag senkte mindestens ein Analyst die Schätzungen für GJ 2028. Margen und US-Nachfrage hängen an Zöllen und Förderpolitik. Ein niedriges KGV bei sinkenden Margen kann eine Zyklusfalle sein.",
+   "quellen": [
+    "data/aktien.json",
+    "https://finviz.com/news/410549/nextpower-reports-q2-fiscal-year-2027-financial-results",
+    "https://last10k.com/sec-filings/nxt/0001852131-26-000055.htm",
+    "https://www.quiverquant.com/news/Nextpower+Shares+Drop+as+Long-Term+Growth+Update+Appears+to+Raise+Near-Term+Margin+Concerns"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "max": 20,
+   "begruendung": "Q2 GJ 2027 (bis 2.10.2026, 8-K): Umsatz 1,109 Mrd. $ (+22,5 %), GAAP-Gewinn 165,5 Mio. $, bereinigtes EBITDA 249,7 Mio. $ (Marge 22,5 %), operativer Cashflow 158 Mio. $. Im Halbjahr lag der bereinigte freie Cashflow bei 240 Mio. $. Das Unternehmen kaufte für 162 Mio. $ eigene Aktien zurück, die Aktienzahl ist stabil (verwässert 153,9 Mio.). Abzug: Die Bruttomarge fiel von 35,9 % im Vorquartal auf 31,1 %, die Nettomarge im Jahresvergleich von 16,2 auf 14,9 %. Für das zweite Halbjahr kündigt das Management weiter sinkende Margen an (frühere Prüfung). Die Bilanz enthält eine Forderung von 360 Mio. $ aus der US-Fertigungsgutschrift 45X und im Quartal rund 99 Mio. $ Lieferantenrabatte, die an dieser Gutschrift hängen. Ein Teil des Gewinns hängt also an US-Förderpolitik. Rund 80 % des Umsatzes stammen aus den USA (frühere Prüfung).",
+   "quellen": [
+    "https://finviz.com/news/410549/nextpower-reports-q2-fiscal-year-2027-financial-results",
+    "https://last10k.com/sec-filings/nxt/0001852131-26-000055.htm",
+    "https://www.webull.com/news/16105595342701568"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Die Kursziele fallen weiter: UBS von 140 auf 120 $ am 18.12. (Kaufen bleibt), Piper Sandler von 115 auf 108 $ am 3.12., Wells Fargo von 151 auf 125 $ am 30.10. Mizuho hob am 17.11. von 98 auf 104 $ an (Neutral). Konsensziel rund 130 $, 25 von 27 Analysten raten zum Kauf. Das ist kein unabhängiger Beleg, weil die Ziele dem Kurs seit Monaten hinterherlaufen. Die Firmenprognose für GJ 2027 wurde am 28.10. angehoben, die Erwartungen für GJ 2028 nach dem Investorentag am 17.11. gesenkt, daher „gemischt“. Insider verkaufen ohne Gegenkäufe: Präsident Wenger am 10.12. für 1,48 Mio. $ (laut Bericht nach 10b5-1-Plan, also einem vorab festgelegten Verkaufsplan), Finanzchef Boynton am 2.12. für 0,35 Mio. $, in 90 Tagen zusammen 4,6 Mio. $. Leerverkaufsquote 7,35 % des Streubesitzes (Stichtag 30.11., +2,8 % zum Vorstichtag), 3,2 Tage zum Eindecken. Einen Short-Seller-Bericht fand ich nicht.",
+   "quellen": [
+    "https://www.thecerbatgem.com/2026/12/21/nextpower-nasdaqnxt-stock-gets-price-target-cut-from-ubs-group.html",
+    "https://www.marketbeat.com/stocks/NASDAQ/NXT/short-interest/",
+    "https://www.quiverquant.com/news/Nextpower+Shares+Drop+as+Long-Term+Growth+Update+Appears+to+Raise+Near-Term+Margin+Concerns"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Seit dem 4.12.2026 gelten US-Mindestimportpreise nach Section 232 (ein Zollgesetz zum Schutz der nationalen Sicherheit) für Polysilizium, Wafer, Zellen und Module (Module 0,38 $/W) plus 15 % Zoll. Die Modulpreise stiegen schon von Juli bis Oktober um 35 %. Tracker selbst sind nicht betroffen, teurere Module verteuern aber Solarparks und können Projektstarts verzögern, also die Nachfrage nach Nextpowers Produkten. Die Demokraten übernehmen im Januar beide Kongresskammern, eine Rückkehr gestrichener Steuergutschriften scheitert aber wahrscheinlich am Präsidenten-Veto (frühere Prüfung, pv-tech/Morningstar). Die Sektorstimmung „Green Energy“ im Dashboard ist positiv, wird aber von Strom- und KI-Werten getragen, nicht von Solar. Ein um 10 % stärkerer Euro kostet Euro-Anleger rund 10 % Rendite.",
+   "quellen": [
+    "https://taiyangnews.info/markets/us-section-232-price-floors-for-solar-imports-begin-december-4",
+    "https://www.pv-tech.org/democratic-sweep-in-us-midterms-brings-reprieve-for-solar-but-federal-gridlock-persists/",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "In den nächsten 5 Handelstagen stehen keine Zahlen an. Die Q3-Zahlen GJ 2027 kommen voraussichtlich um den 27.1.2027. Im Vorjahr lag der Termin am 27.1.2026, angekündigt am 6.1. Für 2027 gibt es noch keine Ankündigung, rund 21 Handelstage entfernt. Es ist das erste volle Quartal mit niedrigeren Margen und den neuen Modul-Mindestpreisen. Die Kursreaktionen auf Firmenereignisse waren zuletzt heftig (−11,6 % am Investorentag 17.11.). Offen sind außerdem eine Patentklage (Bericht vom Dezember 2025, Stand nicht geprüft) und die Umsetzung der FEOC-Regeln (Herkunftsregeln für Bauteile aus China).",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260106566075/en/Nextpower-to-Announce-Third-Quarter-Fiscal-2026-Financial-Results-on-January-27-2026",
+    "https://www.quiverquant.com/news/Nextpower+Shares+Drop+as+Long-Term+Growth+Update+Appears+to+Raise+Near-Term+Margin+Concerns"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Besser als bei der letzten Prüfung: Die Q2-Zahlen und die Prognose habe ich im 8-K (Tier 1, über last10k und den Pressetext auf finviz) gelesen. Kursziele und Insiderverkäufe stammen dagegen nur von einer automatisch erzeugten Seite (Tier 4), die Leerverkaufsquote von einem Datenportal. Die Bloomberg-Quelle aus tipps.json (Energy Connects) konnte ich nicht abrufen. Datencheck der Basis: ok, Kurs deckt sich mit verlauf.json. Lücken: Konsens-EPS GJ 2028, genaue Nettoliquidität nach dem Zimmermann-Kauf, Folgen der Zölle für den Auftragsbestand. Die historie.json endet am 4.12., die Kurse danach stammen aus verlauf.json.",
+   "quellen": [
+    "https://last10k.com/sec-filings/nxt/0001852131-26-000055.htm",
+    "https://www.thecerbatgem.com/2026/12/21/nextpower-nasdaqnxt-stock-gets-price-target-cut-from-ubs-group.html",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Nextpower (früher Nextracker) ist Weltmarktführer bei Solar-Nachführsystemen (Tracker) und baut Software, Speicher und elektrische Komponenten dazu, um mehr pro Solarpark zu verdienen. Der Burggraben (der schwer angreifbare Vorteil) besteht aus Größe, Bankfähigkeit bei Projektfinanzierern und US-Fertigung. Die neuen Sparten drücken aber vorerst die Marge. Das Ziel für GJ 2030 (über 7,5 Mrd. $ Umsatz, Gewinn je Aktie über 8 $) wäre bei Erreichen günstig bewertet, hängt aber an der US-Solarpolitik, an Zöllen und an Konkurrenz durch Array und chinesische Anbieter außerhalb der USA. Die Kapitalallokation ist bisher solide: keine Bankschulden, Rückkäufe, Zukäufe bar bezahlt.",
+ "pre_mortem": [
+  "Die neuen Modul-Mindestpreise und Zölle verteuern Solarparks so stark, dass Entwickler Projekte verschieben. Der Auftragsbestand schrumpft, die Prognose für GJ 2027/28 wird gesenkt.",
+  "Die Margen fallen stärker als angekündigt (Bruttomarge unter 25 %), weil Stahl, Fracht und die neuen Sparten teurer sind. Der Markt bewertet Nextpower dann mit einem KGV um 8.",
+  "Die 45X-Fertigungsgutschrift oder die damit verbundenen Lieferantenrabatte werden durch FEOC-Regeln eingeschränkt, ein Teil des Gewinns fällt weg."
+ ],
+ "bull_bedingungen": [
+  "Die Q3-Zahlen bestätigen die angehobene Prognose, und die Bruttomarge bleibt über 28 %.",
+  "Der Auftragsbestand wächst trotz Zöllen weiter, vor allem durch Rechenzentrums-Strombedarf.",
+  "Der Kurs bildet über 68 $ ein höheres Tief und steigt über 86 $ (Wochenhoch Oktober)."
+ ],
+ "gegenthese": "Ein schuldenfreier Weltmarktführer mit über 6 Mrd. $ Auftragsbestand, steigender Prognose und Rückkäufen wird zum 16-Fachen des Gewinns gehandelt, nachdem der Kurs vom Hoch 163 $ um mehr als die Hälfte gefallen ist. Seit Ende November hält der Kurs über 65 $, und die Leerverkäufer könnten bei guten Januar-Zahlen eindecken müssen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 63 $ (52-Wochen-Tief 63,16 $) → Stabilisierung gescheitert, Urteil Richtung widersprochen",
+  "Q3-Zahlen (um den 27.1.2027): Prognose GJ 2027 gesenkt oder Bruttomarge unter 25 %",
+  "Neue Regeln (FEOC, Zölle), die die 45X-Gutschrift oder Trackerstahl direkt treffen",
+  "positiv: Schlusskurs über 86 $ (Wochenhoch 9.10.) mit höherem Tief über 68 $ → Trend neu bewerten"
+ ],
+ "bias_check": "Die Gefahr ist die Ankerwirkung des alten Hochs von 163 $: Die Aktie wirkt billig, weil sie stark gefallen ist, nicht weil die Gewinne gestiegen sind. Das Analystenlager ist fast geschlossen positiv, die Ziele werden aber laufend gesenkt. Das ist kein unabhängiger Beleg. Umgekehrt darf die Zollsorge nicht überzeichnet werden: Tracker selbst sind von den Section-232-Mindestpreisen nicht erfasst.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-27",
+  "typ": "Quartalszahlen",
+  "kurz": "Q3 GJ 2027 (geschätzt)",
+  "titel": "Nextpower: Zahlen zum 3. Quartal GJ 2027 (Termin geschätzt nach dem Vorjahrestermin 27.1.2026; noch nicht angekündigt)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 32.2,
+   "annahmen": {
+    "umsatz": "GJ 2028 rückläufig (−5 bis −10 %), Projekte verschoben",
+    "eps": 3.4,
+    "marge": "Bruttomarge um 24 %, bereinigtes EPS 3,40 $ (−28 % zur Prognosemitte GJ 2027)",
+    "multiple": "KGV 8",
+    "nettoschulden": "Nettoliquidität rund 5 $ je Aktie (Schätzung: Cash 1,03 Mrd. $ minus Zimmermann-Kauf, ohne TRA)",
+    "aktien_mio": 154,
+    "verwaesserung": "keine",
+    "rechnung": "3,40 × 8 = 27,2 $ + 5 $ Nettoliquidität = 32,2 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Zölle und Politik bremsen die US-Nachfrage, Prognosesenkung bei den Q3- oder Q4-Zahlen, Margen brechen ein.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 78.6,
+   "annahmen": {
+    "umsatz": "+5 bis 8 % im GJ 2028",
+    "eps": 4.6,
+    "marge": "Bruttomarge 27–29 %, bereinigtes EPS 4,60 $ (leicht unter der Prognosemitte GJ 2027 wegen sinkender Marge)",
+    "multiple": "KGV 16 (etwas unter dem Sektor-Median)",
+    "nettoschulden": "Nettoliquidität rund 5 $ je Aktie",
+    "aktien_mio": 154,
+    "verwaesserung": "keine; Rückkäufe gleichen Mitarbeiteraktien aus",
+    "rechnung": "4,60 × 16 = 73,6 $ + 5 $ = 78,6 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Prognose wird erfüllt, Margen sinken wie angekündigt, die Politik bleibt im Stillstand.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 134.6,
+   "annahmen": {
+    "umsatz": "+15 % im GJ 2028, neue Sparten wachsen",
+    "eps": 5.4,
+    "marge": "Bruttomarge über 30 %, bereinigtes EPS 5,40 $",
+    "multiple": "KGV 24 (Niveau Anfang 2026)",
+    "nettoschulden": "Nettoliquidität rund 5 $ je Aktie",
+    "aktien_mio": 154,
+    "verwaesserung": "keine",
+    "rechnung": "5,40 × 24 = 129,6 $ + 5 $ = 134,6 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Starke Q3/Q4-Zahlen, Rechenzentrums-Nachfrage nach Solarstrom, Entspannung bei Zöllen, Solarwerte werden wieder höher bewertet.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Hauptbörse Nasdaq. In Deutschland nach Erfahrungswert bei Tradegate und Lang & Schwarz handelbar (nicht einzeln geprüft); bei geringem Umsatz Spread eher 0,3–1 %. Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung); die Richtung dürfte sich mit den Zahlen Ende Januar entscheiden",
+ "dividende": null,
+ "datenluecken": [
+  "Termin der Q3-Zahlen nicht angekündigt (Schätzung 27.1.2027)",
+  "Konsens-Gewinn je Aktie für GJ 2028 und Schätzungsrevisionen der letzten 30/90 Tage nicht aus belastbarer Quelle (ein Portal nennt 3,99 $ für das laufende Jahr, wohl GAAP, unklar)",
+  "Genaue Nettoliquidität nach dem Zimmermann-Kauf; TRA-Verpflichtung 374 Mio. $",
+  "Auswirkung der Section-232-Mindestpreise und der FEOC-Regeln auf Auftragsbestand und 45X-Gutschrift nicht quantifiziert",
+  "Stand der Patentklage (Bericht Ende 2025) nicht geprüft",
+  "Bloomberg-Quelle aus tipps.json (energyconnects.com) nicht abrufbar",
+  "historie.json endet am 4.12.2026; Tageskurse danach nur aus verlauf.json"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://last10k.com/sec-filings/nxt/0001852131-26-000055.htm",
+   "titel": "Nextpower Form 8-K mit Exhibit 99.1, Q2 GJ 2027 (eingereicht 28.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,109 Mrd. $ (+22 %), Bruttomarge 31,1 % nach 35,9 % im Vorquartal, Cash 1,03 Mrd. $, TRA-Verpflichtung 374 Mio. $, 45X-Forderung 360 Mio. $, Prognose angehoben.",
+   "gegenargument": "Zwei Monate alt; die Zölle ab 4.12. und der margenschwache Ausblick sind darin noch nicht verarbeitet."
+  },
+  {
+   "url": "https://finviz.com/news/410549/nextpower-reports-q2-fiscal-year-2027-financial-results",
+   "titel": "Nextpower Pressemitteilung Q2 GJ 2027 (Abdruck, 28.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Prognose GJ 2027: Umsatz 4,20–4,45 Mrd. $, bereinigter Gewinn je Aktie 4,61–4,87 $, bereinigtes EBITDA 890–940 Mio. $; Rückkäufe 162 Mio. $ im Quartal.",
+   "gegenargument": "Die Prognose ist eine Firmenaussage; das zweite Halbjahr soll schwächere Margen bringen."
+  },
+  {
+   "url": "https://taiyangnews.info/markets/us-section-232-price-floors-for-solar-imports-begin-december-4",
+   "titel": "TaiyangNews: US-Mindestpreise nach Section 232 für Solarimporte ab 4. Dezember",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Seit 4.12.2026 gelten Mindestimportpreise (Module 0,38 $/W) plus 15 % Zoll auf Wafer, Zellen und Module; Modulpreise stiegen Juli bis Oktober um 35 %.",
+   "gegenargument": "Tracker selbst sind nicht erfasst; höhere Modulpreise müssen nicht zu weniger Projekten führen, wenn Strom knapp ist."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/NXT/short-interest/",
+   "titel": "MarketBeat: Leerverkaufsquote Nextpower (Stichtag 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "10,98 Mio. Aktien leerverkauft, 7,35 % des Streubesitzes, 3,2 Tage zum Eindecken, leicht steigend.",
+   "gegenargument": "Börsendaten von FINRA, aber mit Verzögerung; eine mittlere Quote sagt allein wenig."
+  },
+  {
+   "url": "https://www.thecerbatgem.com/2026/12/21/nextpower-nasdaqnxt-stock-gets-price-target-cut-from-ubs-group.html",
+   "titel": "The Cerbat Gem: UBS senkt Kursziel für Nextpower (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "UBS senkte das Ziel von 140 auf 120 $ (Kaufen), Piper Sandler von 115 auf 108 $; Insider verkauften in 90 Tagen für 4,6 Mio. $, darunter Präsident und Finanzchef im Dezember.",
+   "gegenargument": "Automatisch erzeugte Seite; Kursziele, die dem Kurs hinterherlaufen, haben wenig Vorhersagekraft. Nur als Warnsignal gewertet."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Nextpower+Shares+Drop+as+Long-Term+Growth+Update+Appears+to+Raise+Near-Term+Margin+Concerns",
+   "titel": "Quiver Quantitative: Nextpower fällt nach Langfrist-Update (20.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ziele GJ 2030: Umsatz über 7,5 Mrd. $, EBITDA über 1,6 Mrd. $, Gewinn je Aktie über 8 $; Investitionen in neue Sparten belasten kurzfristig die Marge; Aktie −11,6 %.",
+   "gegenargument": "Langfristziele sind Firmenaussagen; die Kursreaktion zeigt, dass der Markt ihnen wenig glaubt."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260106566075/en/Nextpower-to-Announce-Third-Quarter-Fiscal-2026-Financial-Results-on-January-27-2026",
+   "titel": "Business Wire: Nextpower kündigt Q3-Termin GJ 2026 für den 27.1.2026 an (Vorjahr)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Im Vorjahr fanden die Q3-Zahlen am 27.1. statt, angekündigt Anfang Januar; daraus ist der Termin 2027 geschätzt.",
+   "gegenargument": "Nur ein Muster aus dem Vorjahr, kein bestätigter Termin für 2027."
+  },
+  {
+   "url": "https://www.webull.com/news/16105595342701568",
+   "titel": "Webull/Simply Wall St: Was die Nextpower-Bären vor dem Absturz sahen (Dezember 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Nettomarge sank von 16,2 % auf 14,9 %; die vorsichtige Modellrechnung sieht einen fairen Wert um 71 $.",
+   "gegenargument": "Modellrechnungen eines Aggregators ohne eigene Recherche; nur als Warnsignal verwendet."
+  },
+  {
+   "url": "https://www.pv-tech.org/democratic-sweep-in-us-midterms-brings-reprieve-for-solar-but-federal-gridlock-persists/",
+   "titel": "PV Tech: Demokraten-Sieg bringt Solar Atempause, aber Stillstand in Washington (frühere Prüfung)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ohne vetofeste Mehrheit kehren gestrichene Steuergutschriften laut Morningstar wahrscheinlich nicht zurück.",
+   "gegenargument": "Politische Prognosen über zwei Jahre sind unsicher; Kompromisse in Haushaltsgesetzen sind möglich."
+  },
+  {
+   "url": "https://www.aaii.com/investingideas/article/574989-why-nextpower-inc8217s-nxt-stock-is-up-578",
+   "titel": "AAII: Warum Nextpower um 5,78 % stieg (Datum 25.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 1,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kursbewegung vom 27.11. ohne Begründung; im Wesentlichen Werbung für Musterdepots.",
+   "gegenargument": "Ohne Inhalt; fließt nicht ins Urteil ein."
+  }
+ ],
+ "negativ_suche": [
+  "Nextpower downgrade OR \"price target\" OR lawsuit OR short seller December 2026 (25.12.; Kurszielsenkungen UBS 140 → 120 $ am 18.12. und Piper 115 → 108 $ am 3.12., Jefferies-Abstufung früher im Jahr, Patentklage Ende 2025; kein Short-Seller-Bericht)",
+  "Nextpower NXT short interest December 2026 (25.12.; 7,35 % des Streubesitzes, Stichtag 30.11., leicht steigend)",
+  "solar tracker Section 232 steel tariff FEOC 2027 Nextpower (25.12.; Mindestimportpreise für Module ab 4.12. verteuern Projekte, Tracker nicht direkt erfasst)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Der Sachverhalt stimmt: Die Demokraten gewannen im November beide Kammern, Solarwerte stiegen kurz (frühere Prüfung, pv-tech, Tier 2). Daraus folgt aber kein Kaufgrund. Ohne vetofeste Mehrheit kommen die Steuergutschriften wahrscheinlich nicht zurück, genau das in tipps.json genannte Risiko. Die Wahl-Rally ist vollständig verpufft (107 $ am 4.11., heute 75 $). Neu belasten seit dem 4.12. US-Mindestimportpreise für Module die Projektkosten. Die Bloomberg-Quelle (Energy Connects) war erneut nicht abrufbar, die zweite Quelle ist Tier 4. Die These bleibt unbestätigt. Ein Kauf ließe sich höchstens über Bewertung und Bilanz begründen, nicht über die Wahl."
+ },
+ "selbstkritik": "Der Score steigt minimal (51 auf 52), weil die Zahlen nun aus dem 8-K belegt sind. Am Bild ändert das nichts: Trend negativ, Kursziele sinken, Margen fallen. Die Szenarien hängen stark an meinen EPS-Annahmen für GJ 2028, für die ich keinen belastbaren Konsens gefunden habe. Bei 78 % Jahresschwankung ist die Spanne 32–135 $ nötig, um die Kalibrierung zu erfüllen. Sie liegt nur knapp über der Untergrenze (Faktor 0,91). Die Wirkung der neuen Modulzölle auf Trackerbestellungen ist meine Ableitung, kein Beleg."
+}

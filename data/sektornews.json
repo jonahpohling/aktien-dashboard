@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "gemischt",
-   "headline": "TSMC als sicherer Gewinner im KI-Chip-Rennen, Nvidia bleibt Jahres-Schlusslicht",
-   "zusammenfassung": "TSMC verdient laut einer Analyse vom 24.12. unabhängig davon, welcher Chipentwickler sich durchsetzt: 68 % des Umsatzes stammen aus Hochleistungsrechnern, der Umsatz wuchs zuletzt um 41 %, das KGV liegt bei rund 22. Nvidia ist mit rund 25 % Minus der schwächste große Chipwert des Jahres, während Micron sich mehr als verdoppelt hat.",
-   "stand": "2026-12-25"
+   "headline": "Nvidia holt nach Kursrutsch auf, Micron bleibt der Chip-Gewinner des Jahres",
+   "zusammenfassung": "Nvidia stieg in der Woche vor Weihnachten um rund 14 % auf etwa 141 $, liegt 2026 aber noch rund 25 % im Minus, und S&P Global senkte die Bonitätsnote auf AA-. Micron profitiert dagegen von knappen Speicherchips und hat seinen Börsenwert im Jahresverlauf mehr als verdoppelt.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Tech",
-   "stimmung": "positiv",
-   "headline": "Weihnachtsrally: Handelsfrieden mit China verlängert, Meta vor bestem Dezember seit 2013",
-   "zusammenfassung": "Am verkürzten Handelstag 24.12. stiegen S&P 500 (+0,71 %) und Nasdaq (+0,63 %), nachdem die USA und China ihren Handelsfrieden bis 10.7.2027 verlängerten; das geplante Verbot von KI-Chip-Verkäufen nach China ruft aber Gegendrohungen Pekings hervor. Meta legte seit Ende November rund 15 % zu, getrieben vom KI-Agenten Muse, während KeyBanc für 2027 Kosten von 229 Mrd. $ erwartet.",
-   "stand": "2026-12-25"
+   "stimmung": "gemischt",
+   "headline": "Apple, Amazon und Meta im Plus – KI-Großinvestoren hinken hinterher",
+   "zusammenfassung": "Nur drei der „Magnificent Seven“ liegen 2026 im Plus: Apple (rund 25 %), Amazon (rund 15 %) und Meta (rund 8 %), während Alphabet, Microsoft, Nvidia und Tesla wegen hoher KI-Ausgaben zurückliegen. Tesla lieferte das erste Cybercab an einen Privatkunden, Amazon sicherte sich für 20 Jahre fast 1.900 Megawatt Atomstrom von Vistra.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "KI-Strombedarf: Bank of America sieht bei Vistra 45 % Potenzial",
-   "zusammenfassung": "Vistra liegt 2026 trotz Rekordergebnis (bereinigtes EBITDA im 3. Quartal 2,38 Mrd. $) rund 8 % im Minus, Bank of America hob das Kursziel auf 215 $. Analysten setzen wegen Rechenzentren und Netzengpässen auf NextEra, Brookfield Renewable (4,3 % Dividendenrendite) und Nextpower mit über 6 Mrd. $ Auftragsbestand.",
-   "stand": "2026-12-25"
+   "headline": "KI-Stromwerte erholen sich – GE Vernova mit bester Woche seit Börsengang",
+   "zusammenfassung": "GE Vernova legte in der Woche bis 21.12. um rund 19 % auf etwa 818 $ zu, liegt aber noch rund 30 % unter dem Rekord; der Auftragsbestand stieg im 3. Quartal auf 197 Mrd. $. Treiber waren neue Finanzierungspläne von KI-Firmen für Rechenzentren und ein 20-Jahres-Stromvertrag zwischen Amazon und Vistra.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Healthcare",
    "stimmung": "gemischt",
-   "headline": "Preiskampf bei Abnehmspritzen: Novos Glemway unterbietet Lillys Zepbound",
-   "zusammenfassung": "Novo bietet die neu zugelassene Kombispritze Glemway Selbstzahlern für 149 bzw. 299 $ an und unterbietet damit Zepbound (ab 299 $); in Studien sank das Gewicht um 22,7 %, Novos Ziel von 25 % wurde aber verfehlt. Die Novo-Aktie liegt seit Jahresbeginn rund 25 % im Minus, der Markt für Abnehmmittel soll bis 2030 auf über 108 Mrd. $ wachsen.",
-   "stand": "2026-12-25"
+   "headline": "Abnehmmittel: Novo halbiert US-Listenpreise, Wegovy-Pille hält Vorsprung",
+   "zusammenfassung": "Novo Nordisk senkt am 1. Januar den US-Listenpreis für Wegovy, Ozempic und Rybelsus auf 675 $ im Monat, etwa die Hälfte des bisherigen Wegovy-Preises, während immer weniger Arbeitgeber die Mittel bezahlen. Laut einer Ärzteumfrage wird die Wegovy-Pille rund doppelt so oft nachgefragt wie Lillys Konkurrenzpille Foundayo.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Pharma",
    "stimmung": "positiv",
-   "headline": "Zulassung für Gilead, Studienerfolg für Regeneron, AstraZeneca lizenziert RNA-Therapie",
-   "zusammenfassung": "Gilead erhielt am 22.12. eine beschleunigte US-Zulassung für eine Zelltherapie gegen Blutkrebs, Regeneron meldete am 23.12. positive Phase-3-Daten gegen die Bluterkrankung PNH und will 2027 die Zulassung beantragen. AstraZeneca sichert sich für bis zu 440 Mio. $ eine inhalierbare RNA-Therapie von SpliSense gegen Atemwegserkrankungen.",
-   "stand": "2026-12-25"
+   "headline": "Neue Zulassungen: Gileads Zelltherapie gegen Myelom, Vorrang für mRNA-Krebsimpfstoff",
+   "zusammenfassung": "Die FDA ließ am 22.12. Gileads CAR-T-Therapie Zenddmya beschleunigt zu; 95 % der Patienten sprachen an, die Zulassung hängt aber an einer Bestätigungsstudie. Merck und Moderna erhielten für ihren individualisierten mRNA-Melanom-Impfstoff mit Keytruda eine Vorrangprüfung mit Entscheid bis 28. Juni 2027, nachdem er das Rückfallrisiko um 42 % senkte.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "CrowdStrike will Zscaler für 43,9 Mrd. $ übernehmen",
-   "zusammenfassung": "CrowdStrike bietet 1,135 eigene Aktien je Zscaler-Aktie (rund 34 % Aufschlag) und erwartet nach Abschluss über 10 Mrd. $ wiederkehrenden Jahresumsatz; die Aktie hat sich binnen eines Jahres mehr als verdoppelt. Rückenwind kommt von Microsofts vorgezogener Frist für Post-Quanten-Verschlüsselung (Ende 2027), doch ähnliche Kurssprünge lagen drei Monate später oft wieder tiefer.",
-   "stand": "2026-12-25"
+   "headline": "Cyberwerte mit starkem Dezember – Fortinet plus 40 Prozent",
+   "zusammenfassung": "Bis Heiligabend stiegen im Dezember Fortinet um 40 %, Palo Alto um 24 % und Cloudflare um knapp 20 %, während der breite Markt nur rund 1 % zulegte. Anleger setzen auf höhere Sicherheitsbudgets durch KI-Angriffe und Post-Quanten-Verschlüsselung; die Bewertungen gelten mit über 100-fachem erwarteten Gewinn bei Palo Alto als hoch.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Defense",
    "stimmung": "positiv",
-   "headline": "Rheinmetall führt Dax-Weihnachtsrally an, US-Rüstung hofft auf bessere Verträge",
-   "zusammenfassung": "Rheinmetall stieg am 23.12. um 3,6 % und führte den Dax (26.306 Punkte) an, liegt seit Jahresbeginn aber rund 47 % im Minus. In den USA sollen neue Rahmenverträge über sieben bis zehn Jahre mit Inflationsausgleich und Vorauszahlungen Lockheed Martin, RTX und Boeing 2027 helfen.",
-   "stand": "2026-12-25"
+   "headline": "Pentagon vergibt Milliarden für B-21, Patriot und Drohnenabwehr",
+   "zusammenfassung": "Vor Weihnachten kamen große Aufträge: 4,5 Mrd. $ für mehr B-21-Bomberproduktion, 2,67 Mrd. $ für in Deutschland gebaute Patriot-Abfangraketen und ein Abrams-Rahmenvertrag über 5,4 Mrd. $. Am 23.12. führte ein 100-Mio.-$-Auftrag der US-Armee für Drohnenabwehr die Tagesliste an.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Robotik",
    "stimmung": "positiv",
-   "headline": "Agility Robotics springt um über 20 % – Digit-5-Aufträge über 300 Mio. $",
-   "zusammenfassung": "Agility Robotics stieg am 24.12. um bis zu 22 % auf ein Viermonatshoch, nachdem bedingte Mehrjahresaufträge für den humanoiden Roboter Digit 5 über mehr als 300 Mio. $ und acht neue Kundenstandorte bekannt wurden. Morgan Stanley nahm die Aktie in ihre Humanoiden-Liste auf und sieht 2027 als Jahr der Serienfertigung in Fabriken.",
-   "stand": "2026-12-25"
+   "headline": "Humanoide Roboter gehen in Serie – China dominiert die Stückzahlen",
+   "zusammenfassung": "2026 liefen humanoide Roboter erstmals in größerer Zahl vom Band, mit über 11 Mrd. $ an privaten Finanzierungen und Börsengängen von Unitree und Agility. Chinesische Hersteller hatten im ersten Halbjahr den Großteil der Auslieferungen, Teslas Optimus soll erst Ende 2027 extern verkauft werden.",
+   "stand": "2026-12-26"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Rocket Lab schließt Iridium-Kauf ab, SpaceX startet nach Weihnachten für die Space Force",
-   "zusammenfassung": "Rocket Lab hat die 8 Mrd. $ schwere Übernahme von Iridium (Umsatz 2025: 872 Mio. $) ein halbes Jahr früher als geplant abgeschlossen, die Aktie liegt dennoch rund 27 % unter Vorjahr. SpaceX (Schlusskurs 155,15 $, Börsenwert rund 2,1 Bio. $) will am 27.12. die geheime Space-Force-Mission USSF-494 starten.",
-   "stand": "2026-12-25"
+   "headline": "Rocket Lab schließt Iridium-Kauf ab, kanadische Raumfahrtwerte schwächeln",
+   "zusammenfassung": "Rocket Lab hat die 8-Mrd.-$-Übernahme von Iridium rund ein halbes Jahr früher als geplant abgeschlossen; Iridium erzielte 2025 rund 872 Mio. $ Umsatz bei hoher Marge. Der kanadische Raumfahrtindex fiel dagegen in der Woche bis 24.12. um 1,4 %, belastet von Schuldenproblemen bei Telesat.",
+   "stand": "2026-12-26"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "25.12.2026, 07:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "26.12.2026, 05:46 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

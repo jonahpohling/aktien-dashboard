@@ -1,0 +1,307 @@
+{
+ "symbol": "LDOS",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur kleine Position oder Rücksetzer abwarten: Leidos ist mit rund 11-fachem Gewinn günstig und liegt 5,6 % über einer noch fallenden 200-Tage-Linie, aber 2027 soll der Gewinn nicht wachsen, ein Veteranen-Großauftrag mit rund 30 % des Gewinns wird im Frühjahr neu vergeben, und direkt über dem Kurs liegt der Widerstand bei 143–144 $.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 139,63 $, 5,6 % über der 200-Tage-Linie (132,17 $; eigene 40-Wochen-Näherung 131,77 $), die aber noch fällt (−2,9 %). Über der 50-Tage-Linie (134,48 $), die bereits über der 200-Tage-Linie liegt. Wochentiefs steigen seit Juli (106,13 → 117,74 → 122,21 $), Tagestiefs uneinheitlich (129,74 → 137,85 → 133,41 $). 6 Monate +30,8 % (18,1 Prozentpunkte besser als der Sektor), 3 Monate +13,0 % (wie der Sektor). Direkt darüber eine Widerstandszone 142,98–144,16 $ (Hochs vom 30.10., 14.8. und 60-Tage-Hoch), an der die Aktie seit August mehrfach gescheitert ist. Schwankung 35,0 % im Jahr, unter dem Jahresmittel (39,2 %).",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "Unternehmensziel 2026: bereinigter Gewinn je Aktie 12,50–12,70 $ → KGV rund 11 (eigene Rechnung); Dashboard: KGV 12,49 auf Basis der letzten zwölf Monate, Forward-KGV 12,18, was einen erwarteten Gewinn von rund 11,46 $ für das kommende Jahr impliziert – also einen Rückgang. Sektor-Median im Dashboard: Forward-KGV 20,5. Operativer Cashflow-Ziel 2026 rund 1,9 Mrd. $ ≈ 11 % des Börsenwerts (17,03 Mrd. $). Damit klar billig – der Abschlag spiegelt aber das Risiko im Gesundheitsgeschäft (Veteranen-Untersuchungen), wo laut TD Cowen rund 30 % des Gewinns 2026 zu Margen über 35 % verdient werden. Analystenschnitt 161,87 $ (MarketBeat, 16 Analysten, Spanne 130–245 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm",
+    "https://ca.investing.com/news/stock-market-news/td-cowen-reiterates-hold-on-leidos-stock-amid-contract-concerns-93CH-4830353",
+    "https://www.marketbeat.com/stocks/NYSE/LDOS/analyst-research/",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "Q3 2026 laut SEC-8-K (3.11.): Umsatz 4,63 Mrd. $ (+3,6 %, aus eigener Kraft nur +0,6 %), bereinigte EBITDA-Marge 13,9 %, bereinigter Gewinn je Aktie 3,62 $ (+19 %), freier Cashflow 476 Mio. $; nach neun Monaten 1,5 Mrd. $. Sparten: Gesundheit −11,7 % (Marge noch 22,5 %), Heimatschutz +32,1 % (durch Zukauf ENTRUST), Verteidigung +3,4 %, Nachrichtendienste/Digital +1,4 %. Bilanz 2.10.: Kasse 630 Mio. $, Schulden rund 6,0 Mrd. $ → Nettoschulden rund 5,4 Mrd. $, Bruttoverschuldung 2,5-faches EBITDA; Aktienrückkäufe 819 Mio. $ in neun Monaten (Aktienzahl sinkend, rund 125 Mio.). Neu belastend: Ein Gericht in Arkansas sprach am 8.12. 185,4 Mio. $ Schadenersatz gegen eine Leidos-Tochter zu (Streit um ein Ammoniakwerk einer 2016 verkauften Einheit), zuzüglich möglicher Zinsen – Leidos geht in Berufung. Das sind rund 1,5 $ je Aktie, einmalig und tragbar. Hohe Abhängigkeit von US-Behörden.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000119312526494497/d27097d8k.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Gemischt: Bei Q3 Gewinnziel 2026 angehoben (12,50–12,70 $ statt 12,20–12,50 $), Cashflow-Ziel angehoben, aber Umsatzziel gesenkt (18,0–18,2 Mrd. $, teils wegen Ausgliederung in ein Gemeinschaftsunternehmen); Umsatz unter Erwartung (4,63 statt 4,71 Mrd. $), Kurs −4,7 % am Zahlentag. Der Finanzchef sagte, 2027 sei kein Jahr mit Gewinnwachstum. Analysten: JPMorgan stufte am 8.10. auf ‚Neutral‘ ab (Ziel 160 → 142 $), Stifel 193 → 142 $ (Halten), TD Cowen Halten mit 135 $ (8.9., EPS 2027 nur 11,74 $ gegenüber damals 12,78 $ Konsens), Wells Fargo bestätigt ‚Halten‘ (25.12.), BofA hob auf 145 $ an. Das Dashboard-Forward-KGV deutet auf gesunkene Erwartungen für das nächste Jahr. Leerverkaufsquote 3,9 %, binnen eines Monats +25,7 % (MarketBeat). Insidergeschäfte nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm",
+    "https://www.investing.com/news/stock-market-news/why-is-leidos-stock-sliding-today-93CH-4996176",
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-leidos-tops-q3-2026-eps-forecast-but-shares-fall-93CH-4995566",
+    "https://ca.investing.com/news/stock-market-news/td-cowen-reiterates-hold-on-leidos-stock-amid-contract-concerns-93CH-4830353",
+    "https://www.marketbeat.com/stocks/NYSE/LDOS/analyst-research/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Die DOGE-Kündigungswelle hat sich abgekühlt: Zivile Behörden haben im Haushaltsjahr 2026 deutlich weniger Verträge gestrichen als 2025, als über 1,1 Mrd. $ als ‚Verschwendung‘ markiert wurden (Bloomberg Government, 7.12.). Der Bund läuft aber bis 19.3.2027 nur mit einem Übergangshaushalt auf Vorjahresniveau; Leidos' Planung unterstellt das bereits. Ab Januar wechseln die Mehrheiten im Kongress, ein erneuter Haushaltsstreit im März ist möglich. Wachstumsfelder (Verteidigungstechnik, Energie-Infrastruktur über ENTRUST, Cyber) sind gefragt. Dollarrisiko: Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://news.bgov.com/bloomberg-government-news/federal-contract-cancellations-cool-after-doge-cut-frenzy",
+    "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-leidos-tops-q3-2026-eps-forecast-but-shares-fall-93CH-4995566"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Zahlen Q4/Gesamtjahr 2026 mit erstem Ausblick 2027 voraussichtlich Mitte Februar 2027 (Vorjahr 17.2.2026; Termin noch nicht angekündigt, Schätzung 16.2.2027, rund 34 Handelstage). Danach das wichtigste Ereignis des Jahres: Neuvergabe der Untersuchungsverträge für das Veteranenministerium (VBA) – Entscheidung laut Management etwa April/Mai 2027, neuer Vertragsstart 1.7.2027, 2–4 Anbieter je Losgruppe. Das ist faktisch ein binäres Ereignis für rund 30 % des Gewinns (TD Cowen). Dazu Berufung im Arkansas-Urteil (Zeitpunkt offen). Zuletzt fiel die Aktie nach den Zahlen im Mai (−7,8 %) und November (−4,7 %).",
+   "quellen": [
+    "https://www.morningstar.com/news/pr-newswire/20260113ph61392/leidos-schedules-fourth-quarter-and-full-year-2025-earnings-conference-call-for-february-17-2026-at-8-am-et",
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-leidos-tops-q3-2026-eps-forecast-but-shares-fall-93CH-4995566",
+    "https://ca.investing.com/news/stock-market-news/td-cowen-reiterates-hold-on-leidos-stock-amid-contract-concerns-93CH-4830353",
+    "https://www.metatrader.com/ko/news/1661727-what-are-wall-street-analysts-target-price-for-leidos-holdings"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Geschäftszahlen und Gerichtsurteil aus SEC-8-Ks (Tier 1), Ausblick aus der Telefonkonferenz-Mitschrift, VBA-Gewinnanteil nur aus einer Analystenschätzung (TD Cowen über Investing.com, September). Datencheck der Basis: ok. Lücken: aktueller Konsens-EPS 2027 und Revisionen mit Datum, Insidergeschäfte, Stand der endgültigen VBA-Ausschreibung, genauer Zahlentermin (stockanalysis nicht abrufbar).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001336920/000119312526494497/d27097d8k.htm",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Leidos ist einer der größten IT- und Technikdienstleister der US-Regierung, mit hohen Wechselkosten bei langjährigen Behördenprojekten und starkem Cashflow, der in Rückkäufe fließt. Der Burggraben ist mittelbreit: Behörden-IT wird alle paar Jahre neu ausgeschrieben, und das lukrativste Einzelgeschäft (Untersuchungen für Veteranen) wird 2027 mit mehr Wettbewerbern und schlechteren Preisen neu vergeben. Wachstumsfelder sind Verteidigungstechnik, Energienetze und Cyber. In fünf Jahren zählt, ob diese Bereiche den absehbaren Margenrückgang im Gesundheitsgeschäft ausgleichen.",
+ "pre_mortem": [
+  "Leidos verliert bei der VBA-Neuvergabe im Frühjahr 2027 große Anteile oder muss die Preise deutlich senken; der Gewinn je Aktie fällt Richtung 9–10 $",
+  "Ausblick 2027 im Februar deutlich unter den Erwartungen, dazu ein neuer Haushaltsstillstand nach dem 19.3.2027",
+  "Weitere Belastungen aus Rechtsstreitigkeiten oder ein Fehlschlag in der Berufung, während der Sektor abgewertet wird"
+ ],
+ "bull_bedingungen": [
+  "Leidos behält bei der VBA-Neuvergabe einen großen Anteil zu tragbaren Margen",
+  "Ausblick 2027 mit zweistelligem Wachstum in Verteidigung, Energie und Cyber und Gewinn je Aktie über 12 $",
+  "Ausbruch über 144 $ und anhaltende Rückkäufe"
+ ],
+ "gegenthese": "Mit rund 11-fachem Gewinn, über 1,5 Mrd. $ freiem Cashflow im Jahr und laufenden Rückkäufen ist das VBA-Risiko längst eingepreist – selbst ein deutlicher Margenrückgang ließe die Aktie nicht teuer aussehen. Der Analystenschnitt von 162 $ und die steigenden Wochentiefs sprechen eher für eine Bodenbildung als für weitere Verluste.",
+ "kill_kriterien": [
+  "Schlusskurs unter 129,50 $ (tiefster Schluss der letzten 20 Tage) → Rückfall unter die 200-Tage-Linie, Urteil auf ‚widersprochen‘ prüfen",
+  "Mehrere Schlusskurse über 144,20 $ (60-Tage-Hoch) → Ausbruch aus der Seitwärtszone, Urteil neu prüfen",
+  "Ausblick 2027 im Februar mit Gewinn je Aktie unter 11 $ (eigene Schwelle)",
+  "VBA-Vergabe: Leidos verliert mehr als die Hälfte seiner bisherigen Losgruppen"
+ ],
+ "bias_check": "Das niedrige KGV wirkt wie eine Sicherheitsmarge (Ankereffekt ‚billig‘), kann aber eine Wertfalle sein, wenn rund 30 % des Gewinns wegbrechen. Umgekehrt stützt sich die Angst vor dem VBA-Verlust auf eine einzelne Analystenschätzung; das Management signalisiert, die Ausschreibung bevorzuge leistungsstarke Bestandsanbieter. Das Urteil beruht auf dem bestätigten Gewinnstillstand 2027 und dem offenen Vergabetermin, nicht auf Kurszielen.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-16",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026",
+  "titel": "Leidos: Zahlen Q4/Gesamtjahr 2026 und Ausblick 2027, voraussichtlich Mitte Februar 2027 vor US-Börsenbeginn (Vorjahr 17.2.2026; Termin noch nicht angekündigt)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 95.0,
+   "annahmen": {
+    "umsatz": "−3 bis −5 % 2027 (VBA-Anteile verloren, Preise gesenkt)",
+    "eps_2027": 9.5,
+    "multiple": "KGV 10 (Gewinnrückgang, Unsicherheit)",
+    "nettoverschuldung": "rund 5,4 Mrd. $ (≈ 43 $ je Aktie); Zinsen im EPS enthalten",
+    "aktienanzahl": "rund 122 Mio. nach Rückkäufen, keine Verwässerung",
+    "rechnung": "9,5 × 10 = 95,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Schlechtes Ergebnis bei der VBA-Neuvergabe, schwacher Ausblick 2027, erneuter Haushaltsstillstand.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 55,
+   "kursziel": 145.0,
+   "annahmen": {
+    "umsatz": "etwa +2–4 % 2027",
+    "eps_2027": 11.6,
+    "multiple": "KGV 12,5 (etwa heutiges Niveau)",
+    "nettoverschuldung": "rund 5,4 Mrd. $; Zinsen im EPS enthalten",
+    "aktienanzahl": "rund 122 Mio.",
+    "rechnung": "11,6 × 12,5 = 145,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Gewinn 2027 leicht unter 2026 wie angekündigt, VBA mit moderatem Anteils- und Margenverlust, Wachstum in Verteidigung und Energie.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 184.6,
+   "annahmen": {
+    "umsatz": "+5–6 % 2027",
+    "eps_2027": 13.0,
+    "multiple": "KGV 14,2 (Abschlag zum Sektor schrumpft)",
+    "nettoverschuldung": "rund 5,4 Mrd. $; Zinsen im EPS enthalten",
+    "aktienanzahl": "rund 122 Mio.",
+    "rechnung": "13,0 × 14,2 = 184,60 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Leidos behält großen VBA-Anteil, starker Ausblick 2027, Ausbruch über 144 $.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE; in Deutschland über Frankfurt/Tradegate und L&S handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate oder länger; die VBA-Vergabe im Frühjahr 2027 ist der entscheidende Prüfpunkt (Schätzung)",
+ "dividende": {
+  "je_quartal_usd": 0.45,
+  "jahr_usd": 1.8,
+  "rendite_pct": 1.3,
+  "hinweis": "Quartalsdividende 0,45 $ (um 4,7 % erhöht, zahlbar 31.12.2026). Rendite aus 4 × 0,45 $ / 139,63 $. 15 % US-Quellensteuer (W-8BEN) anrechenbar, Rest abgeltungsteuerpflichtig. In den Szenarien nicht enthalten.",
+  "quelle": "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm"
+ },
+ "datenluecken": [
+  "Aktueller Konsens-EPS 2027 und Revisionen 30/90 Tage mit Datum (implizit aus Dashboard-Forward-KGV rund 11,46 $, nicht bestätigt)",
+  "VBA-Anteil an Umsatz und Gewinn aus Primärquelle (nur TD-Cowen-Schätzung: rund 2 Mrd. $ Umsatz, rund 30 % des Gewinns)",
+  "Stand der endgültigen VBA-Ausschreibung (für November angekündigt)",
+  "Insidergeschäfte (Form 4)",
+  "Genauer Zahlentermin Februar 2027",
+  "Möglicher Zinszuschlag und Rückstellung zum Arkansas-Urteil"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm",
+   "titel": "Leidos: Ergebnis Q3 2026 (8-K-Anlage, 3.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +3,6 % (organisch +0,6 %), Gesundheit −11,7 %, EPS-Ziel 2026 angehoben, Umsatzziel gesenkt, Rückkäufe 504 Mio. $ im Quartal.",
+   "gegenargument": "Sieben Wochen alt; das angehobene Gewinnziel beruht stark auf Rückkäufen und Margen, nicht auf Wachstum."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001336920/000119312526494497/d27097d8k.htm",
+   "titel": "Leidos: 8-K zum Urteil über 185,4 Mio. $ in Arkansas (11.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Geschworenenurteil wegen Vertragsbruch und Betrug zu einem Ammoniakwerk-Projekt einer 2016 verkauften Einheit; Leidos geht in Berufung.",
+   "gegenargument": "Einmalbelastung von rund 1 % des Börsenwerts; Berufung kann den Betrag senken."
+  },
+  {
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-leidos-tops-q3-2026-eps-forecast-but-shares-fall-93CH-4995566",
+   "titel": "Investing.com: Mitschrift Telefonkonferenz Q3 2026 (3.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "2027 kein Jahr mit Gewinnwachstum; VBA-Entscheidung April/Mai 2027, neuer Vertrag ab 1.7.2027; Gesundheitsmargen im ersten Halbjahr 2027 im hohen Zehnerbereich.",
+   "gegenargument": "Management formuliert vorsichtig, um Erwartungen zu senken; keine Zahlen für 2027."
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/why-is-leidos-stock-sliding-today-93CH-4996176",
+   "titel": "Investing.com: Warum Leidos fällt (3.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "EPS 3,62 $ über Erwartung (3,05 $), Umsatz darunter; JPMorgan-Abstufung auf Neutral (142 $) am 8.10.",
+   "gegenargument": "KI-gestützter Text; seitdem hat sich die Aktie erholt."
+  },
+  {
+   "url": "https://ca.investing.com/news/stock-market-news/td-cowen-reiterates-hold-on-leidos-stock-amid-contract-concerns-93CH-4830353",
+   "titel": "Investing.com: TD Cowen bestätigt ‚Halten‘ wegen VBA-Vertrag (8.9.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "VBA-Vertrag bringt rund 2 Mrd. $ Umsatz zu über 35 % Marge, etwa 30 % des Gewinns 2026; Neuvergabe verlangt Gebote für alle Losgruppen; EPS 2027 nur 11,74 $.",
+   "gegenargument": "Einzelne Analystenschätzung, über drei Monate alt; Leidos selbst nennt keine Zahlen."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/LDOS/analyst-research/",
+   "titel": "MarketBeat: Leidos Analysten und Leerverkauf (Stand 24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "‚Moderate Buy‘ aus 16 Analysten, Schnitt 161,87 $; Wells Fargo bestätigt ‚Halten‘; Leerverkauf 3,9 %, +25,7 % zum Vormonat.",
+   "gegenargument": "Automatisch erzeugt; viele Ziele stammen aus der Zeit vor dem Herbst."
+  },
+  {
+   "url": "https://news.bgov.com/bloomberg-government-news/federal-contract-cancellations-cool-after-doge-cut-frenzy",
+   "titel": "Bloomberg Government: Vertragskündigungen nach DOGE-Welle abgekühlt (7.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Im Haushaltsjahr 2026 deutlich weniger Kündigungen als 2025 (über 1,1 Mrd. $ markierte Verträge).",
+   "gegenargument": "Nur Anriss gelesen; nicht auf Leidos bezogen."
+  },
+  {
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+   "titel": "Breaking Defense: Übergangshaushalt bis 19.3.2027 (11.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bundeshaushalt bis 19.3. auf Vorjahresniveau, 2 Mrd. $ zusätzlich für KI und Cybersicherheit im Verteidigungsministerium.",
+   "gegenargument": "Leidos plant ohnehin mit Übergangshaushalt; der März-Termin bleibt ein Risiko."
+  },
+  {
+   "url": "https://www.morningstar.com/news/pr-newswire/20260113ph61392/leidos-schedules-fourth-quarter-and-full-year-2025-earnings-conference-call-for-february-17-2026-at-8-am-et",
+   "titel": "Leidos: Zahlentermin Q4 2025 am 17.2.2026 (Unternehmensmitteilung via Morningstar)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahrestermin als Anhaltspunkt für Mitte Februar 2027.",
+   "gegenargument": "Termin 2027 noch nicht angekündigt."
+  },
+  {
+   "url": "https://www.metatrader.com/ko/news/1661727-what-are-wall-street-analysts-target-price-for-leidos-holdings",
+   "titel": "MetaTrader/Barchart: Kursziele für Leidos (20.5.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs fiel nach Q1-Zahlen am 5.5. um 7,8 %; Citi senkte Ziel 232 → 178 $.",
+   "gegenargument": "Alt und weiterverbreitet; nur für die historische Kursreaktion genutzt."
+  }
+ ],
+ "negativ_suche": [
+  "Leidos downgrade OR \u201eprice target\u201c OR lawsuit December 2026 (26.12.; Arkansas-Urteil 185,4 Mio. $ vom 8.12., Jefferies-Abstufung (älter), BofA-Zielanhebung auf 145 $)",
+  "Leidos shares fall third quarter 2026 health segment outlook (26.12.; −4,7 % am 3.11., JPMorgan-Abstufung 8.10., 2027 ohne Gewinnwachstum)",
+  "Leidos VBA medical exam final RFP 2027 Health margin (26.12.; TD Cowen: VBA rund 30 % des Gewinns, Stifel 193 → 142 $)",
+  "Leidos DOGE contract cancellations impact 2026 (26.12.; Kündigungen 2026 deutlich abgekühlt)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der wichtigste Werttreiber – der VBA-Anteil am Gewinn – stützt sich auf eine einzige Analystenschätzung; liegt er deutlich unter 30 %, ist der Bear-Fall zu hart. Ich habe die Wahrscheinlichkeit eines schlechten Vergabeergebnisses (25 %) frei geschätzt; das Management deutet an, starke Bestandsanbieter würden bevorzugt. Die Szenarien sind relativ eng an die Kalibrierungsgrenze gelegt (Jahresschwankung 35 %). Den Jefferies-Abstufungsartikel habe ich nicht gelesen und nicht verwendet."
+}

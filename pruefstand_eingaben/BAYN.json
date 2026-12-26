@@ -1,0 +1,311 @@
+{
+ "symbol": "BAYN",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Der Aufwärtstrend steht und die Pharma-Neuheiten überzeugen, doch der Kurs liegt 22 % über der 200-Tage-Linie und kurz unter dem Jahreshoch, und neue Berufungen gegen den Glyphosat-Vergleich machen die Rechtslage wieder unsicherer. Besser einen Rücksetzer abwarten; die Jahreszahlen kommen voraussichtlich Ende Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Xetra-Schluss 23.12.: 55,84 €, 22 % über der steigenden 200-Tage-Linie (45,74 €, Steigung +2,8 %) und über der 50-Tage-Linie (52,38 €), die ihrerseits über der 200-Tage-Linie liegt. Tages- und Wochentiefs steigen (Tage 52,58 → 53,36 → 54,16 €). Über 6 Monate +47,6 %, 16,6 Punkte besser als der Pharma-Sektor im Dashboard. Abzug: Der Abstand zur 200-Tage-Linie ist groß, und der Kurs liegt direkt unter den Widerständen 56,48 €, 57,08 € und dem 52-Wochen-Hoch von 58,58 €. Der Sprung am 14.12. (bis +9,8 % im Tagesverlauf, Schluss +4,8 %) wurde in den Tagen danach teilweise wieder abgegeben.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json",
+    "https://www.briefs.co/news/milvexian-miss-knocks-bristol-myers-down-9-7-boosts-bayer/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "max": 20,
+   "begruendung": "Das Forward-KGV liegt bei 11,6 (Dashboard, auf den bereinigten Gewinn je Aktie; rechnerisch rund 4,81 €), der Pharma-Median bei 14,2. Mit den Nettoschulden (Firmenziel 28–29 Mrd. € zum Jahresende) kostet der Konzern rund 83 Mrd. €. Das ist etwa das 8,3-Fache des für 2026 erwarteten bereinigten EBITDA (Prognose 9,8–10,3 Mrd. €, eigene Rechnung): kein Schnäppchen für einen Mischkonzern mit schwacher Agrarsparte. Ausgewiesen wird weiter ein Verlust (Q3 −672 Mio. €, Gewinn je Aktie über 12 Monate −1,47 €), der bereinigte Gewinn je Aktie fiel im Q3 von 0,49 auf 0,31 €. Das Konsensziel von rund 63 € liegt nur 13 % über dem Kurs.",
+   "quellen": [
+    "data/aktien.json",
+    "https://www.chemeurope.com/en/news/1190244/bayer-increases-sales-and-ebitda-before-special-items-in-the-third-quarter-improves-full-year-outlook.html",
+    "https://aktiencheck.de/artikel/bayer-aktie-prognose-deutsche-bank-und-redburn-sehen-66-euro-kurs-bei-5594-euro"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Q3 2026 (Bayer-Mitteilung): Umsatz 10,05 Mrd. € (bereinigt +1,9 %), bereinigtes EBITDA 1,615 Mrd. € (+6,9 %), aber Nettoverlust 672 Mio. € und freier Cashflow −293 Mio. € (Vorjahr +596 Mio. €) wegen Zahlungen für Rechtsstreitigkeiten. Für 2026 erwartet Bayer einen freien Cashflow von −1,5 bis −0,5 Mrd. €. Nettofinanzschulden zum 30.9.: 31,1 Mrd. €, rund das 3-Fache des EBITDA. Sie sanken nur dank 3,0 Mrd. € von Apollo für eine Minderheitsbeteiligung. Positiv: Fitch hob am 11.12. den Ausblick von negativ auf stabil (Rating BBB bestätigt). Pharma wächst und hat eine höhere Margenprognose (25–27 %). Die Agrarsparte bleibt schwach. Die Aktienzahl ist stabil, eine Kapitalerhöhung ist nicht angekündigt.",
+   "quellen": [
+    "https://www.chemeurope.com/en/news/1190244/bayer-increases-sales-and-ebitda-before-special-items-in-the-third-quarter-improves-full-year-outlook.html",
+    "https://www.boerse-express.com/news/articles/bayer-aktie-fitch-kippt-den-negativen-ausblick-972543"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 8,
+   "max": 10,
+   "begruendung": "Die Prognose für 2026 wurde am 3.11. angehoben (EBITDA 9,8–10,3 statt 9,6–10,1 Mrd. €, freier Cashflow und Schuldenziel je 1 Mrd. € besser). Im Dezember hoben laut Börsenportal JPMorgan (von 61 auf 70 €, Übergewichten), Redburn (von 58 auf 66 €, Kaufen) und Deutsche Bank (von 65 auf 66 €, Kaufen) ihre Ziele an. Die Deutsche Bank erwartet ein Jahres-EBITDA von 10,06 Mrd. €, am oberen Rand der Prognose. Jefferies bleibt bei Halten mit 48,50 €, Berenberg bei Halten mit 62 €. Konsens rund 63 € (17 Analysten). Nachrichten: Die US-Zulassung von Asundexian (Sunharbo) am 10.11. und das Scheitern des Konkurrenzmittels Milvexian von BMS/J&J am 14.12. stärken Bayers Vorsprung bei dieser neuen Klasse von Gerinnungshemmern (Faktor-XIa-Hemmer). Belastend ist der Ribo-Lizenzvertrag vom 16.12. nicht, die Aktie fiel an dem Tag aber 2,5 %.",
+   "quellen": [
+    "https://aktiencheck.de/artikel/bayer-aktie-prognose-deutsche-bank-und-redburn-sehen-66-euro-kurs-bei-5594-euro",
+    "https://www.boerse-express.com/news/articles/bayer-aktie-deutsche-bank-sieht-oberes-ende-972896",
+    "https://www.pharmexec.com/view/fda-approves-asundexian-for-secondary-stroke-risk-reduction",
+    "https://www.briefs.co/news/milvexian-miss-knocks-bristol-myers-down-9-7-boosts-bayer/",
+    "data/profile.json"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Das US-Höchstgericht hat das Rechtsumfeld bei Glyphosat entschärft (7:2 für Bayer, frühere Prüfung). Die Pharma-Stimmung im Dashboard ist positiv. Dagegen stehen mögliche US-Preisvorgaben und Pharmazölle (kein Preisabkommen von Bayer bekannt, Dashboard-Profil), eine EPA-Sicherheitsprüfung zu Glyphosat bis Anfang 2027 und der schwache Agrarmarkt. Als hoch verschuldeter Konzern leidet Bayer unter steigenden Zinsen. Die Aktie notiert in Euro, ein großer Teil des Geschäfts läuft aber in Dollar: Ein starker Euro drückt den Gewinn.",
+   "quellen": [
+    "data/sektornews.json",
+    "data/profile.json",
+    "https://www.devdiscourse.com/article/international/4025746-bayers-725-billion-roundup-settlement-faces-appeals-from-us-cancer-patients"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Neu und negativ: Laut Reuters (24.12.) haben zwei Klägergruppen beim Berufungsgericht in Missouri Berufung gegen den am 20.11. genehmigten Glyphosat-Sammelvergleich (bis 7,25 Mrd. $) eingelegt. Rund 50 Kläger greifen die landesweite Bündelung an, eine zweite Gruppe nur die Anwaltsgebühren von 600 Mio. $. Weitere Berufungen sind möglich. Im schlimmsten Fall fällt der Vergleich, und Bayer müsste wieder Einzelprozesse führen. Ob Zahlungen bis zur Entscheidung ruhen, ist offen. Dazu kommt die EPA-Prüfung Anfang 2027. Die Jahreszahlen 2026 kommen laut MarketScreener am 24.2.2027 (Vorjahr 25.2.2026, von Bayer noch nicht bestätigt), also in rund 42 Handelstagen.",
+   "quellen": [
+    "https://www.devdiscourse.com/article/international/4025746-bayers-725-billion-roundup-settlement-faces-appeals-from-us-cancer-patients",
+    "https://de.marketscreener.com/kurs/aktie/BAYER-AG-436063/termine/",
+    "https://www.bayer.com/uk/node/46651"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Die Q3-Zahlen und die Prognose stammen aus der Bayer-Mitteilung (Abdruck bei chemeurope; die Bayer-Seite selbst war heute nicht abrufbar), die Asundexian-Zulassung aus der Fachpresse, die Berufung aus einem Reuters-Text über einen automatischen Nachrichtendienst. Kursziele und Fitch-Ausblick kommen nur von deutschen Börsenportalen (Tier 3/4). Ein Portal nennt dabei die alte Prognosespanne (9,6–10,1 Mrd. €), das ist ein Sorgfaltsmangel. Der Datencheck der Basis ist eingeschränkt: Ein KGV fehlt, weil Bayer ausgewiesen Verlust macht. Lücken: Konsens-EPS 2027, Klagezahlungen 2027, Zahl der Aussteiger aus dem Vergleich, PCB-Verfahren. Die historie.json endet am 4.12., die Kurse danach stammen aus verlauf.json.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://www.chemeurope.com/en/news/1190244/bayer-increases-sales-and-ebitda-before-special-items-in-the-third-quarter-improves-full-year-outlook.html",
+    "https://www.boerse-express.com/news/articles/bayer-aktie-deutsche-bank-sieht-oberes-ende-972896"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Bayers Zukunft hängt an der Pharma-Erneuerung: Asundexian (erster zugelassener Faktor-XIa-Hemmer, nach dem Scheitern von Milvexian vorerst ohne direkten Konkurrenten), Nubeqa, Kerendia und Elinzanetant sollen die Patentabläufe bei Xarelto und Eylea ausgleichen. Die Agrarsparte bleibt zyklisch und durch Glyphosat rechtlich belastet. Mit dem Höchstgerichtsurteil und dem Sammelvergleich ist das Klagerisiko begrenzbar geworden, aber noch nicht erledigt. Die Schuldenlast von rund 28–31 Mrd. € und der negative freie Cashflow schränken Dividende und Investitionen auf Jahre ein. Die Bilanz bleibt der Engpass.",
+ "pre_mortem": [
+  "Das Berufungsgericht kippt den Sammelvergleich oder verzögert ihn um Jahre; neue Klagewellen und höhere Rückstellungen treiben die Schulden über 30 Mrd. €, und Ratingagenturen drohen mit Herabstufung.",
+  "Asundexian startet in den USA schwach (Preis, Erstattung, Konkurrenz durch etablierte Mittel), während Xarelto und Eylea schneller als erwartet Umsatz verlieren.",
+  "Pharmazölle oder US-Preisvorgaben treffen Bayer ohne Abkommen, gleichzeitig bleibt die Agrarsparte schwach; der Markt bewertet Bayer wieder mit einem KGV um 7."
+ ],
+ "bull_bedingungen": [
+  "Die Berufungen gegen den Vergleich werden abgewiesen, Zahlungen bleiben planbar",
+  "Die Jahreszahlen und der Ausblick 2027 zeigen einen positiven freien Cashflow und sinkende Schulden",
+  "Asundexian zeigt in den ersten Quartalen in den USA einen sichtbaren Umsatzanlauf"
+ ],
+ "gegenthese": "Nach dem Höchstgerichtsurteil, dem genehmigten Vergleich, der Asundexian-Zulassung und dem Scheitern des einzigen nahen Konkurrenten ist Bayer fundamental besser aufgestellt als seit Jahren. Analysten heben die Ziele (bis 70 €), und die Ratingagentur sieht keinen Abwärtsdruck mehr. Wer auf einen Rücksetzer wartet, verpasst womöglich den Ausbruch über das Jahreshoch.",
+ "kill_kriterien": [
+  "Schlusskurs unter 52,30 € (50-Tage-Linie und Tief vom 30.11.) → Aufwärtsmomentum gebrochen, neu prüfen, bevor ein tieferes Kauflimit greift; unter 43,70 € (unter 200-Tage-Linie und Wochentief vom 9.10.) → Aufwärtstrend gebrochen",
+  "Berufungsgericht setzt den Roundup-Vergleich aus oder hebt ihn auf, oder Bayer erhöht die Klagerückstellungen deutlich",
+  "Jahreszahlen (voraussichtlich 24.2.2027): Nettoschulden über 29 Mrd. € oder Ausblick 2027 mit weiter negativem freiem Cashflow",
+  "Kapitalerhöhung oder weiterer Beteiligungsverkauf zur Schuldentilgung"
+ ],
+ "bias_check": "Recency-Gefahr: Bayer ist bester DAX-Wert 2026 (+57 % in 12 Monaten), die Nachrichtenlage war seit Oktober fast nur positiv. Gerade deshalb wiegt die neue Berufung schwer, und sie ist erst zwei Handelstage alt, ohne Kursreaktion (seither kein Handel). Die Analystenziele stammen aus deutschen Börsenportalen, die vor allem Überschriften verbreiten. Die Anhebungen folgen dem Kurs und sind kein unabhängiger Beleg.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Jahreszahlen 2026 (geschätzt)",
+  "titel": "Bayer: Q4- und Jahreszahlen 2026 mit Ausblick 2027 (laut MarketScreener 24.2.2027; von Bayer noch nicht bestätigt, Vorjahr 25.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 34.4,
+   "annahmen": {
+    "umsatz": "stagnierend; Agrar schwach, Xarelto/Eylea verlieren schneller",
+    "eps": 4.3,
+    "marge": "bereinigter Gewinn je Aktie 4,30 € (−11 % zum Dashboard-Forward-Wert 4,81 €) durch Klagekosten, Zinsen, Zölle",
+    "multiple": "KGV 8 (Niveau vor der Rechtswende)",
+    "nettoschulden": "über 30 Mrd. €, über Zinsen im Gewinn enthalten",
+    "aktien_mio": 982,
+    "verwaesserung": "keine angenommen; eine Kapitalerhöhung wäre zusätzliches Risiko",
+    "rechnung": "4,30 × 8 = 34,4 €",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Vergleich wird in der Berufung gekippt oder verzögert, neue Klagewelle, schwacher Ausblick 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 57.5,
+   "annahmen": {
+    "umsatz": "+2 bis 3 % bereinigt; Pharma-Neuheiten gleichen Patentabläufe aus",
+    "eps": 5.0,
+    "marge": "bereinigter Gewinn je Aktie 5,00 €",
+    "multiple": "KGV 11,5 (etwa heutiges Niveau, unter dem Sektor-Median wegen Schulden)",
+    "nettoschulden": "28–29 Mrd. €, im KGV über Zinsen enthalten",
+    "aktien_mio": 982,
+    "verwaesserung": "keine",
+    "rechnung": "5,00 × 11,5 = 57,5 €",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Vergleich hält trotz Berufung, Prognose 2027 solide, Asundexian läuft an, Schulden sinken langsam.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 72.9,
+   "annahmen": {
+    "umsatz": "+4 bis 5 %, Pharma beschleunigt",
+    "eps": 5.4,
+    "marge": "bereinigter Gewinn je Aktie 5,40 €",
+    "multiple": "KGV 13,5 (Annäherung an den Sektor-Median)",
+    "nettoschulden": "unter 27 Mrd. € bis Ende 2027",
+    "aktien_mio": 982,
+    "verwaesserung": "keine",
+    "rechnung": "5,40 × 13,5 = 72,9 €",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Berufungen abgewiesen, positiver freier Cashflow 2027 angekündigt, Asundexian wird zum Kassenschlager.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "DAX-Wert, auf Xetra, Tradegate und L&S in Euro sehr liquide; Spread typischerweise unter 0,1 % (Erfahrungswert, nicht einzeln geprüft). Kein Währungstausch nötig.",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung); wichtige Weichen sind die Berufungen und die Jahreszahlen Ende Februar",
+ "dividende": {
+  "hinweis": "Bayer zahlt seit dem Geschäftsjahr 2024 nur die gesetzliche Mindestdividende von 0,11 € je Aktie (frühere Jahre; Vorschlag für 2026 nicht geprüft), also rund 0,2 % Rendite – für das Urteil unerheblich. Deutsche Dividende: Abgeltungsteuer wird direkt einbehalten.",
+  "quelle": null,
+  "schaetzung": true
+ },
+ "datenluecken": [
+  "Termin der Jahreszahlen von Bayer nicht bestätigt (MarketScreener: 24.2.2027)",
+  "Konsens für den bereinigten Gewinn je Aktie 2027 nicht aus belastbarer Quelle; Forward-KGV nur aus Dashboard",
+  "Zahl der Aussteiger aus dem Sammelvergleich und ob Zahlungen während der Berufung ruhen",
+  "Höhe der Klagezahlungen und Rückstellungen 2027; Stand der PCB-Verfahren",
+  "Bedingungen der Apollo-Beteiligung (3,0 Mrd. €)",
+  "Dividendenvorschlag für 2026 nicht geprüft",
+  "Bayer-Seiten zur Q3-Mitteilung heute nicht abrufbar; Zahlen über Abdruck bei chemeurope geprüft",
+  "historie.json endet am 4.12.2026; Kurse danach nur aus verlauf.json"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.chemeurope.com/en/news/1190244/bayer-increases-sales-and-ebitda-before-special-items-in-the-third-quarter-improves-full-year-outlook.html",
+   "titel": "Bayer-Mitteilung Q3 2026 und angehobene Prognose (Abdruck, 3.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 10,05 Mrd. €, bereinigtes EBITDA +6,9 %, Nettoverlust 672 Mio. €, freier Cashflow −293 Mio. €, Nettoschulden 31,1 Mrd. €; Prognose EBITDA 9,8–10,3 Mrd. €, Schuldenziel 28–29 Mrd. €.",
+   "gegenargument": "Abdruck einer Firmenmitteilung; die Schuldensenkung beruht auf einer Einmalzahlung von Apollo."
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/international/4025746-bayers-725-billion-roundup-settlement-faces-appeals-from-us-cancer-patients",
+   "titel": "Reuters via Devdiscourse: Bayers 7,25-Mrd.-$-Vergleich steht vor Berufungen (24.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "nein",
+   "kernaussage": "Zwei Klägergruppen fechten den Vergleich vor dem Berufungsgericht in Missouri an, die eine grundsätzlich, die andere nur bei den Anwaltsgebühren; weitere Berufungen sind möglich.",
+   "gegenargument": "Berufungen gegen große Vergleiche sind üblich und scheitern oft; eine frühere Einwendung wies das Bundesberufungsgericht im August ab."
+  },
+  {
+   "url": "https://www.bayer.com/en/litigation-statement/statement-on-dismissal-of-settlement-objectors",
+   "titel": "Bayer/Monsanto: Erklärung zur Abweisung der Vergleichsgegner (August 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Das Bundesberufungsgericht (8th Circuit) wies am 27.8. die Berufung von Vergleichsgegnern ab; das Verfahren liegt beim Staatsgericht in Missouri.",
+   "gegenargument": "Eigennützige Firmenaussage; betrifft eine frühere Instanz, nicht die neuen Berufungen gegen die endgültige Genehmigung."
+  },
+  {
+   "url": "https://www.pharmexec.com/view/fda-approves-asundexian-for-secondary-stroke-risk-reduction",
+   "titel": "Pharmaceutical Executive: FDA lässt Asundexian zu (10.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Die FDA hat Asundexian (Sunharbo) zur Vorbeugung weiterer Schlaganfälle zugelassen, als ersten Faktor-XIa-Hemmer.",
+   "gegenargument": "Zulassung heißt noch nicht Markterfolg; die Studie zeigte eine moderate Risikosenkung (26 %), Preis und Erstattung sind offen."
+  },
+  {
+   "url": "https://www.briefs.co/news/milvexian-miss-knocks-bristol-myers-down-9-7-boosts-bayer/",
+   "titel": "Briefs: Milvexian-Fehlschlag drückt BMS, Bayer steigt (14.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Milvexian von BMS/J&J verfehlte das Hauptziel einer Schlaganfall-Studie; BMS fiel bis 9,7 %, Bayer stieg bis 9,8 %.",
+   "gegenargument": "Ein Fehlschlag derselben Wirkstoffklasse kann auch Zweifel an der Klasse insgesamt wecken; Bayer schloss den Tag nur 4,8 % höher."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/bayer-aktie-prognose-deutsche-bank-und-redburn-sehen-66-euro-kurs-bei-5594-euro",
+   "titel": "Aktiencheck: Deutsche Bank und Redburn sehen 66 € (24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan 70 € (zuvor 61), Deutsche Bank 66 € (zuvor 65), Redburn 66 € (zuvor 58), Berenberg 62 € Halten, Jefferies 48,50 € Halten; Konsens 63,31 €.",
+   "gegenargument": "SEO-Börsenseite ohne Primärbelege und ohne Datum je Einstufung; darf das Urteil nicht positiv beeinflussen."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/bayer-aktie-deutsche-bank-sieht-oberes-ende-972896",
+   "titel": "Börse Express: Deutsche Bank sieht oberes Ende (18.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Deutsche Bank erwartet für das Q4 ein EBITDA von 1,85 Mrd. € (2 % über Konsens) und für 2026 10,06 Mrd. €.",
+   "gegenargument": "Nennt die veraltete Prognosespanne 9,6–10,1 Mrd. €; Sorgfalt fraglich."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/bayer-aktie-fitch-kippt-den-negativen-ausblick-972543",
+   "titel": "Börse Express: Fitch kippt den negativen Ausblick (Dezember 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Fitch änderte am 11.12. den Ausblick von negativ auf stabil, Rating BBB bestätigt.",
+   "gegenargument": "Ohne Fitch-Begründung; BBB liegt nur zwei Stufen über dem Ramschbereich."
+  },
+  {
+   "url": "https://de.marketscreener.com/kurs/aktie/BAYER-AG-436063/termine/",
+   "titel": "MarketScreener: Bayer-Termine (Stand 30.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Q4-/Jahreszahlen am 24.2.2027, Q1 am 11.5.2027, Q2 am 3.8.2027.",
+   "gegenargument": "Bayers eigene Terminseite nennt 2027 noch nicht; der Termin kann geschätzt sein."
+  },
+  {
+   "url": "https://www.bayer.com/uk/node/46651",
+   "titel": "Bayer Investor Relations: Termine",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Letzte Jahreszahlen am 25.2.2026; Termine für 2027 noch nicht veröffentlicht.",
+   "gegenargument": "Die Seite ist offenbar nicht aktuell gepflegt."
+  }
+ ],
+ "negativ_suche": [
+  "Bayer Roundup settlement appeal opt-outs December 2026 (25.12.; Reuters 24.12.: zwei Klägergruppen legen Berufung gegen den 7,25-Mrd.-$-Vergleich ein, weitere möglich)",
+  "Bayer downgrade OR \"sell rating\" OR Kapitalerhöhung OR PCB verdict December 2026 (25.12.; keine Herabstufung und keine Kapitalerhöhung im Dezember gefunden; Jefferies bleibt bei Halten mit 48,50 €; Fitch-Ausblick sogar verbessert)",
+  "milvexian trial fail December 2026 asundexian (25.12.; Konkurrenz-Fehlschlag, für Bayer eher positiv, aber Klassenrisiko nicht ausgeschlossen)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Score sinkt von 61 auf 59, vor allem wegen der neuen Berufungen gegen den Vergleich (Ereignisrisiko). Die Analystenanhebungen kenne ich nur aus Tier-4-Portalen, deshalb habe ich P4 nicht erhöht. Die Szenarien rechnen mit dem bereinigten Gewinn je Aktie; der ausgewiesene Gewinn ist negativ, und die Bereinigung um Klagekosten ist großzügig. Der Bear-Fall (−38 %) ist ein Ermessensurteil für den Fall, dass der Vergleich kippt. Ob er wahrscheinlicher als 27 % ist, kann ich nicht belegen."
+}

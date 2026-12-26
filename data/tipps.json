@@ -33,12 +33,12 @@
   {
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
-   "these": "Ab 1. Januar 2027 dürfen Rüstungsgüter für das Pentagon keine Magnete aus chinesischen Seltenen Erden mehr enthalten. USA Rare Earth hat die Magnetfertigung in Oklahoma gestartet, Less Common Metals und Serra Verde übernommen und gilt laut Motley Fool (21.12.) als ein Hauptprofiteur; das Handelsministerium unterstützt die Firma mit 1,6 Mrd. $ und rund 10 % Beteiligung.",
-   "risiko": "Mögliche Ausnahmegenehmigungen des Pentagon könnten das Verbot abschwächen. Die Aktie liegt rund 90 % unter ihrem Hoch; Übernahmen müssen integriert, die Produktion hochgefahren und die Mine Round Top erst entwickelt werden.",
+   "these": "Ab 1. Januar 2027 dürfen Rüstungsgüter für das Pentagon keine Magnete aus chinesischen Seltenen Erden mehr enthalten; USA Rare Earth fertigt Magnete in Oklahoma und gilt als ein Hauptprofiteur. Am 23.12. stieg die Aktie um rund 22 % auf etwa 6,78 $, weil Anleger chinesische Exportbeschränkungen für Seltene Erden als Antwort auf neue US-Chip-Exportregeln fürchten.",
+   "risiko": "Die Firma warnt selbst vor einem möglichen Ausfall bei der 1,6-Mrd.-$-Finanzierung des Handelsministeriums; die Aktie liegt rund 55 % unter dem Vorjahr. Mögliche Ausnahmegenehmigungen des Pentagon könnten das Magnetverbot abschwächen, und die Produktion muss erst hochgefahren werden.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
-   "quelle2_titel": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1 (Motley Fool, 21.12.2026)",
-   "quelle2_url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/"
+   "quelle2_titel": "Benzinga: US-China Chip Fight Spills Into Rare Earths – Why USAR Stock Is Surging (23.12.2026)",
+   "quelle2_url": "https://www.benzinga.com/markets/commodities/26/12/64411628/us-china-chip-fight-spills-into-rare-earths-why-usar-stock-is-surging"
   },
   {
    "symbol": "UUUU",
@@ -243,12 +243,12 @@
   {
    "symbol": "RGTI",
    "thema": "Quantencomputer",
-   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung stieg Rigetti am 3.12. um rund 16 %. Am 18.12. legte die Aktie von einem Mehrjahrestief um rund 12 % auf etwa 12,66 $ zu, getragen von beschleunigten Post-Quanten-Plänen der Bank JPMorgan und einem 15-Mio.-$-Auftrag für den Konkurrenten D-Wave, der die Nachfrage nach Quantenrechnern belegt.",
-   "risiko": "Der Umsatz im 3. Quartal sank um 27,5 % auf 1,41 Mio. $, die Verluste steigen, und das Jahresziel hängt an der Abnahme eines Systems durch das indische C-DAC. Die Aktie liegt weiter klar unter dem Juni-Hoch von 22,57 $ und unter der 200-Tage-Linie.",
+   "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung und beschleunigten Post-Quanten-Plänen großer Banken stieg Rigetti vor Weihnachten binnen einer Woche um rund 28 %. Die Nachfrage nach Quantenrechnern und staatliche Förderprogramme bleiben der Treiber der These.",
+   "risiko": "Am 22. und 23.12. fiel die Aktie um rund 11 % bzw. 6 % auf etwa 10,69 $, belastet vom US-China-Streit um Chip-Exporte; sie liegt deutlich unter der 200-Tage-Linie (rund 15,65 $). Der Quartalsumsatz ist mit 1,41 Mio. $ winzig, die Verluste steigen.",
    "quelle1_titel": "FinancialContent: Quantum stocks to watch as post-quantum cybersecurity gains attention",
    "quelle1_url": "https://www.financialcontent.com/article/abnewswire-2026-12-4-quantum-stocks-to-watch-zena-ionq-rgti-qbts-as-post-quantum-cybersecurity-gains-attention",
-   "quelle2_titel": "Benzinga: Rigetti erholt sich vom Mehrjahrestief, Quantenwerte steigen (18.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64298059/rigetti-stock-rallies-from-multi-year-low-as-quantum-computing-stocks-jump"
+   "quelle2_titel": "Benzinga: Rigetti Stock Tumbles – What's Happening? (23.12.2026)",
+   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64412298/rigetti-stock-tumbles-whats-happening"
   },
   {
    "symbol": "FFIV",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "25.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "26.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

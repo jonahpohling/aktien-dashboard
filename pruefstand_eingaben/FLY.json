@@ -1,0 +1,359 @@
+{
+ "symbol": "FLY",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Der Kurs (19,97 $) liegt 25 % unter der flachen 200-Tage-Linie, Firefly verbrennt rund 85 Mio. $ je Quartal, die Alpha-Rakete ist unzuverlässig (3 volle Erfolge in 7 Flügen) und der nächste Flug wurde ins erste Quartal 2027 verschoben – Analysten senken ihre Ziele, eine weitere Kapitalerhöhung 2027 ist wahrscheinlich.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 19,97 $, 25 % unter der seitwärts laufenden 200-Tage-Linie (26,63 $, Steigung 0 %), knapp über der 50-Tage-Linie (19,93 $), kein Golden Cross. Auf Wochenbasis höhere Tiefs (16,75 → 17,69 $), auf Tagesbasis nicht (17,85 $ am 16.12. leicht unter 18,14 $). Drei Monate −18 %, sechs Monate −35 %, aber leicht besser als der Raumfahrt-Sektor (+5,7 Prozentpunkte). Schwankung 115 % im Jahr, über dem eigenen Mittel (105 %). Bodenbildung möglich, Trendwende nicht erkennbar.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Börsenwert 3,43 Mrd. $ (171,8 Mio. Aktien × 19,97 $). Netto-Cash 30.9. rund 510 Mio. $ (534,7 Mio. $ Cash/Anlagen − 25 Mio. $ Schulden) → Unternehmenswert rund 2,9 Mrd. $; zusätzlich hält Firefly 10 Mio. AST-Aktien (≈ 0,28 Mrd. $ zum Kurs 27,83 $) und soll von AST 400 Mio. $ bar erhalten (Zeitpunkt offen). Umsatzprognose 2026 440–450 Mio. $ → EV/Umsatz rund 6,5 (ohne AST-Zuflüsse); auf geschätzte 600 Mio. $ Umsatz 2027 (eigene Schätzung, Konsens nicht gefunden) rund 4,9. Bruttomarge nur rund 23 %, kein Gewinn in Sicht. Morgan Stanley hielt schon 2025 einen deutlichen Abschlag zu Rocket Lab für richtig, solange Alpha nicht verlässlich fliegt. Der gewichtete Szenariowert liegt etwa beim Kurs – keine Sicherheitsmarge.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000030/fly-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
+    "https://longbridge.com/en/news/309413785",
+    "https://ng.investing.com/news/analyst-ratings/firefly-aerospace-stock-price-target-slashed-by-morgan-stanley-on-launch-setbacks-93CH-2212682",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Umsatz Q3 110,7 Mio. $ (+259 %), aber großteils durch den Zukauf SciTec (Oktober 2025, 550 Mio. $) – kein reines Eigenwachstum. Zwei Kunden machen zusammen über die Hälfte des Q3-Umsatzes (28,9 % und 24,8 %). Free Cashflow Q3 −85,3 Mio. $, neun Monate −270,5 Mio. $; das Management erwartet steigenden Geldabfluss 2027. Liquidität 839,7 Mio. $ inklusive ungenutzter Kreditlinie (305 Mio. $); die Kreditlinie verlangt aber mindestens 381,3 Mio. $ Liquidität (monatlich geprüft) – frei nutzbar sind also rund 460 Mio. $, bei rund 350–400 Mio. $ Abfluss im Jahr (Schätzung) gut 12–16 Monate. Mit den 400 Mio. $ von AST (Zeitpunkt offen) deutlich länger; ohne sie wird 2027 neues Kapital nötig. Kein K.-o. (Management: ausreichend für mindestens 12 Monate). Verwässerung: Aktien 159,3 → 171,6 Mio. in neun Monaten (+8 %, Kapitalerhöhung Juni zu 48 $ und Aktien für den Zukauf), Optionsscheine vorhanden. Wertpapier-Sammelklage zum Börsengang läuft (Antrag auf Abweisung offen).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000030/fly-ex99_1.htm",
+    "https://www.gurufocus.com/news/9191109/firefly-aerospace-inc-fly-q3-2026-earnings-call-highlights-record-17-billion-backlog-and-transformative-13-billion-ast-spacemobile-deal"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Kursziele seit November überwiegend gesenkt: JPMorgan 40→32 $ (20.11.), Jefferies 35→30 $ (13.11.), Morgan Stanley 37→26 $ (17.12., nur laut MarketBeat); dagegen B. Riley 40→54 $ (11.11.) und Needham neu mit Kaufen 35 $ (25.11.). Konsens 9 Kaufen/4 Halten, Durchschnittsziel rund 35 $ (Investing.com, MarketBeat). Umsatzprognose 2026 nur leicht angehoben (Mitte 435→445 Mio. $), Alpha-Flug 8 aber auf Q1 2027 verschoben (Kunde aus dem Sicherheitsbereich). Der 1,3-Mrd.-$-Vertrag mit AST ist nur zu rund 400 Mio. $ sicher bar; ein Teil wird in AST-Aktien bezahlt, die seit Vertragsabschluss stark gefallen sind (Motley Fool). Leerverkäufe 10,3 % der frei handelbaren Aktien, 4,6 Tage zum Eindecken (Fintel, Stichtag vermutlich 13.11.). Großaktionär AE Industrial hält 35 Mio. Aktien (≈ 20 %) und hat im Juni bereits 8 Mio. verkauft – Verkaufsdruck möglich.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-firefly-aerospace-nasdaq-fly-shares-down-27-heres-why-2026-12-24/",
+    "https://ca.investing.com/equities/firefly-aerospace-inc-consensus-estimates",
+    "https://www.gurufocus.com/news/9191109/firefly-aerospace-inc-fly-q3-2026-earnings-call-highlights-record-17-billion-backlog-and-transformative-13-billion-ast-spacemobile-deal",
+    "https://fool.com/investing/2026/11/20/why-firefly-aerospace-stock-dropped-on-friday",
+    "https://www.fool.com/investing/2026/11/25/why-did-firefly-aerospace-stock-drop-today",
+    "https://fintel.io/ss/us/FLY"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Raumfahrtwerte schwanken stark gemeinsam (Firefly stieg am 21.12. mit AST). Abhängigkeit von NASA-Mondprogramm (Blue Ghost) und US-Sicherheitsaufträgen (SciTec, Alpha für Lockheed) – Haushaltsrisiko, aber auch Rückenwind. Harter Wettbewerb bei kleinen/mittleren Raketen (Rocket Lab, SpaceX-Mitflüge). Über die AST-Aktien und den AST-Vertrag hängt Firefly zusätzlich an AST, die selbst im Abwärtstrend ist. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://longbridge.com/en/news/309413785",
+    "https://fool.com/investing/2026/11/20/why-firefly-aerospace-stock-dropped-on-friday",
+    "https://www.gurufocus.com/news/9191109/firefly-aerospace-inc-fly-q3-2026-earnings-call-highlights-record-17-billion-backlog-and-transformative-13-billion-ast-spacemobile-deal"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen; Jahreszahlen voraussichtlich März 2027 (Schätzung). Binäre Ereignisse 2027 ohne festes Datum: Alpha-Flug 8 im ersten Quartal (bei bisher 4 Fehl- oder Teilfehlschlägen in 7 Flügen), erster Eclipse-Start (Zeitpunkt laut Management unsicher), Blue Ghost Mission 2 zur Mondrückseite 2027. Ein Fehlstart kann den Kurs zweistellig drücken. Entscheidung über den Abweisungsantrag in der Sammelklage offen.",
+   "quellen": [
+    "https://www.gurufocus.com/news/9191109/firefly-aerospace-inc-fly-q3-2026-earnings-call-highlights-record-17-billion-backlog-and-transformative-13-billion-ast-spacemobile-deal",
+    "https://globenewswire.com/news-release/2026/12/22/3425904/0/en/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moon-s-far-side.html",
+    "https://www.fool.com/investing/2026/11/25/why-did-firefly-aerospace-stock-drop-today",
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Bilanz, Cashflow, Kunden, Kreditbedingungen und AST-Vertrag aus 10-Q, 8-K und AST-Prospekt (Tier 1). Lücken: Umsatz- und Gewinnkonsens 2027 nicht gefunden (stockanalysis-Prognoseseite nicht abrufbar), Zahlungszeitpunkt der 400 Mio. $ von AST, aktuelle Leerverkaufsquote mit sicherem Datum, Morgan-Stanley-Senkung im Dezember nur über MarketBeat. Datencheck der Basis eingeschränkt (KGV/Forward-KGV fehlen – Verlust).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000030/fly-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Firefly ist breit aufgestellt (kleine Rakete Alpha, mittlere Rakete Eclipse mit Northrop, Mondlander Blue Ghost mit einer erfolgreichen Landung, Rüstungs-Software durch SciTec) und hat einen Auftragsbestand von 1,7 Mrd. $. Der Burggraben ist aber schmal: Alpha hat eine schwache Erfolgsbilanz, Eclipse ist noch nicht geflogen, und bei Raketen dominieren SpaceX und Rocket Lab. Der AST-Vertrag macht Firefly zum Triebwerkslieferanten für einen weiteren Konkurrenten im Startmarkt und bindet Firefly finanziell an AST. In fünf Jahren entscheidet, ob Eclipse zuverlässig fliegt und ob das Geschäft ohne laufende Kapitalerhöhungen trägt.",
+ "pre_mortem": [
+  "Alpha-Flug 8 scheitert oder verzögert sich weiter, Eclipse rutscht auf 2028; Analysten streichen Startumsätze, der Kurs fällt unter 15 $",
+  "Der Geldabfluss steigt 2027 wie angekündigt, die Kreditlinie mit 381-Mio.-$-Mindestliquidität wird eng, und Firefly muss zu 10–15 $ neue Aktien ausgeben",
+  "AST gerät selbst in Finanzierungsnot, Zahlungen aus dem 1,3-Mrd.-$-Vertrag kommen später oder in entwerteten AST-Aktien"
+ ],
+ "bull_bedingungen": [
+  "Alpha fliegt 2027 mehrmals erfolgreich",
+  "Erster Eclipse-Start gelingt bis Ende 2027",
+  "AST zahlt die 400 Mio. $ bar und die Triebwerkslieferungen laufen planmäßig",
+  "Blue Ghost Mission 2 landet erfolgreich auf der Mondrückseite"
+ ],
+ "gegenthese": "Firefly hat als einziges börsennotiertes Unternehmen erfolgreich auf dem Mond gelandet, einen Auftragsbestand von 1,7 Mrd. $ (fast das Vierfache des Jahresumsatzes), kaum Schulden und durch AST 400 Mio. $ bar plus AST-Aktien in Aussicht. Mit rund 5-fachem Umsatz 2027 ist die Aktie im Vergleich zu Rocket Lab günstig, und Analysten sehen im Schnitt 35 $.",
+ "kill_kriterien": [
+  "Erfolgreicher Alpha-Flug 8 plus Schlusskurs über 26,63 $ (200-Tage-Linie) → Urteil neu prüfen",
+  "Fehlstart von Alpha oder Eclipse-Verschiebung auf 2028 → noch negativer",
+  "Schlusskurs unter 16,75 $ (Wochentief 16.10.) → Bodenbildung gescheitert",
+  "Kapitalerhöhung über 10 % der Aktien oder Wandelanleihe → Verwässerung neu bewerten; umgekehrt Eingang der 400 Mio. $ von AST → P3 höher"
+ ],
+ "bias_check": "Die Mondlandung und der große AST-Vertrag sind starke Geschichten; ich habe bewusst nachgerechnet, was davon sicher bar fließt (400 Mio. $) und wie viel an der fallenden AST-Aktie hängt. Gefahr in die andere Richtung: Nach −76 % vom Hoch kann ein einzelner erfolgreicher Start eine kräftige Erholung auslösen; die Szenarien bilden das mit 22 % Bull-Wahrscheinlichkeit ab.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026",
+  "titel": "Firefly Aerospace: Zahlen Q4/Gesamtjahr 2026 (Termin nicht angekündigt, Schätzung)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 3.81,
+   "annahmen": {
+    "umsatz_2027_mio": 380,
+    "multiple": "EV/Umsatz 1,5",
+    "nettoschulden": "Netto-Cash +0,25 Mrd. $ nach Notfinanzierung",
+    "aktien_mio": 215,
+    "verwaesserung": "+25 % (Notkapitalerhöhung zu niedrigen Kursen)",
+    "rechnung": "0,38 × 1,5 = 0,57 Mrd. $ + 0,25 = 0,82 Mrd. $ / 215 Mio. ≈ 3,81 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Alpha-Fehlstart, Eclipse auf unbestimmte Zeit verschoben, AST zahlt nicht wie geplant; Kreditlinie wird eng, Notkapitalerhöhung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 8.72,
+   "annahmen": {
+    "umsatz_2027_mio": 450,
+    "multiple": "EV/Umsatz 3",
+    "nettoschulden": "Netto-Cash +0,35 Mrd. $",
+    "aktien_mio": 195,
+    "verwaesserung": "+13 %",
+    "rechnung": "0,45 × 3 = 1,35 Mrd. $ + 0,35 = 1,70 Mrd. $ / 195 Mio. ≈ 8,72 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Umsatz stagniert auf dem Niveau 2026, Startprogramme verzögern sich, Kapitalerhöhung im Jahresverlauf.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 19.44,
+   "annahmen": {
+    "umsatz_2027_mio": 600,
+    "multiple": "EV/Umsatz 5",
+    "nettoschulden": "Netto-Cash +0,50 Mrd. $ (inkl. 400 Mio. $ von AST, abzüglich rund 400 Mio. $ Abfluss; Schätzung)",
+    "aktien_mio": 180,
+    "verwaesserung": "+5 %",
+    "rechnung": "0,60 × 5 = 3,0 Mrd. $ + 0,5 = 3,5 Mrd. $ / 180 Mio. ≈ 19,44 $",
+    "hinweis": "Umsatz 2027 eigene Schätzung, kein Konsens gefunden; heute rund EV/Umsatz 6,5 auf 2026",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "AST-Umsätze starten, Alpha fliegt wieder, Eclipse verschiebt sich etwas; kleine Verwässerung durch Mitarbeiteraktien.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 39.3,
+   "annahmen": {
+    "umsatz_2027_mio": 800,
+    "multiple": "EV/Umsatz 8",
+    "nettoschulden": "Netto-Cash +0,60 Mrd. $",
+    "aktien_mio": 178,
+    "verwaesserung": "+4 %",
+    "rechnung": "0,80 × 8 = 6,4 Mrd. $ + 0,6 = 7,0 Mrd. $ / 178 Mio. ≈ 39,3 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Mehrere erfolgreiche Alpha-Flüge, erster Eclipse-Start, AST-Triebwerke im Plan, Blue Ghost 2 landet – Bewertung nähert sich Rocket Lab.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq (USD); deutsche Handelsplätze und Spread heute nicht geprüft. Bei rund 115 % Jahresschwankung nur mit Limit und zu US-Handelszeiten (15:30–22:00) handeln.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": null,
+ "datenluecken": [
+  "Umsatz- und Gewinnkonsens 2027 (stockanalysis-Prognoseseite nicht abrufbar)",
+  "Zahlungszeitpunkt der 400 Mio. $ von AST und Bilanzierung der AST-Aktien",
+  "Cash zum Jahresende 2026",
+  "Leerverkaufsquote mit sicherem Stichtag",
+  "Morgan-Stanley-Zielsenkung vom 17.12. nur über MarketBeat belegt",
+  "Starttermine Alpha-Flug 8, Eclipse, Blue Ghost 2 ohne Datum",
+  "Handelsplätze/Spreads in Deutschland"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm",
+   "titel": "Firefly Aerospace Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "534,7 Mio. $ Cash/Anlagen, 25 Mio. $ Schulden, ungenutzte Kreditlinie 305 Mio. $ mit 381,3 Mio. $ Mindestliquidität; 171,8 Mio. Aktien; zwei Kunden über 50 % des Q3-Umsatzes; Sammelklage offen.",
+   "gegenargument": "Stand 30.9.; AST-Zahlungen danach nicht enthalten."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000030/fly-ex99_1.htm",
+   "titel": "Firefly: Ergebnisse Q3 2026 (8-K Anlage 99.1, 10.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 110,7 Mio. $, Nettoverlust 94,2 Mio. $, Free Cashflow −85,3 Mio. $, Auftragsbestand 1,7 Mrd. $, Prognose 2026 440–450 Mio. $.",
+   "gegenargument": "Wachstum stark durch den SciTec-Zukauf getrieben; Auftragsbestand enthält Optionen und Rahmenverträge."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
+   "titel": "AST SpaceMobile: Prospektnachtrag 424B5 – 10 Mio. Aktien an Firefly (17.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Firefly erhält für die Lizenz 400 Mio. $ bar plus 10–14 Mio. AST-Aktien; 2,4 Mio. sofort verkäuflich, Rest mit Haltefristen bis drei Jahre.",
+   "gegenargument": "Wert des Aktienteils schwankt mit AST; Zahlungszeitpunkt des Baranteils nicht genannt."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9191109/firefly-aerospace-inc-fly-q3-2026-earnings-call-highlights-record-17-billion-backlog-and-transformative-13-billion-ast-spacemobile-deal",
+   "titel": "GuruFocus: Höhepunkte der Telefonkonferenz Q3 2026 (11.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Alpha-Flug 8 auf Q1 2027 verschoben, Eclipse-Termin unsicher, Geldabfluss steigt 2027, Prognose leicht angehoben.",
+   "gegenargument": "Zusammenfassung eines Portals; Managementaussagen sind eigennützig."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-firefly-aerospace-nasdaq-fly-shares-down-27-heres-why-2026-12-24/",
+   "titel": "MarketBeat: Firefly fällt 2,7 % (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "9 Kaufen/4 Halten, Durchschnittsziel 35 $; Zielsenkungen JPMorgan, Jefferies, Morgan Stanley (37→26 $ am 17.12.), Anhebung B. Riley.",
+   "gegenargument": "Dünner Feiertagshandel; MS-Datum nicht unabhängig bestätigt."
+  },
+  {
+   "url": "https://ca.investing.com/equities/firefly-aerospace-inc-consensus-estimates",
+   "titel": "Investing.com: Firefly Analystenkonsens (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "13 Analysten, Durchschnittsziel 35,15 $ (25–54 $).",
+   "gegenargument": "Ziele nach −76 % vom Hoch hinken dem Kurs hinterher."
+  },
+  {
+   "url": "https://fool.com/investing/2026/11/20/why-firefly-aerospace-stock-dropped-on-friday",
+   "titel": "Motley Fool: Warum Firefly am Freitag fiel (20.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Vom 1,3-Mrd.-$-AST-Vertrag sind nur rund 400 Mio. $ sicher bar; mindestens 400 Mio. $ in AST-Aktien.",
+   "gegenargument": "Meinungsbeitrag; Kernaussage zum Baranteil stimmt aber mit dem AST-Prospekt überein."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/11/25/why-did-firefly-aerospace-stock-drop-today",
+   "titel": "Motley Fool: Warum Firefly heute fiel (25.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Alpha: 3 volle Erfolge, 4 ganze oder teilweise Fehlschläge in 7 Flügen; Needham startet mit Kaufen, 35 $.",
+   "gegenargument": "Erfolgsbilanz grob auch über Wikipedia nachvollziehbar, aber nicht primär geprüft."
+  },
+  {
+   "url": "https://fintel.io/ss/us/FLY",
+   "titel": "Fintel: Leerverkäufe FLY (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "13,2 Mio. Aktien leerverkauft, 10,3 % der frei handelbaren Aktien, 4,6 Tage zum Eindecken.",
+   "gegenargument": "Stichtag vermutlich Mitte November."
+  },
+  {
+   "url": "https://globenewswire.com/news-release/2026/12/22/3425904/0/en/firefly-aerospace-integrates-solux-cameras-to-capture-unprecedented-views-during-mission-to-the-moon-s-far-side.html",
+   "titel": "Firefly: Solux-Kameras für Mondrückseiten-Mission (GlobeNewswire, 22.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Blue Ghost Mission 2 zur Mondrückseite 2027, weitere Missionen 2028/2029.",
+   "gegenargument": "Werbliche Mitteilung ohne Datum oder Finanzzahlen."
+  },
+  {
+   "url": "https://longbridge.com/en/news/309413785",
+   "titel": "Longbridge: Firefly steigt mit AST (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Firefly hält rund 10 Mio. AST-Aktien und bewegt sich deshalb mit AST.",
+   "gegenargument": "Die meisten AST-Aktien sind gesperrt; der Wert ist nur teilweise sofort verfügbar."
+  },
+  {
+   "url": "https://ng.investing.com/news/analyst-ratings/firefly-aerospace-stock-price-target-slashed-by-morgan-stanley-on-launch-setbacks-93CH-2212682",
+   "titel": "Investing.com: Morgan Stanley senkt Firefly-Ziel wegen Startrückschlägen (17.11.2025)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Abschlag zu Rocket Lab gerechtfertigt, bis Alpha verlässlich fliegt.",
+   "gegenargument": "Über ein Jahr alt, nur als Hintergrund genutzt."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Firefly_Aerospace",
+   "titel": "Wikipedia: Firefly Aerospace (abgerufen 26.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Alpha-Flug 7 im März 2026 erfolgreich; Eclipse frühestens 2027; Börsengang August 2025 zu 45 $.",
+   "gegenargument": "Offene Enzyklopädie; nur Hintergrund."
+  }
+ ],
+ "negativ_suche": [
+  "Firefly Aerospace FLY stock downgrade OR offering OR lawsuit OR short (26.12.) – Wertpapier-Sammelklage zum Börsengang läuft (Abweisungsantrag offen); Kapitalerhöhung Juni 2026 (4 Mio. neue Aktien zu 48 $, AE Industrial verkaufte 8 Mio.)",
+  "Firefly Aerospace price target cut (26.12.) – JPMorgan 40→32 $, Jefferies 35→30 $, Morgan Stanley 37→26 $ (17.12., MarketBeat)",
+  "Firefly Aerospace short interest (26.12.) – 10,3 % der frei handelbaren Aktien (Fintel, Stichtag vermutlich 13.11.)",
+  "Firefly 10-Q Liquidität (26.12.) – Mindestliquidität 381,3 Mio. $ als Kreditbedingung, Geldabfluss soll 2027 steigen, Alpha-Flug 8 auf Q1 2027 verschoben"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste Prüfung. Der Umsatz 2027 ist meine Schätzung, weil ich keinen datierten Konsens fand – das ist der größte Hebel in den Szenarien. Ob die 400 Mio. $ von AST schon geflossen sind, weiß ich nicht; falls ja, ist die Bilanz deutlich stärker als in P3 bewertet. Die Morgan-Stanley-Senkung vom 17.12. beruht nur auf MarketBeat. revisionen = negativ stützt sich auf Kursziel-Senkungen, nicht auf belegte Gewinnschätzungs-Revisionen. Zwei News-Links aus webnews.json waren nicht abrufbar."
+}

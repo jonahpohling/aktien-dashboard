@@ -1,0 +1,361 @@
+{
+ "symbol": "KTOS",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Kratos liegt 35 % unter einer steil fallenden 200-Tage-Linie, verbrennt weiter Geld, die Analysten senken ihre Ziele, und der Haushalt läuft nur bis 19. März auf Vorjahresniveau – den Drohnen-Wettbewerb des Pentagon hat Kratos anders als im Tipp behauptet nicht gewonnen; Zahlen Ende Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 33,61 $, 34,9 % unter der stark fallenden 200-Tage-Linie (51,59 $; eigene 40-Wochen-Näherung 52,13 $, Steigung −10,2 %) und knapp unter der 50-Tage-Linie (34,55 $), die weit unter der 200-Tage-Linie liegt (Death Cross). Das höhere Tagestief, das am 13.12. noch für Stabilisierung sprach, ist inzwischen gebrochen: 32,41 $ (11.12.) → 31,53 $ (16.12.); Wochentiefs ebenfalls fallend (46,03 → 26,89 $). 3 Monate −26,3 %, 6 Monate −38,0 %, damit 39,3 bzw. 50,6 Prozentpunkte schwächer als der Defense-Sektor im Dashboard; ein Jahr −59 %, rund 75 % unter dem Januar-Hoch. Schwankung 61,8 % im Jahr (Jahresmittel 77,6 %).",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 8,
+   "max": 20,
+   "begruendung": "Börsenwert rund 6,3 Mrd. $ (rund 189 Mio. Aktien im Q3-Schnitt), Kasse 1,40 Mrd. $ am 27.9. minus Leasingschulden 0,19 Mrd. $ und erwarteter Q4-Mittelabfluss → Nettokasse geschätzt rund 1,1–1,2 Mrd. $ → Unternehmenswert etwa 5,1–5,2 Mrd. $. Das ist rund 22-mal das für 2027 angepeilte bereinigte EBITDA (230–240 Mio. $) und rund 2,4-mal der Umsatz 2027 (2,1–2,2 Mrd. $). KGV 280 (kaum GAAP-Gewinn), Forward-KGV 33,3 gegenüber 20,5 im Sektor-Median; der Fünfjahresschnitt des Forward-KGV lag laut TIKR bei 58. Für 20 % Wachstum nicht mehr extrem, bei negativem freiem Cashflow und bereinigten Gewinnen aber kein Schnäppchen; UBS ‚Neutral‘ mit Ziel 46 $.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+    "https://www.tikr.com/zh/blog/kratos-is-down-76-from-its-january-high-is-it-time-to-sell-or-load-up",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "max": 20,
+   "begruendung": "Q3 2026 (5.11.): Umsatz 471,8 Mio. $ (+35,7 %, organisch +23,2 %), aber Drohnen-Sparte (KUS) mit 74,6 Mio. $ rückläufig und Book-to-Bill 0,8; bereinigte EBITDA-Marge 10,8 %, GAAP-Ergebnis −0,2 Mio. $, operativer Cashflow −5,2 Mio. $, freier Cashflow −29,4 Mio. $; Prognose 2026: −110 bis −120 Mio. $ freier Cashflow bei 100–110 Mio. $ Investitionen. Keine Bankschulden, nur Leasing (190 Mio. $). Kasse 1,40 Mrd. $ stammt aus der Kapitalerhöhung im Februar 2026 (16,4 Mio. Aktien zu 84 $, rund 1,4 Mrd. $ brutto, 9,6 % Verwässerung); Kratos hat in vier der letzten fünf Jahre Geld verbrannt. Cash-Reichweite rechnerisch über zehn Jahre – kein K.-o. Auftragsbestand 2,65 Mrd. $, davon 0,58 Mrd. $ nicht finanziert. Fast vollständig abhängig vom US-Staat.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+    "https://www.nasdaq.com/articles/why-kratos-defense-stock-keeps-going-down",
+    "https://www.tikr.com/zh/blog/kratos-is-down-76-from-its-january-high-is-it-time-to-sell-or-load-up"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Kursziele seit Oktober reihenweise gesenkt (laut Prüfung vom 13.12.: Goldman, KeyBanc, BTIG u. a.; Konsensziel von 119 auf 90 $), UBS ‚Neutral‘ mit 46 $ (TIKR, 20.12.); die Umsatzprognose 2027 (2,1–2,2 Mrd. $) liegt unter dem früheren Konsens. Neue Meldungen seit 13.12.: 200 Mio. $ ‚zusätzliche erwartete Finanzierung‘ für Hyperschall- und andere Programme (14.12.; Kunde, Laufzeit und Verbindlichkeit nicht genannt) und der 70-Mio.-$-Luftabwehrauftrag (10./11.12.) – beide reine Unternehmensangaben ohne unabhängige Bestätigung, Kurs reagierte kaum. Short-Interest und Insider-Daten nicht gefunden.",
+   "quellen": [
+    "https://www.tikr.com/zh/blog/kratos-is-down-76-from-its-january-high-is-it-time-to-sell-or-load-up",
+    "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs",
+    "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Der am 12.12. unterzeichnete Übergangshaushalt läuft bis 19.3.2027 und bringt rund 27 Mrd. $ zusätzlich, aber vor allem für U-Boote, Langstreckenraketen und KI – Drohnen und Hyperschall werden laut Defense News nicht genannt. Ein früherer Übergangshaushalt verbot neue Produktionsstarts und höhere Produktionsraten. Ab Januar führen die Demokraten den Kongress; Kratos will die Prognose 2027 überprüfen, falls der Übergangshaushalt über den 31.3.2027 hinaus läuft. Sektorstimmung laut Dashboard positiv, aber getragen von Großkonzernen (B-21, Patriot). Neue Drohnen-Wettbewerbe (Gauntlet 2 und 2.5) gewinnen Start-ups. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+    "https://www.govconwire.com/articles/continuing-resolution-fy2027-funding-signed",
+    "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+    "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Q4-Zahlen und erste Cashflow-Prognose 2027 laut Kratos ‚Ende Februar 2027‘ (Termin geschätzt 25.2., rund 40 Handelstage) – kein Halbe-Tranche-Fall. Danach zwei harte Fristen: Haushaltsende 19.3.2027 und Kratos' eigene Schwelle 31.3.2027. Im Februar 2026 folgte die Kapitalerhöhung unmittelbar auf die Zahlen; eine Wiederholung ist möglich, wenn der Cashflow-Ausblick 2027 erneut deutlich negativ ausfällt.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+    "https://www.nasdaq.com/articles/why-kratos-defense-stock-keeps-going-down",
+    "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Zahlen, Prognose, Kasse und Haushaltsklausel aus der Kratos-Mitteilung (Tier 1); Drohnen-Wettbewerb, Valkyrie-Vertrag und Haushalt über DefenseScoop, Military Times, Defense News (Tier 2); Bewertung und Analystenziele nur über TIKR (Tier 3). Die Tipp-These stützt sich tragend auf Motley Fool (Tier 4). Datencheck ‚ok‘; implizites Gewinnwachstum +739 % ist Folge des fast null GAAP-Gewinns, kein Datenfehler. Lücken: Aktienzahl zum Stichtag, Kasse zum Jahresende, Kratos' Anteil am Valkyrie-Vertrag, Short-Interest, Insider, Konsens-EPS 2027. Zwei Quellen (Finviz-Mitteilung zur Kapitalerhöhung, Quiver) waren nicht abrufbar.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+    "https://defensescoop.com/2026/09/18/drone-dominance-program-gauntlet-2-results/",
+    "https://www.militarytimes.com/air/2026/02/03/pentagon-taps-25-firms-for-small-cheap-attack-drone-competition/"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 34,9 % unter stark fallender 200-Tage-Linie, sinkende Analystenziele, höheres Tief vom Dezember wieder gebrochen (31,53 $ am 16.12. unter 32,41 $ vom 11.12.)"
+ ],
+ "langfrist": "Kratos hat mit günstigen Jet-Drohnen (Valkyrie, Zieldrohnen), Triebwerken, Hyperschall-Testflügen und Satelliten-Bodentechnik echte Nischen, die zum Pentagon-Trend zu ‚bezahlbarer Masse‘ passen; der Rekord-Auftragsbestand belegt Nachfrage, vor allem in der Staatssparte. Dagegen stehen niedrige Margen, ein Geschäftsmodell, das seit Jahren über Kapitalerhöhungen finanziert wird, und risikokapitalfinanzierte Konkurrenten, die die Billigdrohnen-Wettbewerbe des Pentagon gewinnen. In fünf Jahren entscheidet, ob Valkyrie in echte Serie geht und die neuen Fabriken ausgelastet werden.",
+ "pre_mortem": [
+  "Der Übergangshaushalt wird über den 31.3.2027 hinaus verlängert oder es kommt zum Shutdown; Kratos senkt die Prognose 2027, Programme verschieben sich",
+  "Nach den Februar-Zahlen folgt erneut eine Kapitalerhöhung zu niedrigem Kurs, weil der Fabrikausbau mehr Geld verschlingt",
+  "Valkyrie bleibt bei Entwicklungsverträgen, die Drohnen-Sparte schrumpft weiter, und der Markt bewertet Kratos wie einen gewöhnlichen Zulieferer (EV/EBITDA 12–15)"
+ ],
+ "bull_bedingungen": [
+  "Verteidigungshaushalt 2027 wird vor dem 31.3. ohne Kürzungen bei unbemannten Systemen und Hyperschall beschlossen",
+  "Prognose 2027 bestätigt, Weg zu positivem freiem Cashflow ohne neue Kapitalerhöhung",
+  "Valkyrie (Marines oder Air Force) geht in größere Serienaufträge",
+  "Rüstungs-Wachstumswerte werden wieder höher bewertet"
+ ],
+ "gegenthese": "Kratos hat 1,4 Mrd. $ Kasse ohne Bankschulden, einen Rekord-Auftragsbestand von 2,65 Mrd. $, über 20 % organisches Wachstum und ein Forward-KGV weit unter dem eigenen Fünfjahresschnitt. Nach −75 % vom Hoch sind viele Enttäuschungen eingepreist; schon eine Haushaltseinigung im März könnte eine kräftige Erholung auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 26,60 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
+  "Mehrere Schlusskurse über 41,09 $ (Wochenhoch 30.10.) bei steigender 50-Tage-Linie → Urteil kann auf eingeschränkt steigen",
+  "Neue Kapitalerhöhung über 10 % der Aktien",
+  "Senkung der Prognose 2027 oder Übergangshaushalt über den 31.3.2027 hinaus"
+ ],
+ "bias_check": "Gefahr der Story-Falle: Drohnen, Hyperschall und ständige Auftragsmeldungen klingen stark, sind aber meist kleine, ungenannte Aufträge (70 Mio. $ ≈ 4 % des Jahresumsatzes; 200 Mio. $ nur ‚erwartete Finanzierung‘). Umgekehrt Gefahr, nach −59 % zu pessimistisch zu sein; deshalb liegt das Base-Ziel nur wenig unter dem Kurs. Urteil gegenüber 13.12. unverändert, weil sich Trend und Revisionen nicht verbessert haben.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-25",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026 und Cashflow-Prognose 2027 (Termin geschätzt)",
+  "titel": "Kratos: Zahlen Q4/Gesamtjahr 2026 und Cashflow-Prognose 2027, laut Kratos ‚Ende Februar 2027‘, genauer Termin geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 14.55,
+   "annahmen": {
+    "umsatz": "rund 2,0 Mrd. $ 2027 (Prognose gesenkt, Haushaltsstau)",
+    "marge_eps": "bereinigte EBITDA-Marge 9 % (180 Mio. $)",
+    "multiple": "EV/EBITDA 12",
+    "nettoschulden": "Nettokasse 0,9 Mrd. $ (weiterer Mittelabfluss)",
+    "aktien_mio": 210,
+    "verwaesserung": "rund +10 % durch neue Kapitalerhöhung zu niedrigem Kurs",
+    "rechnung": "0,18 × 12 = 2,16 Mrd. $ + 0,9 = 3,06 Mrd. $ / 210 Mio. ≈ 14,55 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Haushaltsstreit über März hinaus, Prognose gesenkt, Kapitalerhöhung finanziert den Mittelabfluss.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 21.95,
+   "annahmen": {
+    "umsatz": "rund 2,1 Mrd. $ 2027 (unteres Ende der Prognose)",
+    "marge_eps": "bereinigtes EBITDA 205 Mio. $ (unter Prognose)",
+    "multiple": "EV/EBITDA 16 (Zulieferer-Niveau)",
+    "nettoschulden": "Nettokasse 1,0 Mrd. $",
+    "aktien_mio": 195,
+    "verwaesserung": "ca. 3 % (Vergütung, kleinere Ausgaben)",
+    "rechnung": "0,205 × 16 = 3,28 Mrd. $ + 1,0 = 4,28 Mrd. $ / 195 Mio. ≈ 21,95 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum verlangsamt sich, Drohnen-Sparte schrumpft weiter, Bewertung sinkt auf Zulieferer-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 31.0,
+   "annahmen": {
+    "umsatz": "2,15 Mrd. $ 2027 (Mitte der Prognose)",
+    "marge_eps": "bereinigtes EBITDA 235 Mio. $ (Mitte der Prognose)",
+    "multiple": "EV/EBITDA 21 (etwa heutiges Niveau)",
+    "nettoschulden": "Nettokasse 1,05 Mrd. $",
+    "aktien_mio": 193,
+    "verwaesserung": "ca. 2 %",
+    "rechnung": "0,235 × 21 = 4,94 Mrd. $ + 1,05 = 5,99 Mrd. $ / 193 Mio. ≈ 31,00 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Prognose 2027 gehalten, Haushalt verspätet aber ohne Kürzungen, Mittelabfluss sinkt langsam.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 46.3,
+   "annahmen": {
+    "umsatz": "2,25 Mrd. $ 2027 (über Prognose)",
+    "marge_eps": "bereinigtes EBITDA 245 Mio. $",
+    "multiple": "EV/EBITDA 32 (Drohnen-Prämie, aber weit unter dem Januar-Niveau)",
+    "nettoschulden": "Nettokasse 1,1 Mrd. $",
+    "aktien_mio": 193,
+    "verwaesserung": "ca. 2 %",
+    "rechnung": "0,245 × 32 = 7,84 Mrd. $ + 1,1 = 8,94 Mrd. $ / 193 Mio. ≈ 46,30 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Haushalt mit Schwerpunkt auf unbemannten Systemen und Hyperschall, Valkyrie-Serienauftrag, Drohnenwerte wieder gesucht.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und Frankfurt handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate oder länger (Schätzung)",
+ "dividende": null,
+ "datenluecken": [
+  "Aktienanzahl zum Stichtag und Kasse zum Jahresende 2026",
+  "Kratos' Anteil am Valkyrie-Vertrag der Marines (231,5 Mio. $, 24 Monate, Northrop führt)",
+  "Short-Interest und Insider-Transaktionen",
+  "Konsens-EPS 2027 und Revisionen 30/90 Tage mit Datum",
+  "Verbindlichkeit und Kunde der 200-Mio.-$-‚Finanzierung‘ vom 14.12.",
+  "Genauer Zahlentermin Februar 2027"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+   "titel": "Kratos: Ergebnis Q3 2026 (GlobeNewswire, 5.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +35,7 %, Bestand 2,65 Mrd. $, freier Cashflow −29 Mio. $, Kasse 1,40 Mrd. $, keine Bankschulden; Prognose 2027 Umsatz 2,1–2,2 Mrd. $, EBITDA 230–240 Mio. $; Übergangshaushalt über 31.3.2027 hinaus wäre Anlass zur Überprüfung.",
+   "gegenargument": "Wachstum kommt aus Staatssparte und Zukäufen, nicht aus Drohnen; 22 % des Bestands sind nicht finanziert."
+  },
+  {
+   "url": "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs",
+   "titel": "Kratos erhält rund 200 Mio. $ Finanzierung für Hyperschall-Programme (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Zusätzliche ‚erwartete‘ Mittel über rund 200 Mio. $ für Hyperschall- und andere Programme; keine Angaben zu Kunde, Laufzeit oder Verbindlichkeit.",
+   "gegenargument": "Wahrscheinlich Finanzierung bestehender Programme, kein neuer Auftrag; nicht unabhängig prüfbar."
+  },
+  {
+   "url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/",
+   "titel": "The Defense Post: Kratos baut Hardware für Luftabwehrprogramm (11.12.2026) – Tipp-Quelle 2",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Auftrag über rund 70 Mio. $ für Hardware eines ungenannten Luftabwehrsystems.",
+   "gegenargument": "Umschrift der Kratos-Mitteilung ohne eigene Recherche; rund 4 % eines Jahresumsatzes."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/02/21/pentagon-names-its-drone-dominance-winners",
+   "titel": "Motley Fool: Pentagon names its drone dominance winners (21.2.2026) – Tipp-Quelle 1",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Stellt Kratos als Teilnehmer der Drohnen-Offensive dar (nicht selbst gelesen; Inhalt laut Tipp-Text).",
+   "gegenargument": "Teilnahme ist kein Gewinn: Kratos SRE war unter 25 Teilnehmern von Gauntlet I, aber nicht unter den Gewinnern, und fehlt bei Gauntlet 2 und 2.5."
+  },
+  {
+   "url": "https://www.militarytimes.com/air/2026/02/03/pentagon-taps-25-firms-for-small-cheap-attack-drone-competition/",
+   "titel": "Military Times: Pentagon wählt 25 Firmen für Billigdrohnen-Wettbewerb (3.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kratos SRE gehört zu den 25 Teilnehmern von Gauntlet I.",
+   "gegenargument": "Teilnahme sagt nichts über Aufträge aus."
+  },
+  {
+   "url": "https://defensescoop.com/2026/03/09/dod-drone-dominance-program-gauntlet-i-results/",
+   "titel": "DefenseScoop: Ergebnisse Gauntlet I (9.3.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Lieferaufträge gingen an Skycutter, Napatree, ModalAI, Auterion u. a. – Kratos ist nicht darunter.",
+   "gegenargument": "Billigdrohnen sind nicht Kratos' Kerngeschäft; Valkyrie und Zieldrohnen sind eine andere Klasse."
+  },
+  {
+   "url": "https://defensescoop.com/2026/09/18/drone-dominance-program-gauntlet-2-results/",
+   "titel": "DefenseScoop: Ergebnisse Gauntlet 2 (18.9.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 60.000 Drohnen sollen von zehn Anbietern gekauft werden; Kratos ist weder Teilnehmer noch Gewinner.",
+   "gegenargument": "Siehe oben: anderes Marktsegment als Valkyrie."
+  },
+  {
+   "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+   "titel": "DefenseScoop: Gauntlet 2.5 für Bomber-Drohnen (15.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vier Gewinner (Achiever UA, KrateoSky, Swarm Defense, UA Defense Tech), rund 32 Mio. $ Erstbestellung; Kratos nicht erwähnt.",
+   "gegenargument": "Kleine Beträge; für Kratos' Umsatz ohnehin unerheblich."
+  },
+  {
+   "url": "https://www.defensenews.com/unmanned/2026/01/08/us-marine-corps-taps-northrop-kratos-to-build-valkyrie-drone-wingmen/",
+   "titel": "Defense News: Marines beauftragen Northrop und Kratos mit Valkyrie-Drohnen (8.1.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Vereinbarung über anfangs 231,5 Mio. $ für 24 Monate; Northrop liefert das Missionspaket, Kratos' Anteil nicht genannt.",
+   "gegenargument": "Entwicklungsvereinbarung, keine Serie; Kratos' Anteil dürfte deutlich unter dem Gesamtbetrag liegen."
+  },
+  {
+   "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+   "titel": "Defense News: Übergangshaushalt mit 27 Mrd. $ Plus für das Militär (14.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Finanzierung bis 19.3.2027; Zusatzgeld vor allem für U-Boote, LRASM, JASSM, KI – Drohnen und Hyperschall nicht genannt.",
+   "gegenargument": "Ein Übergangshaushalt ist keine Kürzung; Kratos' Prognose unterstellt ihn bereits."
+  },
+  {
+   "url": "https://www.govconwire.com/articles/continuing-resolution-fy2027-funding-signed",
+   "titel": "GovCon Wire: Übergangshaushalt blockiert neue Produktionsstarts (3.9.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Erster Übergangshaushalt (bis 11.12.) verbot neue Produktionsstarts und höhere Produktionsraten.",
+   "gegenargument": "Betrifft die alte Fassung; die Regeln der Verlängerung bis 19.3. habe ich nicht im Detail geprüft."
+  },
+  {
+   "url": "https://www.tikr.com/zh/blog/kratos-is-down-76-from-its-january-high-is-it-time-to-sell-or-load-up",
+   "titel": "TIKR: Kratos 75 % unter Januar-Hoch – verkaufen oder nachkaufen? (20.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "UBS ‚Neutral‘ mit Ziel 46 $; Forward-KGV 33 gegenüber 58 im Fünfjahresschnitt; Drohnen-Sparte schrumpft.",
+   "gegenargument": "Autor würde kaufen; nennt eine abweichende Cashflow-Prognose (−85 bis −105 Mio. $), die der Kratos-Mitteilung (−110 bis −120 Mio. $) widerspricht."
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/why-kratos-defense-stock-keeps-going-down",
+   "titel": "Motley Fool via Nasdaq: Warum die Kratos-Aktie weiter fällt (27.2.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kapitalerhöhung Februar 2026: 16,4 Mio. Aktien zu 84 $, rund 1,4 Mrd. $ brutto, 9,6 % Verwässerung; 2025 freier Cashflow −137 Mio. $.",
+   "gegenargument": "Zahlen decken sich mit der Prüfung vom 13.12.; Primärquelle (Finviz-Mitteilung) war diesmal nicht abrufbar."
+  }
+ ],
+ "negativ_suche": [
+  "Kratos stock offering dilution OR downgrade OR short seller OR lawsuit 2026 (26.12.; Kapitalerhöhung Feb. 2026 mit 9,6 % Verwässerung, frühere Platzierung 484 Mio. $ unter Marktpreis, kein Short-Seller-Bericht und keine Klage gefunden)",
+  "Drone Dominance program Gauntlet winners vendors Kratos (26.12.; Kratos SRE nur Teilnehmer von Gauntlet I, kein Gewinner; nicht bei Gauntlet 2 und 2.5)",
+  "continuing resolution March 19 2027 signed defense funding (26.12.; Übergangshaushalt bis 19.3., Zusatzgeld ohne Drohnen/Hyperschall)",
+  "Kratos KTOS short interest insider selling DeMarco 2026 (26.12.; keine verwertbaren aktuellen Daten)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "widerlegt",
+  "kommentar": "Der tragende Teil der These ist falsch: Kratos gehört nicht zu den Gewinnern des Drone-Dominance-Programms – Kratos SRE war nur einer von 25 Teilnehmern bei Gauntlet I (Military Times), Lieferaufträge gingen an andere (DefenseScoop), bei Gauntlet 2 und 2.5 taucht Kratos gar nicht auf. Bestätigt sind: Valkyrie-Vereinbarung der Marines mit Northrop und Kratos über anfangs 231,5 Mio. $ (Defense News; Kratos' Anteil unbekannt, Entwicklung statt Serie), der 70-Mio.-$-Auftrag (nur Unternehmensangabe) und ein Rekord-Auftragsbestand von 2,65 Mrd. $ (Kratos-Bericht). Der Risiko-Teil (Haushalt unsicher) ist bestätigt und hat sich konkretisiert: Übergangshaushalt nur bis 19.3.2027, Kratos' Prognose-Schwelle 31.3.2027. Tipp-Quelle 1 ist Tier 4 (Motley Fool), Quelle 2 eine Umschrift der Firmenmitteilung."
+ },
+ "selbstkritik": "Urteil wie am 13.12. ‚widersprochen‘, Score 39 statt 44: Das höhere Tagestief ist gebrochen (P1 −1), die Haushaltsfristen 19.3./31.3. rücken näher (P6 −1), die Drohnen-These ist widerlegt und die neuen Auftragsmeldungen sind dünn belegt (P4 −1), dazu je −1 bei Bewertung und Bilanz wegen weiter fehlendem Cashflow-Ausblick. Die These ‚Drohnen-Gewinner‘ stufe ich jetzt als widerlegt statt unbestätigt ein, weil drei Tier-2-Berichte übereinstimmend keine Kratos-Zuschläge zeigen. Meine Bewertungsannahmen fußen auf der Kratos-Prognose; der Konsens 2027 ist nicht geprüft, und die widersprüchliche Cashflow-Angabe bei TIKR zeigt, wie fehleranfällig Sekundärquellen sind."
+}

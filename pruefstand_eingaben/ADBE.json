@@ -1,0 +1,293 @@
+{
+ "symbol": "ADBE",
+ "risikoklasse": "qualitaet",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht kaufen, obwohl Adobe nur das 7,5-Fache des erwarteten Gewinns kostet: Der Kurs liegt 13 % unter der fallenden 200-Tage-Linie, Analysten senken ihre Ziele, und für 2027 sagt Adobe kaum noch Wachstum voraus. Die leichte Erholung seit dem 15.12. ist noch keine Wende; die nächsten Zahlen kommen voraussichtlich Mitte März.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 209,30 $, 13,0 % unter der fallenden 200-Tage-Linie (240,44 $, Steigung −1,8 %) und 9,3 % unter der 50-Tage-Linie (230,80 $). Die 50-Tage-Linie liegt unter der 200-Tage-Linie. Die Tagestiefs fielen bis zum 15.12. (217,71 → 204,02 → 198,12 $), die Wochentiefs ebenso. Seit dem Tief +5,6 %, mit einem ersten etwas höheren Tagestief von 202,61 $ am 21.12. Das ist ein schwaches, unbestätigtes Stabilisierungszeichen, die Basis sieht noch kein höheres Tief. Über 3 Monate −11 %, leicht besser als der Tech-Sektor im Dashboard (+1,3 Punkte). Die Jahresschwankung (37 %) liegt unter dem Jahresmittel (45 %).",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "Forward-KGV 7,5 (Dashboard) gegenüber 21,9 im Tech-Median. Auf das Firmenziel für GJ 2027 (bereinigter Gewinn je Aktie 28,00–28,20 $, über dem Konsens von 27,60 $) sind es rund 7,4. Der Fünfjahresschnitt lag laut TIKR bei 22,6. Der erwartete operative Cashflow von rund 11 Mrd. $ entspricht etwa 13 % des Börsenwerts (81,5 Mrd. $, eigene Rechnung). Ausgewiesen (GAAP) liegt der Gewinn je Aktie bei 21,25–21,45 $, das KGV also bei rund 9,8. Abzug: Der Gewinnanstieg von rund 15 % kommt vor allem aus Rückkäufen (rund 365 Mio. Aktien nach rund 399 Mio.). Das Umsatzwachstum liegt ohne die 53. Woche nur bei etwa 3 %, die Kreativsparte stagniert. Ein niedriges KGV bei stockendem Wachstum kann eine Wertfalle sein.",
+   "quellen": [
+    "data/aktien.json",
+    "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+    "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "max": 20,
+   "begruendung": "GJ 2026 (bis 27.11., Pressemitteilung): Umsatz 26,64 Mrd. $ (+12 %), Gewinn je Aktie GAAP 18,27 $ und bereinigt 24,52 $, operativer Cashflow 10,45 Mrd. $, 34,2 Mio. Aktien zurückgekauft. Barmittel und kurzfristige Anlagen 5,95 Mrd. $ bei 6,09 Mrd. $ Schulden, also netto praktisch schuldenfrei. Leistungsverpflichtungen (vertraglich gesicherter künftiger Umsatz, RPO) 23,4 Mrd. $. Abzug: Das Ziel für das Wachstum der wiederkehrenden Abo-Umsätze (ARR) im GJ 2027 liegt bei etwa 3 % nach 9,5 %. Der kurzfristige Vertragsbestand wächst nur 5 %, Unternehmenskunden schließen kürzere Verträge. Die Bruttomarge sinkt durch KI-Rechenkosten, KI-Umsatz macht nur rund 3 % aus. Seit 1.12. gibt es einen neuen CEO (Chakravarthy) und einen Interims-Finanzchef.",
+   "quellen": [
+    "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+    "https://saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come",
+    "https://cryptobriefing.com/adobe-stock-third-straight-losing-year/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "max": 10,
+   "begruendung": "Nach den Zahlen vom 9.12. kam eine Welle von Kurszielsenkungen: Bernstein stufte ab (Outperform auf Market Perform, Ziel 373 → 215 $), Citi auf 183 $ (Verkaufen), Wells Fargo auf 180 $ (Untergewichten), Stifel auf 200 $, BMO und Mizuho je auf 220 $, Phillip Securities am 15.12. auf Reduzieren (175 $). Konsens laut MarketBeat „Halten“ (6 Kaufen, 22 Halten, 6 Verkaufen), Durchschnittsziel 237 $. Die Umsatzschätzungen sinken (Ziel für 2027 rund 1 Mrd. $ unter dem früheren Konsens). Die Gewinnschätzung je Aktie steigt nur durch Rückkäufe, deshalb werte ich die Revisionen als negativ. Insider: Shantanu Narayen (bis 30.11. CEO, jetzt Executive Chair) verkaufte am 15.12. am Tief 56.223 Aktien für 11,2 Mio. $, rund 23 % seines Bestands. Ob nach festem Plan, ist nicht geprüft.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-adobe-nasdaq-adbe-stock-jumps-16-heres-why-2026-12-22/",
+    "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts",
+    "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-downgraded-by-phillip-securities-to-reduce-2026-12-15/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Softwarewerte leiden unter der Sorge, dass KI-Werkzeuge (Bildgeneratoren, Chat-Assistenten, Figma mit erwartet 42 % Wachstum) Lizenzen ersetzen. Adobe hat auf Freemium umgestellt und geplante Preiserhöhungen verschoben, das bremst den Umsatz kurzfristig. Kunden finden Software zunehmend über KI-Assistenten statt über die Suche, Adobe nennt das ausdrücklich als Grund für schwächeren Zulauf. Die Tech-Stimmung im Dashboard ist gemischt. Die 10-jährige US-Rendite liegt um 5 % und belastet Software-Bewertungen. Ein um 10 % stärkerer Euro kostet Euro-Anleger rund 10 % Rendite.",
+   "quellen": [
+    "https://saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come",
+    "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Die Zahlen und die ersten Abstufungen sind verarbeitet. Die Q1-Zahlen GJ 2027 kommen voraussichtlich Mitte März 2027 (Vorjahr 12.3.2026, Adobe bestätigt meist rund zehn Tage vorher), rund 53 Handelstage entfernt. Laufende Risiken ohne Termin: der neue CEO könnte Ziele oder Strategie ändern, ein Finanzchef ist noch nicht berufen, und eine Aktionärsklage wegen KI-Trainingsdaten läuft seit April 2026 (Schadenshöhe offen). Das Verfahren der US-Regierung wegen erschwerter Abo-Kündigungen ist per Vergleich erledigt (frühere Prüfung).",
+   "quellen": [
+    "https://www.cmelitegroup.com/knowledge-hub/adobe-earnings-date/",
+    "https://news.bloomberglaw.com/securities-law/adobe-investor-sues-board-over-ai-training-copyright-accusations",
+    "https://cryptobriefing.com/adobe-stock-third-straight-losing-year/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Die Jahreszahlen und Ziele habe ich aus der Pressemitteilung gelesen (Abdruck auf finviz; das SEC-Dokument war heute nicht abrufbar, wurde aber am 10.12. geprüft). Die Analystenreaktionen stammen aus zwei unabhängigen Portalen (MarketBeat, TIKR, Tier 3). Datencheck der Basis: ok, Kurs deckt sich mit verlauf.json und MarketBeat (205,89 $ am 22.12.). Lücken: aktueller Gewinn- und Umsatzkonsens GJ 2027 aus belastbarer Quelle, Leerverkaufsquote, verbleibende Rückkaufgenehmigung, Q1-Termin. Ein Portal nennt einen Gewinnkonsens von 22,88 $ für das laufende Jahr, vermutlich auf GAAP-Basis, das ist unklar. Die historie.json endet am 4.12., die Kurse danach stammen aus verlauf.json.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+    "https://www.marketbeat.com/instant-alerts/price-adobe-nasdaq-adbe-stock-jumps-16-heres-why-2026-12-22/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Adobe besitzt mit Photoshop, Acrobat/PDF und den Marketing-Programmen tief verankerte Standards mit hohen Wechselkosten bei Profis und Unternehmen. Dieser Burggraben wird aber schmaler: Generative KI senkt die Einstiegshürde für Gelegenheitsnutzer, Figma und Canva gewinnen Anteile, und das Neukundengeschäft schwächelt. Die Kapitalallokation ist aktionärsfreundlich (rund 8 % weniger Aktien pro Jahr), stützt aber den Gewinn je Aktie stärker als das Geschäft selbst. In fünf Jahren spricht für Adobe der hohe Cashflow, dagegen ein womöglich dauerhaft stagnierender Kernmarkt.",
+ "pre_mortem": [
+  "Das ARR-Wachstum fällt unter null, weil KI-Werkzeuge Gelegenheitsnutzer und Teams abwerben; der neue CEO senkt im März die Ziele, der Markt bewertet Adobe mit dem 6-Fachen des Gewinns",
+  "Die Bruttomarge sinkt durch KI-Rechenkosten stärker als angekündigt, gleichzeitig kürzt Adobe das Rückkaufprogramm, um in KI zu investieren",
+  "Urheberrechtsklagen gegen KI-Trainingsdaten weiten sich aus, und die Software-Branche wird insgesamt weiter abgewertet"
+ ],
+ "bull_bedingungen": [
+  "Die Q1-Zahlen zeigen ein stabiles ARR-Wachstum (mindestens 3 %) und eine Belebung bei Neukunden",
+  "Der KI-Umsatz wächst wie angekündigt auf über 850 Mio. $ und die Marge hält 45 %",
+  "Der Kurs steigt über die 50-Tage-Linie (rund 231 $) und bildet ein höheres Tief über 198 $"
+ ],
+ "gegenthese": "Adobe verdient rund 11 Mrd. $ Cashflow im Jahr, ist praktisch schuldenfrei und kauft jährlich rund 8 % der eigenen Aktien zurück. Bei einem KGV um 7 ist sehr viel Pessimismus eingepreist, schon eine Stabilisierung des Wachstums kann den Kurs deutlich heben. Der Insiderverkauf von Narayen fiel in seinen Wechsel zum Executive Chair und muss kein Warnsignal sein.",
+ "kill_kriterien": [
+  "Schlusskurs unter 190 $ (52-Wochen-Tief 190,12 $) → Abwärtstrend bestätigt",
+  "Zwei Schlusskurse über 231 $ (50-Tage-Linie) mit höherem Tief über 198 $ → fallendes Messer aufgehoben, Urteil neu prüfen",
+  "Senkung des EPS-Ziels 2027 (28,00–28,20 $) oder Kürzung der Rückkäufe bei den Q1-Zahlen (voraussichtlich Mitte März 2027)",
+  "Weitere Abgänge im Top-Management oder ein Strategiewechsel des neuen CEO mit höheren Investitionen"
+ ],
+ "bias_check": "Ankerwirkung: Gegen das alte Hoch (360 $) und das historische KGV von 22 wirkt die Aktie billig. Der Markt preist aber eine strukturelle Wachstumsschwäche ein, die ich nicht widerlegen kann. Umgekehrt droht der Herdeneffekt der Abstufungswelle: Die Analysten senkten ihre Ziele erst nach dem Kurssturz. Die kleine Erholung seit dem 15.12. (+5,6 %) war ohne Firmennachricht und ist kein Beleg für eine Wende.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Q1 GJ 2027 (geschätzt)",
+  "titel": "Adobe: Zahlen zum 1. Quartal GJ 2027 (Termin geschätzt nach dem Vorjahrestermin 12.3.2026; Adobe bestätigt üblicherweise etwa zehn Tage vorher)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 169.0,
+   "annahmen": {
+    "umsatz": "+1 bis 2 % ohne 53. Woche, ARR stagniert",
+    "eps": 26.0,
+    "marge": "bereinigter Gewinn je Aktie 26,00 $ (Ziel 2027 verfehlt, Marge unter 44 %)",
+    "multiple": "KGV 6,5",
+    "nettoschulden": "praktisch null (6,09 Mrd. $ Schulden, 5,95 Mrd. $ Barmittel/Anlagen)",
+    "aktien_mio": 365,
+    "verwaesserung": "keine; Rückkäufe vermindern die Aktienzahl",
+    "rechnung": "26,00 × 6,5 = 169 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Neuer CEO senkt die Ziele, ARR schrumpft, Software-Abverkauf hält an.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 225.0,
+   "annahmen": {
+    "umsatz": "+3 % ohne 53. Woche (Firmenziel)",
+    "eps": 28.1,
+    "marge": "bereinigter Gewinn je Aktie 28,10 $ (Mitte des Firmenziels), operative Marge rund 45 %",
+    "multiple": "KGV 8",
+    "nettoschulden": "praktisch null",
+    "aktien_mio": 365,
+    "verwaesserung": "keine",
+    "rechnung": "28,10 × 8 ≈ 225 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Adobe erfüllt das schwache Ziel, Rückkäufe laufen weiter, die Bewertung erholt sich nur leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 333.5,
+   "annahmen": {
+    "umsatz": "+5 % ohne 53. Woche, ARR-Wachstum zieht wieder an",
+    "eps": 29.0,
+    "marge": "bereinigter Gewinn je Aktie 29,00 $",
+    "multiple": "KGV 11,5 (immer noch die Hälfte des Fünfjahresschnitts)",
+    "nettoschulden": "praktisch null",
+    "aktien_mio": 360,
+    "verwaesserung": "keine",
+    "rechnung": "29,00 × 11,5 = 333,5 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "KI-Produkte bringen sichtbaren Zusatzumsatz, Neukundengeschäft erholt sich, Software wird wieder höher bewertet.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Auf Xetra, Tradegate und L&S in Euro handelbar; Spread typischerweise unter 0,1–0,2 % (Erfahrungswert, nicht einzeln geprüft). Am besten zu US-Handelszeiten (15:30–22:00) ordern.",
+ "erwartete_haltedauer": "9–12 Monate (Schätzung); die Bewertung braucht Belege für stabiles Wachstum, frühestens mit den März-Zahlen",
+ "dividende": null,
+ "datenluecken": [
+  "Termin der Q1-Zahlen nicht bestätigt (Schätzung Mitte März 2027)",
+  "Aktueller Gewinn- und Umsatzkonsens GJ 2027 nur aus Portalen; ein Portal nennt 22,88 $ (Basis unklar)",
+  "Leerverkaufsquote nicht geprüft",
+  "Verbleibende Rückkaufgenehmigung nicht geprüft",
+  "Ob Narayens Verkauf vom 15.12. nach festem Plan (10b5-1) erfolgte, nicht geprüft",
+  "Stand der Aktionärsklage wegen KI-Trainingsdaten offen",
+  "SEC-Dokument (8-K) heute nicht abrufbar; Zahlen aus dem Pressetext und der Prüfung vom 10.12.",
+  "historie.json endet am 4.12.2026; Kurse danach nur aus verlauf.json"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+   "titel": "Adobe-Pressemitteilung: GJ 2026 mit Rekordumsatz und -Cashflow (Abdruck, 9.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 26,64 Mrd. $ (+12 %), operativer Cashflow 10,45 Mrd. $, 34,2 Mio. Aktien zurückgekauft; Ziel GJ 2027: Umsatz 27,9–28,1 Mrd. $, bereinigter Gewinn je Aktie 28,00–28,20 $, ARR-Wachstum rund 3 %.",
+   "gegenargument": "Die Ziele sind Firmenaussagen des alten Managements; der neue CEO könnte sie anpassen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+   "titel": "Adobe 8-K Exhibit 99.1 Q4 GJ 2026 (Prüfung vom 10.12., heute nicht abrufbar)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt die Jahreszahlen und Ziele; das Umsatzziel enthält rund 520 Mio. $ aus einer 53. Woche.",
+   "gegenargument": "Seit über zwei Wochen bekannt."
+  },
+  {
+   "url": "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts",
+   "titel": "TIKR: Bernstein stuft ab, Aktie ohne Kurstreiber (10./15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bernstein senkt auf Market Perform und 215 $; das Forward-KGV von 7,8 liegt weit unter dem Fünfjahresschnitt von 22,6; der Gewinnzuwachs stammt vor allem aus Rückkäufen.",
+   "gegenargument": "Eine Abstufung nach einem Kurssturz von 40 % kommt spät; die Bewertung ist bereits sehr niedrig."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-adobe-nasdaq-adbe-stock-jumps-16-heres-why-2026-12-22/",
+   "titel": "MarketBeat: Adobe steigt um 1,6 % (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurszielsenkungen von Stifel, Citi, BMO, Wells Fargo und Mizuho; Konsens Halten mit 237 $; Narayen verkaufte am 15.12. Aktien für 11,2 Mio. $.",
+   "gegenargument": "Automatisch erzeugt; der Kursanstieg wird nicht erklärt, das Volumen lag 32 % unter dem Durchschnitt."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-adobe-nasdaq-adbe-downgraded-by-phillip-securities-to-reduce-2026-12-15/",
+   "titel": "MarketBeat: Phillip Securities stuft Adobe auf Reduzieren ab (15.12.2026, frühere Prüfung)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Phillip senkt auf Reduzieren mit Ziel 175 $; Konsens Reduzieren/Halten, Durchschnittsziel um 238 $.",
+   "gegenargument": "Einzelne kleinere Bank; der Kurs hat seither nicht weiter nachgegeben."
+  },
+  {
+   "url": "https://saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come",
+   "titel": "SaaStr: Adobe wächst nächstes Jahr kaum noch (10.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kreativsparte stagniert, KI-Umsatz nur rund 3 %, Neukunden kommen zunehmend über KI-Assistenten, Freemium-Umstellung und verschobene Preiserhöhungen bremsen.",
+   "gegenargument": "Meinungsbeitrag eines Branchenbloggers; die Zahlen stammen von Adobe, die Schlussfolgerung „SaaSpocalypse“ ist zugespitzt."
+  },
+  {
+   "url": "https://cryptobriefing.com/adobe-stock-third-straight-losing-year/",
+   "titel": "Crypto Briefing: Adobe vor drittem Verlustjahr (8.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Aktie 2026 rund −38 %, drittes Verlustjahr; seit 1.12. ist Anil Chakravarthy CEO, Narayen Executive Chair.",
+   "gegenargument": "Krypto-Nachrichtenseite ohne eigene Recherche; der CEO-Wechsel wurde nur hier geprüft und dient nur als Kontext."
+  },
+  {
+   "url": "https://www.cmelitegroup.com/knowledge-hub/adobe-earnings-date/",
+   "titel": "CM Elite Group: Adobe-Zahlentermin (Stand 16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Nächster Termin nicht bestätigt, geschätzt Mitte März 2027 nach dem Vorjahrestermin 12.3.2026.",
+   "gegenargument": "Broker-Werbeseite; Termin ist ausdrücklich nur geschätzt."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/securities-law/adobe-investor-sues-board-over-ai-training-copyright-accusations",
+   "titel": "Bloomberg Law: Aktionär verklagt Adobe-Vorstand wegen KI-Trainingsdaten (27.4.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Ein Pensionsfonds wirft dem Management vor, ein KI-Modell mit raubkopierten Texten trainiert zu haben; Schadenshöhe offen.",
+   "gegenargument": "Aktionärsklagen dieser Art enden oft mit kleinen Vergleichen; seit April keine Eskalation bekannt."
+  }
+ ],
+ "negativ_suche": [
+  "Adobe fiscal 2027 guidance ARR 3% analysts downgrade AI disruption (25.12.; Abstufungswelle nach 9.12.: Bernstein, Phillip; Zielsenkungen Citi 183 $ Verkaufen, Wells Fargo 180 $ Untergewichten, Stifel, BMO, Mizuho)",
+  "Adobe lawsuit OR investigation OR class action OR short seller December 2026 (25.12.; Aktionärsklage wegen KI-Trainingsdaten seit April 2026, kein Short-Seller-Bericht gefunden; FTC-Verfahren zu Abo-Kündigungen per Vergleich erledigt)",
+  "Adobe stock news December 22 2026 (25.12.; Insiderverkauf Narayen 11,2 Mio. $ am 15.12.; CEO-Wechsel zum 1.12.)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Score steigt leicht (52 auf 53), weil die Erholung seit dem 15.12. und die bestätigten Zahlen etwas mehr Halt geben. Das Urteil bleibt aber „widersprochen“, weil ich die Revisionen als negativ einstufe: Umsatzschätzungen und Kursziele fallen, die Gewinnschätzung steigt nur durch Rückkäufe. Damit greift das K.-o.-Kriterium „Fallendes Messer“. Mit „gemischt“ wäre das Urteil eingeschränkt; die Einstufung ist also ein Ermessensurteil an der Grenze. Den CEO-Wechsel habe ich nur in einer Tier-4-Quelle gefunden. Die Bewertung ist verlockend, deshalb habe ich besonders auf eine mögliche Wertfalle geachtet."
+}

@@ -1,0 +1,293 @@
+{
+ "symbol": "ZBRA",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Günstig bewertet, aber noch kein Kauf: Zebra steht 10 % über der steigenden 200-Tage-Linie, doch steigende Speicherchip-Preise drücken die Marge bis Mitte 2027, und erst die Zahlen mit dem Jahresausblick (voraussichtlich Mitte Februar) zeigen, ob die Preiserhöhungen wirken.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 325,92 $, 10,3 % über der steigenden 200-Tage-Linie (295,55 $, Steigung +2,7 %; eigene Näherung 293,02 $), aber 3 % unter der 50-Tage-Linie (336,02 $), die noch über der 200-Tage-Linie liegt. Nach dem Kursrutsch vom 4.11. (−10 %) bildete sich ein Doppelboden bei rund 301,5 $ (20.11. und 15.12.), danach ein höheres Tagestief (322,39 $ am 22.12.). 3 Monate −11,9 % (5 Punkte schwächer als der Sektor), 6 Monate +38,1 % (47 Punkte besser). Schwankung 37,7 % unter dem 1-Jahres-Mittel (47 %), also beruhigend. Seit dem Hoch (392,78 $) ist der kurzfristige Trend aber abwärts.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://www.ibtimes.com.au/zebra-technologies-shares-fall-shrinking-margins-1877872"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "Die Lücke zwischen KGV 26,5 (ausgewiesener Gewinn 12,29 $) und Forward-KGV 15,1 (Dashboard) ist erklärbar, aber nicht ganz harmlos: Zebra rechnet im bereinigten Gewinn (Prognose 2026: 21,20 $ je Aktie) Abschreibungen auf zugekaufte Firmen (allein 111 Mio. $ in neun Monaten), Übernahme- und Umbaukosten sowie Aktienvergütung heraus; im Q3 lagen ausgewiesen 3,43 $ und bereinigt 4,95 $ je Aktie auseinander. Abschreibungen auf Zukäufe sind kein laufender Geldabfluss, Aktienvergütung aber schon. Gegenprobe über den Cashflow: freier Cashflow 2026 mindestens 1 Mrd. $ = rund 6,5 % des Börsenwerts (15,35 Mrd. $) – das stützt die niedrige Bewertung. Das implizite Gewinnwachstum (Forward-EPS rund 21,6 $ gegenüber 21,20 $ für 2026, eigene Rechnung) ist fast null: Der Markt erwartet wegen der Speicherkosten 2027 kaum Gewinnzuwachs. Sektor-Median 25,9 – Zebra ist deutlich günstiger, aber zyklischer (Handel, Logistik).",
+   "quellen": [
+    "data/aktien.json",
+    "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069148/zbraex99120261003.htm",
+    "https://www.webull.com/news/15861329493531648"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "max": 20,
+   "begruendung": "Q3 2026 (8-K): Umsatz 1,61 Mrd. $ (+22 %, organisch +11 %, Rest durch Zukauf Elo Touch), Bruttomarge 45,7 % (Vorjahr 48,0 %) wegen teurer Speicherchips, bereinigte EBITDA-Marge 21,6 %. Verschuldung nach Übernahmen: Schulden 2,58 Mrd. $, Cash 0,18 Mrd. $ → Nettoverschuldung rund 2,4 Mrd. $, grob 1,6-mal EBITDA 2026 (Schätzung aus 6,31 Mrd. $ Umsatz × 23,5 % Marge, inklusive Zollrückerstattung). Ein Fälligkeitsrisiko gab es: 2,06 Mrd. $ waren bis Mai 2027 fällig (10-Q); das ist mit der neuen Kreditlinie über 3,5 Mrd. $ bis November 2031 (abgeschlossen 20.11.2026) gelöst, der Zins hängt an einer Verschuldung unter 1,5-mal. Aktienrückkäufe 643 Mio. $ in neun Monaten, Aktienzahl rund 47,1 Mio. und sinkend – keine Verwässerung. Schwäche: Marge sinkt; das Management nennt die Q4-Marge (rund 22 %) als Ausgangsbasis für 2027, also rund 1,5 Punkte unter 2026.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069148/zbraex99120261003.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069444/zbra-20261003.htm",
+    "https://www.morningstar.com/news/business-wire/20261124424020/zebra-technologies-completes-debt-refinancing",
+    "https://www.webull.com/news/15861388480977920"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Gemischt bis leicht negativ. Q3 schlug die Erwartungen (bereinigt 4,95 $), die Jahresprognose stieg auf 21,20 $ je Aktie (Konsens 20,89 $) und 6,31 Mrd. $ Umsatz. Aber: Q4-Prognose (5,00–5,40 $) in der Mitte knapp unter Konsens (5,21 $), die Belastung durch Speicherchips stieg auf rund 145 Mio. $ im Jahr (August: 120 Mio. $), Preiserhöhungen deckten im Q3 nur die Hälfte; Speicherpreise steigen laut Finanzchef bis Mitte 2027. Aktie fiel am 4.11. um rund 10 %. Analysten laut IBTimes überwiegend positiv, keine Verkaufsempfehlung; aktuelle Kursziele und Schätzungsrevisionen konnte ich nicht belastbar ermitteln.",
+   "quellen": [
+    "https://www.webull.com/news/15861329493531648",
+    "https://www.webull.com/news/15861388480977920",
+    "https://www.ibtimes.com.au/zebra-technologies-shares-fall-shrinking-margins-1877872",
+    "https://stockstory.org/us/stocks/nasdaq/zbra/news/earnings-call/zbra-q3-deep-dive-memory-costs-and-ai-investments-shape-outlook-amid-strong-demand"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Zebra hängt an Investitionen von Handel, Logistik und Gesundheitswesen in mobile Computer, Scanner und Drucker – ein Erneuerungszyklus, der 2026 kräftig lief. Hauptrisiko 2027: Speicherchips werden durch den KI-Rechenzentrumsboom knapp und teuer; das trifft Zebras Gerätemargen direkt (IBTimes, Benzinga). Dazu Zölle (Fertigung in Asien) und hohe US-Zinsen, die Kunden-Budgets bremsen können. Dashboard-Sektorstimmung (humanoide Roboter) wenig relevant. Euro-Anleger: ein um 10 % stärkerer Euro kostet rund 10 % Rendite.",
+   "quellen": [
+    "https://www.ibtimes.com.au/zebra-technologies-shares-fall-shrinking-margins-1877872",
+    "https://www.webull.com/news/15861329493531648",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Nächste Zahlen (Q4 und Gesamtjahr 2026) mit dem ersten Ausblick für 2027 – von Zebra noch nicht angekündigt; Vorjahr Donnerstag 12.2.2026. Geschätzt: Donnerstag 11.2.2027, rund 32 Handelstage entfernt. Der Ausblick 2027 (Marge, Speicherkosten, Preiseffekte) ist das entscheidende Ereignis; die letzte Zahlenvorlage kostete rund 10 % (vorbörslich bis −17 %).",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260212723597/en/Zebra-Technologies-Announces-Fourth-Quarter-and-Full-Year-2025-Results",
+    "https://www.ibtimes.com.au/zebra-technologies-shares-fall-shrinking-margins-1877872",
+    "https://www.webull.com/news/15861388480977920"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Kernzahlen aus 8-K, 10-Q und Refinanzierungsmeldung (Tier 1), Kurs und 200-Tage-Linie konsistent (Datencheck ok). Lücken: Konsens 2027, Schätzungsrevisionen, Kursziele und Leerverkaufsquote nicht belastbar verfügbar (stockanalysis nicht abrufbar, Investing-Analyse vom Mai 2026 veraltet und widersprüchlich). Die Speicherkosten-Angaben stammen aus Tier-3/4-Berichten über die Telefonkonferenz, nicht aus dem Transkript.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069148/zbraex99120261003.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069444/zbra-20261003.htm",
+    "https://www.morningstar.com/news/business-wire/20261124424020/zebra-technologies-completes-debt-refinancing",
+    "data/_pruefstand_basis.json",
+    "https://uk.investing.com/news/-4696722"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Zebra ist Marktführer bei robusten mobilen Computern, Barcode-Scannern und Etikettendruckern für Lager, Handel und Krankenhäuser; eingespielte Software und Gerätebestände sorgen für Wechselkosten, aber Geräte bleiben Hardware mit Erneuerungszyklen. Zukäufe (Elo Touch, Photoneo, Lagerrobotik) sollen den Schritt zur Automatisierung bringen – mit bisher gemischtem Erfolg im Robotik-Bereich. Risiko auf fünf Jahre: Smartphones mit Scanner-Apps und günstige asiatische Anbieter drücken Preise; Speicherchip-Engpässe zeigen die Abhängigkeit von Zulieferern. Kapitalallokation: Rückkäufe und Zukäufe auf Pump, aber Verschuldung moderat.",
+ "pre_mortem": [
+  "Speicherpreise steigen 2027 länger und stärker als erwartet, Preiserhöhungen kosten Absatz; der Gewinn 2027 fällt um 10–15 % und die Aktie fällt auf das Niveau vom Frühjahr 2026 (rund 200–230 $)",
+  "Handel und Logistik kürzen ihre Investitionen nach dem starken Erneuerungsjahr 2026, organisches Wachstum fällt auf null",
+  "Integration der Zukäufe enttäuscht, Abschreibungen auf Firmenwerte, Verschuldung steigt über 2,5-mal"
+ ],
+ "bull_bedingungen": [
+  "Preiserhöhungen (rund 15 % auf mobile Computer ab Oktober) gleichen die Speicherkosten bis Mitte 2027 aus, Marge stabilisiert sich bei 22 % oder darüber",
+  "Ausblick 2027 im Februar mit organischem Wachstum im mittleren einstelligen Bereich",
+  "Markt bewertet Zebra wieder mit 18-mal bereinigtem Gewinn statt 15-mal"
+ ],
+ "gegenthese": "Mit 15-mal bereinigtem Gewinn und über 6 % freier Cashflow-Rendite ist Zebra einer der günstigsten Werte im Sektor, die Nachfrage ist laut Management sehr stark und das Finanzierungsrisiko ist durch die Refinanzierung beseitigt. Speicherpreise sind ein vorübergehendes Problem, das ab der zweiten Jahreshälfte 2027 nachlassen soll – wer jetzt kauft, kauft den Tiefpunkt der Marge.",
+ "kill_kriterien": [
+  "Schlusskurs unter 300 $ (Doppelboden bei rund 301,5 $ und 200-Tage-Linie bei 295,55 $) → Trend gebrochen, Urteil Richtung widersprochen",
+  "Ausblick 2027 (voraussichtlich Mitte Februar) mit bereinigtem Gewinn je Aktie unter 20 $ oder EBITDA-Marge unter 21 %",
+  "positiv: Schlusskurs über 336 $ (50-Tage-Linie) und Ausblick, der die Marge stabil zeigt → Einstieg neu prüfen"
+ ],
+ "bias_check": "Gefahr der Value-Falle: Das niedrige Forward-KGV wirkt verlockend, beruht aber auf bereinigten Gewinnen und einem Jahr, in dem die Margen gerade sinken. Umgekehrt nicht von der 6-Monats-Rally (+38 %) blenden lassen; der Kurs liegt schon 17 % unter dem Hoch.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026",
+  "titel": "Zebra Technologies: Zahlen zum 4. Quartal und Gesamtjahr 2026 mit Ausblick 2027 (Termin noch nicht bestätigt; geschätzt aus dem Vorjahr 12.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 216.0,
+   "annahmen": {
+    "eps": 18.0,
+    "eps_hinweis": "bereinigter Gewinn je Aktie der folgenden 12 Monate Ende 2027 von 18 $ statt 21,20 $ im Jahr 2026 (Speicherkosten, schwächere Nachfrage)",
+    "umsatz": "organisch −2 bis +1 %",
+    "multiple": "KGV 12 (bereinigt; Niveau vom Frühjahr 2026, Schätzung)",
+    "nettoschulden": "rund 2,4 Mrd. $, im KGV enthalten",
+    "aktien_mio": 47,
+    "verwaesserung": "keine",
+    "rechnung": "18,0 × 12 = 216 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Speicherpreise bleiben hoch, Kunden zögern bei Neuanschaffungen, Ausblick 2027 enttäuscht.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 348.75,
+   "annahmen": {
+    "eps": 22.5,
+    "eps_hinweis": "leichtes Wachstum gegenüber 2026 (21,20 $) dank Preiserhöhungen und Rückkäufen",
+    "umsatz": "organisch +3 bis +5 %",
+    "multiple": "KGV 15,5 (bereinigt, etwa heute)",
+    "nettoschulden": "rund 2,2 Mrd. $, im KGV enthalten",
+    "aktien_mio": 46.5,
+    "verwaesserung": "keine; Rückkäufe senken die Aktienzahl",
+    "rechnung": "22,5 × 15,5 = 348,75 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Preiserhöhungen wirken, Margendruck lässt ab Mitte 2027 nach, Wachstum normalisiert sich.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 450.0,
+   "annahmen": {
+    "eps": 25.0,
+    "eps_hinweis": "Marge erholt sich Richtung 24 %, Elo und Automatisierung wachsen",
+    "umsatz": "organisch +7 bis +9 %",
+    "multiple": "KGV 18 (bereinigt)",
+    "nettoschulden": "rund 2,0 Mrd. $, im KGV enthalten",
+    "aktien_mio": 46,
+    "verwaesserung": "keine",
+    "rechnung": "25,0 × 18 = 450 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Speicherpreise fallen schneller, Erneuerungszyklus hält an, Markt bewertet Zebra wieder als Qualitätswachstum.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "In Deutschland über Tradegate und Lang & Schwarz in Euro handelbar (nicht einzeln geprüft); Spread als Mid Cap eher 0,3–0,6 % (Erfahrungswert). Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "9–15 Monate (Schätzung); Richtung entscheidet der Ausblick 2027 im Februar",
+ "dividende": null,
+ "datenluecken": [
+  "Zahlentermin Q4 2026 nicht bestätigt (Schätzung 11.2.2027)",
+  "Konsens für 2027, Schätzungsrevisionen und aktuelle Kursziele nicht belastbar verfügbar (stockanalysis nicht abrufbar)",
+  "Aktuelle Netto-Verschuldungskennzahl nicht veröffentlicht; 1,6-mal ist eigene Schätzung",
+  "Leerverkaufsquote, Insidergeschäfte und Höhe der Aktienvergütung nicht geprüft",
+  "Speicherkosten- und Margenaussagen nur aus Berichten über die Telefonkonferenz, Transkript nicht gelesen"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069148/zbraex99120261003.htm",
+   "titel": "Zebra 8-K: Ergebnis Q3 2026 (3.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,61 Mrd. $ (+22 %, organisch +11 %), Bruttomarge 45,7 % wegen Speicherkosten, bereinigt 4,95 $ je Aktie (ausgewiesen 3,43 $); Q4-Prognose 5,00–5,40 $, freier Cashflow 2026 mindestens 1 Mrd. $.",
+   "gegenargument": "Bereinigte Zahlen lassen Abschreibungen und Aktienvergütung weg; Prognose ist eine Unternehmensaussage."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000877212/000162828026069444/zbra-20261003.htm",
+   "titel": "Zebra 10-Q, Quartal bis 3.10.2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schulden 2,58 Mrd. $ (Term Loan 1,51 Mrd., Anleihe 0,5 Mrd. zu 6,5 %, Kreditlinie 0,45 Mrd., Forderungsfinanzierung 0,12 Mrd.); 2,06 Mrd. $ bis Mai 2027 fällig; 47,09 Mio. Aktien am 27.10.",
+   "gegenargument": "Stand vor der Refinanzierung im November; nur bis Seite ~100.000 Zeichen gelesen (Rechtsstreitigkeiten nicht geprüft)."
+  },
+  {
+   "url": "https://www.morningstar.com/news/business-wire/20261124424020/zebra-technologies-completes-debt-refinancing",
+   "titel": "Business Wire: Zebra schließt Refinanzierung ab (24.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Neue besicherte Kreditlinie über 3,5 Mrd. $ (1,75 Mrd. revolvierend, 1,75 Mrd. Term Loans) bis November 2031 ersetzt die im Mai 2027 fällige Linie.",
+   "gegenargument": "Mehr Kreditrahmen ermöglicht auch weitere schuldenfinanzierte Zukäufe."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260212723597/en/Zebra-Technologies-Announces-Fourth-Quarter-and-Full-Year-2025-Results",
+   "titel": "Business Wire: Zebra Ergebnis Q4 2025 (12.2.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahrestermin der Jahreszahlen am 12.2.2026; Grundlage der Terminschätzung.",
+   "gegenargument": "Termin 2027 nicht bestätigt."
+  },
+  {
+   "url": "https://www.webull.com/news/15861329493531648",
+   "titel": "Benzinga/Webull: Zebra warnt, Speicherpreise steigen bis 2027 (3.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Prognose 2026 auf 21,20 $ je Aktie (Konsens 20,89 $) und 6,31 Mrd. $ Umsatz; Speicherpreise steigen laut Finanzchef bis zur Mitte 2027, danach Entspannung erwartet.",
+   "gegenargument": "Die Entspannung ab Mitte 2027 ist eine Hoffnung des Managements, keine Gewissheit."
+  },
+  {
+   "url": "https://www.webull.com/news/15861388480977920",
+   "titel": "Motley Fool/Webull: Rekordquartal mit Margenwarnung für 2027 (3.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Speicherbelastung 2026 rund 145 Mio. $ (August 120 Mio.), Preiserhöhungen deckten im Q3 nur die Hälfte; Q4-Marge rund 22 % als Basis für 2027; Preise für mobile Computer im Oktober um rund 15 % erhöht.",
+   "gegenargument": "Tier-4-Quelle, Angaben aber mit der Benzinga-Meldung und dem 8-K konsistent."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/zebra-technologies-shares-fall-shrinking-margins-1877872",
+   "titel": "IBTimes: Zebra fällt 10 % wegen schrumpfender Margen (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs fiel von 361,13 auf 325,04 $; Q4-Prognosemitte 5,20 $ knapp unter Konsens 5,21 $; Analysten überwiegend positiv, keine Verkaufsempfehlung.",
+   "gegenargument": "Keine konkreten Analysten genannt; Meinungslage kann sich seither geändert haben."
+  },
+  {
+   "url": "https://stockstory.org/us/stocks/nasdaq/zbra/news/earnings-call/zbra-q3-deep-dive-memory-costs-and-ai-investments-shape-outlook-amid-strong-demand",
+   "titel": "StockStory: Zebra Q3 Deep Dive (November 2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Zebra hat fünf neue Speicherlieferanten qualifiziert und erwartet die Wirkung der Preiserhöhungen vor allem im kommenden Jahr.",
+   "gegenargument": "Nur Warnsignal; Aussage des Managements, nicht überprüfbar."
+  },
+  {
+   "url": "https://uk.investing.com/news/-4696722",
+   "titel": "Investing.com: Zebra SWOT – Speicherinflation (24.5.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Speicherkosten wurden schon im Frühjahr 2026 als Margenrisiko gesehen; Kursziele damals 267–400 $.",
+   "gegenargument": "Veraltet und mit widersprüchlichen Schätzungen; nur als Hintergrund."
+  }
+ ],
+ "negativ_suche": [
+  "Zebra Technologies stock November 2026 memory costs analyst downgrade (26.12.; Kursrutsch −10 % am 4.11., Speicherbelastung 145 Mio. $, Margenbasis 2027 rund 22 %)",
+  "Zebra Technologies short interest OR lawsuit OR downgrade 2026 (26.12.; keine Klage, keine konkrete Herabstufung, keine Leerverkäufer-Studie gefunden; Leerverkaufsquote nicht ermittelbar)",
+  "Zebra 10-Q Schuldenfälligkeiten (26.12.; 2,06 Mrd. $ bis Mai 2027 fällig – durch Refinanzierung vom 20.11.2026 bis 2031 gelöst)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste Prüfung des Werts. Die Erklärung der KGV-Lücke (15 vs. 26) ist belegt, die Höhe der einzelnen Bereinigungsposten (Aktienvergütung, Integrationskosten) habe ich aber nicht aufgeschlüsselt. Konsens und Revisionen für 2027 fehlen; deshalb ist der Revisionspunkt eher vorsichtig. Das Bewertungsurteil ist günstig, der Score bleibt wegen Margendruck, schwacher Kurzfrist-Technik und Ereignis im Februar unter 70."
+}

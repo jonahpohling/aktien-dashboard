@@ -1,26 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-24",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "USA: Unterschrift von Präsident Trump unter das Chip-Exportgesetz (Export Controls Modernization Act) erwartet",
-   "symbol": "NVDA",
-   "hinweis": "Voraussichtlich; nach dem Beschluss im Kongress (Repräsentantenhaus 331:0) stand die Unterschrift am 23.12. noch aus und belastete Chipwerte.",
-   "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
-   "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-  },
-  {
-   "datum": "2026-12-24",
-   "zeit": "19:00",
-   "typ": "Markt",
-   "titel": "US-Börsen schließen früher; am 25.12. geschlossen",
-   "symbol": "",
-   "hinweis": "Verkürzter Handel vor Weihnachten (Schluss 13:00 Uhr New York); dünner Handel kann Kurse stärker schwanken lassen.",
-   "quelle_titel": "Investing.com: Stocks to watch in the week ahead, December 21–25, 2026",
-   "quelle_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170"
-  },
-  {
    "datum": "2026-12-27",
    "zeit": "",
    "typ": "Politik",
@@ -191,6 +171,16 @@
    "quelle_url": "https://www.businesswire.com/news/home/20261216572140/en/Johnson-Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results"
   },
   {
+   "datum": "2027-01-26",
+   "zeit": "vor US-Börsenöffnung",
+   "typ": "Quartalszahlen",
+   "titel": "Northrop Grumman: Zahlen zum 4. Quartal und Gesamtjahr 2026",
+   "symbol": "NOC",
+   "hinweis": "Vom Unternehmen angekündigt; Telefonkonferenz um 15:30 Uhr deutscher Zeit",
+   "quelle_titel": "Northrop Grumman Announces Date for Fourth Quarter and Full Year 2026 Financial Results",
+   "quelle_url": "https://investingnews.com/northrop-grumman-announces-date-for-fourth-quarter-and-full-year-2026-financial-results-and-webcast/"
+  },
+  {
    "datum": "2027-01-27",
    "zeit": "",
    "typ": "Quartalszahlen",
@@ -209,12 +199,22 @@
    "hinweis": "Nach zwei Zinserhöhungen seit September und einer Kern-PCE-Inflation von 3,4 % (höchster Wert seit November 2023) rechnet der Markt mit einer weiteren Erhöhung.",
    "quelle_titel": "Yahoo Finance: Stock market today, 23.12.2026",
    "quelle_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "datum": "2027-01-27",
+   "zeit": "22:30",
+   "typ": "Quartalszahlen",
+   "titel": "Intuitive Surgical: Zahlen zum 4. Quartal 2026",
+   "symbol": "ISRG",
+   "hinweis": "Telefonkonferenz laut Investor-Relations-Seite um 22:30 Uhr deutscher Zeit (nach US-Börsenschluss)",
+   "quelle_titel": "Intuitive: Q4 2026 Earnings Conference Call",
+   "quelle_url": "https://investor.intuitivesurgical.com/events/event-details/q4-2026-intuitive-earnings-conference-call-0"
   }
  ],
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "25.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "26.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

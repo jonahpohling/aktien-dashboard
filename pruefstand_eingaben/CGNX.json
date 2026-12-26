@@ -1,0 +1,283 @@
+{
+ "symbol": "CGNX",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur kleine Position oder abwarten: Cognex ist hochprofitabel und schuldenfrei, die Aktie liegt aber 16 % unter einer leicht fallenden 200-Tage-Linie und unter der 50-Tage-Linie, mit rund 25-fachem Gewinn 2027 nicht billig – erste Stabilisierung (höhere Tagestiefs) ist da, die Zahlen kommen voraussichtlich Mitte Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 48,78 $, 16,2 % unter der leicht fallenden 200-Tage-Linie (58,20 $; eigene 40-Wochen-Näherung 58,30 $, Steigung −1,2 %) und 4,4 % unter der 50-Tage-Linie (51,00 $), die unter der 200-Tage-Linie liegt (Death Cross). Stabilisierungszeichen: höhere Tagestiefs (44,36 $ am 20.11., 45,79 $ am 14.12., 48,64 $ am 22.12.); Wochentiefs dagegen noch fallend (53,89 → 44,36 $). 3 Monate −16,8 %, 6 Monate −26,0 %, damit 10,0 bzw. 16,9 Prozentpunkte schwächer als der Robotik-Sektor im Dashboard; über ein Jahr aber +33 %. Schwankung 59,2 % im Jahr, leicht über dem Jahresmittel (54,9 %). Nächster Widerstand 52,30 $ (20-Tage-Hoch), dann 56,04 $.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "max": 20,
+   "begruendung": "KGV 34,1, Forward-KGV 25,9 – genau auf dem Sektor-Median (25,9). Konsens-Gewinn 2027 laut Simply Wall St (9.11.) 1,93 $ je Aktie → rund 25-fach; Prognose 2026 bereinigt 1,68–1,72 $ (SEC-8-K/Telefonkonferenz). Bei rund 13–15 % Gewinnwachstum ergibt das ein PEG um 1,7–1,9, also fair bis leicht teuer. Börsenwert 8,2 Mrd. $; nach dem Kauf von RealSense für rund 500 Mio. $ bleibt geschätzt eine Nettokasse von etwa 0,35–0,4 Mrd. $ (846 Mio. $ am 4.10. minus Kaufpreis, plus Q4-Cashflow). Die eigene 5-Jahres-KGV-Spanne habe ich nicht geprüft; Cognex wurde historisch oft mit 35–50-fachem Gewinn bewertet.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm",
+    "https://www.webull.com/news/15893651906686976",
+    "https://247wallst.com/cards/cognex-q3-2026-earnings-cgnx-01m6m9w2epdwd9aksj64a2bm1q",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 16,
+   "max": 20,
+   "begruendung": "Q3 2026 laut SEC-8-K (4.11.): Umsatz 313 Mio. $ (+13 %, ohne Einmaleffekt im Vorjahr +19 %), Bruttomarge 70,8 %, bereinigte operative Marge 34,2 %, freier Cashflow 103,8 Mio. $ im Quartal, keine Schulden, Kasse und Anlagen 846 Mio. $. Dividende auf 0,09 $ je Quartal erhöht. Q4-Prognose 270–290 Mio. $ Umsatz (+7 bis +15 % zum Vorjahr mit 252 Mio. $) bei 29–32 % bereinigter EBITDA-Marge. Einschränkungen: Europa −15 %, Automobil im Jahresverlauf flach, Logistik-Wachstum könnte laut Management abflachen; die RealSense-Übernahme (500 Mio. $ bar, Abschluss 1.12., erwarteter Umsatz 2026 80–90 Mio. $) verbraucht gut die Hälfte der Kasse und ist noch nicht in der Prognose. Kein Großkundenrisiko bekannt; keine Verwässerung (rund 171 Mio. verwässerte Aktien).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm",
+    "https://unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots",
+    "https://finviz.com/news/417256/cognex-beats-consensus-but-misses-the-whisper-as-record-margins-meet-a-softer-q4-setup-and-the-realsense-bet",
+    "https://finviz.com/news/308123/cognex-reports-fourth-quarter-2025-results"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Sechste Gewinnüberraschung in Folge (Q3 bereinigt 0,53 $ vs. 0,51–0,52 $), Jahresprognose 2026 auf 1,68–1,72 $ angehoben – teils aufgezehrt durch geringere Zinserträge nach dem RealSense-Kauf. Konsens 2027 nach den Zahlen praktisch unverändert (Umsatz 1,28 Mrd. $, Gewinn 1,93 $ je Aktie), das durchschnittliche Kursziel fiel aber um 8,5 % auf 72,63 $ (Spanne 55–90 $; Simply Wall St, 9.11.). Kurs fiel nach den Zahlen am 4./5.11. um rund 9 % und 10 %, weil die Q4-Prognose einen deutlichen Rückgang zum Vorquartal zeigt und die ‚Flüsterzahl‘ verfehlt wurde. Truist im Oktober ‚Halten‘ mit Ziel 74 $. Keine Insider-Daten, keine Leerverkaufsquote geprüft → ‚gemischt‘.",
+   "quellen": [
+    "https://www.webull.com/news/15893651906686976",
+    "https://finviz.com/news/417256/cognex-beats-consensus-but-misses-the-whisper-as-record-margins-meet-a-softer-q4-setup-and-the-realsense-bet",
+    "https://247wallst.com/cards/cognex-q3-2026-earnings-cgnx-01m6m9w2epdwd9aksj64a2bm1q",
+    "https://stockstory.org/us/stocks/nasdaq/cgnx/news/why-up-down/why-cognex-cgnx-stock-is-falling-today"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Cognex ist ein Industrie-Zykliker: Umsatz hängt an Investitionen in Fabriken, Elektronik, Autos und Logistik. Zinsen hoch (10-jährige US-Rendite im Oktober über 5,3 %, Fed-Erhöhung im September), Europa schwach, Automobil flach. Robotik-Stimmung im Dashboard positiv (humanoide Roboter); RealSense zielt auf diesen Markt, Cognex-Kerngeschäft profitiert davon aber nur indirekt. Dollar-Risiko: Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://stockstory.org/us/stocks/nasdaq/cgnx/news/why-up-down/why-cognex-cgnx-stock-is-falling-today",
+    "https://finviz.com/news/417256/cognex-beats-consensus-but-misses-the-whisper-as-record-margins-meet-a-softer-q4-setup-and-the-realsense-bet",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Zahlen Q4 2026 und Ausblick Q1 2027 noch nicht angekündigt; im Vorjahr am 11.2., daher Schätzung um den 10.2.2027 (rund 31 Handelstage) – kein Halbe-Tranche-Fall. Erstmals mit RealSense in der Prognose; Margenverwässerung möglich. Reaktionen auf die letzten Zahlen waren heftig (November −9 % und −10 % an zwei Tagen, August ebenfalls deutlich negativ).",
+   "quellen": [
+    "https://finviz.com/news/308123/cognex-reports-fourth-quarter-2025-results",
+    "https://finviz.com/news/417256/cognex-beats-consensus-but-misses-the-whisper-as-record-margins-meet-a-softer-q4-setup-and-the-realsense-bet"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Geschäftszahlen, Bilanz, Prognose, Dividende und Übernahmepreis aus SEC-8-Ks (Tier 1). Konsens und Kursziele nur über Tier-3-Aggregatoren mit Datum 9.11.; keine Einzelziele aus Dezember. Datencheck ‚ok‘ ohne Hinweise. Lücken: Konsens Q4, Leerverkaufsquote, Insider, genaue Kasse nach RealSense, Wirkung von RealSense auf Marge und Gewinn 2027, eigene KGV-Spanne.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Cognex ist Weltmarktführer bei industrieller Bildverarbeitung mit 70 % Bruttomarge, eigener Software und hohen Wechselkosten in Fabriken und Logistikzentren – ein echter Burggraben. Mit RealSense (3D-Kameras für Roboter) kauft Cognex sich in den wachsenden Markt für Roboter-Wahrnehmung ein, betritt aber einen Markt mit günstigeren, oft chinesischen Anbietern. In fünf Jahren entscheidet, ob Cognex vom Automatisierungsschub profitiert oder ob KI-Kameras und billige Konkurrenz die Preise drücken.",
+ "pre_mortem": [
+  "Industrie-Abschwung durch hohe Zinsen: Elektronik- und Autokunden stoppen Investitionen, Umsatz 2027 stagniert, KGV fällt auf rund 18",
+  "RealSense verwässert die Marge stärker als erwartet und lenkt das Management ab; Prognose 2027 enttäuscht im Februar",
+  "Logistik-Boom (Amazon und Co.) läuft nach elf Quartalen zweistelligen Wachstums aus"
+ ],
+ "bull_bedingungen": [
+  "Ausblick im Februar zeigt Wachstum 2027 über 12 % inklusive RealSense bei stabiler Marge",
+  "Erholung bei Elektronik und Automobil, Europa stabilisiert sich",
+  "Zinsen sinken und Industrie-Wachstumswerte werden wieder höher bewertet"
+ ],
+ "gegenthese": "Cognex hat Rekordmargen, keine Schulden, steigende Dividende und schlägt seit sechs Quartalen die Erwartungen; der Kurs ist seit Juni um ein Drittel gefallen, obwohl sich die Schätzungen für 2027 nicht verschlechtert haben. Die höheren Tagestiefs seit November könnten den Boden markieren, und mit rund 25-fachem Gewinn ist die Aktie für ihre Qualität günstiger als im Durchschnitt der letzten Jahre.",
+ "kill_kriterien": [
+  "Schlusskurs unter 44,36 $ (Tief vom 20.11.) → Stabilisierung gescheitert",
+  "Mehrere Schlusskurse über 56,04 $ (Wochenhoch 30.10.) bei steigender 50-Tage-Linie → Urteil kann auf bestätigt steigen",
+  "Q1-Prognose im Februar mit Umsatz unter Vorjahr oder bereinigter EBITDA-Marge unter 25 % (eigene Schwelle)",
+  "Senkung des Konsens-Gewinns 2027 unter 1,75 $ je Aktie"
+ ],
+ "bias_check": "Gefahr, Qualität mit gutem Kaufzeitpunkt zu verwechseln: Die Firma ist stark, der Trend aber negativ. Umgekehrt Ankereffekt am Hoch von 72 $ – ‚ein Drittel billiger‘ heißt nicht billig, weil das Hoch auf 38-fachem Gewinn beruhte. Konsensdaten stammen nur von Aggregatoren.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-10",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026 (Termin geschätzt)",
+  "titel": "Cognex: Zahlen Q4/Gesamtjahr 2026 und Ausblick Q1 2027, Termin geschätzt nach dem Vorjahr (11.2.2026), noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 27.2,
+   "annahmen": {
+    "umsatz": "rund 1,15 Mrd. $ 2027 (Industrie-Abschwung, RealSense klein)",
+    "marge_eps": "Gewinn je Aktie 2027 1,60 $ (bereinigt)",
+    "multiple": "KGV 17 (Tiefbewertung im Abschwung)",
+    "nettoschulden": "Nettokasse rund 0,35–0,4 Mrd. $ (Schätzung), Zinsertrag im EPS",
+    "aktien_mio": 171,
+    "verwaesserung": "keine",
+    "rechnung": "1,60 × 17 = 27,20 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Schwacher Ausblick im Februar, Industrie-Rezession, RealSense verwässert die Marge.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 49.4,
+   "annahmen": {
+    "umsatz": "rund 1,27 Mrd. $ 2027 (etwa Konsens 1,28 Mrd. $)",
+    "marge_eps": "Gewinn je Aktie 2027 1,90 $ (knapp unter Konsens 1,93 $)",
+    "multiple": "KGV 26 (heutiges Niveau, Sektor-Median)",
+    "nettoschulden": "Nettokasse rund 0,35–0,4 Mrd. $ (Schätzung)",
+    "aktien_mio": 171,
+    "verwaesserung": "keine",
+    "rechnung": "1,90 × 26 = 49,40 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Ausblick im Rahmen, Industrie seitwärts, RealSense neutral.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 81.7,
+   "annahmen": {
+    "umsatz": "rund 1,35 Mrd. $ 2027 (Logistik und RealSense stark)",
+    "marge_eps": "Gewinn je Aktie 2027 2,15 $",
+    "multiple": "KGV 38 (etwa die Bewertung am Hoch im Juni 2026)",
+    "nettoschulden": "Nettokasse rund 0,4 Mrd. $ (Schätzung)",
+    "aktien_mio": 171,
+    "verwaesserung": "keine",
+    "rechnung": "2,15 × 38 = 81,70 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Starker Ausblick, Erholung bei Elektronik und Auto, Zinssenkungen und Robotik-Begeisterung.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und Frankfurt handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate bis zum ersten Teilverkauf (Schätzung)",
+ "dividende": {
+  "je_quartal_usd": 0.09,
+  "jahr_usd": 0.36,
+  "rendite_pct": 0.7,
+  "hinweis": "Quartalsdividende auf 0,09 $ erhöht (Stichtag 19.11., gezahlt 3.12.2026; SEC-8-K vom 4.11.). Rendite aus 4 × 0,09 $ / 48,78 $. 15 % US-Quellensteuer (W-8BEN) anrechenbar. In den Szenarien nicht enthalten.",
+  "quelle": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+ },
+ "datenluecken": [
+  "Konsens für Q4 2026 und Schätzungsrevisionen 30/90 Tage mit Datum",
+  "Genaue Kasse nach dem RealSense-Kauf (Nettokasse nur geschätzt)",
+  "Margen- und Gewinnwirkung von RealSense 2027",
+  "Leerverkaufsquote und Insider-Transaktionen",
+  "Eigene 5-Jahres-KGV-Spanne",
+  "Bestätigter Zahlentermin Februar 2027"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm",
+   "titel": "Cognex: Ergebnis Q3 2026 (8-K-Anlage, 4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +13 %, Bruttomarge 70,8 %, bereinigte operative Marge 34,2 %, keine Schulden, 846 Mio. $ Kasse; Q4-Prognose 270–290 Mio. $ Umsatz, Dividende 0,09 $.",
+   "gegenargument": "Q4-Prognose bedeutet deutlichen Rückgang zum Vorquartal; Teil der Kasse ist durch RealSense bereits verbraucht."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm",
+   "titel": "Cognex übernimmt RealSense (8-K-Anlage, 22.9.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kaufpreis rund 500 Mio. $ bar, RealSense-Umsatz 2026 erwartet 80–90 Mio. $ (+50 %).",
+   "gegenargument": "Kaufpreis rund das Sechsfache des Umsatzes; Gewinnwirkung nicht genannt."
+  },
+  {
+   "url": "https://unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots",
+   "titel": "Unite.AI: Cognex schließt RealSense-Kauf ab (2.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Abschluss am 1.12.2026 für rund 500 Mio. $ aus vorhandenen Mitteln.",
+   "gegenargument": "Technikblog, gibt nur die Unternehmensmeldung wieder."
+  },
+  {
+   "url": "https://finviz.com/news/417256/cognex-beats-consensus-but-misses-the-whisper-as-record-margins-meet-a-softer-q4-setup-and-the-realsense-bet",
+   "titel": "Earnings Whispers via Finviz: Cognex schlägt Konsens, verfehlt Flüsterzahl (November 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Europa −15 %, Automobil flach, Logistik zweistellig aber mit Abschwächungsrisiko; Zinsertrag sinkt nach RealSense; Kurs −9 % und −10 % nach den Zahlen.",
+   "gegenargument": "Zusammenfassung ohne eigene Recherche; Flüsterzahlen sind keine belastbare Messlatte."
+  },
+  {
+   "url": "https://www.webull.com/news/15893651906686976",
+   "titel": "Simply Wall St via Webull: Analysten senken Kursziel nach Zahlen (9.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens 2027: Umsatz 1,28 Mrd. $, Gewinn 1,93 $ je Aktie (kaum verändert); Kursziel im Schnitt 72,63 $ (−8,5 %), Spanne 55–90 $.",
+   "gegenargument": "Automatisch erstellt, über sechs Wochen alt; Kursziele hinken dem Kurs oft hinterher."
+  },
+  {
+   "url": "https://247wallst.com/cards/cognex-q3-2026-earnings-cgnx-01m6m9w2epdwd9aksj64a2bm1q",
+   "titel": "24/7 Wall St.: Cognex Q3 2026 – sechste Gewinnüberraschung, Aktie fällt (4.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Jahresprognose 2026 auf 1,68–1,72 $ je Aktie angehoben, Umsatz minimal unter Konsens.",
+   "gegenargument": "Kurzmeldung ohne Begründung des Kursrückgangs."
+  },
+  {
+   "url": "https://stockstory.org/us/stocks/nasdaq/cgnx/news/why-up-down/why-cognex-cgnx-stock-is-falling-today",
+   "titel": "StockStory: Warum Cognex fällt (7.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Steigende Anleiherenditen (10 Jahre 5,3 %) und Fed-Erhöhung belasten; Truist ‚Halten‘, Ziel 78 → 74 $.",
+   "gegenargument": "Zweieinhalb Monate alt; Zinsentwicklung seither nicht geprüft."
+  },
+  {
+   "url": "https://finviz.com/news/308123/cognex-reports-fourth-quarter-2025-results",
+   "titel": "Cognex: Ergebnis Q4 2025 (Unternehmensmitteilung, 11.2.2026, via Finviz)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Q4 2025 Umsatz 252 Mio. $ (Vergleichsbasis für Q4 2026), Termin 11.2.2026 als Anhaltspunkt für den nächsten Zahlentermin.",
+   "gegenargument": "Termin 2027 nicht bestätigt; über einen Weiterverteiler gelesen."
+  }
+ ],
+ "negativ_suche": [
+  "Cognex stock downgrade OR price target OR lawsuit OR guidance November December 2026 (26.12.; Kursziel-Durchschnitt nach Q3 um 8,5 % gesenkt, Truist ‚Halten‘, keine Klage gefunden)",
+  "why Cognex shares fell November 2026 (26.12.; −9 % und −10 % am 4./5.11. nach schwächerer Q4-Prognose und verfehlter Flüsterzahl; Europa −15 %, Auto flach)",
+  "Cognex RealSense acquisition price close dilutive (26.12.; 500 Mio. $ bar, Gewinnwirkung nicht genannt, verbraucht gut die Hälfte der Kasse)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste volle Prüfung. Der Score (56) hängt stark an der Qualität (P3); Trend und Zykluslage sprechen dagegen. Der Konsens 2027 stammt aus einem automatisch erzeugten Bericht vom November; ob RealSense darin enthalten ist, weiß ich nicht. Die Nettokasse nach RealSense ist geschätzt. Das Bull-Ziel (KGV 38) ist ambitioniert, aber durch die Bewertung am Jahreshoch belegt."
+}

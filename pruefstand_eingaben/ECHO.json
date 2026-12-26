@@ -1,0 +1,371 @@
+{
+ "symbol": "ECHO",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur kleine Position oder abwarten: EchoStar ist im Kern eine Wette auf SpaceX-Aktien (rund 140 $ je EchoStar-Aktie wert, Lieferung erst Ende November 2027) mit hohem Abschlag, doch der Kurs (102,89 $) liegt genau an der leicht fallenden 200-Tage-Linie, das KGV von 3,5 ist ein Einmalgewinn, und Milliarden-Klagen aus der Hughes-Pleite sind offen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 102,89 $, damit 0,2 % unter der leicht fallenden 200-Tage-Linie (103,12 $, Steigung −2,1 %), aber über der 50-Tage-Linie (94,41 $). Höhere Tagestiefs (90,59 → 93,71 → 100,48 $ im Dezember), auf Wochenbasis noch keine (84,26 $ am 20.11. unter 85,37 $). Drei Monate +14 %, 38 Prozentpunkte besser als der Raumfahrt-Sektor. Schwankung 56 % im Jahr über dem eigenen Mittel (45 %). Erholung von unten, aber der Trend hat noch nicht gedreht; der nächste Widerstand liegt gleich bei 103–104 $.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "max": 20,
+   "begruendung": "Das KGV 3,47 ist kein Maßstab: Der Gewinn der ersten neun Monate (11,1 Mrd. $) stammt fast ganz aus Einmaleffekten (10,2 Mrd. $ Entkonsolidierungsgewinn durch die Insolvenz von DISH DBS/Hughes, 3,1 Mrd. $ Gewinn aus dem Frequenzverkauf an AT&T). Sinnvoll ist eine Summe der Teile (Schätzung, alles in Mrd. $): SpaceX-Anteil 261,8 Mio. Aktien × 155,15 $ (Dashboard-Kurs SPCX) = 40,6; Cash und Wertpapiere 30.9. 14,0, nach Rückzahlung von 0,4 rund 13,6; EchoStar-Anleihen 9,8 werden laut 10-Q als ‚Seller Notes' mit den Frequenzen besichert, der SpaceX-Baranteil (rund 9) deckt sie großteils (Rest −0,8, Schätzung); zurückgeholte DISH-DBS-Schulden −4,7; latente Steuern −3,6; Bezahlfernsehen (DISH/Sling) +3 bis 5, Boost +1 bis 2, restliche Frequenzen +2 bis 6 (UBS nennt rund 11), Klagerisiken −1 bis −3. Ergebnis grob 48–57 Mrd. $ bzw. 165–195 $ je Aktie gegen 29,9 Mrd. $ Börsenwert (291 Mio. Aktien). Der Abschlag von rund 40–48 % hat Gründe (SpaceX-Aktien erst Ende 2027, Steuern, Klagen, Ergen-Kontrolle), ist aber größer als die rund 20 %, die die Deutsche Bank im Sommer nannte. Allein der SpaceX-Anteil entspricht rund 140 $ je Aktie – der Kurs steht und fällt damit mit SpaceX, das wir selbst für teuer halten.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+    "https://www.stocktitan.net/sec-filings/ECHO/8-k-a-echo-star-corp-amends-material-event-report-f149da258705.html",
+    "https://kalkine.com/news/technology/echostar-nasdaqecho-stock-trading-up-3-today-as-spacex-rises-and-the-cash-pile-tops-13-billion",
+    "https://www.investing.com/news/analyst-ratings/ubs-upgrades-echostar-stock-rating-on-spacex-stake-value-93CH-4890902",
+    "https://www.thestreet.com/investing/stocks/echostar-stock-offers-spacex-shares-at-20-percent-discount",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Das operative Geschäft schrumpft: Umsatz Q3 1,13 Mrd. $ (−69 % durch Entkonsolidierung; Dashboard −20 %), Boost verlor im dritten Quartal rund 182.000 Kunden. Bilanz pro forma nach Rückholung von DISH DBS (8-K/A 17.12.): Cash 13,5 Mrd. $, Schulden und Leasing 14,8 Mrd. $, Eigenkapital 20,8 Mrd. $. Im Q1-Bericht stand noch ein Zweifel an der Fortführung bis zum Abschluss der Frequenzverkäufe (TheStreet); mit 13,4 Mrd. $ Cash nach dem AT&T-Abschluss ist das wirtschaftlich entschärft (ob der Hinweis formal entfallen ist, nicht geprüft). Hohe Rechtsrisiken: Hughes Satellite Systems ist im Insolvenzverfahren, ein gerichtlich bestellter Prüfer untersucht 1,5 Mrd. $ Geldflüsse an EchoStar, die unabhängigen Hughes-Direktoren beziffern mögliche Ansprüche gegen EchoStar und Ergen auf bis zu 2,55 Mrd. $ (3.12.); Crown Castle fordert über 3,5 Mrd. $ von DISH Wireless und will eine Liquidation. Aktienzahl stabil (291 Mio.), keine Ausgabe neuer Aktien bekannt; die Wandelanleihe 2030 (1,94 Mrd. $) kann verwässern (Wandlungspreis nicht geprüft).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+    "https://www.stocktitan.net/sec-filings/ECHO/8-k-a-echo-star-corp-amends-material-event-report-f149da258705.html",
+    "https://www.thestreet.com/investing/stocks/echostar-stock-offers-spacex-shares-at-20-percent-discount",
+    "https://news.bgov.com/bankruptcy-law/echostar-faces-nearly-2-6-billion-in-claims-over-hughes-unit",
+    "https://www.9fin.com/insights/judge-perez-hughes-satellite-systems-bankruptcy-usd1-5bn-echostar-transfers",
+    "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim",
+    "https://www.trefis.com/stock/echo/articles/623362/why-is-echostar-stock-falling/2026-11-06"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Analysten klar positiv: 9 Kaufen, 1 Halten, Durchschnittsziel 141,18 $ (Spanne 118–207 $; Investing.com, letzte 3 Monate), u. a. UBS 160 $, JPMorgan 144 $ (Neuaufnahme), TD Cowen 137 $, Morgan Stanley 132 $. Die Ziele hängen fast ganz am SpaceX-Kurs; echte Gewinnschätzungs-Revisionen sind wegen der Einmaleffekte nicht aussagekräftig. Negativ seit Anfang Dezember: Hughes-Ansprüche von bis zu 2,55 Mrd. $, konkurrierende Insolvenzpläne für Hughes. Positiv: FCC gibt 835 Mio. $ Vergleichszahlungen an DISH-Gläubiger frei (18.12.), was Streit reduziert. Leerverkaufsquote nicht gefunden.",
+   "quellen": [
+    "https://www.investing.com/equities/echostar-corp-consensus-estimates",
+    "https://news.bgov.com/bankruptcy-law/echostar-faces-nearly-2-6-billion-in-claims-over-hughes-unit",
+    "https://news.bloomberglaw.com/bankruptcy-law/hughes-faces-dueling-bankruptcy-plans-from-echostar-creditors",
+    "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "EchoStar ist praktisch ein gehebelter SpaceX-Ersatz: Jede Bewegung von SpaceX um 10 $ ändert den Anteilswert um rund 2,6 Mrd. $ (≈ 9 $ je EchoStar-Aktie). SpaceX ist nach unserer Prüfung hoch bewertet (rund 11-faches Umsatz 2027), die Raumfahrt-Stimmung schwankt stark. Fusion SpaceX/xAI erhöht das Risiko (hoher Geldbedarf für Rechenzentren, Fierce Network). Kaum Zinsabhängigkeit, aber Dollar-Risiko für Euro-Anleger (Euro +10 % kostet rund 9 % Rendite). Regulatorisch ist der SpaceX-Verkauf von der FCC genehmigt (12.5.2026).",
+   "quellen": [
+    "https://www.fierce-network.com/wireless/echostar-gets-caught-spacexxai-drama",
+    "data/aktien.json",
+    "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen; Jahreszahlen voraussichtlich Ende Februar/Anfang März 2027 (Schätzung, nicht angekündigt). Offene Ereignisse ohne festes Datum: Bericht des Hughes-Prüfers und Entscheidung zwischen den Insolvenzplänen von EchoStar und Gläubigern, Antrag von Crown Castle auf Liquidation von DISH Wireless, mögliche Kurslücken bei SpaceX-Zahlen. Der SpaceX-Abschluss (Lieferung der Aktien) ist erst für 30.11.2027 geplant und hat vertragliche Kündigungsrechte (im 10-Q nicht im Detail gelesen).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+    "https://news.bloomberglaw.com/bankruptcy-law/hughes-faces-dueling-bankruptcy-plans-from-echostar-creditors",
+    "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Kernzahlen aus 10-Q und 8-K/A (Tier 1) bzw. deren Wiedergabe; Klagen aus Bloomberg Law/9fin (Tier 2, teils hinter Bezahlschranke). Unsicher und nur geschätzt: Wert der restlichen Frequenzen und des Bezahlfernsehens, Steuer auf den SpaceX-Gewinn bei Abschluss, Haftung der Mutter für DISH-Wireless-Forderungen, Wandlungspreis 2030. Datencheck der Basis ok; KGV/Forward-KGV-Hinweis (−85 %) erklärt sich durch Einmalgewinne. Leerverkaufsquote und Handelsplätze nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+    "https://www.stocktitan.net/sec-filings/ECHO/8-k-a-echo-star-corp-amends-material-event-report-f149da258705.html",
+    "https://news.bgov.com/bankruptcy-law/echostar-faces-nearly-2-6-billion-in-claims-over-hughes-unit"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Nach dem Verkauf fast aller Mobilfunkfrequenzen ist EchoStar eine Beteiligungsgesellschaft: rund 2 % an SpaceX (ab Ende 2027), viel Cash, ein schrumpfendes Bezahlfernsehen, Boost als Mobilfunk-Wiederverkäufer und Restfrequenzen. Einen Burggraben im operativen Geschäft gibt es kaum noch; der Wert hängt an SpaceX und an der Kapitalverwendung durch Charlie Ergen, der die Stimmrechte kontrolliert und sich mit Gläubigern um Milliarden streitet. Ein Abschlag zum Substanzwert dürfte daher dauerhaft bleiben, kann sich aber mit Lieferung der SpaceX-Aktien verkleinern.",
+ "pre_mortem": [
+  "SpaceX fällt nach enttäuschenden Zahlen und hohem Geldbedarf für KI-Rechenzentren auf 80–90 $; der Anteil verliert rund 17 Mrd. $ an Wert",
+  "Gerichte im Hughes-Verfahren sprechen den Gläubigern einen großen Teil der 2,55 Mrd. $ zu, zusätzlich Forderungen von Crown Castle gegen die Mutter",
+  "Der SpaceX-Abschluss verzögert sich oder wird neu verhandelt, und hohe Steuern auf den Gewinn bei Abschluss fressen einen Teil des Werts"
+ ],
+ "bull_bedingungen": [
+  "SpaceX-Kurs steigt bis Ende 2027 über 200 $",
+  "Hughes- und DISH-Wireless-Streit werden ohne große Zahlung der Mutter beigelegt",
+  "SpaceX-Abschluss im November 2027 planmäßig, Abschlag schrumpft auf rund 20–25 %"
+ ],
+ "gegenthese": "Allein der SpaceX-Anteil ist beim heutigen SpaceX-Kurs rund 140 $ je EchoStar-Aktie wert, dazu kommen 13,6 Mrd. $ Cash – man kauft SpaceX mit rund 40 % Abschlag und den Rest gratis, Analysten sehen im Schnitt 141 $. Die Klagerisiken sind im Verhältnis dazu klein und teils über den Gläubigertrust bereits bezahlt.",
+ "kill_kriterien": [
+  "SpaceX schließt unter 105 $ (52-Wochen-Tief 104,83 $) → SOTP und Urteil deutlich senken",
+  "Schlusskurs ECHO unter 84,26 $ (Tief 20.11.) → Erholung gescheitert",
+  "Gericht verpflichtet EchoStar zu Zahlungen über 1,5 Mrd. $ an Hughes- oder DISH-Wireless-Gläubiger oder Änderung/Verschiebung des SpaceX-Vertrags → neu prüfen",
+  "Zwei Wochenschlüsse über 115,53 $ (Wochenhoch 27.2.) bei steigender 200-Tage-Linie → P1 höher bewerten"
+ ],
+ "bias_check": "Die Summe-der-Teile-Rechnung lädt zum Schönrechnen ein: Ein ‚Abschlag von 40 %' klingt nach Schnäppchen, aber die Unsicherheit der Einzelteile (Frequenzen, Steuern, Klagen) ist groß, und der größte Baustein ist eine Aktie (SpaceX), die wir selbst als zu teuer einstufen. Analysten-Kursziele sind fast reine SpaceX-Ableitungen; ich habe sie nur gering gewichtet. Recency: ECHO lief zuletzt deutlich besser als der Sektor.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-26",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026",
+  "titel": "EchoStar: Zahlen Q4/Gesamtjahr 2026 (Termin nicht angekündigt, Schätzung)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 8,
+   "kursziel": 35.7,
+   "annahmen": {
+    "spacex_kurs_usd": 45,
+    "spacex_anteil_mrd": 11.8,
+    "rest_nav_mrd": 3.0,
+    "abschlag_pct": 30,
+    "aktien_mio": 291,
+    "verwaesserung": "keine",
+    "multiple": "Summe der Teile mit 30 % Abschlag",
+    "nettoschulden": "im Rest-NAV enthalten (Cash 13,6 − DBS-Schulden 4,7 − Anleihen-Rest 0,8 − Steuern 3,6 + Geschäfte/Frequenzen − hohe Klagezahlungen)",
+    "rechnung": "261,8 Mio. × 45 $ = 11,8 Mrd. $ + 3,0 = 14,8 × 0,70 = 10,4 Mrd. $ / 291 Mio. ≈ 35,7 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "SpaceX-Absturz (KI-Rechenzentren unrentabel, Notfinanzierung) plus hohe Gerichtszahlungen und Zweifel am Vertragsabschluss.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 68.0,
+   "annahmen": {
+    "spacex_kurs_usd": 85,
+    "spacex_anteil_mrd": 22.25,
+    "rest_nav_mrd": 6.0,
+    "abschlag_pct": 30,
+    "aktien_mio": 291,
+    "verwaesserung": "keine",
+    "multiple": "Summe der Teile mit 30 % Abschlag",
+    "nettoschulden": "im Rest-NAV enthalten",
+    "rechnung": "261,8 Mio. × 85 $ = 22,25 Mrd. $ + 6,0 = 28,25 × 0,70 = 19,8 Mrd. $ / 291 Mio. ≈ 68,0 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "SpaceX fällt Richtung Bear-Ziel unserer SPCX-Prüfung, Klagen kosten 2–3 Mrd. $, Bezahlfernsehen schrumpft weiter.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 110.1,
+   "annahmen": {
+    "spacex_kurs_usd": 150,
+    "spacex_anteil_mrd": 39.3,
+    "rest_nav_mrd": 10.0,
+    "abschlag_pct": 35,
+    "aktien_mio": 291,
+    "verwaesserung": "keine",
+    "multiple": "Summe der Teile mit 35 % Abschlag (heute rund 40 %)",
+    "nettoschulden": "im Rest-NAV enthalten (13,6 − 0,8 − 4,7 − 3,6 + 8,0 Geschäfte/Frequenzen − 2,5 Klagen, gerundet)",
+    "rechnung": "261,8 Mio. × 150 $ = 39,3 Mrd. $ + 10,0 = 49,3 × 0,65 = 32,0 Mrd. $ / 291 Mio. ≈ 110,1 $",
+    "hinweis": "SpaceX-Kurs 150 $ = Base-Ziel unserer SPCX-Prüfung",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "SpaceX seitwärts, Klagen teilweise verglichen, Abschlag schrumpft leicht vor dem Abschluss im November 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 187.0,
+   "annahmen": {
+    "spacex_kurs_usd": 230,
+    "spacex_anteil_mrd": 60.2,
+    "rest_nav_mrd": 12.5,
+    "abschlag_pct": 25,
+    "aktien_mio": 291,
+    "verwaesserung": "keine",
+    "multiple": "Summe der Teile mit 25 % Abschlag",
+    "nettoschulden": "im Rest-NAV enthalten",
+    "rechnung": "261,8 Mio. × 230 $ = 60,2 Mrd. $ + 12,5 = 72,7 × 0,75 = 54,5 Mrd. $ / 291 Mio. ≈ 187,0 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "SpaceX steigt Richtung Bull-Ziel (Starship, KI-Umsatz), Abschluss planmäßig, Rechtsstreit glimpflich, Abschlag schrumpft.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq (USD); in Deutschland üblicherweise über Tradegate/L&S handelbar, Handelsplätze und Spread heute nicht geprüft. Order mit Limit zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate oder länger (bis zum SpaceX-Abschluss Ende November 2027; Schätzung)",
+ "dividende": null,
+ "datenluecken": [
+  "Wert der restlichen Frequenzen, des Bezahlfernsehens und von Boost – nur Analysten-/eigene Schätzung",
+  "Steuerlast auf den SpaceX-Gewinn bei Abschluss; latente Steuern 3,6 Mrd. $ (30.9.)",
+  "Genaue Verrechnung der Seller Notes (9,8 Mrd. $) mit dem SpaceX-Baranteil",
+  "Haftung der Mutter für Crown-Castle- und Hughes-Ansprüche",
+  "Kündigungsrechte und Haltefristen im SpaceX-Vertrag nicht im Detail gelesen",
+  "Ob der Fortführungszweifel aus Q1 im Q3-Bericht formal entfallen ist",
+  "Leerverkaufsquote, Gewinnschätzungen 2027 (Forward-KGV 22,5 ohne Herleitung), Handelsplätze/Spreads",
+  "stockanalysis.com-Prognoseseite nicht abrufbar"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+   "titel": "EchoStar Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "13,97 Mrd. $ Cash und Wertpapiere, 9,66 Mrd. $ Schulden, 291 Mio. Aktien; SpaceX-Vertrag über rund 20 Mrd. $, davon bis 11 Mrd. $ in SpaceX-Aktien (261,8 Mio. Stück nach Split), Abschluss geplant 30.11.2027; Gewinne vor allem aus Einmaleffekten.",
+   "gegenargument": "Stand 30.9.; DISH DBS ist seit 1.10. wieder konsolidiert, die Schulden sind seither höher."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/ECHO/8-k-a-echo-star-corp-amends-material-event-report-f149da258705.html",
+   "titel": "Stock Titan: EchoStar 8-K/A zur Rückkonsolidierung von DISH DBS (17.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Pro forma 30.9.: Cash 13,5 Mrd. $, Schulden 14,8 Mrd. $, Eigenkapital 20,8 Mrd. $; DISH-DBS-Schulden rund 5,1 Mrd. $.",
+   "gegenargument": "Wiedergabe einer SEC-Unterlage durch einen Aggregator; Schulden zum Zeitwert, nicht Nennwert."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/echostar-nasdaqecho-stock-trading-up-3-today-as-spacex-rises-and-the-cash-pile-tops-13-billion",
+   "titel": "Kalkine: EchoStar steigt 3 % mit SpaceX (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "SpaceX-Aktien noch nicht ausgegeben; 261,8 Mio. Stück bei Abschluss, beim SpaceX-Kurs von rund 157 $ rund 41 Mrd. $ wert.",
+   "gegenargument": "SEO-Nachrichtenseite; Zahlen nur genutzt, wo sie mit dem 10-Q übereinstimmen."
+  },
+  {
+   "url": "https://www.investing.com/equities/echostar-corp-consensus-estimates",
+   "titel": "Investing.com: EchoStar Analystenkonsens (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "11 Analysten, 9 Kaufen, Durchschnittsziel 141,18 $ (118–207 $).",
+   "gegenargument": "Ziele sind im Kern SpaceX-Kurs × Anteil und schwanken mit SpaceX; Abschlag wird oft zu niedrig angesetzt."
+  },
+  {
+   "url": "https://www.investing.com/news/analyst-ratings/ubs-upgrades-echostar-stock-rating-on-spacex-stake-value-93CH-4890902",
+   "titel": "Investing.com: UBS stuft EchoStar auf Kaufen, Ziel 150 $ (8.9.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Summe der Teile: restliche Frequenzen rund 11 Mrd. $, Bezahlfernsehen und Hughes 6 Mrd. $, Boost 2 Mrd. $, 20 % Abschlag; SpaceX-Anteil rund 110 $ je Aktie beim damaligen Kurs.",
+   "gegenargument": "Hughes ist inzwischen insolvent; der Frequenzwert von 11 Mrd. $ ist eine Vergleichsrechnung, kein Angebot."
+  },
+  {
+   "url": "https://news.bgov.com/bankruptcy-law/echostar-faces-nearly-2-6-billion-in-claims-over-hughes-unit",
+   "titel": "Bloomberg Government: EchoStar drohen fast 2,6 Mrd. $ Ansprüche wegen Hughes (3.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Unabhängige Hughes-Direktoren sehen mögliche Ansprüche gegen EchoStar und Ergen von bis zu 2,55 Mrd. $ wegen abgezogener 1,5 Mrd. $.",
+   "gegenargument": "Parteigutachten in einem Verhandlungsstreit; das Gericht hat nicht entschieden, Vergleiche liegen meist deutlich darunter."
+  },
+  {
+   "url": "https://www.9fin.com/insights/judge-perez-hughes-satellite-systems-bankruptcy-usd1-5bn-echostar-transfers",
+   "titel": "9fin: Richter ordnet Prüfer für 1,5 Mrd. $ EchoStar-Transfers an (27.8.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ein gerichtlich bestellter Prüfer untersucht Geschäfte zwischen Hughes und der Mutter EchoStar.",
+   "gegenargument": "Älter als vier Monate; ein Prüfbericht allein bedeutet noch keine Zahlungspflicht."
+  },
+  {
+   "url": "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim",
+   "titel": "Wireless Estimator: FCC gibt 835 Mio. $ DISH-Zahlungen frei, Crown Castle wartet auf 3,5 Mrd. $ (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "907 Vergleiche zu rund 30 Cent je Dollar aus dem Gläubigertrust; Crown Castle fordert über 3,5 Mrd. $ und beantragt Liquidation von DISH Wireless.",
+   "gegenargument": "Fachseite; ob die Mutter für DISH Wireless haftet, bleibt offen."
+  },
+  {
+   "url": "https://www.thestreet.com/investing/stocks/echostar-stock-offers-spacex-shares-at-20-percent-discount",
+   "titel": "TheStreet: EchoStar bietet SpaceX mit 20 % Abschlag (9.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Deutsche Bank: Kaufen, Ziel 143 $; Q1-Bericht mit Fortführungszweifel bis zum Abschluss der Frequenzverkäufe; Schulden damals 24,6 Mrd. $.",
+   "gegenargument": "Stand Juli, vor AT&T-Abschluss und Entkonsolidierungen; Zahlen teils veraltet."
+  },
+  {
+   "url": "https://www.tradingview.com/news/gurufocus:73e7999a6094b:0-echostar-offers-20-discount-to-spacex-stake-deutsche-bank-says/",
+   "titel": "TradingView/GuruFocus: Deutsche Bank – EchoStar mit 20 % Abschlag (Mitte 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Gleiche Deutsche-Bank-Einschätzung wie TheStreet.",
+   "gegenargument": "Keine unabhängige Quelle, nur Wiedergabe derselben Studie; ohne Datum."
+  },
+  {
+   "url": "https://www.fierce-network.com/wireless/echostar-gets-caught-spacexxai-drama",
+   "titel": "Fierce Network: EchoStar im SpaceX/xAI-Strudel (4.2.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Durch die Fusion mit xAI trägt EchoStar über den SpaceX-Anteil auch xAI-Verluste und Geldbedarf mit; TD Cowen sah das als negativ.",
+   "gegenargument": "Alt; SpaceX ist seither an die Börse gegangen und bewertet."
+  },
+  {
+   "url": "https://www.trefis.com/stock/echo/articles/623362/why-is-echostar-stock-falling/2026-11-06",
+   "titel": "Trefis: Warum fällt die EchoStar-Aktie? (6.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "−8,8 % im allgemeinen Ausverkauf ohne Firmennachricht; Boost verliert Kunden.",
+   "gegenargument": "Kurzfristige Marktbewegung, ohne Aussage zum Wert."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/bankruptcy-law/hughes-faces-dueling-bankruptcy-plans-from-echostar-creditors",
+   "titel": "Bloomberg Law: Hughes vor konkurrierenden Insolvenzplänen (1.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Gläubiger und EchoStar wollen jeweils eigene Pläne für Hughes vorlegen.",
+   "gegenargument": "Großteil hinter Bezahlschranke; Beträge nicht lesbar."
+  }
+ ],
+ "negativ_suche": [
+  "EchoStar short seller OR downgrade OR going concern OR lawsuit Ergen (26.12.) – Hughes-Direktoren beziffern Ansprüche gegen EchoStar/Ergen auf bis 2,55 Mrd. $ (3.12.); keine Abstufung, kein Short-Report gefunden",
+  "EchoStar December 2026 Hughes bankruptcy examiner DISH DBS lawsuit (26.12.) – Prüfer zu 1,5 Mrd. $ Transfers, konkurrierende Hughes-Pläne, Crown Castle fordert 3,5 Mrd. $ und Liquidation von DISH Wireless",
+  "EchoStar shares fall SpaceX lockup OR tax OR closing risk (26.12.) – Kursrückgänge meist mit dem Markt; SpaceX-Aktien erst bei Abschluss 30.11.2027, Kündigungsrechte im Vertrag; xAI-Fusion als Risiko für den SpaceX-Wert"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Erste Prüfung. Die Summe der Teile ist stark vereinfacht: Ich habe die EchoStar-Anleihen (9,8 Mrd. $) weitgehend mit dem SpaceX-Baranteil verrechnet, weil das 10-Q sie als mit den verkauften Frequenzen besicherte ‚Seller Notes' führt – die genaue Mechanik habe ich nicht vollständig gelesen. Die Spanne für Restfrequenzen, Bezahlfernsehen und Klagen (zusammen ±5 Mrd. $ ≈ ±17 $ je Aktie) ist groß. Die Szenarien koppeln ECHO bewusst an die SpaceX-Szenarien unserer SPCX-Prüfung; liegt diese falsch, liegt auch diese falsch. Zwei News-Links aus webnews.json waren nicht abrufbar."
+}

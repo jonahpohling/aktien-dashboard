@@ -3,12 +3,12 @@
  "risikoklasse": "spekulativ",
  "revisionen": "negativ",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: Ob die nächsten drei Satelliten wirklich am 30.12. starten, ist weder von AST noch von SpaceX bestätigt, die Netzbetreiber-Einigung ist weiter unverbindlich, und der Kurs (27,83 $) liegt über unserem gewichteten fairen Wert von rund 24 $ bei weiter hohem Geldabfluss.",
+ "urteil_kurz": "Nicht kaufen: Der Kurs (27,83 $) liegt 57 % unter der fallenden 200-Tage-Linie, ein Start der nächsten drei Satelliten am 30.12. ist vier Tage vorher weiter unbestätigt und wird immer unwahrscheinlicher, und unser gewichteter fairer Wert liegt mit rund 23 $ unter dem Kurs.",
  "teilscores": {
   "p1_trend": {
    "punkte": 1,
    "max": 15,
-   "begruendung": "Schluss 24.12.: 27,83 $ (−2,6 % zum Vortag, Volumen rund 46 % unter dem Schnitt laut MarketBeat), damit der Sprung nach der Netzbetreiber-Einigung (32,83 $ am 21.12.) vollständig abgegeben. 56,9 % unter der fallenden 200-Tage-Linie (64,50 $, Steigung −8 %), unter der 50-Tage-Linie (31,86 $), kein Golden Cross. Tiefere Tiefs (22,98 $ am 15.12. unter 23,27 $ vom 20.11.). Drei Monate −55 %, 31 Prozentpunkte schwächer als der Raumfahrt-Sektor; Schwankung 110,5 % im Jahr über dem eigenen Mittel (91,6 %). Einziger Lichtblick: Kurs noch rund 21 % über dem Dezember-Tief.",
+   "begruendung": "Unverändert seit dem 24.12. (kein Handel): Schluss 27,83 $, 56,9 % unter der fallenden 200-Tage-Linie (64,50 $, Steigung −8 %), unter der 50-Tage-Linie (31,86 $), kein Golden Cross. Tiefere Tiefs (22,98 $ am 15.12. unter 23,27 $ vom 20.11.). Drei Monate −55 %, 31 Prozentpunkte schwächer als der Raumfahrt-Sektor; Schwankung 110,5 % im Jahr über dem eigenen Mittel (91,6 %). Der Sprung nach der Netzbetreiber-Einigung (32,83 $ am 21.12.) ist komplett abgegeben.",
    "quellen": [
     "https://www.marketbeat.com/instant-alerts/price-ast-spacemobile-nasdaq-asts-stock-falls-24-should-you-sell-2026-12-24/",
     "https://www.benzinga.com/trading-ideas/movers/26/12/64408082/why-is-ast-spacemobile-stock-falling-wednesday"
@@ -17,34 +17,39 @@
   "p2_bewertung": {
    "punkte": 3,
    "max": 20,
-   "begruendung": "Börsenwert 10,9 Mrd. $ (Dashboard; ≈ 390 Mio. Aktien aller Klassen laut 10-Q × 27,83 $). Nettoschulden 30.9.: 4,16 Mrd. $ Schulden − 2,80 Mrd. $ Cash ≈ 1,4 Mrd. $ (ohne 0,43 Mrd. $ verpfändetes Geld), bis Jahresende durch Investitionen eher 1,8–2 Mrd. $ (Schätzung) → Unternehmenswert rund 12,5–13 Mrd. $. Umsatz der letzten zwölf Monate 143 Mio. $ (Trefis), Prognose 2026 150–200 Mio. $ (Unternehmen), Konsens 2027 rund 514 Mio. $ (Trefis, ohne Datum/Analystenzahl) → rund das 25-Fache des Umsatzes 2027. Der Kurs setzt voraus, dass der Ausbau auf rund 45 Satelliten 2027 weitgehend gelingt und der Umsatz sich mehr als verdreifacht. Unser gewichteter Szenariowert (≈ 24 $) liegt unter dem Kurs.",
-   "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
-    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
-    "https://www.trefis.com/stock/asts/articles/638237/what-is-going-on-with-ast-spacemobile-stock-now-2/2026-12-24"
-   ]
-  },
-  "p3_qualitaet_bilanz": {
-   "punkte": 6,
-   "max": 20,
-   "begruendung": "10-Q (30.9.): 2,80 Mrd. $ Cash plus 0,43 Mrd. $ verpfändet, Schulden 4,16 Mrd. $ (überwiegend Wandelanleihen, zuletzt 1,15 Mrd. $ fällig 2034 im Juli). Ausgaben über Umsatz in zwölf Monaten rund 1,9 Mrd. $ (Trefis) → Reichweite gut 1,5 Jahre ohne neue Mittel, also kein K.-o. (> 12 Monate). Nicht verwässernd zugesagt: rund 1 Mrd. $ japanische Förderung (größtenteils 2027); NEU gegenüber der Vorprüfung berücksichtigt: das Unternehmen nennt zusätzlich eine ‚Pipeline‘ von rund 1,2 Mrd. $ US-halbstaatlicher Finanzierung für 2027 – nur Unternehmensaussage, nicht unterschrieben. Seit dem 10-Q keine neue Kapitalmaßnahme gefunden (Suche 25.12.; EDGAR-Liste war nicht direkt abrufbar). Verwässerung hoch (Aktienzahl +10 % im Jahr, +66 % 2024→2025), Sammelklage seit Herbst, Gründer mit Stimmrechtsmehrheit.",
+   "begruendung": "Rund 401 Mio. Aktien aller Klassen (≈ 390 Mio. laut 10-Q plus 10 Mio. an Firefly am 17.11. und bis zu 0,78 Mio. an Ligado/One Dot Six laut 8-K vom 18.11.) × 27,83 $ ≈ 11,2 Mrd. $ Börsenwert. Nettoschulden 30.9. rund 1,4 Mrd. $ (4,16 Mrd. $ Schulden − 2,80 Mrd. $ Cash); bis Jahresende kommen 400 Mio. $ Barzahlung an Firefly für die Triebwerkslizenz (Zeitpunkt nicht bestätigt) und 400–500 Mio. $ Investitionen im vierten Quartal hinzu → eher 2,0–2,3 Mrd. $ (Schätzung). Unternehmenswert damit rund 13–13,5 Mrd. $ bei Umsatz 12 Monate 143 Mio. $ und Konsens 2027 rund 514 Mio. $ (Trefis, ohne Datum) → rund das 26-Fache des Umsatzes 2027. Gewichteter Szenariowert ≈ 23 $ unter dem Kurs.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
     "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
     "https://www.trefis.com/stock/asts/articles/638237/what-is-going-on-with-ast-spacemobile-stock-now-2/2026-12-24",
-    "https://www.businesswire.com/news/home/20260721294685/en/AST-SpaceMobile-Announces-Completion-of-Private-Offering-of-$1.15-Billion-of-Convertible-Senior-Notes-Due-2034",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
+    "https://www.stocktitan.net/sec-filings/ASTS/8-k.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "max": 20,
+   "begruendung": "10-Q (30.9.): 2,80 Mrd. $ Cash plus 0,43 Mrd. $ verpfändet, Schulden 4,16 Mrd. $ (überwiegend Wandelanleihen). Ausgaben über Umsatz rund 1,9 Mrd. $ im Jahr (Trefis) → Reichweite gut 1,5 Jahre ohne neue Mittel, also kein K.-o. KORREKTUR zur Vorprüfung (‚keine neue Kapitalmaßnahme seit dem 10-Q'): Am 17.11. gab AST 10 Mio. neue Klasse-A-Aktien direkt an Firefly aus (Teilzahlung der Triebwerkslizenz für die eigene Rakete ‚Blacklift'; insgesamt 400 Mio. $ bar plus 10–14 Mio. Aktien, Prospekt 424B5), am 18.11. wurden bis zu 0,78 Mio. Aktien für Frequenzzahlungen an Ligado/One Dot Six angekündigt. Das ist rund 2,8 % zusätzliche Verwässerung und ein großes neues Ausgabenprojekt (eigene Rakete) neben dem Satellitenausbau. Neu außerdem: Die Chefbuchhalterin (Chief Accounting Officer) geht zum 20.1.2027 (8-K vom 18.12., laut Firma ohne Meinungsverschiedenheit). Aktienzahl Klasse A +25 % in zwölf Monaten (Admiral Markets), Sammelklage läuft, Gründer mit Stimmrechtsmehrheit. Japanische Förderung (rund 1 Mrd. $) und Pipeline von 1,2 Mrd. $ US-Finanzierung bleiben positiv, letztere unverbindlich.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
+    "https://www.stocktitan.net/sec-filings/ASTS/8-k.html",
+    "https://admiralmarkets.com/education/articles/shares/ast-spacemobile-stock",
+    "https://www.trefis.com/stock/asts/articles/638237/what-is-going-on-with-ast-spacemobile-stock-now-2/2026-12-24",
     "https://www.rgrdlaw.com/cases-ast-spacemobile-class-action-lawsuit-asts.html"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 3,
    "max": 10,
-   "begruendung": "Neu seit 24.12.: keine Unternehmensmeldung, keine Analystenänderung. Die Einigung mit dem Gemeinschaftsunternehmen von AT&T, T-Mobile und Verizon bleibt laut T-Mobile ‚grundsätzlich‘, nicht exklusiv, ohne Finanzangaben und abhängig von Verträgen, Starts und Genehmigungen. Analysten: MarketBeat-Durchschnittsziel 58,48 $ (7 Kaufen, 7 Halten) ist durch alte Ziele verzerrt; die jüngeren Änderungen gehen nach unten (UBS 78→43 $ am 10.11., Berenberg und Barclays je 30 $ Ende November), Yorkville Ives startet am 3.12. mit Halten. Leerverkäufe rund 26 % der frei handelbaren Aktien, 4,1 Tage zum Eindecken (Fintel, Stichtag unklar). Insiderkauf Cisneros (20.11., rund 1 Mio. $ zu 23,54 $) bleibt das einzige positive Insidersignal.",
+   "begruendung": "Seit dem 24.12. keine Unternehmensmeldung und keine Analystenänderung gefunden (Feiertage, kein Handel). Die Einigung mit dem Gemeinschaftsunternehmen von AT&T, T-Mobile und Verizon bleibt ‚grundsätzlich', nicht exklusiv, ohne Preis und Umsatzaufteilung. Jüngere Analystenänderungen gehen nach unten (UBS 78→43 $ am 10.11., Berenberg und Barclays je 30 $ Ende November); das MarketBeat-Durchschnittsziel 58,48 $ enthält veraltete Ziele. Leerverkäufe 26–29 % der frei handelbaren Aktien (Fintel ohne Stichtag; Admiral Markets 28,7 %, Stand 23.12.). Positiv bleibt nur der Insiderkauf Cisneros (20.11., rund 1 Mio. $ zu 23,54 $); negativ der Abgang der Chefbuchhalterin.",
    "quellen": [
     "https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile",
     "https://www.marketbeat.com/instant-alerts/price-ast-spacemobile-nasdaq-asts-stock-falls-24-should-you-sell-2026-12-24/",
     "https://fintel.io/ss/us/asts",
-    "https://www.benzinga.com/trading-ideas/movers/26/12/64408082/why-is-ast-spacemobile-stock-falling-wednesday"
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64408082/why-is-ast-spacemobile-stock-falling-wednesday",
+    "https://admiralmarkets.com/education/articles/shares/ast-spacemobile-stock",
+    "https://www.stocktitan.net/sec-filings/ASTS/8-k.html"
    ]
   },
   "p5_makro_sektor": {
@@ -59,26 +64,25 @@
   "p6_ereignisrisiko": {
    "punkte": 3,
    "max": 10,
-   "begruendung": "Startstatus BlueBirds 14–16, heute neu geprüft: (1) AST selbst schrieb am 9.11. nur ‚warten auf Bestätigung des Starttermins durch SpaceX‘; eine eigene Startmitteilung (bei den letzten beiden Starts kam sie mit Datum, z. B. 9.6. und 28.7.) gibt es bis 25.12. nicht. (2) Advanced Television schreibt noch am 21.12., der Start sei ‚wahrscheinlich am 30.12.‘ – ohne genannte Primärquelle. (3) Die Startdatenbanken mit ‚März 2027/frühestens Anfang 2027‘ gehen alle auf denselben Datensatz zurück (zuletzt geändert 29.11., also VOR der Meldung vom 1.12.) und sind damit eine einzige, veraltete Quelle – die Vorprüfung hatte sie als drei unabhängige Belege gezählt; zudem führt dieselbe Liste für Florida bis Ende Januar fast keine Falcon-9-Starts, ist dort also offenkundig lückenhaft. Ergebnis: Der 30.12. ist weder bestätigt noch widerlegt; ich schätze die Chance auf einen Start bis 31.12. auf rund ein Viertel (Schätzung). Das macht den Termin zu einem binären Ereignis in 3 Handelstagen: Start/Entfaltung gelungen → Erholung möglich; Verschiebung ins neue Jahr ohne Datum oder Fehlschlag → weiterer Druck. Jahreszahlen laut Trefis im März 2027.",
+   "begruendung": "Startstatus BlueBirds 14–16, am 26.12. erneut geprüft: Weder AST noch SpaceX haben den 30.12. bestätigt. Bei den letzten beiden Starts gab AST den Termin jeweils 8 Tage vorher per Mitteilung bekannt (z. B. 28.7. für den 5.8.); für den 30.12. hätte diese Mitteilung also um den 22.12. kommen müssen – bis 26.12. gibt es keine. Zwei Startpläne für Florida, heute abgerufen, führen für den Rest des Dezembers keinen Start mit festem Datum (SpaceNexus) bzw. die BlueBirds 14–16 mit ‚frühestens 1. Quartal 2027' (Space Coast Wire) – beide hängen vermutlich am selben Datenbank-Eintrag wie die Vorprüfung und sind deshalb nur schwache Belege. Ergebnis: Ich senke meine Schätzung für einen Start bis 31.12. von rund einem Viertel auf rund 10 % (Schätzung). Der Termin in termine.json ist damit unsicher; das Ereignis ist weiter binär, rückt aber wahrscheinlich ins erste Quartal. Eine Verschiebung ist teilweise eingepreist, ein überraschend kurzfristig angekündigter Start würde den Kurs dagegen stark bewegen. Jahreszahlen laut Trefis im März 2027.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+    "https://finance.yahoo.com/technology/articles/ast-spacemobile-announces-launch-date-110500570.html",
     "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm",
     "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/",
-    "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-bluebird-14-16-block-2-9-11/",
-    "https://rocketlaunch.org/launch-schedule/spacex/falcon-9",
+    "https://spacecoastwire.com/launches/schedule",
+    "https://spacenexus.us/launches/cape-canaveral/2026-12",
     "https://www.orbitalpha.cloud/launches/ast-spacemobile-bluebirds-14-16-launch"
    ]
   },
   "p7_datenlage": {
    "punkte": 7,
    "max": 15,
-   "begruendung": "Bilanz, Förderung und Startstatus vom 9.11. aus SEC-Unterlagen (Tier 1), Netzbetreiber-Einigung aus der T-Mobile-Mitteilung (Tier 1). Die kursrelevanteste offene Frage – der Starttermin – beruht nur auf Tier-3/4-Quellen, die sich widersprechen; keine Bestätigung durch AST, SpaceX oder eine FCC/FAA-Unterlage gefunden; die EDGAR-Einreichungsliste und Next Spaceflight waren heute nicht abrufbar. Leerverkaufsdaten ohne sicheren Stichtag, Umsatzkonsens 2027 ohne Datum.",
+   "begruendung": "Bilanz, Aktienausgaben und Personalwechsel aus SEC-Unterlagen (10-Q, 424B5, 8-K-Übersicht; Tier 1/3), Netzbetreiber-Einigung aus der T-Mobile-Mitteilung (Tier 1). Der Starttermin beruht weiter nur auf Tier-3/4-Quellen; neu ist der starke indirekte Hinweis, dass die übliche Startmitteilung fehlt. Leerverkaufsdaten mit abweichenden Werten (26 % / 28,7 %), Umsatzkonsens 2027 ohne Datum, Zahlungszeitpunkt der 400 Mio. $ an Firefly unbekannt.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453759/asts-20260930.htm",
-    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
     "https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile",
-    "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/",
-    "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-bluebird-14-16-block-2-9-11/"
+    "https://spacecoastwire.com/launches/schedule"
    ]
   }
  },
@@ -88,42 +92,36 @@
  "langfrist": "AST baut als einziger ernsthafter Wettbewerber von Starlink ein Satellitennetz, das normale Handys ohne Zusatzgerät erreicht, mit Frequenzrechten und Partnerschaften mit großen Netzbetreibern; die Wahl durch das Gemeinschaftsunternehmen der drei US-Netzbetreiber stärkt diese Stellung, ist aber unverbindlich und nicht exklusiv. Es fehlen noch rund 30 Satelliten bis zur Zielgröße, der Takt hängt an SpaceX (Konkurrent) und der verspäteten New Glenn. In fünf Jahren entscheidet, ob AST die Flotte mit Förder- und Fremdmitteln statt immer neuen Aktien finanziert und die Einigung in bezahlte Großhandelsverträge umwandelt.",
  "pre_mortem": [
   "Die BlueBirds 14–16 starten erst im Februar/März, New Glenn bleibt bis Frühjahr am Boden, das Ziel von 45 Satelliten rutscht auf 2028 und der Umsatz 2027 verfehlt den Konsens deutlich",
-  "Zur Deckung des Geldabflusses kommt eine neue Wandelanleihe oder Aktienausgabe zu Kursen um 20 $, weil die 1,2-Mrd.-$-Pipeline nicht rechtzeitig unterschrieben wird",
+  "Satellitenausbau und eigene Rakete (Blacklift, 400 Mio. $ bar an Firefly plus Aktien) zehren das Geld schneller auf; neue Wandelanleihe oder Aktienausgabe zu Kursen um 20 $, weil die 1,2-Mrd.-$-Pipeline nicht rechtzeitig unterschrieben wird",
   "Die Netzbetreiber verhandeln monatelang ohne Abschluss, während Starlink mit eigenen Frequenzen Kunden gewinnt"
  ],
  "bull_bedingungen": [
-  "Erfolgreicher Start und Entfaltung der BlueBirds 14–16 bis Januar, danach Starts im Monatsrhythmus",
+  "Erfolgreicher Start und Entfaltung der BlueBirds 14–16 bis spätestens Februar, danach Starts im Monatsrhythmus",
   "Verbindlicher Vertrag mit dem US-Netzbetreiber-Gemeinschaftsunternehmen mit Umsatzangaben",
   "Unterzeichnung der rund 1,2 Mrd. $ halbstaatlicher Finanzierung ohne neue Aktien",
   "Kommerzieller Dienst in den USA startet 2027"
  ],
- "gegenthese": "Alle drei US-Netzbetreiber haben AST als ersten Satellitenpartner gewählt, und mit 2,8 Mrd. $ Cash, 1 Mrd. $ Förderung aus Japan und weiteren nicht verwässernden Mitteln in Aussicht ist der nächste Ausbauschritt finanziert. Startet die Falcon 9 tatsächlich am 30.12., trifft das auf rund 26 % Leerverkäufe und einen Kurs nahe dem Jahrestief – eine kräftige Eindeckungsrally ist dann gut möglich.",
+ "gegenthese": "Alle drei US-Netzbetreiber haben AST als ersten Satellitenpartner gewählt, und mit rund 2,8 Mrd. $ Cash (30.9.), 1 Mrd. $ Förderung aus Japan und weiteren nicht verwässernden Mitteln in Aussicht ist der nächste Ausbauschritt finanziert. Bei 26–29 % Leerverkäufen und einem Kurs nahe dem Jahrestief kann schon die kurzfristige Ankündigung eines Starttermins eine kräftige Eindeckungsrally auslösen.",
  "kill_kriterien": [
-  "Erfolgreicher Start und Entfaltung der BlueBirds 14–16 plus zwei Wochenschlüsse über 40,97 $ (Wochenhoch 30.10.) → Urteil neu prüfen",
+  "Bestätigter Starttermin und erfolgreiche Entfaltung der BlueBirds 14–16 plus zwei Wochenschlüsse über 40,97 $ (Wochenhoch 30.10.) → Urteil neu prüfen",
   "Offizielle Verschiebung der BlueBirds 14–16 über Februar 2027 hinaus oder Satellitenverlust → noch negativer",
   "Schlusskurs unter 22,98 $ (Tief 15.12.) → neues Tief im Abwärtstrend",
   "Neue Aktienausgabe oder Wandelanleihe über 1 Mrd. $ → Verwässerung neu bewerten; umgekehrt unterschriebene nicht verwässernde Finanzierung ≥ 1 Mrd. $ → P3 neu bewerten"
  ],
- "bias_check": "Vierte Prüfung in wenigen Tagen; um das alte Urteil nicht zu wiederholen, habe ich die tragende Startbehauptung der Vorprüfung angegriffen – und sie hält nicht: Die ‚drei Startdatenbanken‘ waren ein einziger, veralteter Datensatz. Das macht den Starttermin offener, nicht positiver; ein möglicher Start ist kein Kaufargument, solange das Messer fällt und der Kurs über dem fairen Wert liegt. Gefahr in die andere Richtung: Nach −67 % im Jahr und 26 % Leerverkäufen kann eine einzige gute Nachricht den Kurs stark heben (Ankerung an den Abwärtstrend).",
- "naechstes_ereignis": {
-  "datum": "2026-12-30",
-  "typ": "Markt",
-  "titel": "AST SpaceMobile: möglicher Falcon-9-Start der BlueBirds 14–16 (unbestätigt, nur Presseberichte)",
-  "binaer": true,
-  "schaetzung": true
- },
+ "bias_check": "Fünfte Prüfung in wenigen Tagen, ohne neuen Kurs. Gefahr: das alte Urteil einfach fortzuschreiben. Ich habe deshalb gezielt nach dem gesucht, was das Urteil kippen könnte (Startmitteilung, neue Finanzierung) – und stattdessen eine Lücke der Vorprüfung gefunden (übersehene Aktienausgabe an Firefly). Das ‚Fehlen' einer Startmitteilung ist ein indirektes Argument; es könnte auch an den Feiertagen liegen. Gegenrichtung bleibt: Nach −67 % und hoher Leerverkaufsquote kann eine einzige gute Nachricht den Kurs stark heben.",
+ "naechstes_ereignis": null,
  "szenarien": [
   {
    "name": "tail",
    "wahrscheinlichkeit": 13,
-   "kursziel": 3.19,
+   "kursziel": 2.71,
    "annahmen": {
     "umsatz_2027_mio": 300,
     "multiple": "EV/Umsatz 15",
-    "nettoschulden_mrd": 3.0,
-    "aktien_mio": 470,
-    "verwaesserung": "+20 % ggü. 390 Mio. (Notkapitalerhöhung, Blacklift-Aktien)",
-    "rechnung": "0,30 × 15 = 4,5 Mrd. $ − 3,0 Mrd. $ = 1,5 Mrd. $ / 470 Mio. ≈ 3,19 $",
+    "nettoschulden_mrd": 3.2,
+    "aktien_mio": 480,
+    "verwaesserung": "+20 % ggü. rund 401 Mio. (Notkapitalerhöhung, weitere Blacklift-Aktien)",
+    "rechnung": "0,30 × 15 = 4,5 Mrd. $ − 3,2 Mrd. $ = 1,3 Mrd. $ / 480 Mio. ≈ 2,71 $",
     "eurusd": 1.0705
    },
    "ausloeser": "Startfehlschlag oder Startpause bis Mitte 2027, Dienst erst 2028, Finanzierung nur zu Notkonditionen.",
@@ -131,15 +129,15 @@
   },
   {
    "name": "bear",
-   "wahrscheinlichkeit": 32,
-   "kursziel": 11.8,
+   "wahrscheinlichkeit": 33,
+   "kursziel": 11.1,
    "annahmen": {
     "umsatz_2027_mio": 400,
     "multiple": "EV/Umsatz 20",
-    "nettoschulden_mrd": 2.8,
-    "aktien_mio": 440,
-    "verwaesserung": "+13 %",
-    "rechnung": "0,40 × 20 = 8,0 Mrd. $ − 2,8 = 5,2 Mrd. $ / 440 Mio. ≈ 11,8 $",
+    "nettoschulden_mrd": 3.0,
+    "aktien_mio": 450,
+    "verwaesserung": "+12 % ggü. rund 401 Mio.",
+    "rechnung": "0,40 × 20 = 8,0 Mrd. $ − 3,0 = 5,0 Mrd. $ / 450 Mio. ≈ 11,1 $",
     "eurusd": 1.0705
    },
    "ausloeser": "BlueBirds 14–16 erst im Frühjahr, New Glenn verspätet, Netzbetreiber-Einigung ohne Zahlen, neue Wandelanleihe.",
@@ -148,34 +146,34 @@
   {
    "name": "base",
    "wahrscheinlichkeit": 37,
-   "kursziel": 23.7,
+   "kursziel": 22.65,
    "annahmen": {
     "umsatz_2027_mio": 514,
     "multiple": "EV/Umsatz 24",
-    "nettoschulden_mrd": 2.4,
-    "aktien_mio": 420,
-    "verwaesserung": "+8 %",
-    "rechnung": "0,514 × 24 = 12,34 Mrd. $ − 2,4 = 9,94 Mrd. $ / 420 Mio. ≈ 23,7 $",
-    "hinweis": "Umsatz = Konsens 2027 laut Trefis; Nettoschulden: Geldabfluss ~2 Mrd. $/Jahr abzüglich japanischer Förderung (Schätzung)",
+    "nettoschulden_mrd": 2.6,
+    "aktien_mio": 430,
+    "verwaesserung": "+7 % ggü. rund 401 Mio.",
+    "rechnung": "0,514 × 24 = 12,34 Mrd. $ − 2,6 = 9,74 Mrd. $ / 430 Mio. ≈ 22,65 $",
+    "hinweis": "Umsatz = Konsens 2027 laut Trefis; Nettoschulden höher als in der Vorprüfung wegen 400 Mio. $ Barzahlung an Firefly (Schätzung) und Investitionen im 4. Quartal",
     "eurusd": 1.0705
    },
-   "ausloeser": "Starts kommen von Ende Dezember bis Q2 2027 holprig, Dienst startet 2027 in Teilen, weitere Finanzierung nötig.",
+   "ausloeser": "Starts kommen ab Januar bis Q2 2027 holprig, Dienst startet 2027 in Teilen, weitere Finanzierung nötig.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 18,
-   "kursziel": 60.7,
+   "wahrscheinlichkeit": 17,
+   "kursziel": 58.8,
    "annahmen": {
     "umsatz_2027_mio": 750,
     "multiple": "EV/Umsatz 36",
-    "nettoschulden_mrd": 1.8,
-    "aktien_mio": 415,
+    "nettoschulden_mrd": 2.0,
+    "aktien_mio": 425,
     "verwaesserung": "+6 %",
-    "rechnung": "0,75 × 36 = 27,0 Mrd. $ − 1,8 = 25,2 Mrd. $ / 415 Mio. ≈ 60,7 $",
+    "rechnung": "0,75 × 36 = 27,0 Mrd. $ − 2,0 = 25,0 Mrd. $ / 425 Mio. ≈ 58,8 $",
     "eurusd": 1.0705
    },
-   "ausloeser": "Start am 30.12. gelingt, danach Monatstakt, verbindlicher Netzbetreiber-Vertrag, 1,2 Mrd. $ US-Finanzierung unterschrieben, Leerverkäufer decken ein.",
+   "ausloeser": "Start im Januar gelingt, danach Monatstakt, verbindlicher Netzbetreiber-Vertrag, 1,2 Mrd. $ US-Finanzierung unterschrieben, Leerverkäufer decken ein.",
    "schaetzung": true
   }
  ],
@@ -184,11 +182,11 @@
  "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
  "dividende": null,
  "datenluecken": [
-  "Keine Primärbestätigung (AST, SpaceX, FCC/FAA) für den Start am 30.12.",
-  "SEC-EDGAR-Einreichungsliste und Next Spaceflight heute nicht abrufbar – ein 8-K nach dem 9.11. kann nicht ganz ausgeschlossen werden",
-  "Leerverkaufsquote ohne sicheren Stichtag",
+  "Keine Primärbestätigung (AST, SpaceX, FCC/FAA) für einen Start am 30.12.; übliche Startmitteilung 8 Tage vorher fehlt",
+  "Zahlungszeitpunkt der 400 Mio. $ Barzahlung an Firefly und Zahl der noch auszugebenden Aktien (bis 14 Mio. insgesamt)",
+  "Leerverkaufsquote: Fintel ohne Stichtag (26 %), Admiral Markets 28,7 % (23.12.)",
   "Umsatzkonsens 2027 ohne Datum und Analystenzahl",
-  "Cash zum Jahresende 2026 und Konditionen weiterer Finanzierungen",
+  "Cash zum Jahresende 2026",
   "Handelsplätze/Spreads in Deutschland"
  ],
  "quellenbewertung": [
@@ -277,18 +275,6 @@
    "gegenargument": "Veralteter Platzhalter aus Launch Library 2, älter als die Meldung vom 1.12.; keine eigenständige Bestätigung einer Verschiebung."
   },
   {
-   "url": "https://rocketlaunch.org/launch-schedule/spacex/falcon-9",
-   "titel": "RocketLaunch.org: Falcon-9-Startplan (abgerufen 24.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 4,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "unklar",
-   "kernaussage": "Bis Ende Januar nur Starts aus Vandenberg mit festem Datum (u. a. USSF-494 am 30.12.); BlueBirds 14–16 für März 2027.",
-   "gegenargument": "Nutzt denselben Datensatz wie Space Launch Schedule und ist für Florida offenkundig lückenhaft – keine unabhängige Bestätigung."
-  },
-  {
    "url": "https://www.orbitalpha.cloud/launches/ast-spacemobile-bluebirds-14-16-launch",
    "titel": "Orbitalpha: BlueBirds 14–16 Starttermin (aktualisiert 7.12.2026)",
    "quelle_tier": 4,
@@ -349,18 +335,6 @@
    "gegenargument": "Stichtag unklar; ein Teil dient der Absicherung von Wandelanleihen und ist kein echter Pessimismus."
   },
   {
-   "url": "https://kalkine.com/news/technology/how-a-december-30-falcon-9-launch-and-a-directors-share-purchase-frame-ast-spacemobile-nasdaqasts",
-   "titel": "Kalkine: 30.12.-Start und Direktorenkauf (9.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "bericht_unbestaetigt",
-   "qualitaet_punkte": 2,
-   "konfidenz": "E",
-   "relevanz": "gering",
-   "eingepreist": "unklar",
-   "kernaussage": "Stellt den 30.12. als feststehenden Termin dar.",
-   "gegenargument": "Nennt keine Quelle; schreibt erkennbar die Meldung vom 1.12. ab – zählt nicht als Bestätigung."
-  },
-  {
    "url": "https://www.rgrdlaw.com/cases-ast-spacemobile-class-action-lawsuit-asts.html",
    "titel": "Robbins Geller: Sammelklage gegen AST SpaceMobile",
    "quelle_tier": 4,
@@ -371,15 +345,86 @@
    "eingepreist": "ja",
    "kernaussage": "Wertpapier-Sammelklage nach Kursverlusten wegen Starlink-Wettbewerb und Kapitalerhöhungen läuft.",
    "gegenargument": "Kanzlei-Werbung; solche Klagen enden meist mit Vergleich ohne große Folgen für die Bilanz."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000149315226052716/form424b5.htm",
+   "titel": "AST SpaceMobile: Prospektnachtrag 424B5 – 10 Mio. Aktien an Firefly (17.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "AST zahlt Firefly für die Triebwerkslizenz 400 Mio. $ bar plus 10–14 Mio. eigene Aktien; 10 Mio. wurden ausgegeben, danach rund 310,6 Mio. Klasse-A-Aktien.",
+   "gegenargument": "Bezahlung teils in Aktien schont die Kasse; der Betrag ist im Verhältnis zu 2,8 Mrd. $ Cash verkraftbar."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/ASTS/8-k.html",
+   "titel": "Stock Titan: Übersicht der AST-8-K-Meldungen (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Letzte 8-K: Abgang der Chefbuchhalterin zum 20.1.2027 (18.12.), Aktien für Ligado (18.11.) und Firefly (17.11.); keine Startmitteilung, keine neue Finanzierung.",
+   "gegenargument": "Zusammenfassung eines Aggregators; die Meldung zum Personalwechsel nennt ausdrücklich keine Meinungsverschiedenheit."
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/articles/ast-spacemobile-announces-launch-date-110500570.html",
+   "titel": "AST SpaceMobile kündigt Starttermin für BlueBirds 11–13 an (28.7.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "AST gab den Starttermin 5.8. acht Tage vorher bekannt – Vergleichsmaßstab für den fehlenden Hinweis zum 30.12.",
+   "gegenargument": "Ein Muster aus zwei Fällen ist keine Regel; über die Feiertage kann eine Mitteilung auch kurzfristiger kommen."
+  },
+  {
+   "url": "https://spacecoastwire.com/launches/schedule",
+   "titel": "Space Coast Wire: Startplan Florida (abgerufen 26.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Keine Starts mehr im Dezember gelistet; BlueBird 14–16 mit ‚frühestens 1. Quartal 2027'.",
+   "gegenargument": "Speist sich vermutlich aus derselben Startdatenbank wie die Vorprüfung – keine unabhängige Bestätigung einer Verschiebung."
+  },
+  {
+   "url": "https://spacenexus.us/launches/cape-canaveral/2026-12",
+   "titel": "SpaceNexus: Starts Cape Canaveral Dezember 2026 (abgerufen 26.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Kein Start mit festem Datum bis Jahresende von Cape Canaveral.",
+   "gegenargument": "Unbekannte Seite ohne Aktualisierungsdatum; nur Warnsignal, kein Beleg."
+  },
+  {
+   "url": "https://admiralmarkets.com/education/articles/shares/ast-spacemobile-stock",
+   "titel": "Admiral Markets: AST-Aktie – Netzbetreiber-Deal noch nicht unterschrieben (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Starttermin weiter offen, Einigung nur grundsätzlich, Leerverkäufe 28,7 %, Aktienzahl +25 % in einem Jahr, Investitionen Q4 400–500 Mio. $.",
+   "gegenargument": "Broker-Lernseite mit Werbezweck; Zahlen nur als Warnsignal genutzt."
   }
  ],
  "negativ_suche": [
-  "AST SpaceMobile convertible notes offering OR downgrade OR lawsuit OR short seller December 2026 (25.12.) – nur die bekannte Sammelklage und die Wandelanleihe vom Juli, keine neue Platzierung, kein Short-Report",
-  "AST SpaceMobile BlueBird 14 15 16 launch delayed 2027 (25.12.) – New Glenn auf frühestens Februar/März verschoben; für die Falcon 9 nur widersprüchliche Berichte",
-  "\"AST SpaceMobile Announces Launch Date for BlueBird Satellites 14\" (25.12.) – keine solche Mitteilung gefunden",
-  "SpaceX FCC AST SpaceMobile objection spectrum December 2026 (25.12.) – SpaceX/AT&T-Frequenzstreit bekannt, nichts Neues",
-  "ASTS short interest December 2026 (25.12.) – rund 26 % der frei handelbaren Aktien (Fintel, Stichtag unklar)"
+  "AST SpaceMobile 8-K December 2026 offering OR convertible OR financing (26.12.) – keine neue Platzierung; aber übersehene Aktienausgabe an Firefly (10 Mio., 17.11.) und Abgang der Chefbuchhalterin (8-K 18.12.) gefunden",
+  "\"AST SpaceMobile Announces\" launch date BlueBird 14, 15 and 16 (26.12.) – keine Startmitteilung; bei früheren Starts kam sie 8 Tage vorher",
+  "Falcon 9 launch schedule late December 2026 Cape Canaveral (26.12.) – Startpläne zeigen keinen Florida-Start mit festem Datum bis Jahresende, BlueBirds ‚frühestens Q1 2027'",
+  "AST SpaceMobile news December 26 2026 (26.12.) – nichts Neues seit der Netzbetreiber-Einigung; Leerverkäufe 28,7 % laut Admiral Markets"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Die Vorprüfung hielt einen Start am 30.12. für ‚sehr unwahrscheinlich‘ und stützte das auf drei Startdatenbanken – das war ein Fehler, denn alle drei speisen sich aus einem Datensatz von vor der Meldung. Ich halte den Termin jetzt für offen (Chance auf Start bis 31.12. rund ein Viertel, Schätzung), kann ihn aber ebenfalls nicht mit einer Primärquelle belegen; EDGAR-Liste und Next Spaceflight waren nicht abrufbar. Das Urteil hängt daran nicht: Es ruht auf Abwärtstrend, Bewertung über dem fairen Wert und dem Finanzierungsbedarf. Szenarien nur leicht angepasst (Bull-Netto­schulden niedriger wegen möglicher US-Finanzierung)."
+ "selbstkritik": "Die Vorprüfung vom 25.12. schrieb, seit dem 10-Q gebe es keine neue Kapitalmaßnahme – das war falsch: Die Ausgabe von 10 Mio. Aktien an Firefly und die 400-Mio.-$-Barzahlung waren übersehen; ich habe Aktienzahl und Nettoschulden in den Szenarien angepasst (Base 23,7 → 22,65 $). Meine neue Startschätzung (rund 10 % bis 31.12.) stützt sich auf ein Muster aus zwei früheren Mitteilungen und auf Startpläne, die wahrscheinlich aus derselben Datenbank stammen – beides indirekt. Das Urteil hängt daran nicht: Abwärtstrend, Bewertung über dem fairen Wert und Finanzierungsbedarf tragen es. Zwei News-Links aus webnews.json (kotakneo, foreignpolicyjournal) konnte ich nicht öffnen."
 }
