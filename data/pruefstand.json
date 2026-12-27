@@ -2,9 +2,9 @@
  "rows": [
   {
    "symbol": "NVDA",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-25",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 141.83,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -67,8 +67,9 @@
     "p5_makro_sektor": {
      "punkte": 2,
      "max": 10,
-     "begruendung": "Trump sagte am 24.12. gegenüber NBC, er werde den Export Controls Modernization Act unterschreiben, ‚viele Details liegen beim Präsidenten‘ (ABC, Yahoo Finance). Inhalt: keine Lizenzen für Blackwell-Klasse-Chips nach China, H200-Klasse nur mit 15 Tagen Vorab-Mitteilung an den Kongress und höchstens halb so viele Einheiten wie in den USA, Leistungsschwellen 18 Monate eingefroren, Cloud-Zugriffsregeln, Nachverfolgungspflicht für exportierte Rechenzentrumschips, Strafen bis zum Vierfachen des Geschäftswerts. Chipwerte fielen nach der Meldung kurz auf Tagestiefs und erholten sich. Leicht positiv: Laut Trump wird der Handelsfrieden mit China bis 10.7.2027 verlängert (von China nicht bestätigt); Santa-Claus-Rally (S&P 500 +0,7 % am 24.12.). Gegenwind: Markt erwartet eine Fed-Erhöhung am 27.1. (Termine), Peking erwägt laut Berichten Vergeltung über Seltene Erden; KI-Sektor bleibt überfüllt und Nvidia ist 2026 der schwächste große Chipwert. Dollar-Risiko bei EUR/USD 1,0705. Unverändert 2.",
+     "begruendung": "27.12.: Laut Al Jazeera (25.12.) ist das Gesetz noch nicht unterschrieben, die Frist läuft bis 1.1.; Pekings Außenministerium droht mit ‚entschlossenen Gegenmaßnahmen‘, der Branchenverband SIA spricht von ‚extremer Gesetzgebung‘. Trump sagte am 24.12. gegenüber NBC, er werde den Export Controls Modernization Act unterschreiben, ‚viele Details liegen beim Präsidenten‘ (ABC, Yahoo Finance). Inhalt: keine Lizenzen für Blackwell-Klasse-Chips nach China, H200-Klasse nur mit 15 Tagen Vorab-Mitteilung an den Kongress und höchstens halb so viele Einheiten wie in den USA, Leistungsschwellen 18 Monate eingefroren, Cloud-Zugriffsregeln, Nachverfolgungspflicht für exportierte Rechenzentrumschips, Strafen bis zum Vierfachen des Geschäftswerts. Chipwerte fielen nach der Meldung kurz auf Tagestiefs und erholten sich. Leicht positiv: Laut Trump wird der Handelsfrieden mit China bis 10.7.2027 verlängert (von China nicht bestätigt); Santa-Claus-Rally (S&P 500 +0,7 % am 24.12.). Gegenwind: Markt erwartet eine Fed-Erhöhung am 27.1. (Termine), Peking erwägt laut Berichten Vergeltung über Seltene Erden; KI-Sektor bleibt überfüllt und Nvidia ist 2026 der schwächste große Chipwert. Dollar-Risiko bei EUR/USD 1,0705. Unverändert 2.",
      "quellen": [
+      "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
       "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
       "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
       "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
@@ -124,11 +125,11 @@
    "ko_urteil": null,
    "bias_check": "Recency-Gefahr: Drei Erholungstage, ein höheres Tief und ein spektakulärer, aber unbestätigter SpaceX-Bericht verleiten zur Wende-These; ich habe deshalb nur P1 um einen Punkt angehoben. Umgekehrt nicht überreagieren: Die Unterschrift ist schlecht für die China-Hoffnung, aber China ist in der Prognose schon null – kein neuer K.-o. daraus. Das Urteil hängt weiter am K.-o. der Ermittlungen, nicht an der Bewertung; das ist eine bewusste Entscheidung gegen das Schnäppchen-Denken.",
    "naechstes_ereignis": {
-    "datum": "2027-01-02",
+    "datum": "2027-01-01",
     "typ": "Politik",
-    "titel": "USA: Unterschrift von Präsident Trump unter das Chip-Exportgesetz (am 24.12. angekündigt, noch nicht vollzogen; Kongress vertagt sich am 3.1.2027)",
+    "titel": "USA: Frist für Unterschrift oder Veto zum Chip-Exportgesetz (Trump hat die Unterschrift am 24.12. angekündigt; China droht mit Gegenmaßnahmen)",
     "binaer": false,
-    "schaetzung": true,
+    "schaetzung": false,
     "tage": 5
    },
    "warnchips": [
@@ -152,7 +153,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -335,6 +336,18 @@
     "rs_6m_vs_sektor_pp": 0.0
    },
    "quellenbewertung": [
+    {
+     "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+     "titel": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China (25.12.2026)",
+     "quelle_tier": 2,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "teilweise",
+     "kernaussage": "Das Gesetz verlangt Standortprüfung für Spitzenchips, Meldepflichten und höhere Strafen; Unterschrift angekündigt, Frist 1.1., China droht mit Gegenmaßnahmen.",
+     "gegenargument": "Die Exportregeln galten für China schon vorher weitgehend; der Kurs stieg in der Woche bis 24.12. trotz des Gesetzes um rund 14 %."
+    },
     {
      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
      "titel": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously (24.12.2026)",
@@ -542,6 +555,8 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Nvidia chip export bill signed Trump December 2026 – noch nicht unterschrieben (Stand 25.12.), China droht Gegenmaßnahmen an (27.12.)",
+    "Nvidia stock news December 26 2026 – Treffer zum Groq-Deal stammen aus 2025, nichts Neues 2026 (27.12.)",
     "Nvidia class action lawsuit OR downgrade OR \"price target cut\" OR Moody's December 2026 (25.12.; Sammelklagen mit Lead-Plaintiff-Frist 8.1.2027, keine Moody's-Abstufung gefunden)",
     "S&P Global Ratings Nvidia lowered AA- negative outlook internal controls (25.12.; Reuters-Meldung bestätigt AA−, Ausblick negativ)",
     "Nvidia chip diversion probe widened Gigabyte Asus servers (25.12.; US-Prüfung von Gigabyte/Asus-Servern laut The Information, Gigabyte stoppt Südostasien-Lieferungen)",
@@ -552,7 +567,7 @@
   },
   {
    "symbol": "PLTR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 208.16,
@@ -679,11 +694,11 @@
     "crv": 2.02,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
-    "herleitung": "Kauflimit 144,50: knapp über Tiefster Schluss 60 Tage (143,49). Bewertungsgrenze 157,60 (Base-Ziel 197,00 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 3,60 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Tiefster Schluss 60 Tage (143,49) abzüglich 1·σ·√5. Tranche 2 knapp über Wochen-Tief vom 24.07.2026 (122,92); CRV bezogen auf den Durchschnittskurs.",
+    "herleitung": "Kauflimit 144,50: knapp über Wochen-Tief vom 20.11.2026 (143,49). Bewertungsgrenze 157,60 (Base-Ziel 197,00 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 3,60 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 20.11.2026 (143,49) abzüglich 1·σ·√5. Tranche 2 knapp über Wochen-Tief vom 24.07.2026 (122,92); CRV bezogen auf den Durchschnittskurs.",
     "waehrung": "USD"
    },
    "limit_historie": [
@@ -895,7 +910,7 @@
   },
   {
    "symbol": "AMD",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 481.1,
@@ -1024,7 +1039,7 @@
     "crv": 11.07,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -1334,9 +1349,9 @@
   },
   {
    "symbol": "AVGO",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-18",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 398.38,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -1348,12 +1363,12 @@
    },
    "urteil": "eingeschraenkt",
    "urteil_kurz": "Eingeschränkt: Broadcom liegt nach +7,9 % am 17.12. wieder über der 200-Tage-Linie und ist mit rund dem 20-Fachen des erwarteten Gewinns nicht teuer, doch der Anstieg von rund 21 % seit dem 10.12. kam vor allem mit der ganzen Chip-Branche. Der Bericht über einen KI-Chip für SpaceX ist von Musk dementiert und spielt für das Urteil keine Rolle – höchstens kleine Position, besser einen Rücksetzer Richtung 360–368 $ abwarten.",
-   "pruefscore": 63,
+   "pruefscore": 64,
    "signal_alt": "Auf Rücksetzer warten",
    "teilscores": {
     "p1_trend": {
      "punkte": 10,
-     "begruendung": "Schluss 17.12. 389,05 $ (+7,9 %): jetzt 5,7 % über der seitwärts laufenden 200-Tage-Linie (367,95 $, Steigung −0,15 %) und deutlich über der 50-Tage-Linie (334,16 $), die aber noch unter der 200-Tage-Linie liegt. Tagestiefs steigen (300,86 → 310,22 $), Wochentiefs noch nicht (359,81 → 352,81 → 293,69 $). Über 3 und 6 Monate 25 bzw. 30 Prozentpunkte stärker als der KI-Sektor. Dagegen: rund +21 % seit dem Schluss vom 10.12. (322,66 $), direkt darüber Widerstände bei 399 und 410 $, Schwankung 65 % p. a. weit über dem Jahresmittel (48 %).",
+     "begruendung": "Schluss 24.12.: 398,38 $, 7,9 % über der seitwärts laufenden 200-Tage-Linie (369 $) und 18 % über der 50-Tage-Linie (338 $). Seit dem 17.12. Seitwärtsbewegung zwischen 389 und 400 $ knapp unter dem Widerstand 399–400 $ (Hoch der letzten 60 Tage). Höhere Tagestiefs, Wochentiefs noch nicht.",
      "quellen": [],
      "max": 15
     },
@@ -1378,9 +1393,10 @@
      "max": 20
     },
     "p4_revisionen_news": {
-     "punkte": 6,
-     "begruendung": "Gewinnschätzungen nach dem KI-Ausblick (125 Mrd. $ für GJ 2027) gestiegen, Konsens-EPS 19,76 $; zugleich senkten mehrere Häuser am 10.12. ihre Ziele (Freedom 510 → 465 $, Raymond James 475 → 453 $, Truist 520 → 490 $), Cantor hob auf 600 $. Neu seit 12.12.: Reuters meldete am 16.12., SpaceX entwickle mit Broadcom einen eigenen KI-Chip (Produktion frühestens Mitte 2028); Musk antwortete auf X mit „Not true“, Broadcom und SpaceX äußerten sich nicht. Selbst wahr wäre das vor 2028 ohne Umsatzbeitrag – keine Punkte dafür. Kein neues belastbares Negativereignis gefunden.",
+     "punkte": 7,
+     "begruendung": "27.12.: Erste Group stufte am 23.12. von Halten auf Kaufen; Konsensziel laut MarketBeat 519 $ (33 Kaufen, 5 Halten). Direktor Henry Samueli verkaufte am 14.12. Aktien für 25 Mio. $ (10b5-1-Plan, 0,23 % seines Bestands). +1 Punkt. Gewinnschätzungen nach dem KI-Ausblick (125 Mrd. $ für GJ 2027) gestiegen, Konsens-EPS 19,76 $; zugleich senkten mehrere Häuser am 10.12. ihre Ziele (Freedom 510 → 465 $, Raymond James 475 → 453 $, Truist 520 → 490 $), Cantor hob auf 600 $. Neu seit 12.12.: Reuters meldete am 16.12., SpaceX entwickle mit Broadcom einen eigenen KI-Chip (Produktion frühestens Mitte 2028); Musk antwortete auf X mit „Not true“, Broadcom und SpaceX äußerten sich nicht. Selbst wahr wäre das vor 2028 ohne Umsatzbeitrag – keine Punkte dafür. Kein neues belastbares Negativereignis gefunden.",
      "quellen": [
+      "https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-stock-jumps-28-following-analyst-upgrade-2026-12-23/",
       "https://stockanalysis.com/stocks/avgo/forecast/",
       "https://ca.investing.com/news/stock-market-news/spacex-partners-with-broadcom-to-develop-custom-ai-chip-reuters-reports-5017605",
       "https://finance.yahoo.com/technology/ai/articles/elon-musk-denies-spacex-broadcom-114828677.html"
@@ -1444,9 +1460,7 @@
     "binaer": false,
     "tage": 48
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "wachstum",
    "revisionen": "positiv",
    "verwaesserungsrisiko": false,
@@ -1465,7 +1479,7 @@
     "crv": 3.22,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.09,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -1719,6 +1733,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-stock-jumps-28-following-analyst-upgrade-2026-12-23/",
+     "titel": "MarketBeat: Broadcom stock jumps 2.8% following analyst upgrade (23.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Erste Group auf Kaufen; Konsensziel 519 $; Samueli-Verkauf 25 Mio. $ nach Plan.",
+     "gegenargument": "Kleines Analysehaus; Kaufkonsens ist bei Broadcom seit Monaten breit und damit wenig neu."
+    },
+    {
      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
      "titel": "Broadcom 8-K: Ergebnisse Q4 GJ 2026 (9.12.2026)",
      "quelle_tier": 1,
@@ -1817,6 +1843,7 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Broadcom short seller OR lawsuit OR downgrade OR \"customer concentration\" December 2026 AVGO – keine neue Herabstufung oder Klage, Kundenkonzentration (Google, Anthropic) bleibt das Hauptrisiko (27.12.)",
     "Broadcom stock downgrade OR \"price target\" OR \"short seller\" OR lawsuit December 15 16 17 2026",
     "Musk denies report SpaceX Broadcom AI chip partnership"
    ],
@@ -1824,7 +1851,7 @@
   },
   {
    "symbol": "TSM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 348.11,
@@ -2371,7 +2398,7 @@
   },
   {
    "symbol": "MSFT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 466.63,
@@ -2516,11 +2543,11 @@
     "crv": 2.4,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.16,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
-    "herleitung": "Kauflimit 425,50: knapp über Tiefster Schluss 60 Tage (422,28). Bewertungsgrenze 441,88 (Base-Ziel 505,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,08 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Tiefster Schluss 60 Tage (422,28) abzüglich 1·σ·√5. ",
+    "herleitung": "Kauflimit 425,50: knapp über Tiefster Schluss 20 Tage (422,28). Bewertungsgrenze 441,88 (Base-Ziel 505,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,08 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Tiefster Schluss 20 Tage (422,28) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
    "limit_historie": [
@@ -2870,7 +2897,7 @@
   },
   {
    "symbol": "AAPL",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 345.67,
@@ -3009,7 +3036,7 @@
     "crv": 4.09,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -3351,7 +3378,7 @@
   },
   {
    "symbol": "GOOGL",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 292.91,
@@ -3477,7 +3504,7 @@
     "crv": 2.08,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.5,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -3676,7 +3703,7 @@
   },
   {
    "symbol": "AMZN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 274.21,
@@ -3804,7 +3831,7 @@
     "crv": 2.41,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -4007,7 +4034,7 @@
   },
   {
    "symbol": "META",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 736.89,
@@ -4147,7 +4174,7 @@
     "crv": 3.89,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -4430,7 +4457,7 @@
   },
   {
    "symbol": "NEE",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 83.95,
@@ -4563,7 +4590,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -4782,7 +4809,7 @@
   },
   {
    "symbol": "FSLR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 149.78,
@@ -4913,7 +4940,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -5145,7 +5172,7 @@
   },
   {
    "symbol": "ENPH",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 21.76,
@@ -5295,7 +5322,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -5563,9 +5590,9 @@
   },
   {
    "symbol": "GEV",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-17",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 813.74,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -5574,13 +5601,13 @@
     "hinweise": []
    },
    "urteil": "eingeschraenkt",
-   "urteil_kurz": "Jetzt nicht hinterherkaufen: Nach +12 % in drei Handelstagen liegt GE Vernova noch 19 % unter der fallenden 200-Tage-Linie. Die verdoppelte Dividende bringt nur rund 0,5 % im Jahr, und der freie Mittelzufluss dürfte sich 2027 laut Analysten etwa halbieren. Das Geschäft ist stark, der Einstieg aber nicht günstig genug.",
+   "urteil_kurz": "Jetzt nicht hinterherkaufen: GE Vernova hat sich seit dem 11.12. um 19 % erholt, liegt aber noch 14 % unter der fallenden 200-Tage-Linie; der freie Mittelzufluss dürfte sich 2027 laut Analysten etwa halbieren. Das Geschäft ist stark, der Einstieg aber nicht günstig genug.",
    "pruefscore": 50,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
      "punkte": 3,
-     "begruendung": "Schluss 16.12. 767,07 $ (+8,6 %), 12 % über dem Tief vom 11.12. (684,93 $). Trotzdem 18,9 % unter der fallenden 200-Tage-Linie (945,92 $) und 7 % unter der 50-Tage-Linie (824,98 $), die selbst unter der 200-Tage-Linie liegt. Das letzte Tief lag tiefer als die vorigen (731 → 685 $): Das ist bisher eine Erholung im Abwärtstrend. Schwankung 68 % p. a. gegen 48 % im Jahresmittel.",
+     "begruendung": "Schluss 24.12.: 813,74 $, knapp über der 50-Tage-Linie (803,56 $), aber 13,8 % unter der fallenden 200-Tage-Linie (944 $). Höhere Tagestiefs seit dem Tief vom 11.12. (684,93 $), Wochentiefs noch nicht; seit 17.12. seitwärts zwischen 799 und 822 $. Widerstand 854 $ (Hoch der letzten 20 Tage) nicht erreicht.",
      "quellen": [],
      "max": 15
     },
@@ -5605,8 +5632,9 @@
     },
     "p4_revisionen_news": {
      "punkte": 4,
-     "begruendung": "Positiv: Citi stufte am 14.12. auf Kaufen hoch, senkte das Kursziel aber von 1.000 auf 988 $. Der Vorstandschef hob am 3.12. die Erwartung für neue Gasverträge im 4. Quartal auf 15–20 GW an (zuvor mindestens 13). Negativ: Redburn (590 $) und JPMorgan (950 $) stuften Anfang Dezember ab. Die Dividende steigt von 0,50 auf 1,00 $ je Quartal (Mitteilung vom 15.12.). Das Rückkaufprogramm über 20 Mrd. $ besteht schon seit Oktober und ist nicht neu; laut Firma sank die Aktienzahl im Quartal um mehr als 2 %. Insgesamt ‚gemischt‘.",
+     "begruendung": "27.12.: Huatai stufte im Dezember von ‚Add‘ auf Verkaufen (Ziel 498 $), BMO bestätigte am 8.12. ‚Outperform‘ (1.075 $). Direktor Stephen Angel kaufte am 11.12. für 1,04 Mio. $ Aktien zu 695,40 $ (Insiderkauf). Konsensziel laut MarketBeat 1.103 $. Positiv: Citi stufte am 14.12. auf Kaufen hoch, senkte das Kursziel aber von 1.000 auf 988 $. Der Vorstandschef hob am 3.12. die Erwartung für neue Gasverträge im 4. Quartal auf 15–20 GW an (zuvor mindestens 13). Negativ: Redburn (590 $) und JPMorgan (950 $) stuften Anfang Dezember ab. Die Dividende steigt von 0,50 auf 1,00 $ je Quartal (Mitteilung vom 15.12.). Das Rückkaufprogramm über 20 Mrd. $ besteht schon seit Oktober und ist nicht neu; laut Firma sank die Aktienzahl im Quartal um mehr als 2 %. Insgesamt ‚gemischt‘.",
      "quellen": [
+      "https://www.marketbeat.com/instant-alerts/price-ge-vernova-nyse-gev-shares-up-18-still-a-buy-2026-12-23/",
       "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
       "https://cryptobriefing.com/ge-vernova-shares-rise-citi-upgrade/",
       "https://www.tikr.com/blog/ge-vernova-is-up-18-in-a-year-down-39-from-its-high-is-jpmorgan-right-about-peaking-power-orders",
@@ -5673,9 +5701,7 @@
     "schaetzung": true,
     "tage": 23
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "qualitaet",
    "revisionen": "gemischt",
    "verwaesserungsrisiko": false,
@@ -5694,7 +5720,7 @@
     "crv": 2.28,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.05,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -5847,6 +5873,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://www.marketbeat.com/instant-alerts/price-ge-vernova-nyse-gev-shares-up-18-still-a-buy-2026-12-23/",
+     "titel": "MarketBeat: GE Vernova shares up 1.8% (23.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "analystenmeinung",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Huatai auf Verkaufen (498 $), Insiderkauf eines Direktors (1,04 Mio. $ am 11.12.), Konsens ‚Moderate Buy‘ mit 1.103 $.",
+     "gegenargument": "Ein einzelner Verkaufen-Analyst gegen breiten Kaufkonsens; der Insiderkauf ist klein im Verhältnis zum Börsenwert."
+    },
+    {
      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
      "titel": "GE Vernova doubles dividend and appoints CEO Scott Strazik chair of the board (15.12.2026)",
      "quelle_tier": 1,
@@ -5981,13 +6019,14 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "GE Vernova stock December 22 23 2026 news analyst – Huatai Verkaufen mit 498 $ als neue negative Stimme (27.12.)",
     "GE Vernova stock December 16 2026 dividend doubles downgrade risk gas turbine oversupply analyst"
    ],
    "selbstkritik": "50 Punkte liegen genau auf der Grenze zwischen „eingeschränkt“ und „widersprochen“; ein Punkt weniger würde das Urteil kippen. Die Szenarien rechnen jetzt mit dem Gewinn 2028 statt 2027, weil in zwölf Monaten dieser Gewinn bewertet wird; das hebt den mittleren Fall von 733 auf 772 $. Umsätze und Nettobarmittel sind eigene Schätzungen."
   },
   {
    "symbol": "CEG",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 280.66,
@@ -6117,7 +6156,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -6373,9 +6412,9 @@
   },
   {
    "symbol": "LLY",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-16",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 1349.81,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -6384,13 +6423,13 @@
     "hinweise": []
    },
    "urteil": "eingeschraenkt",
-   "urteil_kurz": "Sehr starkes Unternehmen, aber jetzt nicht voll einsteigen: Die Aktie ist seit dem 7.12. um 6 % gefallen und steht genau auf einer wichtigen Kursmarke, während die Preise der Abnehmmittel sinken. Bessere Kurse abwarten.",
-   "pruefscore": 69,
+   "urteil_kurz": "Sehr starkes Unternehmen, aber jetzt nicht voll einsteigen: Die Aktie ist im Dezember unter eine wichtige Kursmarke gefallen und erholt sich erst, während Novo ab 1.1. die Preise halbiert. Bessere Kurse abwarten, unsere Kaufmarke liegt nahe der 200-Tage-Linie.",
+   "pruefscore": 68,
    "signal_alt": "Nicht hinterherlaufen",
    "teilscores": {
     "p1_trend": {
-     "punkte": 9,
-     "begruendung": "Schluss 15.12.: 1.347,48 $ (−1,2 %), fast genau auf dem Tief vom 20.11. (1.347,11 $) und der 50-Tage-Linie (1.342 $). Seit dem 7.12. rund −6 %; das Tagestief vom 1.12. (1.377 $) ist gebrochen. Langfristig stark: 17,7 % über der steigenden 200-Tage-Linie (1.145 $), höhere Wochentiefs, 3 Monate 21 Prozentpunkte stärker als der Sektor. Ein Bruch der Marke würde viel Luft nach unten öffnen.",
+     "punkte": 8,
+     "begruendung": "Schluss 24.12.: 1.349,81 $ (+1,5 %). Zwischen 16. und 23.12. schloss die Aktie sechsmal unter 1.341 $ (Tief 1.314,47 $ am 21.12.) – unser Kill-Kriterium für den kurzfristigen Trend wurde damit ausgelöst; seither Erholung, aber noch unter der 50-Tage-Linie (1.362 $). Langfristig intakt: 16,6 % über der steigenden 200-Tage-Linie (1.158 $), höhere Wochentiefs, 3 Monate 12 Prozentpunkte stärker als der Sektor.",
      "quellen": [
       "https://www.marketbeat.com/instant-alerts/price-eli-lilly-and-company-nyse-lly-stock-falls-12-heres-what-happened-2026-12-15/"
      ],
@@ -6414,8 +6453,9 @@
     },
     "p4_revisionen_news": {
      "punkte": 7,
-     "begruendung": "Die Schätzung für 2027 stieg von 47,26 auf 51,08 $; für 2026 sank sie wegen Abschreibungen auf zugekaufte Forschung (Prognose jetzt 35–36 $). TD Cowen hob am 8.12. auf 1.700 $, Durchschnittsziel 1.482 $. Dagegen China Merchants am 12.11. auf Halten und ein planmäßiger Vorstandsverkauf über 7 Mio. $. Foundayo ist nun auch gegen Typ-2-Diabetes zugelassen – die Aktie fiel trotzdem.",
+     "begruendung": "27.12.: Keine neue Herabstufung gefunden (HSBC ‚Reduce‘ mit 850 $ stammt vom März). Retatrutid schlug Zepbound in der direkten Phase-3-Studie (25,7 % gegen 20,3 % Gewichtsverlust, 7.12.). Gegenwind: Novo halbiert ab 1.1. die US-Listenpreise für Wegovy/Ozempic auf 675 $ im Monat und bringt Glemway im Januar. Die Schätzung für 2027 stieg von 47,26 auf 51,08 $; für 2026 sank sie wegen Abschreibungen auf zugekaufte Forschung (Prognose jetzt 35–36 $). TD Cowen hob am 8.12. auf 1.700 $, Durchschnittsziel 1.482 $. Dagegen China Merchants am 12.11. auf Halten und ein planmäßiger Vorstandsverkauf über 7 Mio. $. Foundayo ist nun auch gegen Typ-2-Diabetes zugelassen – die Aktie fiel trotzdem.",
      "quellen": [
+      "https://stockanalysis.com/news/lilly-retatrutide-beats-zepbound-weight-loss-trial/",
       "https://www.marketbeat.com/instant-alerts/price-eli-lilly-and-company-nyse-lly-stock-falls-12-heres-what-happened-2026-12-15/",
       "https://247wallst.com/investing/2026/12/08/eli-lilly-stock-the-100-billion-question-every-investor-should-be-asking/"
      ],
@@ -6459,10 +6499,10 @@
    ],
    "gegenthese": "Umsatz +39 %, steigende Gewinnschätzungen für 2027, 30 Mrd. $ Aktienrückkauf und eine Bruttomarge von 84 %: Wer auf 1.154 $ wartet, verpasst sehr wahrscheinlich ein weiteres starkes Jahr. Der Rückgang kam ohne schlechte Firmennachricht genau an eine Unterstützung.",
    "kill_kriterien": [
-    "Mehrere Schlusskurse unter 1.341 $ (50-Tage-Linie und Novembertief) → kurzfristiger Trend gebrochen, nächste Unterstützung erst um 1.145 $",
+    "Schlusskurs unter 1.314 $ (Tief vom 21.12.) → kurzfristiger Abwärtstrend bestätigt, nächste Unterstützung erst um 1.158 $ (200-Tage-Linie)",
     "Prognose 2027 (Februar) mit Umsatzwachstum unter 15 %",
     "US-Nettopreise fallen um mehr als 15 % im Jahresvergleich (zuletzt −7 %)",
-    "positiv: Schlusskurs über 1.428 $ bei stabilen Preisen → wieder „bestätigt“ möglich"
+    "Positiv: Schlusskurs über 1.443 $ (Hoch der letzten 60 Tage) → Trend wieder intakt"
    ],
    "ko_urteil": null,
    "bias_check": "Die Abstufung von „bestätigt“ auf „eingeschränkt“ beruht auf einem Punkt: 69 statt 70. Ich habe geprüft, ob nur der Kursrückgang dahintersteckt – teilweise ja, aber auch der Preisrückgang von 15 % war in der letzten Prüfung nicht berücksichtigt.",
@@ -6475,9 +6515,7 @@
     "binaer": false,
     "tage": 29
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "qualitaet",
    "revisionen": "positiv",
    "verwaesserungsrisiko": false,
@@ -6496,7 +6534,7 @@
     "crv": 4.41,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -6625,6 +6663,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://stockanalysis.com/news/lilly-retatrutide-beats-zepbound-weight-loss-trial/",
+     "titel": "Lilly's retatrutide beats Zepbound in head-to-head trial (Dezember 2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 7,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Retatrutid erzielte in der direkten Vergleichsstudie 25,7 % Gewichtsverlust gegen 20,3 % mit Zepbound.",
+     "gegenargument": "Wiedergabe einer Unternehmensmitteilung; Sicherheitsdaten und Zulassung stehen noch aus, der Kurs reagierte kaum."
+    },
+    {
      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
      "titel": "Lilly 8-K: Ergebnisse Q3 2026 (29.10.2026)",
      "quelle_tier": 1,
@@ -6687,13 +6737,14 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Eli Lilly downgrade OR lawsuit OR \"price target cut\" December 2026 – nur HSBC-Herabstufung vom März (850 $), keine neue gefunden (27.12.)",
     "Eli Lilly stock falls December 2026 downgrade price pressure Foundayo prescriptions analyst concern lawsuit"
    ],
    "selbstkritik": "Der Urteilswechsel ist knapp (ein Punkt) und kann sich schnell umkehren. Das Kauflimit liegt 14 % unter dem Kurs und wird wahrscheinlich nicht ausgeführt; zwischen 1.342 und 1.146 $ gibt es in unseren Daten keine Unterstützung. Verschuldung und freien Cashflow habe ich nicht geprüft."
   },
   {
    "symbol": "ISRG",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 438.28,
@@ -7127,9 +7178,9 @@
   },
   {
    "symbol": "NVO",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-22",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 39.61,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -7138,13 +7189,13 @@
     "hinweise": []
    },
    "urteil": "eingeschraenkt",
-   "urteil_kurz": "Höchstens eine kleine Position zu deutlich tieferen Kursen: Die Aktie ist mit einem KGV von rund 11 billig, liegt aber jetzt über 10 % unter der fallenden 200-Tage-Linie. Lillys Abnehmpille Foundayo ist seit 16.12. auch in der EU zugelassen, und der eigentliche Test – die Prognose 2027 – kommt erst Anfang Februar.",
+   "urteil_kurz": "Höchstens eine kleine Position zu deutlich tieferen Kursen: Novo ist mit einem KGV von rund 11 billig und hat mit Glemway eine neue Abnehmspritze zugelassen, halbiert aber ab 1.1. die US-Listenpreise und verliert Anteile an Lilly; der eigentliche Test – die Prognose 2027 – kommt erst Anfang Februar.",
    "pruefscore": 53,
    "signal_alt": "Einstieg denkbar",
    "teilscores": {
     "p1_trend": {
      "punkte": 3,
-     "begruendung": "Schluss 21.12.: 38,14 $ (−0,9 %), damit 10,4 % unter der fallenden 200-Tage-Linie (42,57 $, Steigung −0,7 %) – der Signalwechsel. Unter der 50-Tage-Linie (39,97 $), 50-Tage- unter 200-Tage-Linie. Tagestiefs fallen (40,78 → 39,51 $), Wochentiefs steigen nur knapp (37,32 → 37,82 $). Nächste Unterstützungen 37,82 $ (20.11.) und 37,32 $ (2.10.), darunter 35,74 $ und das 52-Wochen-Tief 35,12 $. In 3 Monaten −18 %, 14 Prozentpunkte schlechter als der Sektor. −1 Punkt gegenüber gestern.",
+     "begruendung": "Schluss 24.12.: 39,61 $, 7,0 % unter der fallenden 200-Tage-Linie (42,57 $, Steigung −0,7 %) und knapp unter der 50-Tage-Linie (40,02 $); Wochentiefs steigen leicht, Tagestiefs nicht. Schwankung 29 % p. a. unter dem Jahresmittel (47 %). Kein Kaufsignal, aber auch kein Fallendes Messer mehr.",
      "quellen": [],
      "max": 15
     },
@@ -7169,8 +7220,9 @@
     },
     "p4_revisionen_news": {
      "punkte": 4,
-     "begruendung": "Seit gestern nichts grundlegend Neues vom Unternehmen. Die Wegovy-Pille ist seit 21.12. in Dänemark erhältlich (Startdosis 1.374,40 DKK für 30 Tabletten, Euronews) – umsatzmäßig klein. Neu eingerechnet: Lillys Pille Foundayo wurde am 16.12. von der EU-Kommission zugelassen; Lilly will noch 2026 in ersten Ländern starten, und anders als die Wegovy-Pille muss sie nicht nüchtern eingenommen werden. Glemway-Zulassung (17.12.) half der Aktie nicht (−4,3 % am 18.12. bei fast doppeltem Volumen). Analysten: BofA am 1.12. auf Underperform (Ziel 41,85 $), BMO im Oktober 47 → 40 $, Scotiabank am 30.11. neu mit Outperform 50 $; Konsens ‚Halten‘ (5 Kaufen, 14 Halten, 5 Verkaufen). Schätzungstrend selbst nicht belegt → ‚gemischt‘.",
+     "begruendung": "27.12.: Keine neue Unternehmensmeldung seit dem 22.12. gefunden; die FDA-Zulassung von Glemway (CagriSema, 17.12.) und die Preissenkung auf 675 $ im Monat ab 1.1. sind eingerechnet. Seit gestern nichts grundlegend Neues vom Unternehmen. Die Wegovy-Pille ist seit 21.12. in Dänemark erhältlich (Startdosis 1.374,40 DKK für 30 Tabletten, Euronews) – umsatzmäßig klein. Neu eingerechnet: Lillys Pille Foundayo wurde am 16.12. von der EU-Kommission zugelassen; Lilly will noch 2026 in ersten Ländern starten, und anders als die Wegovy-Pille muss sie nicht nüchtern eingenommen werden. Glemway-Zulassung (17.12.) half der Aktie nicht (−4,3 % am 18.12. bei fast doppeltem Volumen). Analysten: BofA am 1.12. auf Underperform (Ziel 41,85 $), BMO im Oktober 47 → 40 $, Scotiabank am 30.11. neu mit Outperform 50 $; Konsens ‚Halten‘ (5 Kaufen, 14 Halten, 5 Verkaufen). Schätzungstrend selbst nicht belegt → ‚gemischt‘.",
      "quellen": [
+      "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
       "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
       "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
       "https://www.heygotrade.com/en/news/novo-nordisk-nvo-stock-news-december-21-2026/",
@@ -7231,13 +7283,14 @@
    "ko_urteil": null,
    "bias_check": "Die niedrige Bewertung verleitet dazu, einen Boden zu vermuten; ‚billig‘ war die Aktie auch auf dem Weg nach unten. Der Signalwechsel (jetzt > 10 % unter der 200-Tage-Linie) könnte umgekehrt zu Überreaktion verleiten: Der Kurs ist seit gestern nur 0,9 % gefallen, die Fundamentaldaten sind unverändert.",
    "naechstes_ereignis": {
-    "datum": "2027-02-03",
-    "typ": "Quartalszahlen",
-    "titel": "Novo Nordisk: Jahreszahlen 2026 und Prognose 2027 (Termin laut MarketScreener)",
-    "schaetzung": true,
-    "tage": 28
+    "datum": "2027-01-01",
+    "typ": "Politik",
+    "titel": "Novo Nordisk: Niedrigere US-Listenpreise für Wegovy, Ozempic und Rybelsus (675 $ im Monat)",
+    "tage": 5
    },
-   "warnchips": [],
+   "warnchips": [
+    "Ereignis in 5 Handelstagen"
+   ],
    "risikoklasse": "qualitaet",
    "revisionen": "gemischt",
    "verwaesserungsrisiko": false,
@@ -7256,7 +7309,7 @@
     "crv": 2.82,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.02,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -7433,6 +7486,18 @@
     "rs_6m_vs_sektor_pp": -28.0
    },
    "quellenbewertung": [
+    {
+     "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+     "titel": "Novo Nordisk: FDA approves Glemway (CagriSema)",
+     "quelle_tier": 1,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "Die FDA hat Novos Kombination aus GLP-1 und Amylin als Abnehmspritze zugelassen, Marktstart im Januar 2027.",
+     "gegenargument": "Lillys Retatrutid übertraf Zepbound in der direkten Vergleichsstudie deutlicher; Glemway kommt in einen Markt mit fallenden Preisen."
+    },
     {
      "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
      "titel": "Eli Lilly: EU-Kommission genehmigt Foundayo (Orforglipron) (16.12.2026)",
@@ -7640,17 +7705,19 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Novo Nordisk downgrade OR \"price target cut\" OR lawsuit December 2026 – nur ältere Herabstufungen (Deutsche Bank Verkaufen, 27.8.), keine neue gefunden (27.12.)",
+    "Novo Nordisk news December 26 2026 – nichts Neues seit 22.12. (27.12.)",
     "Novo Nordisk downgrade OR \"price target\" OR \"cuts\" analyst December 2026 NVO (22.12.; keine neue Herabstufung nach dem 1.12. gefunden)",
     "\"Novo Nordisk news Lilly Foundayo European Commission approval December 2026\" (22.12.; EU-Zulassung von Foundayo am 16.12. gefunden)",
     "\"Novo Nordisk shares fall retatrutide versus tirzepatide head-to-head Lilly December 18 2026 analyst\" (21.12.)",
     "\"Novo Nordisk stock Glemway approval Lilly retatrutide TRIUMPH-5 results shares drop December 2026\" (21.12.)",
     "Novo Nordisk downgrade OR \"price target cut\" December 2026 (19.12.)"
    ],
-   "selbstkritik": "Seit gestern neu: Der Kurs liegt jetzt mehr als 10 % unter der fallenden 200-Tage-Linie (Signalwechsel), allerdings nach nur −0,9 % am 21.12. Ich habe P1 um einen Punkt gesenkt und die Wahrscheinlichkeiten leicht zum Bear-Fall verschoben (33/47/20 → 35/46/19), weil Lillys Pille Foundayo jetzt auch in der EU zugelassen ist – die Schlagzeile kannte ich gestern, das Ausmaß (EU-weit, ohne Nüchtern-Regel) habe ich erst heute aus der Primärquelle gelesen. Kursziele blieben gleich. Das Fallende-Messer-Muster ist noch nicht komplett, weil die Wochentiefs knapp steigen und die Schätzungsrichtung nicht belegt ist; ein Wochenschluss unter 37,32 $ würde das ändern. Die Nettoverschuldung fehlt weiter."
+   "selbstkritik": "Prüfung über Weihnachten ohne neue Kurse; das Urteil ruht auf der Prognose vom Februar, die wir nicht kennen. Seit gestern neu: Der Kurs liegt jetzt mehr als 10 % unter der fallenden 200-Tage-Linie (Signalwechsel), allerdings nach nur −0,9 % am 21.12. Ich habe P1 um einen Punkt gesenkt und die Wahrscheinlichkeiten leicht zum Bear-Fall verschoben (33/47/20 → 35/46/19), weil Lillys Pille Foundayo jetzt auch in der EU zugelassen ist – die Schlagzeile kannte ich gestern, das Ausmaß (EU-weit, ohne Nüchtern-Regel) habe ich erst heute aus der Primärquelle gelesen. Kursziele blieben gleich. Das Fallende-Messer-Muster ist noch nicht komplett, weil die Wochentiefs knapp steigen und die Schätzungsrichtung nicht belegt ist; ein Wochenschluss unter 37,32 $ würde das ändern. Die Nettoverschuldung fehlt weiter."
   },
   {
    "symbol": "ABBV",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 292.62,
@@ -7778,7 +7845,7 @@
     "crv": 2.0,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -8020,7 +8087,7 @@
   },
   {
    "symbol": "VRTX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 525.41,
@@ -8148,7 +8215,7 @@
     "crv": 2.71,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.02,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -8423,7 +8490,7 @@
   },
   {
    "symbol": "CRWD",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 259.64,
@@ -8566,7 +8633,7 @@
     "crv": 2.57,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.12,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -8852,7 +8919,7 @@
   },
   {
    "symbol": "PANW",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 500.95,
@@ -8979,7 +9046,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -9158,7 +9225,7 @@
   },
   {
    "symbol": "FTNT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 202.14,
@@ -9287,7 +9354,7 @@
     "crv": 2.13,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -9525,9 +9592,9 @@
   },
   {
    "symbol": "NET",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-16",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 396.92,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -9539,13 +9606,13 @@
     ]
    },
    "urteil": "eingeschraenkt",
-   "urteil_kurz": "Gutes Unternehmen, aber nicht hinterherlaufen: Der Rekordauftrag über 8,6 Mrd. $ ist echt, doch Cloudflare kostet schon das 41-Fache des Umsatzes, muss erst 2,3 Mrd. $ investieren und hängt dann stark an einem einzigen Kunden.",
-   "pruefscore": 58,
+   "urteil_kurz": "Gutes Unternehmen, aber nicht hinterherlaufen: Nach +28 % seit dem 11.12. kostet Cloudflare rund das 45-Fache des Umsatzes und liegt über dem durchschnittlichen Analystenziel; der 8,6-Mrd.-$-Auftrag bringt erst ab Mitte 2027 Umsatz, vorher fließen Milliarden in neue Rechenkapazität.",
+   "pruefscore": 57,
    "signal_alt": "Nicht hinterherlaufen",
    "teilscores": {
     "p1_trend": {
-     "punkte": 11,
-     "begruendung": "Schluss 15.12.: 343,54 $ (+10,3 % nach dem Großauftrag), 28 % über der steigenden 200-Tage-Linie (268 $, Steigung +5,4 %) und über der 50-Tage-Linie (315 $). 6 Monate +50 % und 12 Prozentpunkte stärker als der Cyber-Sektor. Abzug: zuvor −19 % vom Hoch (384 $ am 4.12.) in einer Woche, keine höheren Tiefs, Schwankung 82 % p. a. über dem Jahresmittel (66 %), weit von der 200-Tage-Linie entfernt.",
+     "punkte": 10,
+     "begruendung": "Schluss 24.12.: 396,92 $, knapp unter dem Rekordschluss 398 $ (21.12.), 44 % über der steigenden 200-Tage-Linie (274,82 $, Steigung +5,4 %) und 24 % über der 50-Tage-Linie (319,70 $). Seit dem Tief 309 $ (11.12.) +28 %. Abzug: keine höheren Tiefs in Tages- oder Wochenkursen, Schwankung 81 % p. a. über dem Jahresmittel (66 %), extrem weit von der 200-Tage-Linie entfernt; 3 Monate 2,8 Prozentpunkte schwächer als der Sektor.",
      "quellen": [],
      "max": 15
     },
@@ -9569,8 +9636,10 @@
     },
     "p4_revisionen_news": {
      "punkte": 8,
-     "begruendung": "Siebenjahresvertrag über 8,6 Mrd. $ mit einem ungenannten US-KI-Unternehmen, davon 7,9 Mrd. $ fest zugesagte CPU-Kapazität; laut Mizuho zahlt der Kunde unabhängig von der Auslastung. Umsatzprognose Q4 auf 875–876 Mio. $ angehoben (zuvor 845–846). Ziele steigen: RBC 371 $, UBS 345 $ (Neutral); Wells Fargo 400 $. Guggenheim bleibt bei Verkaufen mit 203 $. Insiderverkauf eines Direktors am 3.12. nach Plan (1,9 Mio. $).",
+     "begruendung": "27.12.: Nach dem Großauftrag hoben Piper Sandler (337 → 418 $) und Baird (400 → 425 $) am 15.12. die Ziele an, Bernstein bleibt bei Marktgewichten (363 $), Guggenheim bei Verkaufen (203 $); Konsensziel laut MarketBeat 382,50 $, also unter dem Kurs. Insider verkauften in 90 Tagen rund 296.000 Aktien für 98 Mio. $, meist nach 10b5-1-Plänen (u. a. Zatlyn 5,8 Mio. $ am 10.12.). Das Gerücht eines Datenlecks (8.12.) wies der Finanzchef als ‚zero merit‘ zurück. Siebenjahresvertrag über 8,6 Mrd. $ mit einem ungenannten US-KI-Unternehmen, davon 7,9 Mrd. $ fest zugesagte CPU-Kapazität; laut Mizuho zahlt der Kunde unabhängig von der Auslastung. Umsatzprognose Q4 auf 875–876 Mio. $ angehoben (zuvor 845–846). Ziele steigen: RBC 371 $, UBS 345 $ (Neutral); Wells Fargo 400 $. Guggenheim bleibt bei Verkaufen mit 203 $. Insiderverkauf eines Direktors am 3.12. nach Plan (1,9 Mio. $).",
      "quellen": [
+      "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-down-24-time-to-sell-2026-12-22/",
+      "https://www.tikr.com/blog/cloudflare-sinks-14-in-a-week-on-breach-rumors-it-says-have-zero-merit-time-to-buy",
       "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
       "https://invezz.com/news/2026/12/15/cloudflare-stock-jumps-6-as-8-6b-ai-deal-wins-wall-street-support/",
       "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-down-57-following-insider-selling-2026-12-07/"
@@ -9619,10 +9688,10 @@
    ],
    "gegenthese": "Der Auftrag hebt den Umsatz ab 2028 um rund 1,2 Mrd. $ pro Jahr, also etwa 40 % des heutigen Niveaus, und ist aus eigenen Mitteln bezahlbar. Das Umsatzwachstum hat sich auf 39 % beschleunigt; wer auf 225 $ wartet, verpasst womöglich einen der wenigen Gewinner des KI-Ausbaus.",
    "kill_kriterien": [
-    "Schlusskurs über 384 $ (Hoch vom 4.12.) mit angehobener Prognose 2027 → Neubewertung",
-    "Schlusskurs unter 309 $ (Tief vom 11.12.) → Kurssprung komplett verpufft",
+    "Schlusskurs unter 319 $ (50-Tage-Linie) → Kurssprung nach dem Großauftrag weitgehend verpufft",
+    "Schlusskurs unter 296 $ (tiefster Schluss 20 Tage) → Urteil Richtung widersprochen",
     "Bruttomarge unter 70 % oder Wachstum unter 30 % bei den Q4-Zahlen",
-    "Verzögerung, Kürzung oder Zahlungsprobleme beim KI-Großkunden"
+    "Positiv: Prognose 2027 mit Umsatzwachstum über 35 % und stabiler Bruttomarge → Neubewertung"
    ],
    "ko_urteil": null,
    "bias_check": "Ein Rekordauftrag und +10 % an einem Tag erzeugen Angst, etwas zu verpassen. Umgekehrt darf das hohe Umsatzvielfache nicht allein entscheiden – teure Aktien mit beschleunigtem Wachstum können lange teuer bleiben, deshalb „eingeschränkt“ statt „widersprochen“.",
@@ -9635,9 +9704,7 @@
     "binaer": false,
     "tage": 34
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "wachstum",
    "revisionen": "positiv",
    "verwaesserungsrisiko": false,
@@ -9656,7 +9723,7 @@
     "crv": 2.28,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -9792,6 +9859,30 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://www.marketbeat.com/instant-alerts/price-cloudflare-nyse-net-shares-down-24-time-to-sell-2026-12-22/",
+     "titel": "MarketBeat: Cloudflare shares down 2.4% (22.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Zielanhebungen von Piper Sandler und Baird, Konsensziel 382,50 $, Insiderverkäufe von 98 Mio. $ in 90 Tagen (Form-4-Daten).",
+     "gegenargument": "Insiderverkäufe nach 10b5-1-Plan sind lange im Voraus festgelegt und kein direktes Signal."
+    },
+    {
+     "url": "https://www.tikr.com/blog/cloudflare-sinks-14-in-a-week-on-breach-rumors-it-says-have-zero-merit-time-to-buy",
+     "titel": "TIKR: Cloudflare sinks 14% on breach rumors it says have zero merit (15.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "gering",
+     "eingepreist": "ja",
+     "kernaussage": "Gerüchte über ein Datenleck ab 8.12. ließen die Aktie bis 11.12. auf 309 $ fallen; der Finanzchef wies sie zurück, Jefferies stufte auf Kaufen (500 $).",
+     "gegenargument": "Gerüchte ohne Beleg; seither hat die Aktie alle Verluste mehr als aufgeholt."
+    },
+    {
      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
      "titel": "Cloudflare 8-K: Vertrag über 8,6 Mrd. $ (14.12.2026)",
      "quelle_tier": 1,
@@ -9854,14 +9945,16 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Cloudflare stock December 2026 downgrade OR insider selling OR valuation after $8.6 billion contract – Insiderverkäufe 98 Mio. $ in 90 Tagen, Guggenheim Verkaufen 203 $, Bewertung rund 45-facher Umsatz (27.12.)",
+    "Cloudflare NET shares rally December 22 23 24 2026 – sechs Gewinntage in Folge bis 21.12., keine neue Unternehmensmeldung (27.12.)",
     "Cloudflare $8.6 billion AI lab contract capex upfront cost financing analyst risk December 15 2026",
     "Cloudflare NET downgrade overvalued insider selling Matthew Prince short seller December 2026"
    ],
-   "selbstkritik": "Der Umsatz 2028 (5,3–6,7 Mrd. $) ist meine Schätzung; eine Prognose für 2027 gibt es noch nicht. Die Marge des Auftrags ist unbekannt, sie entscheidet aber über den Wert. Das Kauflimit liegt weit unter dem Kurs und wird voraussichtlich nicht erreicht."
+   "selbstkritik": "Unser Base-Ziel (314 $) liegt deutlich unter Kurs und Konsens; wir könnten den Großauftrag unterschätzen, halten aber an der Bewertungsdisziplin fest. Der Umsatz 2028 (5,3–6,7 Mrd. $) ist meine Schätzung; eine Prognose für 2027 gibt es noch nicht. Die Marge des Auftrags ist unbekannt, sie entscheidet aber über den Wert. Das Kauflimit liegt weit unter dem Kurs und wird voraussichtlich nicht erreicht."
   },
   {
    "symbol": "S",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 34.57,
@@ -9999,7 +10092,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -10264,7 +10357,7 @@
   },
   {
    "symbol": "LMT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 624.79,
@@ -10764,7 +10857,7 @@
   },
   {
    "symbol": "RTX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 211.38,
@@ -11190,7 +11283,7 @@
   },
   {
    "symbol": "NOC",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 582.24,
@@ -11621,7 +11714,7 @@
   },
   {
    "symbol": "GD",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 381.32,
@@ -11733,7 +11826,7 @@
     "crv": 2.29,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -11914,9 +12007,9 @@
   },
   {
    "symbol": "RHM",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-17",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 824.3,
    "kurs_datum": "2026-12-23",
    "waehrung": "EUR",
@@ -11927,13 +12020,13 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Noch nicht kaufen: Von den 20,7 Mrd. € für die Bundeswehr geht nur ein kleiner Teil an Rheinmetall, ein eigener Lkw-Auftrag wurde sogar von der Liste genommen. Der große Boxer-Auftrag fehlt weiter, der Cashflow war zuletzt negativ, und die Aktie liegt 29 % unter der fallenden 200-Tage-Linie.",
-   "pruefscore": 46,
+   "urteil_kurz": "Noch nicht kaufen: Rheinmetall erholt sich zum Jahresende (Schweizer Flugabwehr-Auftrag), liegt aber 25 % unter der fallenden 200-Tage-Linie; der große Boxer-Auftrag fehlt weiter, und der Cashflow war zuletzt negativ.",
+   "pruefscore": 47,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
      "punkte": 4,
-     "begruendung": "Schluss 16.12.: 790,80 € (−5,2 %), der Anstieg vom Dienstag ist mehr als ausgelöscht. 29,5 % unter der fallenden 200-Tage-Linie (1.121,57 €, Steigung −7,3 %) und 9 % unter der 50-Tage-Linie (872 €). Die Tagestiefs steigen noch (693 → 765 → 771 €), die Wochentiefs fallen. In 3 bzw. 6 Monaten 21 bzw. 38 Prozentpunkte schwächer als der Sektor.",
+     "begruendung": "Schluss 23.12.: 824,30 € (+3,6 %, stärkster DAX-Wert), seit dem Tief 776,40 € (18.12.) +6 %. Aber noch unter der 50-Tage-Linie (856 €) und 25 % unter der fallenden 200-Tage-Linie (1.102 €); Widerstand 834 € (Hoch der letzten 20 Tage). Höhere Tagestiefs, Wochentiefs noch nicht.",
      "quellen": [],
      "max": 15
     },
@@ -11955,9 +12048,10 @@
      "max": 20
     },
     "p4_revisionen_news": {
-     "punkte": 2,
-     "begruendung": "Neu und negativ: Die Vorlage für Rheinmetall-MAN-Wechsellader (Obergrenze laut Table.Briefings bis 2,7 Mrd. €, sofort abrufbar 491,5 Mio. €) wurde abgesetzt, Haushälter bemängeln Preissteigerungen von rund 40 % bei Pritschen und knapp 20 % bei Fahrzeugen. Laut aktiencheck zweifelt Citigroup zudem an der Planung bis 2030. Umsatzprognose 2026 und Ziel 2030 waren bereits gesenkt.",
+     "punkte": 3,
+     "begruendung": "27.12.: Neu: Die Schweiz bestellt acht Skyranger-35-Systeme (Volumen laut Rheinmetall im mittleren dreistelligen Mio.-€-Bereich, Lieferung ab Q4 2028; ms-aktuell). Ein Abruf von 155-mm-Munition über mehr als 1 Mrd. € aus dem Rahmenvertrag wird nur von einer KI-geschriebenen Seite gemeldet (unbestätigt, nicht gewertet). Auftragsbestand rund 78 Mrd. €, davon 23,7 Mrd. € aus Rahmenverträgen. +1 Punkt. Neu und negativ: Die Vorlage für Rheinmetall-MAN-Wechsellader (Obergrenze laut Table.Briefings bis 2,7 Mrd. €, sofort abrufbar 491,5 Mio. €) wurde abgesetzt, Haushälter bemängeln Preissteigerungen von rund 40 % bei Pritschen und knapp 20 % bei Fahrzeugen. Laut aktiencheck zweifelt Citigroup zudem an der Planung bis 2030. Umsatzprognose 2026 und Ziel 2030 waren bereits gesenkt.",
      "quellen": [
+      "https://ms-aktuell.de/welt/rheinmetall-dax-spitze-24-12-2026/",
       "https://suv.report/haushaltsausschuss-billigt-15-beschaffungsvorhaben-darunter-leopard-2-a8-taurus-neo-u-v-m/",
       "https://aktiencheck.de/artikel/warum-stuerzt-rheinmetall-aktie-heute-ab-vier-gruende-16-dezember-2026"
      ],
@@ -12020,9 +12114,7 @@
     "schaetzung": true,
     "tage": 36
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "wachstum",
    "revisionen": "negativ",
    "verwaesserungsrisiko": false,
@@ -12041,7 +12133,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -12209,6 +12301,30 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://ms-aktuell.de/welt/rheinmetall-dax-spitze-24-12-2026/",
+     "titel": "ms-aktuell: Rheinmetall-Aktie setzt sich vor Weihnachten an die DAX-Spitze (24.12.2026)",
+     "quelle_tier": 4,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Schluss 824,30 € (+3,56 %); Schweiz bestellt acht Skyranger 35, Volumen im mittleren dreistelligen Millionenbereich.",
+     "gegenargument": "Auftrag klein im Verhältnis zu rund 12 Mrd. € Jahresumsatz; Kursanstieg auch mit dem Sektor."
+    },
+    {
+     "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-bundeswehr-holt-sich-mehr-munition-974292",
+     "titel": "Börse Express: Bundeswehr holt sich mehr Munition (24.12.2026, KI-generiert)",
+     "quelle_tier": 4,
+     "aussage_typ": "bericht_unbestaetigt",
+     "qualitaet_punkte": 3,
+     "konfidenz": "D",
+     "relevanz": "mittel",
+     "eingepreist": "unklar",
+     "kernaussage": "Abruf von 155-mm-Munition über mehr als 1 Mrd. € aus bestehendem Rahmenvertrag, Lieferung bis 2029.",
+     "gegenargument": "Keine Primärquelle, laut Hinweis mit KI erstellt; Abruf aus Rahmenvertrag ist ohnehin im Auftragsbestand."
+    },
+    {
      "url": "https://suv.report/haushaltsausschuss-billigt-15-beschaffungsvorhaben-darunter-leopard-2-a8-taurus-neo-u-v-m/",
      "titel": "S&V (suv.report): Haushaltsausschuss billigt 15 Beschaffungsvorhaben (16.12.2026)",
      "quelle_tier": 3,
@@ -12319,6 +12435,7 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Rheinmetall Kursziel gesenkt OR Herabstufung OR Klage Dezember 2026 – Warburg sieht ‚Glaubwürdigkeitsproblem‘, mehrfach gekappte Prognose; keine neue Herabstufung nach dem 17.12. gefunden (27.12.)",
     "Rheinmetall Aktie fällt 16. Dezember 2026 Grund Haushaltsausschuss Leopard 2 A8 Ukraine Citi Kursziel",
     "Haushaltsausschuss 16.12.2026 25-Mio-Vorlagen Rheinmetall Leopard 2 A8 75 Artilleriemunition SMArt 155 Wechsellader Auftragnehmer Arminius Boxer",
     "Warum fällt Rheinmetall-Aktie 16. Dezember 2026 Wechselladersysteme Vorlage abgesetzt Preissteigerung Friedensgespräche Kursziel gesenkt"
@@ -12327,7 +12444,7 @@
   },
   {
    "symbol": "HAG",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 96.2,
@@ -12464,7 +12581,7 @@
     "crv": 5.17,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -12784,7 +12901,7 @@
   },
   {
    "symbol": "R3NK",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 38.82,
@@ -12909,7 +13026,7 @@
     "crv": 2.66,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.15,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -13235,9 +13352,9 @@
   },
   {
    "symbol": "MP",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-25",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 41.56,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -13285,8 +13402,9 @@
     "p4_revisionen_news": {
      "punkte": 2,
      "max": 10,
-     "begruendung": "Neu und belastend: Die Konsens-Gewinnschätzung 2027 fiel von 0,85–0,86 $ (Mitte September) auf rund 0,28 $ je Aktie, laut 24/7 Wall St. mit 13 Senkungen in 30 Tagen (zwei unabhängige Sekundärquellen, TIKR und 24/7 Wall St., übereinstimmend) → Revisionen ‚negativ‘. Kursziele sinken: DA Davidson 82 → 65 $, Morgan Stanley 66 → 58 $, Barclays 54 $, Canaccord 82 → 70 $; Konsensziel rund 63 $ bei durchweg Kaufen-Ratings (Kursziele hinken hinterher). Neue Nachrichten seit 23.12.: Reuters (23.12.) berichtet, China erwäge breite Exportbeschränkungen bis hin zum Verbot; Stunden später verkündeten Bessent und Greer die Verlängerung des Handelsfriedens um sechs Monate bis 10.7.2027, Chinas Handelsministerium bestätigte am 24.12. Keine Unternehmensmeldung seit dem 8-K vom 17.12. (neuer Direktor). Insider kauften im November rund 3,6 Mio. $ (u. a. COO 27.000 Aktien zu 36,61 $). Leerverkaufsquote aktuell nicht belegt.",
+     "begruendung": "Stand 27.12. (Sonntag): Kurse unverändert seit Handelsschluss 24.12. (US) bzw. 23.12. (Xetra). Keine neue Meldung seit dem 25.12.; die Kurserholung vom 23.12. (Hoch über 43 $) fiel nach der Verlängerung des Handelsfriedens auf 40,08 $ zurück, nachbörslich 38,40 $ (24/7 Wall St.). Neu und belastend: Die Konsens-Gewinnschätzung 2027 fiel von 0,85–0,86 $ (Mitte September) auf rund 0,28 $ je Aktie, laut 24/7 Wall St. mit 13 Senkungen in 30 Tagen (zwei unabhängige Sekundärquellen, TIKR und 24/7 Wall St., übereinstimmend) → Revisionen ‚negativ‘. Kursziele sinken: DA Davidson 82 → 65 $, Morgan Stanley 66 → 58 $, Barclays 54 $, Canaccord 82 → 70 $; Konsensziel rund 63 $ bei durchweg Kaufen-Ratings (Kursziele hinken hinterher). Neue Nachrichten seit 23.12.: Reuters (23.12.) berichtet, China erwäge breite Exportbeschränkungen bis hin zum Verbot; Stunden später verkündeten Bessent und Greer die Verlängerung des Handelsfriedens um sechs Monate bis 10.7.2027, Chinas Handelsministerium bestätigte am 24.12. Keine Unternehmensmeldung seit dem 8-K vom 17.12. (neuer Direktor). Insider kauften im November rund 3,6 Mio. $ (u. a. COO 27.000 Aktien zu 36,61 $). Leerverkaufsquote aktuell nicht belegt.",
      "quellen": [
+      "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
       "https://www.tikr.com/blog/mp-materials-just-dropped-14-in-a-month-as-washington-wavers-is-it-time-to-sell-or-load-up",
       "https://247wallst.com/investing/2026/12/24/mp-materials-shed-20-in-2026-this-analyst-says-rare-earths-will-rebound-and-mp-shares-will-gain-55/",
       "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-shares-up-63-heres-what-happened-2026-12-24/",
@@ -13386,7 +13504,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -13593,6 +13711,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
+     "titel": "24/7 Wall St.: USA Rare Earth von +25 % auf −7 % nachbörslich (24.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Nach der Verlängerung des US-China-Handelsfriedens bis 10.7.2027 gaben Seltene-Erden-Werte ihre Gewinne wieder ab, MP schloss am 23.12. bei 40,08 $.",
+     "gegenargument": "Kurzfristige Kursreaktion; die Pentagon-Regel ab 1.1. bleibt davon unberührt."
+    },
+    {
      "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
      "titel": "Asia Times: Verlängerung des Handelsfriedens zerstreut Sorge vor Seltene-Erden-Verbot (24.12.2026)",
      "quelle_tier": 2,
@@ -13790,6 +13920,7 @@
     "kommentar": "Die Fakten der These stimmen (Pentagon größter Aktionär, Mindestpreis 110 $/kg, DFARS-Regel ab 1.1.2027; Ausnahmen in dringenden Fällen laut Bloomberg ebenfalls belegt). Der Kursaufschlag vom 22./23.12. beruhte aber auf der Wette auf eine chinesische Exportsperre zum 10.1.; die ist mit der Verlängerung des Handelsfriedens bis 10.7.2027 vorerst entschärft. Als Beschreibung bestätigt, als Kaufgrund nicht: Die Schätzungen fallen, und der Schutz bleibt politisch abhängig."
    },
    "negativ_suche": [
+    "MP Materials stock news December 26 2026 – nichts Neues, keine Kapitalerhöhung, keine Klage gefunden (27.12.)",
     "MP Materials short interest OR offering OR convertible OR lawsuit OR downgrade December 2026 (25.12.): keine Kapitalerhöhung, keine Klage gefunden; Kurszielsenkungen (DA Davidson, Morgan Stanley, Canaccord, Barclays), Kritik am Mindestpreis; Leerverkaufsdaten nur veraltet (Benzinga, April 2025: 20,4 %)",
     "MP Materials 2027 EPS estimate revisions (25.12.): Gewinnschätzung 2027 von 0,86 auf 0,28 $ gesenkt (TIKR 16.12., 24/7 Wall St. 24.12.: 13 Senkungen in 30 Tagen)",
     "Pentagon DFARS magnet waiver January 1 2027 (25.12.): keine neue amtliche Ausnahmeregel seit Bloomberg-Bericht vom 4.12.",
@@ -13799,9 +13930,9 @@
   },
   {
    "symbol": "USAR",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-25",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 6.1,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -13837,8 +13968,10 @@
     "p3_qualitaet_bilanz": {
      "punkte": 5,
      "max": 20,
-     "begruendung": "Q3: Umsatz 3,0 Mio. $, operativer Verlust 141 Mio. $; neun Monate operativer Abfluss 228 Mio. $ plus 183 Mio. $ Investitionen. Barmittel inkl. gebundener Mittel 1,16 Mrd. $ (30.9.) → 898 Mio. $ (4.12.) → pro forma ~1,18 Mrd. $ nach der Kapitalerhöhung. Gegen ~650 Mio. $ Investitionen 2027 plus geschätzt 250–350 Mio. $ operativen Abfluss reicht das rund 14–18 Monate (eigene Schätzung) – über der K.-o.-Grenze, aber Ende 2027 knapp. Aktienzahl laut 24/7 Wall St. +136 % in einem Jahr; Schutzklauseln senken Wandlungs-/Ausübungspreise von Vorzugsaktien und Optionsscheinen auf 5,42 $. Integration: William Blair nennt Rohstoffengpässe bei LCM, die Stillwater bremsen; Stillwater verkauft bisher nur Prototyp-Mengen, Linie 1b (insgesamt 1.200 t/Jahr) erst Q2 2027 statt Q1.",
+     "begruendung": "27.12.: Laut 24/7 Wall St. (24.12.) rund 1,10 Mrd. $ Cash und 671 Mio. $ Schulden, Aktienzahl +136 % in einem Jahr, Leerverkaufsquote 23,8 %; Bloomberg Law (21.12.) bestätigt die Warnung vor einem möglichen Bruch der Bedingungen der 1,6-Mrd.-$-Förderung. Q3: Umsatz 3,0 Mio. $, operativer Verlust 141 Mio. $; neun Monate operativer Abfluss 228 Mio. $ plus 183 Mio. $ Investitionen. Barmittel inkl. gebundener Mittel 1,16 Mrd. $ (30.9.) → 898 Mio. $ (4.12.) → pro forma ~1,18 Mrd. $ nach der Kapitalerhöhung. Gegen ~650 Mio. $ Investitionen 2027 plus geschätzt 250–350 Mio. $ operativen Abfluss reicht das rund 14–18 Monate (eigene Schätzung) – über der K.-o.-Grenze, aber Ende 2027 knapp. Aktienzahl laut 24/7 Wall St. +136 % in einem Jahr; Schutzklauseln senken Wandlungs-/Ausübungspreise von Vorzugsaktien und Optionsscheinen auf 5,42 $. Integration: William Blair nennt Rohstoffengpässe bei LCM, die Stillwater bremsen; Stillwater verkauft bisher nur Prototyp-Mengen, Linie 1b (insgesamt 1.200 t/Jahr) erst Q2 2027 statt Q1.",
      "quellen": [
+      "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
+      "https://news.bgov.com/federal-contracting/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
       "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
       "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm",
       "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
@@ -13944,7 +14077,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -14096,6 +14229,30 @@
     "rs_6m_vs_sektor_pp": -10.8
    },
    "quellenbewertung": [
+    {
+     "url": "https://news.bgov.com/federal-contracting/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+     "titel": "Bloomberg Law: Lutnick-backed rare earth firm warns of default risk on US deal (21.12.2026)",
+     "quelle_tier": 2,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 8,
+     "konfidenz": "B",
+     "relevanz": "hoch",
+     "eingepreist": "ja",
+     "kernaussage": "USA Rare Earth warnt, der neue Investitionsplan könne gegen die Bedingungen der staatlichen Förderung über 1,6 Mrd. $ verstoßen.",
+     "gegenargument": "Ein Verstoß ist nicht festgestellt; das Handelsministerium kann die Bedingungen anpassen."
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
+     "titel": "24/7 Wall St.: USA Rare Earth von +25 % auf −7 % nachbörslich (24.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Intraday +25 % auf 6,99 $, Schluss 5,82 $, nachbörslich 5,42 $; der verlängerte Handelsfrieden nahm die Fantasie einer chinesischen Exportsperre.",
+     "gegenargument": "Am 24.12. stieg die Aktie wieder auf 6,10 $; Kurse an Feiertagen bei dünnem Handel sind wenig aussagekräftig."
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
      "titel": "USA Rare Earth 10-Q Q3 2026 (SEC, November 2026)",
@@ -14258,6 +14415,7 @@
     "kommentar": "Bestätigt: Das DFARS-Verbot gilt ab 1.1.2027 (Benzinga/Reuters, S&P Global), LCM und Serra Verde gehören zu USA Rare Earth (Serra Verde seit September), Stillwater hat erste Magnete verkauft. Abgeschwächt: Die Magnetfertigung liefert nur Prototyp-Mengen, Linie 1b erst Q2 2027, LCM hat Rohstoffengpässe; die 1,6 Mrd. $ sind ein Höchstbetrag, ausgezahlt wurden 0 $, und die Firma warnt vor einem Verzugsfall; die Staatsbeteiligung liegt laut NPR bei ~8 % voll verwässert, nicht ‚rund 10 %‘. Nicht belegt: dass USAR Hauptprofiteur ist – das Pentagon erlaubt Ausnahmen bis zu zwei Jahre, und die Waffenruhe bis Juli 2027 hält chinesisches Material im Markt."
    },
    "negativ_suche": [
+    "USA Rare Earth USAR lawsuit OR offering OR downgrade late December 2026 – keine neue Platzierung oder Klage; Ausfallwarnung zur Förderung (Bloomberg Law 21.12.) und Leerverkaufsquote 23,8 % gefunden (27.12.)",
     "USA Rare Earth class action lawsuit OR short seller OR downgrade December 2026 (25.12.) – kein neuer Short-Seller-Report, keine neue Sammelklage gefunden; Zielsenkungen und ‚Avoid‘ von Rare Earth Exchanges",
     "USAR price target cut analyst December 2026 (25.12.) – Roth 20→10 $, Northland 20→9,50 $, Canaccord 32→10 $, StoneX Halten, William Blair Market Perform",
     "Lutnick USA Rare Earth \"$0\" CNBC (25.12.) – NPR-Recherche zu verdecktem Pentagon-finanziertem Abnehmer und Lutnick/Cantor-Verbindungen; bisher keine Staatsgelder",
@@ -14267,9 +14425,9 @@
   },
   {
    "symbol": "UUUU",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-20",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 6.75,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -14280,13 +14438,13 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Nicht kaufen: Die Aktie fällt seit Monaten, Analysten senken ihre Ziele, und der geplante Kauf des Magnetherstellers VAC braucht mehr Geld, als Energy Fuels nach Abzug der Schulden hat – neue Aktien sind wahrscheinlich.",
-   "pruefscore": 34,
+   "urteil_kurz": "Nicht kaufen: Der Kurssprung auf 6,75 $ ist eine Erholung im Abwärtstrend (die Aktie liegt fast 50 % unter ihrer fallenden 200-Tage-Linie), Analysten senken ihre Ziele, und der geplante Kauf des Magnetherstellers VAC braucht mehr Geld, als Energy Fuels nach Abzug der Schulden hat.",
+   "pruefscore": 35,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
-     "punkte": 2,
-     "begruendung": "Schluss 18.12.: 5,91 $, 56 % unter der fallenden 200-Tage-Linie (13,58 $, Steigung −10 %) und unter der 50-Tage-Linie (6,77 $). Tiefere Tiefs bei Tages- und Wochenkursen (Wochentief 4,96 $ am 20.11.), −54 % in drei Monaten. Schwankung 76 % im Jahr, über dem Jahresmittel (71 %). Der Sprung von rund 5,14 $ (Eröffnung 17.12., Daily Political) auf 5,91 $ ist bei 26 % leerverkauften Aktien noch keine Trendwende.",
+     "punkte": 3,
+     "begruendung": "Schluss 24.12.: 6,75 $, vier Gewinntage in Folge (+31 % seit 5,14 $ am 16.12.) und erstmals seit Wochen über der 50-Tage-Linie (6,53 $). Aber 49 % unter der stark fallenden 200-Tage-Linie (13,31 $, Steigung −10 %), keine höheren Wochentiefs, 3 Monate −41 %. Eine Erholung, noch keine Trendwende.",
      "quellen": [
       "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html"
      ],
@@ -14317,8 +14475,9 @@
     },
     "p4_revisionen_news": {
      "punkte": 2,
-     "begruendung": "Negativ: B. Riley senkt Ziel 19 → 13 $ (11.12.), H.C. Wainwright 29,25 → 22,50 $ (5.11.), Zacks auf ‚Strong Sell‘ (9.11.); Q3-Verlust −0,20 $ je Aktie gegen −0,10 $ erwartet (Daily Political). Leerverkaufte Aktien 68,3 Mio. = 26 % des Streubesitzes, +15 % in zwei Wochen, 6,8 Tage zur Eindeckung (MarketBeat, Stand 30.11.). Kanzleien (Johnson Fistel, Block & Leviton) prüfen die VAC-Angaben – noch keine Klage. Durchschnittsziel 18 $ (4 Analysten) liegt dreimal über dem Kurs und hinkt dem Absturz hinterher.",
+     "begruendung": "27.12.: Am 22.12. meldete Energy Fuels den Kauf von 1.048 t australischem Monazit-Konzentrat für die Seltene-Erden-Verarbeitung (laut MarketBeat). B. Riley senkte am 11.12. das Ziel von 19 auf 13 $ (Kaufen), HC Wainwright im November von 29,25 auf 22,50 $; Zacks stufte auf ‚Strong Sell‘. Negativ: B. Riley senkt Ziel 19 → 13 $ (11.12.), H.C. Wainwright 29,25 → 22,50 $ (5.11.), Zacks auf ‚Strong Sell‘ (9.11.); Q3-Verlust −0,20 $ je Aktie gegen −0,10 $ erwartet (Daily Political). Leerverkaufte Aktien 68,3 Mio. = 26 % des Streubesitzes, +15 % in zwei Wochen, 6,8 Tage zur Eindeckung (MarketBeat, Stand 30.11.). Kanzleien (Johnson Fistel, Block & Leviton) prüfen die VAC-Angaben – noch keine Klage. Durchschnittsziel 18 $ (4 Analysten) liegt dreimal über dem Kurs und hinkt dem Absturz hinterher.",
      "quellen": [
+      "https://www.marketbeat.com/instant-alerts/price-energy-fuels-nyseamerican-uuuu-shares-up-54-heres-why-2026-12-22/",
       "https://www.dailypolitical.com/2026/12/17/energy-fuels-inc-nyseamericanuuuu-stock-rated-buy-by-wall-street-analysts.html",
       "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/short-interest/",
       "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/energy-fuels-sheds-5-prozent-as-law-firm-presses-on-with-vac-review-and-rare-earth-milestones-pile/70657407"
@@ -14403,7 +14562,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -14548,6 +14707,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://www.marketbeat.com/instant-alerts/price-energy-fuels-nyseamerican-uuuu-shares-up-54-heres-why-2026-12-22/",
+     "titel": "MarketBeat: Energy Fuels shares up 5.4% (22.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "teilweise",
+     "kernaussage": "Kauf von 1.048 t Monazit-Konzentrat aus Australien; Zielsenkungen von B. Riley (13 $) und HC Wainwright (22,50 $).",
+     "gegenargument": "Die Rohstoffmenge ist klein im Verhältnis zum Unternehmenswert, der Kursanstieg kam mit dem ganzen Sektor."
+    },
+    {
      "url": "https://finviz.com/news/416163/energy-fuels-announces-q3-2026-results",
      "titel": "Energy Fuels: Q3-2026 Results (Firmenmitteilung, 4.11.2026)",
      "quelle_tier": 1,
@@ -14673,6 +14844,7 @@
     "kommentar": "Teilweise bestätigt, aber irreführend verkürzt: Die Uran-Kampagne (~1 Mio. Pfund bis Q1 2027) und ~35 % mehr Lieferungen 2027 stammen aus Firmenaussagen (über OilPrice/MarketBeat). Der ‚Pentagon-Kredit bis 725 Mio. $‘ ist laut 8-K nur eine bedingte Zusage, nicht ‚zugesagt‘ im Sinne von unterzeichnet. Die These verschweigt das größte Risiko: den VAC-Kauf mit Kundenstreit, Nettoverschuldung danach und einem 500-Mio.-$-Aktienprogramm."
    },
    "negativ_suche": [
+    "Energy Fuels UUUU stock jumps December 2026 why – Monazit-Kauf, Zielsenkungen B. Riley und HC Wainwright; keine neue Kapitalerhöhung gefunden (27.12.)",
     "Energy Fuels VAC Vacuumschmelze acquisition price shares dilution stock plunge (20.12.)",
     "Energy Fuels VAC cash consideration financing equity offering OR bridge loan OR dilution analyst concern (20.12.)",
     "Energy Fuels UUUU short interest percent float December 2026 (20.12.)",
@@ -14682,7 +14854,7 @@
   },
   {
    "symbol": "ALOY",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 4.62,
@@ -14818,7 +14990,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -15103,7 +15275,7 @@
   },
   {
    "symbol": "LEU",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 79.67,
@@ -15252,7 +15424,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -15564,7 +15736,7 @@
   },
   {
    "symbol": "OKLO",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-19",
    "analyse_tiefe": "delta",
    "kurs": 20.72,
@@ -15701,7 +15873,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -15881,9 +16053,9 @@
   },
   {
    "symbol": "NXT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 74.98,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -16016,11 +16188,11 @@
     "invalidierung_eur": null,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "6–12 Monate (Schätzung); die Richtung dürfte sich mit den Zahlen Ende Januar entscheiden",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Hauptbörse Nasdaq. In Deutschland nach Erfahrungswert bei Tradegate und Lang & Schwarz handelbar (nicht einzeln geprüft); bei geringem Umsatz Spread eher 0,3–1 %. Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -16340,7 +16512,7 @@
   },
   {
    "symbol": "LAES",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 2.36,
@@ -16471,7 +16643,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -16799,7 +16971,7 @@
   },
   {
    "symbol": "ARQQ",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 19.27,
@@ -16928,7 +17100,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -17321,7 +17493,7 @@
   },
   {
    "symbol": "ARM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 184.79,
@@ -17455,7 +17627,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -17688,7 +17860,7 @@
   },
   {
    "symbol": "MU",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 760.19,
@@ -17822,11 +17994,11 @@
     "crv": 2.52,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.22,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
-    "herleitung": "Kauflimit 599,00: knapp über Wochen-Tief vom 20.11.2026 (594,51). Bewertungsgrenze 700,00 (Base-Ziel 875,00 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 6,21 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 20.11.2026 (594,51) abzüglich 1·σ·√5. ",
+    "herleitung": "Kauflimit 599,00: knapp über Tiefster Schluss 60 Tage (594,51). Bewertungsgrenze 700,00 (Base-Ziel 875,00 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 6,21 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Tiefster Schluss 60 Tage (594,51) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
    "limit_historie": [
@@ -18147,7 +18319,7 @@
   },
   {
    "symbol": "ASML",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 1344.54,
@@ -18281,7 +18453,7 @@
     "crv": 4.24,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.02,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -18567,7 +18739,7 @@
   },
   {
    "symbol": "ORCL",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 120.04,
@@ -18698,7 +18870,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -18926,7 +19098,7 @@
   },
   {
    "symbol": "CRM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 156.67,
@@ -19064,7 +19236,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -19353,9 +19525,9 @@
   },
   {
    "symbol": "ADBE",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 209.3,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -19490,11 +19662,11 @@
     "invalidierung_eur": 176.05,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "9–12 Monate (Schätzung); die Bewertung braucht Belege für stabiles Wachstum, frühestens mit den März-Zahlen",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Auf Xetra, Tradegate und L&S in Euro handelbar; Spread typischerweise unter 0,1–0,2 % (Erfahrungswert, nicht einzeln geprüft). Am besten zu US-Handelszeiten (15:30–22:00) ordern.",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -19809,7 +19981,7 @@
   },
   {
    "symbol": "VST",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 148.74,
@@ -19944,7 +20116,7 @@
     "crv": 2.91,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.07,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -20399,7 +20571,7 @@
   },
   {
    "symbol": "BEP",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 34.61,
@@ -20539,7 +20711,7 @@
     "crv": 2.59,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.19,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -20824,7 +20996,7 @@
   },
   {
    "symbol": "ENR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 136.84,
@@ -20957,7 +21129,7 @@
     "crv": 2.43,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.24,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -21237,7 +21409,7 @@
   },
   {
    "symbol": "JNJ",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 257.76,
@@ -21728,7 +21900,7 @@
   },
   {
    "symbol": "MRK",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 138.86,
@@ -21862,7 +22034,7 @@
     "crv": 3.64,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -22067,7 +22239,7 @@
   },
   {
    "symbol": "TMO",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 728.27,
@@ -22198,7 +22370,7 @@
     "crv": 2.77,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -22400,7 +22572,7 @@
   },
   {
    "symbol": "ZS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 289.42,
@@ -22518,7 +22690,7 @@
     "crv": 3.66,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -22761,7 +22933,7 @@
   },
   {
    "symbol": "OKTA",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 230.47,
@@ -22891,7 +23063,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -23065,7 +23237,7 @@
   },
   {
    "symbol": "CHKP",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 185.56,
@@ -23215,7 +23387,7 @@
     "crv": 3.06,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -23498,7 +23670,7 @@
   },
   {
    "symbol": "LHX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 274.75,
@@ -23619,7 +23791,7 @@
     "crv": 2.84,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.13,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -23829,9 +24001,9 @@
   },
   {
    "symbol": "HII",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 322.18,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -23964,11 +24136,11 @@
     "invalidierung_eur": 246.61,
     "crv": 2.63,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.09,
-    "erwartete_haltedauer": "12 Monate oder länger (Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "NYSE; in Deutschland über Frankfurt/Tradegate und L&S handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 281,50: knapp über Wochen-Tief vom 26.06.2026 (279,38). Bewertungsgrenze 288,75 (Base-Ziel 330,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,51 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 26.06.2026 (279,38) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
@@ -24197,9 +24369,9 @@
   },
   {
    "symbol": "LDOS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 139.63,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -24333,11 +24505,11 @@
     "invalidierung_eur": 109.29,
     "crv": 3.0,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.08,
-    "erwartete_haltedauer": "12 Monate oder länger; die VBA-Vergabe im Frühjahr 2027 ist der entscheidende Prüfpunkt (Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "NYSE; in Deutschland über Frankfurt/Tradegate und L&S handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 123,50: knapp über Wochen-Tief vom 15.05.2026 (122,82). Bewertungsgrenze 126,88 (Base-Ziel 145,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,21 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 15.05.2026 (122,82) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
@@ -24579,9 +24751,9 @@
   },
   {
    "symbol": "KTOS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 33.61,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -24721,11 +24893,11 @@
     "invalidierung_eur": 25.41,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "12 Monate oder länger (Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und Frankfurt handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -25087,7 +25259,7 @@
   },
   {
    "symbol": "ONDS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 5.17,
@@ -25209,7 +25381,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -25455,7 +25627,7 @@
   },
   {
    "symbol": "TKMS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 89.1,
@@ -25591,7 +25763,7 @@
     "crv": 5.0,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -25925,7 +26097,7 @@
   },
   {
    "symbol": "GFS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 37.66,
@@ -26049,7 +26221,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -26264,7 +26436,7 @@
   },
   {
    "symbol": "AZN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 178.47,
@@ -26393,7 +26565,7 @@
     "crv": 2.87,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.07,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -26770,7 +26942,7 @@
   },
   {
    "symbol": "NVS",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 152.55,
@@ -26900,7 +27072,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -27125,9 +27297,9 @@
   },
   {
    "symbol": "PFE",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-17",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 26.71,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -27138,13 +27310,13 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Jetzt nicht kaufen: Pfizer fällt nach dem schwachen Ausblick 2027 weiter, mehrere Banken senken ihre Kursziele. Die hohe Dividende war in den ersten neun Monaten 2026 nicht ganz durch den freien Geldzufluss gedeckt – und 2028 wird das Patentloch noch größer.",
-   "pruefscore": 46,
+   "urteil_kurz": "Jetzt nicht kaufen: Pfizer erholt sich nach dem schwachen Ausblick 2027, die hohe Dividende (rund 6,5 %) lockt, doch Banken haben ihre Kursziele gesenkt, und Patentabläufe kosten 2027 rund 5 Mrd. $ und 2028 rund 7,5 Mrd. $ Umsatz.",
+   "pruefscore": 49,
    "signal_alt": "Einstieg denkbar",
    "teilscores": {
     "p1_trend": {
-     "punkte": 2,
-     "begruendung": "Schluss 16.12.: 25,50 $ (−4,1 %, nach −4,9 % am Vortag). Der Kurs liegt 5,9 % unter der noch steigenden 200-Tage-Linie (27,11 $) und weit unter der 50-Tage-Linie (28,85 $). Tagestiefs fallen, 3 Monate 15 Prozentpunkte schwächer als der Sektor. Unser Kill-Kriterium 25,30 $ ist noch nicht erreicht, aber nur 0,8 % entfernt. Unterstützungen bei 25,39 und 25,32 $, danach erst 24,53 $.",
+     "punkte": 5,
+     "begruendung": "Schluss 24.12.: 26,71 $, fünf Gewinntage nach dem Tief 25,50 $ (16.12.), nur noch 1,4 % unter der leicht steigenden 200-Tage-Linie (27,08 $), aber deutlich unter der 50-Tage-Linie (28,60 $). Höhere Wochentiefs, Tagestiefs noch nicht; Schwankung 26 % p. a. über dem Jahresmittel (19 %); 3 Monate 12 Prozentpunkte schwächer als der Sektor. Unser Kill-Kriterium 25,30 $ wurde nicht erreicht. +3 Punkte.",
      "quellen": [],
      "max": 15
     },
@@ -27159,8 +27331,9 @@
     },
     "p3_qualitaet_bilanz": {
      "punkte": 6,
-     "begruendung": "Heute im Quartalsbericht nachgerechnet: In neun Monaten 2026 flossen 8,83 Mrd. $ aus dem Geschäft zu, 1,54 Mrd. $ gingen in Sachanlagen – bleiben 7,28 Mrd. $ freier Cashflow gegen 7,35 Mrd. $ Dividende. Die Ausschüttung war also zu rund 101 % verbraucht, für Schuldenabbau blieb nichts. Immerhin stieg der Geldzufluss von 6,36 Mrd. $ im Vorjahr. Finanzschulden rund 62,7 Mrd. $, abzüglich Geld und kurzfristiger Anlagen netto etwa 48 Mrd. $ (eigene Rechnung).",
+     "begruendung": "27.12.: Laut Kalkine (23.12.) 14,3 Mrd. $ Cash gegen 60,0 Mrd. $ langfristige Schulden, Verschuldungsgrad 2,6 (Ziel 2,7); Dividende 1,72 $ (rund 6,5 % Rendite); Patentverluste rund 5 Mrd. $ (2027) und 7,5 Mrd. $ (2028). Heute im Quartalsbericht nachgerechnet: In neun Monaten 2026 flossen 8,83 Mrd. $ aus dem Geschäft zu, 1,54 Mrd. $ gingen in Sachanlagen – bleiben 7,28 Mrd. $ freier Cashflow gegen 7,35 Mrd. $ Dividende. Die Ausschüttung war also zu rund 101 % verbraucht, für Schuldenabbau blieb nichts. Immerhin stieg der Geldzufluss von 6,36 Mrd. $ im Vorjahr. Finanzschulden rund 62,7 Mrd. $, abzüglich Geld und kurzfristiger Anlagen netto etwa 48 Mrd. $ (eigene Rechnung).",
      "quellen": [
+      "https://kalkine.com/news/healthcare/pfizer-nysepfe-stock-edges-higher-today-as-a-high-dividend-yield-meets-a-soft-2027-outlook",
       "https://s206.q4cdn.com/795948973/files/content_files/Form-10-Q.pdf"
      ],
      "max": 20
@@ -27230,9 +27403,7 @@
     "binaer": false,
     "tage": 27
    },
-   "warnchips": [
-    "Volle Prüfung älter als 7 Tage"
-   ],
+   "warnchips": [],
    "risikoklasse": "qualitaet",
    "revisionen": "negativ",
    "verwaesserungsrisiko": false,
@@ -27251,7 +27422,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -27404,6 +27575,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://kalkine.com/news/healthcare/pfizer-nysepfe-stock-edges-higher-today-as-a-high-dividend-yield-meets-a-soft-2027-outlook",
+     "titel": "Kalkine: Pfizer edges higher as high dividend yield meets soft 2027 outlook (23.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Prognose 2027 58–61 Mrd. $ Umsatz und 2,70–2,90 $ EPS, Patentverluste 5 bzw. 7,5 Mrd. $, Verschuldungsgrad 2,6.",
+     "gegenargument": "Zahlen stammen aus Unternehmensangaben; der Kurs hat den Ausblick am 15./16.12. bereits verarbeitet."
+    },
+    {
      "url": "https://s206.q4cdn.com/795948973/files/content_files/Form-10-Q.pdf",
      "titel": "Pfizer 10-Q: neun Monate bis 27.9.2026 (in Auszügen gelesen)",
      "quelle_tier": 1,
@@ -27550,6 +27733,7 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Pfizer stock news December 22 23 2026 – keine neue Kurszielsenkung nach dem 16.12., keine Dividendenänderung gefunden (27.12.)",
     "Pfizer downgrade price target cut December 16 2026 dividend cut risk free cash flow 2028 EPS estimates lowered",
     "Pfizer stock falls Goldman Sachs Morgan Stanley Bank of America price target $24 after 2027 outlook dividend",
     "Pfizer 10-Q third quarter 2026 net cash provided by operating activities nine months dividends paid total debt leverage free cash flow payout"
@@ -27558,7 +27742,7 @@
   },
   {
    "symbol": "AMGN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 476.44,
@@ -27691,7 +27875,7 @@
     "crv": 3.14,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -27932,7 +28116,7 @@
   },
   {
    "symbol": "GILD",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 163.33,
@@ -28063,7 +28247,7 @@
     "crv": 2.86,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.04,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -28439,7 +28623,7 @@
   },
   {
    "symbol": "REGN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 1049.51,
@@ -28566,7 +28750,7 @@
     "crv": 4.7,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -28868,7 +29052,7 @@
   },
   {
    "symbol": "BMY",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-19",
    "analyse_tiefe": "delta",
    "kurs": 56.53,
@@ -28992,7 +29176,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -29291,9 +29475,9 @@
   },
   {
    "symbol": "BAYN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 55.84,
    "kurs_datum": "2026-12-23",
    "waehrung": "EUR",
@@ -29428,11 +29612,11 @@
     "invalidierung_eur": 35.2,
     "crv": 2.6,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
-    "erwartete_haltedauer": "6–12 Monate (Schätzung); wichtige Weichen sind die Berufungen und die Jahreszahlen Ende Februar",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "DAX-Wert, auf Xetra, Tradegate und L&S in Euro sehr liquide; Spread typischerweise unter 0,1 % (Erfahrungswert, nicht einzeln geprüft). Kein Währungstausch nötig.",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 44,10: knapp über Wochen-Tief vom 09.10.2026 (43,77). Bewertungsgrenze 46,00 (Base-Ziel 57,50 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 2,19 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 09.10.2026 (43,77) abzüglich 1·σ·√5. Tranche 2 knapp über Wochen-Tief vom 27.03.2026 (38,15); CRV bezogen auf den Durchschnittskurs.",
     "waehrung": "EUR"
    },
@@ -29744,7 +29928,7 @@
   },
   {
    "symbol": "RXRX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 2.94,
@@ -29873,7 +30057,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -30162,7 +30346,7 @@
   },
   {
    "symbol": "SDGR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 24.27,
@@ -30262,7 +30446,9 @@
    "ko_urteil": null,
    "bias_check": "Der Kursanstieg von +40 % und das KI-Thema verleiten zu ‚Trend läuft, also kaufen‘ (Recency). Ich habe die angehobene Prognose positiv gewertet, aber die Bewertung an den tatsächlichen Software-Wachstumsraten gemessen, nicht an der Story.",
    "naechstes_ereignis": null,
-   "warnchips": [],
+   "warnchips": [
+    "Volle Prüfung älter als 7 Tage"
+   ],
    "risikoklasse": "spekulativ",
    "revisionen": "gemischt",
    "verwaesserungsrisiko": false,
@@ -30281,7 +30467,7 @@
     "crv": 2.8,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.01,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -30502,7 +30688,7 @@
   },
   {
    "symbol": "TEM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 66.57,
@@ -30643,7 +30829,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -30965,7 +31151,7 @@
   },
   {
    "symbol": "HUT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 58.9,
@@ -31107,7 +31293,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -31468,7 +31654,7 @@
   },
   {
    "symbol": "IONQ",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 31.02,
@@ -31605,7 +31791,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -31905,9 +32091,9 @@
   },
   {
    "symbol": "QBTS",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-21",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 9.18,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -31918,20 +32104,21 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Nicht kaufen: Der Sprung um 21 % kam aus einer allgemeinen Technik-Rally, nicht aus einer Nachricht von D-Wave. Geld ist für Jahre da, aber die Aktie kostet jetzt rund das 94-Fache des erwarteten Jahresumsatzes, und der Preis der Davidson-Übernahme ist weiter unbekannt.",
-   "pruefscore": 30,
+   "urteil_kurz": "Nicht kaufen: D-Wave hat den Sprung vom 18.12. größtenteils wieder abgegeben, kostet rund das 295-Fache seines Jahresumsatzes, und der Preis der Davidson-Übernahme ist weiter unbekannt – Geld ist für Jahre da, eine Bewertungsbasis nicht.",
+   "pruefscore": 29,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
-     "punkte": 4,
-     "begruendung": "Schluss 18.12.: 10,42 $. Besser als am 12.12.: Die Aktie steht wieder über der 50-Tage-Linie (10,08 $) und hat auf Tagesbasis höhere Tiefs (6,52 $ am 20.11., 8,62 $ am 14.12.). Trotzdem 39 % unter der fallenden 200-Tage-Linie (17,20 $, Steigung −5,9 %); das Dezemberhoch von 10,64 $ ist noch nicht überwunden. 3 Monate −41 %, 25 Punkte schwächer als der Sektor. Schwankung 103 % pro Jahr.",
+     "punkte": 3,
+     "begruendung": "Schluss 24.12.: 9,18 $, nach dem Hoch von 10,49 $ (21.12.) −12 %; unter der 50-Tage-Linie (9,77 $) und 46 % unter der fallenden 200-Tage-Linie (17,02 $), keine höheren Wochentiefs. Schwankung rund 6,6 % pro Tag.",
      "quellen": [],
      "max": 15
     },
     "p2_bewertung": {
      "punkte": 1,
-     "begruendung": "Börsenwert 3,96 Mrd. $ minus geschätzt 0,46 Mrd. $ Geldbestand (503 Mio. $ am 30.9.) ergibt rund 3,5 Mrd. $ Unternehmenswert. Das ist etwa das 94-Fache des für 2026 erwarteten Umsatzes (37,1 Mio. $), am 12.12. war es das 75-Fache. Zum Vergleich: IonQ kostet laut TIKR etwa das 17- bis 19-Fache des erwarteten Umsatzes und wächst viel schneller. Kein Gewinn absehbar.",
+     "begruendung": "27.12.: Laut Trefis (21.12.) rund 4,5 Mio. $ Quartalsumsatz und etwa das 295-Fache des Umsatzes der letzten zwölf Monate; freier Mittelabfluss −143 Mio. $ in vier Quartalen bei 503 Mio. $ Cash (Ende September). Börsenwert 3,96 Mrd. $ minus geschätzt 0,46 Mrd. $ Geldbestand (503 Mio. $ am 30.9.) ergibt rund 3,5 Mrd. $ Unternehmenswert. Das ist etwa das 94-Fache des für 2026 erwarteten Umsatzes (37,1 Mio. $), am 12.12. war es das 75-Fache. Zum Vergleich: IonQ kostet laut TIKR etwa das 17- bis 19-Fache des erwarteten Umsatzes und wächst viel schneller. Kein Gewinn absehbar.",
      "quellen": [
+      "https://www.trefis.com/stock/qbts/articles/637157/what-matters-now-for-d-wave-stock/2026-12-21",
       "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech",
       "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day",
       "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
@@ -32030,7 +32217,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -32221,6 +32408,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://www.trefis.com/stock/qbts/articles/637157/what-matters-now-for-d-wave-stock/2026-12-21",
+     "titel": "Trefis: What matters now for D-Wave stock (21.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Quartalsumsatz rund 4,5 Mio. $, Cash 503 Mio. $, freier Mittelabfluss −143 Mio. $ in zwölf Monaten, Bewertung rund 295-facher Umsatz.",
+     "gegenargument": "Neue Systemverkäufe (QuantumCT 15 Mio. $, FAU 20 Mio. $) könnten den Umsatz 2027 sprunghaft erhöhen."
+    },
+    {
      "url": "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech",
      "titel": "TIKR: Quantenaktien steigen mit der Technik-Rally (18.12.2026)",
      "quelle_tier": 3,
@@ -32310,6 +32509,7 @@
     "kommentar": "Teils belegt: Der Kaufvertrag mit Davidson und der erwartete Umsatz über 100 Mio. $ stehen in der Pflichtmeldung (Prüfung vom 12.12.), der Umsatz ist aber eine Firmenangabe. Den QuantumCT-Auftrag über 15 Mio. $ konnte ich nicht an einer Primärquelle prüfen, er stützt sich hier auf Motley Fool. Den Rückenwind durch die Verschlüsselungs-Warnung sehe ich nicht als Kaufgrund: Der jüngste Sprung kam aus der allgemeinen Rally."
    },
    "negativ_suche": [
+    "D-Wave Quantum QBTS stock December 23 24 2026 news – CES-Auftritt angekündigt, keine neue Finanzierung oder Klage gefunden (27.12.)",
     "D-Wave Quantum lawsuit OR dilution OR short interest OR downgrade QBTS mid-December 2026 (21.12.)",
     "D-Wave Davidson Technologies acquisition purchase price cash stock consideration 8-K December 2026 (21.12.)",
     "quantum stocks D-Wave Rigetti IonQ shares surge December 17 18 2026 (21.12.)"
@@ -32318,7 +32518,7 @@
   },
   {
    "symbol": "ALVO",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 3.15,
@@ -32434,7 +32634,8 @@
    "warnchips": [
     "These unbestätigt",
     "Verwässerungsrisiko",
-    "Fallendes Messer"
+    "Fallendes Messer",
+    "Volle Prüfung älter als 7 Tage"
    ],
    "risikoklasse": "spekulativ",
    "revisionen": "negativ",
@@ -32454,7 +32655,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -32691,7 +32892,7 @@
   },
   {
    "symbol": "CNMD",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 44.11,
@@ -32824,7 +33025,7 @@
     "crv": 3.67,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.04,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -33114,7 +33315,7 @@
   },
   {
    "symbol": "IREN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-21",
    "analyse_tiefe": "delta",
    "kurs": 13.74,
@@ -33245,7 +33446,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -33504,9 +33705,9 @@
   },
   {
    "symbol": "RGTI",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-19",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 10.78,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -33517,13 +33718,13 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Jetzt nicht kaufen: Rigetti ist in einer Woche um fast 30 % gestiegen, ohne eigene Nachricht; der Jahresumsatz hängt an der Abnahme eines einzigen Systems in Indien, und die Aktie kostet ein Vielfaches ihres Umsatzes.",
-   "pruefscore": 35,
+   "urteil_kurz": "Jetzt nicht kaufen: Rigetti hat den Kurssprung vom 18.12. komplett wieder abgegeben, der Jahresumsatz hängt zu rund 40 % an der Abnahme eines einzigen Systems in Indien, und neue US-Exportregeln für Quantentechnik machen den Termin unsicherer.",
+   "pruefscore": 33,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
-     "punkte": 5,
-     "begruendung": "Schluss 18.12.: 13,21 $, seit der letzten vollen Prüfung (11.12.: 10,27 $) +29 %, getragen von der Quanten-Stimmung (Bank-Verschlüsselung, NSA). Über der 50-Tage-Linie (10,79 $) und mit höheren Tagestiefs, aber noch 16 % unter der fallenden 200-Tage-Linie (15,71 $, Steigung −4,7 %). Widerstände 15,71 $ und 16,66 $. Schwankung 109 % im Jahr.",
+     "punkte": 4,
+     "begruendung": "Schluss 24.12.: 10,78 $, nach −11 % (22.12.) und −6 % (23.12.) wieder genau auf der 50-Tage-Linie (10,67 $), aber 31 % unter der fallenden 200-Tage-Linie (15,59 $). Der Sprung auf 13,21 $ (18.12.) ist komplett verpufft, Wochentiefs steigen nicht; Schwankung rund 7 % pro Tag.",
      "quellen": [],
      "max": 15
     },
@@ -33567,9 +33768,10 @@
      "max": 10
     },
     "p6_ereignisrisiko": {
-     "punkte": 5,
-     "begruendung": "Keine Zahlen in den nächsten Wochen (Q4/Gesamtjahr voraussichtlich Anfang März 2027, Schätzung). Binär: Abnahme des C-DAC-Systems bis 31.12. – ohne sie verfehlt Rigetti das 20-Mio.-$-Ziel klar (9 Monate: 10,9 Mio. $). Technik-Meilensteine (336-Qubit-System bis Mitte 2028) liegen jenseits des Horizonts; Schlagzeilen zu Quanten/Kryptografie bewegen den Kurs täglich zweistellig.",
+     "punkte": 4,
+     "begruendung": "27.12.: Laut TIKR (12./15.12.) hängt rund 42 % der Jahresprognose (20 Mio. $) an der Abnahme des 8,4-Mio.-$-Systems bei C-DAC in Indien; seit 15.12. gilt eine neue US-Exportgenehmigungspflicht (BIS) für einzelne Quanten-Komponenten. Rutscht die Abnahme ins Jahr 2027, läge der Umsatz 2026 bei rund 11,6 Mio. $ statt 20,2 Mio. $ erwartet. Keine Zahlen in den nächsten Wochen (Q4/Gesamtjahr voraussichtlich Anfang März 2027, Schätzung). Binär: Abnahme des C-DAC-Systems bis 31.12. – ohne sie verfehlt Rigetti das 20-Mio.-$-Ziel klar (9 Monate: 10,9 Mio. $). Technik-Meilensteine (336-Qubit-System bis Mitte 2028) liegen jenseits des Horizonts; Schlagzeilen zu Quanten/Kryptografie bewegen den Kurs täglich zweistellig.",
      "quellen": [
+      "https://www.tikr.com/blog/us-quantum-export-curbs-rigetti-has-a-big-problem-its-8-4-million-order-from-india",
       "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
       "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/"
      ],
@@ -33618,8 +33820,7 @@
    },
    "warnchips": [
     "These unbestätigt",
-    "Verwässerungsrisiko",
-    "Volle Prüfung älter als 7 Tage"
+    "Verwässerungsrisiko"
    ],
    "risikoklasse": "spekulativ",
    "revisionen": "gemischt",
@@ -33639,7 +33840,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -33794,7 +33995,7 @@
     "ok": false,
     "hinweis": "Szenarien enger als die historische Schwankung"
    },
-   "kalibrierung_begruendung": null,
+   "kalibrierung_begruendung": "Spanne Tail–Bull mit 0,88 Jahres-σ knapp unter 0,9: Die Jahresschwankung (112 %) ist von wenigen Hype-Sprüngen nach oben getrieben. Ein höheres Bull-Ziel bräuchte mehr als das 120-Fache des Umsatzes 2027 und wäre nicht aus Annahmen herleitbar; der Tail-Fall (2,70 $) deckt die Abwärtsseite bereits weit ab. Die Spanne ist also bewusst leicht enger.",
    "dividende": null,
    "technik": {
     "sigma_d": 0.07025,
@@ -33813,6 +34014,18 @@
     "rs_6m_vs_sektor_pp": -52.0
    },
    "quellenbewertung": [
+    {
+     "url": "https://www.tikr.com/blog/us-quantum-export-curbs-rigetti-has-a-big-problem-its-8-4-million-order-from-india",
+     "titel": "TIKR: US quantum export curbs – Rigetti has a big problem: its $8.4 million order from India (15.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 6,
+     "konfidenz": "C",
+     "relevanz": "hoch",
+     "eingepreist": "teilweise",
+     "kernaussage": "Neue BIS-Exportgenehmigungspflicht ab 15.12.; der C-DAC-Auftrag macht rund 42 % der Jahresprognose aus, die Abnahme könnte sich ins Jahr 2027 verschieben.",
+     "gegenargument": "Der Autor erwartet, dass das 108-Qubit-System die Regel erfüllt; Rigetti selbst hat sich nicht geäußert."
+    },
     {
      "url": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
      "titel": "Rigetti: Ergebnisse Q3 2026 (Pressemitteilung via Finviz, 10.11.2026)",
@@ -33939,6 +34152,7 @@
     "kommentar": "Teilweise belegt: Die NSA-Aufforderung (2.12.) und der Kurssprung sind über mehrere unabhängige Berichte bestätigt (TIKR, Motley Fool, CNBC-Zitat). Die angebliche Ankündigung von OpenAI und Anthropic, bis Mitte 2027 umzustellen, fand ich nur bei TipRanks, nicht in Tier-1/2-Quellen. Vor allem fehlt der kausale Bezug: Quantensichere Verschlüsselung ist Software-Umstellung und bringt Rigetti keinen Umsatz; die These beschreibt eine Kursbewegung, keinen Geschäftsgrund. Tragend sind Tier-3/4-Quellen – daher unbestätigt."
    },
    "negativ_suche": [
+    "Rigetti stock falls December 22 23 2026 chip export bill quantum – Kursrutsch mit der Branche, Exportregeln belasten den Indien-Auftrag (27.12.)",
     "Rigetti stock downgrade OR \"short seller\" OR lawsuit OR dilution 2026",
     "Rigetti Computing third quarter 2026 results revenue cash (Umsatzrückgang, Verfehlung)",
     "Rigetti Commerce Department equity stake shares warrants CHIPS $100 million terms 8-K",
@@ -33948,7 +34162,7 @@
   },
   {
    "symbol": "FFIV",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-18",
    "analyse_tiefe": "delta",
    "kurs": 450.1,
@@ -34414,7 +34628,7 @@
   },
   {
    "symbol": "LIVN",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 96.04,
@@ -34516,7 +34730,8 @@
     "tage": 43
    },
    "warnchips": [
-    "These unbestätigt"
+    "These unbestätigt",
+    "Volle Prüfung älter als 7 Tage"
    ],
    "risikoklasse": "wachstum",
    "revisionen": "positiv",
@@ -34536,7 +34751,7 @@
     "crv": 2.25,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.02,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -34742,7 +34957,7 @@
   },
   {
    "symbol": "TSLA",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-19",
    "analyse_tiefe": "delta",
    "kurs": 393.52,
@@ -34858,7 +35073,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -35160,7 +35375,7 @@
   },
   {
    "symbol": "SIE",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-23",
    "analyse_tiefe": "delta",
    "kurs": 263.55,
@@ -35291,7 +35506,7 @@
     "crv": 5.32,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -35552,9 +35767,9 @@
   },
   {
    "symbol": "ROK",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 404.33,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -35686,14 +35901,14 @@
     "tp2_eur": 488.56,
     "invalidierung_usd": 326.0,
     "invalidierung_eur": 304.53,
-    "crv": 2.2,
+    "crv": 2.16,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.12,
-    "erwartete_haltedauer": "9–15 Monate (Schätzung); Richtung entscheidet sich mit den Zahlen im Februar und dem US-Industriezyklus",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "In Deutschland über Tradegate, Lang & Schwarz und weitere Plätze in Euro handelbar (nicht einzeln geprüft); Spread bei einem US-Large-Cap typischerweise unter 0,3 % (Erfahrungswert). Am besten zu US-Handelszeiten (15:30–22:00) ordern.",
-    "herleitung": "Kauflimit 350,50: knapp über Wochen-Tief vom 27.03.2026 (348,00). Bewertungsgrenze 357,00 (Base-Ziel 408,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,91 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 27.03.2026 (348,00) abzüglich 1·σ·√5. ",
+    "handelbarkeit": null,
+    "herleitung": "Kauflimit 350,50: knapp über 52-Wochen-Tief (347,53). Bewertungsgrenze 357,00 (Base-Ziel 408,00 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,91 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter 52-Wochen-Tief (347,53) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
    "limit_historie": [
@@ -35936,9 +36151,9 @@
   },
   {
    "symbol": "EMR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 164.39,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -36068,11 +36283,11 @@
     "invalidierung_eur": 128.91,
     "crv": 2.81,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.08,
-    "erwartete_haltedauer": "9–15 Monate (Schätzung); Einstieg eher nach einem Rücksetzer oder nach den Februar-Zahlen",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "In Deutschland auf Xetra, Tradegate und Lang & Schwarz in Euro handelbar (nicht einzeln geprüft); Spread bei einem US-Large-Cap typischerweise unter 0,2 % (Erfahrungswert). Am besten zu US-Handelszeiten (15:30–22:00) ordern.",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 146,00: knapp über Wochen-Tief vom 30.01.2026 (144,79). Bewertungsgrenze 148,62 (Base-Ziel 169,85 − 12,5 % Sicherheitsmarge). Tägliche Schwankung σ 2,14 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 30.01.2026 (144,79) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
@@ -36304,7 +36519,7 @@
   },
   {
    "symbol": "TER",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-24",
    "analyse_tiefe": "delta",
    "kurs": 220.35,
@@ -36433,7 +36648,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -36646,9 +36861,9 @@
   },
   {
    "symbol": "SYM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 34.07,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -36789,11 +37004,11 @@
     "invalidierung_eur": 26.67,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "12 Monate oder länger (Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und deutsche Regionalbörsen handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -37028,9 +37243,9 @@
   },
   {
    "symbol": "ZBRA",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 325.92,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -37164,11 +37379,11 @@
     "invalidierung_eur": 202.24,
     "crv": 2.95,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.0,
-    "erwartete_haltedauer": "9–15 Monate (Schätzung); Richtung entscheidet der Ausblick 2027 im Februar",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "In Deutschland über Tradegate und Lang & Schwarz in Euro handelbar (nicht einzeln geprüft); Spread als Mid Cap eher 0,3–0,6 % (Erfahrungswert). Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 262,00: knapp über Wochen-Tief vom 24.07.2026 (259,92). Bewertungsgrenze 279,00 (Base-Ziel 348,75 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 2,37 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 24.07.2026 (259,92) abzüglich 1·σ·√5. Tranche 2 knapp über Wochen-Tief vom 30.01.2026 (234,98); CRV bezogen auf den Durchschnittskurs.",
     "waehrung": "USD"
    },
@@ -37399,9 +37614,9 @@
   },
   {
    "symbol": "CGNX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 48.78,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -37533,11 +37748,11 @@
     "invalidierung_eur": 33.07,
     "crv": 3.01,
     "ausfuehrungswahrscheinlichkeit_kauf": 0.05,
-    "erwartete_haltedauer": "6–12 Monate bis zum ersten Teilverkauf (Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und Frankfurt handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": "Kauflimit 38,80: knapp über Wochen-Tief vom 30.01.2026 (38,50). Bewertungsgrenze 39,52 (Base-Ziel 49,40 − 20,0 % Sicherheitsmarge). Tägliche Schwankung σ 3,73 % (Tagesschlusskurse (60 Renditen)). Stopp-Marke unter Wochen-Tief vom 30.01.2026 (38,50) abzüglich 1·σ·√5. ",
     "waehrung": "USD"
    },
@@ -37757,7 +37972,7 @@
   },
   {
    "symbol": "AGLT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 17.86,
@@ -37892,7 +38107,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -38173,7 +38388,7 @@
   },
   {
    "symbol": "OUST",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-22",
    "analyse_tiefe": "delta",
    "kurs": 28.91,
@@ -38299,7 +38514,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -38547,7 +38762,7 @@
   },
   {
    "symbol": "PRCT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 31.0,
@@ -38652,7 +38867,8 @@
     "tage": 43
    },
    "warnchips": [
-    "These unbestätigt"
+    "These unbestätigt",
+    "Volle Prüfung älter als 7 Tage"
    ],
    "risikoklasse": "spekulativ",
    "revisionen": "gemischt",
@@ -38672,7 +38888,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -38908,7 +39124,7 @@
   },
   {
    "symbol": "SPCX",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 155.15,
@@ -39058,7 +39274,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -39453,7 +39669,7 @@
   },
   {
    "symbol": "RKLB",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-19",
    "analyse_tiefe": "delta",
    "kurs": 56.44,
@@ -39580,7 +39796,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -39960,8 +40176,8 @@
   },
   {
    "symbol": "ASTS",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-26",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
    "analyse_tiefe": "voll",
    "kurs": 27.83,
    "kurs_datum": "2026-12-24",
@@ -39973,7 +40189,7 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Nicht kaufen: Der Kurs (27,83 $) liegt 57 % unter der fallenden 200-Tage-Linie, ein Start der nächsten drei Satelliten am 30.12. ist vier Tage vorher weiter unbestätigt und wird immer unwahrscheinlicher, und unser gewichteter fairer Wert liegt mit rund 23 $ unter dem Kurs.",
+   "urteil_kurz": "Nicht kaufen: Der Kurs (27,83 $) liegt 57 % unter der fallenden 200-Tage-Linie, für den Start der nächsten drei Satelliten am 30.12. gibt es drei Tage vorher weiter keine Bestätigung des Unternehmens, und unser gewichteter fairer Wert liegt mit rund 23 $ unter dem Kurs.",
    "pruefscore": 26,
    "signal_alt": "Abwarten",
    "teilscores": {
@@ -40086,7 +40302,8 @@
     "datum": "2026-12-30",
     "typ": "Markt",
     "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
-    "tage": 3
+    "tage": 3,
+    "binaer": false
    },
    "warnchips": [
     "Ereignis in 3 Handelstagen",
@@ -40111,7 +40328,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": "Klasse-A-Aktie an der Nasdaq (USD); deutsche Handelsplätze und Spread heute nicht geprüft. Bei 110 % Jahresschwankung nur mit Limit und zu US-Handelszeiten (15:30–22:00) handeln; um den möglichen Starttermin sind Kurslücken wahrscheinlich.",
@@ -40485,6 +40702,8 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "\"AST SpaceMobile\" BlueBird 14 15 16 launch Falcon 9 date announced – nur alte Startmitteilungen (Juli/August), keine für Dezember (27.12.)",
+    "AST SpaceMobile BlueBird launch December 30 2026 update – nur der Bericht vom 1.12. (Advanced Television), keine Bestätigung (27.12.)",
     "AST SpaceMobile 8-K December 2026 offering OR convertible OR financing (26.12.) – keine neue Platzierung; aber übersehene Aktienausgabe an Firefly (10 Mio., 17.11.) und Abgang der Chefbuchhalterin (8-K 18.12.) gefunden",
     "\"AST SpaceMobile Announces\" launch date BlueBird 14, 15 and 16 (26.12.) – keine Startmitteilung; bei früheren Starts kam sie 8 Tage vorher",
     "Falcon 9 launch schedule late December 2026 Cape Canaveral (26.12.) – Startpläne zeigen keinen Florida-Start mit festem Datum bis Jahresende, BlueBirds ‚frühestens Q1 2027'",
@@ -40494,9 +40713,9 @@
   },
   {
    "symbol": "ECHO",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 102.89,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -40636,11 +40855,11 @@
     "invalidierung_eur": null,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "12 Monate oder länger (bis zum SpaceX-Abschluss Ende November 2027; Schätzung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": false,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq (USD); in Deutschland üblicherweise über Tradegate/L&S handelbar, Handelsplätze und Spread heute nicht geprüft. Order mit Limit zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -40926,7 +41145,7 @@
   },
   {
    "symbol": "IRDM",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-25",
    "analyse_tiefe": "delta",
    "kurs": 48.46,
@@ -41051,7 +41270,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -41220,9 +41439,9 @@
   },
   {
    "symbol": "VSAT",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 60.96,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -41362,11 +41581,11 @@
     "invalidierung_eur": 48.58,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "unklar; kein Einstieg vor Stabilisierung (Schätzung: 12 Monate oder länger bis zu einer Aufspaltungsentscheidung)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq; in Deutschland über Frankfurt/Tradegate und L&S handelbar, Spread nicht geprüft und bei dieser Schwankung eher breit – Order nur zu US-Handelszeiten (15:30–22:00).",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -41616,9 +41835,9 @@
   },
   {
    "symbol": "PL",
-   "stand": "2026-12-26",
-   "stand_voll": "2026-12-21",
-   "analyse_tiefe": "delta",
+   "stand": "2026-12-27",
+   "stand_voll": "2026-12-27",
+   "analyse_tiefe": "voll",
    "kurs": 12.57,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -41629,13 +41848,13 @@
     ]
    },
    "urteil": "widersprochen",
-   "urteil_kurz": "Noch nicht kaufen: Der Kurs stabilisiert sich, und Oppenheimer hat das Kursziel angehoben. Aber die Aktie kostet nach dem Anstieg rund das 8-Fache des Umsatzes im nächsten Geschäftsjahr, verbrennt Geld, und das Programm für neue Aktienverkäufe läuft weiter.",
-   "pruefscore": 45,
+   "urteil_kurz": "Noch nicht kaufen: Planet Labs hat den Anstieg auf 14,14 $ binnen drei Tagen zur Hälfte wieder abgegeben, kostet rund das 8-Fache des Umsatzes im nächsten Geschäftsjahr, verbrennt Geld und verkauft weiter Aktien über das laufende Programm (rund 120 Mio. $ bisher).",
+   "pruefscore": 44,
    "signal_alt": "Abwarten",
    "teilscores": {
     "p1_trend": {
-     "punkte": 5,
-     "begruendung": "Schluss 18.12.: 13,23 $, wieder über der 50-Tage-Linie (12,86 $) und mit steigenden Tagestiefs (10,61 $, 10,75 $, 11,78 $) – ein echtes Stabilisierungszeichen. Aber 46 % unter der fallenden 200-Tage-Linie (24,60 $, Steigung −4,8 %), und der Widerstand bei 13,81 $ ist noch nicht überwunden. 6 Monate −53 %. Schwankung 81 % pro Jahr, unter dem Jahresmittel von 91 %.",
+     "punkte": 4,
+     "begruendung": "Schluss 24.12.: 12,57 $, drei Verlusttage nach dem Hoch von 14,14 $ (21.12.), wieder unter der 50-Tage-Linie (12,66 $) und 48 % unter der fallenden 200-Tage-Linie (24,35 $). Tagestiefs steigen noch (10,75 $ → höher), Wochentiefs nicht; Schwankung 83 % p. a.",
      "quellen": [],
      "max": 15
     },
@@ -41650,8 +41869,9 @@
     },
     "p3_qualitaet_bilanz": {
      "punkte": 9,
-     "begruendung": "Aus der Prüfung vom 12.12.: Umsatz im 3. Quartal +32 % auf 107,1 Mio. $, bereinigtes EBITDA 9,3 Mio. $, Geldbestand 785 Mio. $ gegen 460 Mio. $ Wandelanleihe bis 2030 – Geld ist auf Jahre kein Problem. Freier Mittelfluss nach neun Monaten −51 Mio. $, bereinigt −35 Mio. $. Verwässerung: Im 2. Quartal verkaufte Planet Aktien für rund 120 Mio. $ zu im Schnitt 31,95 $, also etwa 1 % der Aktien; das Programm läuft weiter.",
+     "begruendung": "27.12.: Laut Kalkine (12.12.) wurden über das At-the-Market-Programm bereits rund 120 Mio. $ an Aktien verkauft; weitere Verwässerung möglich. Aus der Prüfung vom 12.12.: Umsatz im 3. Quartal +32 % auf 107,1 Mio. $, bereinigtes EBITDA 9,3 Mio. $, Geldbestand 785 Mio. $ gegen 460 Mio. $ Wandelanleihe bis 2030 – Geld ist auf Jahre kein Problem. Freier Mittelfluss nach neun Monaten −51 Mio. $, bereinigt −35 Mio. $. Verwässerung: Im 2. Quartal verkaufte Planet Aktien für rund 120 Mio. $ zu im Schnitt 31,95 $, also etwa 1 % der Aktien; das Programm läuft weiter.",
      "quellen": [
+      "https://kalkine.com.au/news/technology/what-is-pulling-planet-labs-nysepl-lower-by-1169-in-trading-today",
       "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter",
       "https://www.panabee.com/news/planet-labs-earnings-q3-2027",
       "https://www.tikr.com/fr/blog/planet-labs-is-down-38-in-2026-oppenheimer-sees-119-upside-from-here"
@@ -41709,10 +41929,9 @@
    ],
    "gegenthese": "Der größte Auftrag der Firmengeschichte ist im Umsatz noch kaum enthalten, Geld ist reichlich da, und Käufer haben den Absturz nach den Zahlen vollständig aufgeholt. Hält das Wachstum von über 30 %, wären selbst bei durchschnittlicher Bewertung Kurse um 17 $ denkbar (Rechnung von TIKR).",
    "kill_kriterien": [
-    "Positiv: Schlusskurs über 13,81 $ (Wochenhoch vom 13.11.) mit höherem Wochentief → neue volle Prüfung",
-    "Schlusskurs unter 11,78 $ (Tief vom 14.12.) → Erholung gescheitert",
-    "Gemeldete Aktienverkäufe über 5 % der Aktien",
-    "Q4-Umsatz unter 113 Mio. $ oder Ausblick unter 25 % Wachstum"
+    "Positiv: Schlusskurs über 14,14 $ (Hoch vom 21.12.) mit höherem Wochentief → neue volle Prüfung",
+    "Schlusskurs unter 10,75 $ (tiefster Schluss 20 Tage) → Erholung gescheitert",
+    "Gemeldete Aktienverkäufe über 5 % der Aktien"
    ],
    "ko_urteil": null,
    "bias_check": "Kursziele von 24 bis 40 $ und das Hoch von 51,76 $ verzerren den Blick nach oben. Andersherum darf der Pessimismus vom 12.12. nicht einfach weiterlaufen: Trend und Nachrichten haben sich verbessert und bekamen mehr Punkte.",
@@ -41738,7 +41957,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -41953,6 +42172,18 @@
    },
    "quellenbewertung": [
     {
+     "url": "https://kalkine.com.au/news/technology/what-is-pulling-planet-labs-nysepl-lower-by-1169-in-trading-today",
+     "titel": "Kalkine: What is pulling Planet Labs lower by 11.69% (12.12.2026)",
+     "quelle_tier": 3,
+     "aussage_typ": "fakt",
+     "qualitaet_punkte": 5,
+     "konfidenz": "C",
+     "relevanz": "mittel",
+     "eingepreist": "ja",
+     "kernaussage": "Kursrutsch ohne eigene Meldung; rund 120 Mio. $ Aktien über das ATM-Programm verkauft.",
+     "gegenargument": "Quelle ohne Verweis auf das Filing; Zahl im 10-Q prüfen."
+    },
+    {
      "url": "https://www.tikr.com/fr/blog/planet-labs-is-down-38-in-2026-oppenheimer-sees-119-upside-from-here",
      "titel": "TIKR: Planet −40 % im Jahr 2026, Oppenheimer hebt Ziel auf 26 $ (15.12.2026)",
      "quelle_tier": 3,
@@ -42027,6 +42258,7 @@
    ],
    "tipp_pruefung": null,
    "negativ_suche": [
+    "Planet Labs PL stock falls December 22 2026 space stocks – Rückgang mit dem Raumfahrtsektor, keine Unternehmensmeldung; ATM-Verkäufe rund 120 Mio. $ (27.12.)",
     "Planet Labs PL shares lawsuit OR at-the-market OR downgrade OR insider sale space stocks rally week of December 14 2026 (21.12.)",
     "Planet Labs 10-Q October 31 2026 at-the-market offering shares sold outstanding December 2026 (21.12.)"
    ],
@@ -42034,9 +42266,9 @@
   },
   {
    "symbol": "FLY",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-26",
-   "analyse_tiefe": "voll",
+   "analyse_tiefe": "delta",
    "kurs": 19.97,
    "kurs_datum": "2026-12-24",
    "waehrung": "USD",
@@ -42178,11 +42410,11 @@
     "invalidierung_eur": 15.32,
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
-    "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
-    "gueltig_bis": "2027-01-25",
+    "erwartete_haltedauer": null,
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
-    "handelbarkeit": "Nasdaq (USD); deutsche Handelsplätze und Spread heute nicht geprüft. Bei rund 115 % Jahresschwankung nur mit Limit und zu US-Handelszeiten (15:30–22:00) handeln.",
+    "handelbarkeit": null,
     "herleitung": null,
     "waehrung": "USD"
    },
@@ -42457,7 +42689,7 @@
   },
   {
    "symbol": "LUNR",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-19",
    "analyse_tiefe": "delta",
    "kurs": 10.08,
@@ -42582,7 +42814,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -42778,7 +43010,7 @@
   },
   {
    "symbol": "RDW",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 6.32,
@@ -42877,7 +43109,8 @@
    "naechstes_ereignis": null,
    "warnchips": [
     "Verwässerungsrisiko",
-    "Fallendes Messer"
+    "Fallendes Messer",
+    "Volle Prüfung älter als 7 Tage"
    ],
    "risikoklasse": "spekulativ",
    "revisionen": "negativ",
@@ -42897,7 +43130,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -43088,7 +43321,7 @@
   },
   {
    "symbol": "VOYG",
-   "stand": "2026-12-26",
+   "stand": "2026-12-27",
    "stand_voll": "2026-12-20",
    "analyse_tiefe": "delta",
    "kurs": 23.05,
@@ -43192,7 +43425,8 @@
    "naechstes_ereignis": null,
    "warnchips": [
     "Verwässerungsrisiko",
-    "Fallendes Messer"
+    "Fallendes Messer",
+    "Volle Prüfung älter als 7 Tage"
    ],
    "risikoklasse": "spekulativ",
    "revisionen": "negativ",
@@ -43212,7 +43446,7 @@
     "crv": null,
     "ausfuehrungswahrscheinlichkeit_kauf": null,
     "erwartete_haltedauer": null,
-    "gueltig_bis": "2027-01-25",
+    "gueltig_bis": "2027-01-26",
     "nur_fuer_bestand": true,
     "nur_halbe_tranche": false,
     "handelbarkeit": null,
@@ -43466,7 +43700,7 @@
  "meta": [
   {
    "label": "Erstellt",
-   "value": "2026-12-26 05:52 UTC"
+   "value": "2026-12-27 05:37 UTC"
   },
   {
    "label": "Methode",

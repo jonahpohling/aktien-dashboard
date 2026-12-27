@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26",
+ "stand": "2026-12-27",
  "eurusd": 1.0705,
  "eurusd_datum": "2026-12-26",
  "rows": [
@@ -2828,7 +2828,12 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-01",
+    "typ": "Politik",
+    "titel": "Novo Nordisk: Niedrigere US-Listenpreise für Wegovy, Ozempic und Rybelsus (675 $ im Monat)",
+    "tage": 5
+   },
    "fallendes_messer_technisch": false
   },
   {

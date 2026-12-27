@@ -33,12 +33,12 @@
   {
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
-   "these": "Ab 1. Januar 2027 dürfen Rüstungsgüter für das Pentagon keine Magnete aus chinesischen Seltenen Erden mehr enthalten; USA Rare Earth fertigt Magnete in Oklahoma und gilt als ein Hauptprofiteur. Am 23.12. stieg die Aktie um rund 22 % auf etwa 6,78 $, weil Anleger chinesische Exportbeschränkungen für Seltene Erden als Antwort auf neue US-Chip-Exportregeln fürchten.",
-   "risiko": "Die Firma warnt selbst vor einem möglichen Ausfall bei der 1,6-Mrd.-$-Finanzierung des Handelsministeriums; die Aktie liegt rund 55 % unter dem Vorjahr. Mögliche Ausnahmegenehmigungen des Pentagon könnten das Magnetverbot abschwächen, und die Produktion muss erst hochgefahren werden.",
+   "these": "Ab 1.1.2027 dürfen US-Rüstungslieferanten keine in China verarbeiteten Seltene-Erden-Magnete mehr verwenden; USA Rare Earth stieg in der Woche bis 24.12. um 19,7 % auf 6,09 $. Für 2027 plant die Firma 650 Mio. $ Investitionen bei rund 1,2 Mrd. $ Pro-forma-Liquidität.",
+   "risiko": "Die Aktie liegt noch über 80 % unter ihrem 52-Wochen-Hoch; Kapitalerhöhungen (zuletzt 300 Mio. $ im Dezember) verwässern, und eine Entspannung im Handelsstreit mit China kann den Rückenwind schnell nehmen.",
    "quelle1_titel": "Webull/Benzinga: Pentagon bets $725M on Energy Fuels – 5 rare earth stocks",
    "quelle1_url": "https://www.webull.com.au/news-detail/15079132427224064",
-   "quelle2_titel": "Benzinga: US-China Chip Fight Spills Into Rare Earths – Why USAR Stock Is Surging (23.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/markets/commodities/26/12/64411628/us-china-chip-fight-spills-into-rare-earths-why-usar-stock-is-surging"
+   "quelle2_titel": "Motley Fool: Why USA Rare Earth Stock Surged 19.7% This Week (26.12.2026)",
+   "quelle2_url": "https://fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week"
   },
   {
    "symbol": "UUUU",
@@ -123,12 +123,12 @@
   {
    "symbol": "ONDS",
    "thema": "Drohnenabwehr der US-Armee",
-   "these": "Die Ondas-Tochter DZYNE hat von der US-Armee einen Rahmenvertrag zur Drohnenabwehr mit einer Obergrenze von 500 Mio. $ erhalten. Am 21.12. stieg die Aktie um rund 11 % auf etwa 5,20 $, nachdem Oppenheimer den Auftrag als großen Erfolg einstufte (Kursziel 18 $).",
-   "risiko": "500 Mio. $ ist nur eine Obergrenze; Umsatz entsteht erst mit einzelnen Abrufen der Armee. Die Aktie liegt trotz der Erholung 2026 noch rund 47 % im Minus und schwankt stark.",
+   "these": "Die US-Armee hat Ondas am 24.12.2026 über die Tochter DZYNE einen Rahmenvertrag zur Drohnenabwehr mit bis zu 500 Mio. $ über drei Jahre erteilt; die Aktie stieg daraufhin um rund 10 %. Das Pentagon will Drohnen und Abwehrsysteme laut Verteidigungsminister binnen Wochen beschaffen.",
+   "risiko": "Der Vertrag ist nur eine Obergrenze, der erste Abruf liegt bei rund 0,9 Mio. $; die Aktie hat 2026 mehr als die Hälfte verloren und ist sehr schwankungsanfällig.",
    "quelle1_titel": "24/7 Wall St.: Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract (18.12.2026)",
    "quelle1_url": "https://247wallst.com/investing/2026/12/18/ondas-climbs-5-after-its-dzyne-unit-wins-a-500-million-army-counter-drone-contract-but-the-stock-is-still-down-55-in-2026/",
-   "quelle2_titel": "Ondas Jumps 11% as Oppenheimer Calls the Army's DZYNE Counter-Drone Pick a 'Massive Win' (24/7 Wall St., 21.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/21/ondas-jumps-11-as-oppenheimer-calls-the-armys-dzyne-counter-drone-pick-a-massive-win-putting-it-on-track-to-snap-a-three-month-losing-streak/"
+   "quelle2_titel": "TipRanks: ONDS, RCAT, UMAC – Drone Stocks Rallied Into Christmas as Ondas Confirmed up to $500M Army Deal (24.12.2026)",
+   "quelle2_url": "https://www.tipranks.com/news/onds-rcat-umac-drone-stocks-rallied-into-christmas-led-by-ondas-500m-army-deal"
   },
   {
    "symbol": "TKMS",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "26.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "27.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

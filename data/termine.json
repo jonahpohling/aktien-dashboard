@@ -41,6 +41,16 @@
    "quelle_url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/"
   },
   {
+   "datum": "2027-01-01",
+   "zeit": "",
+   "typ": "Politik",
+   "titel": "Novo Nordisk: Niedrigere US-Listenpreise für Wegovy, Ozempic und Rybelsus (675 $ im Monat)",
+   "symbol": "NVO",
+   "hinweis": "Wegovy-Listenpreis sinkt damit etwa um die Hälfte; wirkt vor allem bei Versicherten mit prozentualer Zuzahlung.",
+   "quelle_titel": "Quartz: Ozempic will cost half as much. Fewer people will be able to pay",
+   "quelle_url": "https://qz.com/weight-loss-drug-prices-ozempic-wegovy-glp1-122126"
+  },
+  {
    "datum": "2027-01-05",
    "zeit": "16:00",
    "typ": "Konjunktur",
@@ -214,7 +224,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "26.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "27.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

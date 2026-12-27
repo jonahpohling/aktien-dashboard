@@ -3,7 +3,7 @@
  "risikoklasse": "spekulativ",
  "revisionen": "negativ",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Nicht kaufen: Der Kurs (27,83 $) liegt 57 % unter der fallenden 200-Tage-Linie, ein Start der nächsten drei Satelliten am 30.12. ist vier Tage vorher weiter unbestätigt und wird immer unwahrscheinlicher, und unser gewichteter fairer Wert liegt mit rund 23 $ unter dem Kurs.",
+ "urteil_kurz": "Nicht kaufen: Der Kurs (27,83 $) liegt 57 % unter der fallenden 200-Tage-Linie, für den Start der nächsten drei Satelliten am 30.12. gibt es drei Tage vorher weiter keine Bestätigung des Unternehmens, und unser gewichteter fairer Wert liegt mit rund 23 $ unter dem Kurs.",
  "teilscores": {
   "p1_trend": {
    "punkte": 1,
@@ -109,7 +109,11 @@
   "Neue Aktienausgabe oder Wandelanleihe über 1 Mrd. $ → Verwässerung neu bewerten; umgekehrt unterschriebene nicht verwässernde Finanzierung ≥ 1 Mrd. $ → P3 neu bewerten"
  ],
  "bias_check": "Fünfte Prüfung in wenigen Tagen, ohne neuen Kurs. Gefahr: das alte Urteil einfach fortzuschreiben. Ich habe deshalb gezielt nach dem gesucht, was das Urteil kippen könnte (Startmitteilung, neue Finanzierung) – und stattdessen eine Lücke der Vorprüfung gefunden (übersehene Aktienausgabe an Firefly). Das ‚Fehlen' einer Startmitteilung ist ein indirektes Argument; es könnte auch an den Feiertagen liegen. Gegenrichtung bleibt: Nach −67 % und hoher Leerverkaufsquote kann eine einzige gute Nachricht den Kurs stark heben.",
- "naechstes_ereignis": null,
+ "naechstes_ereignis": {
+  "datum": "2026-12-30",
+  "typ": "Markt",
+  "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten"
+ },
  "szenarien": [
   {
    "name": "tail",
@@ -176,18 +180,6 @@
    "ausloeser": "Start im Januar gelingt, danach Monatstakt, verbindlicher Netzbetreiber-Vertrag, 1,2 Mrd. $ US-Finanzierung unterschrieben, Leerverkäufer decken ein.",
    "schaetzung": true
   }
- ],
- "kalibrierung_begruendung": null,
- "handelbarkeit": "Klasse-A-Aktie an der Nasdaq (USD); deutsche Handelsplätze und Spread heute nicht geprüft. Bei 110 % Jahresschwankung nur mit Limit und zu US-Handelszeiten (15:30–22:00) handeln; um den möglichen Starttermin sind Kurslücken wahrscheinlich.",
- "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
- "dividende": null,
- "datenluecken": [
-  "Keine Primärbestätigung (AST, SpaceX, FCC/FAA) für einen Start am 30.12.; übliche Startmitteilung 8 Tage vorher fehlt",
-  "Zahlungszeitpunkt der 400 Mio. $ Barzahlung an Firefly und Zahl der noch auszugebenden Aktien (bis 14 Mio. insgesamt)",
-  "Leerverkaufsquote: Fintel ohne Stichtag (26 %), Admiral Markets 28,7 % (23.12.)",
-  "Umsatzkonsens 2027 ohne Datum und Analystenzahl",
-  "Cash zum Jahresende 2026",
-  "Handelsplätze/Spreads in Deutschland"
  ],
  "quellenbewertung": [
   {
@@ -420,11 +412,14 @@
   }
  ],
  "negativ_suche": [
+  "\"AST SpaceMobile\" BlueBird 14 15 16 launch Falcon 9 date announced – nur alte Startmitteilungen (Juli/August), keine für Dezember (27.12.)",
+  "AST SpaceMobile BlueBird launch December 30 2026 update – nur der Bericht vom 1.12. (Advanced Television), keine Bestätigung (27.12.)",
   "AST SpaceMobile 8-K December 2026 offering OR convertible OR financing (26.12.) – keine neue Platzierung; aber übersehene Aktienausgabe an Firefly (10 Mio., 17.11.) und Abgang der Chefbuchhalterin (8-K 18.12.) gefunden",
   "\"AST SpaceMobile Announces\" launch date BlueBird 14, 15 and 16 (26.12.) – keine Startmitteilung; bei früheren Starts kam sie 8 Tage vorher",
   "Falcon 9 launch schedule late December 2026 Cape Canaveral (26.12.) – Startpläne zeigen keinen Florida-Start mit festem Datum bis Jahresende, BlueBirds ‚frühestens Q1 2027'",
   "AST SpaceMobile news December 26 2026 (26.12.) – nichts Neues seit der Netzbetreiber-Einigung; Leerverkäufe 28,7 % laut Admiral Markets"
  ],
- "tipp_pruefung": null,
- "selbstkritik": "Die Vorprüfung vom 25.12. schrieb, seit dem 10-Q gebe es keine neue Kapitalmaßnahme – das war falsch: Die Ausgabe von 10 Mio. Aktien an Firefly und die 400-Mio.-$-Barzahlung waren übersehen; ich habe Aktienzahl und Nettoschulden in den Szenarien angepasst (Base 23,7 → 22,65 $). Meine neue Startschätzung (rund 10 % bis 31.12.) stützt sich auf ein Muster aus zwei früheren Mitteilungen und auf Startpläne, die wahrscheinlich aus derselben Datenbank stammen – beides indirekt. Das Urteil hängt daran nicht: Abwärtstrend, Bewertung über dem fairen Wert und Finanzierungsbedarf tragen es. Zwei News-Links aus webnews.json (kotakneo, foreignpolicyjournal) konnte ich nicht öffnen."
+ "selbstkritik": "Die Vorprüfung vom 25.12. schrieb, seit dem 10-Q gebe es keine neue Kapitalmaßnahme – das war falsch: Die Ausgabe von 10 Mio. Aktien an Firefly und die 400-Mio.-$-Barzahlung waren übersehen; ich habe Aktienzahl und Nettoschulden in den Szenarien angepasst (Base 23,7 → 22,65 $). Meine neue Startschätzung (rund 10 % bis 31.12.) stützt sich auf ein Muster aus zwei früheren Mitteilungen und auf Startpläne, die wahrscheinlich aus derselben Datenbank stammen – beides indirekt. Das Urteil hängt daran nicht: Abwärtstrend, Bewertung über dem fairen Wert und Finanzierungsbedarf tragen es. Zwei News-Links aus webnews.json (kotakneo, foreignpolicyjournal) konnte ich nicht öffnen.",
+ "handelbarkeit": "Klasse-A-Aktie an der Nasdaq (USD); deutsche Handelsplätze und Spread heute nicht geprüft. Bei 110 % Jahresschwankung nur mit Limit und zu US-Handelszeiten (15:30–22:00) handeln; um den möglichen Starttermin sind Kurslücken wahrscheinlich.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)"
 }
