@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "eurusd": 1.0705,
  "eurusd_datum": "2026-12-26",
  "rows": [
@@ -20,7 +20,7 @@
     "mcap_mrd": 3410.0,
     "chg_1y": -25.04,
     "high52": 243.37,
-    "low52": 119.22
+    "low52": 118.25
    },
    "sektor_median": {
     "pe": 42.8,
@@ -92,7 +92,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 119.22
+      "kurs": 118.25
      }
     ],
     "widerstaende": [
@@ -664,15 +664,15 @@
    "price": 348.11,
    "datum": "2026-12-24",
    "kennzahlen": {
-    "pe": 23.57,
-    "fpe": 16.69,
-    "eps": 14.77,
+    "pe": 23.61,
+    "fpe": 16.74,
+    "eps": 14.74,
     "margin": 51.12,
     "rev_growth": 36.17,
-    "mcap_mrd": 1660.0,
+    "mcap_mrd": 1670.0,
     "chg_1y": 17.23,
     "high52": 487.47,
-    "low52": 281.75
+    "low52": 296.23
    },
    "sektor_median": {
     "pe": 42.8,
@@ -751,12 +751,12 @@
       "kurs": 317.41
      },
      {
-      "name": "Wochen-Tief vom 19.12.2025",
-      "kurs": 286.74
+      "name": "52-Wochen-Tief",
+      "kurs": 296.23
      },
      {
-      "name": "52-Wochen-Tief",
-      "kurs": 281.75
+      "name": "Wochen-Tief vom 19.12.2025",
+      "kurs": 286.74
      }
     ],
     "widerstaende": [
@@ -810,7 +810,7 @@
     "datum": "2027-01-14",
     "typ": "Quartalszahlen",
     "titel": "TSMC: Zahlen zum 4. Quartal 2026",
-    "tage": 14
+    "tage": 13
    },
    "fallendes_messer_technisch": false
   },
@@ -1139,7 +1139,7 @@
     "mcap_mrd": 3600.0,
     "chg_1y": -6.82,
     "high52": 408.61,
-    "low52": 262.07
+    "low52": 259.0
    },
    "sektor_median": {
     "pe": 22.2,
@@ -1219,7 +1219,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 262.07
+      "kurs": 259.0
      }
     ],
     "widerstaende": [
@@ -1759,7 +1759,7 @@
     "mcap_mrd": 16.1,
     "chg_1y": -44.4,
     "high52": 320.95,
-    "low52": 136.71
+    "low52": 134.55
    },
    "sektor_median": {
     "pe": 21.3,
@@ -1831,7 +1831,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 136.71
+      "kurs": 134.55
      }
     ],
     "widerstaende": [
@@ -2053,7 +2053,7 @@
     "mcap_mrd": 214.24,
     "chg_1y": 23.02,
     "high52": 1195.94,
-    "low52": 613.09
+    "low52": 617.11
    },
    "sektor_median": {
     "pe": 21.3,
@@ -2137,7 +2137,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 613.09
+      "kurs": 617.11
      }
     ],
     "widerstaende": [
@@ -2206,7 +2206,7 @@
     "rev_growth": 37.88,
     "mcap_mrd": 98.68,
     "chg_1y": -22.33,
-    "high52": 380.78,
+    "high52": 378.5,
     "low52": 225.43
    },
    "sektor_median": {
@@ -2345,7 +2345,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 380.78
+      "kurs": 378.5
      }
     ],
     "rs_3m_vs_sektor_pp": 13.9,
@@ -2669,7 +2669,7 @@
     "datum": "2027-01-27",
     "typ": "Quartalszahlen",
     "titel": "Intuitive Surgical: Zahlen zum 4. Quartal 2026",
-    "tage": 23
+    "tage": 22
    },
    "fallendes_messer_technisch": false
   },
@@ -2832,7 +2832,7 @@
     "datum": "2027-01-01",
     "typ": "Politik",
     "titel": "Novo Nordisk: Niedrigere US-Listenpreise für Wegovy, Ozempic und Rybelsus (675 $ im Monat)",
-    "tage": 5
+    "tage": 4
    },
    "fallendes_messer_technisch": false
   },
@@ -3327,7 +3327,7 @@
     "rev_growth": 30.29,
     "mcap_mrd": 411.28,
     "chg_1y": 166.29,
-    "high52": 503.5,
+    "high52": 506.91,
     "low52": 139.57
    },
    "sektor_median": {
@@ -3438,7 +3438,7 @@
     "widerstaende": [
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 503.5
+      "kurs": 506.91
      }
     ],
     "rs_3m_vs_sektor_pp": 17.1,
@@ -3472,7 +3472,7 @@
     "rev_growth": 20.23,
     "mcap_mrd": 148.51,
     "chg_1y": 150.61,
-    "high52": 202.14,
+    "high52": 204.5,
     "low52": 73.55
    },
    "sektor_median": {
@@ -3580,7 +3580,12 @@
       "kurs": 73.55
      }
     ],
-    "widerstaende": [],
+    "widerstaende": [
+     {
+      "name": "52-Wochen-Hoch",
+      "kurs": 204.5
+     }
+    ],
     "rs_3m_vs_sektor_pp": 0.0,
     "rs_6m_vs_sektor_pp": -13.9,
     "rs_index": null
@@ -3611,7 +3616,7 @@
     "rev_growth": 35.73,
     "mcap_mrd": 142.25,
     "chg_1y": 96.42,
-    "high52": 398.0,
+    "high52": 400.31,
     "low52": 158.83
    },
    "sektor_median": {
@@ -3729,16 +3734,16 @@
     ],
     "widerstaende": [
      {
-      "name": "52-Wochen-Hoch",
-      "kurs": 398.0
-     },
-     {
       "name": "Höchster Schluss 20 Tage",
       "kurs": 398.0
      },
      {
       "name": "Höchster Schluss 60 Tage",
       "kurs": 398.0
+     },
+     {
+      "name": "52-Wochen-Hoch",
+      "kurs": 400.31
      }
     ],
     "rs_3m_vs_sektor_pp": -2.8,
@@ -3774,7 +3779,7 @@
     "rev_growth": 20.8,
     "mcap_mrd": 11.99,
     "chg_1y": 134.37,
-    "high52": 34.72,
+    "high52": 35.01,
     "low52": 11.81
    },
    "sektor_median": {
@@ -3885,7 +3890,7 @@
     "widerstaende": [
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 34.72
+      "kurs": 35.01
      }
     ],
     "rs_3m_vs_sektor_pp": 37.9,
@@ -3921,8 +3926,8 @@
     "rev_growth": 7.86,
     "mcap_mrd": 144.33,
     "chg_1y": 29.48,
-    "high52": 692,
-    "low52": 464.88
+    "high52": 692.0,
+    "low52": 476.54
    },
    "sektor_median": {
     "pe": 34.4,
@@ -4014,7 +4019,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 464.88
+      "kurs": 476.54
      }
     ],
     "widerstaende": [
@@ -4036,7 +4041,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 692
+      "kurs": 692.0
      }
     ],
     "rs_3m_vs_sektor_pp": 7.3,
@@ -4332,7 +4337,7 @@
     "datum": "2027-01-26",
     "typ": "Quartalszahlen",
     "titel": "Northrop Grumman: Zahlen zum 4. Quartal und Gesamtjahr 2026",
-    "tage": 22
+    "tage": 21
    },
    "fallendes_messer_technisch": false
   },
@@ -4625,8 +4630,9 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
+    "status": "veraltet",
     "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt.",
      "Implizites Gewinnwachstum laut KGV/Forward-KGV +132 % – Sondereffekt oder Zyklus prüfen."
     ],
     "luecken": []
@@ -4769,8 +4775,10 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
-    "hinweise": [],
+    "status": "veraltet",
+    "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt."
+    ],
     "luecken": []
    },
    "naechstes_ereignis": null,
@@ -4911,8 +4919,9 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
+    "status": "veraltet",
     "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt.",
      "Implizites Gewinnwachstum laut KGV/Forward-KGV +173 % – Sondereffekt oder Zyklus prüfen."
     ],
     "luecken": []
@@ -4937,7 +4946,7 @@
     "mcap_mrd": 7.41,
     "chg_1y": -23.34,
     "high52": 76.8,
-    "low52": 31.9
+    "low52": 31.63
    },
    "sektor_median": {
     "pe": null,
@@ -5013,7 +5022,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 31.9
+      "kurs": 31.63
      }
     ],
     "widerstaende": [
@@ -5219,7 +5228,7 @@
     "datum": "2027-01-01",
     "typ": "Politik",
     "titel": "Pentagon: Verbot von Magneten aus chinesischen Seltenen Erden in Rüstungsgütern tritt in Kraft",
-    "tage": 5
+    "tage": 4
    },
    "fallendes_messer_technisch": true
   },
@@ -5539,7 +5548,7 @@
     "mcap_mrd": 1.64,
     "chg_1y": -69.13,
     "high52": 345.6,
-    "low52": 69.2
+    "low52": 66.59
    },
    "sektor_median": {
     "pe": 21.3,
@@ -5607,7 +5616,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 69.2
+      "kurs": 66.59
      }
     ],
     "widerstaende": [
@@ -6458,8 +6467,8 @@
     "rev_growth": 332.88,
     "mcap_mrd": 859.51,
     "chg_1y": 175.16,
-    "high52": 1255,
-    "low52": 245
+    "high52": 1255.0,
+    "low52": 277.25
    },
    "sektor_median": {
     "pe": 42.8,
@@ -6543,7 +6552,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 245
+      "kurs": 277.25
      }
     ],
     "widerstaende": [
@@ -6581,7 +6590,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 1255
+      "kurs": 1255.0
      }
     ],
     "rs_3m_vs_sektor_pp": -6.1,
@@ -6606,14 +6615,14 @@
    "datum": "2026-12-24",
    "kennzahlen": {
     "pe": 35.91,
-    "fpe": 22.2,
-    "eps": 37.45,
+    "fpe": 22.21,
+    "eps": 37.44,
     "margin": 34.14,
     "rev_growth": 22.54,
     "mcap_mrd": 518.72,
     "chg_1y": 26.62,
     "high52": 1999.96,
-    "low52": 1035.15
+    "low52": 1057.44
    },
    "sektor_median": {
     "pe": 42.8,
@@ -6693,7 +6702,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 1035.15
+      "kurs": 1057.44
      }
     ],
     "widerstaende": [
@@ -6755,7 +6764,7 @@
     "datum": "2027-01-27",
     "typ": "Quartalszahlen",
     "titel": "ASML: Zahlen zum 4. Quartal 2026",
-    "tage": 23
+    "tage": 22
    },
    "fallendes_messer_technisch": true
   },
@@ -7071,7 +7080,7 @@
     "rev_growth": 12.09,
     "mcap_mrd": 81.46,
     "chg_1y": -40.61,
-    "high52": 359.67,
+    "high52": 356.68,
     "low52": 190.12
    },
    "sektor_median": {
@@ -7182,7 +7191,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 359.67
+      "kurs": 356.68
      }
     ],
     "rs_3m_vs_sektor_pp": 1.3,
@@ -7381,10 +7390,10 @@
     "eps": -0.4,
     "margin": -4.19,
     "rev_growth": 3.86,
-    "mcap_mrd": 24.58,
+    "mcap_mrd": 23.26,
     "chg_1y": 27.1,
     "high52": 38.12,
-    "low52": 26.3
+    "low52": 26.71
    },
    "sektor_median": {
     "pe": 21.3,
@@ -7480,7 +7489,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 26.3
+      "kurs": 26.71
      },
      {
       "name": "Wochen-Tief vom 09.01.2026",
@@ -7657,8 +7666,10 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
-    "hinweise": [],
+    "status": "veraltet",
+    "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt."
+    ],
     "luecken": []
    },
    "naechstes_ereignis": null,
@@ -7831,7 +7842,7 @@
     "datum": "2027-01-26",
     "typ": "Quartalszahlen",
     "titel": "Johnson & Johnson: Zahlen zum 4. Quartal 2026",
-    "tage": 22
+    "tage": 21
    },
    "fallendes_messer_technisch": false
   },
@@ -7852,7 +7863,7 @@
     "mcap_mrd": 342.32,
     "chg_1y": 32.2,
     "high52": 156.92,
-    "low52": 98.86
+    "low52": 104.43
    },
    "sektor_median": {
     "pe": 38.8,
@@ -7948,7 +7959,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 98.86
+      "kurs": 104.43
      }
     ],
     "widerstaende": [
@@ -8001,7 +8012,7 @@
    "datum": "2026-12-24",
    "kennzahlen": {
     "pe": 38.39,
-    "fpe": 27.02,
+    "fpe": 27.12,
     "eps": 18.97,
     "margin": 14.94,
     "rev_growth": 8.27,
@@ -8450,7 +8461,7 @@
     "rev_growth": 2.7,
     "mcap_mrd": 18.95,
     "chg_1y": -2.05,
-    "high52": 199.9,
+    "high52": 195.41,
     "low52": 112.23
    },
    "sektor_median": {
@@ -8565,7 +8576,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 199.9
+      "kurs": 195.41
      }
     ],
     "rs_3m_vs_sektor_pp": 24.9,
@@ -9369,7 +9380,7 @@
     "mcap_mrd": 5.66,
     "chg_1y": 34.69,
     "high52": 108.8,
-    "low52": 63.15
+    "low52": 65.4
    },
    "sektor_median": {
     "pe": 34.4,
@@ -9465,7 +9476,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 63.15
+      "kurs": 65.4
      }
     ],
     "widerstaende": [
@@ -9499,8 +9510,10 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
-    "hinweise": [],
+    "status": "veraltet",
+    "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt."
+    ],
     "luecken": []
    },
    "naechstes_ereignis": null,
@@ -9663,9 +9676,9 @@
    "price": 178.47,
    "datum": "2026-12-24",
    "kennzahlen": {
-    "pe": 26.21,
+    "pe": 26.23,
     "fpe": 16.05,
-    "eps": 6.81,
+    "eps": 6.8,
     "margin": 17.68,
     "rev_growth": 7.32,
     "mcap_mrd": 276.26,
@@ -9825,15 +9838,15 @@
    "price": 152.55,
    "datum": "2026-12-24",
    "kennzahlen": {
-    "pe": 30.12,
+    "pe": 30.18,
     "fpe": 15.43,
-    "eps": 5.07,
+    "eps": 5.05,
     "margin": 17.49,
     "rev_growth": 1.76,
     "mcap_mrd": 285.06,
     "chg_1y": 9.65,
     "high52": 170.46,
-    "low52": 134.82
+    "low52": 135.55
    },
    "sektor_median": {
     "pe": 26.9,
@@ -9925,7 +9938,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 134.82
+      "kurs": 135.55
      }
     ],
     "widerstaende": [
@@ -10151,7 +10164,7 @@
     "mcap_mrd": 257.71,
     "chg_1y": 43.73,
     "high52": 488.53,
-    "low52": 312.39
+    "low52": 318.21
    },
    "sektor_median": {
     "pe": 26.9,
@@ -10246,12 +10259,12 @@
       "kurs": 322.58
      },
      {
-      "name": "Wochen-Tief vom 09.01.2026",
-      "kurs": 317.74
+      "name": "52-Wochen-Tief",
+      "kurs": 318.21
      },
      {
-      "name": "52-Wochen-Tief",
-      "kurs": 312.39
+      "name": "Wochen-Tief vom 09.01.2026",
+      "kurs": 317.74
      }
     ],
     "widerstaende": [
@@ -10589,7 +10602,7 @@
     "datum": "2027-01-11",
     "typ": "Markt",
     "titel": "Regeneron: Präsentation auf der J.P. Morgan Healthcare Conference",
-    "tage": 11
+    "tage": 10
    },
    "fallendes_messer_technisch": false
   },
@@ -10610,7 +10623,7 @@
     "mcap_mrd": 115.55,
     "chg_1y": 4.15,
     "high52": 68.64,
-    "low52": 50.44
+    "low52": 52.06
    },
    "sektor_median": {
     "pe": 26.9,
@@ -10693,12 +10706,12 @@
       "kurs": 52.88
      },
      {
-      "name": "Wochen-Tief vom 02.01.2026",
-      "kurs": 51.8
+      "name": "52-Wochen-Tief",
+      "kurs": 52.06
      },
      {
-      "name": "52-Wochen-Tief",
-      "kurs": 50.44
+      "name": "Wochen-Tief vom 02.01.2026",
+      "kurs": 51.8
      }
     ],
     "widerstaende": [
@@ -10910,8 +10923,9 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "eingeschraenkt",
+    "status": "veraltet",
     "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt.",
      "Lücken: pe (pe fehlt meist bei Verlust)"
     ],
     "luecken": [
@@ -11432,7 +11446,7 @@
     "mcap_mrd": 7.07,
     "chg_1y": 12.26,
     "high52": 140.8,
-    "low52": 38.36
+    "low52": 42.06
    },
    "sektor_median": {
     "pe": 42.8,
@@ -11516,7 +11530,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 38.36
+      "kurs": 42.06
      }
     ],
     "widerstaende": [
@@ -11748,7 +11762,7 @@
     "rev_growth": -45.33,
     "mcap_mrd": 3.49,
     "chg_1y": -68.48,
-    "high52": 32.39,
+    "high52": 32.16,
     "low52": 6.08
    },
    "sektor_median": {
@@ -11863,7 +11877,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 32.39
+      "kurs": 32.16
      }
     ],
     "rs_3m_vs_sektor_pp": -34.8,
@@ -12205,7 +12219,7 @@
     "mcap_mrd": 5.83,
     "chg_1y": -67.34,
     "high52": 70.71,
-    "low52": 11.34
+    "low52": 11.07
    },
    "sektor_median": {
     "pe": 42.8,
@@ -12277,7 +12291,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 11.34
+      "kurs": 11.07
      }
     ],
     "widerstaende": [
@@ -12525,7 +12539,7 @@
     "mcap_mrd": 25.63,
     "chg_1y": 72.81,
     "high52": 483.3,
-    "low52": 252.04
+    "low52": 254.21
    },
    "sektor_median": {
     "pe": 89.1,
@@ -12633,7 +12647,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 252.04
+      "kurs": 254.21
      }
     ],
     "widerstaende": [
@@ -12828,7 +12842,7 @@
     "rev_growth": 8.3,
     "mcap_mrd": 1560.0,
     "chg_1y": -18.96,
-    "high52": 498.83,
+    "high52": 490.9,
     "low52": 297.38
    },
    "sektor_median": {
@@ -12963,7 +12977,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 498.83
+      "kurs": 490.9
      }
     ],
     "rs_3m_vs_sektor_pp": 12.6,
@@ -12977,7 +12991,12 @@
     ],
     "luecken": []
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-02",
+    "typ": "Markt",
+    "titel": "Tesla: Auslieferungszahlen für das 4. Quartal 2026",
+    "tage": 4
+   },
    "fallendes_messer_technisch": false
   },
   {
@@ -13119,8 +13138,10 @@
     "rs_index": null
    },
    "datencheck": {
-    "status": "ok",
-    "hinweise": [],
+    "status": "veraltet",
+    "hinweise": [
+     "Kurs vom 2026-12-23 ist 3 Handelstage alt."
+    ],
     "luecken": []
    },
    "naechstes_ereignis": null,
@@ -13455,7 +13476,7 @@
     "mcap_mrd": 34.4,
     "chg_1y": 11.01,
     "high52": 487.91,
-    "low52": 189.27
+    "low52": 190.91
    },
    "sektor_median": {
     "pe": 33.2,
@@ -13527,7 +13548,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 189.27
+      "kurs": 190.91
      }
     ],
     "widerstaende": [
@@ -13903,7 +13924,7 @@
     "mcap_mrd": 8.21,
     "chg_1y": 33.06,
     "high52": 72.88,
-    "low52": 35.85
+    "low52": 35.93
    },
    "sektor_median": {
     "pe": 33.2,
@@ -13983,7 +14004,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 35.85
+      "kurs": 35.93
      }
     ],
     "widerstaende": [
@@ -14148,7 +14169,7 @@
     "datum": "2027-01-06",
     "typ": "Markt",
     "titel": "CES in Las Vegas (bis 9.1.): Agility zeigt Prototyp von Digit 5",
-    "tage": 8
+    "tage": 7
    },
    "fallendes_messer_technisch": false
   },
@@ -14334,7 +14355,7 @@
     "rev_growth": 17.47,
     "mcap_mrd": 1.78,
     "chg_1y": -5.26,
-    "high52": 37.12,
+    "high52": 35.4,
     "low52": 16.67
    },
    "sektor_median": {
@@ -14433,7 +14454,7 @@
      },
      {
       "name": "52-Wochen-Hoch",
-      "kurs": 37.12
+      "kurs": 35.4
      }
     ],
     "rs_3m_vs_sektor_pp": 87.1,
@@ -14586,12 +14607,7 @@
      "ma200"
     ]
    },
-   "naechstes_ereignis": {
-    "datum": "2026-12-27",
-    "typ": "Markt",
-    "titel": "SpaceX: Falcon-9-Start der geheimen Space-Force-Mission USSF-494 von Vandenberg",
-    "tage": 0
-   },
+   "naechstes_ereignis": null,
    "fallendes_messer_technisch": false
   },
   {
@@ -14769,7 +14785,7 @@
     "mcap_mrd": 10.86,
     "chg_1y": -67.51,
     "high52": 133.86,
-    "low52": 22.5
+    "low52": 21.74
    },
    "sektor_median": {
     "pe": 17.6,
@@ -14841,7 +14857,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 22.5
+      "kurs": 21.74
      }
     ],
     "widerstaende": [
@@ -14909,7 +14925,7 @@
     "datum": "2026-12-30",
     "typ": "Markt",
     "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
-    "tage": 3
+    "tage": 2
    },
    "fallendes_messer_technisch": true
   },
@@ -15214,7 +15230,7 @@
    "datencheck": {
     "status": "veraltet",
     "hinweise": [
-     "Kurs vom 2026-12-16 ist 7 Handelstage alt.",
+     "Kurs vom 2026-12-16 ist 8 Handelstage alt.",
      "Nur 58 Tageskurse vorhanden."
     ],
     "luecken": []
@@ -15239,7 +15255,7 @@
     "mcap_mrd": 8.48,
     "chg_1y": 69.85,
     "high52": 93.03,
-    "low52": 32.06
+    "low52": 33.72
    },
    "sektor_median": {
     "pe": 17.6,
@@ -15319,7 +15335,7 @@
      },
      {
       "name": "52-Wochen-Tief",
-      "kurs": 32.06
+      "kurs": 33.72
      }
     ],
     "widerstaende": [

@@ -1,0 +1,315 @@
+{
+ "symbol": "LUNR",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Intuitive Machines wächst stark und ist niedriger bewertet als früher, aber der Kurs liegt 45 % unter der fallenden 200-Tage-Linie, die Firma hat 2026 für rund 337 Mio. $ neue Aktien verkauft, und Anfang 2027 steht mit der Mondlandung IM-3 ein Alles-oder-nichts-Ereignis an.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 24.12.: 10,08 $, unter der 50-Tage-Linie (10,50 $) und 44,7 % unter der fallenden 200-Tage-Linie (18,24 $, Steigung −3,8 %). Keine höheren Tiefs (Tagestiefs 9,87 → 8,62 $, Wochentief 8,78 $); der Sprung auf 10,82 $ am 18.12. ist wieder abgegeben. 3 Monate −35 %, 6 Monate −56 %, schwächer als der Sektor (−11,8 bzw. −17,2 Prozentpunkte). Schwankung 108 % im Jahr. Das Skript meldet technisch ‚fallendes Messer‘.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "Börsenwert ~2,34 Mrd. $ (232,4 Mio. Aktien Klasse A+C laut 10-Q × 10,08 $), Nettocash ~0,13 Mrd. $ (464 Mio. Cash − 337 Mio. langfristige Schulden, 30.9.) → Unternehmenswert ~2,2 Mrd. $ ≈ 2,4-facher Umsatz der Prognose 2026 (920–950 Mio. $). Kurs-Umsatz auf 12 Monate voraus 1,7 nach 2,9 im 3-Jahres-Schnitt (TIKR, 18.12.). Für einen Dienstleister mit ~26 % Bruttomarge und bereinigtem EBITDA um null ist das angemessen, aber kein klarer Abschlag.",
+   "quellen": [
+    "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073512/lunr-20260930.htm",
+    "https://www.tikr.com/blog/intuitive-machines-is-down-42-in-2026-dead-money-or-due-for-a-bounce"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "begruendung": "Primärquellen (Q3-Bericht, 10-Q): Umsatz Q3 269,3 Mio. $ (+414 %, v. a. durch Lanteris-Kauf), Nettoverlust nur 3,4 Mio. $, Auftragsbestand 1,87 Mrd. $; Management sieht Finanzierung für mindestens 12 Monate. Gegenseite: Der positive freie Cashflow im Q3 (33 Mio. $) beruht auf 173 Mio. $ höheren Vertragsverbindlichkeiten (Anzahlungen); 9 Monate freier Cashflow −112 Mio. $, Cash seit Jahresanfang −119 Mio. $. Über das ATM-Programm 2026 rund 337 Mio. $ brutto (14,1 Mio. Aktien), ~163 Mio. $ Rahmen verbleiben; Aktienzahl im Schnitt +47 %. 10-Q verweist auf eine wesentliche Schwäche der internen Kontrollen; Auftragskürzungen 94,7 Mio. $.",
+   "quellen": [
+    "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073512/lunr-20260930.htm",
+    "https://fourweekmba.com/ai-intuitive-machines-q3-cash-inflow-rode-173m-of-liabilities/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Kursziele überwiegend gesenkt: Clear Street 44 → 41 $ (Verwässerung), Roth 30 → 20 $, Macquarie 25 → 20 $; Mizuho startet am 23.11. mit Outperform/15 $, Bank of America Verkaufen/13 $ (TIKR, 19.12.). Umsatzprognose 2026 auf Konsenshöhe eingeengt. Short-Quote 28,9 % des Streubesitzes (stockanalysis, Stand ~Anfang Nov.) – hoch. Neu 22.12.: Ex-Northrop-Finanzchef David Keffer in den Aufsichtsrat – gut für die Kontrollen, aber nicht kursbestimmend.",
+   "quellen": [
+    "https://www.tikr.com/blog/intuitive-machines-is-down-42-in-2026-dead-money-or-due-for-a-bounce",
+    "https://stockanalysis.com/stocks/lunr/statistics/",
+    "https://finviz.com/news/436120/intuitive-machines-appoints-david-keffer-to-board-of-directors"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Auswahl für NASA-CLPS 2 bestätigt (8 Anbieter, bis 10 Mrd. $ über 10 Jahre, nur Bieterrecht, GovConWire 9.11.) und NASA-Mondbasis-Pläne als Rückenwind. Gegenwind: Raumfahrtwerte am 22.12. erneut schwach, NASA-Budget politisch offen, Konkurrenz durch Firefly, Blue Origin, SpaceX. Dollar-Risiko (EUR/USD 1,0705).",
+   "quellen": [
+    "https://www.govconwire.com/articles/nasa-10b-clps-2-lunar-delivery-idiq-contract-award"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen. Binäres Ereignis: Mondmission IM-3 laut NASA ‚Anfang 2027‘, das Management nennt für IM-3/Altus-1 den Zeitraum März/April (Q3-Bericht) – frühere Landungen kippten. Q4-Zahlen voraussichtlich März (Schätzung). Verbleibender ATM-Rahmen (~163 Mio. $) kann jederzeit genutzt werden.",
+   "quellen": [
+    "https://www.nasa.gov/event/clps-flight-intuitive-machines-im-3",
+    "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Deutlich besser als am 19.12.: Q3-Bericht und 10-Q (Tier 1), NASA-Seite zu IM-3, CLPS 2 über GovConWire mit NASA-Zitaten. Lücken: Kontrollschwäche nur aus Verweisen im 10-Q (Item 4 nicht gelesen), Konditionen der Wandelanleihe, Konsens 2027 und eine aktuelle Short-Quote fehlen; die stockanalysis-Kennzahlen sind von Anfang November und widersprechen teils dem 10-Q (Cash 367 statt 464 Mio. $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073512/lunr-20260930.htm",
+    "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+    "https://www.nasa.gov/event/clps-flight-intuitive-machines-im-3",
+    "https://www.govconwire.com/articles/nasa-10b-clps-2-lunar-delivery-idiq-contract-award"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 44,7 % unter fallender 200-Tage-Linie, kein höheres Tief, Kursziele überwiegend gesenkt"
+ ],
+ "ko_urteil": "widersprochen",
+ "langfrist": "Intuitive Machines ist durch den Lanteris-Kauf vom Mondlander-Startup zu einem breiteren Raumfahrt-Zulieferer mit fast 1 Mrd. $ Jahresumsatz geworden; die CLPS-2-Auswahl sichert das Bieterrecht für Mondtransporte. Ein Burggraben besteht nur teilweise (Mondlande-Erfahrung, NASA-Beziehungen, Datennetz), die Konkurrenz ist stark. Gegen das Modell sprechen dünne Margen, NASA-Abhängigkeit und wiederkehrende Aktienausgaben.",
+ "pre_mortem": [
+  "IM-3 scheitert bei der Landung oder verschiebt sich deutlich, Aufträge werden gekürzt",
+  "Der freie Cashflow dreht wieder ins Minus, das ATM-Programm wird zu tieferen Kursen ausgeschöpft oder neu aufgelegt",
+  "Raumfahrt-Stimmung kippt weiter, die Aktie fällt mit dem Sektor unter das Jahrestief von 8,01 $"
+ ],
+ "bull_bedingungen": [
+  "Erfolgreiche IM-3-Landung im Frühjahr 2027",
+  "Umsatz 2027 deutlich über 1,3 Mrd. $ mit positivem freien Cashflow ohne Anzahlungseffekte",
+  "Keine weitere Verwässerung über 5 %",
+  "Raumfahrt-Stimmung dreht freundlich"
+ ],
+ "gegenthese": "Bei rund 2-fachem Umsatz, fast 2 Mrd. $ Auftragsbestand und nahezu ausgeglichenem Ergebnis ist die Aktie nach −78 % vom Hoch günstig wie lange nicht; die hohe Short-Quote kann bei guten Nachrichten (IM-3, CLPS-2-Aufträge) einen schnellen Anstieg auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 8,62 $ (60-Tage-Tief) bzw. 8,01 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "Neue Kapitalerhöhung oder ATM-Aufstockung über 5 % der Aktien → negativer",
+  "Positiv: Schlusskurs über 13,00 $ mit höherem Tief → Trend neu prüfen",
+  "IM-3: erfolgreiche Landung → neu prüfen; Fehlschlag → Bear/Tail"
+ ],
+ "bias_check": "Der starke Kursverfall verführt zur Schnäppchen-These, die hohe Short-Quote zur Squeeze-Hoffnung; beides habe ich nicht positiv gewertet. Die neue Aufsichtsrats-Personalie ist gut, aber kein Kaufgrund.",
+ "naechstes_ereignis": {
+  "datum": "2027-03-15",
+  "typ": "Mondmission",
+  "titel": "Intuitive Machines: Start der Mondmission IM-3 (laut NASA Anfang 2027, Management: März/April; Datum geschätzt)",
+  "binaer": true,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 14,
+   "kursziel": 2.0,
+   "annahmen": {
+    "umsatz": "0,8 Mrd. $ (Aufträge gekürzt/verschoben)",
+    "multiple": "EV/Umsatz 0,8",
+    "eps": "um null oder negativ",
+    "nettoverschuldung": "~0,1 Mrd. $ Nettoschulden",
+    "aktienanzahl": "~270 Mio.",
+    "verwaesserung": "+16 % Aktien durch Kapitalerhöhung zu tiefem Kurs",
+    "rechnung": "0,8 × 0,8 = 0,64 − 0,1 = 0,54 Mrd. $ / 270 Mio. ≈ 2,0 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "IM-3 scheitert, Cash schrumpft, Kapitalerhöhung zu sehr tiefem Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 31,
+   "kursziel": 4.3,
+   "annahmen": {
+    "umsatz": "1,0 Mrd. $",
+    "multiple": "EV/Umsatz 1,1",
+    "eps": "um null oder negativ",
+    "nettoverschuldung": "~0",
+    "aktienanzahl": "~255 Mio.",
+    "verwaesserung": "+10 % Aktien (ATM-Rest und mehr)",
+    "rechnung": "1,0 × 1,1 = 1,1 Mrd. $ / 255 Mio. ≈ 4,3 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Margen bleiben dünn, ATM wird ausgeschöpft, IM-3 verzögert sich, Sektor schwach.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 9.4,
+   "annahmen": {
+    "umsatz": "1,25 Mrd. $ (Schätzung; Prognose 2026 920–950 Mio. $ plus Wachstum)",
+    "multiple": "EV/Umsatz 1,8 (etwa heute)",
+    "eps": "um null oder negativ",
+    "nettoverschuldung": "~0,05 Mrd. $ Nettocash",
+    "aktienanzahl": "~245 Mio.",
+    "verwaesserung": "+5 % Aktien (Teil des ATM-Rests)",
+    "rechnung": "1,25 × 1,8 = 2,25 + 0,05 = 2,30 Mrd. $ / 245 Mio. ≈ 9,4 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum hält, IM-3 gelingt teilweise oder verschiebt sich leicht, Bewertung bleibt.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 20.4,
+   "annahmen": {
+    "umsatz": "1,5 Mrd. $",
+    "multiple": "EV/Umsatz 3,2 (nahe 3-Jahres-Schnitt 2,9)",
+    "eps": "um null oder negativ",
+    "nettoverschuldung": "~0,1 Mrd. $ Nettocash",
+    "aktienanzahl": "~240 Mio.",
+    "verwaesserung": "+3 % Aktien",
+    "rechnung": "1,5 × 3,2 = 4,8 + 0,1 = 4,9 Mrd. $ / 240 Mio. ≈ 20,4 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Erfolgreiche IM-3-Landung, erste CLPS-2-Aufträge, Raumfahrt-Stimmung dreht.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Nebenwert (Nasdaq); in Deutschland über Tradegate/L&S handelbar, Spread nicht einzeln geprüft – Order am besten zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "quellenbewertung": [
+  {
+   "url": "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-reports-third-quarter-2026-financial-results",
+   "titel": "Intuitive Machines: Ergebnisse 3. Quartal 2026 (Investor Relations, 12.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3-Umsatz 269,3 Mio. $, Nettoverlust 3,4 Mio. $, bereinigtes EBITDA +8,3 Mio. $, Cash 463,8 Mio. $, langfristige Schulden 336,9 Mio. $, Auftragsbestand 1,87 Mrd. $; Prognose 2026 920–950 Mio. $.",
+   "gegenargument": "Wachstum großteils gekauft (Lanteris); 9 Monate freier Cashflow −112 Mio. $."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073512/lunr-20260930.htm",
+   "titel": "Intuitive Machines 10-Q zum 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "177,4 Mio. A- und 55,0 Mio. C-Aktien (5.11.); ATM 2026: 14,1 Mio. Aktien für ~337 Mio. $ brutto; Auftragskürzungen 94,7 Mio. $; Verweis auf zu behebende wesentliche Kontrollschwäche; Finanzierung für 12 Monate laut Management gesichert.",
+   "gegenargument": "Die Zwölf-Monats-Aussage stützt sich ausdrücklich auch auf weitere ATM-Verkäufe."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-intuitive-machines-q3-cash-inflow-rode-173m-of-liabilities/",
+   "titel": "FourWeekMBA: Intuitive Machines’ Q3 Cash Inflow Rode $173M of Liabilities (12.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Der positive operative Cashflow im Q3 kam aus 173 Mio. $ höheren Vertragsverbindlichkeiten, nicht aus dem Geschäft.",
+   "gegenargument": "Anzahlungen bei Großaufträgen sind branchenüblich und zeigen auch Nachfrage; Zahlen aber aus dem Firmenbericht nachprüfbar."
+  },
+  {
+   "url": "https://www.tikr.com/blog/intuitive-machines-is-down-42-in-2026-dead-money-or-due-for-a-bounce",
+   "titel": "TIKR: Intuitive Machines Is Down … in 2026: Dead Money, or Due for a Bounce? (19.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele gesenkt (Clear Street 41, Roth 20, Macquarie 20 $), Mizuho 15 $, BofA Verkaufen/13 $; Kurs-Umsatz voraus 1,7 nach 2,9 im 3-Jahres-Schnitt.",
+   "gegenargument": "Daten der einzelnen Zieländerungen teils nicht genannt; niedriges Multiple kann gerechtfertigt sein."
+  },
+  {
+   "url": "https://www.nasa.gov/event/clps-flight-intuitive-machines-im-3",
+   "titel": "NASA: CLPS Flight Intuitive Machines IM-3",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "IM-3 mit dem Lander Nova-C ‚Trinity‘ ist für Anfang 2027 geplant.",
+   "gegenargument": "Kein genaues Datum; Raumfahrttermine rutschen häufig."
+  },
+  {
+   "url": "https://www.govconwire.com/articles/nasa-10b-clps-2-lunar-delivery-idiq-contract-award",
+   "titel": "GovConWire: NASA Selects 8 Companies for $10B CLPS 2 Lunar Delivery Contract (9.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Intuitive Machines ist einer von 8 Anbietern im CLPS-2-Rahmenvertrag (bis 10 Mrd. $, 10 Jahre); Einzelaufträge noch nicht vergeben.",
+   "gegenargument": "Nur Bieterrecht, acht Konkurrenten teilen sich die Obergrenze."
+  },
+  {
+   "url": "https://finviz.com/news/436120/intuitive-machines-appoints-david-keffer-to-board-of-directors",
+   "titel": "Intuitive Machines: David Keffer in den Aufsichtsrat berufen (Firmenmitteilung, 22.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Früherer Northrop-Grumman-Finanzchef (2020–2024) tritt in den Aufsichtsrat ein.",
+   "gegenargument": "Personalie ändert kurzfristig nichts an Cash, Verwässerung oder IM-3-Risiko."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/lunr/statistics/",
+   "titel": "stockanalysis.com: LUNR Kennzahlen (Stand 7.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Short-Quote 28,9 % des Streubesitzes, 4,4 Tage zur Eindeckung; Aktienzahl +44,6 % zum Vorjahr.",
+   "gegenargument": "Veraltet und mit vorherigem Quartal gerechnet (Cash 367 statt 464 Mio. $); nur als Warnsignal genutzt."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Intuitive+Machines+falls+as+dilution+worries+linger+after+%24500M+at-the-market+equity+program",
+   "titel": "Quiver Quant: Intuitive Machines falls as dilution worries linger after $500M ATM (12.6.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "ATM-Programm über bis zu 500 Mio. $ aufgelegt, Aktie −10 % am Tag.",
+   "gegenargument": "Alt; der genutzte Umfang steht im 10-Q."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/16/intuitive-machines-cratered-by-67-over-6-months-this-respected-sell-side-firm-predicts-it-will-quadruple-and-then-some/",
+   "titel": "24/7 Wall St.: Intuitive Machines cratered by 67% over 6 months (16.12.2026) – laut Tipps-Datei, nicht gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Verwässerung 337 Mio. $, Kürzungen 95 Mio. $, Kontrollschwäche; ein Analyst traut eine Vervierfachung zu.",
+   "gegenargument": "Die Risikoangaben sind jetzt über das 10-Q bestätigt; die Kursfantasie geht nicht ins Urteil ein."
+  },
+  {
+   "url": "https://www.tradingview.com/news/benzinga:1a3471129094b:0-space-stock-tracker-moon-contracts-earnings-and-midterms-rock-the-sector/",
+   "titel": "Benzinga/TradingView: Space Stock Tracker – Moon contracts (11/2026) – laut Tipps-Datei",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "CLPS-2-Auswahl, Auftragsbestand 1,87 Mrd. $.",
+   "gegenargument": "Inzwischen über Firmenbericht und GovConWire bestätigt."
+  }
+ ],
+ "negativ_suche": [
+  "Intuitive Machines \"material weakness\" OR lawsuit OR downgrade OR \"at-the-market\" offering 2026",
+  "Intuitive Machines 10-Q \"material weakness\" internal control 2026",
+  "LUNR short interest float Intuitive Machines statistics"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These stimmen: CLPS-2-Auswahl (GovConWire mit NASA-Quellen), Auftragsbestand 1,87 Mrd. $ und Q3-Umsatz 269 Mio. $ (Firmenbericht, Tier 1). Auch die genannten Risiken sind über das 10-Q bestätigt (ATM ~337 Mio. $, Kürzungen 94,7 Mio. $, Kontrollschwäche). CLPS 2 ist aber nur ein Bieterrecht – die These belegt Wachstum, keinen Kaufzeitpunkt."
+ },
+ "dividende": null,
+ "selbstkritik": "Item 4 des 10-Q (Kontrollen) und die Konditionen der Wandelanleihe habe ich nicht gelesen; es gibt keinen aktuellen Konsens für 2027 und keine aktuelle Short-Quote. Der Umsatz 2027 in den Szenarien ist meine Schätzung."
+}

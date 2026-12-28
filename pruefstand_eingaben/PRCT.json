@@ -1,0 +1,320 @@
+{
+ "symbol": "PRCT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht kaufen: Die Aktie ist seit den enttäuschenden Quartalszahlen Anfang November von rund 20 auf 31 $ gestiegen, ohne dass wir eine Firmennachricht als Grund gefunden haben; sie liegt deutlich über den Analystenzielen und 35 % über der 200-Tage-Linie, und die Jahresprognose verlangt ein ungewöhnlich starkes 4. Quartal.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 31,00 $, 35 % über der seitwärts laufenden 200-Tage-Linie (22,89 $, Steigung +0,1 %) und weit über der 50-Tage-Linie (24,10 $); 50-Tage- über 200-Tage-Linie. Höhere Tiefs bei Tages- (25,00 → 25,42 → 28,48 $) und Wochenkursen, +80 % in 3 Monaten, 87 Prozentpunkte stärker als der Sektor. Technisch stark, aber überdehnt: nächste Unterstützung (20-Tage-Tief 25,00 $) 19 % tiefer, Widerstand bei 32,83 $ (Wochenhoch Januar) und 35,40 $ (52-Wochen-Hoch); Schwankung 62 % im Jahr über dem eigenen Mittel (57 %). Der Abstand zur 200-Tage-Linie ist durch keinen fundamentalen Anlass gedeckt.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "max": 20,
+   "begruendung": "Börsenwert ~1,78 Mrd. $ (Dashboard), Nettokasse rund 170 Mio. $ (221,4 Mio. Cash inkl. gebundener Mittel, 51,8 Mio. $ Schulden, 8-K Q3) → Unternehmenswert ~1,61 Mrd. $ = rund 4,0× Umsatz 2026 (Prognose 390–410 Mio. $) bzw. ~3,4× bei ~470 Mio. $ im Jahr 2027 (eigene Rechnung). Für ~18–20 % Wachstum ohne Gewinn ambitioniert. Analysten-Durchschnitt 22,91 $ (MarketBeat 11.12.) liegt 26 % unter dem Kurs; selbst das Modell-Fair-Value von InvestingPro (27,94 $, 21.12.) liegt darunter.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm",
+    "https://www.marketbeat.com/instant-alerts/price-procept-biorobotics-nasdaq-prct-stock-jumps-76-heres-why-2026-12-11/",
+    "https://ca.investing.com/news/stock-market-news/investingpro-fair-value-called-prcts-63-rally-two-months-early-93CH-5023600"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Q3 2026: Umsatz 98,3 Mio. $ (+18 %), Bruttomarge 66 %, Nettoverlust 26,5 Mio. $, bereinigtes EBITDA −9,8 Mio. $. Cash-Reichweite über 2 Jahre, kein K.-o. Aktien ~57,3 Mio. (gewichteter Durchschnitt Q3). Qualitätsmangel: Seit 2023 wurden mehr Einweg-Handstücke an Kliniken verkauft als Eingriffe gemacht (Offenlegung Februar 2026), frühere Umsätze waren vorgezogen; Sammelklage dazu läuft. Neun-Monats-EBITDA (−39,3 Mio. $) liegt bereits unter der Jahresprognose (−30 bis −35 Mio. $) → Q4 müsste positiv sein.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm",
+    "https://finviz.com/news/415866/procept-biorobotics-reports-third-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance",
+    "https://finviz.com/news/380427/prct-investor-announcement-procept-biorobotics-sued-on-behalf-of-investors-to-recover-losses-after-artificially-inflated-revenue-leads-to-18-stock-drop"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Q3 verfehlte die Erwartungen (EPS −0,46 vs. −0,39 $), US-Eingriffe zum Vorquartal kaum gewachsen; für die bestätigte Prognose braucht Q4 114–134 Mio. $ Umsatz (+16–36 % zum Q3). Keine Kurszielerhöhung oder Hochstufung im Dezember gefunden, Konsens ‚Halten‘. Insider: im Nov./Dez. nur kleine Verkäufe (u. a. drei Vorstände je ~300–370 Stück am 8.12. zu 26,38 $); die größeren Käufe (Direktor 10,5 Mio. $ im März zu 24,59 $, CEO 0,5 Mio. $ im August zu 20,85 $) liegen Monate zurück. Leerverkauft: 7,9 Mio. Aktien (15.12., −5,6 % zum Vorbericht, 6,4 Tage zum Eindecken) – rund 14 % der Aktien (eigene Rechnung). Ein Teil des Anstiegs kann Eindeckung von Leerverkäufern sein; das ist kein fundamentaler Beleg.",
+   "quellen": [
+    "https://finviz.com/news/416366/procept-biorobotics-misses-as-us-procedures-stall-sequentially-leaving-a-steep-fourth-quarter-to-carry-its-reaffirmed-guidance",
+    "https://www.marketbeat.com/instant-alerts/price-procept-biorobotics-nasdaq-prct-stock-jumps-76-heres-why-2026-12-11/",
+    "https://www.secform4.com/insider-trading/1588978.htm",
+    "https://www.optionsanalysissuite.com/stocks/prct/short-interest"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Medizintechnik mit Abhängigkeit von Kostenerstattung (Medicare) und Klinik-Investitionsbudgets für Roboter; Zinsen wirken über Klinikbudgets und als Verlustunternehmen (lange Duration). Robotik-Thema stützt die Stimmung. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0705).",
+   "quellen": []
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Keine bestätigten Termine in den nächsten 5 Handelstagen. PROCEPT hat in früheren Jahren vorläufige Jahresumsätze im Januar gemeldet (z. B. 8-K Januar 2023) – eine solche Meldung um die J.P.-Morgan-Konferenz Mitte Januar ist möglich, aber nicht angekündigt. Q4-Zahlen voraussichtlich Ende Februar (Vorjahr 24./25.2., nicht bestätigt) – wegen der steilen Q4-Anforderung hohes Rückschlagrisiko (Februar 2026: −18 % in zwei Tagen). WATER-IV-Daten (Prostatakrebs) im Mai 2027.",
+   "quellen": [
+    "https://www.investing.com/news/transcripts/procept-biorobotics-at-piper-sandler-conference-growth-plan-cancer-data-93CH-5062515",
+    "https://www.sec.gov/Archives/edgar/data/1588978/000162828023000731/prct2022preliminaryrevenue.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Quartalszahlen aus dem 8-K (Tier 1), Insiderdaten aus Form-4-Übersicht. Lücken: Grund für den Kursanstieg seit November weiterhin nicht gefunden (Gurufocus 3.12.: Anstieg ‚ohne Firmennachricht‘), operativer Cashflow im Quartal nicht ausgewiesen, Short-Quote nur als Stückzahl (Anteil selbst gerechnet), Analystendaten aus MarketBeat (Tier 4).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm",
+    "https://www.gurufocus.com/news/9238485/procept-biorobotics-prct-stock-is-up-108-today-without-company-news",
+    "https://www.optionsanalysissuite.com/stocks/prct/short-interest"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "PROCEPT hat mit der Aquablation (Wasserstrahl-Roboter gegen gutartige Prostatavergrößerung) eine eigene, klinisch gut belegte Methode und verdient an jedem Eingriff über Einweg-Handstücke. Der Markt ist groß, die Verbreitung aber langsamer als erhofft; eine Erweiterung auf Prostatakrebs (WATER IV) wäre ein großer Hebel, Daten kommen ab Mai 2027. Gegen das Modell sprechen die Lagerbestandsaffäre, Abhängigkeit von Erstattung und Klinikbudgets sowie bislang keine Gewinne.",
+ "pre_mortem": [
+  "Q4 verfehlt die Prognose (Umsatz unter 114 Mio. $), Ausblick 2027 nur ~15–20 % Wachstum – Kurs fällt zurück auf die Analystenziele um 22–23 $ oder darunter",
+  "Nach Ende der Eindeckung von Leerverkäufern fehlt Kaufdruck; der unbegründete Anstieg läuft zurück",
+  "Sammelklage bzw. neue Fragen zur Umsatzqualität, oder WATER-IV-Daten im Mai 2027 enttäuschen"
+ ],
+ "bull_bedingungen": [
+  "Q4-Umsatz im Prognosekorridor (≥ 114 Mio. $) mit steigenden Eingriffszahlen",
+  "Ausblick 2027 über 20 % Wachstum und klarer Weg zur Gewinnschwelle",
+  "Positive WATER-IV-Daten im Mai 2027"
+ ],
+ "gegenthese": "Die Methode ist klinisch überlegen, die Bruttomarge von 66 % zeigt Preissetzungsmacht, Insider haben 2026 netto zugekauft, und der Markt könnte gute Q4-Eingriffszahlen vorwegnehmen. Bei rund 3,4× Umsatz 2027 und Nettokasse ist das für Medizinrobotik nicht teuer; Wettbewerber werden höher bewertet.",
+ "kill_kriterien": [
+  "Schlusskurs unter 25 $ (20-Tage-Tief) → Anstieg seit November gescheitert",
+  "Vorläufiger Q4-Umsatz unter 114 Mio. $ oder Prognose 2027 unter 20 % Wachstum",
+  "Neue Erkenntnisse zur Umsatzqualität (z. B. erneut Handstücke deutlich über Eingriffen)",
+  "Positiv-Kipp: Q4 im Rahmen der Prognose und Rücksetzer Richtung 23–25 $ (200-/50-Tage-Linie) → neu prüfen"
+ ],
+ "bias_check": "Der Anstieg um rund 55 % seit Anfang November und das Robotik-Etikett erzeugen Dringlichkeit (Recency, Story). Umgekehrt könnte ich aus Sturheit an ‚widersprochen‘ festhalten, obwohl der Markt etwas weiß – dagegen spricht, dass weder Firmennachrichten noch Analystenänderungen noch größere Insiderkäufe im Dezember zu finden waren.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "titel": "PROCEPT: Q4 2026 und Ausblick 2027 (Datum geschätzt nach Vorjahr, nicht bestätigt); vorläufiger Umsatz evtl. schon Mitte Januar",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 11,
+   "kursziel": 11.0,
+   "annahmen": {
+    "umsatz_2027": "~400 Mio. $ (Stagnation)",
+    "multiple": "EV/Umsatz 1,5",
+    "nettokasse_in_12m": "~0,08 Mrd. $",
+    "verwaesserung": "Aktien ~62 Mio. (Kapitalerhöhung)",
+    "rechnung": "(0,60 + 0,08) / 0,062 ≈ 11,0 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Deutliche Prognoseverfehlung, Klage weitet sich aus, Kapitalerhöhung zu tiefem Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 18.7,
+   "annahmen": {
+    "umsatz_2027": "~440 Mio. $ (+10 %)",
+    "multiple": "EV/Umsatz 2,3",
+    "nettokasse_in_12m": "~0,10 Mrd. $",
+    "verwaesserung": "Aktien ~59,5 Mio. (+4 % Vergütung)",
+    "rechnung": "(1,012 + 0,10) / 0,0595 ≈ 18,7 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Q4 am unteren Ende oder darunter, Wachstum 2027 nur ~10 %, Bewertung fällt auf Analystenniveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 39,
+   "kursziel": 27.2,
+   "annahmen": {
+    "umsatz_2027": "~470 Mio. $ (+18–20 %, Management-Basisfall ~20 %)",
+    "multiple": "EV/Umsatz 3,2",
+    "nettokasse_in_12m": "~0,10 Mrd. $ (170 Mio. minus ~70 Mio. Abfluss)",
+    "verwaesserung": "Aktien ~59 Mio. (57,3 Mio. heute, +3 %)",
+    "rechnung": "(1,504 + 0,10) / 0,059 ≈ 27,2 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Prognose knapp erreicht, 2027 ~20 % Wachstum, Bewertung je Umsatz normalisiert sich nach dem Lauf.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 40.0,
+   "annahmen": {
+    "umsatz_2027": "~500 Mio. $ (+25 %)",
+    "multiple": "EV/Umsatz 4,5",
+    "nettokasse_in_12m": "~0,11 Mrd. $",
+    "verwaesserung": "Aktien ~59 Mio.",
+    "rechnung": "(2,25 + 0,11) / 0,059 ≈ 40,0 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Starkes Q4, Ausblick über 20 %, positive WATER-IV-Daten im Mai 2027 öffnen den Krebsmarkt.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Notierung (Nasdaq), an deutschen Plätzen (Tradegate/L&S) meist handelbar; Spread nicht einzeln geprüft, bei Nebenwerten oft > 0,5 % – Order zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "12 Monate (Schätzung; WATER-IV-Daten Mai 2027)",
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm",
+   "titel": "PROCEPT: Ergebnis Q3 2026 (8-K, 4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 98,3 Mio. $ (+18 %), US-Eingriffe ~13.400, Bruttomarge 66 %, Nettoverlust 26,5 Mio. $, Cash 221,4 Mio. $, Schulden 51,8 Mio. $; Jahresprognose 390–410 Mio. $ und EBITDA −30 bis −35 Mio. $ bestätigt.",
+   "gegenargument": "Die bestätigte Prognose verlangt ein sehr starkes Q4; Eingriffe stagnierten zum Vorquartal."
+  },
+  {
+   "url": "https://finviz.com/news/415866/procept-biorobotics-reports-third-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance",
+   "titel": "PROCEPT: Pressemitteilung Q3 2026 (über Finviz)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Neun-Monats-Umsatz 275,9 Mio. $ → Q4 muss 114–134 Mio. $ bringen; Neun-Monats-EBITDA −39,3 Mio. $.",
+   "gegenargument": "Management bekräftigte die Prognose bewusst und kennt Auftragseingang und Kampagnen besser."
+  },
+  {
+   "url": "https://finviz.com/news/416366/procept-biorobotics-misses-as-us-procedures-stall-sequentially-leaving-a-steep-fourth-quarter-to-carry-its-reaffirmed-guidance",
+   "titel": "Earnings Whispers (über Finviz): PROCEPT misses as US procedures stall … (4.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Q3 unter Konsens, US-Eingriffe zum Vorquartal kaum gewachsen; für die Prognose ist ein steiles Q4 nötig.",
+   "gegenargument": "Q4 ist bei Medtech saisonal stark."
+  },
+  {
+   "url": "https://www.investing.com/news/transcripts/procept-biorobotics-at-piper-sandler-conference-growth-plan-cancer-data-93CH-5062515",
+   "titel": "Investing.com: PROCEPT auf der Piper-Sandler-Konferenz (2.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Management nennt ~20 % Wachstum 2027 als vorsichtigen Basisfall, WATER-IV-Daten Mai 2027.",
+   "gegenargument": "Eigennützig; dasselbe Management musste 2026 den Lagerbestand bei Kliniken eingestehen."
+  },
+  {
+   "url": "https://www.secform4.com/insider-trading/1588978.htm",
+   "titel": "SECform4: Insidergeschäfte PROCEPT (Form-4-Übersicht, Stand Dez. 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "2026 zwei Käufe (Direktor 426.262 Aktien zu 24,59 $ im März, CEO 23.900 zu 20,85 $ im August), seit November nur kleine Verkäufe (8.12. zu 26,38 $).",
+   "gegenargument": "Kleine Dezember-Verkäufe dürften Steuer-Einbehalte bei Aktienzuteilung sein; die Käufe liegen Monate zurück."
+  },
+  {
+   "url": "https://www.optionsanalysissuite.com/stocks/prct/short-interest",
+   "titel": "Options Analysis Suite: PRCT Short Interest (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "7,9 Mio. Aktien leerverkauft, −5,6 % zum Vorbericht, 6,4 Tage zum Eindecken.",
+   "gegenargument": "Kein Anteil am Streubesitz angegeben; Rückgang ist klein und erklärt den Anstieg nicht allein."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9238485/procept-biorobotics-prct-stock-is-up-108-today-without-company-news",
+   "titel": "GuruFocus: PRCT Stock Is Up 10.8% Today Without Company News (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurssprung auf 29,43 $ ohne Firmennachricht, Filing oder Analystenaktion; Medtech-Konkurrenten fielen.",
+   "gegenargument": "Teilweise automatisiert; ein fehlender Anlass schließt Informationen außerhalb der Öffentlichkeit nicht aus."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-procept-biorobotics-nasdaq-prct-stock-jumps-76-heres-why-2026-12-11/",
+   "titel": "MarketBeat: PROCEPT stock jumps 7.6% (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens ‚Halten‘, Durchschnittsziel 22,91 $; Kurssprung ohne genannten Anlass.",
+   "gegenargument": "Automatisch erstellt; Kursziele hinken dem Kurs hinterher – nur Warnsignal."
+  },
+  {
+   "url": "https://finviz.com/news/380427/prct-investor-announcement-procept-biorobotics-sued-on-behalf-of-investors-to-recover-losses-after-artificially-inflated-revenue-leads-to-18-stock-drop",
+   "titel": "PR Newswire (Kanzlei): Sammelklage gegen PROCEPT wegen aufgeblähter Umsätze (11.8.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Klage wirft vor, Rabatte hätten Kliniken zu Handstück-Bestellungen über Bedarf verleitet; der Lagerüberhang selbst wurde im Februar 2026 offengelegt.",
+   "gegenargument": "Kanzlei-Werbung; Ausgang offen."
+  },
+  {
+   "url": "https://ca.investing.com/news/stock-market-news/investingpro-fair-value-called-prcts-63-rally-two-months-early-93CH-5023600",
+   "titel": "Investing.com: InvestingPro Fair Value called PRCT's 63% rally (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs stieg vom 17.10. (17,57 $) bis 29,25 $; Modell-Fair-Value jetzt 27,94 $.",
+   "gegenargument": "Werbung für ein eigenes Produkt; das Modell liegt selbst unter dem heutigen Kurs."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/procept-biorobotics-prct-stock-looks-151900072.html",
+   "titel": "Simply Wall St (über Yahoo): PRCT looks above fair value after 43 % run (4.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs-Umsatz-Verhältnis über dem Branchenschnitt.",
+   "gegenargument": "Modellgetrieben; Vergleichsgruppe wird teurer bewertet."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/06/top-robotics-stocks-to-consider-december-4th.html",
+   "titel": "Defense World (MarketBeat): Top robotics stocks to consider (Tipp-Quelle, nicht selbst gelesen)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 1,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Listet PRCT als viel gehandelten Robotik-Wert (laut Tipps-Datei).",
+   "gegenargument": "Automatisch erzeugte Volumenliste, keine Analyse."
+  }
+ ],
+ "negativ_suche": [
+  "PROCEPT BioRobotics downgrade OR offering OR lawsuit OR \"short seller\" OR \"guidance cut\" December 2026 (28.12.)",
+  "PROCEPT BioRobotics takeover OR acquisition interest OR buyout rumor 2026 (28.12.)",
+  "PRCT short interest percent of float December 2026 (28.12.)"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Die Tipp-Quellen sind eine automatisch erzeugte Volumenliste (Tier 4) und ein allgemeiner Themenartikel über Robotik; einen firmenspezifischen Beleg liefern sie nicht. Die Primärquelle zeigt gebremstes Wachstum (+18 % im Q3, Eingriffe zum Vorquartal flach). Dass PRCT viel gehandelt wird, stimmt – der Kursanstieg seit November hat aber keinen gefundenen fundamentalen Anlass."
+ },
+ "dividende": null,
+ "selbstkritik": "Den Grund für den Anstieg seit November habe ich erneut nicht gefunden; möglich sind gute Q4-Eingriffszahlen, die Händler aus Klinikdaten ablesen, oder Eindeckungen von Leerverkäufern. Die Short-Quote ist selbst gerechnet (7,9 Mio. ÷ 57,3 Mio. Aktien). Das Urteil liegt knapp unter ‚eingeschränkt‘; ein guter vorläufiger Q4-Umsatz im Januar würde es kippen."
+}

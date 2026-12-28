@@ -1,0 +1,297 @@
+{
+ "symbol": "AMZN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eingeschränkt: Amazon steigt in einem intakten Aufwärtstrend und die Cloud-Sparte wächst stark, doch nach +6 % seit dem 17.12. kostet die Aktie mehr als der Tech-Durchschnitt, und wegen der Rekord-Investitionen fließt weiter mehr Geld ab als herein – kaufen nur bei deutlichen Rücksetzern und in kleinen Teilen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 12,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 274,21 $, seit der letzten vollen Prüfung (17.12.: 259,43 $) +5,7 % an fünf Handelstagen in Folge. 9,3 % über der steigenden 200-Tage-Linie (250,89 $, Steigung +2,0 %) und über der 50-Tage-Linie (257,70 $), die über der 200-Tage-Linie liegt. Höhere Tiefs bei Wochen- (240,35 → 246,82 $) und Tageskursen (249,89 → 250,29 $). 3 Monate +9,8 %, 22 Prozentpunkte besser als der Tech-Sektor im Dashboard. Schwankung 36,2 % pro Jahr, genau im Jahresmittel. Abzug: Der Kurs ist dem Trend schon weit enteilt und steht 4,5 % unter dem 52-Wochen-Hoch (287,20 $), dem einzigen Widerstand.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "KGV 22,2 ist durch Buchgewinne aus der Anthropic-Beteiligung geschönt. Forward-KGV 27,7 (Dashboard, 24.12.), deutlich über dem Tech-Median 21,9; daraus rund 9,90 $ erwarteter Gewinn je Aktie. Auf den freien Cashflow lässt sich kein Multiple legen, weil er negativ ist (−42,4 Mrd. $ in zwölf Monaten). Der Anstieg seit dem 17.12. kam ohne neue Gewinnzahlen – die Aktie ist also teurer geworden, nicht besser. Die Kursziele der Analysten (TD Cowen 360 $, BofA 317 $) liegen deutlich höher, beruhen aber auf über 40 % AWS-Wachstum.",
+   "quellen": [
+    "https://stocksdownunder.com/amazon-stock-rally-christmas-aws-growth/",
+    "https://thenextweb.com/news/amazon-q1-2026-anthropic-aws-earnings"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "max": 20,
+   "begruendung": "Stark im Kern (IR, 29.10.2026): Umsatz Q3 201,9 Mrd. $ (+12 %), AWS 46,0 Mrd. $ (+39 %), operative Marge 13,9 %, operativer Cashflow 168,3 Mrd. $ in zwölf Monaten. Schwach: freier Cashflow −42,4 Mrd. $, Investitionen 2026 ~220 Mrd. $, für 2027 ‚deutlich mehr‘. Langfristige Schulden laut TIKR auf 173,1 Mrd. $ gestiegen (nicht im 10-Q geprüft); 13 Mrd. $ Wandelanleihe vom 02.12. Neu: Laut FT/Bloomberg (15.12.) darf Amazon Nvidia-Chips erst nach bis zu 364 Tagen bezahlen – das schont kurzfristig den Cashflow, ist aber faktisch Lieferantenkredit. Neuer 20-Jahres-Stromvertrag mit Vistra über 1.872 MW ab 2027 (Vistra-8-K, 21.12.) sichert Strom, bindet aber langfristig; Preis nicht veröffentlicht.",
+   "quellen": [
+    "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+    "https://news.bgov.com/artificial-intelligence/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm",
+    "https://www.tikr.com/blog/amazon-sinks-on-earnings-miss-as-jassy-sees-ai-spending-meaningfully-higher-in-2027"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Kursziele steigen weiter: TD Cowen 340 → 360 $ und ‚Top-Pick 2027‘ (07.12.), Rosenblatt 360 $, Wells Fargo 360 $ (14.12.), BofA 317 $ (02.12.); JPMorgan erwartet laut Bericht 42 % AWS-Wachstum im Q4 (Datum unklar). Gemessene Gewinnschätzungs-Revisionen fand ich weiter nicht → ‚gemischt‘. Short-Interest niedrig: 1,08 % der Aktien, 2,8 Tage zum Eindecken (Stichtag 15.12., +4,6 %, MarketBeat). Laut Bericht verkauften Insider in zwölf Monaten für rund 450 Mio. $ ohne Käufe (nicht über Form 4 geprüft). Am 22.12. verlangte ein Aktionär vor Gericht in Delaware Einsicht in Unterlagen zu Prime-Kündigungstricks und Bezos-Aktienverkäufen – rechtlich ein frühes Stadium.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/td-cowen-names-amzn-stock-its-top-2027-mega-cap-internet-pick-here-s-what-the-analyst-expects/cN5WLtSR9Me",
+    "https://www.marketbeat.com/stocks/NASDAQ/AMZN/short-interest/",
+    "https://www.ibtimes.com.au/amazon-shares-rise-aws-growth-ai-spending-1880974",
+    "https://news.bloomberglaw.com/esg/amazon-sued-over-bezos-stock-sales-2-5-billion-ftc-settlement"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Tech-Stimmung im Dashboard positiv (alle Mag-7-Werte mit Wochenplus bis 24.12.) – KI-Infrastruktur ist aber ein überfüllter Handel. Belastend: FTC-Klage vom 01.09.2026 wegen angeblich rund 20 Mrd. $ überhöhter Werbepreise (Amazon bestreitet), weitere Kartellverfahren, politische Debatte um Strombedarf von Rechenzentren. Lieferantenkredit von Nvidia zeigt, wie eng KI-Finanzierung verflochten ist. Dollarrisiko: Ein um 10 % stärkerer Euro kostet rund 9 % Rendite (EUR/USD 1,0705).",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/amzn-stock-20-b-ftc-ad-lawsuit-citi-calls-pullback-a-buying-opportunity/cZso1LTRJMb",
+    "https://news.bgov.com/artificial-intelligence/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen. Q4-Zahlen samt Investitionsprognose 2027 voraussichtlich Anfang Februar (Vorjahr: 05.02.2026; Termin 04.02.2027 geschätzt, nicht bestätigt) – das wichtigste Kursereignis. FTC-Verfahren ohne bekannten nahen Gerichtstermin. Kein binäres Ereignis bekannt.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260122132654/en/Amazon.com-to-Webcast-Fourth-Quarter-2025-Financial-Results-Conference-Call"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Neu: Vistra-8-K (Tier 1), Bloomberg zu Nvidia-Zahlungszielen und zur Aktionärsklage (Tier 2, Paywall, nur Anriss gelesen). Quartalszahlen aus der IR-Mitteilung (Tier 1, frühere Prüfung). Kursziele nur über Tier-3/4-Seiten. Lücken: gemessene EPS-Revisionen, Insidergeschäfte nicht über Form 4 geprüft, Schuldenstand aus TIKR statt 10-Q, Grund für den Anstieg seit 17.12. nur allgemein belegt (Tech-Erholung, Vistra-Vertrag); MA200 als 40-Wochen-Näherung. Ein Dashboard-Artikel (Mag-7-Wochenbericht) ließ sich nicht öffnen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm",
+    "https://news.bgov.com/artificial-intelligence/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AWS ist die größte Cloud und beschleunigt wieder; dazu Werbung und ein Handelsgeschäft mit Rekordmargen. Der Burggraben (Skalenvorteile, Logistik, Wechselkosten in der Cloud, eigene Chips, langfristig gesicherter Strom) ist breit. Gegen das Modell spricht in fünf Jahren die Kapitalintensität: Verzinsen sich die KI-Investitionen nicht, sinkt die Kapitalrendite dauerhaft, und aus einem Cash-Generator wird ein schuldenfinanzierter Infrastrukturbetreiber. Agentenbasierter Handel über fremde KI-Assistenten ist ein echtes Risiko für das Handelsgeschäft.",
+ "pre_mortem": [
+  "Die Investitionsprognose 2027 liegt deutlich über 250 Mrd. $, der freie Cashflow bleibt tief negativ, und der Markt bewertet Amazon wie einen kapitalintensiven Versorger (KGV um 18–19).",
+  "Die KI-Nachfrage kühlt ab, weil KI-Labore keine Finanzierung mehr bekommen; AWS-Wachstum fällt unter 25 %, Abschreibungen drücken die Marge.",
+  "Breiter Abverkauf großer Tech-Werte nach der Jahresend-Rally plus teures Ergebnis im FTC-Verfahren."
+ ],
+ "bull_bedingungen": [
+  "AWS wächst 2027 tatsächlich um rund 40 % bei stabiler Marge",
+  "Die Investitionen 2027 wachsen langsamer als der operative Cashflow, der freie Cashflow dreht Richtung null",
+  "Der Markt bezahlt weiter ein Forward-KGV über 30"
+ ],
+ "gegenthese": "Amazon ist der einzige Hyperscaler, dessen Cloud-Wachstum gerade beschleunigt, die Kapazität ist laut Management verkauft, Strom und Chips sind langfristig gesichert, und die Analysten heben ihre Ziele auf rund 360 $. Wer wegen des negativen Cashflows zögert, wiederholt den Fehler von 2014–2016, als genau das ein Kaufsignal war.",
+ "kill_kriterien": [
+  "Wochenschluss unter 246 $ (Wochentief 20.11.: 246,82 $) → Folge höherer Tiefs gebrochen, Urteil Richtung widersprochen",
+  "Investitionsprognose 2027 über 280 Mrd. $ ohne entsprechend höhere AWS-Wachstumsprognose (Q4-Zahlen, ~04.02.2027)",
+  "AWS-Wachstum im Q4 unter 32 %",
+  "Wochenschluss über 287,20 $ (52-Wochen-Hoch) mit steigenden Gewinnschätzungen → Urteil nach oben überprüfen"
+ ],
+ "bias_check": "Fünf Plustage in Folge und eine Serie von Kursziel-Anhebungen sind klassische Recency-Treiber; dazu die vertraute Marke (‚zu groß zum Scheitern‘). Gegengewicht: teurer als der Sektor, negativer freier Cashflow, steigende Schulden, Lieferantenkredit. Die Szenarien wurden bewusst nicht an den gestiegenen Kurs angepasst; Kursziel-Anhebungen aus Tier-3/4-Quellen heben das Urteil nur wenig.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-04",
+  "typ": "Quartalszahlen",
+  "titel": "Amazon: Q4-/Jahreszahlen 2026 samt Investitionsprognose 2027 – Anfang Februar üblich (Vorjahr 05.02.), Termin nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 171.0,
+   "annahmen": {
+    "umsatz": "2027 Wachstum ~9 %, AWS-Wachstum fällt auf ~25 %",
+    "marge": "operative Marge sinkt durch Abschreibungen auf ~11 %",
+    "eps": 9.0,
+    "multiple": "KGV 19 (Niveau kapitalintensiver Infrastruktur)",
+    "rechnung": "9,00 × 19 = 171 $",
+    "aktienanzahl": "~10,9 Mrd. (+1 % Aktienvergütung; Wandelanleihe ~0,35 %, eigene Rechnung)",
+    "nettoverschuldung": "steigt weiter, im KGV-Ansatz enthalten",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Investitionsprognose 2027 deutlich über Erwartung, KI-Nachfrage kühlt ab, Kurs fällt durch die 200-Tage-Linie.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 262.5,
+   "annahmen": {
+    "umsatz": "2027 Wachstum ~12–13 %, AWS ~35 %",
+    "marge": "operative Marge ~13–14 %",
+    "eps": 10.5,
+    "multiple": "KGV 25",
+    "rechnung": "10,50 × 25 = 262,50 $",
+    "aktienanzahl": "~10,9 Mrd.",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Zahlen im Rahmen, Investitionen hoch, aber vom AWS-Wachstum gedeckt; die Bewertung normalisiert sich leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 396.0,
+   "annahmen": {
+    "umsatz": "2027 Wachstum ~15 %, AWS ~40 %+",
+    "marge": "operative Marge ~15 %",
+    "eps": 12.0,
+    "multiple": "KGV 33",
+    "rechnung": "12,00 × 33 = 396 $",
+    "aktienanzahl": "~10,9 Mrd.",
+    "nettoverschuldung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "AWS beschleunigt auf über 40 %, freier Cashflow dreht Richtung positiv, KI-Sorgen lassen nach.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,1 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": "Amazon zahlt keine Dividende und kauft praktisch keine Aktien zurück.",
+ "quellenbewertung": [
+  {
+   "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+   "titel": "Amazon IR: Ergebnisse Q3 2026 (29.10.2026) – aus früherer Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "AWS +39 % auf 46,0 Mrd. $, operativer Cashflow 168,3 Mrd. $, freier Cashflow −42,4 Mrd. $ in zwölf Monaten; Q4-Prognose Umsatz 240–247 Mrd. $, Betriebsergebnis 28,5–33,5 Mrd. $.",
+   "gegenargument": "Der Cashflow-Einbruch ist gewollt und vorübergehend, wenn die Kapazität wie behauptet verkauft ist."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm",
+   "titel": "Vistra Corp. Form 8-K: 20-Jahres-Vertrag mit Amazon (21.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Amazon bezieht ab 01.01.2027 bis zu 1.872 MW aus dem Kernkraftwerk Beaver Valley (voll ab 2029) und finanziert eine Studie für 960 MW kleine Reaktoren (X-energy).",
+   "gegenargument": "Preis nicht veröffentlicht; für Amazon eine langfristige Fixkostenbindung, kein Umsatz."
+  },
+  {
+   "url": "https://news.bgov.com/artificial-intelligence/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+   "titel": "Bloomberg: Nvidia gibt Amazon bis zu einem Jahr Zahlungsziel für KI-Chips, laut FT (15.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Insidern hat Amazon 364 Tage Zeit, die neuesten Nvidia-Chips zu bezahlen; Meta 90 Tage.",
+   "gegenargument": "Nicht offiziell bestätigt; schont kurzfristig Amazons Cashflow, zeigt aber, dass Investitionen zunehmend über Lieferanten finanziert werden."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/esg/amazon-sued-over-bezos-stock-sales-2-5-billion-ftc-settlement",
+   "titel": "Bloomberg Law: Amazon verklagt wegen Bezos-Aktienverkäufen und FTC-Vergleich (22.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Ein Aktionär verlangt in Delaware Einsicht in Unterlagen zu Prime-Kündigungshürden und Bezos-Aktienverkäufen von fast 37 Mrd. $.",
+   "gegenargument": "Nur Antrag auf Akteneinsicht, keine Schadensersatzklage; finanziell vorerst unwesentlich."
+  },
+  {
+   "url": "https://stocksdownunder.com/amazon-stock-rally-christmas-aws-growth/",
+   "titel": "StocksDownUnder: Amazon-Rally vor Weihnachten (19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Anstieg am 18.12. auf 264,38 $ ohne konkreten Auslöser, begründet mit Jahresend-Erholung und Cloud-Nachfrage.",
+   "gegenargument": "Kein eigener Beleg; nur als Hinweis, dass der Anstieg ohne Unternehmensnachricht kam."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/amazon-shares-rise-aws-growth-ai-spending-1880974",
+   "titel": "IBTimes AU: Amazon steigt erneut, Anleger setzen auf AWS (19.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan erwartet 42 % AWS-Wachstum im Q4 und 43 % in 2027; Insider verkauften in zwölf Monaten rund 450 Mio. $ ohne Käufe.",
+   "gegenargument": "Ohne Datum der Analystenaussagen und ohne Form-4-Beleg; geht nur als Warnhinweis (Insiderverkäufe) ein."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/td-cowen-names-amzn-stock-its-top-2027-mega-cap-internet-pick-here-s-what-the-analyst-expects/cN5WLtSR9Me",
+   "titel": "Stocktwits: TD Cowen macht Amazon zum Top-Pick 2027, Ziel 360 $ (07.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ziel 340 → 360 $, erwartet AWS-Wachstum im niedrigen 40-%-Bereich 2027; Rosenblatt ebenfalls 360 $.",
+   "gegenargument": "Kursziele sind keine Gewinnrevisionen; drei Wochen alt."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/AMZN/short-interest/",
+   "titel": "MarketBeat: AMZN Short-Interest (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "106,4 Mio. Aktien leerverkauft, 1,08 % des Streubesitzes, 2,8 Tage zum Eindecken, +4,6 % zum Vorbericht.",
+   "gegenargument": "Niedriges Short-Interest heißt nur, dass kaum jemand gegen Amazon wettet – kein Kaufargument."
+  },
+  {
+   "url": "https://www.tikr.com/blog/amazon-sinks-on-earnings-miss-as-jassy-sees-ai-spending-meaningfully-higher-in-2027",
+   "titel": "TIKR: Amazon fällt nach Gewinnverfehlung, Jassy kündigt höhere KI-Ausgaben 2027 an (30.10.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Q3 knapp unter Gewinnkonsens; Investitionen 2027 ‚deutlich höher‘; langfristige Schulden von 65,6 auf 173,1 Mrd. $.",
+   "gegenargument": "Schuldenzahl nicht im 10-Q gegengeprüft."
+  },
+  {
+   "url": "https://thenextweb.com/news/amazon-q1-2026-anthropic-aws-earnings",
+   "titel": "TNW: Amazons Q1 zur Hälfte auf Anthropic-Buchgewinn gebaut (03.05.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Das ausgewiesene KGV ist durch Beteiligungsgewinne (Q1: 16,8 Mrd. $ vor Steuern) überzeichnet.",
+   "gegenargument": "Die Beteiligung kann weitere echte Werte heben."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/amzn-stock-20-b-ftc-ad-lawsuit-citi-calls-pullback-a-buying-opportunity/cZso1LTRJMb",
+   "titel": "Stocktwits: FTC verklagt Amazon wegen Werbepreisen (01.09.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "FTC wirft Amazon rund 20 Mrd. $ überhöhte Werbepreise vor; Amazon bestreitet.",
+   "gegenargument": "Verfahren dauern Jahre; ob die 20 Mrd. $ Strafe oder Schaden sind, ist offen."
+  }
+ ],
+ "negativ_suche": [
+  "Amazon downgrade OR lawsuit OR FTC OR \"price target cut\" OR antitrust late December 2026",
+  "Amazon Bezos stock sale Form 4 December 2026 OR Amazon insider sales Jassy December 2026",
+  "Amazon short interest December 2026 AMZN days to cover"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Anstieg seit dem 17.12. (+5,7 %) hat keinen belegten Unternehmensauslöser außer dem Vistra-Vertrag – vermutlich marktbreite Jahresend-Rally. Ich habe die Szenarien bewusst nicht angehoben; dadurch liegt das Base-Ziel (262,50 $) unter dem Kurs, und ein Kauflimit ergibt sich nur weit unten. Das kann zu vorsichtig sein, wenn die Analysten mit 40 % AWS-Wachstum recht behalten. Gemessene EPS-Revisionen, Form-4-Daten und der Schuldenstand aus dem 10-Q bleiben Lücken; die Seite stockanalysis.com ließ sich nicht abrufen."
+}

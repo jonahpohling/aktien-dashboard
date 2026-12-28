@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "gemischt",
-   "headline": "Chipwerte nach Dezember-Ausverkauf auf Erholungskurs – Nvidia bleibt Jahresverlierer",
-   "zusammenfassung": "Nvidia fiel am 15.12. mit 119,22 $ auf ein Jahrestief, nachdem Berichte über gestoppte China-Lieferungen kursierten; der Dezember-Ausverkauf kostete den S&P 500 zeitweise rund 4 Billionen $ Börsenwert, davon über 800 Mrd. $ allein bei Nvidia. In der Woche bis 24.12. legte Nvidia trotz Herabstufung der S&P-Bonitätsnote auf AA- um rund 14 % zu, während sich Micron, AMD und Broadcom zuvor stabiler hielten.",
-   "stand": "2026-12-27"
+   "headline": "Chipwerte vor US-Exportgesetz: Nvidia fängt sich nach schwachem Dezember",
+   "zusammenfassung": "Der Kongress hat schärfere Exportkontrollen für KI-Chips und Fertigungsanlagen nach China beschlossen, Präsident Trump will das Gesetz bis zum 1.1. unterzeichnen. Nvidia schloss am 24.12. bei 141,83 $ (seit Jahresbeginn rund minus 24 %), gestützt von einem Bericht, wonach SpaceX 2027 rund 250 Mrd. $ für Nvidia-Chips ausgeben könnte.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Tech",
    "stimmung": "positiv",
-   "headline": "Alle „Magnificent 7“ beenden die Weihnachtswoche im Plus – Apple bleibt Jahressieger",
-   "zusammenfassung": "In der Woche bis 24.12. schlossen alle sieben Tech-Riesen im Plus; seit Jahresbeginn liegen nur Apple (rund +25 %), Amazon (rund +15 %) und Meta (rund +8 %) vorn, Microsoft, Alphabet, Tesla und Nvidia im Minus. Anleger strafen hohe KI-Ausgaben ab (Microsoft zuletzt 39,4 Mrd. $ Investitionen pro Quartal) und belohnen Amazon für das stärkste AWS-Wachstum seit fast fünf Jahren sowie einen 20-jährigen Atomstromvertrag mit Vistra über rund 1.900 MW.",
-   "stand": "2026-12-27"
+   "headline": "Magnificent 7 mit Wochenplus – Apple bleibt Jahressieger",
+   "zusammenfassung": "In der Woche bis 24.12. legten alle sieben Tech-Riesen zu, Nvidia mit rund 14 % am stärksten; Apple liegt seit Jahresbeginn etwa 26 % im Plus. Tesla lieferte das erste Cybercab an einen Privatkunden aus, Amazon sicherte sich per 20-Jahres-Vertrag rund 1.900 MW Atomstrom von Vistra.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Green Energy",
    "stimmung": "positiv",
-   "headline": "KI-Stromwerte erholen sich kräftig – GE Vernova mit bester Woche seit dem Börsengang",
-   "zusammenfassung": "GE Vernova stieg in der Woche bis 19.12. um 19,4 % auf 817,66 $, liegt aber noch rund 30 % unter dem Rekord von 1.174,86 $; der Auftragsbestand wuchs auf 197 Mrd. $, die Aufträge im 3. Quartal um 96 % auf 29 Mrd. $. Rückenwind kommt von Berichten über neue KI-Finanzierungen und von Stromverträgen wie Amazons 20-Jahres-Deal über rund 1.900 MW Atomstrom aus Vistras Kraftwerk Beaver Valley.",
-   "stand": "2026-12-27"
+   "headline": "Strom für KI-Rechenzentren: GE Vernova und Constellation erholen sich",
+   "zusammenfassung": "GE Vernova stieg in der Woche bis 21.12. um 19,4 % auf 817,66 $, liegt aber noch rund 30 % unter dem Rekordhoch; der Auftragsbestand wuchs auf 197 Mrd. $. Constellation steigerte den Umsatz im 3. Quartal um 45 % auf 9,55 Mrd. $ und erwartet für 2026 einen Gewinn von 12,50 bis 12,80 $ je Aktie.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "gemischt",
-   "headline": "Abnehmmarkt im Umbruch: Novo halbiert US-Listenpreise, CagriSema als Glemway zugelassen",
-   "zusammenfassung": "Novo Nordisk senkt zum 1.1.2027 die US-Listenpreise für Wegovy, Ozempic und Rybelsus auf 675 $ im Monat (Wegovy bisher rund 1.349 $), während der Anteil großer Arbeitgeber, die Abnehmmittel erstatten, von 72 % auf 60 % fiel. Die FDA ließ im Dezember Novos Kombination Glemway (20,4 % Gewichtsverlust in der Studie) und Grails Krebs-Bluttest Galleri zu; bei den Abnehm-Pillen hält Novos Wegovy-Pille laut einer Ärzteumfrage den Vorsprung vor Lillys Foundayo.",
-   "stand": "2026-12-27"
+   "stimmung": "positiv",
+   "headline": "FDA-Premieren zum Jahresende: Krebs-Bluttest und Novos CagriSema zugelassen",
+   "zusammenfassung": "Die FDA ließ im Dezember mit Grails Galleri den ersten Bluttest zur Früherkennung vieler Krebsarten sowie Novo Nordisks Abnehmmittel CagriSema (Glemway) zu, das in Studien 20,4 % Gewichtsverlust gegenüber 3 % unter Placebo brachte. AstraZeneca lizenzierte zudem für bis zu 440 Mio. $ ein Atemwegsmittel von SpliSense.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Pharma",
    "stimmung": "positiv",
-   "headline": "Gilead punktet mit CAR-T-Zulassung, FDA schließt 2026 mit einer Reihe von Erstzulassungen",
-   "zusammenfassung": "Die FDA hat am 22.12. Gileads Zelltherapie Zenddmya (anito-cel) gegen Multiples Myelom beschleunigt zugelassen – mit 95 % Ansprechrate bei 113 Patienten und ohne verzögerten Parkinsonismus als Vorteil gegenüber J&Js Carvykti, aber mit kürzerem geschätzten progressionsfreien Überleben (26,5 gegen 34,9 Monate). Zum Jahresende kamen weitere Erstzulassungen hinzu, darunter J&Js Talquetamab-Kombinationen beim Myelom und Novartis’ Ianalumab gegen schwere Sjögren-Erkrankung; der Druck der US-Preispolitik strahlt inzwischen auf Europas Arzneimittelpreise aus.",
-   "stand": "2026-12-27"
+   "headline": "Beschleunigte FDA-Prüfung für Mercks mRNA-Krebsimpfung, mehr Kontrollen in Indien",
+   "zusammenfassung": "Die FDA prüft die Kombination aus Mercks Keytruda und Modernas individualisierter mRNA-Therapie gegen Hautkrebs vorrangig (Entscheidung bis 28.6.2027); in der Studie sank das Rückfall- oder Sterberisiko um 42 %. Gleichzeitig kontrollierte die FDA 2026 indische Pharmawerke zu 87 % unangekündigt (2025: 47 %), was Generikahersteller unter Druck setzt.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cyber-Aktien mit starker Dezember-Rally: Fortinet +40 %, Palo Alto auf Rekordhoch",
-   "zusammenfassung": "Bis 24.12. stieg Fortinet im Dezember um 40 %, Palo Alto um 24 %, Cloudflare um 19,6 %, Zscaler um 11,1 % und CrowdStrike um 10,4 %, während der S&P-500-ETF nur rund 1 % zulegte. Anleger setzen auf höhere Sicherheitsbudgets wegen KI-Angriffen und Post-Quanten-Verschlüsselung; nach der Rally handelt Palo Alto allerdings beim rund 104-Fachen des erwarteten Gewinns.",
-   "stand": "2026-12-27"
+   "headline": "Cyberwerte mit starkem Dezember: Fortinet rund 40 Prozent im Plus",
+   "zusammenfassung": "Bis 24.12. stieg Fortinet im Dezember um 40 %, Palo Alto um 24 %, Cloudflare um knapp 20 % und Zscaler sowie CrowdStrike um gut 10 %, während der S&P 500 nur rund 1 % zulegte. Anleger setzen auf höhere Sicherheitsbudgets wegen KI-gestützter Angriffe und der Umstellung auf quantensichere Verschlüsselung, Analysten warnen aber vor hohen Bewertungen.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "Rheinmetall erholt sich zum Jahresende, Bundestag treibt 28-Mrd.-Rüstungspaket voran",
-   "zusammenfassung": "Der Haushaltsausschuss beriet am 16.12. über 17 Bundeswehr-Beschaffungen im Wert von über 28 Mrd. € (u. a. Leopard 2), Rheinmetall schloss am 23.12. bei 824,30 € mit +3,6 %. Seit Jahresbeginn liegt Rheinmetall dennoch rund 51 % im Minus, Lockheed Martin rund 28 % im Plus; in den USA trieb ein Drohnenabwehr-Rahmenvertrag der Armee über bis zu 500 Mio. $ Ondas an Heiligabend um 10 % nach oben.",
-   "stand": "2026-12-27"
+   "headline": "Rüstung zwischen Großaufträgen und Friedenssignalen",
+   "zusammenfassung": "Ondas stieg am 24.12. um 10 % auf 5,17 $, nachdem die US-Armee einen Rahmenvertrag zur Drohnenabwehr über bis zu 500 Mio. $ vergab (erster Abruf nur rund 0,87 Mio. $). In Deutschland bewilligte der Haushaltsausschuss 15 Projekte über 20,7 Mrd. €, doch Rheinmetall leidet unter Friedensschlagzeilen und notiert rund 47 % unter Vorjahr.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Humanoide Roboter gehen 2026 in Serie – Teslas Optimus V3 lässt weiter auf sich warten",
-   "zusammenfassung": "2026 liefen humanoide Roboter erstmals in größerer Zahl vom Band (AGIBOT baute bis September 20.000 Stück, Figure 1.000 Figure-03-Roboter), Investoren steckten über 10,9 Mrd. $ in große Finanzierungsrunden, und chinesische Hersteller kamen im ersten Halbjahr auf 86 % der Auslieferungen. Tesla zeigte Optimus V3 auch auf der Hauptversammlung am 3.12. nicht und peilt einen nützlichen Roboter in großer Stückzahl erst um das 4. Quartal 2027 an.",
-   "stand": "2026-12-27"
+   "headline": "Humanoide Roboter: Agility-Aktie springt über alle Kursziele",
+   "zusammenfassung": "Agility Robotics stieg nach neuen Kundenverträgen mit GXO und AGCO binnen drei Handelstagen um rund 57 % auf 16,17 $, bei zuletzt nur 0,4 Mio. $ Jahresumsatz und knapp 500 Mio. $ Verlust. Branchenweit liefen 2026 erstmals Tausende humanoide Roboter vom Band, private Geldgeber steckten über 11 Mrd. $ in die Branche, chinesische Hersteller dominieren die Auslieferungen.",
+   "stand": "2026-12-28"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Raumfahrtwerte nach Starship-Rally unter Druck – Rocket Lab schließt Iridium-Kauf ab",
-   "zusammenfassung": "Rocket Lab hat die 8 Mrd. $ teure Übernahme von Iridium rund ein halbes Jahr früher als geplant abgeschlossen, fiel aber am 22.12. um rund 8 % auf etwa 56 $ und liegt 2026 rund 19 % im Minus – belastet von der Neutron-Verschiebung auf 2027 und 2,4 Mrd. $ Verwässerung durch Aktienverkäufe. Auch der kanadische Raumfahrtindex gab in der Woche bis 24.12. um 1,4 % nach, während Telesats Gläubiger hohe Zugeständnisse fordern.",
-   "stand": "2026-12-27"
+   "headline": "Rocket Lab beendet Rekordjahr mit 26. Electron-Start",
+   "zusammenfassung": "Rocket Lab brachte am 27.12. mit dem 26. Electron-Flug des Jahres einen Erdbeobachtungssatelliten ins All, ein neuer Jahresrekord bei 100 % Erfolgsquote und mehr als 100 Starts im Auftragsbestand. Der Sektor bleibt aber schwankungsanfällig: Planet Labs enttäuschte mit seinem Quartalsausblick, und beim Satellitenbetreiber Telesat fordern Gläubiger 22,5 % der Anteile.",
+   "stand": "2026-12-28"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "27.12.2026, 06:15 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "28.12.2026, 06:25 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

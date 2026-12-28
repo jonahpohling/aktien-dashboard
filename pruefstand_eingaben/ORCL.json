@@ -1,0 +1,337 @@
+{
+ "symbol": "ORCL",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Oracle pendelt seit dem 17.12. ohne neue Firmennachricht um 120 $, knapp über der 50-Tage-Linie, aber 19 % unter der fallenden 200-Tage-Linie. Im letzten Quartal flossen 24,4 Mrd. $ mehr ab als herein, die Schulden liegen bei 135 Mrd. $, Kreditausfallversicherungen auf Rekord, und bis 17.2. droht wegen US-Chipregeln weiterer Vertragsverlust.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "max": 15,
+   "begruendung": "Schluss 24.12.: 120,04 $ – praktisch unverändert zum 17.12. (120,01 $); seither Seitwärtsbewegung zwischen 117,82 und 120,98 $. Kurs 2,7 % über der 50-Tage-Linie (116,85 $) mit höheren Tagestiefs (94,80 $ am 7.12., 96,76 $ am 10.12.) – Stabilisierung. Dagegen 18,9 % unter der fallenden 200-Tage-Linie (148,03 $, Steigung −3,2 %), 50er unter 200er, keine höheren Wochentiefs, 6 Monate −34 % und 37,8 Prozentpunkte schwächer als der Tech-Sektor. Schwankung 73 % p. a. gegen 63 % im Jahresmittel. Widerstände 120,98 $ (20-Tage-Hoch) und 130,67 $ (Wochenhoch 30.10.).",
+   "quellen": [
+    "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-24-2026/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "KGV 20,5 und Forward-KGV 13,3 gegen Sektor-Median 22,2 und 21,9 (Dashboard). Das Gewinn-KGV verdeckt den Geldabfluss: Bei 377 Mrd. $ Börsenwert kommen rund 100 Mrd. $ Nettofinanzschulden (134,9 Mrd. $ Schulden − 34,8 Mrd. $ Liquidität, 10-Q) plus Leasingpflichten hinzu; der freie Cashflow soll erst im 2. Halbjahr GJ 2028 positiv werden. Auftragsbestand 638 Mrd. $ (rund sieben Jahresumsätze), aber gegenüber August (664 Mrd. $) gesunken. GuruFocus nennt selbst ein Value-Trap-Risiko. Rückrechnung (Schätzung): Günstig ist die Aktie nur, wenn der Finanzierungsplan aufgeht.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+    "https://www.gurufocus.com/news/9270766/oracle-stock-rises-with-638-billion-in-contracts-when-does-the-cash-arrive",
+    "https://stockanalysis.com/news/oracle-shares-jump-ai-funding-plan/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 4,
+   "max": 20,
+   "begruendung": "10-Q (Quartal bis 30.11.2026): Finanzschulden 134,9 Mrd. $ (9,9 Mrd. $ in zwölf Monaten fällig), Barmittel und Wertpapiere 34,8 Mrd. $; freier Cashflow im Quartal −24,4 Mrd. $, für die nächsten zwei Quartale zusammen rund −5 Mrd. $ angekündigt. 13,3 Mrd. $ Kundenvorauszahlungen sind als Rückzahlungspflicht verbucht (6,5 Mrd. $ binnen eines Jahres). Aktienemissionen brachten in sechs Monaten 29,8 Mrd. $ (u. a. zu 116 $ je Aktie laut GuruFocus), Aktienzahl 3,139 Mrd. Rating: S&P BBB−, Moody's Baa2, beide negativer Ausblick, eine Stufe über Ramsch. Laut Benzinga entfällt rund die Hälfte des Auftragsbestands auf OpenAI (von Oracle nie offengelegt). Stark: Umsatz +38 %, Cloud-Infrastruktur +146 %, Datenbank-Burggraben.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+    "https://www.gurufocus.com/news/9259604/oracle-stocks-climb-539-even-as-filing-reveals-133-billion-customer-refunds",
+    "https://www.gurufocus.com/news/9270766/oracle-stock-rises-with-638-billion-in-contracts-when-does-the-cash-arrive",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2",
+    "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-24-2026/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Gemischt: Q2 über Erwartung (Umsatz 22,09 statt 21,31 Mrd. $, bereinigtes EPS 2,04 statt 1,82 $), aber am 15.12. senkten sechs Banken die Kursziele (Median 220 → 162,50 $, z. B. BMO 195 → 135, Jefferies 225 → 165, UBS 250 → 215), keine Anhebung; RBC bleibt bei „Halten“, 100 $. Nach dem 16.12. fand ich keine neuen Ratings oder Schätzungsänderungen. Short-Quote 2,86 % des Streubesitzes (Stichtag 15.12., +7,8 % zum Vorbericht, 1,3 Tage Eindeckung) – niedrig, aber steigend. Management: durchfinanziert bis GJ 2030 (ohne Refinanzierung alter Schulden).",
+   "quellen": [
+    "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2",
+    "https://www.marketbeat.com/stocks/NYSE/ORCL/short-interest/",
+    "https://stockanalysis.com/news/oracle-shares-jump-ai-funding-plan/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Oracle bleibt der zinsempfindlichste KI-Wert im Dashboard: Zehnjahresrendite 5,03 % (23.12., laut AP über Gotrade), Anleiherenditen von Oracle bis knapp 9 % und Fünfjahres-CDS (Kreditausfallversicherung) auf Rekord 385 Basispunkte (4.12.). Positiv: Verlängerung des US-China-Handelsfriedens um sechs Monate (23.12.). Negativ: TrendForce senkte die Wachstumsprognose für KI-Server; die US-Chipregel vom 19.11. kostete bereits Verträge. Dollar-Risiko bei EUR/USD 1,0705.",
+   "quellen": [
+    "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-24-2026/",
+    "https://cryptobriefing.com/oracle-credit-default-swaps-record-high/",
+    "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen (nächste voraussichtlich Anfang/Mitte März 2027, geschätzt). Neu identifiziert: Bis 17.2.2027 müssen betroffene Rechenzentren Lizenzen nach der US-Fernzugriffsregel für Chips einholen – danach drohen weitere Vertragsstreichungen und Rückzahlungen (Höhe offen). Ein New Yorker Gericht (Richter Borrok) ließ Anfang Dezember die Klage von Anleihegläubigern zur 18-Mrd.-$-Anleihe vom September 2025 zu; im Beweisverfahren könnte der OpenAI-Anteil öffentlich werden. Dazu eine Aktionärsklage. Ratingentscheidungen jederzeit möglich (Polymarket 15.12.: 21 % für Ramsch bis 30.6.2027).",
+   "quellen": [
+    "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/",
+    "https://www.tikr.com/blog/oracle-must-face-bondholders-who-say-it-hid-its-openai-risk-heres-the-debt-at-stake",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Schulden, Cashflow, Rückzahlungen und Aktienzahl aus dem 10-Q (Tier 1), Rating aus Bloomberg Law (Tier 2, Juli) und Benzinga (Moody's-Bestätigung November), Kursziele aus einer Aufstellung (Tier 4, mit früheren Quellen abgeglichen). Lücken: Höhe der gestrichenen Verträge, aktueller OpenAI-Anteil (nur Berichte), Konsens-Schätzungsrevisionen nach dem 16.12., Netto-Schulden/EBITDA (stockanalysis-Seite im Lauf nicht abrufbar), genauer Zahlentermin März.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+    "https://news.bloomberglaw.com/capital-markets/oracle-risks-falling-behind-in-ai-race-as-spending-binge-bites",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Datenbanken und Unternehmenssoftware haben hohe Wechselkosten und bleiben ein fester Burggraben. Das Wachstum kommt aber aus gemieteter KI-Rechenleistung: kapitalintensiv, fremdfinanziert und von wenigen Großkunden abhängig, allen voran OpenAI. Geht der Finanzierungsplan auf (Vorauszahlungen, kundeneigene Chips, Lieferantenkredit), dreht der freie Cashflow im 2. Halbjahr GJ 2028 ins Plus; fällt ein Großkunde aus oder kosten Exportregeln weitere Verträge, bleiben 135 Mrd. $ Schulden und schwer verwertbare Rechenzentren.",
+ "pre_mortem": [
+  "OpenAI streckt oder kürzt seinen Vertrag; der Auftragsbestand schrumpft weiter, weitere Vorauszahlungen müssen zurück",
+  "Nach Ablauf der Lizenzfrist am 17.2. fallen weitere Verträge mit China-nahen Kunden weg; der Geldabfluss bleibt höher als angekündigt, Oracle braucht trotz „durchfinanziert“ neue Aktien oder teure Anleihen",
+  "Herabstufung auf Ramsch-Niveau, Zwangsverkäufe von Anleiheinvestoren, Refinanzierung nur zu deutlich höheren Zinsen (Renditen schon bei ~9 %)"
+ ],
+ "bull_bedingungen": [
+  "OpenAI und andere Großkunden zahlen wie vereinbart",
+  "Keine weiteren Vertragsstreichungen durch Exportregeln (Frist 17.2.)",
+  "Keine weitere Aktienausgabe, Rating bleibt Investment Grade",
+  "Der freie Cashflow verbessert sich im 2. Halbjahr GJ 2027 wie angekündigt (zusammen rund −5 Mrd. $)"
+ ],
+ "gegenthese": "Oracle hat Umsatz und Gewinn klar übertroffen, die Cloud-Infrastruktur wächst um 146 %, der Auftragsbestand entspricht rund sieben Jahresumsätzen und der Finanzierungsplan bis GJ 2030 steht laut Management. Nach −52 % vom 52-Wochen-Hoch, mit höheren Tagestiefs und einem Forward-KGV von 13 liegen selbst die gesenkten Kursziele (Median 162,50 $) weit über dem Kurs.",
+ "kill_kriterien": [
+  "Schlusskurs über 131 $ (Wochenhoch 30.10.) und 50-Tage-Linie dreht nach oben → Neubewertung, „eingeschränkt“ möglich",
+  "Schlusskurs unter 108 $ (Niveau nach den Zahlen am 15.12.) → Erholung gescheitert",
+  "Schlusskurs unter 94,80 $ (Tief vom 7.12.) → Abwärtstrend bestätigt",
+  "Gekürzte OpenAI-Verträge, weitere Rückzahlungen nach der Lizenzfrist 17.2., Herabstufung auf Ramsch oder neue Aktienausgabe → Extremszenario wahrscheinlicher"
+ ],
+ "bias_check": "Zehn ruhige Handelstage um 120 $ wirken wie Boden, beruhen aber auf dünnem Feiertagshandel (23.12.: 12,6 Mio. Stück gegen 35,6 Mio. im Schnitt) und keiner Firmennachricht. Ich habe bewusst nach Neuem in beide Richtungen gesucht: Neu ist nur Belastendes (Lizenzfrist 17.2., Rekord-CDS, steigende Short-Quote) und eine Makro-Entlastung (Handelsfrieden). Score sinkt deshalb um einen Punkt, nicht wegen des Kurses.",
+ "dividende": "Quartalsdividende 0,50 $ (Stichtag 8.1., Zahlung 25.1.2027 laut Prüfung vom 16.12., nicht erneut geprüft), rund 1,7 % Rendite beim Kurs von 120,04 $; in den Szenarien nicht berücksichtigt. US-Quellensteuer 15 % (mit W-8BEN) wird angerechnet.",
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "kein Kauf; für Bestand: 6–12 Monate bis zur Klärung der Cashflow-Wende",
+ "naechstes_ereignis": {
+  "datum": "2027-03-09",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (geschätzt)",
+  "titel": "Oracle: Zahlen zum 3. Geschäftsquartal 2027, Termin geschätzt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 46,
+   "annahmen": {
+    "eps_gj2028": 6,
+    "multiple": "KGV 8",
+    "verwaesserung": "+5 % Aktien",
+    "rechnung": "6 × 8 = 48 $ ÷ 1,05 ≈ 46 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Ein Großkunde fällt teilweise aus oder die Lizenzfrist 17.2. kostet große Verträge, Ramsch-Rating, neue Kapitalerhöhung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 76,
+   "annahmen": {
+    "eps_gj2028": 8,
+    "multiple": "KGV 9,8",
+    "verwaesserung": "+3 % Aktien",
+    "rechnung": "8 × 9,8 = 78,4 $ ÷ 1,03 ≈ 76 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Auftragsbestand sinkt weiter, Geldabfluss höher als angekündigt, Schätzungen für 2028 fallen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 42,
+   "kursziel": 119,
+   "annahmen": {
+    "eps_gj2028": 10,
+    "multiple": "KGV 12",
+    "verwaesserung": "+1 % Aktien",
+    "rechnung": "10 × 12 = 120 $ ÷ 1,01 ≈ 119 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Jahresziel wird erreicht, der Markt zahlt aber erst mehr, wenn der Cashflow dreht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 19,
+   "kursziel": 190,
+   "annahmen": {
+    "eps_gj2028": 11.5,
+    "multiple": "KGV 16,7",
+    "verwaesserung": "+1 % Aktien",
+    "rechnung": "11,5 × 16,7 ≈ 192 $ ÷ 1,01 ≈ 190 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Großkunden zahlen, Auftragsbestand wächst wieder, keine neuen Aktien, KI-Stimmung dreht.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+   "titel": "Oracle Form 10-Q, Quartal bis 30.11.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "135 Mrd. $ Finanzschulden gegen 35 Mrd. $ Liquidität, sechs Monate 29,5 Mrd. $ operativer Zufluss gegen 59,3 Mrd. $ Investitionen, 13,3 Mrd. $ rückzahlbare Vorauszahlungen, 29,8 Mrd. $ aus Aktienemissionen.",
+   "gegenargument": "Ein großer Teil der Investitionen ist durch 638 Mrd. $ Auftragsbestand unterlegt."
+  },
+  {
+   "url": "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/",
+   "titel": "TECHi: Oracle muss 13,3 Mrd. $ Vorauszahlungen wegen US-Chipregel zurückzahlen (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die Fernzugriffsregel vom 19.11. verlangt binnen 90 Tagen (bis 17.2.2027) Lizenzen für Rechenleistung an China-nahe Kunden; Auftragsbestand sank trotz 42 Mrd. $ Neuaufträgen von 664 auf 638 Mrd. $.",
+   "gegenargument": "Laut Finanzchef wurde der Großteil der gestrichenen Verträge zu gleichen oder besseren Konditionen ersetzt."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9259604/oracle-stocks-climb-539-even-as-filing-reveals-133-billion-customer-refunds",
+   "titel": "GuruFocus: Oracle steigt trotz 13,3 Mrd. $ Rückzahlungen (16.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Freier Cashflow im Quartal −24,4 Mrd. $, fürs 2. Halbjahr rund −5 Mrd. $ erwartet; Rückzahlungen hängen an aufgegebenen Verträgen.",
+   "gegenargument": "Das 10-Q nennt nur „regulatorische Vorgaben“, die Zuordnung stammt aus Berichten."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9270766/oracle-stock-rises-with-638-billion-in-contracts-when-does-the-cash-arrive",
+   "titel": "GuruFocus: Oracle steigt mit 638 Mrd. $ Aufträgen – wann kommt das Geld? (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "+1,5 % am 24.12. ohne Firmennachricht; Aktien wurden zu 116 $ verkauft; Schulden als Schwachpunkt, Value-Trap-Warnung.",
+   "gegenargument": "Teils automatisch erzeugt; eigener „GF Value“ von 205 $ ist kein belastbarer fairer Wert."
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-24-2026/",
+   "titel": "Gotrade: Warum fällt Oracle? (23./24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein Firmengrund für die Bewegungen vor Weihnachten, geringer Umsatz; Zehnjahresrendite 5,03 %; TrendForce senkt KI-Server-Prognose; OpenAI rund die Hälfte des Auftragsbestands (Benzinga).",
+   "gegenargument": "Broker-App-Inhalt, sammelt fremde Meldungen; nur als Kontext genutzt."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/",
+   "titel": "FourWeekMBA: Sechs Banken senken Oracle-Kursziele, Median −26 % (15.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BMO, Baird, Citizens, Jefferies, Stifel, UBS kürzen; Median 220 → 162,50 $; RBC hält bei 100 $.",
+   "gegenargument": "Kursziele hinken dem Kurs hinterher; Einzelwerte deckungsgleich mit früheren Tier-3-Quellen (Finbold, Investing)."
+  },
+  {
+   "url": "https://www.tikr.com/blog/oracle-must-face-bondholders-who-say-it-hid-its-openai-risk-heres-the-debt-at-stake",
+   "titel": "TIKR: Oracle muss sich Anleihegläubiger-Klage stellen (04.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "New Yorker Gericht weist Antrag auf Abweisung zurück; Kläger sehen das OpenAI-Risiko bei der 18-Mrd.-$-Anleihe (Sept. 2025) verschwiegen; Zinsaufwand GJ26 4,6 Mrd. $.",
+   "gegenargument": "Zulassung ist kein Urteil; solche Klagen enden oft mit Vergleichen."
+  },
+  {
+   "url": "https://cryptobriefing.com/oracle-credit-default-swaps-record-high/",
+   "titel": "Crypto Briefing: Oracle-CDS auf Rekord 384,87 Bp. (04.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Fünfjahres-CDS auf Rekord, Rating S&P BBB−/Moody's Baa2 mit negativem Ausblick.",
+   "gegenargument": "Stand vor den Zahlen; nur als Warnsignal genutzt, Stand danach unbekannt."
+  },
+  {
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2",
+   "titel": "Benzinga: Wetten auf Ramsch-Rating trotz guter Q2-Zahlen (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Moody's bestätigte Baa2 (negativ) im November, S&P BBB−; Polymarket: 5 % Ramsch bis Jahresende, 21 % bis 30.6.2027; Q2 über Erwartung.",
+   "gegenargument": "Wettquoten sind keine Ratingprognose der Agenturen."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/ORCL/short-interest/",
+   "titel": "MarketBeat: Short-Interest Oracle (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "55,3 Mio. Aktien leerverkauft, 2,86 % des Streubesitzes, +7,8 %, 1,3 Tage Eindeckung.",
+   "gegenargument": "Niedriges Niveau; Anstieg kann auch Absicherung von Anleihe-Investoren sein."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/capital-markets/oracle-risks-falling-behind-in-ai-race-as-spending-binge-bites",
+   "titel": "Bloomberg Law: Oracle droht im KI-Rennen zurückzufallen (16.07.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "S&P senkte auf BBB−, Moody's mit negativem Ausblick; 250-Mrd.-$-Ausbau verbrennt Geld.",
+   "gegenargument": "Fünf Monate alt; seither Eigenkapital aufgenommen."
+  },
+  {
+   "url": "https://stockanalysis.com/news/oracle-shares-jump-ai-funding-plan/",
+   "titel": "StockAnalysis: Oracle erklärt Finanzierung des KI-Ausbaus (15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 110 Mrd. $ über Vorauszahlungen, kundeneigene Chips und Lieferantenkredit gedeckt; durchfinanziert bis GJ 2030.",
+   "gegenargument": "Ohne Refinanzierung alter Schulden; Vorauszahlungen teils schon rückzahlbar."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
+   "titel": "24/7 Wall St.: Anleihegläubiger-Klage zum OpenAI-Risiko (03.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Klage wird zugelassen (nur Überschrift; Inhalt jetzt über TIKR geprüft).",
+   "gegenargument": "Durch TIKR ersetzt; nur Warnsignal."
+  }
+ ],
+ "negativ_suche": [
+  "Oracle downgrade OR lawsuit OR \"credit rating\" OR offering OpenAI December 2026",
+  "Oracle Moody's OR S&P rating action after earnings December 2026 affirmed OR downgrade junk",
+  "Oracle Moody's Baa OR \"credit default swap\" OR bonds spread December 2026",
+  "Oracle short interest December 2026 ORCL days to cover"
+ ],
+ "selbstkritik": "Seit der letzten vollen Prüfung gab es keine Oracle-spezifische Firmenmeldung; der Score sinkt nur wegen der neu erkannten Lizenzfrist 17.2. Die stockanalysis-Kennzahlenseite war im Lauf nicht abrufbar (Netto-Schulden/EBITDA, Konsens-EPS fehlen). Rating- und CDS-Stand stammen von vor bzw. kurz nach den Zahlen; ob sich die Spreads seither verengt haben, weiß ich nicht. Szenarien bewusst unverändert gelassen (nur EUR/USD aktualisiert), weil keine neuen Fundamentaldaten vorliegen – Risiko der Verankerung am alten Ergebnis. Dividendentermine nicht erneut geprüft."
+}

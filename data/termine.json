@@ -51,6 +51,16 @@
    "quelle_url": "https://qz.com/weight-loss-drug-prices-ozempic-wegovy-glp1-122126"
   },
   {
+   "datum": "2027-01-02",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "Tesla: Auslieferungszahlen für das 4. Quartal 2026",
+   "symbol": "TSLA",
+   "hinweis": "Voraussichtlich; Tesla hat den Termin nicht bestätigt (Ausweichtermin 4.1.). Analysten (Visible Alpha) erwarten rund 477.000 Fahrzeuge.",
+   "quelle_titel": "Admiral Markets: Tesla Q4 2026 Deliveries – Analysts Expect 477,000",
+   "quelle_url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+  },
+  {
    "datum": "2027-01-05",
    "zeit": "16:00",
    "typ": "Konjunktur",
@@ -224,7 +234,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "27.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "28.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

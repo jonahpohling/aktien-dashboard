@@ -1,0 +1,294 @@
+{
+ "symbol": "CRWD",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: CrowdStrike wächst stark und ist profitabel im Cashflow, kostet nach dem Cyber-Rally im Dezember aber rund das 43-fache seines Jahresumsatzes und das 159-fache des freien Cashflows; der Kurs von 259,64 $ liegt schon beim durchschnittlichen Analystenziel (268 $), und die Zscaler-Übernahme bringt rund 19 % neue Aktien – Einstieg nur nach einem deutlichen Rücksetzer und in Tranchen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "begruendung": "Schluss 24.12.: 259,64 $, 35,1 % über der steigenden 200-Tage-Linie (192,21 $; eigene 40-Wochen-Näherung 185,01 $, +7,9 % Steigung) und 8,6 % über der 50-Tage-Linie (238,98 $); Golden Cross intakt, seit 14.12. höhere Tagestiefs (227,34 → 253,46 $). Abzüge: Kurs weit von der 200-Tage-Linie entfernt (überdehnt), keine höheren Wochentiefs (227,39 → 216,90 $), 3-Monats-Rückstand von 13,6 Prozentpunkten zum Cyber-Sektor im Dashboard, Volatilität 67,4 % p. a. über dem Jahresmittel (62,5 %), Widerstände bei 271,62 / 275,04 / 278,86 / 286,99 $ direkt über dem Kurs.",
+   "quellen": [
+    "https://www.benzinga.com/node/64428055",
+    "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "begruendung": "Börsenwert 267,6 Mrd. $ (Dashboard) minus rund 4,5 Mrd. $ Nettoliquidität bei 6,08 Mrd. $ erwartetem Jahresumsatz (Guidance GJ27): EV/Umsatz rund 43 (eigene Rechnung), Forward-KGV 168 (Dashboard), laut 24/7 Wall St. 158-fach auf das GJ28-EPS und Kurs/freier Cashflow 159 (Zscaler 52, Palo Alto 93). Rule of 40 stark (28 % Wachstum + 30 % FCF-Marge = 58), rechtfertigt aber kaum das Doppelte der Peers. Durchschnittliches Analystenziel 268,31 $ (Benzinga 24.12., 50 Analysten, Spanne 174–350 $) – nur 3 % über dem Kurs. Kurs liegt praktisch auf meinem Base-Wert (267 $, Schätzung).",
+   "quellen": [
+    "https://www.benzinga.com/node/64428055",
+    "https://247wallst.com/investing/2026/12/21/this-companys-growth-story-could-be-just-getting-started/",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 GJ27 (bis 31.10.): Umsatz 1,58 Mrd. $ (+28 %), ARR 6,26 Mrd. $ (+27 %), Rekord-Netto-Neu-ARR 419 Mio. $, freier Cashflow 474 Mio. $ (30 % Marge), Nettoliquidität rund 4,5 Mrd. $ (stockanalysis, Stand 6.12.). Abzüge: GAAP-Marge nur 1,7 % (Dashboard) gegenüber bereinigt deutlich höher (hohe aktienbasierte Vergütung), Aktienanzahl +3,8 % zum Vorjahr, Deal bringt 1,135 CRWD-Aktien je Zscaler-Aktie (Zscaler-Aktionäre halten danach 15,9 %, also ~19 % mehr Aktien), Zscaler-Wandelanleihe 2028 wird in CRWD-Aktien wandelbar, und es ist das größte Integrationsprojekt der Firmengeschichte.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm",
+    "https://stockanalysis.com/stocks/crwd/statistics"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Positiv: Ziele weiter angehoben – Jefferies 300 $ (11.12.), Stifel 275 $ (16.12.), Wells Fargo 280 $ (18.12.); Dan Ives nennt CrowdStrike Top-Tech-Wert 2027 (24.12.); EPS-Guidance GJ27 auf 1,28 $ angehoben, Netto-Neu-ARR-Wachstum GJ28 ≥ 20 % ohne Zscaler erwartet. Negativ: Michael Burry meldete am 8.12. eine Short-Position (Größe unbekannt), CEO Kurtz verkaufte am 3.12. Aktien für 5 Mio. $ (Stand der vorigen Prüfung, nicht neu geprüft). Kursziele folgen dem Kurs: Der Konsens (268 $) liegt kaum über dem Kurs. Short-Quote 2,2 % (stockanalysis, Stichtag unklar).",
+   "quellen": [
+    "https://www.benzinga.com/node/64428055",
+    "https://247wallst.com/investing/2026/12/21/this-companys-growth-story-could-be-just-getting-started/",
+    "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Kurzfristiger Rückenwind: Microsoft zieht seine Post-Quanten-Umstellung von 2029 auf Ende 2027 vor (18.12., CRWD +5,8 %, alle Cyber-Werte +4,6 bis +6,1 %), Angriffswelle auf Microsoft-IIS-Server, Rotation aus KI-Hardware in Software nach den Micron-Zahlen (Benzinga 18.12.). Aber der Sektor ist überfüllt: Palo Alto +162 %, Okta +148 %, Fortinet +138 % in einem Jahr (Trefis); laut Trefis lagen nach 5-%-Sprüngen, die auf einen Jahresanstieg von über 80 % folgten, 15 von 24 Fällen drei Monate später tiefer (Median −4 %, Zwischentief im Median −13 %). Zinsen hoch (Fed-Erhöhung 9.12., 10-j. Rendite ~5 %), Burry wettet gegen genau diese Story. Dollar-Risiko für Euro-Anleger (Euro +10 % ≈ −9 % in EUR).",
+   "quellen": [
+    "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21",
+    "https://www.benzinga.com/node/64299934",
+    "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten 5 Handelstagen; Q4-Zahlen voraussichtlich Anfang März 2027 (Schätzung nach Vorjahresmuster). S-4 für den Zscaler-Deal laut TIKR (25.12.) noch nicht wirksam, Abstimmungstermin daher offen; Abschluss im zweiten Halbjahr GJ28, äußerstes Datum 23.11.2027 (verlängerbar bis 23.2.2028 bei Kartellfragen); Zscaler zahlt 1,4 Mrd. $ Abbruchgebühr nur in bestimmten Fällen. Microsoft-Roadmap zur Post-Quanten-Umstellung Ende Januar erwartet – Enttäuschungsrisiko für den Sektor.",
+   "quellen": [
+    "https://www.tikr.com/blog/zscaler-is-up-31-in-2026-crowdstrikes-129-gain-now-decides-the-rest",
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm",
+    "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Deal- und Quartalszahlen aus 8-K/425 (Tier 1). Kursziele, Konsens, Bewertungsrelationen und Kursbegründungen nur Tier 3 (Benzinga, teils KI-erstellt; 24/7 Wall St. mit inneren Widersprüchen, z. B. „+12,39 %“ am 18.12. gegenüber tatsächlich +5,8 %); Bilanz-, Short- und Insiderdaten Stand 6.12. Webnews-Artikel zur Microsoft-Frist (theinference.org) und zum Fortinet-Rally (openingbelldailynews) nicht abrufbar. 4:1-Split 2026, Kennzahlen splitbereinigt. 65 Tageskurse.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "CrowdStrike hat mit dem Falcon-Agenten einen breiten Burggraben aus Wechselkosten und Datenvorteil; Zscaler bringt das fehlende Netzwerk-/Zero-Trust-Standbein, rund 4 Mrd. $ ARR und etwa 8.000 Kunden, die CrowdStrike noch nicht hat. Der Plattform-Trend spricht dafür, Palo Alto und Microsoft greifen aber denselben Markt an. Risiko: Ein fehlerhaftes Update könnte künftig Endgerät und Netzwerkzugang gleichzeitig treffen (vgl. Ausfall Juli 2024); das Management hat noch nie eine Übernahme dieser Größe integriert.",
+ "pre_mortem": [
+  "Netto-Neu-ARR enttäuscht bei den Q4-Zahlen (Anfang März), der Markt zieht das Multiple von ~43-fachem auf ~12-fachen Umsatz zusammen wie bei anderen Software-Werten nach Wachstumsdellen",
+  "Das Post-Quanten-Rally verpufft (Muster laut Trefis: nach Sprüngen auf überhitzte Kurse meist tiefer nach 3 Monaten), Gewinnmitnahmen im ganzen Cyber-Sektor bei 5 % Anleiherendite",
+  "Integration Zscaler stockt (Kartellauflagen EU/UK, Abwanderung zu Palo Alto), das 1-Mrd.-$-Synergieziel wird angezweifelt"
+ ],
+ "bull_bedingungen": [
+  "Netto-Neu-ARR-Wachstum bleibt bei ~45 % und der Ausblick für GJ28 übertrifft den Konsens",
+  "Kartellfreigaben ohne harte Auflagen bis Mitte 2027",
+  "Bewertungsmultiple bleibt trotz langsameren Gesamtwachstums der kombinierten Firma auf heutigem Niveau"
+ ],
+ "gegenthese": "Bei rund 43-fachem Umsatz und 159-fachem freien Cashflow ist ein perfekter Verlauf schon bezahlt; die kombinierte Firma wächst langsamer als CrowdStrike allein und ist zwei Jahre mit Integration beschäftigt. Der Dezember-Anstieg hängt an einer Branchen-Story (Post-Quanten), deren Pops historisch oft verpuffen, und die Analystenziele liegen im Schnitt kaum über dem Kurs.",
+ "kill_kriterien": [
+  "Schlusskurs unter 238 $ (50-Tage-Linie) und danach unter 206,74 $ (Wochentief vom 11.09.) – Aufwärtsstruktur gebrochen",
+  "Senkung des Netto-Neu-ARR- oder Umsatzausblicks bei den Q4-Zahlen (voraussichtlich Anfang März 2027)",
+  "Vertiefte Kartellprüfung in EU oder UK mit Auflagen, die die Bündelung in Falcon Flex einschränken, oder Abbruch des Deals",
+  "Neuer großflächiger Ausfall durch ein fehlerhaftes Update"
+ ],
+ "bias_check": "Hohe Recency-Gefahr: +117 % in einem Jahr, +7,7 % seit der letzten vollen Prüfung, Branchenrally mit Schlagzeilen wie „Fortinet +40 % im Dezember“ und neuen Top-Pick-Listen. Kurszielanhebungen folgen dem Kurs und sind kein unabhängiger Beleg. Burrys Short wird nur als Warnsignal gewertet – eigenes Interesse, frühere Shorts oft daneben.",
+ "dividende": null,
+ "tipp_pruefung": null,
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "naechstes_ereignis": {
+  "datum": "2027-03-02",
+  "typ": "Quartalszahlen",
+  "titel": "CrowdStrike: Q4-Zahlen GJ2027 – Termin geschätzt (Vorjahresmuster Anfang März)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 115,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 12.4,
+    "multiple": "EV/Umsatz 11",
+    "netto_cash_mrd": 6,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % Aktien durch Deal (1,135 CRWD je ZS-Aktie, Altaktionäre 84,1 %), dazu ~3 % Vergütung",
+    "rechnung": "12,4 × 11 = 136,4 + 6 = 142,4 Mrd. $ ÷ 1,23 Mrd. Aktien ≈ 116 → 115 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstumsdelle bei den Q4-Zahlen plus Integrationssorgen: Multiple fällt auf Niveau reifer Sicherheitsanbieter.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 44,
+   "kursziel": 267,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 13.1,
+    "multiple": "EV/Umsatz 24,5",
+    "netto_cash_mrd": 7,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % durch Deal eingerechnet",
+    "rechnung": "13,1 × 24,5 = 321 + 7 = 328 Mrd. $ ÷ 1,23 ≈ 267 $",
+    "hinweis": "CRWD ~9,0 + ZS ~4,1 Mrd. $ Umsatz der nächsten 12 Monate Ende 2027 (Schätzung)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum wie angekündigt, Deal kommt durch, Multiple sinkt mit dem langsameren Gesamtwachstum.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 400,
+   "annahmen": {
+    "umsatz_ntm_kombiniert_mrd_dez2027": 13.8,
+    "multiple": "EV/Umsatz 35",
+    "netto_cash_mrd": 8,
+    "aktien_mrd_nach_deal": 1.23,
+    "verwaesserung": "+19 % durch Deal eingerechnet",
+    "rechnung": "13,8 × 35 = 483 + 8 = 491 Mrd. $ ÷ 1,23 ≈ 399 → 400 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Post-Quanten- und KI-Sicherheitswelle hält an (Microsoft-Frist Ende 2027), Synergien zeigen sich früh, Multiple bleibt auf heutigem Niveau.",
+   "schaetzung": true
+  }
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm",
+   "titel": "8-K: CrowdStrike übernimmt Zscaler für 43,9 Mrd. $ in Aktien (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "1,135 CRWD-Aktien je Zscaler-Aktie, Altaktionäre halten danach 84,1 %, Abschluss im zweiten Halbjahr GJ28, Synergieziele 1 Mrd. $ Umsatz und 500 Mio. $ Kosten.",
+   "gegenargument": "Synergieziele sind Unternehmensaussagen; Kartellrisiko nicht beziffert."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
+   "titel": "8-K: Q3 GJ27 – Umsatz +28 %, Rekord-Netto-Neu-ARR (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 1,58 Mrd. $, ARR 6,26 Mrd. $, FCF-Marge 30 %, Jahresausblick Umsatz 6,08 Mrd. $.",
+   "gegenargument": "GAAP-Gewinn fast null; bereinigte Zahlen klammern hohe Aktienvergütung aus."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm",
+   "titel": "Zscaler 8-K/425: Fusionsvertrag mit CrowdStrike (23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Tauschverhältnis 1,135, 1,4 Mrd. $ Abbruchgebühr, 34 % der ZS-Stimmen zugesagt, äußerstes Datum 23.11.2027 (bis 23.2.2028 verlängerbar), S-4 noch einzureichen.",
+   "gegenargument": "Vertragstext sagt nichts über Synergien oder Kartellchancen."
+  },
+  {
+   "url": "https://www.benzinga.com/node/64428055",
+   "titel": "Benzinga: Ives-Top-Pick, Zielanhebungen, Konsens 268 $ (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo 280 $ (18.12.), Stifel 275 $ (16.12.), Jefferies 300 $ (11.12.); Konsens Kaufen, Ziel 268,31 $ (174–350 $).",
+   "gegenargument": "Konsensziel nur 3 % über Kurs – Anhebungen folgen dem Kursanstieg."
+  },
+  {
+   "url": "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21",
+   "titel": "Trefis: CrowdStrike +6 % nach Verdopplung – Pops verpuffen oft (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Sprung am 18.12. folgte Microsofts vorgezogener Post-Quanten-Frist; nach überhitzten Sprüngen waren 15 von 24 Fällen 3 Monate später tiefer.",
+   "gegenargument": "Kleine Stichprobe; CrowdStrikes eigene 8 Fälle lagen nur 3-mal tiefer."
+  },
+  {
+   "url": "https://www.benzinga.com/node/64299934",
+   "titel": "Benzinga: CrowdStrike +8 % intraday am 18.12.2026",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Rotation aus KI-Hardware nach Micron-Zahlen, IIS-Angriffswelle, FBI-Warnung als Treiber.",
+   "gegenargument": "Teils KI-erstellt, Begründungen ohne Beleg; nicht positiv gewertet."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/21/this-companys-growth-story-could-be-just-getting-started/",
+   "titel": "24/7 Wall St.: CrowdStrike-Wachstumsstory (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs/FCF 159 (Zscaler 52, Palo Alto 93), 158-fach GJ28-EPS; EPS-Guidance GJ27 1,28 $.",
+   "gegenargument": "Interne Widersprüche (+12,39 % statt +5,8 %); nur Bewertungsrelationen als Warnsignal genutzt."
+  },
+  {
+   "url": "https://www.tikr.com/blog/zscaler-is-up-31-in-2026-crowdstrikes-129-gain-now-decides-the-rest",
+   "titel": "TIKR: Zscaler +31 %, CrowdStrike +129 % – Deal-Spread (25.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Angebot entspricht ~295 $ je ZS-Aktie, ZS 289,42 $ (1,8 % Abschlag) – der Markt erwartet den Abschluss; S-4 noch nicht wirksam.",
+   "gegenargument": "Geringer Spread kann sich bei Kartellproblemen schnell ausweiten."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+   "titel": "Stocktwits: Michael Burry shortet CrowdStrike und Palo Alto (8.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Burry hält die Post-Quanten-Story für eine bullishe Erzählung, die die Bewertung nicht trägt, und meldet Short-Positionen.",
+   "gegenargument": "Leerverkäufer mit eigenem Interesse, Größe und Instrument unbekannt; nur als Warnsignal gewertet."
+  },
+  {
+   "url": "https://www.crowdstrike.com/en-us/legal/crowdstrike-zscaler-transaction/",
+   "titel": "CrowdStrike: Transaktionsseite zum Zscaler-Deal (Stand 16.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "S-4 ist angekündigt, aber noch nicht verlinkt; nur 10-Qs, Proxys und 10-K aufgeführt.",
+   "gegenargument": "Seite kann der EDGAR-Einreichung hinterherhinken."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/crwd/statistics",
+   "titel": "stockanalysis: Kennzahlen CRWD (Stand 6.12.2026, aus voriger Prüfung)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "1,03 Mrd. Aktien (+3,8 %), Nettoliquidität 4,5 Mrd. $, Short-Quote 2,2 %.",
+   "gegenargument": "Heute nicht abrufbar, Stichtag der Short-Daten unklar."
+  }
+ ],
+ "negativ_suche": [
+  "CrowdStrike downgrade OR \"short seller\" OR lawsuit OR insider selling December 2026",
+  "CrowdStrike short interest December 2026 Burry put position cybersecurity valuation bubble",
+  "CrowdStrike Zscaler S-4 registration statement filed SEC"
+ ],
+ "selbstkritik": "Seit 18.12. keine Firmenmeldung von CrowdStrike selbst; der Anstieg (+7,7 % auf 259,64 $) kommt aus einer Branchenbewegung (Microsoft-Frist, Rotation aus KI-Hardware). Die zwei Webnews-Artikel (theinference.org, openingbelldailynews) waren nicht abrufbar, die Microsoft-Meldung kenne ich nur aus Trefis. Insider- und Short-Daten sind vom 6.12. und nicht neu geprüft; S-4-Status nur indirekt (TIKR) – auf EDGAR nicht direkt geprüft. Szenarien unverändert gegenüber der vorigen Prüfung (Bewertung fußt auf eigener Schätzung des kombinierten Umsatzes), nur Gewichte leicht Richtung Bull verschoben wegen weiter steigender Kursziele."
+}

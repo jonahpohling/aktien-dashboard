@@ -17,7 +17,7 @@
    "margin": 62.54,
    "eps": 9.31,
    "high52": 243.37,
-   "low52": 119.22,
+   "low52": 118.25,
    "quelle": "https://stockanalysis.com/stocks/nvda/statistics/"
   },
   {
@@ -89,15 +89,15 @@
    "price": 348.11,
    "datum": "2026-12-24",
    "chg_1y": 17.23,
-   "pe": 23.57,
-   "fpe": 16.69,
+   "pe": 23.61,
+   "fpe": 16.74,
    "ma200": 401.92,
-   "mcap_mrd": 1660.0,
+   "mcap_mrd": 1670.0,
    "rev_growth": 36.17,
    "margin": 51.12,
-   "eps": 14.77,
+   "eps": 14.74,
    "high52": 487.47,
-   "low52": 281.75,
+   "low52": 296.23,
    "quelle": "https://stockanalysis.com/stocks/tsm/statistics/"
   },
   {
@@ -157,7 +157,7 @@
    "margin": 50.03,
    "eps": 19.12,
    "high52": 408.61,
-   "low52": 262.07,
+   "low52": 259.0,
    "quelle": "https://stockanalysis.com/stocks/googl/statistics/"
   },
   {
@@ -237,7 +237,7 @@
    "margin": 37.12,
    "eps": 17.29,
    "high52": 320.95,
-   "low52": 136.71,
+   "low52": 134.55,
    "quelle": "https://stockanalysis.com/stocks/fslr/statistics/"
   },
   {
@@ -277,7 +277,7 @@
    "margin": 23.54,
    "eps": 38.26,
    "high52": 1195.94,
-   "low52": 613.09,
+   "low52": 617.11,
    "quelle": "https://stockanalysis.com/stocks/gev/statistics/"
   },
   {
@@ -296,7 +296,7 @@
    "rev_growth": 37.88,
    "margin": 12.76,
    "eps": 12.65,
-   "high52": 380.78,
+   "high52": 378.5,
    "low52": 225.43,
    "quelle": "https://stockanalysis.com/stocks/ceg/statistics/"
   },
@@ -436,7 +436,7 @@
    "rev_growth": 30.29,
    "margin": 3.65,
    "eps": 0.57,
-   "high52": 503.5,
+   "high52": 506.91,
    "low52": 139.57,
    "quelle": "https://stockanalysis.com/stocks/panw/statistics/"
   },
@@ -456,7 +456,7 @@
    "rev_growth": 20.23,
    "margin": 28.96,
    "eps": 3.06,
-   "high52": 202.14,
+   "high52": 204.5,
    "low52": 73.55,
    "quelle": "https://stockanalysis.com/stocks/ftnt/statistics/"
   },
@@ -476,7 +476,7 @@
    "rev_growth": 35.73,
    "margin": -8.75,
    "eps": -0.68,
-   "high52": 398.0,
+   "high52": 400.31,
    "low52": 158.83,
    "quelle": "https://stockanalysis.com/stocks/net/statistics/"
   },
@@ -496,7 +496,7 @@
    "rev_growth": 20.8,
    "margin": -27.77,
    "eps": -0.94,
-   "high52": 34.72,
+   "high52": 35.01,
    "low52": 11.81,
    "quelle": "https://stockanalysis.com/stocks/s/statistics/"
   },
@@ -516,8 +516,8 @@
    "rev_growth": 7.86,
    "margin": 8.23,
    "eps": 28.16,
-   "high52": 692,
-   "low52": 464.88,
+   "high52": 692.0,
+   "low52": 476.54,
    "quelle": "https://stockanalysis.com/stocks/lmt/statistics/"
   },
   {
@@ -657,7 +657,7 @@
    "margin": -7.63,
    "eps": -0.22,
    "high52": 76.8,
-   "low52": 31.9,
+   "low52": 31.63,
    "quelle": "https://stockanalysis.com/stocks/mp/statistics/"
   },
   {
@@ -737,7 +737,7 @@
    "margin": 16.77,
    "eps": 3.41,
    "high52": 345.6,
-   "low52": 69.2,
+   "low52": 66.59,
    "quelle": "https://stockanalysis.com/stocks/leu/statistics/"
   },
   {
@@ -856,8 +856,8 @@
    "rev_growth": 332.88,
    "margin": 69.31,
    "eps": 110.85,
-   "high52": 1255,
-   "low52": 245,
+   "high52": 1255.0,
+   "low52": 277.25,
    "quelle": "https://stockanalysis.com/stocks/mu/statistics/"
   },
   {
@@ -870,14 +870,14 @@
    "datum": "2026-12-24",
    "chg_1y": 26.62,
    "pe": 35.91,
-   "fpe": 22.2,
+   "fpe": 22.21,
    "ma200": 1591.43,
    "mcap_mrd": 518.72,
    "rev_growth": 22.54,
    "margin": 34.14,
-   "eps": 37.45,
+   "eps": 37.44,
    "high52": 1999.96,
-   "low52": 1035.15,
+   "low52": 1057.44,
    "quelle": "https://stockanalysis.com/stocks/asml/statistics/"
   },
   {
@@ -936,7 +936,7 @@
    "rev_growth": 12.09,
    "margin": 27.37,
    "eps": 18.27,
-   "high52": 359.67,
+   "high52": 356.68,
    "low52": 190.12,
    "quelle": "https://stockanalysis.com/stocks/adbe/statistics/"
   },
@@ -972,12 +972,12 @@
    "pe": null,
    "fpe": null,
    "ma200": 32.49,
-   "mcap_mrd": 24.58,
+   "mcap_mrd": 23.26,
    "rev_growth": 3.86,
    "margin": -4.19,
    "eps": -0.4,
    "high52": 38.12,
-   "low52": 26.3,
+   "low52": 26.71,
    "quelle": "https://stockanalysis.com/stocks/bep/statistics/"
   },
   {
@@ -1037,7 +1037,7 @@
    "margin": 3.64,
    "eps": 0.99,
    "high52": 156.92,
-   "low52": 98.86,
+   "low52": 104.43,
    "quelle": "https://stockanalysis.com/stocks/mrk/statistics/"
   },
   {
@@ -1050,7 +1050,7 @@
    "datum": "2026-12-24",
    "chg_1y": 25.58,
    "pe": 38.39,
-   "fpe": 27.02,
+   "fpe": 27.12,
    "ma200": 579.21,
    "mcap_mrd": 269.84,
    "rev_growth": 8.27,
@@ -1116,7 +1116,7 @@
    "rev_growth": 2.7,
    "margin": 31.74,
    "eps": 8.35,
-   "high52": 199.9,
+   "high52": 195.41,
    "low52": 112.23,
    "quelle": "https://stockanalysis.com/stocks/chkp/statistics/"
   },
@@ -1237,7 +1237,7 @@
    "margin": 3.93,
    "eps": 1.67,
    "high52": 108.8,
-   "low52": 63.15,
+   "low52": 65.4,
    "quelle": "https://stockanalysis.com/quote/etr/TKMS/statistics/"
   },
   {
@@ -1269,13 +1269,13 @@
    "price": 178.47,
    "datum": "2026-12-24",
    "chg_1y": -2.48,
-   "pe": 26.21,
+   "pe": 26.23,
    "fpe": 16.05,
    "ma200": 177.7,
    "mcap_mrd": 276.26,
    "rev_growth": 7.32,
    "margin": 17.68,
-   "eps": 6.81,
+   "eps": 6.8,
    "high52": 212.71,
    "low52": 153.41,
    "quelle": "https://stockanalysis.com/stocks/azn/statistics/"
@@ -1289,15 +1289,15 @@
    "price": 152.55,
    "datum": "2026-12-24",
    "chg_1y": 9.65,
-   "pe": 30.12,
+   "pe": 30.18,
    "fpe": 15.43,
    "ma200": 151.44,
    "mcap_mrd": 285.06,
    "rev_growth": 1.76,
    "margin": 17.49,
-   "eps": 5.07,
+   "eps": 5.05,
    "high52": 170.46,
-   "low52": 134.82,
+   "low52": 135.55,
    "quelle": "https://stockanalysis.com/stocks/nvs/statistics/"
   },
   {
@@ -1337,7 +1337,7 @@
    "margin": 24.14,
    "eps": 17.26,
    "high52": 488.53,
-   "low52": 312.39,
+   "low52": 318.21,
    "quelle": "https://stockanalysis.com/stocks/amgn/statistics/"
   },
   {
@@ -1397,7 +1397,7 @@
    "margin": 18.47,
    "eps": 4.51,
    "high52": 68.64,
-   "low52": 50.44,
+   "low52": 52.06,
    "quelle": "https://stockanalysis.com/stocks/bmy/statistics/"
   },
   {
@@ -1497,7 +1497,7 @@
    "margin": -169.76,
    "eps": -4.5,
    "high52": 140.8,
-   "low52": 38.36,
+   "low52": 42.06,
    "quelle": "https://stockanalysis.com/stocks/hut/statistics/"
   },
   {
@@ -1536,7 +1536,7 @@
    "rev_growth": -45.33,
    "margin": null,
    "eps": -0.43,
-   "high52": 32.39,
+   "high52": 32.16,
    "low52": 6.08,
    "quelle": "https://stockanalysis.com/stocks/qbts/statistics/"
   },
@@ -1597,7 +1597,7 @@
    "margin": -194.33,
    "eps": -3.88,
    "high52": 70.71,
-   "low52": 11.34,
+   "low52": 11.07,
    "quelle": "https://stockanalysis.com/stocks/iren/statistics/"
   },
   {
@@ -1637,7 +1637,7 @@
    "margin": 21.14,
    "eps": 12.52,
    "high52": 483.3,
-   "low52": 252.04,
+   "low52": 254.21,
    "quelle": "https://stockanalysis.com/stocks/ffiv/statistics/"
   },
   {
@@ -1676,7 +1676,7 @@
    "rev_growth": 8.3,
    "margin": 3.11,
    "eps": 0.91,
-   "high52": 498.83,
+   "high52": 490.9,
    "low52": 297.38,
    "quelle": "https://stockanalysis.com/stocks/tsla/statistics/"
   },
@@ -1757,7 +1757,7 @@
    "margin": 27.46,
    "eps": 8.71,
    "high52": 487.91,
-   "low52": 189.27,
+   "low52": 190.91,
    "quelle": "https://stockanalysis.com/stocks/ter/statistics/"
   },
   {
@@ -1817,7 +1817,7 @@
    "margin": 21.5,
    "eps": 1.43,
    "high52": 72.88,
-   "low52": 35.85,
+   "low52": 35.93,
    "quelle": "https://stockanalysis.com/stocks/cgnx/statistics/"
   },
   {
@@ -1876,7 +1876,7 @@
    "rev_growth": 17.47,
    "margin": -32.6,
    "eps": -2.02,
-   "high52": 37.12,
+   "high52": 35.4,
    "low52": 16.67,
    "quelle": "https://stockanalysis.com/stocks/prct/statistics/"
   },
@@ -1937,7 +1937,7 @@
    "margin": null,
    "eps": -2.14,
    "high52": 133.86,
-   "low52": 22.5,
+   "low52": 21.74,
    "quelle": "https://stockanalysis.com/stocks/asts/statistics/"
   },
   {
@@ -1997,7 +1997,7 @@
    "margin": -2.07,
    "eps": -0.71,
    "high52": 93.03,
-   "low52": 32.06,
+   "low52": 33.72,
    "quelle": "https://stockanalysis.com/stocks/vsat/statistics/"
   },
   {
@@ -2104,7 +2104,7 @@
  "meta": [
   {
    "label": "Gesammelt",
-   "value": "27.12.2026, 06:10 (Berlin), per Websuche"
+   "value": "28.12.2026, 06:09 (Berlin), per Websuche"
   },
   {
    "label": "Quelle",

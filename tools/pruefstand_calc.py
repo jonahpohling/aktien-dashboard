@@ -490,11 +490,16 @@ def hysterese(neu, alt, urteil_neu, urteil_alt, heute, hist):
             hist.append({"datum": heute.isoformat(), "alt": {}, "neu": _kern(neu), "grund": "Erstes Limit"})
         return neu
     if urteil_neu == urteil_alt:
+        # Hysterese in der Börsenwährung entscheiden; der Euro-Wert folgt immer dem Börsenwert,
+        # damit USD- und EUR-Limit nie auseinanderlaufen (Fehler bis 27.12.2026: getrennte Prüfung).
+        usd = (neu.get("waehrung") or "USD") == "USD"
         for k in ("kauflimit", "tranche_2", "tp1", "tp2", "invalidierung"):
-            for c in ("_usd", "_eur"):
-                a, n = alt.get(k + c), neu.get(k + c)
-                if a and n and abs(n / a - 1) <= HYSTERESE:
-                    neu[k + c] = a
+            c = "_usd" if usd else "_eur"
+            a, n = alt.get(k + c), neu.get(k + c)
+            if a and n and abs(n / a - 1) <= HYSTERESE:
+                neu[k + c] = a
+                if usd and alt.get(k + "_eur") is not None:
+                    neu[k + "_eur"] = alt[k + "_eur"]
     if _kern(neu) != _kern(alt):
         hist.append({"datum": heute.isoformat(), "alt": _kern(alt), "neu": _kern(neu),
                      "grund": "Urteil geändert" if urteil_neu != urteil_alt else "Limit um mehr als 2 % verschoben"})

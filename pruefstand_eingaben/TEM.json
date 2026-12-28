@@ -1,0 +1,331 @@
+{
+ "symbol": "TEM",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Jetzt nicht kaufen: Tempus wächst gut 20 %, aber nach dem Sprung auf 66,57 $ (ohne eigene Firmennachricht) ist die Aktie gemessen an Verlusten, neuen Schulden und den neuen Aktien für Personalis zu teuer – und der Chef verkauft weiter.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 24.12.: 66,57 $, 14 % über der kaum steigenden 200-Tage-Linie (58,37 $, Steigung +0,5 %), knapp über der 50-Tage-Linie (66,25 $). Vom 15.12. (54,91 $) bis 21.12. (71,22 $) +30 %, seither drei Verlusttage. Keine höheren Tiefs (Tagestiefs 54,74 → 61,42 → 54,55 $; Wochentief 54,04 $ am 20.11. unter dem vom 16.10.). 3 Monate −21,7 %, 26,6 Prozentpunkte schwächer als der Sektor. Schwankung 89 % p. a., über dem Jahresmittel (84 %). Widerstände 70,33–72,69 $, Unterstützungen 64,72 und 58,37 $.",
+   "quellen": [
+    "https://www.gurufocus.com/news/9266051/tem-stock-jumps-7-as-tempus-ai-rallies-30-in-five-days"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 5,
+   "begruendung": "Rund 197–203 Mio. Aktien (182,4 Mio. laut 10-Q plus geschätzt 14–21 Mio. für Personalis; genaue Zahl nicht gefunden) × 66,57 $ ≈ 13,1–13,5 Mrd. $ Börsenwert, plus geschätzt rund 1,2 Mrd. $ Nettoschulden → Unternehmenswert ~14,5 Mrd. $, etwa das 7-Fache des geschätzten Umsatzes 2027 (~2,05 Mrd. $, Schätzung). Bereinigtes EBITDA 2026 nur ~65 Mio. $ (Prognose); Personalis verliert Geld, laut Management Kostendeckung je Test frühestens Mitte 2027. Für 20–25 % Wachstum teuer; heute ist mehr als das Base-Szenario eingepreist.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442624/tem-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm",
+    "https://www.techi.com/tempus-ai-personalis-cash-election-ares-loan/",
+    "https://www.trefis.com/stock/tem/articles/634018/what-are-tempus-ai-stock-bulls-missing/2026-12-11"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 6,
+   "begruendung": "Q3 2026: Umsatz 411,5 Mio. $ (+23 %), Daten +33 %, Bruttomarge 64,8 %, bereinigtes EBITDA 25,6 Mio. $, Nettoverlust 14,9 Mio. $. Bilanz 30.9.: 854 Mio. $ Cash und Wertpapiere; Wandelanleihen 460 Mio. $ (2032) und 750 Mio. $ (2030) plus 176 Mio. $ Wandeldarlehen. Für Personalis: rund 600 Mio. $ bar (34 % der Personalis-Aktien zu 16,25 $), dazu neuer Ares-Kredit 385 Mio. $ zu SOFR + 5,5 % (~9,4 %, ~36 Mio. $ Zinsen p. a.) plus 115 Mio. $ Rahmen; Laufzeit verkürzt sich auf 91 Tage vor Fälligkeit der 2030er-Anleihe. Free Cashflow (12 Monate) −137 Mio. $; Aktienvergütung ~14 % vom Umsatz. Cash-Reichweite (geschätzt ~0,6–0,7 Mrd. $ Cash nach Abschluss ÷ ~0,15 Mrd. $ Burn) deutlich über 12 Monate → kein K.-o., aber Verwässerung durch Übernahme und Vergütung real.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442624/tem-20260930.htm",
+    "https://www.techi.com/tempus-ai-personalis-cash-election-ares-loan/",
+    "https://www.morningstar.com/news/business-wire/20261130941224/tempus-completes-acquisition-of-personalis",
+    "https://stockanalysis.com/stocks/tem/statistics/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Kursziele gemischt: Stifel Kauf mit 80 $ (1.12.), Cantor 92 $ bestätigt (14.12.), Wells Fargo Equal Weight 64 $ (9.12.), Bank of America senkte am 16.12. von 90 auf 63 $ (nur Tier 4 belegt). Konsens laut MarketBeat 11 Kauf / 7 Halten, Ø 80 $. CEO Lefkofsky verkaufte laut Bericht am 17.12. weitere 200.000 Aktien zu ~64,66 $ (Form 4 nicht selbst gesehen); Insider verkauften in 12 Monaten ~199 Mio. $ und kauften nichts. Short-Quote ~19,5 % des Streubesitzes (stockanalysis, Stand ~22.11.). Neue Firmenmeldung: Datenprodukt Arc (8.12.), ohne Finanzzahlen. Der Anstieg 16.–21.12. folgte Modernas Impfstoffdaten und einer Branchenbewegung (Natera, Guardant, Illumina +2–4 %), nicht eigenen Zahlen.",
+   "quellen": [
+    "https://www.kalkine.com/news/healthcare/why-is-tempus-ai-nasdaqtem-up-1222-thursday-with-no-new-company-announcement",
+    "https://www.marketbeat.com/instant-alerts/price-tempus-ai-nasdaq-tem-stock-jumps-58-time-to-buy-2026-12-21/",
+    "https://www.gurufocus.com/news/9266051/tem-stock-jumps-7-as-tempus-ai-rallies-30-in-five-days",
+    "https://fourweekmba.com/ai-tempus-ai-ceo-lefkofsky-filings-show-173m-of-tem-sales/",
+    "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-16/",
+    "https://finviz.com/news/431164/tempus-launches-comprehensive-oncology-data-offering-with-ai-predictions-to-enhance-drug-development-decisions",
+    "https://stockanalysis.com/stocks/tem/statistics/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Verlustbringender Wachstumswert mit variabel verzinstem Kredit: zinsempfindlich. Diagnostik-Aktien liefen zuletzt gemeinsam (Branchenbewegung am 21.12.) – Stimmungsrisiko in beide Richtungen. Testerstattung hängt an US-Gesundheitspolitik (Medicare). Dollar-Risiko: Euro +10 % kostet einen Euro-Anleger rund 9 % Rendite.",
+   "quellen": [
+    "https://www.gurufocus.com/news/9266051/tem-stock-jumps-7-as-tempus-ai-rallies-30-in-five-days",
+    "https://www.trefis.com/stock/tem/articles/634018/what-are-tempus-ai-stock-bulls-missing/2026-12-11"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Tempus veröffentlichte vorläufige Jahreszahlen im Vorjahr am 11.1. (vor der J.P.-Morgan-Gesundheitskonferenz); ähnlich ist ein vorläufiger Ausblick um den 11.1.2027 zu erwarten (Schätzung, ~10 Handelstage). Endgültige Q4-Zahlen und Ausblick 2027 um den 23.2.2027 (geschätzt), erstmals mit Personalis-Verlusten. Hohe Ereignisschwankung: −12 % am 10.12., +12 % am 17.12., +7 % am 21.12.",
+   "quellen": [
+    "https://businesswire.com/news/home/20260111442047/en/Tempus-Announces-Preliminary-Fourth-Quarter-and-Full-Year-2025-Results",
+    "https://www.kalkine.com/news/healthcare/why-is-tempus-ai-nasdaqtem-up-1222-thursday-with-no-new-company-announcement"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Quartalszahlen, Bilanz und Wandelanleihen aus SEC-Dokumenten (Tier 1); Personalis-Barzahlung und Kreditbedingungen über eine Auswertung der 8-K (Tier 3). Analystenziele und Insiderverkauf vom 17.12. nur über Tier-3/4-Seiten; EDGAR war in diesem Lauf nicht abrufbar. Lücken: exakte Aktienzahl und Cash nach dem Personalis-Abschluss (Spanne 14–21 Mio. neue Aktien), Konsens Umsatz/EPS 2027, aktuelle Short-Quote mit Datum.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442624/tem-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm",
+    "https://www.techi.com/tempus-ai-personalis-cash-election-ares-loan/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Tempus verbindet Gentests mit einer großen klinischen Datenbank, die Pharmafirmen für Forschung lizenzieren; das Datengeschäft wächst rund 30 % und ist margenstark, die Bindung großer Pharmakunden (AstraZeneca bis 2031) ist ein echter Vorteil. Dagegen stehen harter Wettbewerb im Testgeschäft (Guardant, Natera, Foundation Medicine), dauernde Aktienausgabe über Vergütung und Übernahmen sowie teure Schulden. In fünf Jahren entscheidet, ob Tempus dauerhaft freien Cashflow erzielt.",
+ "pre_mortem": [
+  "Ausblick 2027 im Januar/Februar zeigt durch Personalis und Zinsen sinkendes EBITDA, die Aktie fällt wie im November um 25 % und mehr",
+  "Der Schwung aus Modernas Impfstoffdaten verpufft, Diagnostikwerte fallen gemeinsam zurück unter 54 $",
+  "Neue Kapitalmaßnahme (Wandelanleihe oder Aktien) zur Ablösung des teuren Ares-Kredits"
+ ],
+ "bull_bedingungen": [
+  "Umsatzwachstum 2027 über 25 % trotz Integration",
+  "Datengeschäft wächst weiter über 30 % mit neuen großen Pharmaverträgen",
+  "Positiver freier Cashflow innerhalb von 12 Monaten",
+  "Krebsimpfungen (Moderna/Merck) bringen Personalis zusätzliches Testvolumen"
+ ],
+ "gegenthese": "Tempus ist einer der wenigen KI-Medizinwerte mit echtem Umsatz (~1,6 Mrd. $), stark wachsendem Datengeschäft und schon positivem bereinigtem EBITDA; der Konsens-Kurszielschnitt liegt bei rund 80 $. Mit Personalis besetzt Tempus eine Schlüsselstelle bei der Überwachung von Resttumoren und personalisierten Krebsimpfungen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 54,04 $ (Tief vom 20.11.) → Erholung gescheitert, nächste Marken 51,95 und 43–44 $",
+  "Vorläufige Zahlen/Ausblick 2027 mit Umsatzwachstum unter 18 % oder negativem bereinigtem EBITDA",
+  "Neue Kapitalerhöhung, Wandelanleihe oder Kreditaufstockung über 10 % des Börsenwerts",
+  "Positiv-Kipp: Free Cashflow positiv und Datengeschäft über 35 % Wachstum zwei Quartale in Folge"
+ ],
+ "bias_check": "Der Anstieg um 30 % in fünf Tagen erzeugt Angst, etwas zu verpassen; der Anlass war aber eine Branchen- und Moderna-Bewegung, keine eigene Nachricht. Umgekehrt achte ich darauf, die Aktie nicht nur wegen des früheren ‚widersprochen‘ schlechtzureden: Wachstum und Analystenmehrheit sind positiv.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Vorläufige Q4-Zahlen (geschätzt)",
+  "titel": "Tempus AI: vorläufige Zahlen 2026 zur J.P.-Morgan-Konferenz – Datum geschätzt (Vorjahr 11.1.); endgültige Zahlen ~23.2.2027",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 11,
+   "kursziel": 15,
+   "annahmen": {
+    "umsatz_mrd_2027": 1.85,
+    "multiple": "EV/Umsatz 2,5",
+    "nettoschulden_mrd": 1.4,
+    "aktien_mio": 210,
+    "verwaesserung": "~5 % über ~200 Mio. (Vergütung, Kapitalmaßnahme)",
+    "rechnung": "1,85 × 2,5 = 4,6 Mrd. $ − 1,4 = 3,2 Mrd. $ / 210 Mio. ≈ 15 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum bricht ein, Personalis-Verluste und Zinsen erzwingen eine teure Refinanzierung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 31,
+   "annahmen": {
+    "umsatz_mrd_2027": 1.95,
+    "multiple": "EV/Umsatz 4,0",
+    "nettoschulden_mrd": 1.3,
+    "aktien_mio": 208,
+    "verwaesserung": "~4 %",
+    "rechnung": "1,95 × 4,0 = 7,8 Mrd. $ − 1,3 = 6,5 Mrd. $ / 208 Mio. ≈ 31 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Schwacher Ausblick 2027, Bewertung fällt auf das Niveau anderer Diagnostikfirmen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 59,
+   "annahmen": {
+    "umsatz_mrd_2027": 2.05,
+    "multiple": "EV/Umsatz 6,5 (heute ~7,1)",
+    "nettoschulden_mrd": 1.2,
+    "aktien_mio": 206,
+    "verwaesserung": "~3 % Aktienvergütung auf ~200 Mio.",
+    "rechnung": "2,05 × 6,5 = 13,3 Mrd. $ − 1,2 = 12,1 Mrd. $ / 206 Mio. ≈ 59 $",
+    "hinweis": "Tempus 2026 ~1,60 Mrd. $ × 1,2 plus Personalis ~0,1 Mrd. $ (Schätzung)",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Wachstum gut 20 %, Integration planmäßig, Branchenschwung lässt nach.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 100,
+   "annahmen": {
+    "umsatz_mrd_2027": 2.2,
+    "multiple": "EV/Umsatz 10",
+    "nettoschulden_mrd": 1.1,
+    "aktien_mio": 210,
+    "verwaesserung": "~5 % inkl. teilweiser Wandlung der 2032er-Anleihe (Wandlungspreis ~69,26 $)",
+    "rechnung": "2,2 × 10 = 22 Mrd. $ − 1,1 = 20,9 Mrd. $ / 210 Mio. ≈ 100 $",
+    "eurusd": 1.0705
+   },
+   "ausloeser": "Starkes Datengeschäft, neue Pharma-Großverträge, Krebsimpfungen bringen Testvolumen, KI-Euphorie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "In Deutschland über Tradegate/L&S handelbar (nicht einzeln geprüft); Spread bei US-Nebenwerten oft über 0,5 % – Orders nur zu US-Handelszeiten (15:30–22:00)",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442624/tem-20260930.htm",
+   "titel": "Tempus AI: Quartalsbericht 10-Q Q3 2026 (SEC) – frühere Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "182,4 Mio. Aktien (29.10.), 854 Mio. $ Cash und Wertpapiere, Wandelanleihen 460 Mio. $ (2032) und 750 Mio. $ (2030) mit Capped Calls.",
+   "gegenargument": "Stand vor Personalis-Abschluss und Ares-Kredit; seither mehr Aktien und mehr Schulden."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm",
+   "titel": "Tempus: Ergebnis Q3 2026 (8-K-Anlage, 2.11.2026) – frühere Prüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +23 % auf 411,5 Mio. $, Daten +33 %, Prognose 2026 1,60–1,605 Mrd. $ Umsatz und ~65 Mio. $ bereinigtes EBITDA.",
+   "gegenargument": "Bereinigtes EBITDA klammert hohe Aktienvergütung aus; GAAP weiter Verlust."
+  },
+  {
+   "url": "https://www.techi.com/tempus-ai-personalis-cash-election-ares-loan/",
+   "titel": "TECHi: Personalis-Barwahl und Ares-Kredit (Auswertung der 8-K vom 25.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "34 % der Personalis-Aktien werden bar zu 16,25 $ (~600 Mio. $) bezahlt, Rest in Tempus-Aktien (Schätzung ~21 Mio.); Ares-Kredit 385 Mio. $ zu ~9,4 % plus 115 Mio. $ Rahmen, verkürzte Laufzeit vor der 2030er-Anleihe.",
+   "gegenargument": "Sekundärauswertung; die Aktienzahl ist eine Schätzung der Seite und weicht von der Rechnung über 900 Mio. $ Aktienanteil (~14 Mio.) ab."
+  },
+  {
+   "url": "https://www.morningstar.com/news/business-wire/20261130941224/tempus-completes-acquisition-of-personalis",
+   "titel": "Tempus schließt Personalis-Übernahme ab (Business Wire, 30.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "~1,5 Mrd. $ Unternehmenswert, ~600 Mio. $ bar, ~900 Mio. $ in neuen Tempus-Aktien; Kredit von Ares.",
+   "gegenargument": "Genaue Zahl neuer Aktien nicht genannt."
+  },
+  {
+   "url": "https://www.kalkine.com/news/healthcare/why-is-tempus-ai-nasdaqtem-up-1222-thursday-with-no-new-company-announcement",
+   "titel": "Kalkine: Tempus +12 % am 17.12. ohne Firmenmeldung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Keine Firmenmeldung erklärt den Anstieg; Stifel Kauf 80 $ (1.12.), Wells Fargo 64 $ (9.12.), Cantor 92 $ (14.12.); Bewertung ~5,3× Vorwärtsumsatz am 11.12.",
+   "gegenargument": "Sekundärseite; Analystenziele nicht an der Quelle geprüft, Bewertung bei damals tieferem Kurs."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-tempus-ai-nasdaq-tem-stock-jumps-58-time-to-buy-2026-12-21/",
+   "titel": "MarketBeat: Tempus +5,8 % am 21.12.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens ‚Moderate Buy‘ (11 Kauf, 7 Halten), Ø-Ziel 80 $; Insider verkauften im Quartal ~1 Mio. Aktien (68 Mio. $), CEO-Verkauf 27.10. per 10b5-1-Plan.",
+   "gegenargument": "Automatisch erzeugter Text; Ziele teils Monate alt, Börsenwert noch ohne Personalis-Aktien."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9266051/tem-stock-jumps-7-as-tempus-ai-rallies-30-in-five-days",
+   "titel": "GuruFocus: Tempus +7 %, +30 % in fünf Tagen (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein Firmenanlass; Diagnostik-Konkurrenten stiegen am selben Tag 2–4 %, Insider verkauften in 12 Monaten ~199 Mio. $ ohne Käufe.",
+   "gegenargument": "Automatisch erzeugt; Branchenvergleich nur ein Tag."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-tempus-ai-ceo-lefkofsky-filings-show-173m-of-tem-sales/",
+   "titel": "FourWeekMBA: CEO Lefkofsky meldet weitere Verkäufe (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der CEO verkaufte am 17.12. 200.000 Aktien zu ~64,66 $ (~12,9 Mio. $).",
+   "gegenargument": "Nur Kurzfassung lesbar, Form 4 nicht selbst geprüft; möglicherweise planmäßiger Verkauf. Nur Warnsignal."
+  },
+  {
+   "url": "https://finviz.com/news/431164/tempus-launches-comprehensive-oncology-data-offering-with-ai-predictions-to-enhance-drug-development-decisions",
+   "titel": "Tempus startet Datenangebot Arc mit KI-Vorhersagen (Business Wire, 8.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Neues Onkologie-Datenprodukt für Pharmakunden, zunächst Brust- und Lungenkrebs, 2027 Ausweitung.",
+   "gegenargument": "Keine Umsatzangaben; Wirkung auf Datenerlöse offen."
+  },
+  {
+   "url": "https://www.trefis.com/stock/tem/articles/634018/what-are-tempus-ai-stock-bulls-missing/2026-12-11",
+   "titel": "Trefis: What Are Tempus AI Stock Bulls Missing? (11.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bewertung ~6,6× Umsatz ohne Gewinne; Personalis-Tests verlieren Geld, Kostendeckung laut Management erst etwa Mitte 2027; sehr hohe Kursschwankung.",
+   "gegenargument": "Meinungsbeitrag; operative Marge verbessert sich (von ~−22 % auf ~−18,5 %)."
+  },
+  {
+   "url": "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-16/",
+   "titel": "Timothy Sykes: Bank of America senkt Kursziel auf 63 $ (16.12.2026) – frühere Prüfung",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BofA senkt Ziel von 90 auf 63 $, neutral.",
+   "gegenargument": "Promotionsseite, nicht unabhängig bestätigt; nur Warnsignal."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/tem/statistics/",
+   "titel": "stockanalysis.com: Tempus-Kennzahlen (Stand ~22.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Short-Quote 19,5 % des Streubesitzes, 3,9 Tage zur Deckung; Free Cashflow 12 Monate −137 Mio. $; Aktienzahl +4,7 % zum Vorjahr.",
+   "gegenargument": "Stand vor Personalis-Abschluss, Short-Datum nicht genannt."
+  }
+ ],
+ "negativ_suche": [
+  "Tempus AI downgrade OR \"short seller\" OR lawsuit OR offering December 2026",
+  "Tempus AI Personalis dilution debt Ares loan concerns analyst December 2026",
+  "Tempus AI Form 4 Lefkofsky sale December 2026"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These (KI-Auswertung von Gen- und Klinikdaten, Datenlizenzen, AstraZeneca-Verlängerung bis 2031 am 25.11.) sind über Firmenmitteilungen und eine unabhängige Sekundärquelle belegt; mit dem Datenprodukt Arc (8.12.) kam ein weiteres Angebot hinzu. Ein Kaufargument folgt daraus nicht: Der Kurs liegt nach +30 % in fünf Tagen über dem Base-Wert, Verwässerung und teurer Kredit durch Personalis belasten, und der CEO verkauft laufend. Das im Tipp genannte Risiko (Verlust, hohe Bewertung, Tagesverluste bis 14 %) ist bestätigt."
+ },
+ "selbstkritik": "Die Zahl der neuen Aktien für Personalis (14–21 Mio.) und die Nettoschulden (~1,2 Mrd. $) sind gerechnet bzw. geschätzt, nicht berichtet; EDGAR war nicht abrufbar, daher ist der CEO-Verkauf vom 17.12. nur über eine schwache Quelle belegt. Das Datum der vorläufigen Zahlen (11.1.) ist aus dem Vorjahr abgeleitet. Möglich, dass ich die Analystenmehrheit (Ø-Ziel ~80 $) zu gering gewichte."
+}
