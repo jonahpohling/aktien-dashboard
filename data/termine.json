@@ -1,26 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-27",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "FDA-Entscheidung: Praxis Precision Medicines, Relutrigine gegen seltene Epilepsien",
-   "symbol": "",
-   "hinweis": "PDUFA-Termin laut FDA-Kalender von BiopharmaWatch; kein beobachteter Wert, aber Signal für Zulassungen am Jahresende.",
-   "quelle_titel": "BiopharmaWatch: FDA Calendar Q1 2027 – key PDUFA dates",
-   "quelle_url": "https://www.biopharmawatch.com/blog/fda-calendar-q1-2027-key-pdufa-dates-upcoming-approvals"
-  },
-  {
-   "datum": "2026-12-27",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "SpaceX: Falcon-9-Start der geheimen Space-Force-Mission USSF-494 von Vandenberg",
-   "symbol": "SPCX",
-   "hinweis": "Start laut Bericht für Sonntag, 27.12. (US-Westküstenzeit) geplant, Ersatztermin 28.12.; Booster soll auf einem Drohnenschiff landen",
-   "quelle_titel": "TradingKey: Falcon 9 to Launch US Space Force Mission After Christmas",
-   "quelle_url": "https://tradingkey.com/analysis/stocks/us-stocks/262361088-falcon-christmas-space-spacex-spcx-ussf-starlink-tradingkey"
-  },
-  {
    "datum": "2026-12-30",
    "zeit": "",
    "typ": "Markt",
@@ -234,7 +214,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "28.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "29.12.2026 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

@@ -33,12 +33,12 @@
   {
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
-   "these": "Ab 1.1.2027 dürfen US-Rüstungslieferanten keine in China verarbeiteten Seltene-Erden-Magnete mehr verwenden; USA Rare Earth stieg in der Woche bis 24.12. um 19,7 % auf 6,09 $. Für 2027 plant die Firma 650 Mio. $ Investitionen bei rund 1,2 Mrd. $ Pro-forma-Liquidität.",
-   "risiko": "USA Rare Earth hat am 14.12. gewarnt, dass der verkleinerte Investitionsplan für 2027 (650 Mio. $) gegen die Bedingungen der CHIPS-Finanzierung des US-Handelsministeriums über rund 1,58 Mrd. $ verstoßen könnte; bisher floss davon nichts, und das Ministerium könnte die Zusage kündigen. Zudem verlangt die Vereinbarung 2027 Kapitalerhöhungen über 1,25 Mrd. $, was Altaktionäre stark verwässern würde.",
+   "these": "Seltene-Erden-Werte stiegen am 28.12.2026, weil das neue US-Gesetz zu Chip-Exportkontrollen ohne Trumps Unterschrift in Kraft tritt und Anleger Vergeltung Chinas bei Rohstoffexporten fürchten; USA Rare Earth legte um 11 % auf 6,80 $ zu. Zudem dürfen US-Rüstungslieferanten ab 1.1.2027 keine in China verarbeiteten Seltene-Erden-Magnete mehr verwenden.",
+   "risiko": "Die Aktie liegt trotz der Erholung 2026 rund 43 % im Minus. Die Firma hat Mitte Dezember selbst gewarnt, dass ihr verkleinerter Investitionsplan gegen die Bedingungen der staatlichen CHIPS-Finanzierung (rund 1,58 Mrd. $) verstoßen könnte; geplante Kapitalerhöhungen würden Altaktionäre stark verwässern.",
    "quelle1_titel": "Motley Fool: Why USA Rare Earth Stock Surged 19.7% This Week (26.12.2026)",
    "quelle1_url": "https://fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week",
-   "quelle2_titel": "The Oregon Group: USA Rare Earth warns of default risk on $1.6 billion US funding deal (22.12.2026)",
-   "quelle2_url": "https://theoregongroup.com/latest-news/usa-rare-earth-warns-default-risk-1-6-billion-us-funding-deal/"
+   "quelle2_titel": "24/7 Wall St.: Critical Metals Soars 25%, USA Rare Earth Jumps 11% as Fears of China Trade Retaliation Lift Rare-Earth Stocks (28.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/28/critical-metals-soars-25-usa-rare-earth-jumps-11-as-fears-of-china-trade-retaliation-lift-rare-earth-stocks/"
   },
   {
    "symbol": "UUUU",
@@ -244,11 +244,11 @@
    "symbol": "RGTI",
    "thema": "Quantencomputer",
    "these": "Nach dem NSA-Aufruf zum Umstieg auf quantensichere Verschlüsselung und beschleunigten Post-Quanten-Plänen großer Banken stieg Rigetti vor Weihnachten binnen einer Woche um rund 28 %. Die Nachfrage nach Quantenrechnern und staatliche Förderprogramme bleiben der Treiber der These.",
-   "risiko": "Am 22. und 23.12. fiel die Aktie um rund 11 % bzw. 6 % auf etwa 10,69 $, belastet vom US-China-Streit um Chip-Exporte; sie liegt deutlich unter der 200-Tage-Linie (rund 15,65 $). Der Quartalsumsatz ist mit 1,41 Mio. $ winzig, die Verluste steigen.",
+   "risiko": "Am 28.12.2026 fiel die Aktie um rund 6 % auf etwa 10,12 $ (Woche −10 %, seit Jahresbeginn −54 %), belastet vom neuen Chip-Exportgesetz und dem US-Militärschlag gegen Kuba. Der Quartalsumsatz von 1,41 Mio. $ verfehlte die Erwartung von 3,52 Mio. $ deutlich; eine Erholung hängt an der Abnahme des C-DAC-Systems durch den Kunden.",
    "quelle1_titel": "FinancialContent: Quantum stocks to watch as post-quantum cybersecurity gains attention",
    "quelle1_url": "https://www.financialcontent.com/article/abnewswire-2026-12-4-quantum-stocks-to-watch-zena-ionq-rgti-qbts-as-post-quantum-cybersecurity-gains-attention",
-   "quelle2_titel": "Benzinga: Rigetti Stock Tumbles – What's Happening? (23.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64412298/rigetti-stock-tumbles-whats-happening"
+   "quelle2_titel": "24/7 Wall St.: Rigetti Is Down 10% in a Week and Sliding 6% Today as Quantum Stocks Sell Off (28.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11"
   },
   {
    "symbol": "FFIV",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "28.12.2026 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "2026-12-29 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

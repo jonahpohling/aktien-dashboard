@@ -1,0 +1,283 @@
+{
+ "symbol": "EMR",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Emerson ist solide und im Aufwärtstrend, steht aber 10 % über der 200-Tage-Linie nahe dem Jahreshoch, ist nicht billig, und mehrere Banken haben im Dezember abgestuft – Einstieg erst bei einem deutlichen Rücksetzer Richtung 146 $.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Schluss 28.12.: 164,77 $, damit 10,1 % über der steigenden 200-Tage-Linie (149,67 $, Steigung +0,9 %) – genau deshalb wechselte das Dashboard-Signal von ‚Auf Rücksetzer warten‘ auf ‚Nicht hinterherlaufen‘. Über der 50-Tage-Linie (162,43 $), die über der 200-Tage-Linie liegt. Tagestiefs steigen (150,33 $ am 15.12. → 161,89 $ am 22.12.), das Wochentief vom 20.11. (150,93 $) lag aber unter dem vom Oktober (160,89 $). 3 Monate +3,4 %, 6 Monate +10,1 %, jeweils 9,5 bzw. 18,9 Prozentpunkte besser als der Robotik-Sektor im Dashboard. Abzug gegenüber 26.12.: Der Kurs ist der Linie enteilt und steht nur 4,4 % unter dem 52-Wochen-Hoch (172,29 $); die Schwankung (33,6 % im Jahr) liegt über dem 1-Jahres-Mittel (30,5 %). Seit dem 26.12. bewegte sich der Kurs kaum (+0,2 %) – der Signalwechsel ist eine Schwellen-, keine Trendänderung.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "max": 20,
+   "begruendung": "KGV 34,4 auf den ausgewiesenen Gewinn (4,79 $), Forward-KGV 22,6 (Dashboard), Sektor-Median 33,3/26,1. Die Lücke erklärt sich vor allem durch Abschreibungen auf die zugekauften Firmen AspenTech und NI sowie Umbaukosten (Firmenprognose 2027 laut 8-K rund 5,70 $ ausgewiesen gegenüber 7,25 $ bereinigt, frühere Prüfung). Konsens für das Geschäftsjahr 2027 laut Zacks/MarketBeat 7,47 $ bereinigt (Stand 10. bzw. 22.12.) – darauf KGV 22; MarketBeat nennt ein PEG (KGV im Verhältnis zum Gewinnwachstum) von 2,15. Freier Cashflow 2027 laut Prognose 3,8–3,9 Mrd. $ = rund 4,2 % des Börsenwerts (90,5 Mrd. $). Durchschnittliches Analystenziel 176,08 $ (MarketBeat, 22.12.), also nur rund 7 % über dem Kurs. Fair, aber nicht günstig.",
+   "quellen": [
+    "data/aktien.json",
+    "https://www.marketbeat.com/instant-alerts/analyst-emerson-electric-nyse-emr-rating-lowered-to-buy-b-at-weiss-ratings-2026-12-22/",
+    "https://swingtradebot.com/news-articles/22849050-emerson-electric-emr-declines-more-than",
+    "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "Unverändert seit 26.12. (8-K, frühere Prüfung): GJ 2026 (bis 30.9.) Umsatz 18,98 Mrd. $ (+5 %, zugrunde liegend +4 %), Auftragseingang zugrunde liegend +9 % (Q4 +14 %), bereinigte Segmentmarge 28,2 %, freier Cashflow 3,54 Mrd. $ (18,6 % vom Umsatz). Laut Management auf einer Investorenkonferenz im Dezember: Aufträge der letzten drei Monate +14 %, Auftragsbestand +11 % (Quiver, nicht im Primärdokument geprüft). Nettoverschuldung rund 10,4 Mrd. $ (eigene Rechnung aus dem 8-K), Verschuldungsgrad (Schulden zu Eigenkapital) 0,36, kurzfristige Liquidität knapp (Current Ratio 0,94, MarketBeat). Rückkäufe 2027 rund 2,5 Mrd. $ geplant, keine Verwässerung. Schwächen: Umbaukosten über Plan, Europa schrumpfend.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm",
+    "https://www.quiverquant.com/news/Emerson+Electric+Rises+as+Investors+Revisit+Strong+2027+Orders+and+Backlog",
+    "https://www.marketbeat.com/instant-alerts/analyst-emerson-electric-nyse-emr-rating-lowered-to-buy-b-at-weiss-ratings-2026-12-22/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Gemischt. Gewinnschätzungen leicht steigend: Der Zacks-Konsens für das laufende Geschäftsjahr stieg im Monat bis 10.12. um 1,46 % auf 7,47 $ (Zacks Rank 3 = Halten). Ratings dagegen schwächer: Wolfe Research (8.12.) und Wells Fargo (15.12., Ziel 180 → 151 $) stuften ab, Wall Street Zen (12.12.) ebenfalls, Weiss Ratings senkte am 22.12. leicht von B auf B−; JPMorgan hob am 7.12. auf 190 $. Konsens laut MarketBeat ‚Moderate Buy‘ (1 Strong Buy, 14 Buy, 9 Hold, 1 Sell). Insider: drei Verkäufe, kein Kauf in sechs Monaten, darunter der Vorstandschef mit 9.650 Aktien (rund 1,56 Mio. $) und Bereichsvorstand Train mit insgesamt 24.756 Aktien (rund 4,1 Mio. $) – laut Quiver, nicht über Form 4 geprüft, Größenordnung gering. Neu seit 26.12.: keine Unternehmensmeldung außer einer Absichtserklärung mit dem Ölkonzern SOCAR (17.12.).",
+   "quellen": [
+    "https://swingtradebot.com/news-articles/22849050-emerson-electric-emr-declines-more-than",
+    "https://www.marketbeat.com/instant-alerts/analyst-emerson-electric-nyse-emr-rating-lowered-to-buy-b-at-weiss-ratings-2026-12-22/",
+    "https://www.quiverquant.com/news/Emerson+Electric+Rises+as+Investors+Revisit+Strong+2027+Orders+and+Backlog",
+    "https://www.morningstar.com/news/pr-newswire/20261217ny22417/c-o-r-r-e-c-t-i-o-n-emerson"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Emerson hängt an langen Investitionszyklen in Prozessindustrie, Energie (Flüssiggas, Kraftwerke) und Halbleiterfertigung – weniger konjunkturanfällig als Fabrikautomatisierung. Gegenwind verstärkt: Die US-Notenbank hob am 9.12. den Leitzins auf 4,00–4,25 % und signalisiert für 2027 weitere Erhöhungen (bis 4,6 %); die zehnjährige US-Rendite lag bei rund 4,95 %. Das belastet Großprojekte der Kunden und das Bewertungsniveau von Qualitäts-Industriewerten. Am 28.12. fielen die großen Indizes nach US-Angriffen auf Kuba. Europa schwach, China-Chemie schwach. Währung: ein um 10 % stärkerer Euro kostet rund 9 % Rendite (EUR/USD 1,0670).",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP",
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
+    "https://www.webull.com/news/16040730418349056"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Nächste Quartalszahlen (Q1 GJ 2027) von Emerson noch nicht angekündigt; im Vorjahr wurde der Termin am 13.1. angekündigt und am 3.2. berichtet. Geschätzt: 2.2.2027, rund 24 Handelstage entfernt – kein Fünf-Tage-Fall. Die Q1-Prognose (rund 5 % Wachstum, 1,58–1,62 $; Konsens 1,61 $) ist bekannt. Kein binäres Ereignis bekannt. Die Aktie reagiert auf Zahlen zuletzt deutlich (5.11.: −4,6 % trotz knapp übertroffener Gewinnerwartung).",
+   "quellen": [
+    "https://ir.emerson.com/news-events/press-releases/detail/622/emerson-schedules-first-quarter-2026-earnings-release-and-conference-call",
+    "https://swingtradebot.com/news-articles/22849050-emerson-electric-emr-declines-more-than",
+    "data/historie.json"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "max": 15,
+   "begruendung": "Kernzahlen aus dem 8-K (Tier 1, frühere Prüfung; heute nicht erneut abrufbar), Kurs und 200-Tage-Linie im Dashboard konsistent (Datencheck ok). Neu heute nur Tier-3/4-Quellen: Zacks-Konsens (über swingtradebot), MarketBeat, Quiver. Ein Tier-4-Marktalarm (itiger) meldete einen vorbörslichen Rückgang von 5,45 % am 18.12., der zu den Schlusskursen (17.12.: 159,30 $, 18.12.: 162,52 $) nicht passt – nicht verwendet. Gründe der Dezember-Abstufungen weiter unbekannt; Ursache des Kursrutsches vom 10.12. (−5,3 % auf 152,84 $) nicht belegt.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm",
+    "data/_pruefstand_basis.json",
+    "https://www.itiger.com/news/1100136877"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Emerson hat sich mit den Zukäufen von AspenTech (Software zur Prozessoptimierung) und NI (Test- und Messtechnik) zu einem reinen Automatisierungsanbieter mit hohem Softwareanteil umgebaut; Leitsysteme (DeltaV) in Chemie- und Energieanlagen haben sehr hohe Wechselkosten (ein Austausch ist für Kunden teuer und riskant). Wachstumstreiber Energie-Infrastruktur, Flüssiggas und Halbleiter sind langfristig intakt; KI-Funktionen in der AspenTech-Software (AVA, 1.12.) sollen den Vorsprung sichern. Risiko: Der Umbau wurde teuer bezahlt (hohe Abschreibungen, rund 10 Mrd. $ Nettoschulden), und das Wachstum liegt trotz Software nur bei rund 5 %.",
+ "pre_mortem": [
+  "Höhere Zinsen und ein schwächerer Ölpreis lassen Kunden Großprojekte verschieben, der Auftragseingang kippt, Emerson verfehlt 5 % Wachstum und der Markt senkt das Multiple von 22 auf 16–17",
+  "Software (AspenTech) wächst enttäuschend, der teure Umbau zahlt sich nicht aus; dazu höhere Umbaukosten und schwächerer Cashflow",
+  "Breiter Ausverkauf bei hoch bewerteten Industrie-Qualitätswerten, nachdem die Notenbank 2027 weiter erhöht"
+ ],
+ "bull_bedingungen": [
+  "Auftragseingang bleibt zweistellig und wird in Umsatzwachstum über 6 % umgesetzt",
+  "Segmentmarge über 29 %, Prognose 2027 wird angehoben",
+  "Der Markt zahlt trotz steigender Zinsen weiter ein Software-ähnliches Multiple über 25"
+ ],
+ "gegenthese": "Emerson ist der stärkste Wert im Robotik-Sektor des Dashboards, Aufträge (+14 %) und Auftragsbestand (+11 %) wachsen schneller als der Umsatz, und die Gewinnschätzungen steigen leicht. Qualitätswerte im Aufwärtstrend sind selten billig – wer auf 146 $ wartet, kauft womöglich nie.",
+ "kill_kriterien": [
+  "Schlusskurs unter 149,50 $ (200-Tage-Linie und Tiefs vom 20.11./15.12. um 150 $) → Aufwärtstrend gebrochen, Urteil Richtung widersprochen",
+  "Q1-Zahlen (voraussichtlich Anfang Februar) mit zugrunde liegendem Wachstum unter 4 % oder Senkung der bereinigten Gewinnprognose 2027 unter 7,10 $",
+  "positiv: Rücksetzer Richtung 152–156 $ bei intaktem Trend und unveränderter Prognose → Einstieg neu prüfen; Wochenschluss über 172,29 $ (52-Wochen-Hoch) mit steigenden Schätzungen → Base-Szenario anheben"
+ ],
+ "bias_check": "Recency-Gefahr: Der starke Kursverlauf (+21 % in einem Jahr, beste relative Stärke im Sektor) verführt zum Hinterherkaufen. Der heutige Anlass (Signalwechsel) ist rein mechanisch: +0,2 % seit der letzten Prüfung haben die 10-%-Schwelle überschritten; ich habe das Urteil deshalb nicht dramatisiert. Die Dezember-Abstufungen und Insiderverkäufe stammen aus Tier-3/4-Quellen und wurden nur gering gewichtet.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Q1 GJ 2027",
+  "titel": "Emerson: Zahlen zum 1. Quartal GJ 2027 (Termin von Emerson noch nicht bestätigt; geschätzt aus dem Vorjahr 3.2.2026)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 117.3,
+   "annahmen": {
+    "eps": 6.9,
+    "eps_hinweis": "bereinigter Gewinn je Aktie der folgenden 12 Monate Ende 2027 von 6,90 $ (Projektverschiebungen, Prognose verfehlt)",
+    "umsatz": "+1 bis +2 %",
+    "multiple": "KGV 17 (bereinigt, Niveau früherer Zyklustiefs; Schätzung)",
+    "nettoschulden": "rund 10,4 Mrd. $, im KGV enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "6,9 × 17 = 117,3 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Großprojekte werden wegen hoher Zinsen verschoben, Aufträge brechen ein, Markt bewertet Emerson wieder als normalen Industriewert.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 53,
+   "kursziel": 169.85,
+   "annahmen": {
+    "eps": 7.9,
+    "eps_hinweis": "Firmenprognose 2027 rund 7,25 $ (Konsens 7,47 $) plus rund 10 % für das Folgejahr, auf 12 Monate gemittelt",
+    "umsatz": "+5 %",
+    "multiple": "KGV 21,5 (bereinigt, leicht unter heute)",
+    "nettoschulden": "im KGV enthalten",
+    "verwaesserung": "keine; Rückkäufe 2,5 Mrd. $ senken die Aktienzahl",
+    "rechnung": "7,9 × 21,5 = 169,85 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Prognose wird erfüllt, Wachstum rund 5 %, Bewertung bleibt etwa auf heutigem Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 24,
+   "kursziel": 217.3,
+   "annahmen": {
+    "eps": 8.2,
+    "eps_hinweis": "über Firmenprognose durch Umsetzung der Aufträge und Margenplus",
+    "umsatz": "+7 bis +8 %",
+    "multiple": "KGV 26,5 (bereinigt)",
+    "nettoschulden": "im KGV enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "8,2 × 26,5 = 217,3 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Auftragsboom in Energie und Halbleitern wird Umsatz, Prognose steigt, Markt zahlt ein Software-ähnliches Multiple.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S (Erfahrungswert, nicht einzeln geprüft); Spread außerhalb der US-Handelszeit oft 0,2–0,5 %, Order bevorzugt 15:30–22:00 Uhr",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "0,595 $ je Quartal (Anhebung um 7 % im November 2026), 2,38 $ im Jahr = rund 1,4 % Rendite beim Kurs 164,77 $ (eigene Rechnung); nicht in den Szenarien enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+  "quelle": "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm",
+   "titel": "Emerson 8-K: Ergebnis Q4 und GJ 2026, Ausblick 2027 (4.11.2026) – aus früherer Prüfung, heute nicht erneut abrufbar",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 10,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "GJ 2026: Umsatz 18,98 Mrd. $, bereinigter Gewinn je Aktie 6,59 $, freier Cashflow 3,54 Mrd. $; Ausblick 2027: rund 5 % Wachstum, bereinigt 7,25 $, Rückkäufe 2,5 Mrd. $; Dividende +7 %.",
+   "gegenargument": "Der Ausblick ist eine Unternehmensaussage; bereinigte Zahlen blenden Abschreibungen auf teure Zukäufe aus."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-emerson-electric-nyse-emr-rating-lowered-to-buy-b-at-weiss-ratings-2026-12-22/",
+   "titel": "MarketBeat: Weiss Ratings senkt Emerson auf B− (22.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens ‚Moderate Buy‘, Durchschnittsziel 176,08 $; Wells Fargo 15.12. auf Equal Weight (151 $), Wall Street Zen 12.12. auf Hold; Insiderverkauf Train 12.11.; Konsens-Gewinn je Aktie 7,47 $ für das laufende Jahr.",
+   "gegenargument": "Automatisch erzeugte Meldung; Weiss-Ratings-Änderung ist eine Quant-Einstufung ohne Fundamentalanalyse."
+  },
+  {
+   "url": "https://swingtradebot.com/news-articles/22849050-emerson-electric-emr-declines-more-than",
+   "titel": "Zacks via SwingTradeBot: Emerson fällt stärker als der Markt (10.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 152,84 $ (−5,3 %); Konsens nächstes Quartal 1,61 $, Gesamtjahr 7,47 $ (+13 %), Umsatz 20,03 Mrd. $; Schätzung im letzten Monat +1,46 %.",
+   "gegenargument": "Standardtext ohne Grund für den Kursrutsch; Revisionsangabe drei Wochen alt."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Emerson+Electric+Rises+as+Investors+Revisit+Strong+2027+Orders+and+Backlog",
+   "titel": "Quiver Quantitative: Emerson steigt – Aufträge und Auftragsbestand (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "+3,7 % am 16.12. ohne Unternehmensnachricht; Aufträge drei Monate +14 %, Auftragsbestand +11 %; Insider drei Verkäufe ohne Kauf in sechs Monaten (CEO 1,56 Mio. $, Train 4,1 Mio. $); Median-Kursziel 187 $.",
+   "gegenargument": "KI-erzeugter Text; Insiderbeträge im Verhältnis zum Bestand gering und nicht über Form 4 geprüft."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP",
+   "titel": "Stocktwits: Fed erhöht einstimmig, weitere Erhöhungen 2027 erwartet (9.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Leitzins 4,00–4,25 %, Projektion bis 4,6 % in 2027, Kern-Inflation 2027 2,7 %; zehnjährige Rendite 4,95 %.",
+   "gegenargument": "Projektionen der Notenbank ändern sich oft; der Markt kannte die Richtung seit September."
+  },
+  {
+   "url": "https://www.morningstar.com/news/pr-newswire/20261217ny22417/c-o-r-r-e-c-t-i-o-n-emerson",
+   "titel": "Emerson (PR Newswire): Korrektur zur Mitteilung ‚Emerson and SOCAR Extend Strategic Relationship‘ (17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Absichtserklärung mit dem aserbaidschanischen Ölkonzern SOCAR über eine erweiterte Zusammenarbeit bei Automatisierung; korrigiert wurde nur ein Wort.",
+   "gegenargument": "Absichtserklärung ohne Auftragswert – für den Unternehmenswert unwesentlich."
+  },
+  {
+   "url": "https://www.webull.com/news/16040730418349056",
+   "titel": "Simply Wall St via Webull: AspenTech-KI-Update AVA (5.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Neue KI-Agentenfunktionen in AspenTech-Software (1.12.); Projektpipeline Energie rund 3 Mrd. $, Flüssiggas 2,2 Mrd. $; Risiken Nahost und China.",
+   "gegenargument": "KI-erzeugter Text mit ‚Fair-Value‘-Narrativ der Community; geht nur als Hintergrund ein."
+  },
+  {
+   "url": "https://www.itiger.com/news/1100136877",
+   "titel": "Tiger Brokers: Marktalarm ‚Emerson −5,45 % vorbörslich‘ (datiert 18.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "Meldet einen vorbörslichen Rückgang auf 150,62 $ nach der Wells-Fargo-Abstufung und der SOCAR-Mitteilung.",
+   "gegenargument": "Passt nicht zu den Schlusskursen (18.12.: 162,52 $, +2 %); vermutlich falsch datiert – nur als Hinweis auf Datenrauschen, nicht im Urteil."
+  },
+  {
+   "url": "https://ir.emerson.com/news-events/press-releases/detail/622/emerson-schedules-first-quarter-2026-earnings-release-and-conference-call",
+   "titel": "Emerson IR: Terminankündigung Q1 GJ 2026 (13.1.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahresmuster: Ankündigung Mitte Januar, Zahlen am 3.2. – Grundlage der Terminschätzung 2.2.2027.",
+   "gegenargument": "Termin 2027 nicht bestätigt."
+  }
+ ],
+ "negativ_suche": [
+  "Emerson Electric downgrade OR lawsuit OR \"price target cut\" OR \"short interest\" December 2026 (29.12.; Abstufungen Wolfe 8.12., Wall Street Zen 12.12., Wells Fargo 15.12., Weiss 22.12.; keine Klage, kein Leerverkäufer-Bericht gefunden)",
+  "Emerson stock falls December 10 2026 why (29.12.; Rückgang −5,3 % ohne belegten Auslöser; Fed-Zinserhöhung am 9.12. als mögliches Umfeld)",
+  "Emerson insider sales CEO Karsanbhai Train 2026 (29.12., über Quiver/MarketBeat; drei Verkäufe, kein Kauf)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Volle Prüfung nur drei Tage nach der letzten (26.12.), Anlass ist der mechanische Signalwechsel. Szenarien bewusst nicht verändert, weil es keine neuen Fundamentaldaten gibt; Bear minimal höher gewichtet wegen der Zinserhöhung und weiterer Abstufungen. Offener Widerspruch: Der Konsens (7,47 $) liegt über der von mir notierten Firmenprognose (7,25 $) – möglicherweise ist meine Zahl die Spannenmitte oder veraltet; das 8-K war heute nicht abrufbar. Grund des Kursrutsches am 10.12. ist ungeklärt."
+}

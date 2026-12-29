@@ -3,47 +3,50 @@
  "risikoklasse": "wachstum",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Die EU-weite Freigabe der Fahrassistenz (15.12.) und starke Verkäufe in Europa sind gute Nachrichten, ändern aber nichts daran, dass Tesla rund das 184-Fache des erwarteten Gewinns kostet – und am 2.1. kommen die Auslieferungszahlen, die den Kurs in beide Richtungen bewegen können.",
+ "urteil_kurz": "Jetzt nicht kaufen: Das Dashboard-Signal springt auf ‚Einstieg denkbar‘, weil der Kurs auf 385,83 $ fiel und nur noch knapp über der 200-Tage-Linie liegt – die Linie fällt aber, Tesla kostet rund das 180-Fache des erwarteten Gewinns, und am 2.1. kommen die Auslieferungszahlen, deren inoffizielle Messlatte über dem Konsens liegt.",
  "teilscores": {
   "p1_trend": {
-   "punkte": 7,
+   "punkte": 6,
    "max": 15,
-   "begruendung": "Schluss 24.12.: 393,52 $, praktisch unverändert seit der letzten vollen Prüfung (18.12.: 393,33 $). Der Kurs liegt 3,9 % über der leicht fallenden 200-Tage-Linie (378,92 $, Steigung −0,8 %) und über der 50-Tage-Linie (382,97 $). Keine höheren Tiefs (Tages- und Wochentiefs uneinheitlich: 345,82 $ am 20.11., 347,87 $ am 10.12.). Direkt darüber liegt ein Widerstandsband 399,81–407,76 $, darüber das Dezemberhoch 424,76 $. Die Schwankung ist mit 57 % pro Jahr deutlich höher als im Jahresmittel (48 %). 3 Monate +5,8 %, 12,6 Prozentpunkte besser als der Robotik-Sektor im Dashboard.",
+   "begruendung": "Schluss 28.12.: 385,83 $ (−2,0 % zum 24.12.), damit nur noch 1,8 % über der leicht fallenden 200-Tage-Linie (378,87 $, Steigung −0,8 %) und knapp über der 50-Tage-Linie (383,44 $). Deshalb wechselt das Dashboard-Signal von ‚Auf Rücksetzer warten‘ zu ‚Einstieg denkbar‘ – ein Kurs an einer fallenden 200-Tage-Linie ist aber kein Kaufsignal, sondern ein Test. Keine höheren Tiefs (345,82 $ am 20.11., 347,87 $ am 10.12.), Widerstandsband 399,81–407,76 $ darüber nicht überwunden. Schwankung 57,4 % p. a. deutlich über dem Jahresmittel (47,8 %). 3 Monate +7,9 %, 14 Prozentpunkte besser als der Robotik-Sektor im Dashboard. Ein Punkt weniger als am 28.12. wegen der Nähe zur fallenden Linie.",
    "quellen": []
   },
   "p2_bewertung": {
    "punkte": 3,
    "max": 20,
-   "begruendung": "KGV rund 432, Forward-KGV 183,9 (Dashboard) – daraus rund 2,14 $ erwarteter Gewinn je Aktie; Sektor-Median 33 bzw. 26. Börsenwert rund 1,56 Bio. $. Der Kurs setzt einen großen Erfolg bei Robotaxi, Fahrassistenz-Abos und dem Roboter Optimus voraus. Die EU-Freigabe öffnet einen Abo-Markt (in den USA 99 $ im Monat), gilt aber nur für ein überwachtes System auf neueren Autos (HW4) und ist noch nicht freigeschaltet – selbst ein guter Abo-Start rechtfertigt dieses Gewinn-Vielfache nicht.",
+   "begruendung": "KGV 423,9, Forward-KGV 180,3 (Dashboard) – daraus rund 2,14 $ erwarteter Gewinn je Aktie; Sektor-Median 33 bzw. 26. Börsenwert rund 1,53 Bio. $. Gewinn der letzten 12 Monate 3,22 Mrd. $ (−36,7 %) bei 103,6 Mrd. $ Umsatz (+8,3 %, laut 247 Wall St.). Der Kurs setzt einen großen Erfolg bei Robotaxi, Fahrassistenz-Abos und Optimus voraus; Stifel erwartet negativen freien Cashflow bis 2029 bei steigenden Investitionen (rund 25,5 Mrd. $ 2027). Selbst ein guter Abo-Start in der EU rechtfertigt dieses Gewinn-Vielfache nicht.",
    "quellen": [
+    "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+    "https://fourweekmba.com/ai-stifel-cuts-tesla-target-to-426-just-above-its-dec-3-high/",
     "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 11,
+   "punkte": 10,
    "max": 20,
-   "begruendung": "Bilanz sehr stark (Q3: 45,4 Mrd. $ Cash und Anlagen). Im Q3 aber flacher Umsatz (28,05 Mrd. $), operative Marge 2,6 %, Free Cashflow 1,53 Mrd. $ bei rund 20 Mrd. $ Investitionen im Jahr (Zahlen aus früheren Prüfungen, 10-Q nicht erneut geöffnet). Neu: In Europa (EU+EFTA+UK) stiegen die Neuzulassungen im November um 70,7 % auf 38.923, Januar–November +53,3 % (ACEA, 22.12.) – allerdings von einem sehr schwachen Vorjahr aus, und BYD verkauft in Europa inzwischen mehr. In China fielen die Verkäufe aus dem Werk Shanghai im November um 1,1 % zum Vorjahr (CPCA laut Reuters).",
+   "begruendung": "Bilanz sehr stark (Q3: 45,4 Mrd. $ Cash und Anlagen). Q3: flacher Umsatz (28,05 Mrd. $), operative Marge 2,6 %, Free Cashflow 1,53 Mrd. $ (Zahlen aus früheren Prüfungen, 10-Q nicht erneut geöffnet); Gewinn der letzten 12 Monate −36,7 %. Europa (EU+EFTA+UK) im November +70,7 % auf 38.923 Zulassungen (ACEA), aber von sehr schwachem Vorjahr aus. Neu und negativ: In China fielen die Tesla-Einzelhandelsverkäufe im Oktober und November zusammen um rund 36 % zum Vorjahr (63.408 gegen 99.151; 247 Wall St. mit Verweis auf Branchendaten), während die Exporte aus Shanghai stiegen. Ein Punkt weniger als am 28.12.",
    "quellen": [
     "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
-    "https://stocktwits.com/news-articles/markets/equity/tesla-china-made-ev-sales-snap-12-month-growth-streak-in-november/cN5TmhDR9pN",
+    "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
     "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 5,
+   "punkte": 4,
    "max": 10,
-   "begruendung": "Nachrichtenfluss seit der letzten Prüfung eher positiv: EU-Staaten gaben am 15.12. mit qualifizierter Mehrheit grünes Licht für die Fahrassistenz in allen 27 Ländern (Bloomberg; Start erst nach Veröffentlichung durch die EU-Kommission); am 23.12. lieferte Tesla das erste Cybercab an einen Privatkunden in Austin (29.990 $ plus 299 $ Abo im Monat, nur in Robotaxi-Gebieten). Piper Sandler hob am 22./23.12. das Kursziel von 475 auf 490 $, senkte aber die Auslieferungsschätzung für Q4 von 489.000 auf 482.500 wegen China-Schwäche. Ältere Herabstufungen (Baird 07.12. auf 375 $) bleiben. Gemessene Gewinnschätzungs-Revisionen fand ich nicht → ‚gemischt‘.",
+   "begruendung": "Gemischt: Für die Q4-Auslieferungen haben mehrere Banken ihre Schätzungen angehoben (JPMorgan ~466.000 → ~496.000, Morgan Stanley 411.148 → 484.661), Piper Sandler gesenkt (489.000 → 482.500); Konsens laut Visible Alpha 477.000. Kursziele: Piper 475 → 490 $ (22./23.12.), Stifel 491 → 426 $ (14.12.), UBS 430 $ und JPMorgan 385 $ jeweils Neutral. Insider: Xiaotong (Tom) Zhu übte am 14.12. Optionen auf 50.000 Aktien aus und verkaufte 32.970 Stück für rund 12 Mio. $, der Finanzchef verkaufte am 7.12. Aktien zur Steuerzahlung; in den Meldungen ist laut Fourweekmba das Feld für einen Handelsplan (10b5-1) nicht angekreuzt; kein Insiderkauf. Positiv bleiben EU-Freigabe der Fahrassistenz (15.12.) und erstes privates Cybercab (23.12.). Gemessene Gewinnschätzungs-Revisionen fand ich nicht → ‚gemischt‘. Ein Punkt weniger wegen Insiderverkäufen und Stifel-Senkung.",
    "quellen": [
-    "https://news.bgov.com/artificial-intelligence/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
-    "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+    "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+    "https://fourweekmba.com/ai-stifel-cuts-tesla-target-to-426-just-above-its-dec-3-high/",
+    "https://fourweekmba.com/ai-tesla-insiders-sold-13-1m-in-early-december-down-51/",
     "https://econotimes.com/Piper-Sandler-Raises-Tesla-Price-Target-to-490-Despite-Delivery-Cut-1789136",
-    "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/"
+    "https://news.bgov.com/artificial-intelligence/tesla-secures-approval-to-launch-assisted-driving-across-the-eu"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 4,
    "max": 10,
-   "begruendung": "Tech-Stimmung im Dashboard positiv (Wochenplus aller ‚Magnificent 7‘ bis 24.12.), Robotik gemischt. Als Wert mit Gewinnen weit in der Zukunft reagiert Tesla stark auf Zinsen. Harter Preiswettbewerb mit chinesischen Herstellern (BYD in Europa vor Tesla). Robotaxi bleibt unter US-Aufsicht: Die NHTSA (US-Verkehrssicherheitsbehörde) prüft seit September die Selbstzertifizierung von rund 1.000 Cybercabs ohne Lenkrad. Dollarrisiko: Ein um 10 % stärkerer Euro kostet rund 9 % Rendite (EUR/USD 1,0705).",
+   "begruendung": "Am 28.12. fielen die großen US-Indizes zum Start der verkürzten Woche nach US-Angriffen auf Kuba (Dashboard-Schlagzeile, nicht gelesen); Tesla verlor 2,0 %. Die Fed hat zuletzt die Zinsen erhöht, weitere Erhöhungen werden erwartet – für einen Wert mit Gewinnen weit in der Zukunft belastend. Harter Preiswettbewerb mit chinesischen Herstellern (BYD in Europa vor Tesla). Robotaxi bleibt unter US-Aufsicht (NHTSA prüft seit September die Selbstzertifizierung der Cybercabs). Dollarrisiko: Ein um 10 % stärkerer Euro kostet rund 9 % Rendite (EUR/USD 1,067).",
    "quellen": [
     "https://techcrunch.com/2026/09/04/feds-launch-investigation-into-teslas-cybercab-deployment/"
    ]
@@ -51,16 +54,17 @@
   "p6_ereignisrisiko": {
    "punkte": 4,
    "max": 10,
-   "begruendung": "In 4 Tagen (voraussichtlich Sa 2.1.2027, Ausweichtermin 4.1., nicht bestätigt) kommen die Q4-Auslieferungen. Konsens laut Visible Alpha rund 477.000, die Schätzungen der Banken liegen höher (Piper 482.500, UBS ~485.000, Deutsche Bank 495.000, JPMorgan ~496.000, Goldman ~510.000) – die inoffizielle Messlatte liegt also über dem Konsens; Q3 brachte 486.532. Die erste Kursreaktion fällt auf Mo 4.1. Ende Januar folgen die Q4-Zahlen. Vor einem solchen Termin kein neuer Einstieg.",
+   "begruendung": "In 3 Handelstagen (voraussichtlich Sa 2.1.2027, Ausweichtermin Mo 4.1., nicht bestätigt) kommen die Q4-Auslieferungen. Damit Tesla den Jahreswert 2023 (1.808.581) erreicht, sind 483.901 nötig; Konsens (Visible Alpha) 477.000, Bankschätzungen 482.500–510.000 – die Messlatte liegt über dem Konsens. Q3 brachte 486.532. Tesla hat bisher keinen eigenen Analystenkonsens für Q4 veröffentlicht (für Q3 kam er am 29.9.); er könnte in den nächsten Tagen erscheinen. Laut UBS fiel die Aktie nach einer Verfehlung im Schnitt um 3,2 %, nach einem Übertreffen stieg sie um 0,9 %. Q4-Zahlen voraussichtlich am 27.01.2027 nach Börsenschluss. Vor einem solchen Termin kein neuer Einstieg.",
    "quellen": [
+    "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
     "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
-    "https://newsable.asianetnews.com/markets/tesla-s-eu-registrations-soar-141-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness-articleshow-a17fxdh"
+    "https://teslanorth.com/2026/09/29/tesla-ir-q3-2026-delivery-consensus/"
    ]
   },
   "p7_datenlage": {
    "punkte": 10,
    "max": 15,
-   "begruendung": "Neu belegt: Europa-Zulassungen aus der ACEA-Mitteilung (Tier 1), EU-Freigabe über Bloomberg (Tier 2). Schwach: Auslieferungsschätzungen nur über einen Broker-Blog (Tier 3/4), Tesla hat noch keinen eigenen Konsens veröffentlicht; Q3-Zahlen weiter aus Electrek statt aus dem 10-Q; China-Zahl nur über Stocktwits mit Verweis auf Reuters. Zwei Dashboard-Artikel (Optimus-V3-Verspätung, Mag-7-Wochenbericht) konnten nicht geöffnet werden. Insidergeschäfte (Form 4) nicht geprüft. Nur 64 Tageskurse, MA200 als 40-Wochen-Näherung.",
+   "begruendung": "Belegt: Europa-Zulassungen (ACEA, Tier 1), EU-Freigabe (Bloomberg, Tier 2), Insiderverkäufe aus Form-4-Auswertung (Tier 4 mit Verweis auf SEC; Form 4 nicht selbst geöffnet). Schwach: Auslieferungsschätzungen nur über 247 Wall St. und einen Broker-Blog, China-Einzelhandelszahl ohne Primärquelle, Q3-Zahlen weiter aus Electrek statt aus dem 10-Q, Ursache des Rückgangs am 28.12. nicht belegt. Nur 65 Tageskurse, 200-Tage-Linie als 40-Wochen-Näherung.",
    "quellen": [
     "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
    ]
@@ -69,9 +73,9 @@
  "ko_kriterien": [],
  "langfrist": "Tesla hat Skalenvorteile bei Batterien und Fertigung, eine große Flotte für Software-Abos und ein wachsendes Speichergeschäft; die EU-Freigabe erweitert den Abo-Markt deutlich. Der Burggraben im Autogeschäft wird aber schmaler (Preisdruck, BYD überholt Tesla in Europa). Der Börsenwert hängt fast ganz an Robotaxi und Optimus – beides ist in fünf Jahren möglich, aber zeitlich und regulatorisch unsicher; Musks Zeitpläne wurden oft verfehlt (laut einer Dashboard-Schlagzeile ist Optimus V3 rund 8 Monate im Verzug; Artikel nicht gelesen).",
  "pre_mortem": [
-  "Die Q4-Auslieferungen enttäuschen (China schwach), die Q4-Zahlen Ende Januar zeigen weiter Margen um 3 %, und die Bewertungsprämie schmilzt.",
+  "Die Q4-Auslieferungen verfehlen die hohe inoffizielle Messlatte (China schwach), die Q4-Zahlen Ende Januar zeigen weiter Margen um 3 %, und die Bewertungsprämie schmilzt.",
   "Robotaxi und Cybercab stocken an Behördenprüfungen oder Unfällen, Optimus bleibt ohne nennenswerten Umsatz.",
-  "Der Start der Fahrassistenz in der EU bleibt unter den Erwartungen (wenige Abos, nur HW4-Autos), während Technologiewerte insgesamt fallen."
+  "Steigende Zinsen und geopolitische Spannungen drücken Technologiewerte insgesamt, während der EU-Start der Fahrassistenz wenige Abos bringt."
  ],
  "bull_bedingungen": [
   "Robotaxi und Cybercab wachsen in mehrere Städte ohne behördlichen Stopp",
@@ -79,19 +83,19 @@
   "Auslieferungen und Marge im Autogeschäft steigen 2027 wieder",
   "Optimus gewinnt zahlende Kunden in nennenswerter Stückzahl"
  ],
- "gegenthese": "Tesla hat gerade drei Hürden genommen – EU-Freigabe, erstes privates Cybercab, Europa-Absatz +71 % – und die Banken erwarten mehr Auslieferungen als der Konsens. Die Aktie folgt seit Jahren eher der Erzählung als den Gewinnen, und mit über 45 Mrd. $ Cash ist das Risiko eines Absturzes aus eigener Kraft gering.",
+ "gegenthese": "Tesla hat gerade mehrere Hürden genommen – EU-Freigabe, erstes privates Cybercab, Europa-Absatz +71 % – und mehrere Banken haben ihre Auslieferungsschätzungen kräftig angehoben, so dass ein Rekordquartal möglich ist. Die Aktie folgt seit Jahren eher der Erzählung als den Gewinnen, und mit über 45 Mrd. $ Cash ist ein Absturz aus eigener Kraft unwahrscheinlich.",
  "kill_kriterien": [
   "Schlusskurs über 424,76 $ (Hoch vom 03.12.) mit steigenden Gewinnschätzungen → Urteil überprüfen",
   "Q4-Auslieferungen (2./4.1.) deutlich über 495.000 und EU-Start mit belegten Abo-Zahlen → neu bewerten",
-  "Schlusskurs unter 345,82 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
-  "Q4-Zahlen (Ende Januar) mit sinkendem Umsatz und negativem Free Cashflow → noch negativer"
+  "Zwei Schlusskurse unter der 200-Tage-Linie (rund 379 $) und dann unter 345,82 $ (Tief vom 20.11.) → Abwärtstrend bestätigt",
+  "Q4-Zahlen (27.01.) mit sinkendem Umsatz und negativem Free Cashflow → noch negativer"
  ],
- "bias_check": "Die Häufung guter Schlagzeilen (EU, Cybercab, Europa) verleitet dazu, vor den Auslieferungen noch einzusteigen – genau dort ist die Messlatte durch die hohen Bankschätzungen schon gestiegen. Gegenrichtung geprüft: Die Europa-Zahlen sind echt (ACEA) und gehen in P3/P4 ein; an der Bewertung ändern sie nichts. Die gute Nachricht vom 15.12. ist zwei Wochen alt und im Kurs (Anstieg von 362 auf 393 $).",
+ "bias_check": "Der Signalwechsel auf ‚Einstieg denkbar‘ entsteht nur, weil der Kurs gefallen ist – nicht, weil sich etwas verbessert hat; ich darf ihn nicht als Kaufanlass lesen. Die vielen guten Schlagzeilen im Dezember (EU, Cybercab, Europa) sind im Kurs. Gegenrichtung geprüft: Angehobene Auslieferungsschätzungen von JPMorgan und Morgan Stanley sind echte positive Revisionen und gehen in P4 ein; an der Bewertung ändern sie nichts.",
  "naechstes_ereignis": null,
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 28,
+   "wahrscheinlichkeit": 30,
    "kursziel": 192.0,
    "annahmen": {
     "eps_2027": 1.6,
@@ -100,30 +104,30 @@
     "multiple": "KGV 120",
     "rechnung": "1,60 × 120 = 192 $",
     "verwaesserung": "im KGV-Ansatz enthalten; mögliche Aktienpakete für Musk nicht gesondert eingerechnet",
-    "eurusd": 1.0705
+    "eurusd": 1.067
    },
-   "ausloeser": "Schwache Auslieferungen und Q4-Zahlen, Robotaxi verzögert sich, die Bewertungsprämie schmilzt.",
+   "ausloeser": "Auslieferungen unter dem Konsens, schwache Q4-Zahlen, Robotaxi verzögert sich, steigende Zinsen – die Bewertungsprämie schmilzt.",
    "schaetzung": true
   },
   {
    "name": "base",
-   "wahrscheinlichkeit": 49,
+   "wahrscheinlichkeit": 48,
    "kursziel": 365.5,
    "annahmen": {
     "eps_2027": 2.15,
-    "herleitung_eps": "393,52 $ / Forward-KGV 183,9 = 2,14 $ (Dashboard, 24.12.)",
+    "herleitung_eps": "385,83 $ / Forward-KGV 180,3 = 2,14 $ (Dashboard, 28.12.)",
     "umsatz_wachstum": "+8 % (Dashboard rev_growth 8,3 %)",
     "multiple": "KGV 170",
     "rechnung": "2,15 × 170 = 365,50 $",
     "verwaesserung": "im KGV-Ansatz enthalten",
-    "eurusd": 1.0705
+    "eurusd": 1.067
    },
    "ausloeser": "Auslieferungen im Rahmen, EU-Fahrassistenz startet langsam, Robotaxi wächst schrittweise; die hohe Bewertung sinkt leicht.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 23,
+   "wahrscheinlichkeit": 22,
    "kursziel": 598.0,
    "annahmen": {
     "eps_2027": 2.6,
@@ -131,7 +135,7 @@
     "multiple": "KGV 230",
     "rechnung": "2,60 × 230 = 598 $",
     "verwaesserung": "im KGV-Ansatz enthalten",
-    "eurusd": 1.0705
+    "eurusd": 1.067
    },
    "ausloeser": "Auslieferungen über den Bankschätzungen, schneller Abo-Erfolg in Europa, Robotaxi in mehreren Städten, Optimus-Bestellungen.",
    "schaetzung": true
@@ -142,6 +146,42 @@
  "erwartete_haltedauer": null,
  "dividende": null,
  "quellenbewertung": [
+  {
+   "url": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+   "titel": "247 Wall St.: Wall Street uneins, ob Tesla den Rekord von 2023 bricht (24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "483.901 Auslieferungen nötig für den Jahreswert 2023; Schätzungen JPMorgan ~496.000, Goldman ~510.000, Morgan Stanley 484.661, UBS ~485.000, Piper 482.500, Konsens 477.000; China-Einzelhandel Okt.+Nov. rund −36 %; nach Verfehlungen im Schnitt −3,2 %.",
+   "gegenargument": "Meinungsdienst mit Sammelzahlen aus Banknotizen; Originalstudien und China-Daten nicht geprüft."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-stifel-cuts-tesla-target-to-426-just-above-its-dec-3-high/",
+   "titel": "Fourweekmba: Stifel senkt Tesla-Ziel auf 426 $ (14.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ziel 491 → 426 $, Kaufen bleibt; Investitionen 2027 rund 25,5 Mrd. $, freier Cashflow bis 2029 negativ erwartet.",
+   "gegenargument": "Nur als Warnsignal verwendet; Autor hat die Studie selbst nicht gelesen."
+  },
+  {
+   "url": "https://fourweekmba.com/ai-tesla-insiders-sold-13-1m-in-early-december-down-51/",
+   "titel": "Fourweekmba: Tesla-Insider verkauften Anfang Dezember für 13,1 Mio. $ (Form-4-Auswertung)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Tom Zhu verkaufte am 14.12. 32.970 Aktien (~12 Mio. $) nach Optionsausübung, der Finanzchef verkaufte zur Steuerzahlung; kein Insiderkauf.",
+   "gegenargument": "Betrag winzig im Vergleich zum Börsenwert; Verkäufe nach Optionsausübung sind üblich und kein starkes Signal."
+  },
   {
    "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
    "titel": "ACEA: Pkw-Neuzulassungen November 2026 (22.12.2026)",
@@ -264,10 +304,11 @@
   }
  ],
  "negativ_suche": [
-  "Tesla downgrade OR \"price target cut\" OR lawsuit OR recall December 2026",
-  "Tesla NHTSA Cybercab scrutiny probe December 2026",
-  "Tesla China sales December 2026 weekly insurance registrations"
+  "Tesla downgrade OR lawsuit OR recall OR \"price target cut\" late December 2026 (29.12.) – Stifel-Senkung (14.12.) gefunden, keine neue Herabstufung nach dem 24.12.",
+  "Tesla shares fall Monday December 28 (29.12.) – keine Tesla-spezifische Ursache gefunden",
+  "Tesla Tom Zhu share sale Form 4 December 2026 (29.12.) – Insiderverkäufe ~13 Mio. $, kein Kauf",
+  "Optimus 50,000 robot problem thestreet Musk (29.12.) – Dashboard-Artikel nicht gefunden, nur ältere Berichte über Optimus-Probleme"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Die Vorlage vom 19.12. beschrieb die EU-Abstimmung noch als offen, obwohl sie am 15.12. schon gefallen war – das ist jetzt korrigiert. Die Konsenszahl für die Auslieferungen stammt nur aus einem Broker-Blog; Tesla veröffentlicht oft kurz vor dem Termin einen eigenen Konsens, der abweichen kann. Die zwei Dashboard-Artikel (Optimus V3, Mag-7-Wochenbericht) konnte ich nicht öffnen. Das Urteil bleibt praktisch gleich, weil die Bewertung der entscheidende Punkt ist; ich habe den Base-Fall wegen der EU-Freigabe leicht angehoben (KGV 170 statt 165), nicht wegen des Kurses."
+ "selbstkritik": "Heute hat sich wenig Neues ergeben; der Anlass ist vor allem der Signalwechsel, der rein mechanisch aus dem Kursrückgang folgt. Ich habe den Score von 44 auf 40 gesenkt (Trend, China-Schwäche, Insiderverkäufe) und die Wahrscheinlichkeiten leicht zugunsten des Bear-Falls verschoben (28 → 30 %); die Kursziele bleiben, weil der Forward-Gewinn unverändert bei rund 2,14 $ liegt. Die China-Zahl (−36 %) stammt aus einem Meinungsdienst ohne Primärquelle. Den Dashboard-Artikel ‚Optimus has a 50,000-robot problem‘ konnte ich nicht öffnen. Teslas eigener Q4-Konsens war noch nicht veröffentlicht."
 }

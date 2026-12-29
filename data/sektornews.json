@@ -2,72 +2,72 @@
  "rows": [
   {
    "sector": "KI",
-   "stimmung": "gemischt",
-   "headline": "Chipwerte vor US-Exportgesetz: Nvidia fängt sich nach schwachem Dezember",
-   "zusammenfassung": "Der Kongress hat schärfere Exportkontrollen für KI-Chips und Fertigungsanlagen nach China beschlossen, Präsident Trump will das Gesetz bis zum 1.1. unterzeichnen. Nvidia schloss am 24.12. bei 141,83 $ (seit Jahresbeginn rund minus 24 %), gestützt von einem Bericht, wonach SpaceX 2027 rund 250 Mrd. $ für Nvidia-Chips ausgeben könnte.",
-   "stand": "2026-12-28"
+   "stimmung": "negativ",
+   "headline": "Chip-Exportgesetz tritt in Kraft: Nvidia, Micron und AMD geben nach",
+   "zusammenfassung": "Trump lässt das Gesetz zur Verschärfung der Exportkontrollen für KI-Chips nach China ohne Unterschrift zum 1. Januar Gesetz werden; Nvidia fiel am 28.12. vorbörslich um 2,5 %, Micron um 3,3 %, der Halbleiter-ETF von VanEck um 1,9 %. In Asien verloren SMIC 5,6 %, SK Hynix 2,4 % und Samsung 2,7 %, weil Trump vor Schäden für die Beziehungen zu China warnte.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Tech",
-   "stimmung": "positiv",
-   "headline": "Magnificent 7 mit Wochenplus – Apple bleibt Jahressieger",
-   "zusammenfassung": "In der Woche bis 24.12. legten alle sieben Tech-Riesen zu, Nvidia mit rund 14 % am stärksten; Apple liegt seit Jahresbeginn etwa 26 % im Plus. Tesla lieferte das erste Cybercab an einen Privatkunden aus, Amazon sicherte sich per 20-Jahres-Vertrag rund 1.900 MW Atomstrom von Vistra.",
-   "stand": "2026-12-28"
+   "stimmung": "negativ",
+   "headline": "Kuba-Schlag und Chipgesetz drücken Nasdaq zum Start der Jahresendwoche",
+   "zusammenfassung": "Nach dem US-Militärschlag gegen eine Werft und Militäranlage in Havanna und dem neuen Chip-Exportgesetz fielen die US-Indizes am 28.12.; der Nasdaq gab rund 0,8 % nach, der S&P 500 knapp 0,5 % auf etwa 7.397 Punkte. Tech- und Chipwerte führten die Verluste an, Tesla verlor rund 3 %; seit Jahresbeginn liegen S&P 500 und Nasdaq dennoch mehr als 8 % im Plus.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Green Energy",
-   "stimmung": "positiv",
-   "headline": "Strom für KI-Rechenzentren: GE Vernova und Constellation erholen sich",
-   "zusammenfassung": "GE Vernova stieg in der Woche bis 21.12. um 19,4 % auf 817,66 $, liegt aber noch rund 30 % unter dem Rekordhoch; der Auftragsbestand wuchs auf 197 Mrd. $. Constellation steigerte den Umsatz im 3. Quartal um 45 % auf 9,55 Mrd. $ und erwartet für 2026 einen Gewinn von 12,50 bis 12,80 $ je Aktie.",
-   "stand": "2026-12-28"
+   "stimmung": "gemischt",
+   "headline": "Solarwerte trotz hoher Margen im Jahrestief – Atomstrom-Betreiber gefragt",
+   "zusammenfassung": "First Solar schloss am 24.12. bei 149,78 $, rund 43 % unter Jahresbeginn, obwohl die Bruttomarge bei 58 % liegt; China kündigte am 26.12. an, Überkapazitäten bei Solar und Batterien 2027 zu bremsen, nannte aber keine Quoten. Constellation steigerte den Umsatz im 3. Quartal um 45 % auf 9,55 Mrd. $ dank Rechenzentrums-Nachfrage, die Aktie liegt 2026 dennoch rund 20 % im Minus.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Healthcare",
    "stimmung": "positiv",
-   "headline": "FDA-Premieren zum Jahresende: Krebs-Bluttest und Novos CagriSema zugelassen",
-   "zusammenfassung": "Die FDA ließ im Dezember mit Grails Galleri den ersten Bluttest zur Früherkennung vieler Krebsarten sowie Novo Nordisks Abnehmmittel CagriSema (Glemway) zu, das in Studien 20,4 % Gewichtsverlust gegenüber 3 % unter Placebo brachte. AstraZeneca lizenzierte zudem für bis zu 440 Mio. $ ein Atemwegsmittel von SpliSense.",
-   "stand": "2026-12-28"
+   "headline": "FDA-Zulassungen für Grail und Novo – Eli Lilly beendet das Jahr mit 25 % Plus",
+   "zusammenfassung": "Die FDA ließ in der Woche bis 26.12. Grails Galleri als ersten Bluttest zur Früherkennung vieler Krebsarten und Novo Nordisks Abnehmmittel CagriSema (Glemway) zu. Eli Lilly steigerte den Umsatz im 3. Quartal um 38,6 % auf 24,4 Mrd. $, getragen von 53 % mehr Absatzmenge bei 15 % niedrigeren Preisen; das mittlere Analystenziel liegt bei rund 1.531 $.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Pharma",
-   "stimmung": "positiv",
-   "headline": "Beschleunigte FDA-Prüfung für Mercks mRNA-Krebsimpfung, mehr Kontrollen in Indien",
-   "zusammenfassung": "Die FDA prüft die Kombination aus Mercks Keytruda und Modernas individualisierter mRNA-Therapie gegen Hautkrebs vorrangig (Entscheidung bis 28.6.2027); in der Studie sank das Rückfall- oder Sterberisiko um 42 %. Gleichzeitig kontrollierte die FDA 2026 indische Pharmawerke zu 87 % unangekündigt (2025: 47 %), was Generikahersteller unter Druck setzt.",
-   "stand": "2026-12-28"
+   "stimmung": "gemischt",
+   "headline": "Milliarden-Lizenzdeals und Studiendaten prägen die Pharma-Woche vor J.P. Morgan",
+   "zusammenfassung": "Amgen geht mit Soufflé Therapeutics eine siRNA-Partnerschaft über bis zu 7,1 Mrd. $ ein (500 Mio. $ vorab), AbbVie lizenziert ein GLP-1/GIP-Mittel von Raynovent für bis zu 2,2 Mrd. $; AstraZeneca (Saphnelo) und Regeneron meldeten Phase-3-Erfolge, Novartis' Ianalumab verfehlte dagegen das Ziel. Pfizer gilt vor der J.P.-Morgan-Konferenz im Januar als Bewährungsprobe, nachdem der Konzern 2026 in Abnehmmittel, Zelltherapie, KI und Impfstoffe investierte.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cyberwerte mit starkem Dezember: Fortinet rund 40 Prozent im Plus",
-   "zusammenfassung": "Bis 24.12. stieg Fortinet im Dezember um 40 %, Palo Alto um 24 %, Cloudflare um knapp 20 % und Zscaler sowie CrowdStrike um gut 10 %, während der S&P 500 nur rund 1 % zulegte. Anleger setzen auf höhere Sicherheitsbudgets wegen KI-gestützter Angriffe und der Umstellung auf quantensichere Verschlüsselung, Analysten warnen aber vor hohen Bewertungen.",
-   "stand": "2026-12-28"
+   "headline": "Cybersecurity-Rally im Dezember: Fortinet mit 40 % Plus an der Spitze",
+   "zusammenfassung": "Bis zum 24.12. stiegen im Dezember Fortinet um 40 %, Palo Alto um 24 %, Cloudflare um knapp 20 %, Zscaler um 11 % und CrowdStrike um 10 %, während der S&P-500-ETF nur 1 % zulegte. Auslöser war die NSA-Warnung vom 2.12. zum schnellen Umstieg auf quantensichere Verschlüsselung; OpenAI und Anthropic erklärten später, die Schwachstellen seien keine akute Gefahr.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Defense",
-   "stimmung": "gemischt",
-   "headline": "Rüstung zwischen Großaufträgen und Friedenssignalen",
-   "zusammenfassung": "Ondas stieg am 24.12. um 10 % auf 5,17 $, nachdem die US-Armee einen Rahmenvertrag zur Drohnenabwehr über bis zu 500 Mio. $ vergab (erster Abruf nur rund 0,87 Mio. $). In Deutschland bewilligte der Haushaltsausschuss 15 Projekte über 20,7 Mrd. €, doch Rheinmetall leidet unter Friedensschlagzeilen und notiert rund 47 % unter Vorjahr.",
-   "stand": "2026-12-28"
+   "stimmung": "positiv",
+   "headline": "US-Schlag gegen Kuba hebt Rüstungswerte – Rheinmetall erholt sich",
+   "zusammenfassung": "Nach Trumps Angriff auf Militäranlagen in Havanna stiegen Lockheed Martin, RTX und Northrop Grumman am 28.12. vorbörslich um rund 1 %, während der Gesamtmarkt nachgab; Brent-Öl lag bei knapp 91 $. In Deutschland legte Rheinmetall um gut 3 % zu, Ondas sicherte sich einen Drohnenabwehr-Rahmenvertrag der US-Armee über bis zu 500 Mio. $.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Robotik",
-   "stimmung": "gemischt",
-   "headline": "Humanoide Roboter: Agility-Aktie springt über alle Kursziele",
-   "zusammenfassung": "Agility Robotics stieg nach neuen Kundenverträgen mit GXO und AGCO binnen drei Handelstagen um rund 57 % auf 16,17 $, bei zuletzt nur 0,4 Mio. $ Jahresumsatz und knapp 500 Mio. $ Verlust. Branchenweit liefen 2026 erstmals Tausende humanoide Roboter vom Band, private Geldgeber steckten über 11 Mrd. $ in die Branche, chinesische Hersteller dominieren die Auslieferungen.",
-   "stand": "2026-12-28"
+   "stimmung": "negativ",
+   "headline": "Humanoide Roboter: China liefert 50.000 Stück, Agility-Aktie fällt vor CES",
+   "zusammenfassung": "Agility Robotics fiel am 28.12. um fast 11 % auf 15,86 $ und gab damit einen Teil der Rally vom Heiligabend ab; Anfang Januar soll auf der CES ein Prototyp des Digit 5 gezeigt werden. Laut Financial Times dürften chinesische Hersteller 2026 mehr als 50.000 humanoide Roboter ausliefern, während Teslas Optimus erst Ende 2027 frei verkauft werden soll.",
+   "stand": "2026-12-29"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Rocket Lab beendet Rekordjahr mit 26. Electron-Start",
-   "zusammenfassung": "Rocket Lab brachte am 27.12. mit dem 26. Electron-Flug des Jahres einen Erdbeobachtungssatelliten ins All, ein neuer Jahresrekord bei 100 % Erfolgsquote und mehr als 100 Starts im Auftragsbestand. Der Sektor bleibt aber schwankungsanfällig: Planet Labs enttäuschte mit seinem Quartalsausblick, und beim Satellitenbetreiber Telesat fordern Gläubiger 22,5 % der Anteile.",
-   "stand": "2026-12-28"
+   "headline": "Raumfahrtwerte schließen schwaches Jahr – neue NASA-Mondaufträge als Lichtblick",
+   "zusammenfassung": "Nach dem SpaceX-Börsengang im Juni flossen Gelder aus anderen Raumfahrtwerten ab: AST SpaceMobile liegt 2026 rund 59 % im Minus, Intuitive Machines 37 %, Rocket Lab 19 % und Redwire 17 %, während SpaceX etwa 2 % zulegte. Voyager erhielt einen NASA-Auftrag über rund 160 Mio. $ für eine Mondmission 2029, und Rocket Lab beendete das Jahr mit dem 105. Electron-Start.",
+   "stand": "2026-12-29"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "28.12.2026, 06:25 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "29.12.2026, 06:25 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

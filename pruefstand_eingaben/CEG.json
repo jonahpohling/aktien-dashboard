@@ -1,0 +1,248 @@
+{
+ "symbol": "CEG",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nicht jetzt kaufen: Der Signalwechsel auf „Einstieg denkbar“ kommt nur daher, dass der Kurs auf 275,06 $ gefallen ist. Er liegt knapp über einer noch fallenden 200-Tage-Linie, ein Boden ist nicht bestätigt, und zum heutigen Kurs fehlt eine Sicherheitsmarge gegenüber unserem fairen Wert (rund 280 $). Die nächste große Probe ist die Prognose 2027 im Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 28.12.: 275,06 $, nur 1,0 % über der 200-Tage-Linie (272,34 $), die weiter fällt (Steigung −1,5 %). Über der 50-Tage-Linie (257,89 $, +6,7 %), die aber noch unter der 200-Tage-Linie liegt. Seit dem Hoch vom 23.12. (281,66 $) −2,3 %, nach +25 % vom Tief am 11.12. (225,93 $). Höhere Tiefs sind weder auf Tages- noch auf Wochenbasis bestätigt (Wochentiefs 254,32 → 237,41 $). Widerstände 279,77–281,66 $, dann 297,61–300,40 $. 3 Monate +5,6 %, 6 Monate +8,7 %, klar besser als der Sektor im Dashboard (+8,2 bzw. +27,2 Prozentpunkte). Schwankung 60 % im Jahr, über dem Jahresmittel (51 %) – ein Warnsignal.",
+   "quellen": ["data/_pruefstand_basis.json"]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "KGV 21,7 und Forward-KGV 22,9 (Dashboard) etwa beim Sektor-Median (21,3/21,0). Auf den Konsens 2027 von 13,38 $ (TIKR, 15.12.) rund 20,6-fach, auf 2028 (17,06 $, TIKR 24.12.) rund 16,1-fach (eigene Rechnung). Kurs-Umsatz-Verhältnis rund 2,9 (Trefis 24.12.). Der wahrscheinlichkeitsgewichtete Wert unserer Szenarien liegt mit rund 280 $ beim Kurs; die Bewertungsgrenze für ein Limit (Base 280 $ minus 20 %) liegt bei 224 $ – unter dem 52-Wochen-Tief. Kursziele: Konsens 337 $ (TIKR, vor einem Jahr 400 $), zuletzt gesenkt (KeyBanc 308 $, Citi 292 $), Wells Fargo bestätigt 352 $ (11.12.).",
+   "quellen": [
+    "https://www.tikr.com/de/blog/constellation-energy-has-lost-38-in-a-year-wells-fargo-still-sees-352",
+    "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra",
+    "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q3 (8-K, 9.11.): bereinigt 5,06 $ je Aktie (Vorjahr 3,04 $), Prognose 2026 12,50–12,80 $. Nettoverschuldung rund 22,8 Mrd. $ (30.9., eigene Rechnung aus 8-K); freier Cashflow in neun Monaten rund 1,5 Mrd. $ (eigene Rechnung) gegenüber 3,0 Mrd. $ Rückkäufen – Rückkäufe teils auf Kredit. Stärken: 2026 über 8.500 MW langfristig verkauft, bis 2032 rund 45 % der CO₂-freien Flotte abgesichert (Trefis); Google-Verträge über 3.590 MW (6.10.). 8-K vom 22.12.: alle PJM-Kraftwerke für 2029/30 zugeschlagen, 18.625 MW, davon 15.650 MW Kernkraft. Wichtige Einschränkung aus demselben 8-K: Kapazitätserlöse der Kernkraftwerke zählen bei der staatlichen Kernkraft-Steuergutschrift mit, die mit steigenden Erlösen sinkt – der Netto-Vorteil ist also kleiner als der Brutto-Erlös. Neu: Ex-Finanzchef Daniel Eggers wird ab 1.1.2027 President und COO (Firmenmitteilung 9.12.), ordentliche Nachfolgeplanung.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
+    "https://www.stocktitan.net/sec-filings/CEG/8-k-constellation-energy-corp-reports-material-event-5f77921da0de.html",
+    "https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html",
+    "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Gemischt mit Abwärtstendenz: Laut Zacks (9.12.) verschob sich der Konsens im letzten Monat um −9,0 % (welcher Zeitraum genau gemeint ist, nennt der Artikel nicht; Zacks Rank 3 = Halten). Konsens 2027 bei TIKR leicht gesunken (13,41 → 13,38 $ zwischen 10. und 15.12.), 2028 dagegen gestiegen (16,85 → 17,06 $ bis 24.12.). Kursziele zuletzt eher gesenkt (KeyBanc 321 → 308 $, Citi 297 → 292 $). Leerverkäufe gering: 11,7 Mio. Aktien zum 15.12. (+1,9 %), 3,1 Tage zum Eindecken – rund 3,3 % der Aktien (eigene Rechnung über die Marktkapitalisierung). Insider: ein kleiner Kauf, keine Verkäufe in sechs Monaten (Quiver, 14.12.). Die Auktion am 22.12. war erwartet (Kursreaktion +0,7 %).",
+   "quellen": [
+    "https://swingtradebot.com/news-articles/23235571-constellation-energy-corporation-ceg-down-103",
+    "https://www.tikr.com/de/blog/constellation-energy-has-lost-38-in-a-year-wells-fargo-still-sees-352",
+    "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra",
+    "https://therighttrader.com/short-interest/ceg"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Knappheit stützt die These: PJM fehlten in der Auktion 16,3 GW, PJM-Chef David Mills sprach am 23.12. von einer „echten Bedrohung der Versorgungssicherheit“ und hält kontrollierte Abschaltungen in Virginia, Maryland und D.C. schon ab Sommer 2027 für möglich (TIKR). Genau das erhöht aber den politischen Druck: Mills wirft Erzeugern vor, Kapazität zurückzuhalten, um höhere Preise von Rechenzentren zu erzielen – das ist eine Vorlage für Eingriffe. FERC hat PJMs Sonderbeschaffung bis 28.2.2027 ausgesetzt (TD Cowen: „akute Unsicherheit“), FERC soll Großkundenverträge im 1. Halbjahr 2027 genehmigen (Trefis). Zinsen: Markt erwartet eine weitere Fed-Erhöhung (24/7 Wall St, 16.12.). Dollarrisiko für Euro-Anleger: Euro +10 % kostet rund 9 % Rendite in EUR.",
+   "quellen": [
+    "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra",
+    "https://stocktwits.com/news-articles/Markets/Equity/ceg-nrg-tln-stocks-in-spotlight-td-cowen-warns-of-acute-uncertainty-after-ferc-delays-pjm-s-plan-to-meet-ai-demand/cZMFLBTRBLQ",
+    "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "Nächste Zahlen (Q4 2026 und Ausblick 2027/2028) im Februar 2027, Termin nicht bestätigt: Earnings Whispers erwartet den 8.2. vor Börsenbeginn (Konsens 2,61 $ je Aktie, 7,79 Mrd. $ Umsatz), im Vorjahr berichtete Constellation am 24.2. Das sind mindestens 28 Handelstage. Die Prognose ist das nächste große Risiko (Kill-Marke 13,00 $ für 2027). Ohne festen Termin: FERC-Entscheidung zur PJM-Sonderbeschaffung (Frist 28.2.), FERC-Genehmigung der Großkundenverträge, Klagen von Verbraucheranwälten gegen PJM.",
+   "quellen": [
+    "https://www.earningswhispers.com/stocks/CEG",
+    "https://www.businesswire.com/news/home/20260223802465/en/",
+    "https://stocktwits.com/news-articles/Markets/Equity/ceg-nrg-tln-stocks-in-spotlight-td-cowen-warns-of-acute-uncertainty-after-ferc-delays-pjm-s-plan-to-meet-ai-demand/cZMFLBTRBLQ"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Primär: Q3-8-K (frühere Prüfung), Personalmitteilung und Dividendenmitteilung von Constellation, Inhalt des 8-K zur Auktion über StockTitan (Zusammenfassung, Original auf EDGAR war heute nicht abrufbar). Kursziele, Konsens und Revisionen nur über Datenportale (TIKR, Zacks-Syndikation), die Zacks-Angabe zum Revisionszeitraum ist unklar. Zahlentermin nur geschätzt, zwei Portale nennen unterschiedliche Tage. Short-Quote aus FINRA-Daten über ein Portal. Seit dem 24.12. keine neue Firmen- oder Qualitätspresse-Meldung gefunden; der Rückgang am 28.12. (−2,0 %) bleibt ohne erkennbaren Anlass.",
+   "quellen": [
+    "https://www.stocktitan.net/sec-filings/CEG/8-k-constellation-energy-corp-reports-material-event-5f77921da0de.html",
+    "https://www.constellationenergy.com/news/2026/10/constellation-energy-corporation-declares-dividend-q3-2026.html",
+    "https://www.earningswhispers.com/stocks/CEG"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Constellation besitzt die größte Kernkraftflotte der USA; CO₂-freier Grundlaststrom ist knapp, neue Kernkraftwerke brauchen ein Jahrzehnt, und 20-Jahres-Verträge mit Google und anderen Großkunden machen einen wachsenden Teil der Erträge planbar – ein echter Burggraben (schwer angreifbarer Wettbewerbsvorteil). Die Rekord-Unterdeckung bei PJM zeigt, dass bestehende Kraftwerke über Jahre gefragt bleiben. Mit Calpine kam eine große Gasflotte hinzu, die das Geschäft breiter, aber zyklischer und verschuldeter macht. Gegen das Modell spricht der politische Gegenwind: Drohen Stromabschaltungen und steigende Rechnungen, werden Preisdeckel, Marktreformen und Auflagen für Rechenzentren wahrscheinlicher.",
+ "pre_mortem": [
+  "Politik greift ein: PJM-Staaten oder FERC setzen dauerhafte Preisdeckel oder Pflichten zur Kapazitätsbereitstellung durch, die nächste Auktion fällt deutlich, Kapazitätserlöse sinken",
+  "Prognose 2027 im Februar enttäuscht (unter 13 $ je Aktie), der KI-Rechenzentrums-Boom kühlt ab, neue Lieferverträge bleiben aus, der Markt bewertet Constellation wie einen normalen Stromerzeuger (KGV um 10–12)",
+  "Betriebsproblem oder Sicherheitsvorfall in einem Kernkraftwerk, kombiniert mit hoher Verschuldung nach Calpine"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 im Februar über 14 $ je Aktie und bestätigter Pfad zu rund 17 $ in 2028",
+  "Neue Langfristverträge mit Hyperscalern für bestehende Kernkraft, von FERC genehmigt",
+  "Politischer Druck auf PJM bleibt ohne harte Preisdeckel"
+ ],
+ "gegenthese": "Die Knappheit ist so groß, dass PJM selbst vor Abschaltungen ab 2027 warnt – Constellation besitzt genau das knappe Gut und kostet nur rund 16-mal den erwarteten Gewinn 2028, deutlich unter dem Konsens-Kursziel von 337 $. Wer auf 225–240 $ wartet, verpasst womöglich den Moment, in dem der Markt die Knappheit wieder mit einer Prämie bewertet.",
+ "kill_kriterien": [
+  "Schlusskurs unter 237 $ (Wochentief 20.11.) → Erholung gescheitert, Urteil Richtung widersprochen; unter 225,43 $ (52-Wochen-Tief) → Abwärtstrend bestätigt",
+  "Prognose 2027 bei den Zahlen im Februar unter 13,00 $ je Aktie",
+  "Beschluss von FERC oder PJM-Staaten zu einem dauerhaften Preisdeckel oder einer Pflicht, Kapazität zu festen Preisen bereitzustellen",
+  "Für ein besseres Urteil: Wochenschluss über 300 $ bei drehender 200-Tage-Linie oder Rücksetzer Richtung 240–255 $ mit höherem Tief über 225 $"
+ ],
+ "bias_check": "Der Signalwechsel ist rein mechanisch (Kurs fiel um 2 % näher an die 200-Tage-Linie) und keine neue Information. Gefahr der Ankerwirkung durch das Jahreshoch (378,50 $) und das Konsensziel (337 $). Umgekehrt habe ich die politischen Risiken stark gewichtet; Kernkraft genießt parteiübergreifend Rückhalt, und die Warnungen des PJM-Chefs stärken auch die Verhandlungsposition der Erzeuger.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-08",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026 + Prognose 2027 (geschätzt)",
+  "titel": "Constellation: Zahlen Q4 2026 und Ausblick 2027/2028 – Datum geschätzt (Earnings Whispers: 8.2. vor US-Börsenbeginn; Vorjahr 24.2.), nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 130.0,
+   "annahmen": {
+    "eps_2028": 13.0,
+    "multiple": "KGV 10 (Bewertung eines normalen Stromerzeugers ohne KI-Prämie)",
+    "umsatz": "stagnierend, Kapazitätspreise nach Reform deutlich niedriger",
+    "nettoverschuldung": "rund 22,8 Mrd. $ (30.9.), über den Zinsaufwand im EPS enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "13,0 × 10 = 130 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Politische Preisdeckel und Marktreformen, schwache Prognose 2027, Abkühlung der Rechenzentrums-Nachfrage.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 49,
+   "kursziel": 280.0,
+   "annahmen": {
+    "eps_2028": 16.0,
+    "eps_hinweis": "rund 6 % unter dem Konsens 2028 (17,06 $, TIKR 24.12.) als Abschlag für sinkende Revisionen, Steuergutschrift-Verrechnung und politisches Risiko",
+    "multiple": "KGV 17,5 (Ende 2027 auf den Gewinn 2028)",
+    "nettoverschuldung": "im EPS über Zinsen enthalten",
+    "verwaesserung": "keine; Rückkäufe gleichen Mitarbeiteraktien aus",
+    "rechnung": "16,0 × 17,5 = 280 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Prognose 2027 im Rahmen des Konsens, politische Lage bleibt angespannt ohne harte Eingriffe.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 402.5,
+   "annahmen": {
+    "eps_2028": 17.5,
+    "multiple": "KGV 23 (Bewertung nahe dem Jahreshoch)",
+    "nettoverschuldung": "im EPS über Zinsen enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "17,5 × 23 = 402,5 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Neue Hyperscaler-Verträge, starke Prognose 2027, keine Preisdeckel – der Markt bewertet knappen CO₂-freien Strom wieder mit Prämie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "In Deutschland über Tradegate und Lang & Schwarz in EUR handelbar, Xetra-Notierung nicht geprüft; Spread nicht einzeln geprüft (bei US-Mid-Caps oft 0,1–0,5 %). Bei größerem Spread Order zu US-Handelszeiten (15:30–22:00 Uhr) aufgeben.",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "0,4265 $ je Quartal (zuletzt gezahlt am 4.12.2026), rund 1,71 $ im Jahr bzw. 0,6 % Rendite beim Kurs 275,06 $ (eigene Rechnung); in den Szenarien nicht enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+  "quelle": "https://www.constellationenergy.com/news/2026/10/constellation-energy-corporation-declares-dividend-q3-2026.html"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
+   "titel": "Constellation: Ergebnis Q3 2026 (8-K-Anlage, 9.11.2026) – aus früherer Prüfung",
+   "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja",
+   "kernaussage": "Bereinigt 5,06 $ je Aktie, Prognose 2026 12,50–12,80 $; rund 23,4 Mrd. $ Schulden gegen 0,6 Mrd. $ Kasse, 3,0 Mrd. $ Rückkäufe in neun Monaten.",
+   "gegenargument": "Freier Cashflow wird nicht ausgewiesen; nach eigener Rechnung decken die Mittel die Rückkäufe nicht."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/CEG/8-k-constellation-energy-corp-reports-material-event-5f77921da0de.html",
+   "titel": "StockTitan: Zusammenfassung des 8-K vom 22.12.2026 zur PJM-Auktion 2029/30",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 8, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "ja",
+   "kernaussage": "Alle PJM-Anlagen zugeschlagen, 18.625 MW zu rund 338 $ je MW und Tag ab 1.6.2029; Kapazitätserlöse der Kernkraft zählen bei der Steuergutschrift als Einnahmen mit.",
+   "gegenargument": "Die Steuergutschrift sinkt bei höheren Erlösen – der Netto-Vorteil ist kleiner als die oft zitierten 2,3 Mrd. $ im Jahr; Zahlungen fließen erst ab Mitte 2029."
+  },
+  {
+   "url": "https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html",
+   "titel": "Constellation: Daniel Eggers wird President und COO (9.12.2026)",
+   "quelle_tier": 1, "aussage_typ": "unternehmensaussage", "qualitaet_punkte": 8, "konfidenz": "B", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "Der frühere Finanzchef übernimmt ab 1.1.2027 das Tagesgeschäft und berichtet an CEO Dominguez.",
+   "gegenargument": "Nachfolge für die Finanzrolle wird nicht genannt; für den Unternehmenswert kaum relevant."
+  },
+  {
+   "url": "https://www.constellationenergy.com/news/2026/10/constellation-energy-corporation-declares-dividend-q3-2026.html",
+   "titel": "Constellation: Dividende 0,4265 $ je Aktie (30.10.2026)",
+   "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "Quartalsdividende 0,4265 $, Stichtag 16.11., Zahltag 4.12.2026.",
+   "gegenargument": "Mit rund 0,6 % Rendite für die Anlageentscheidung nebensächlich."
+  },
+  {
+   "url": "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra",
+   "titel": "TIKR: PJM-Chef warnt vor Versorgungsrisiko und möglichen Abschaltungen 2027 (24.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "teilweise",
+   "kernaussage": "PJM fehlen 16,3 GW; der PJM-Chef hält kontrollierte Abschaltungen ab Sommer 2027 für möglich und wirft Erzeugern vor, Kapazität für höhere Rechenzentrumspreise zurückzuhalten; Konsens-EPS 2028 17,06 $.",
+   "gegenargument": "Der Autor leitet daraus Preissetzungsmacht ab; die gleiche Aussage ist aber auch eine Steilvorlage für politische Eingriffe gegen Erzeuger."
+  },
+  {
+   "url": "https://www.tikr.com/de/blog/constellation-energy-has-lost-38-in-a-year-wells-fargo-still-sees-352",
+   "titel": "TIKR: Constellation hat 38 % verloren, Wells Fargo sieht weiter 352 $ (15.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja",
+   "kernaussage": "Wells Fargo bestätigt Übergewichten mit 352 $ (11.12.), KeyBanc 308 $, Citi 292 $; Konsensziel 337 $ nach 400 $ vor einem Jahr; Konsens-EPS 2027 13,38 $.",
+   "gegenargument": "Kursziele sinken seit einem Jahr – die Analysten laufen dem Kurs hinterher, nicht umgekehrt."
+  },
+  {
+   "url": "https://swingtradebot.com/news-articles/23235571-constellation-energy-corporation-ceg-down-103",
+   "titel": "Zacks (syndiziert): Constellation seit den Zahlen −10,3 % (9.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "teilweise",
+   "kernaussage": "Der Zacks-Konsens verschob sich im letzten Monat um −9,0 %; Zacks Rank 3 (Halten).",
+   "gegenargument": "Der Artikel sagt nicht, für welchen Zeitraum der Konsens gilt; TIKR zeigt für 2028 steigende Schätzungen."
+  },
+  {
+   "url": "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24",
+   "titel": "Trefis: Should I buy Constellation Energy stock after its fall? (24.12.2026)",
+   "quelle_tier": 4, "aussage_typ": "meinung_spekulation", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja",
+   "kernaussage": "Umsatz +40 % im letzten Jahr (vor allem Calpine), 8.500 MW langfristig verkauft, FERC soll Großkundenverträge im 1. Halbjahr 2027 genehmigen; Ausblick 2027/28 im Februar.",
+   "gegenargument": "Werbefinanzierte Analyseseite ohne eigene Bewertung; Wachstum stammt überwiegend aus einer Übernahme, nicht organisch."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/Markets/Equity/ceg-nrg-tln-stocks-in-spotlight-td-cowen-warns-of-acute-uncertainty-after-ferc-delays-pjm-s-plan-to-meet-ai-demand/cZMFLBTRBLQ",
+   "titel": "Stocktwits: FERC setzt PJM-Sonderbeschaffung bis 28.2.2027 aus, TD Cowen warnt (30.9.2026)",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja",
+   "kernaussage": "FERC billigte PJMs Plan für 6.831 MW nur teilweise und setzte ihn wegen Kostenverteilung und Sicherheiten bis 28.2.2027 aus.",
+   "gegenargument": "Alt und eingepreist; PJM kann einen überarbeiteten Vorschlag einreichen."
+  },
+  {
+   "url": "https://therighttrader.com/short-interest/ceg",
+   "titel": "The Right Trader: Short Interest CEG (FINRA-Stichtag 15.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "11,7 Mio. Aktien leerverkauft (+1,9 %), 3,1 Tage zum Eindecken.",
+   "gegenargument": "Datenportal ohne Prozentangabe zum Streubesitz; niedrige Quote sagt nichts über die Richtung."
+  },
+  {
+   "url": "https://www.earningswhispers.com/stocks/CEG",
+   "titel": "Earnings Whispers: Nächster Zahlentermin Constellation (abgerufen 29.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "bericht_unbestaetigt", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "mittel", "eingepreist": "unklar",
+   "kernaussage": "Erwartet Zahlen am 8.2.2027 vor Börsenbeginn, Konsens 2,61 $ je Aktie und 7,79 Mrd. $ Umsatz.",
+   "gegenargument": "Nicht vom Unternehmen bestätigt; im Vorjahr kamen die Zahlen erst am 24.2. Nur als Termin-Warnsignal genutzt."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/25/the-1-nuclear-energy-stock-id-add-to-a-long-term-portfolio-right-now/",
+   "titel": "Motley Fool: The 1 Nuclear Energy Stock I'd Add Right Now (25.12.2026, aus data/webnews.json)",
+   "quelle_tier": 4, "aussage_typ": "meinung_spekulation", "qualitaet_punkte": 2, "konfidenz": "E", "relevanz": "gering", "eingepreist": "unklar",
+   "kernaussage": "Meinungsbeitrag zu einer Kernkraftaktie; nur die Überschrift bewertet, nicht gelesen.",
+   "gegenargument": "Werbegetriebene Meinung ohne eigene Recherche; fließt nicht ins Urteil ein."
+  }
+ ],
+ "negativ_suche": [
+  "Constellation Energy downgrade OR lawsuit OR \"price target\" late December 2026 (29.12.; keine neue Herabstufung oder Klage; nur ältere Zielsenkungen KeyBanc 308 $, Citi 292 $)",
+  "Constellation CEG shares PJM governors price cap data center week December 2026 (29.12.; PJM-Chef warnt vor Abschaltungen und wirft Erzeugern Zurückhaltung vor → politisches Risiko; FERC-Aussetzung bis 28.2.)",
+  "Constellation Energy 2027 EPS consensus estimate revision Zacks December 2026 (29.12.; Zacks: Konsens −9,0 % in einem Monat, Rank 3)",
+  "CEG short interest December 2026 days to cover (29.12.; 11,7 Mio. Aktien, 3,1 Tage, unauffällig)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Anlass ist nur ein mechanischer Signalwechsel; seit der letzten vollen Prüfung (24.12.) gab es keine neue Firmenmeldung. Neu eingeflossen sind die Zacks-Abwärtsrevision (P4 −1 Punkt, Zeitraum unklar), die Steuergutschrift-Verrechnung aus dem 8-K und die Abschalt-Warnung des PJM-Chefs, die ich politisch eher negativ werte. Das Base-Szenario bewertet jetzt Ende 2027 den Gewinn 2028 (16,0 × 17,5 = 280 $) statt einer Mischung aus 2027 und 2028 – methodisch konsistenter, ändert aber den fairen Wert kaum. Die Bear-Annahme (KGV 10) ist hart, aber bei 60 % Jahresschwankung für die Kalibrierung nötig. Das EDGAR-Original des 8-K konnte ich nicht selbst öffnen (Zugriff nicht freigegeben), der Zahlentermin bleibt unsicher."
+}

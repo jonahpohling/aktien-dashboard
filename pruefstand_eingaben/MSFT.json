@@ -1,0 +1,219 @@
+{
+ "symbol": "MSFT",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Noch nicht zum heutigen Kurs kaufen: Microsoft (463,73 $) steht zwar wieder in der Nähe der steigenden 200-Tage-Linie, doch ein Boden ist nicht bestätigt, und die Sorge um den Großkunden OpenAI ist gewachsen – OpenAI hat von 20 Mrd. $ neuem Geld bisher nur rund 11 Mrd. $ eingesammelt. Ein Kauf bietet sich erst bei einem Rücksetzer Richtung 425 $ an; die Zahlen kommen voraussichtlich Ende Januar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 8,
+   "begruendung": "Schluss 28.12.: 463,73 $, 2,9 % über der steigenden 200-Tage-Linie (450,78 $, Steigung +2,1 %) – daher der Signalwechsel auf „Einstieg denkbar“; aber 6,2 % unter der 50-Tage-Linie (494,14 $). Die 50-Tage-Linie liegt noch über der 200-Tage-Linie. Nach sechs Gewinntagen bis 24.12. (+10,5 % vom Tief 422,28 $ am 15.12.) am 28.12. leicht nachgebend (−0,6 %). Die Tagestiefs fallen noch (484,52 → 450,00 → 422,28 $), die Wochentiefs steigen. 3 Monate −8,9 % (2,3 Punkte besser als der Tech-Sektor im Dashboard), 6 Monate +19,1 % (+16,1 Punkte). Jahresschwankung 33 % gegenüber 36,6 % im 1-Jahres-Mittel. Widerstände 483,68 und 487,20 $.",
+   "quellen": ["data/_pruefstand_basis.json", "https://kalkine.com/news/technology/microsoft-nasdaqmsft-shares-close-higher-as-chip-rally-and-trade-truce-extension-lift-tech"]
+  },
+  "p2_bewertung": {
+   "punkte": 13,
+   "begruendung": "KGV 24,2 und Forward-KGV 22,3 (Dashboard) knapp über dem Tech-Median (22,1/21,7). Konsens laut Datenportal (Stand 23.12.): Gewinn je Aktie GJ 2027 (bis Juni 2027) 20,08 $, GJ 2028 24,11 $ (+20 %); auf den GJ-2028-Gewinn zahlt man rund 19,2-mal (eigene Rechnung 463,73 / 24,11). Bei 18–20 % Gewinnwachstum ein PEG (KGV geteilt durch Wachstum) um 1,1–1,2 – fair für die Qualität. Konsens-Kursziel 636,55 $ (58 Analysten, 24/7 Wall St 16.12.). Abzug: freier Cashflow sinkt, weil sich die Investitionen fast verdoppelten (Q1: 39,4 Mrd. $ nach 19,4 Mrd. $); steigende Abschreibungen auf KI-Hardware belasten künftige Margen.",
+   "quellen": ["data/aktien.json", "https://tenetinvesting.com/stock/MSFT/analyst", "https://247wallst.com/investing/2026/12/16/apple-crashed-8-over-a-month-30-gains-lie-ahead-per-this-team-of-pro-analysts/", "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 14,
+   "begruendung": "Q1 GJ 2027 (bis 30.9., Firmenmitteilung): Umsatz 92,3 Mrd. $ (+19 %), Microsoft Cloud 63,9 Mrd. $ (+30 %), Azure +48 %, operativer Cashflow 58,0 Mrd. $, Investitionen 39,4 Mrd. $. Auftragsbestand 677 Mrd. $ (+73 %). Investitionen aus eigenem Cashflow, keine Verwässerung. Klumpenrisiko OpenAI (rund 10 Mrd. $ Umsatz im Quartal, 7,2 Mrd. $ offene Forderungen laut 10-Q) hat sich verschärft: Laut Fortune (16.12.) sind von OpenAIs neuer 20-Mrd.-$-Runde erst rund 11 Mrd. $ zugesagt, die Bewertung wurde von mindestens 1,4 auf 1,25 Bio. $ gesenkt, und der Jahresumsatz lag Ende November laut WSJ rund ein Fünftel unter Plan; PitchBook schätzt OpenAIs Mittelabfluss auf 45 Mrd. $ (2026) und 40 Mrd. $ (2027). Deshalb einen Punkt weniger als zuvor.",
+   "quellen": ["https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast", "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf", "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/", "https://valueaddvc.com/pulse/openai-pitchbook-45b-burn-20b-round-unfilled-2026"]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Gemischt. Gewinnschätzungen laut Datenportal (Stand 23.12.): GJ 2027 in 90 Tagen von 19,45 auf 20,08 $ (+3,3 %), GJ 2028 +2,7 %; fürs laufende Quartal minimal gesenkt (4,87 → 4,86 $). Kursziele: Citi 680 → 650 $ (18.12., Kaufen), Konsens um 634–637 $. Leerverkäufe sehr gering: 66,9 Mio. Aktien bzw. 0,9 % des Streubesitzes, 2,3 Tage zum Eindecken (Stichtag 13.11., +9,8 %). Neu: Nadella-Essay zu KI-Sicherheit (20.12.) trieb den Kurs am 21.12. um 2 % – keine fundamentale Nachricht. Weiter belastend: drei größere Ausfälle in fünf Wochen (u. a. Azure Storage 13./14.12., Kurs −2,7 % am 14.12.). Insidergeschäfte nicht geprüft.",
+   "quellen": ["https://tenetinvesting.com/stock/MSFT/analyst", "https://www.tradingpedia.com/2026/12/21/microsoft-bounces-off-422-low-target-cut-weighs/", "https://www.benzinga.com/node/63790481", "https://kalkine.ca/news/technology/why-did-microsoft-nasdaqmsft-gain-2-after-satya-nadella-backed-limits-and-safeguards-on-ai", "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-15-2026/"]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Kurzfristig etwas Rückenwind: USA und China verlängerten die Handelswaffenruhe um sechs Monate, der Präsident will das Chip-Exportgesetz unterzeichnen (Kalkine 24.12.). Gegenwind: 10-jährige US-Rendite um 5 %, der Markt erwartet eine weitere Fed-Erhöhung (24/7 Wall St 16.12.), Fed-Entscheidung am 27.1. möglicherweise am Tag der Microsoft-Zahlen. KI-Finanzierung bleibt der wunde Punkt (OpenAI-Runde stockt). Regulierung: mögliche EU-Gatekeeper-Einstufung von Azure, laufende FTC-Untersuchung zu Cloud und KI, Aktionärsklage aus Juni 2026 wegen angeblich verschleierter Azure-Abschwächung (Bundesgericht Seattle). Währung: ein um 10 % stärkerer Euro kostet Euro-Anleger rund 9 % Rendite.",
+   "quellen": ["https://kalkine.com/news/technology/microsoft-nasdaqmsft-shares-close-higher-as-chip-rally-and-trade-truce-extension-lift-tech", "https://247wallst.com/investing/2026/12/16/apple-crashed-8-over-a-month-30-gains-lie-ahead-per-this-team-of-pro-analysts/", "https://stocktwits.com/news-articles/markets/equity/msft-stock-rises-despite-shareholder-lawsuit/cZKfqwiR738", "data/sektornews.json"]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Zahlen zum Q2 GJ 2027 voraussichtlich in der Woche bis 29.1.2027 (Prognosemarkt Kalshi: 95 %), am wahrscheinlichsten Mittwoch, 27.1. nach US-Börsenschluss; Microsoft hat den Termin noch nicht bestätigt. Rund 20 Handelstage entfernt – kein Fünf-Tage-Fall, aber innerhalb der Limit-Gültigkeit (gilt nur bis zum Vortag). Erwartung rund 4,86 $ je Aktie und 96,7 Mrd. $ Umsatz; Firmenausblick Azure +49–50 % währungsbereinigt. Laufende Risiken ohne Termin: weitere Ausfälle, OpenAI-Finanzierungsnachrichten.",
+   "quellen": ["https://kalshi.com/markets/kxmsftearn/when-will-microsoft-release-its-q2-2027-earnings/kxmsftearn-q22027", "https://tenetinvesting.com/stock/MSFT/analyst", "https://kalkine.ca/news/technology/why-did-microsoft-nasdaqmsft-gain-2-after-satya-nadella-backed-limits-and-safeguards-on-ai"]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Kernzahlen aus Firmenmitteilung und 10-Q (Tier 1, frühere Prüfungen). Neu: Fortune (Tier 2) zur OpenAI-Finanzierung, sonst überwiegend Tier-3/4-Quellen (Kalkine, Datenportale). Schätzungsrevisionen nur aus einem Portal; Konsensseiten (ChartMill, Zacks) waren nicht lesbar. Short-Quote mit Stichtag 13.11. etwas alt. Zahlentermin nur aus Prognosemarkt und Muster. Kurs im Dashboard (Vortag 466,63 $) deckt sich mit Kalkine.",
+   "quellen": ["https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/", "https://tenetinvesting.com/stock/MSFT/analyst", "https://kalkine.com/news/technology/microsoft-nasdaqmsft-shares-close-higher-as-chip-rally-and-trade-truce-extension-lift-tech"]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Microsoft hat mit Microsoft 365, Windows und Azure hohe Wechselkosten und einen breiten Burggraben (schwer angreifbarer Wettbewerbsvorteil); der Auftragsbestand von 677 Mrd. $ gibt Sichtbarkeit über Jahre. Offen ist, ob Investitionen von 40–50 Mrd. $ pro Quartal angemessene Renditen bringen und wie viel des Bestands an OpenAI hängt, das selbst Mühe hat, frisches Geld einzusammeln. Häufigere Ausfälle, EU-Regulierung und die FTC-Untersuchung können Kunden das Wechseln erleichtern – ein schleichendes, kein akutes Risiko. Kapitalallokation solide: Investitionen aus eigenem Cashflow, Aktienzahl stabil.",
+ "pre_mortem": [
+  "OpenAI bekommt keine ausreichende Finanzierung und kürzt Azure-Abnahmen; Forderungen und Teile des Auftragsbestands fallen aus, Azure-Wachstum sinkt unter 35 %",
+  "Investitionen über 50 Mrd. $ pro Quartal treiben die Abschreibungen, Margen und freier Cashflow sinken, der Markt bewertet Microsoft mit einem KGV um 16",
+  "Steigende Zinsen (10-jährige Rendite über 5 %) und ein breiter Ausverkauf bei KI-Werten drücken alle Großkonzerne"
+ ],
+ "bull_bedingungen": [
+  "Azure wächst im Q2 und Q3 weiter mit 45 % oder mehr, Ausblick bestätigt",
+  "OpenAI schließt seine Finanzierung ab, oder frei werdende Kapazität geht nachweislich an andere Kunden",
+  "Freier Cashflow stabilisiert sich trotz Investitionen, Copilot bringt sichtbar zusätzlichen Umsatz"
+ ],
+ "gegenthese": "Die Gewinnschätzungen steigen seit 90 Tagen, Azure wächst fast 50 % und der Auftragsbestand ist um 73 % gewachsen; auf den Gewinn 2028 zahlt man nur gut 19-mal, und das Konsensziel liegt rund 37 % über dem Kurs. Wer auf einen Rücksetzer Richtung 425 $ wartet, zahlt bei guten Zahlen Ende Januar womöglich deutlich mehr.",
+ "kill_kriterien": [
+  "Schlusskurs unter 422,28 $ (Tief vom 15.12.) → Erholung gescheitert, Urteil Richtung widersprochen; unter 411,95 $ (Wochentief Mai) → Trendbruch",
+  "Azure-Wachstum im Q2-Bericht (voraussichtlich 27.1.2027) unter 45 % währungsbereinigt (Ausblick 49–50 %) oder Senkung des Ausblicks",
+  "Meldung, dass OpenAI Azure-Abnahmen kürzt, Zahlungen verzögert oder die Finanzierungsrunde scheitert",
+  "positiv: Schlusskurs über 494 $ (50-Tage-Linie) mit anschließendem höherem Tief über 450 $ → Trend neu bewerten"
+ ],
+ "bias_check": "Der Signalwechsel ist mechanisch (Kurs fiel von 3,6 % auf 2,9 % über die 200-Tage-Linie) und keine neue Information. Gefahr der Ankerwirkung durch das Rekordhoch (555,80 $) und das fast geschlossen positive Analystenlager – kein unabhängiger Beleg. Umgekehrt darf die OpenAI-Sorge nicht überzeichnet werden: Die neuen Zahlen stammen aus anonymen Investorenangaben, und Microsoft wird in den Berichten nicht direkt erwähnt.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-27",
+  "typ": "Quartalszahlen",
+  "kurz": "Q2 GJ 2027",
+  "titel": "Microsoft: Zahlen zum 2. Quartal GJ 2027 (voraussichtlich nach US-Börsenschluss; Termin von Microsoft noch nicht bestätigt, Prognosemarkt: Woche bis 29.1. zu 95 %)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 346.5,
+   "annahmen": {
+    "eps": 21.0,
+    "eps_hinweis": "Gewinn je Aktie der folgenden 12 Monate Ende 2027: 21,0 $ statt Konsens GJ 2028 von 24,11 $ (OpenAI-Ausfall, höhere Abschreibungen)",
+    "umsatz": "+10 bis 12 %, Azure unter 35 %",
+    "multiple": "KGV 16,5",
+    "nettoverschuldung": "Barmittel und Finanzschulden etwa ausgeglichen, Leasing im KGV enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "21,0 × 16,5 = 346,5 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "OpenAI kürzt Abnahmen, Azure bremst deutlich, Abschreibungen drücken die Marge, KI-Werte werden niedriger bewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 505.0,
+   "annahmen": {
+    "eps": 23.5,
+    "eps_hinweis": "leicht unter dem Konsens GJ 2028 (24,11 $) als Abschlag für Abschreibungen und OpenAI-Risiko",
+    "umsatz": "+15 bis 17 %",
+    "multiple": "KGV 21,5 (etwa heutiger Sektor-Median)",
+    "nettoverschuldung": "im KGV enthalten",
+    "verwaesserung": "keine; Rückkäufe gleichen Mitarbeiteraktien aus",
+    "rechnung": "23,5 × 21,5 ≈ 505 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Wachstum hält, Investitionen bleiben hoch, OpenAI bleibt Kunde, wächst aber langsamer.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 21,
+   "kursziel": 637.5,
+   "annahmen": {
+    "eps": 25.5,
+    "eps_hinweis": "über dem Konsens GJ 2028",
+    "umsatz": "+20 %, Azure über 45 %",
+    "multiple": "KGV 25",
+    "nettoverschuldung": "im KGV enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "25,5 × 25 = 637,5 $",
+    "eurusd": 1.067
+   },
+   "ausloeser": "Azure bleibt stark, Cashflow erholt sich, OpenAI-Finanzierung steht, Copilot setzt sich durch.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, Lang & Schwarz in EUR; Spread meist unter 0,1 % (Erfahrungswert, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "ca. 3–9 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "0,98 $ je Quartal (10-Q, frühere Prüfung), rund 0,85 % Rendite beim Kurs 463,73 $ (eigene Rechnung); nicht in den Szenarien enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+  "quelle": "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+   "titel": "Microsoft: Ergebnis Q1 GJ 2027, Investor Relations (28.10.2026) – aus früherer Prüfung",
+   "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 10, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja",
+   "kernaussage": "Umsatz 92,3 Mrd. $ (+19 %), operatives Ergebnis 45,9 Mrd. $ (+21 %), operativer Cashflow 58,0 Mrd. $ bei 39,4 Mrd. $ Investitionen.",
+   "gegenargument": "Seit Ende Oktober bekannt; sagt nichts über die OpenAI-Lage seither."
+  },
+  {
+   "url": "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf",
+   "titel": "Microsoft Form 10-Q, Quartal bis 30.09.2026 – aus früherer Prüfung",
+   "quelle_tier": 1, "aussage_typ": "fakt", "qualitaet_punkte": 9, "konfidenz": "A", "relevanz": "hoch", "eingepreist": "ja",
+   "kernaussage": "Auftragsbestand 677 Mrd. $; OpenAI brachte rund 10 Mrd. $ Umsatz im Quartal, 7,2 Mrd. $ Forderungen offen; Dividende 0,98 $ je Quartal.",
+   "gegenargument": "Stand Ende September; die OpenAI-Lage hat sich seither eingetrübt."
+  },
+  {
+   "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+   "titel": "Fortune: OpenAI kämpft mit dem Abschluss seiner Finanzierungsrunde (16.12.2026)",
+   "quelle_tier": 2, "aussage_typ": "bericht_unbestaetigt", "qualitaet_punkte": 7, "konfidenz": "B", "relevanz": "hoch", "eingepreist": "teilweise",
+   "kernaussage": "Von bis zu 20 Mrd. $ bei 1,25 Bio. $ Bewertung (zuvor mindestens 1,4 Bio. $) waren Anfang November erst 11 Mrd. $ zugesagt; der Jahresumsatz lag Ende November laut WSJ etwa ein Fünftel unter Plan.",
+   "gegenargument": "Angaben stammen von einem ungenannten Investor, OpenAI bestätigt sie nicht; im März sammelte OpenAI 122 Mrd. $ ein und hat damit noch Reserven. Microsoft wird nicht erwähnt."
+  },
+  {
+   "url": "https://valueaddvc.com/pulse/openai-pitchbook-45b-burn-20b-round-unfilled-2026",
+   "titel": "ValueAdd VC: OpenAI-Runde bei 11 Mrd. $, PitchBook erwartet 45 Mrd. $ Mittelabfluss (18.12.2026)",
+   "quelle_tier": 4, "aussage_typ": "bericht_unbestaetigt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "teilweise",
+   "kernaussage": "PitchBook-Analyst schätzt OpenAIs Mittelabfluss auf 45 Mrd. $ (2026) und 40 Mrd. $ (2027); CNBC nannte 15 Mrd. $ nicht formell geschlossene Zusagen.",
+   "gegenargument": "Zweitverwertung eines Fortune-Berichts; Schätzungen eines Datenanbieters, keine Unternehmenszahlen."
+  },
+  {
+   "url": "https://tenetinvesting.com/stock/MSFT/analyst",
+   "titel": "Tenet Investing: Analystenschätzungen Microsoft (Stand 23.12.2026) – aus früherer Prüfung",
+   "quelle_tier": 3, "aussage_typ": "analystenmeinung", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "teilweise",
+   "kernaussage": "Konsens GJ 2027 20,08 $ (+3,3 % in 90 Tagen), GJ 2028 24,11 $ (+2,7 %), Q2 4,86 $ bei 96,7 Mrd. $ Umsatz.",
+   "gegenargument": "Herkunft der Konsensdaten nicht offengelegt, 30-Tage-Angabe widersprüchlich."
+  },
+  {
+   "url": "https://kalshi.com/markets/kxmsftearn/when-will-microsoft-release-its-q2-2027-earnings/kxmsftearn-q22027",
+   "titel": "Kalshi: Prognosemarkt zum Termin der Microsoft-Zahlen Q2 GJ 2027 (abgerufen 29.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "bericht_unbestaetigt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "unklar",
+   "kernaussage": "Händler sehen die Zahlen zu 95 % in der Woche bis 29.1.2027.",
+   "gegenargument": "Marktpreis, keine Unternehmensangabe; der genaue Tag bleibt offen."
+  },
+  {
+   "url": "https://www.benzinga.com/node/63790481",
+   "titel": "Benzinga: Microsoft Short Interest steigt (Stichtag 13.11., Artikel 2.12.2026)",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "66,9 Mio. Aktien leerverkauft, 0,9 % des Streubesitzes, 2,3 Tage zum Eindecken.",
+   "gegenargument": "Stichtag sechs Wochen alt; sehr niedrige Quote, keine Aussagekraft für die Richtung."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/microsoft-nasdaqmsft-shares-close-higher-as-chip-rally-and-trade-truce-extension-lift-tech",
+   "titel": "Kalkine: Microsoft schließt fester nach Chip-Rally und verlängerter Handelswaffenruhe (24.12.2026)",
+   "quelle_tier": 4, "aussage_typ": "fakt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "Schluss 466,63 $ (+1,4 %) bei geringem Volumen; Handelswaffenruhe um sechs Monate verlängert, Chip-Exportgesetz soll unterzeichnet werden.",
+   "gegenargument": "Feiertagshandel mit einem Viertel des üblichen Volumens; Marktbericht ohne Firmennachricht."
+  },
+  {
+   "url": "https://kalkine.ca/news/technology/why-did-microsoft-nasdaqmsft-gain-2-after-satya-nadella-backed-limits-and-safeguards-on-ai",
+   "titel": "Kalkine: Microsoft +2 % nach Nadella-Essay zu KI-Grenzen (22.12.2026)",
+   "quelle_tier": 4, "aussage_typ": "meinung_spekulation", "qualitaet_punkte": 4, "konfidenz": "D", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "Kursanstieg am 21.12. wird dem Essay und einer Rally der Sicherheitswerte zugeschrieben; Zahlen um den 27.1. erwartet.",
+   "gegenargument": "Ursache eines 2-%-Tags ist Deutung des Autors; nur als Hinweis auf fehlende harte Nachrichten genutzt."
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-15-2026/",
+   "titel": "Gotrade: Microsoft fällt nach Azure-Ausfällen um 2,7 % (15.12.2026)",
+   "quelle_tier": 4, "aussage_typ": "fakt", "qualitaet_punkte": 5, "konfidenz": "C", "relevanz": "mittel", "eingepreist": "ja",
+   "kernaussage": "Azure-Storage-Ausfall 13./14.12. über rund elf Stunden, DNS-Störung in Westeuropa am 14.12.; Schluss 428,19 $.",
+   "gegenargument": "Broker-Seite; Ausfälle sind finanziell bisher klein, keine Angaben zu Gutschriften."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/msft-stock-rises-despite-shareholder-lawsuit/cZKfqwiR738",
+   "titel": "Stocktwits: Aktionärsklage gegen Microsoft wegen Azure-Abschwächung und KI-Ausgaben (15.6.2026)",
+   "quelle_tier": 3, "aussage_typ": "fakt", "qualitaet_punkte": 6, "konfidenz": "C", "relevanz": "gering", "eingepreist": "ja",
+   "kernaussage": "Ein Pensionsfonds klagt in Seattle, Microsoft habe Kapazitätsengpässe und KI-Ausgaben verschleiert.",
+   "gegenargument": "Solche Sammelklagen folgen fast jedem Kurssturz und enden meist mit kleinen Vergleichen; seither hat Azure wieder beschleunigt."
+  }
+ ],
+ "negativ_suche": [
+  "Microsoft downgrade OR \"price target cut\" OR lawsuit OR FTC December 2026 MSFT (29.12.; keine neue Herabstufung, nur Citi-Zielsenkung 18.12.; Aktionärsklage vom Juni 2026 gefunden)",
+  "OpenAI $20 billion fundraise investor doubts December 2026 update closed (29.12.; Fortune 16.12.: erst 11 Mrd. $ zugesagt, Bewertung gesenkt, Umsatz unter Plan; PitchBook: 45 Mrd. $ Mittelabfluss 2026)",
+  "OpenAI funding round Microsoft Azure news December 27 2026 (29.12.; kein Abschluss der Runde gemeldet)",
+  "MSFT short interest December 15 2026 settlement (29.12.; letzter gefundener Wert 0,9 % des Streubesitzes zum 13.11.)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Score 60 statt 61: Qualität/Bilanz einen Punkt schwächer, weil die OpenAI-Finanzierungsprobleme jetzt über Fortune (Tier 2) konkreter belegt sind; sonst keine neue Firmennachricht seit dem 24.12. Szenario-Wahrscheinlichkeiten leicht zum Bear verschoben (29/50/21 statt 28/50/22), Kursziele unverändert. Die Kalibrierung (0,92 σ) liegt knapp an der Untergrenze – die Szenarien sind eher eng. Konsens- und Revisionsdaten nur aus einem Portal; ChartMill und Zacks waren nicht lesbar. Das Kauflimit liegt weit unter dem Kurs und wird bei normaler Schwankung voraussichtlich nicht vor den Zahlen erreicht."
+}

@@ -1,25 +1,26 @@
 {
  "symbol": "ASML",
  "risikoklasse": "qualitaet",
- "revisionen": "gemischt",
+ "revisionen": "negativ",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Trump hat am 24.12. angekündigt, das Exportgesetz zu unterschreiben, damit droht ASML ein Teil des China-Geschäfts samt Wartung wegzubrechen, und der Kurs liegt 15 % unter der fallenden 200-Tage-Linie – trotz glänzender Zahlen und günstiger Bewertung erst den Ausblick am 27. Januar abwarten.",
+ "urteil_kurz": "Jetzt nicht kaufen: Das US-Exportgesetz wird am 1.1. ohne Trumps Unterschrift wirksam, China droht mit Gegenmaßnahmen, mehrere Banken haben Kursziele und Gewinnschätzungen gesenkt, und der Kurs liegt trotz der Erholung am 28.12. noch 12 % unter der fallenden 200-Tage-Linie – den Ausblick am 27. Januar abwarten.",
  "teilscores": {
   "p1_trend": {
    "punkte": 2,
    "max": 15,
-   "begruendung": "Schluss 24.12.: 1.344,54 $, 15,5 % unter der fallenden 200-Tage-Linie (1.591,43 $; Steigung −0,5 %) und unter der 50-Tage-Linie (1.438,66 $), die selbst unter der 200-Tage-Linie liegt – klarer Abwärtstrend. Seit der letzten Prüfung (21.12.: 1.408,56 $) weitere −4,5 %, am 22.12. allein rund −4 % nach dem Kongressbeschluss. Tiefere Tiefs in Wochen- und Tagesschlusskursen (1.303 → 1.311 → 1.247 $ am 10.12.); 3 Monate −22,9 %, 6 Monate −30,1 %, gleichauf mit dem KI-Sektor im Dashboard (+0,8/+0,6 Prozentpunkte). Schwankung 54,9 % p. a. über dem Jahresmittel von 42 % – steigende Schwankung im Abwärtstrend ist ein Warnsignal. Das Skript stuft den Wert technisch als 'fallendes Messer' ein.",
+   "begruendung": "Schluss 28.12.: 1.402,11 $, +4,3 % zum 24.12. (1.344,54 $) – den Grund für den Anstieg an einem Tag, an dem Chipwerte wegen des Gesetzes nachgaben, habe ich nicht gefunden. Der Kurs liegt weiter 11,9 % unter der fallenden 200-Tage-Linie (1.591,68 $; Steigung −0,5 %) und unter der 50-Tage-Linie (1.433,55 $), die selbst unter der 200-Tage-Linie liegt – Abwärtstrend. Tagestiefs bisher tiefer (1.303 → 1.311 → 1.247 $ am 10.12.); der Rücksetzer auf 1.344,54 $ am 24.12. könnte ein höheres Tief werden, ist aber noch nicht bestätigt. 3 Monate −20,9 %, 6 Monate −27,2 %, leicht besser als der KI-Sektor im Dashboard (+2,3/+3,5 Prozentpunkte). Schwankung 55,7 % p. a. über dem Jahresmittel von 42 %. Das Skript stuft den Wert technisch als ‚fallendes Messer‘ ein.",
    "quellen": []
   },
   "p2_bewertung": {
-   "punkte": 13,
+   "punkte": 12,
    "max": 20,
-   "begruendung": "KGV 35,9 und Forward-KGV 22,2 (Dashboard) gegen Sektor-Median 42,8/20,2. Laut TIKR lag das Forward-KGV am 23.12. bei 22 gegenüber einem Fünfjahresschnitt von 33; selbst nach 20 % Gewinnkürzung wären es rund 27. Auf den Konsens 2027 von rund 57 € je Aktie (≈ 61 $ bei 1,0705) sind es gut 22. Für den einzigen EUV-Anbieter ist das niedrig. Abzüge: Die Konsensschätzungen spiegeln das Gesetz noch kaum wider (UBS hat ihre Gewinnschätzung 2028 schon um 25 % auf 70,14 € gesenkt), Halbleiter-Ausrüster sind zyklisch, und BofA erwartet 2028 eine Delle bei Speicher-Investitionen. Gegenüber der Vorprüfung einen Punkt weniger, weil die Gewinnbasis mit der angekündigten Unterschrift unsicherer geworden ist.",
+   "begruendung": "KGV 37,6 und Forward-KGV 22,7 (Dashboard) gegen Sektor-Median 43,4/20,5; laut TIKR lag das Forward-KGV im Dezember bei 22 gegenüber einem Fünfjahresschnitt von 33. Für den einzigen EUV-Anbieter ist das niedrig. Aber: Die Gewinnbasis sinkt. UBS hat ihre Gewinnschätzung 2028 um 25 % auf 70,14 € gesenkt, Susquehanna (17.12.) die Erwartung für die Branchen-Investitionen in Chipfabriken 2027 um 5 % und 2028 um 10 % – mit dem Exportgesetz könnten 2027 weitere 5–10 Mrd. $ wegfallen. Analysten rechnen laut Omroep Brabant mit rund 10 % weniger ASML-Umsatz 2028 als geplant, Bernstein im schlimmsten Fall mit 16 % gefährdetem Umsatz. Der Konsens 2027 (rund 57 € je Aktie) dürfte damit zu hoch sein; auf meinen Base-Gewinn 2028 von 58 € (≈ 61,90 $) zahlt man heute gut das 22-Fache. Halbleiter-Ausrüster sind zyklisch. Ein Punkt weniger als am 28.12., weil die Senkungen jetzt breiter belegt sind.",
    "quellen": [
     "https://www.tikr.com/blog/the-chip-bill-means-a-10-to-20-percent-revenue-impact-to-asml-its-30-duv-expansion-says-otherwise-whos-right",
     "https://www.boerse-express.com/news/articles/asml-holding-aktie-ubs-stutzt-das-kursziel-auf-1800-euro-974428",
-    "https://finance.yahoo.com/quote/ASML/analysis/",
-    "https://www.fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today/"
+    "https://aktiencheck.de/artikel/asml-aktie-susquehanna-kursziel-2150-euro",
+    "https://aktiencheck.de/en/artikel/wer-profitiert-vom-chip-exportgesetz",
+    "https://www.omroepbrabant.nl/nieuws/6041058/trump-zegt-chipwetten-die-asml-kunnen-raken-toch-niet-te-gaan-ondertekenen"
    ]
   },
   "p3_qualitaet_bilanz": {
@@ -34,127 +35,124 @@
    ]
   },
   "p4_revisionen_news": {
-   "punkte": 3,
+   "punkte": 2,
    "max": 10,
-   "begruendung": "Wichtigste Neuigkeit: Trump sagte am 24.12. gegenüber NBC, er werde das Exportkontroll-Gesetz (S. 6088, inkl. MATCH Act) unterschreiben, obwohl es 'viele Probleme' verursachen könne; am 23.12. hatte er sich noch nicht festgelegt. ASML fiel am 24.12. um 1,5 %. Kursziele sinken seit Mitte Dezember (UBS 14.12.: 2.400 → 1.800 €, Gewinn 2028 −25 %; BofA 16.12.: 2.507 → 2.039 €; Wells Fargo 17.12.: 2.400 → 2.200 $), alle weiter bei Kaufen. JPMorgan sieht im schlimmsten Fall rund 10 % weniger Umsatz 2028, UBS 2,9–4,8 Mrd. $ Umsatz im Risiko, Gabelli (CNBC, 23.12.) 10–20 %. Der Gewinnkonsens 2027 lag nach meinen Daten noch bei rund 57 € (TIKR, Dezember; Yahoo 11.12.: 56,98 €), dürfte aber sinken. Deshalb 'gemischt' mit Tendenz negativ. Keine Herabstufung auf Verkaufen gefunden.",
+   "begruendung": "Wichtigste Neuigkeit: Trump erklärte am 27.12. (Truth Social), er werde das Exportgesetz nicht unterschreiben, lasse es aber ohne Unterschrift Gesetz werden; es gilt ab 1.1.2027 (AP über Global News, StockAnalysis). Er nannte es ‚unnötig‘ und schädlich für das Verhältnis zu China; laut Trump hat China daraufhin seine Zusage zu höheren Agrarkäufen zurückgezogen. Peking erwägt laut Reuters (über EUobserver, 23.12.) ein Exportverbot für Seltene Erden und Kontrollen für ausländische Chipmaschinen mit chinesischen Seltenen Erden. ASML selbst warnt vor Lieferengpässen und prüft die Folgen für Kunden. Kursziele seit Mitte Dezember fast nur gesenkt (UBS 2.400 → 1.800 €, BofA 2.507 → 2.039 €, Wells Fargo 2.400 → 2.200 $, Susquehanna 2.350 → 2.150 €), alle weiter positiv; UBS senkt den Gewinn 2028 um 25 %. Ich stufe die Revisionen jetzt als negativ ein (bisher ‚gemischt‘), auch wenn ich eine gesunkene Konsenszahl 2027 weiter nicht direkt belegen kann. Keine Herabstufung auf Verkaufen gefunden.",
    "quellen": [
-    "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
-    "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-    "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
+    "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+    "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+    "https://www.omroepbrabant.nl/nieuws/6041058/trump-zegt-chipwetten-die-asml-kunnen-raken-toch-niet-te-gaan-ondertekenen",
+    "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/",
+    "https://aktiencheck.de/artikel/asml-aktie-susquehanna-kursziel-2150-euro",
     "https://www.boerse-express.com/news/articles/asml-holding-aktie-ubs-stutzt-das-kursziel-auf-1800-euro-974428",
-    "https://www.fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today/",
-    "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
-    "https://www.tikr.com/blog/the-chip-bill-means-a-10-to-20-percent-revenue-impact-to-asml-its-30-duv-expansion-says-otherwise-whos-right"
+    "https://www.fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today/"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 2,
    "max": 10,
-   "begruendung": "Exportkontrollen treffen ASML direkt: China soll 2026 rund 20 % des Umsatzes bringen (CFO im Q3-Call). Das Gesetz schränkt laut Berichten den Export moderner Lithografie inkl. DUV-Immersion ein; Verkäufe nach China gelten als 'vermutlich abgelehnt', Wartung installierter Maschinen braucht eine Lizenz (Fabriken nicht-chinesischer Firmen ausgenommen). Verbündete (Niederlande, Japan) haben 150 Tage zur Angleichung, danach bis zu 90 Tage Aufschub – Wirkung also eher ab Mitte/Ende 2027. Niederlande und EU lehnen das Gesetz ab. Positiv: USA und China verlängerten am 23.12. ihren Handelsfrieden um sechs Monate; Exportkontrollen sind laut US-Beamtem aber ausgenommen, China droht mit Gegenmaßnahmen (u. a. Seltene Erden). Dazu erwartet der Markt eine Fed-Zinserhöhung am 27.01. Dollar-Risiko für Euro-Anleger, vermeidbar durch Kauf in Amsterdam/Xetra.",
+   "begruendung": "Exportkontrollen treffen ASML direkt: China soll 2026 rund 20 % des Umsatzes bringen (CFO im Q3-Call). Das Gesetz (MATCH Act als Teil des Pakets) beschränkt Verkäufe von Chipmaschinen in Gegnerstaaten; Verbündete wie die Niederlande haben nach Inkrafttreten 150 Tage zur Angleichung, sonst drohen US-Kontrollen auf in ihren Ländern gebaute Maschinen – spürbare Umsatzwirkung also eher ab Mitte/Ende 2027. Wartung in China braucht laut früheren Berichten eine Lizenz. Niederlande und EU lehnen das Gesetz ab. Verschärfung seit gestern: China zieht laut Trump die Agrarzusage zurück und prüft ein Exportverbot für Seltene Erden (Europa bezieht laut EUobserver fast 94 % seiner Seltenerd-Magnete aus China). Dazu Zinserhöhungen der Fed und am 28.12. fallende Indizes nach US-Angriffen auf Kuba (Dashboard-Schlagzeile, nicht gelesen). Dollar-Risiko für Euro-Anleger, vermeidbar durch Kauf in Amsterdam/Xetra.",
    "quellen": [
     "https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/",
-    "https://www.unite.ai/asml-to-lobby-for-chip-tool-servicing-in-china-under-match-act/",
-    "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
-    "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
-    "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
+    "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+    "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/",
+    "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq"
    ]
   },
   "p6_ereignisrisiko": {
-   "punkte": 4,
+   "punkte": 5,
    "max": 10,
-   "begruendung": "Das Gesetz wurde laut Unite.ai (mit Verweis auf congress.gov) am 21.12. dem Präsidenten vorgelegt; die Frist von 10 Tagen ohne Sonntage endet am 01.01.2027 (Briefs.co: 23:59 Uhr). Nach Trumps Zusage ist ein Veto unwahrscheinlich geworden, das Ereignis also weniger offen als bei der Vorprüfung; ein Rest-Risiko bleibt, weil Trump seine Haltung binnen eines Tages änderte. Danach zählen Durchführungsregeln (60/90/150/270 Tage) und mögliche Gegenmaßnahmen Chinas. Q4-Zahlen mit erstem Ausblick 2027 am 27.01.2027 (termine.json), am selben Tag Fed-Entscheid – rund 20 Handelstage entfernt.",
+   "begruendung": "Das binäre Politik-Ereignis ist im Kern entschieden: Das Gesetz wird am 1.1.2027 ohne Unterschrift wirksam; der Kongress hatte es mit großer Mehrheit beschlossen, ein Veto wäre wohl überstimmt worden (Omroep Brabant). Damit ist die Unsicherheit über das ‚Ob‘ weg, offen bleiben die Durchführungsregeln (60–270 Tage) und Chinas Gegenmaßnahmen (Zeitpunkt unbekannt). Nächster fester Termin: Q4-Zahlen mit erstem Ausblick 2027 am 27.01.2027 (termine.json), rund 20 Handelstage entfernt, am selben Tag Fed-Entscheid. Ein Punkt mehr als am 28.12., weil das Ja/Nein-Risiko zum Gesetz entfallen ist.",
    "quellen": [
-    "https://www.unite.ai/asml-to-lobby-for-chip-tool-servicing-in-china-under-match-act/",
-    "https://www.briefs.co/news/veto-clock-waivers-and-delays-could-stretch-chip-restriction/",
-    "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
-    "https://news.bgov.com/bloomberg-government-news/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies"
+    "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+    "https://www.omroepbrabant.nl/nieuws/6041058/trump-zegt-chipwetten-die-asml-kunnen-raken-toch-niet-te-gaan-ondertekenen",
+    "https://www.marketscreener.com/quote/stock/ASML-HOLDING-N-V-12012067/calendar/"
    ]
   },
   "p7_datenlage": {
    "punkte": 9,
    "max": 15,
-   "begruendung": "Geschäftszahlen aus dem 6-K und dem Call (Tier 1). Trumps Zusage über mehrere voneinander unabhängige Berichte belegt (NBC über StockAnalysis, SiliconANGLE, TechTimes mit Reuters-Bezug), aber keine Primärquelle gelesen; congress.gov, die stockanalysis-Prognoseseite und Yahoo-Schätzungen waren diesmal nicht abrufbar. Umfang der Wartungsregel nur aus Sekundärquellen. Konsens nach dem Gesetz fehlt – zentrale Lücke für die Bewertung. Ein Punkt weniger als zuvor, weil mehr Gewicht auf Tier-3/4-Quellen liegt.",
+   "begruendung": "Geschäftszahlen aus dem 6-K und dem Call (Tier 1). Dass das Gesetz ohne Unterschrift Gesetz wird, ist über AP (Global News), StockAnalysis und Omroep Brabant unabhängig voneinander belegt; Primärquelle (Truth Social, congress.gov) nicht gelesen. Fortune- und Yahoo-Artikel aus dem Dashboard zur Marktreaktion am 28.12. waren nicht abrufbar, der Grund für den ASML-Kursanstieg am 28.12. ist unbekannt (Kurs über Trading Economics grob bestätigt). Konsens nach dem Gesetz fehlt weiter – zentrale Lücke. Kursziel-Senkungen nur über Börsenbrief-Seiten (Tier 4).",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm",
-    "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
-    "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-    "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm",
-    "https://www.tikr.com/blog/the-chip-bill-means-a-10-to-20-percent-revenue-impact-to-asml-its-30-duv-expansion-says-otherwise-whos-right"
+    "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+    "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+    "https://tradingeconomics.com/asml:us:stock"
    ]
   }
  },
  "ko_kriterien": [],
  "langfrist": "ASML ist der einzige Hersteller von EUV-Belichtungsmaschinen, ohne die keine modernen Chips entstehen – ein außergewöhnlich breiter Burggraben, der durch High-NA-EUV eher breiter wird. Die KI-Nachfrage reicht laut Management bis 2028 über die Kapazität hinaus. Mit dem Gesetz wird China (rund ein Fünftel des Umsatzes, dazu margenstarke Wartung) schrittweise zum Risiko, und langfristig fördert das chinesische Eigenentwicklungen. Über fünf Jahre zählt, ob das Wachstum außerhalb Chinas den Wegfall überkompensiert – bisher spricht die Auftragslage dafür.",
  "pre_mortem": [
-  "Das Gesetz tritt in Kraft, die Regeln schließen DUV-Immersion und Wartungslizenzen in China ein; Analysten senken die Gewinnschätzungen 2027/28 um 10–20 %, die Bewertung fällt auf ein KGV unter 20",
-  "ASML gibt am 27.01. einen vorsichtigen Ausblick 2027 (Umsatz kaum über 2026), weil China-Aufträge storniert werden und Speicherhersteller ihre Investitionen für 2028 kürzen",
-  "China antwortet mit Exportbeschränkungen für Seltene Erden oder Maßnahmen gegen europäische Firmen; KI-Investitionen verlieren bei steigenden Zinsen an Schwung"
+  "Die Durchführungsregeln schließen DUV-Immersion und Wartungslizenzen in China ein; Analysten senken die Gewinnschätzungen 2027/28 um 10–20 %, die Bewertung fällt auf ein KGV unter 20",
+  "China antwortet mit einem Exportverbot für Seltene Erden oder Kontrollen für Chipmaschinen mit chinesischen Rohstoffen und trifft ASML-Lieferkette und Kunden; dazu storniert China Bestellungen",
+  "ASML gibt am 27.01. einen vorsichtigen Ausblick 2027, weil Speicherhersteller ihre Investitionen für 2028 kürzen (Susquehanna, BofA) und steigende Zinsen die KI-Ausgaben bremsen"
  ],
  "bull_bedingungen": [
   "Die Umsetzung fällt mild aus (Wartung wird lizenziert, ältere DUV-Maschinen bleiben erlaubt) oder verzögert sich über Ausnahmen bis Ende 2027",
   "Ausblick 2027 am 27.01. bestätigt deutliches Umsatzwachstum (Konsens rund 57,6 Mrd. €) trotz China",
-  "Die KI-Nachfrage nach Speicher- und Logikchips hält bis 2028 an"
+  "China verzichtet auf harte Gegenmaßnahmen gegen Europa, und die KI-Nachfrage nach Speicher- und Logikchips hält bis 2028 an"
  ],
- "gegenthese": "ASML hat China-Beschränkungen schon mehrfach verkraftet; der China-Anteil fiel bereits von fast der Hälfte (2024) auf rund ein Fünftel, und selbst 20 % weniger Umsatz 2027 läge noch über 2026. Mit einem Forward-KGV von 22 gegen einen Fünfjahresschnitt von 33 und Wirkung frühestens ab Mitte 2027 ist das Gesetzesrisiko nach über 30 % Kursrückgang womöglich weitgehend eingepreist.",
+ "gegenthese": "ASML hat China-Beschränkungen schon mehrfach verkraftet; der China-Anteil fiel bereits von fast der Hälfte (2024) auf rund ein Fünftel, Bernstein sieht die Rückschläge als Kaufgelegenheit, und Kunden zahlen hohe Anzahlungen (9,3 Mrd. €). Mit einem Forward-KGV um 22 gegen einen Fünfjahresschnitt von 33, Wirkung frühestens ab Mitte 2027 und einem Kurs, der am Tag nach der Nachricht sogar stieg, ist das Gesetz womöglich weitgehend eingepreist.",
  "kill_kriterien": [
   "Schlusskurs unter 1.247 $ (Tief vom 10.12.) → Abwärtstrend setzt sich fort",
-  "Konsensschätzungen für 2027/28 sinken nach Inkrafttreten deutlich (Revisionen negativ) → Fallendes-Messer-K.-o. greift",
+  "China verkündet ein Exportverbot für Seltene Erden oder Maßnahmen gegen ASML bzw. niederländische Firmen → noch negativer",
   "Ausblick 2027 am 27.01. unter rund 52 Mrd. € Umsatz oder ASML beziffert einen China-/Wartungsausfall über 10 % des Umsatzes",
-  "positiv: Schlusskurse über der 50-Tage-Linie (rund 1.440 $) und ein Ausblick mit mehr als 25 % Wachstum → Trend und Urteil neu prüfen"
+  "positiv: Schlusskurse über der 50-Tage-Linie (rund 1.434 $) mit bestätigtem höherem Tief über 1.344 $ und ein Ausblick mit mehr als 25 % Wachstum → Trend und Urteil neu prüfen"
  ],
- "bias_check": "Die Zusage Trumps ist die lauteste Schlagzeile; ihre echte Wirkung hängt an Durchführungsregeln, die erst in 5–9 Monaten kommen – ich darf sie nicht überbewerten. Umgekehrt verleitet das niedrige KGV nach 30 % Rückgang zu Anker-Denken. Ich habe Revisionen bewusst als 'gemischt' und nicht als 'negativ' eingestuft, weil ich keine gesunkene Konsensschätzung belegen konnte; das ist der wackeligste Punkt – bei 'negativ' würde das Skript ein K.-o. setzen.",
+ "bias_check": "Der Kursanstieg am 28.12. verleitet dazu, das Gesetz als ‚abgehakt‘ zu sehen – ein Tag ohne bekannte Ursache ist aber kein Trendwechsel. Umgekehrt habe ich die Revisionen jetzt als ‚negativ‘ eingestuft; das ist der Punkt, an dem das Skript ein K.-o. setzt. Ich habe geprüft, ob ich damit übertreibe: Vier Kurszielsenkungen in zwei Wochen, eine um 25 % gesenkte Gewinnschätzung 2028 und gesenkte Branchenprognosen sind ein klares Muster; eine Gegenbewegung (Anhebung) fand ich nicht. Das niedrige KGV nach 30 % Rückgang bleibt ein Anker, den ich bewusst nicht überbewerte.",
  "naechstes_ereignis": {
   "datum": "2027-01-01",
   "typ": "Politik",
-  "titel": "Frist für Unterschrift oder Veto zum Exportkontroll-Gesetz S. 6088 inkl. MATCH Act (Trump hat am 24.12. Unterschrift angekündigt)",
-  "binaer": true,
+  "titel": "US-Exportgesetz (inkl. MATCH Act) tritt ohne Unterschrift in Kraft; offen sind Durchführungsregeln und Chinas Gegenmaßnahmen",
+  "binaer": false,
   "schaetzung": false
  },
  "szenarien": [
   {
    "name": "bear",
-   "wahrscheinlichkeit": 32,
-   "kursziel": 834,
+   "wahrscheinlichkeit": 34,
+   "kursziel": 831,
    "annahmen": {
     "eps": "in 12 Monaten vorausschauend (2028e) 41 € ≈ 43,9 $ (Konsens 2027 rund 57 €; UBS 2028 bereits 70,14 € nach −25 %)",
     "umsatz": "China inkl. Wartung bricht weitgehend weg (rund 15–20 % des Umsatzes), Speicher-Investitionen 2028 sinken",
     "multiple": "KGV 19 (Tiefpunkt der Zyklusbewertung)",
     "nettoverschuldung": "Netto-Cash (12,7 Mrd. €) im KGV enthalten",
     "verwaesserung": "keine; Rückkäufe senken die Aktienzahl leicht",
-    "rechnung": "41 € × 1,0705 = 43,9 $; 43,9 × 19 ≈ 834 $",
-    "eurusd": 1.0705
+    "rechnung": "41 € × 1,067 = 43,75 $; 43,75 × 19 ≈ 831 $",
+    "eurusd": 1.067
    },
-   "ausloeser": "Gesetz tritt in Kraft, scharfe Umsetzung inkl. DUV und Wartung, dazu Speicherchip-Delle und Zinserhöhungen.",
+   "ausloeser": "Scharfe Umsetzung inkl. DUV und Wartung, chinesische Gegenmaßnahmen (Seltene Erden), dazu Speicherchip-Delle und Zinserhöhungen.",
    "schaetzung": true
   },
   {
    "name": "base",
    "wahrscheinlichkeit": 49,
-   "kursziel": 1552,
+   "kursziel": 1547,
    "annahmen": {
     "eps": "2028e 58 € ≈ 62,1 $ (Konsens 2027 von rund 57 € abzüglich China-Effekt, 2028 leicht wachsend)",
     "umsatz": "2027 rund 52–55 Mrd. € (Konsens 57,6 Mrd. € minus 5–10 % durch Exportregeln)",
     "multiple": "KGV 25 (heute 22 Forward, Fünfjahresschnitt 33)",
     "nettoverschuldung": "im KGV enthalten",
     "verwaesserung": "keine; Rückkäufe",
-    "rechnung": "58 € × 1,0705 = 62,1 $; 62,1 × 25 ≈ 1.552 $",
-    "eurusd": 1.0705
+    "rechnung": "58 € × 1,067 = 61,89 $; 61,89 × 25 ≈ 1.547 $",
+    "eurusd": 1.067
    },
-   "ausloeser": "Gesetz kommt, Umsetzung verzögert sich und trifft vor allem ältere Maschinen; KI-Nachfrage gleicht den China-Rückgang weitgehend aus.",
+   "ausloeser": "Gesetz gilt ab 1.1., die Umsetzung zieht sich und trifft vor allem ältere Maschinen; KI-Nachfrage gleicht den China-Rückgang weitgehend aus, China reagiert ohne harte Schritte gegen Europa.",
    "schaetzung": true
   },
   {
    "name": "bull",
-   "wahrscheinlichkeit": 19,
-   "kursziel": 2322,
+   "wahrscheinlichkeit": 17,
+   "kursziel": 2315,
    "annahmen": {
     "eps": "2028e 70 € ≈ 74,9 $ (Konsens 2027 hält, 2028 +23 %)",
     "umsatz": "2027 über 57 Mrd. €, 2028 weiteres Kapazitätswachstum und Preiserhöhungen",
     "multiple": "KGV 31 (nahe Fünfjahresschnitt)",
     "nettoverschuldung": "im KGV enthalten",
     "verwaesserung": "keine; Rückkäufe",
-    "rechnung": "70 € × 1,0705 = 74,9 $; 74,9 × 31 ≈ 2.322 $",
-    "eurusd": 1.0705
+    "rechnung": "70 € × 1,067 = 74,69 $; 74,69 × 31 ≈ 2.315 $",
+    "eurusd": 1.067
    },
    "ausloeser": "Milde Umsetzung (Wartung lizenziert), starker Ausblick am 27.01., KI-Nachfrage übersteigt weiter die Kapazität.",
    "schaetzung": true
@@ -163,16 +161,100 @@
  "kalibrierung_begruendung": null,
  "quellenbewertung": [
   {
-   "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
-   "titel": "StockAnalysis: Trump schließt Veto des Chip-Exportgesetzes aus (24.12.2026)",
+   "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+   "titel": "StockAnalysis: Trump unterschreibt das Chip-Exportgesetz nicht, lässt es aber Gesetz werden (27.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 7,
    "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "teilweise",
+   "kernaussage": "Trump nennt das Gesetz unnötig und schädlich für die China-Beziehung, lässt es aber am 1.1. in Kraft treten; Verbündete haben dann 150 Tage zur Angleichung; China droht mit Gegenmaßnahmen, laut Reuters bis hin zu einem Exportverbot für Seltene Erden.",
+   "gegenargument": "Agentur-Zusammenfassung ohne ASML-spezifische Zahlen; die tatsächliche Wirkung hängt an Durchführungsregeln."
+  },
+  {
+   "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+   "titel": "Global News (AP): Trump lässt Chip-Exportgesetz ohne Unterschrift Gesetz werden (27.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Unabhängige Bestätigung (AP): Inkrafttreten am 1.1.; Inhalte u. a. Standortprüfung exportierter Chips, höhere Strafen, engere Abstimmung mit Verbündeten bei Chipmaschinen; China beendet laut Trump seine Zusage zu Agrarkäufen.",
+   "gegenargument": "Nennt ASML nicht; die Agrar-Aussage stammt von Trump selbst und ist nicht von China bestätigt."
+  },
+  {
+   "url": "https://www.omroepbrabant.nl/nieuws/6041058/trump-zegt-chipwetten-die-asml-kunnen-raken-toch-niet-te-gaan-ondertekenen",
+   "titel": "Omroep Brabant: Trump unterschreibt Chipgesetze, die ASML treffen können, doch nicht (27./28.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Gesetz tritt trotzdem in Kraft, ein Veto wäre wegen der großen Mehrheit wohl überstimmt worden; ASML prüft die Folgen für Kunden; Analysten erwarten rund 10 % weniger Umsatz 2028 als geplant.",
+   "gegenargument": "Regionaler Sender; die 10-%-Zahl nennt keinen Analysten und ist eine Spanne aus früheren Bankstudien."
+  },
+  {
+   "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/",
+   "titel": "EUobserver (nach Reuters): China erwägt Exportverbot für Seltene Erden als Antwort auf US-Chipgesetz (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Peking prüft ein Exportverbot für Seltene Erden und Kontrollen für ausländische Chipmaschinen mit chinesischen Seltenen Erden; noch keine Entscheidung; Europa bezieht fast 94 % seiner Seltenerd-Magnete aus China.",
+   "gegenargument": "Reuters beruft sich auf ungenannte Quellen; China hat solche Drohungen schon öfter nicht umgesetzt und den Handelsfrieden gerade verlängert."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/asml-aktie-susquehanna-kursziel-2150-euro",
+   "titel": "Aktiencheck: Susquehanna senkt ASML-Kursziel auf 2.150 € (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ziel 2.350 → 2.150 €, Rating ‚Positive‘; Branchen-Investitionen 2027 auf 193 Mrd. $ (−5 %) und 2028 auf 254 Mrd. $ (−10 %) gesenkt, Exportregeln könnten 2027 weitere 5–10 Mrd. $ kosten; Schwäche vor allem bei Speicher.",
+   "gegenargument": "Bankmeinung über eine Börsenbrief-Seite; Rating bleibt positiv."
+  },
+  {
+   "url": "https://aktiencheck.de/en/artikel/wer-profitiert-vom-chip-exportgesetz",
+   "titel": "Aktiencheck: Wer profitiert vom Chip-Exportgesetz? (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bernstein sieht im schlimmsten Fall rund 16 % des ASML-Umsatzes gefährdet und die Rückschläge als Kaufgelegenheit.",
+   "gegenargument": "Nur als Warnsignal bzw. Gegenposition verwendet; Originalstudie nicht gelesen."
+  },
+  {
+   "url": "https://tradingeconomics.com/asml:us:stock",
+   "titel": "Trading Economics: ASML-Kurs (abgerufen 29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Letzter Kurs rund 1.402 (ohne Datum) – bestätigt grob den Dashboard-Schluss vom 28.12.",
+   "gegenargument": "Kein Datum und falsche Währungsangabe auf der Seite; nur Plausibilitätsprüfung."
+  },
+  {
+   "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
+   "titel": "StockAnalysis: Trump schließt Veto des Chip-Exportgesetzes aus (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
    "kernaussage": "Trump sagte am 24.12. in Mar-a-Lago und gegenüber NBC, er werde das Gesetz unterschreiben; ASML fiel an dem verkürzten Handelstag um 1,5 %, der niederländische Premier nannte es ein 'schlechtes Gesetz'.",
-   "gegenargument": "Mündliche Zusage ohne Termin; Trump hatte einen Tag zuvor noch offen gelassen, ob er unterschreibt."
+   "gegenargument": "Durch Trumps Kehrtwende am 27.12. überholt: Er unterschreibt nicht, lässt das Gesetz aber wirksam werden – am Ergebnis ändert das nichts."
   },
   {
    "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
@@ -220,7 +302,7 @@
    "relevanz": "mittel",
    "eingepreist": "ja",
    "kernaussage": "Frist für Unterschrift oder Veto 01.01., 23:59 Uhr; Kongress könnte ein Veto ab 03.01. überstimmen; 150 Tage plus 90 Tage Ausnahme schieben die Durchsetzung womöglich bis Ende 2027.",
-   "gegenargument": "Stand vor Trumps Zusage; kleine Newsletter-Seite."
+   "gegenargument": "Stand vor Trumps Entscheidung; die Frage Unterschrift oder Veto ist inzwischen erledigt."
   },
   {
    "url": "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
@@ -320,20 +402,20 @@
   }
  ],
  "negativ_suche": [
-  "ASML downgrade price target cut late December 2026",
-  "ASML MATCH Act carve-out servicing China DUV analysts revenue impact December 2026",
-  "Trump sign veto chip export controls bill MATCH Act ASML deadline January 1",
-  "ASML stock analyst estimates 2027 after export bill JPMorgan UBS Mizuho December 23 2026"
+  "ASML downgrade price target cut December 2026 MATCH Act estimates 2027 (29.12.) – Susquehanna-Senkung 17.12. neu gefunden; keine Herabstufung auf Verkaufen",
+  "Trump lets chip export control bill become law without signature ASML shares (29.12.) – Gesetz gilt ab 1.1. ohne Unterschrift",
+  "China countermeasures rare earth export ban response chip export law December 28 2026 (29.12.) – Seltene-Erden-Verbot wird erwogen, keine Entscheidung",
+  "ASML shares gain despite chip export bill becoming law Monday (29.12.) – Ursache des Anstiegs am 28.12. nicht gefunden"
  ],
  "tipp_pruefung": null,
  "dividende": "Zwischendividende 1,88 € je Aktie (Auszahlung 04.11.2026 laut 6-K), Rendite unter 1 %; in den Szenarien nicht berücksichtigt. Niederländische Quellensteuer 15 %, in Deutschland anrechenbar.",
  "datenluecken": [
-  "Konsensschätzungen nach dem Kongressbeschluss und Trumps Zusage (stockanalysis- und Yahoo-Prognoseseiten nicht abrufbar)",
-  "Offizielle Bestätigung der Vorlage am 21.12. und der Unterschrift (congress.gov nicht abrufbar)",
-  "Endgültiger Umfang der Wartungslizenz und der DUV-Regeln (erst Durchführungsverordnungen in 60–270 Tagen)",
-  "Auftragseingang Q3 2026 und China-Anteil im Q3 nur aus schwachen Quellen"
+  "Konsensschätzungen nach dem Gesetz",
+  "Grund für den Kursanstieg am 28.12.",
+  "Endgültiger Umfang der Wartungs- und DUV-Regeln (Durchführungsverordnungen in 60–270 Tagen)",
+  "Art und Zeitpunkt chinesischer Gegenmaßnahmen"
  ],
- "selbstkritik": "Die angekündigte Unterschrift verschiebt die Lage nur graduell: Der Markt hatte das Gesetz nach dem 331:0-Votum schon weitgehend eingepreist (−5 % am 22.12., −1,5 % am 24.12.). Ich habe die Bear-Wahrscheinlichkeit von 30 auf 32 % und die Bull-Wahrscheinlichkeit von 23 auf 19 % verschoben, die Kursziele aber nur an den neuen Wechselkurs angepasst – die Gewinnannahmen beruhen weiter auf einem Konsens, der das Gesetz womöglich nicht enthält. Der Score fällt von 54 auf 50 und liegt damit genau an der Grenze zu 'widersprochen'; das Urteil ist entsprechend wackelig. Die Webnews-Artikel zu ASML (financefeeds, distillintelligence) konnte ich nicht abrufen.",
- "handelbarkeit": "Heimatbörse Euronext Amsterdam (EUR); in Deutschland auf Xetra, Tradegate und Lang & Schwarz in EUR liquide handelbar (Spread nicht einzeln geprüft, typischerweise gering). Die Limits hier beziehen sich auf die US-Notierung in USD; für Euro-Anleger ist der Kauf in EUR in Amsterdam oder Xetra meist günstiger.",
+ "selbstkritik": "Die größte Änderung ist meine Einstufung der Revisionen von ‚gemischt‘ auf ‚negativ‘ – sie löst über das Skript das K.-o. ‚fallendes Messer‘ aus und macht aus ‚eingeschränkt‘ ein ‚widersprochen‘. Die Belege sind Kursziel- und Gewinnsenkungen einzelner Banken (Tier 4 als Überbringer), nicht eine gemessene Konsensänderung; das bleibt eine Lücke. Der Score (49) liegt auch ohne K.-o. knapp unter 50. Ich habe die Gewinnannahmen der Szenarien nicht gesenkt (Base 2028: 58 €, schon unter UBS 70 €), sondern nur die Wahrscheinlichkeiten verschoben (Bear 32 → 34 %, Bull 19 → 17 %) und den Wechselkurs aktualisiert. Den Kursanstieg am 28.12. kann ich nicht erklären; die Fortune- und Yahoo-Artikel aus dem Dashboard waren nicht abrufbar.",
+ "handelbarkeit": "Heimatbörse Euronext Amsterdam (EUR); in Deutschland auf Xetra, Tradegate und Lang & Schwarz in EUR liquide handelbar (Spread nicht einzeln geprüft, typischerweise gering; Tradegate-Kurs am 21.12. rund 1.326 € laut Aktiencheck). Die Limits beziehen sich auf die US-Notierung in USD; für Euro-Anleger ist der Kauf in EUR in Amsterdam oder Xetra meist günstiger.",
  "erwartete_haltedauer": "6–12 Monate"
 }
