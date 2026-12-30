@@ -1,0 +1,327 @@
+{
+ "symbol": "USAR",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Der Sprung um rund 60 % vom Tief beruht auf der Wette, dass China nach dem neuen US-Chipgesetz Seltene Erden sperrt, und auf dem Pentagon-Verbot ab 1.1. – USA Rare Earth macht aber kaum Umsatz, rechnet nach eigener Warnung nicht mehr mit den 1,58 Mrd. $ Staatsgeld (das Ministerium lehnt Nachverhandlungen ab), und ihr Geld reicht für Ausbau und Verluste nur gut ein Jahr.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 29.12.: 7,24 $ (28.12.: 6,90 $), +62 % vom Rekordschluss 4,46 $ (16.12.) und rund +40 % in einer Woche. Weiter 55 % unter der fallenden 200-Tage-Linie (16,13 $, Steigung −6,5 %) und knapp unter der 50-Tage-Linie (7,49 $); 20-Tage-Hoch 8,14 $. Höheres Tief laut Basisdaten nicht bestätigt (Tagestiefs 6,59 → 6,38 → 4,46 $). 3 Monate −49 %, 6 Monate −71 %, schwächer als der Sektor. Am 29.12. Tageshoch 7,86 $, ein großer Teil des Plus wurde wieder abgegeben (Fool). Schwankung 114 % im Jahr über dem Jahresmittel (92 %). Erholungsrally in einem intakten Abwärtstrend.",
+   "quellen": [
+    "https://www.fool.com/investing/2026/12/29/why-usa-rare-earth-stock-is-gaining-today/",
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 4,
+   "begruendung": "Rund 431 Mio. Aktien (375 Mio. laut 10-Q plus 55,35 Mio. aus der Platzierung zu 5,42 $ am 14.12.) × 7,24 $ ≈ 3,1 Mrd. $ (Dashboard 2,72 Mrd. $, Fool 2,97 Mrd. $ – vermutlich ältere Aktienzahl). Grob ~1,2 Mrd. $ Barmittel pro forma minus ~0,3 Mrd. $ Schuldscheine und ~0,36 Mrd. $ Lizenz-/Royalty-Pflichten → Unternehmenswert grob 2,6 Mrd. $ (eigene Näherung). Konsensumsatz 2026 ~49 Mio. $, 2027 ~369 Mio. $ (S&P Global via TheStreet) → rund das 7-Fache des Umsatzes 2027, bei weiter erwarteten Verlusten (bereinigt −0,54 $ je Aktie 2027). Bezahlt wird ein Hochlauf um den Faktor 7, der noch nicht bewiesen ist.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 4,
+   "begruendung": "Prüfgrund CHIPS-Finanzierung (8-K 14.12., Tier 1): Der Investitionsplan 2027 (~650 Mio. $, Vorrang schwere Seltene Erden) passt nicht zu den Bedingungen der Finanzierungsverträge mit dem Handelsministerium (Direktförderung und Kreditgarantie vom 3.6.2026, zusammen rund 1,6 Mrd. $). Das Ministerium kann einen Verzugsfall feststellen, Zusagen kündigen und Beträge fällig stellen; es hat signalisiert, keine Änderung zu erwägen. Abgerufen wurde nichts, geschuldet sind nur unwesentliche Bereitstellungsgebühren – eine Fälligstellung träfe also kaum Geld, aber die 1,58 Mrd. $ sind praktisch weg. Cash-Reichweite (eigene Rechnung): ~1,2 Mrd. $ pro forma (898 Mio. $ am 4.12. inkl. gebundener Mittel + 285 Mio. $ netto) gegen ~650 Mio. $ Investitionen 2027 plus geschätzt 250–350 Mio. $ operativen Abfluss (9 Monate 2026: 228 Mio. $) → rund 14–17 Monate; Serra-Verde-Ausbau separat finanziert, Finanzchef nennt den Plan ‚voll finanziert‘. Knapp über der K.-o.-Grenze von 12 Monaten, Ende 2027 aber neuer Kapitalbedarf wahrscheinlich. Aktienzahl laut 24/7 Wall St. +136 % in einem Jahr; Schutzklauseln senkten Wandlungs-/Ausübungspreise auf 5,42 $. Q3: Umsatz 3,0 Mio. $, Bruttomarge stark negativ, Gewinn nur durch Buchgewinn 136,6 Mio. $ auf Finanzinstrumente; FCF 2026 laut Konsens ~−617 Mio. $.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+    "https://news.bgov.com/federal-contracting/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+    "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/",
+    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 1,
+   "begruendung": "Revisionen weiter negativ: Canaccord bestätigte am 29.12. Kaufen mit 10 $ (vorher 32 $), Roth 20 → 10 $ (21.12.), Northland 20 → 9,50 $ (Dezember), William Blair ‚Market Perform‘, StoneX Halten; Konsens laut S&P Global 17,90 $ (8 Analysten) – die Ziele hinken hinterher. Keine neue Firmenmeldung, kein neues 8-K seit 14.12. gefunden; Sperrfrist für neue Aktien 60 Tage ab Mitte Dezember (also bis etwa Mitte Februar). Politischer Gegenwind: NPR-Recherche zu einem verdeckten Pentagon-finanzierten Abnehmer und Lutnick/Cantor-Verbindungen. Leerverkaufsquote laut 24/7 Wall St. (24.12.) 23,8 % des Streubesitzes. Die Rally (Umsatz 126,7 Mio. Aktien am 29.12. gegen 23,7 Mio. im Schnitt) ist reine Politikspekulation.",
+   "quellen": [
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts",
+    "https://www.fool.com/investing/2026/12/29/why-usa-rare-earth-stock-is-gaining-today/",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://www.opb.org/article/2026/12/16/rare-earth-firm-tied-to-lutnick-has-a-secretive-pentagon-funded-customer/",
+    "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Chipgesetz (Export Controls Modernization Act) seit 27./28.12. ohne Unterschrift beschlossen, wirksam ab 1.1.; China kündigte Gegenmaßnahmen an, hat aber bis 30.12. keine konkrete Exportbeschränkung verkündet und am 24.12. den Handelsfrieden bis 10.7.2027 bestätigt. Wichtig für USAR (TIKR): Ein chinesisches Exportverbot hilft zuerst MP; USAR steht selbst auf Chinas Exportkontrollliste und ihre Magnet-/Metallsparte litt schon an Rohstoffengpässen durch Chinas Ausfuhrregeln – ein Verbot kann USAR kurzfristig sogar schaden. DFARS-Verbot ab 1.1.: Nachfrage nach nicht-chinesischen Magneten in Rüstungsgütern, Ausnahmen nur mit Minderungsplan; US-Kapazität laut Branchenverband erst ab 2028 – USAR liefert bisher nur Prototyp-Mengen (Linie 1b Q2 2027). Hohe Zins- und Dollarempfindlichkeit.",
+   "quellen": [
+    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
+    "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/",
+    "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
+    "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
+    "https://kalkine.com/news/general-news/how-china-warned-of-resolute-countermeasures-over-the-new-us-chip-law"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Prüfgrund 1.1.2027: Das DFARS-Verbot tritt planmäßig in Kraft (kein Aufschub gefunden) – für USAR ohne Sofortwirkung auf den Umsatz, weil Stillwater erst 2027 hochfährt; nach +40 % in einer Woche hohes ‚Sell the news‘-Risiko. Offen und kursbewegend: Chinas Antwort auf das Chipgesetz und die formelle Verlängerung der Export-Aussetzung bis 10.1.; mögliche Erklärung eines Verzugsfalls durch das Handelsministerium (jederzeit); nach Ablauf der Sperrfrist (~Mitte Februar) jederzeit neue Aktien möglich. Q4-Zahlen vorläufig Ende März 2027 (TheStreet). Serra Verde muss im Q4 ≥ 325 t liefern.",
+   "quellen": [
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts",
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
+    "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "CHIPS-Risiko, Kapitalplan, Platzierung und Barmittel direkt aus dem 8-K vom 14.12. (Tier 1) gelesen; Q3 aus 10-Q (frühere Prüfung). Kurs, Analystenziele und Konsens aus mehreren unabhängigen Sekundärquellen (TheStreet, Fool, 24/7 Wall St., TIKR) übereinstimmend. Lücken: Barmittel Ende Dezember, exakte voll verwässerte Aktienzahl, Höhe des operativen Abflusses 2027, Serra-Verde-Absatz Q4, formelle chinesische Bekanntmachung. Börsenwert im Dashboard (2,72 Mrd. $) passt nicht zur Aktienzahl nach der Platzierung (eigene Rechnung ~3,1 Mrd. $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+    "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts",
+    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Fallendes Messer: Kurs 55 % unter der fallenden 200-Tage-Linie, Kursziele und Schätzungen sinken, kein bestätigtes höheres Tief."
+ ],
+ "ko_urteil": null,
+ "langfrist": "USA Rare Earth baut eine Kette von der Mine (Serra Verde in Brasilien, später Round Top in Texas) über Metall (LCM, England) bis zum Magneten (Stillwater, Oklahoma) auf – strategisch wertvoll, und das Pentagon-Verbot schafft geschützte Nachfrage. Wirtschaftlich ist nichts bewiesen: Umsatz bisher winzig, Zeitpläne rutschen, die Staatsförderung von 1,6 Mrd. $ ist faktisch verloren, und der Ausbau wird wiederholt über neue Aktien bezahlt. In fünf Jahren zählt, ob die Kette mit Gewinn läuft, bevor die Aktionäre weiter verwässert werden.",
+ "pre_mortem": [
+  "Serra Verde und Stillwater verfehlen die Hochlaufziele, das Handelsministerium erklärt den Verzugsfall, und 2027 folgt eine weitere Kapitalerhöhung unter 5 $",
+  "China antwortet auf das Chipgesetz nur symbolisch, der Handelsfrieden hält, der Politik-Aufschlag der letzten Woche verschwindet",
+  "Die Lutnick-/Abnehmer-Untersuchung führt zu politischem Gegenwind und gefährdet Aufträge"
+ ],
+ "bull_bedingungen": [
+  "Serra Verde erreicht 2027 die 6.400-t-Rate",
+  "Stillwater liefert ab Q2 2027 Magnete in nennenswerter Menge, LCM löst die Rohstoffengpässe",
+  "China verschärft die Exportkontrollen, ohne USAR selbst die Vorprodukte abzuschneiden",
+  "Keine weitere große Kapitalerhöhung vor 2028"
+ ],
+ "gegenthese": "Bei gut 3 Mrd. $ Börsenwert stehen rund 1,2 Mrd. $ Barmittel, eine liefernde Mine mit Abnahmevertrag und Mindestpreisen sowie ein Pentagon-gestützter Abnehmer gegenüber; der Plan 2027 ist laut Finanzchef auch ohne Staatsgeld finanziert. Wenn China nach dem Chipgesetz Seltene Erden sperrt und ab 1.1. westliche Magnete Pflicht sind, kann die Konsenserwartung von 369 Mio. $ Umsatz 2027 die Aktie leicht Richtung 10 $ tragen.",
+ "kill_kriterien": [
+  "Handelsministerium erklärt einen Verzugsfall oder Barmittel Ende 2026 unter 1,0 Mrd. $ → Extremszenario wahrscheinlicher",
+  "Neue Kapitalerhöhung über 10 % der Aktien (rund 43 Mio. Stück) → noch negativer",
+  "Schlusskurs unter 4,46 $ (Tief 16.12.) → Abwärtstrend bestätigt",
+  "Positiv: Serra Verde ≥ 325 t im Q4 belegt und Schlusskurs über 8,14 $ (20-Tage-Hoch) mit höherem Tief → neu prüfen"
+ ],
+ "bias_check": "Der Termin 1.1., das neue Gesetz und +40 % in einer Woche erzeugen ein ‚jetzt oder nie‘-Gefühl, die Tipp-Quellen sind Motley Fool und 24/7 Wall St. Ich habe deshalb den Prüfgrund im 8-K selbst nachgelesen und geprüft, ob ein chinesisches Verbot USAR überhaupt hilft (eher MP). Umgekehrt: kein akutes Insolvenzrisiko – das Urteil beruht auf fehlendem Nachweis und Verwässerung, nicht auf Geldnot.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 14,
+   "kursziel": 0.34,
+   "annahmen": {
+    "umsatz": "0,16 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 3",
+    "nettoverschuldung": "Nettoverschuldung 0,26 Mrd. $ (Barmittel aufgebraucht, Schuldscheine/Royalties bleiben)",
+    "verwaesserung": "650 Mio. Aktien (+51 % ggü. ~431 Mio., Notkapitalerhöhung, Schutzklauseln)",
+    "rechnung": "0,16 × 3 = 0,48 − 0,26 = 0,22 Mrd. $ / 650 Mio. ≈ 0,34 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Verzugsfall beim Handelsministerium, Hochlauf scheitert, Notkapitalerhöhung zu sehr tiefen Kursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 1.8,
+   "annahmen": {
+    "umsatz": "0,28 Mrd. $ (2027, deutlich unter Konsens 0,37)",
+    "multiple": "EV/Umsatz 4,5",
+    "nettoverschuldung": "Nettoverschuldung 0,25 Mrd. $",
+    "verwaesserung": "560 Mio. Aktien (+30 %)",
+    "rechnung": "0,28 × 4,5 = 1,26 − 0,25 = 1,01 Mrd. $ / 560 Mio. ≈ 1,80 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Hochlauf verzögert sich, China-Rally verpufft, weitere Aktienausgabe 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 37,
+   "kursziel": 5.36,
+   "annahmen": {
+    "umsatz": "0,37 Mrd. $ (2027, Konsens S&P Global)",
+    "multiple": "EV/Umsatz 7,5",
+    "nettoverschuldung": "Nettoverschuldung 0,2 Mrd. $ Ende 2027",
+    "verwaesserung": "480 Mio. Aktien (+11 %: Schutzklauseln, Optionsscheine, kleinere Ausgabe)",
+    "rechnung": "0,37 × 7,5 = 2,775 − 0,20 = 2,575 Mrd. $ / 480 Mio. ≈ 5,36 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Konsens wird ungefähr erreicht, aber Verluste und Kapitalbedarf bleiben; Politik-Aufschlag schrumpft.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 19,
+   "kursziel": 13.83,
+   "annahmen": {
+    "umsatz": "0,65 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 10",
+    "nettoverschuldung": "Netto ~0",
+    "verwaesserung": "470 Mio. Aktien (+9 %)",
+    "rechnung": "0,65 × 10 = 6,50 ± 0 = 6,50 Mrd. $ / 470 Mio. ≈ 13,83 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "China sperrt Exporte, Serra Verde und Stillwater laufen schneller hoch als erwartet.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq-Nebenwert; in Deutschland über Tradegate/L&S handelbar, Spread bei Kursen um 7 $ und hoher Schwankung oft über 0,5 % (nicht einzeln geprüft) – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm",
+   "titel": "USA Rare Earth: 8-K zur Platzierung und Kapitalplan 2027 (14.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "55,35 Mio. Aktien zu 5,42 $ (~300 Mio. $ brutto), Barmittel pro forma ~1,2 Mrd. $; Kapitalplan 2027 ~650 Mio. $ ohne CHIPS-Abrufe passt nicht zu den Förderverträgen, das Ministerium erwägt keine Änderung, Verzugsfall möglich; nichts abgerufen.",
+   "gegenargument": "Weil nichts abgerufen wurde, hätte ein Verzugsfall kaum direkte Geldfolgen; die Firma hält den Plan für voll finanziert."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000072/usar-20260930.htm",
+   "titel": "USA Rare Earth: 10-Q Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz Q3 3,0 Mio. $, hoher operativer Verlust, 375 Mio. Aktien am Stichtag, Gewinn nur durch Buchgewinne auf Finanzinstrumente.",
+   "gegenargument": "Stand vor Serra-Verde-Hochlauf und Platzierung."
+  },
+  {
+   "url": "https://news.bgov.com/federal-contracting/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+   "titel": "Bloomberg Government: Lutnick-backed rare earth firm warns of default risk on US deal (Dezember 2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Unabhängige Bestätigung der Warnung vor einem möglichen Verzugsfall bei der 1,6-Mrd.-$-Förderung.",
+   "gegenargument": "Nur teilweise lesbar; die Firma kann die Kette auch ohne Staatsgeld bauen, nur langsamer oder mit mehr Aktien."
+  },
+  {
+   "url": "https://www.thestreet.com/investing/stocks/usa-rare-earth-stock-rallies-despite-steep-wall-street-target-cuts",
+   "titel": "TheStreet: USA Rare Earth stock rallies despite steep Wall Street target cuts (29.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Canaccord bestätigte am 29.12. Kaufen mit 10 $ statt 32 $; Konsensumsatz 2026 49 Mio. $, 2027 369 Mio. $, FCF 2026 ~−617 Mio. $; Zahlen Ende März.",
+   "gegenargument": "Konsenszahlen für einen Hochlauf sind sehr unsicher und können sich schnell ändern."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/",
+   "titel": "24/7 Wall St.: USA Rare Earth up 7% today and 43% in a week (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rally wegen Angst vor chinesischer Vergeltung; Trump ließ das Gesetz am 27.12. ohne Unterschrift durch; USAR steht auf Chinas Exportkontrollliste; Cash 1,09 Mrd. $ (Q3).",
+   "gegenargument": "Kursgetriebener Bericht ohne neue Firmeninformation."
+  },
+  {
+   "url": "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
+   "titel": "TIKR: Would a Chinese export ban really be that good for USAR? (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ein Exportverbot hülfe zuerst MP; USARs Magnetgeschäft steht am Anfang und könnte Vorprodukte verlieren; Finanzchef nennt den Plan voll finanziert.",
+   "gegenargument": "Serra Verde würde von höheren Preisen außerhalb Chinas profitieren."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/29/why-usa-rare-earth-stock-is-gaining-today/",
+   "titel": "Motley Fool: Why USA Rare Earth stock is gaining today (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs am 29.12. zeitweise +14,6 %, am Nachmittag nur noch +1,8 % (7,02 $); Volumen 126,7 Mio. Stück gegen 23,7 Mio. im Schnitt.",
+   "gegenargument": "Tagesbericht; der hohe Umsatz kann auch Gewinnmitnahmen anzeigen."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/24/usa-rare-earth-stock-went-from-up-25-to-down-7-after-hours/",
+   "titel": "24/7 Wall St.: USA Rare Earth went from up 25% to down 7% after hours (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Leerverkaufsquote 23,8 %, Aktienzahl +136 % in einem Jahr, bisher 0 $ Staatsgeld.",
+   "gegenargument": "Stichtag der Leerverkaufsquote nicht genannt."
+  },
+  {
+   "url": "https://www.opb.org/article/2026/12/16/rare-earth-firm-tied-to-lutnick-has-a-secretive-pentagon-funded-customer/",
+   "titel": "OPB/NPR: Rare earth firm tied to Lutnick has a secretive Pentagon-funded customer (16.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Hauptabnehmer von Serra Verde ist eine Pentagon-finanzierte Firma mit unklarem Eigentümer; Demokraten untersuchen Lutnick-Verbindungen.",
+   "gegenargument": "Politischer Streit muss den Abnahmevertrag nicht gefährden."
+  },
+  {
+   "url": "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
+   "titel": "The Oregon Group: US and China extend trade truce to July 10, 2027",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Chinas Handelsministerium bestätigte am 24.12. die Verlängerung; die schärfsten Exportregeln bleiben ausgesetzt.",
+   "gegenargument": "Formelle Bekanntmachung nicht gesehen; Vergeltung fürs Chipgesetz kann sie überholen."
+  },
+  {
+   "url": "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
+   "titel": "The Vanguard USA: Defense firms warn of Jan. 1 rare-earth magnet ban shortfall (aktualisiert 23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "DFARS-Verbot ab 1.1.2027, Ausnahmen nur mit Minderungsplan, US-Kapazität laut AIA erst ab 2028.",
+   "gegenargument": "Pseudonym-Autor; der Engpass bedeutet auch, dass Rüstungsfirmen Ausnahmen bekommen werden."
+  },
+  {
+   "url": "https://kalkine.com/news/general-news/how-china-warned-of-resolute-countermeasures-over-the-new-us-chip-law",
+   "titel": "Kalkine: China warned of 'resolute countermeasures' (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "China kündigte Gegenmaßnahmen ohne Details an; Exportverbot wird laut Berichten erwogen.",
+   "gegenargument": "Nur Drohung; geht lediglich als Warnsignal ein."
+  }
+ ],
+ "negativ_suche": [
+  "USA Rare Earth short seller OR dilution OR lawsuit OR \"class action\" OR downgrade December 2026 – kein neuer Short-Seller-Report, keine Sammelklage; Verzugswarnung CHIPS und Platzierung vom 14.12. bestätigt",
+  "USA Rare Earth CHIPS funding default risk Commerce letter of intent 8-K December 2026 capital plan – 8-K gelesen: Ministerium erwägt keine Änderung, nichts abgerufen",
+  "\"USA Rare Earth\" December 30 2026 – kein neues 8-K seit 14.12.",
+  "USAR price target cut analyst – Canaccord 32 → 10 $ (bestätigt 29.12.), Roth 20 → 10 $, Northland 20 → 9,50 $"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These stimmen: Das Chip-Exportgesetz wurde ohne Trumps Unterschrift Gesetz (angekündigt 27.12.), Seltene-Erden-Aktien stiegen am 28.12. (USAR +11–13 %), das DFARS-Verbot gilt ab 1.1.2027. Auch der Risiko-Teil stimmt und ist eher untertrieben: Laut 8-K erwägt das Handelsministerium keine Vertragsänderung, die rund 1,58 Mrd. $ sind praktisch nicht verfügbar. Nicht belegt ist der implizite Schluss, USAR profitiere: China hat bisher nichts beschlossen, den Handelsfrieden bis Juli 2027 bestätigt, und ein Exportverbot hilft laut TIKR eher MP als USAR. Fakten bestätigt, als Kaufgrund widerlegt."
+ },
+ "selbstkritik": "Cash-Reichweite (14–17 Monate) ist eine eigene Schätzung mit unsicherem operativem Abfluss 2027; liegt er höher oder gibt es Kostenüberschreitungen, wird die 12-Monats-Grenze schnell berührt. Umsatz- und Multiple-Annahmen sind Schätzungen; der Konsens 2027 kommt nur über TheStreet. Ich habe den Börsenwert selbst aus der Aktienzahl gerechnet; die Abweichung zum Dashboard nicht geklärt. Szenarien gegenüber 27.12. kaum verändert (Base 5,36 statt 5,42 $), weil die Rally keine neuen Firmenfakten bringt."
+}

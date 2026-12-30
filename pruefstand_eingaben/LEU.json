@@ -1,0 +1,303 @@
+{
+ "symbol": "LEU",
+ "risikoklasse": "spekulativ",
+ "revisionen": "negativ",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Das Energieministerium wollte die 2027 auslaufende Pacht für Centrus' Anreicherungsanlage in Ohio bis 31.12. langfristig verlängern – bis 30.12. ist dazu nichts verkündet, die Aktie liegt fast 50 % unter ihrer fallenden 200-Tage-Linie, Analysten senken ihre Ziele und ein Drittel der frei handelbaren Aktien ist leerverkauft.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 29.12.: 78,14 $ (28.12.: 78,93 $; 24.12.: 79,67 $), zwei leichte Verlusttage ohne Nachrichten (Kalkine: Kernkraftwerte ‚ohne neue Impulse‘ schwächer). 49,4 % unter der fallenden 200-Tage-Linie (154,48 $, Steigung −6,9 %) und 14 % unter der 50-Tage-Linie (90,89 $). Kleines Stabilisierungszeichen: Tagestief 22.12. (77,36 $) über dem vom 16.12. (69,20 $); Wochentiefs fallen weiter (156,05 → 102,45 → 81,43 $). 3 Monate −43 %, 6 Monate −59 %, rund 40 Prozentpunkte schwächer als der Sektor. Schwankung 89 % im Jahr gegen 64 % Jahresmittel.",
+   "quellen": [
+    "https://kalkine.com/news/energy/how-nuclear-energy-stocks-drifted-lower-without-fresh-catalysts"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "Unverändert gegenüber 28.12. (eigene Näherung): ~22,6 Mio. Aktien inkl. vorausbezahlter Optionsscheine (10-Q-Deckblatt 19,90 Mio. Klasse A + 0,72 Mio. Klasse B am 1.11.) × 78,14 $ ≈ 1,77 Mrd. $. Cash 2,24 Mrd. $ (30.9.) minus langfristige Schulden 1,18 Mrd. $ minus restliche Investitionen Q4 und Westerman-Kauf → Nettocash Ende 2026 geschätzt 0,5–0,65 Mrd. $ → Unternehmenswert ~1,1–1,3 Mrd. $ ≈ 2,1–2,5 × Umsatz 2026 (Prognose 500–550 Mio. $). Das Dashboard-KGV 22,9 ist wenig aussagekräftig: Q3-Gewinn stammt aus einem Buchgewinn von 46,4 Mio. $ auf Optionsscheine, operativ −29,7 Mio. $. Nicht teuer, aber der Ausbau (‚mehrere Milliarden‘, Kapitaleinsatz 2026 500–650 Mio. $) zehrt den Nettocash auf.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm",
+    "https://kalkine.com/news/energy/why-are-short-sellers-targeting-33-of-centrus-energy-nyseleu-with-usd-22-billion-in-cash",
+    "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce"
+   ],
+   "schaetzung": true
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "begruendung": "10-Q heute erneut gelesen: Cash 2.236 Mio. $ (30.9.), langfristige Schulden 1.179 Mio. $ (Wandelanleihen). Auftragsbestand ~7 Mrd. $ bis 2040, davon ~5,4 Mrd. $ bedingt. Q3-Umsatz 55,5 Mio. $ (Vorjahr 74,9), operativer Verlust 29,7 Mio. $. HALEU-Betriebsvertrag: DOE hat bis zu 332 Mio. $ gebunden, 302,1 Mio. $ gezahlt, will keine weiteren Produktionsoptionen ziehen – ohne weiteres DOE-Geld drohen Centrus zusätzliche Kosten. Pacht Piketon endet am 1.10.2027 (am 19.10. so festgeschrieben, dazu Übernahme von Rückbaupflichten vorbehaltlich NRC). Verwässerung: Sept. 2026 500 Mio. $ Aktien und Optionsscheine, ATM-Programm, neue Shelf im November. Cash-Reichweite deutlich > 12 Monate, kein K.-o.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm",
+    "https://investors.centrusenergy.com/static-files/058b474a-c135-4600-a84b-e9908864a7af",
+    "https://kalkine.com/news/energy/why-are-short-sellers-targeting-33-of-centrus-energy-nyseleu-with-usd-22-billion-in-cash"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Seit 28.12. keine neue Firmenmeldung (IR-Seite: letzte Meldung 8.12., Ausbau-Beschleunigung), kein neues 8-K, kein Analystenurteil gefunden. Bekannte Revisionen negativ: BofA 147 → 100 $, Northland 270 → 130 $, H.C. Wainwright 300 → 200 $, UBS 120 → 80 $, JPMorgan 100 → 85 $; nur Roth hob 115 → 140 $ (TIKR, Dezember); Redburn ‚Neutral‘ (15.12.). Leerverkaufsquote zum 15.12. 32,7 % des Streubesitzes (6,47 Mio. Aktien, 7,1 Tage Deckung; MarketBeat/Kalkine übereinstimmend). Keine Insiderkäufe (frühere Prüfung).",
+   "quellen": [
+    "https://www.centrusenergy.com/?p=4791",
+    "https://kalkine.com/news/energy/why-are-short-sellers-targeting-33-of-centrus-energy-nyseleu-with-usd-22-billion-in-cash",
+    "https://www.marketbeat.com/stocks/NYSE/LEU/short-interest/",
+    "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce",
+    "https://www.tikr.com/blog/centrus-energy-dropped-32-in-a-month-even-as-it-was-hitting-the-gas-time-to-sell-or-load-up"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Rückenwind für eigene US-Anreicherung: 2,7 Mrd. $ DOE-Vergabe, davon 900 Mio. $ (bis 1,07 Mrd. $ mit Optionen) an Centrus – gleich viel an Konkurrent General Matter, nach Meilensteinen über zehn Jahre. Gegenwind: Haushaltsentwurf 2027 ohne Betriebsgeld für die HALEU-Kaskade, DOE zieht keine weiteren Optionen; Kernkraft-Nebenwerte 2026 stark gefallen und am 29.12. ohne Nachrichten schwächer; Anleiherenditen über 5 % belasten Werte mit fernen Gewinnen (Sektornews 30.12.). Russisches Uran nur mit Ausnahmen bis Ende 2027. Dollarrisiko für Euro-Anleger (EUR/USD 1,0638).",
+   "quellen": [
+    "https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment",
+    "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "https://kalkine.com/news/energy/how-nuclear-energy-stocks-drifted-lower-without-fresh-catalysts"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Prüfgrund – Behörden-Ereignis 31.12.2026: Laut 10-Q (Tier 1, heute nachgelesen) will das Energieministerium (DOE) ‚gewissenhaft‘ daran arbeiten, die Pacht des Standorts Piketon (Ohio), auf dem Centrus den ganzen Ausbau plant, vor dem 31.12.2026 langfristig zu verlängern – ohne Verpflichtung; Centrus gibt ausdrücklich keine Zusicherung. Die geltende Pacht endet am 1.10.2027. Stand 30.12.: Weder Firmenmeldung noch Bericht über eine Verlängerung gefunden; eingetreten ist das Ereignis also noch nicht, und eine Verkündung am letzten Tag ist möglich, aber nicht in Sicht. Verstreicht der Termin, folgt nicht sofort ein Schaden, aber laut 10-Q drohen Verzögerung, Verkleinerung oder Aufgabe des Ausbaus sowie eine erhebliche Abschreibung – spätestens im 10-K (Februar/März) muss Centrus den Stand offenlegen. Bei 33 % Leerverkaufsquote wirkt eine Verkündung stark positiv, ein stilles Verstreichen belastet. Q4-Zahlen voraussichtlich Februar 2027 (nicht bestätigt). Jederzeit möglich: Aktienausgabe über ATM/Shelf.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "https://www.centrusenergy.com/?p=4791",
+    "https://kalkine.com/news/energy/why-are-short-sellers-targeting-33-of-centrus-energy-nyseleu-with-usd-22-billion-in-cash"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Pacht, Termin 31.12., Cash, Schulden und Aktienzahl heute direkt im 10-Q (Tier 1) nachgelesen; Firmenmeldungen über die IR-Seite geprüft. Kursziele und Leerverkaufsquote nur aus Tier-3-Quellen, aber zwei übereinstimmend. Lücken: Stand der Pachtverhandlung (nur indirekt: keine Meldung), ATM-Verkäufe im Q4, Gesamtkosten und Finanzierung des Ausbaus 2027, bestätigter Q4-Termin. Gewinnschätzungen widersprüchlich (Forward-KGV 21,6 im Dashboard gegen ~73 bei Motley Fool).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "https://www.centrusenergy.com/?p=4791",
+    "https://www.marketbeat.com/stocks/NYSE/LEU/short-interest/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "Centrus ist die einzige US-Firma, die HALEU (höher angereichertes Uran für viele neue Kleinreaktoren) bereits produziert, und baut mit Staatsgeld, Kundenzusagen (u. a. Oklo, Antares) und eigener Zentrifugenfertigung in Ohio aus. Wenn russisches Uran dauerhaft verdrängt wird und neue Reaktoren kommen, ist das ein seltener Burggraben. Dagegen stehen ein gleich stark geförderter Konkurrent, Urenco und Orano, ein Ausbau über mehrere Milliarden mit Bau- und Zeitplanrisiken, eine Pacht, die der Staat erst noch verlängern muss, und ein heutiges Geschäft, das vor allem russisches Uran weiterverkauft.",
+ "pre_mortem": [
+  "Das DOE verlängert die Piketon-Pacht nicht oder nur kurz und mit Auflagen; der Ausbau verzögert sich, es folgt eine Abschreibung, Kunden zögern bei festen Zusagen",
+  "Die Ausbaukosten 2027 übersteigen den Cash; Centrus verkauft über ATM und Shelf neue Aktien bei 50–60 $ und verwässert um ein Viertel bis ein Drittel",
+  "Reaktorprojekte verschieben sich, bedingte HALEU-Zusagen werden nicht abgerufen, das Handelsgeschäft mit russischem Uran leidet unter Sanktionen"
+ ],
+ "bull_bedingungen": [
+  "Langfristige Pachtverlängerung in Piketon ohne harte Auflagen (verspätet, aber bald)",
+  "Finanzierung des Ausbaus über Kundenvorauszahlungen, DOE-Meilensteine und Partner statt großer Aktienausgabe",
+  "Umsatz 2027 nahe Konsens (~650 Mio. $) mit positivem Ergebnis im LEU-Geschäft",
+  "Rückkehr der Begeisterung für Kernkraft-Nebenwerte"
+ ],
+ "gegenthese": "Für das Geschäft samt 7 Mrd. $ Auftragsbestand zahlt man nach −69 % nur gut 1 Mrd. $, ein Drittel des Kurses ist durch Nettocash gedeckt. Als einzige produzierende HALEU-Quelle der USA ist Centrus so wichtig, dass Washington die Pacht kaum auslaufen lassen wird – eine Verkündung könnte bei einem Drittel leerverkauftem Streubesitz einen kräftigen Eindeckungssprung auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 69,20 $ (Tief 16.12.) → Abwärtstrend setzt sich fort",
+  "Keine Pachtverlängerung bis zu den Q4-Zahlen (voraussichtlich Februar 2027) oder Hinweis auf Abschreibung im 10-K",
+  "Neue Aktienausgabe oder Wandelanleihe über 10 % der Aktien",
+  "Für ein besseres Urteil: verkündete langfristige Pachtverlängerung und Wochenschluss über 104,60 $ mit höherem Wochentief"
+ ],
+ "bias_check": "Gefahr 1: Schnäppchen-Denken nach −69 % und die starke Geschichte. Gefahr 2: Den verstreichenden Termin überzubewerten – das DOE hat keine Pflicht, und Verhandlungen mit Behörden ziehen sich oft ohne Folgen; deshalb P6 nur um einen Punkt gesenkt. Gefahr 3: Die Leerverkaufsquote verführt zur Squeeze-Wette; sie geht nicht positiv ein.",
+ "naechstes_ereignis": {
+  "datum": "2026-12-31",
+  "typ": "Behörde",
+  "titel": "Zieltermin des US-Energieministeriums für eine langfristige Verlängerung der Pacht in Piketon (laut 10-Q, ohne Verpflichtung; bis 30.12. nicht verkündet); Q4-Zahlen voraussichtlich Februar 2027 (nicht bestätigt)",
+  "binaer": false,
+  "schaetzung": false
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 21.0,
+   "annahmen": {
+    "umsatz": "0,55 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 0,8",
+    "nettoverschuldung": "Nettocash 0,2 Mrd. $",
+    "verwaesserung": "30 Mio. Aktien (+33 % ggü. 22,6 Mio., große Kapitalerhöhung zu tiefem Kurs)",
+    "rechnung": "0,55 × 0,8 = 0,44 + 0,20 = 0,64 Mrd. $ / 30 Mio. ≈ 21,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Keine Pachtverlängerung, Abschreibung, Ausbau gestoppt, Notkapitalerhöhung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 31,
+   "kursziel": 39.0,
+   "annahmen": {
+    "umsatz": "0,60 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 1,2",
+    "nettoverschuldung": "Nettocash 0,3 Mrd. $",
+    "verwaesserung": "26 Mio. Aktien (+15 %)",
+    "rechnung": "0,60 × 1,2 = 0,72 + 0,30 = 1,02 Mrd. $ / 26 Mio. ≈ 39,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Pacht nur kurz verlängert, Ausbau teurer, Aktienausgabe über ATM.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 36,
+   "kursziel": 69.0,
+   "annahmen": {
+    "umsatz": "0,65 Mrd. $ (2027, nahe Konsens)",
+    "multiple": "EV/Umsatz 2,0",
+    "nettoverschuldung": "Nettocash 0,4 Mrd. $",
+    "verwaesserung": "24,5 Mio. Aktien (+8 %: ATM, Mitarbeiter)",
+    "rechnung": "0,65 × 2,0 = 1,30 + 0,40 = 1,70 Mrd. $ / 24,5 Mio. ≈ 69,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Pacht wird mit Verspätung verlängert, Ausbau läuft, moderate Verwässerung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 18,
+   "kursziel": 135.0,
+   "annahmen": {
+    "umsatz": "0,70 Mrd. $ (2027)",
+    "multiple": "EV/Umsatz 4,0 (nahe Fünfjahresmittel KUV 4,2 laut TIKR)",
+    "nettoverschuldung": "Nettocash 0,5 Mrd. $",
+    "verwaesserung": "24,4 Mio. Aktien (+8 % inkl. ~1,4 Mio. aus Wandelanleihe 2030, Wandlungspreis 97,50 $)",
+    "rechnung": "0,70 × 4,0 = 2,80 + 0,50 = 3,30 Mrd. $ / 24,4 Mio. ≈ 135,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Langfristige Pacht, Partnerfinanzierung, Kernkraft-Begeisterung kehrt zurück, Leerverkäufer decken ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE-American-Wert; in Deutschland über Tradegate/L&S handelbar, Spread bei hoher Schwankung oft über 0,5 % (nicht einzeln geprüft) – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "titel": "Centrus: 10-Q Q3 2026 (November 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Pacht Piketon endet 1.10.2027; DOE will vor dem 31.12.2026 eine langfristige Verlängerung anstreben, ohne Pflicht; ohne Verlängerung drohen Verzögerung, Verkleinerung oder Aufgabe des Ausbaus und eine Abschreibung. Cash 2,24 Mrd. $, Schulden 1,18 Mrd. $.",
+   "gegenargument": "Ein verpasster Zieltermin heißt nicht Ablehnung; die Pacht läuft noch neun Monate."
+  },
+  {
+   "url": "https://www.centrusenergy.com/?p=4791",
+   "titel": "Centrus: Liste der Pressemitteilungen (abgerufen 30.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Letzte Meldung vom 8.12. (Ausbau-Beschleunigung); keine Meldung zur Pachtverlängerung.",
+   "gegenargument": "Die Seite kann zwischengespeichert sein; eine Verkündung könnte auch vom DOE statt von Centrus kommen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm",
+   "titel": "Centrus: Q3-Ergebnis (8-K, 4.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz Q3 55,5 Mio. $, Gewinn nur durch Buchgewinn auf Optionsscheine, operativ Verlust; Umsatzprognose 2026 500–550 Mio. $.",
+   "gegenargument": "Quartale schwanken je nach Liefertermin stark."
+  },
+  {
+   "url": "https://investors.centrusenergy.com/static-files/058b474a-c135-4600-a84b-e9908864a7af",
+   "titel": "Centrus: Präsentation November 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Auftragsbestand ~7 Mrd. $, davon ~5,4 Mrd. $ bedingte LEU/HALEU-Zusagen.",
+   "gegenargument": "Bedingte Zusagen sind keine festen Umsätze."
+  },
+  {
+   "url": "https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment",
+   "titel": "DOE: 2,7 Mrd. $ für US-Urananreicherung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "DOE vergibt 2,7 Mrd. $; Centrus erhält 900 Mio. $, gleich viel ein Konkurrent.",
+   "gegenargument": "Meilensteinabhängig über zehn Jahre; erste neue Kapazität 2029."
+  },
+  {
+   "url": "https://kalkine.com/news/energy/why-are-short-sellers-targeting-33-of-centrus-energy-nyseleu-with-usd-22-billion-in-cash",
+   "titel": "Kalkine: Why are short sellers targeting 33% of Centrus? (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Leerverkaufsquote zum 15.12. 32,7 % (6,47 Mio. Aktien, 7,1 Tage); Kurs 29.12. mittags 77,62 $; Zahlen aus 10-Q korrekt wiedergegeben.",
+   "gegenargument": "Werbefinanzierte Seite; Zahlen nur übernommen, aber mit MarketBeat übereinstimmend."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/LEU/short-interest/",
+   "titel": "MarketBeat: LEU short interest (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "32,7 % des Streubesitzes leerverkauft, steigend.",
+   "gegenargument": "Hohe Quote kann auch Absicherung von Wandelanleihen-Arbitrage sein."
+  },
+  {
+   "url": "https://kalkine.com/news/energy/how-nuclear-energy-stocks-drifted-lower-without-fresh-catalysts",
+   "titel": "Kalkine: How nuclear energy stocks drifted lower without fresh catalysts (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "LEU fiel am 29.12. mittags um 2,25 $ auf rund 77,42 $, ohne eigene Nachricht.",
+   "gegenargument": "Nur Kursbericht; geht nicht ins Urteil ein außer als Hinweis ‚keine Nachricht‘."
+  },
+  {
+   "url": "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce",
+   "titel": "TIKR: Centrus down 67% in 2026 – dead money or due for a bounce? (Dezember 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Mehrere Kurszielsenkungen (BofA, Northland, UBS, JPMorgan, H.C. Wainwright), nur Roth hob an; Konsensumsatz 2027 ~658 Mio. $.",
+   "gegenargument": "Kursziele folgen dem Kurs; nach −69 % kann die Stimmung schnell drehen."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/leu-stock-on-track-for-worst-day-in-six-months-as-faster-uranium-enrichment-buildout-raises-costs/cN5WtF6R9Mz",
+   "titel": "Stocktwits: LEU on track for worst day in six months as faster buildout raises costs (Dezember 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die beschleunigte Ausbauplanung (Investor Day 7.12.) erhöhte die Kostenerwartung und ließ die Aktie stark fallen.",
+   "gegenargument": "Frühere Kapazität kann langfristig mehr Umsatz bringen."
+  }
+ ],
+ "negativ_suche": [
+  "Centrus Energy short seller OR downgrade OR offering OR lawsuit December 2026 – kein Short-Seller-Report, keine Klage, keine neue Platzierung; nur bekannte Zielsenkungen",
+  "Centrus Piketon lease extended announcement – keine Verkündung bis 30.12. gefunden",
+  "Centrus Energy LEU stock news December 29 OR December 30 2026 – nur Kursberichte, Leerverkaufsquote 32,7 %",
+  "Centrus Energy price target analyst late December 2026 – keine neuen Zieländerungen nach 20.12. gefunden"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Bestätigt (Tier 1): DOE-Vergabe 2,7 Mrd. $, davon aber nur 900 Mio. $ (bis 1,07 Mrd. $) an Centrus, gleich viel an General Matter; Centrus produziert als einzige US-Firma bereits HALEU. Risiko-Teil bestätigt (Kurs −69 %, Redburn ‚Neutral‘). Unbestätigt bleibt der Kern, dass Aktionäre profitieren: Ausbau über mehrere Milliarden ohne gesicherte Finanzierung, Shelf und ATM bereit, DOE zieht keine weiteren HALEU-Betriebsoptionen, und die Pacht in Piketon – Grundlage des ganzen Ausbaus – ist bis 30.12. nicht verlängert, obwohl das DOE dies bis 31.12. anstrebte. Beide Tipp-Quellen sind Tier 4."
+ },
+ "selbstkritik": "Die Antwort auf den Prüfgrund beruht auf fehlender Meldung, nicht auf einer Bestätigung des Gegenteils; eine Verkündung am 31.12. oder eine stille Verlängerung, die erst im 10-K steht, ist möglich. Bewertung und Szenarien sind eigene Schätzungen, unverändert seit 28.12. bis auf Tail 15 statt 14 % und Base 36 statt 37 %. Der Nettocash Ende 2026 ist geschätzt; ATM-Verkäufe im Q4 kenne ich nicht."
+}

@@ -1,0 +1,294 @@
+{
+ "symbol": "CNMD",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nur mit kleiner Position oder deutlich tiefer: Der Wechsel auf „Einstieg denkbar“ kommt von einem Kursrutsch um 5,6 % am 29.12. ohne Nachricht bei sehr dünnem Feiertagshandel – CONMED ist mit einem Forward-KGV um 9 günstig, aber verschuldet und wächst kaum, und zum seit Juli berichteten Firmenverkauf gibt es weiter weder Angebot noch Bestätigung.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 29.12.: 41,41 $ (−5,6 % an einem Tag, laut MarketBeat bei nur ~67.000 statt ~490.000 gehandelten Aktien), damit 2,4 % unter der leicht steigenden 200-Tage-Linie (42,43 $, Steigung +1,1 %) – daher der Signalwechsel – und 11,5 % unter der 50-Tage-Linie (46,81 $). Der Kurs liegt nur 6 Cent über dem Tief der letzten 60 Tage (41,35 $ am 10.12.), Tages- und Wochentiefs steigen nicht mehr. 1 Monat −15 %, 3 Monate −11 % (16 Punkte schwächer als der Sektor), 6 Monate +19 %. Schwankung 52 % im Jahr über dem Mittel (43 %). Kein fallendes Messer (200-Tage-Linie steigt, Abstand klein), aber ein angeschlagener Aufwärtstrend.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-conmed-nyse-cnmd-stock-falls-44-heres-what-happened-2026-12-29/",
+    "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 14,
+   "begruendung": "Gewinnprognose 2026 bereinigt 4,54–4,61 $ je Aktie (8-K Q3), Zacks-Konsens 4,58 $ → KGV rund 9 auf 41,41 $; Forward-KGV im Dashboard 9,0 gegen Sektor-Median 21,5; 5-Jahres-Median des KGV laut GuruFocus 23,4. Börsenwert ~1,23 Mrd. $; freier Cashflow 2026 laut Finanzchef ~115 Mio. $ → rund 9 % Rendite. Abschlag teils berechtigt: Netto-Verschuldungsgrad 2,7×, Umsatz berichtet leicht rückläufig, Zölle ~0,35 $ je Aktie, BofA erwartet für 2027 nur 4,54 $ (Juni). Needham nannte im Juli 46–53 $ als möglichen Verkaufspreis.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000816956/000081695626000110/cnmdearningsrelease9302026.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/makes-conmed-cnmd-buy-stock-160003771.html",
+    "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141",
+    "https://www.tradingkey.com/news/transcripts/262253881-tradingkey",
+    "https://finimize.com/content/bofa-says-conmed-could-lag-as-medtech-gets-tougher",
+    "https://www.investing.com/news/analyst-ratings/needham-reiterates-hold-on-conmed-stock-amid-sale-exploration-93CH-4790311"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 11,
+   "begruendung": "Keine neuen Zahlen: Q3 Umsatz 335,6 Mio. $ (−0,7 %, ohne den Rückzug aus der Gastroenterologie organisch höher), bereinigter Gewinn je Aktie 1,04 $ (−3,2 %), Jahresprognose Umsatz 1.360–1.366 Mio. $ (Spitze gekappt), Gewinnprognose leicht angehoben; 30,1 Mio. verwässerte Aktien. Netto-Verschuldungsgrad 2,7×; Großteil der Wandelanleihe 2027 im Juni zurückgekauft. Altman-Z 1,93 (Grauzone) laut GuruFocus. Viel wiederkehrendes Verbrauchsmaterial; keine Verwässerung erkennbar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000816956/000081695626000110/cnmdearningsrelease9302026.htm",
+    "https://www.tradingkey.com/news/transcripts/262253881-tradingkey",
+    "https://www.stocktitan.net/sec-filings/CNMD/8-k-conmed-corp-reports-material-event-d2ca3eb72239.html",
+    "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Neu seit 22.12.: Zacks hebt CONMED am 29.12. auf Rang 2 (‚Kaufen‘), weil der Konsens für 2026 in drei Monaten um 0,9 % auf 4,58 $ stieg – eine kleine Revision. Gleichzeitig MarketBeat-Konsens ‚Reduce‘ (5× Halten, 1× Verkaufen, Ziel ~44 $), Weiss senkte am 17.12. auf ‚C−‘. Keine Insidergeschäfte in 12 Monaten (GuruFocus). Für den Kursrutsch am 29.12. fand ich keine Ursache (MarketBeat und GuruFocus nennen keine). Zum Verkaufsprozess seit dem Bloomberg-Bericht vom 10.7. weder Angebot noch Dementi; die einzige Firmenmeldung im Dezember (neue Aufsichtsrätin ab 1.1.) erwähnt ihn nicht. → ‚gemischt‘.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/makes-conmed-cnmd-buy-stock-160003771.html",
+    "https://www.marketbeat.com/instant-alerts/price-conmed-nyse-cnmd-stock-falls-44-heres-what-happened-2026-12-29/",
+    "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141",
+    "https://news.bloomberglaw.com/private-equity/conmed-is-said-to-weigh-sale-after-takeover-interest",
+    "https://www.morningstar.com/news/business-wire/20261203930700/conmed-corporation-appoints-sheri-savage-to-its-board-of-directors"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Medizintechnik mit Verbrauchsmaterial ist wenig konjunkturabhängig. Belastend: US-Zölle (~0,35 $ je Aktie), höhere Zinsen (Markt erwartet laut Termindatei eine Fed-Erhöhung im Januar) verteuern Refinanzierung und fremdfinanzierte Übernahmen durch Finanzinvestoren; BofA sieht mittelgroße Medtech-Anbieter gegenüber Großkonzernen im Nachteil. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.tradingkey.com/news/transcripts/262253881-tradingkey",
+    "https://finimize.com/content/bofa-says-conmed-could-lag-as-medtech-gets-tougher"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "begruendung": "In den nächsten 5 Handelstagen kein bekannter Termin. Jahreszahlen mit Ausblick 2027 voraussichtlich Ende Januar (Vorjahr: Ankündigung am 5.1., Zahlen am 28.1.; Datum 2027 noch offen). Offenes Sonderereignis: Übernahmeangebot (Kurssprung) oder offizielles Ende der Gespräche (Kursrutsch) jederzeit möglich.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20260105349329/en/CONMED-Corporation-to-Announce-Fourth-Quarter-2025-Financial-Results-on-January-28-2026/",
+    "https://news.bloomberglaw.com/private-equity/conmed-is-said-to-weigh-sale-after-takeover-interest"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Prognose und Aktienzahl aus der Q3-Firmenmeldung (SEC, Tier 1). Kursbewegung und Konsens aus MarketBeat, GuruFocus und Zacks (Tier 3). Verkaufsgerücht weiter nur Bloomberg mit anonymen Quellen. Lücken: Grund des Kursrutschs vom 29.12., Schulden und Fälligkeiten nur aus Sekundärquelle, Dividende widersprüchlich, Termin der Q4-Zahlen; Volumenangabe von MarketBeat stammt evtl. aus einem Zwischenstand.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000816956/000081695626000110/cnmdearningsrelease9302026.htm",
+    "https://www.marketbeat.com/instant-alerts/price-conmed-nyse-cnmd-stock-falls-44-heres-what-happened-2026-12-29/",
+    "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141",
+    "https://finance.yahoo.com/markets/stocks/articles/makes-conmed-cnmd-buy-stock-160003771.html"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "CONMED hat solide Nischen (Gelenkchirurgie, Rauchabsaugung im OP, AirSeal-Insufflation) mit hohem Anteil wiederkehrender Verbrauchsmaterialien – ein kleiner, aber echter Burggraben. Dagegen sprechen die geringe Größe gegenüber Stryker, Smith & Nephew oder Arthrex, frühere Ausführungsprobleme bei AirSeal und die Verschuldung aus Zukäufen. In fünf Jahren ist CONMED entweder ein Cashflow-Wert mit sinkender Verschuldung oder Teil eines größeren Konzerns bzw. eines Finanzinvestors.",
+ "pre_mortem": [
+  "Die Verkaufsgespräche enden ohne Ergebnis, die Übernahmeprämie fällt aus dem Kurs",
+  "Der Ausblick 2027 Ende Januar enttäuscht (Zölle, schwaches AirSeal-Geschäft), der Gewinn je Aktie sinkt",
+  "Höhere Zinsen verteuern die Refinanzierung und drücken den Gewinn"
+ ],
+ "bull_bedingungen": [
+  "Ausblick 2027 mit organischem Wachstum ≥ 5 % und bereinigtem Gewinn je Aktie um 5 $",
+  "Übernahmeangebot oder anhaltende Aktienrückkäufe bei sinkender Verschuldung",
+  "Keine weitere Zollverschärfung für Medizinprodukte"
+ ],
+ "gegenthese": "Ein KGV um 9 und rund 9 % Free-Cashflow-Rendite sind für einen Medizintechnik-Hersteller mit wiederkehrenden Umsätzen sehr niedrig; der Rutsch vom 29.12. geschah ohne Nachricht im dünnen Feiertagshandel und kann schnell wieder aufgeholt werden. Die Gewinnschätzungen steigen leicht, und ein Finanzinvestor würde bei diesem Kurs wohl einen deutlichen Aufschlag zahlen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 41,35 $ (Tief 10.12.) und danach unter 39,95 $ (Wochen-Tief Dez. 2025) → Abwärtstrend, Kauf erst an tieferer Unterstützung",
+  "Ausblick 2027 mit bereinigtem Gewinn je Aktie unter 4,50 $",
+  "Bestätigtes Ende des Verkaufsprozesses → Bear-Szenario wahrscheinlicher",
+  "Positiv: offizielles Übernahmeangebot oder Schlusskurs wieder über 46,80 $ (50-Tage-Linie) → neu bewerten"
+ ],
+ "bias_check": "Der Signalwechsel auf ‚Einstieg denkbar‘ ist kein Kaufgrund an sich – er entsteht aus einem Tagesverlust bei extrem geringem Volumen. Das niedrige KGV und die Übernahmestory verführen; Letztere ist seit fast sechs Monaten unbestätigt. Das Zacks-Upgrade beruht auf einer Revision von 0,9 % und zählt kaum.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-27",
+  "typ": "Quartalszahlen",
+  "titel": "CONMED: Q4 und Gesamtjahr 2026 mit Ausblick 2027 – Datum geschätzt (Vorjahr 28.1.), noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 26,
+   "kursziel": 24.0,
+   "annahmen": {
+    "umsatz": "organisch +2 %",
+    "marge/eps": "bereinigter Gewinn je Aktie 4,00 $ (Zölle, Zinsen, schwacher Ausblick)",
+    "multiple": "KGV 6,0",
+    "nettoverschuldung": "~0,77 Mrd. $ (Sekundärquelle), im KGV-Ansatz enthalten",
+    "verwaesserung": "keine",
+    "rechnung": "4,00 × 6,0 = 24,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Verkaufsgespräche enden, Ausblick 2027 schwach, Zölle und teurere Refinanzierung drücken Gewinn und Bewertung.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 53,
+   "kursziel": 45.6,
+   "annahmen": {
+    "umsatz": "organisch +4–5 %",
+    "marge/eps": "bereinigter Gewinn je Aktie 4,80 $ (2026 Konsens 4,58 $)",
+    "multiple": "KGV 9,5",
+    "nettoverschuldung": "~0,77 Mrd. $, leicht sinkend",
+    "verwaesserung": "keine (Rückkäufe möglich)",
+    "rechnung": "4,80 × 9,5 = 45,60 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Planmäßiges Wachstum, Ausblick 2027 im Rahmen, keine Übernahme.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 21,
+   "kursziel": 62.4,
+   "annahmen": {
+    "umsatz": "organisch +6 %",
+    "marge/eps": "bereinigter Gewinn je Aktie 5,20 $",
+    "multiple": "KGV 12 (bzw. Übernahme mit Aufschlag; Needham nannte im Juli 46–53 $)",
+    "nettoverschuldung": "sinkend",
+    "verwaesserung": "keine",
+    "rechnung": "5,20 × 12 = 62,40 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Übernahmeangebot mit Bieterwettbewerb oder deutliche Neubewertung nach starkem Ausblick.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Nebenwert (NYSE); in Deutschland über Tradegate/L&S handelbar, Spread oft 0,5–1 % (nicht einzeln geprüft) – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "dividende": {
+  "hinweis": "Angaben widersprüchlich (Yahoo früher 0,80 $ je Jahr, stockanalysis keine); in der Q3-Meldung keine Dividende erwähnt; nicht in den Szenarien enthalten. US-Quellensteuer 15 % (mit W-8BEN) anrechenbar.",
+  "schaetzung": true
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000816956/000081695626000110/cnmdearningsrelease9302026.htm",
+   "titel": "CONMED 8-K: Q3-2026-Zahlen und Prognose (28.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 335,6 Mio. $ (−0,7 %), bereinigter Gewinn 1,04 $ je Aktie, Prognose 2026: Umsatz 1.360–1.366 Mio. $, Gewinn 4,54–4,61 $; kein Wort zu einem Verkaufsprozess.",
+   "gegenargument": "Bereinigte Zahlen klammern Sonderkosten aus; der Umsatz schrumpft berichtet."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-conmed-nyse-cnmd-stock-falls-44-heres-what-happened-2026-12-29/",
+   "titel": "MarketBeat: CONMED stock falls 4.4% – here's what happened (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursverlust ohne erkennbaren Auslöser bei sehr geringem Volumen; Konsens ‚Reduce‘, Ziel ~44 $; Weiss-Abstufung 17.12.",
+   "gegenargument": "Automatischer Text, Zwischenstand (−4,4 %) statt Schlusskurs (−5,6 %)."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9274758/conmed-cnmd-down-56-gf-value-5952-vs-4141",
+   "titel": "GuruFocus: Conmed down 5.6%, GF Value 59.52 vs 41.41 (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 41,41 $ (−5,6 %), keine Nachricht genannt; KGV 17,1 gegen 5-Jahres-Median 23,4, Forward 8,7; keine Insidergeschäfte in 12 Monaten.",
+   "gegenargument": "‚GF Value‘ ist ein hauseigenes Modell und keine unabhängige Bewertung."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/makes-conmed-cnmd-buy-stock-160003771.html",
+   "titel": "Zacks: What makes Conmed (CNMD) a new Buy stock (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Aufstufung auf Zacks-Rang 2, weil der Konsens 2026 in drei Monaten um 0,9 % auf 4,58 $ stieg.",
+   "gegenargument": "Sehr kleine Revision; Zacks-Ränge schwanken mechanisch."
+  },
+  {
+   "url": "https://news.bloomberglaw.com/private-equity/conmed-is-said-to-weigh-sale-after-takeover-interest",
+   "titel": "Bloomberg: Conmed is said to weigh sale after takeover interest (10.7.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Laut anonymen Quellen prüft CONMED nach Interesse von Finanzinvestoren Optionen bis zum Verkauf.",
+   "gegenargument": "Fast sechs Monate ohne Bestätigung; solche Prozesse enden oft ohne Abschluss."
+  },
+  {
+   "url": "https://www.investing.com/news/analyst-ratings/needham-reiterates-hold-on-conmed-stock-amid-sale-exploration-93CH-4790311",
+   "titel": "Investing.com: Needham reiterates Hold amid sale exploration (Juli 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bei einem Verkauf 30–50 % Aufschlag auf ~35 $, also etwa 46–53 $ je Aktie.",
+   "gegenargument": "Bezugsbasis 35 $ ist veraltet; Spanne ist Rechenbeispiel, kein Angebot."
+  },
+  {
+   "url": "https://finimize.com/content/bofa-says-conmed-could-lag-as-medtech-gets-tougher",
+   "titel": "Finimize: BofA says Conmed could lag as medtech gets tougher (29.6.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BofA ‚Underperform‘, Ziel 40 $; Gewinnschätzung 2027 auf 4,54 $ gesenkt (Konsens damals 4,79 $), organisches Wachstum 2027 4,5 %.",
+   "gegenargument": "Ein halbes Jahr alt; die Gewinnprognose 2026 wurde seitdem leicht angehoben."
+  },
+  {
+   "url": "https://www.tradingkey.com/news/transcripts/262253881-tradingkey",
+   "titel": "TradingKey: CONMED Q3-2026 Telefonkonferenz (Okt. 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Verschuldungsgrad 2,7×, freier Cashflow 2026 ~115 Mio. $, Zölle ~0,35 $ je Aktie.",
+   "gegenargument": "Zusammenfassung eines Dritten; Managementaussagen sind eigennützig."
+  },
+  {
+   "url": "https://www.stocktitan.net/sec-filings/CNMD/8-k-conmed-corp-reports-material-event-d2ca3eb72239.html",
+   "titel": "StockTitan: 8-K Rückkauf Wandelanleihe 2027 (Juni 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "645 Mio. $ der Wandelanleihe 2027 für rund 637 Mio. $ zurückgekauft.",
+   "gegenargument": "Refinanzierung über Kredit erhöht die Zinslast bei steigenden Zinsen."
+  },
+  {
+   "url": "https://www.morningstar.com/news/business-wire/20261203930700/conmed-corporation-appoints-sheri-savage-to-its-board-of-directors",
+   "titel": "Business Wire: CONMED appoints Sheri Savage to board (3.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Neue Aufsichtsrätin ab 1.1.2027, Gremium wächst auf zehn; kein Hinweis auf einen Verkaufsprozess.",
+   "gegenargument": "Fehlen eines Hinweises beweist nicht, dass kein Prozess läuft."
+  }
+ ],
+ "negativ_suche": [
+  "CONMED lawsuit OR downgrade OR \"guidance cut\" OR recall 2026 CNMD",
+  "CONMED shares fall sale talks December 2026",
+  "\"CONMED\" OR \"Conmed\" stock news December 28 OR December 29 2026",
+  "Conmed sale process private equity bidders update November December 2026"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Die Verkaufsprüfung beruht weiter allein auf dem Bloomberg-Bericht mit anonymen Quellen vom 10.7.2026; auch in gezielter Suche bis 30.12. fand ich weder Angebot, Bestätigung noch Dementi. ‚Starke Q3-Zahlen‘ stimmt nur teilweise (Gewinnprognose leicht angehoben, Umsatz −0,7 %, Umsatzspanne gekappt). Das Jahreshoch vom November ist zu rund 24 % (54,80 → 41,41 $) abgegeben; der Rutsch am 29.12. ohne Nachricht kann auch schwindende Übernahmehoffnung spiegeln (Vermutung, nicht belegt)."
+ },
+ "selbstkritik": "Den Grund für den Kursrutsch am 29.12. konnte ich nicht klären; ein später bekannt werdendes Negativereignis würde das Urteil verschlechtern. Die Szenarien entsprechen weitgehend der Prüfung vom 22.12. (Base 45,60 statt 46,10 $, Bear 26 statt 24 %), weil sich fundamental nichts geändert hat. Schulden und Fälligkeiten weiter nur aus Sekundärquellen; Dividende ungeklärt."
+}

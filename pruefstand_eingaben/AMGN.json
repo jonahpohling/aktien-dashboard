@@ -1,0 +1,402 @@
+{
+ "symbol": "AMGN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt eher nicht kaufen, höchstens klein: Die anstehende FDA-Entscheidung über die Opdivo-Kopie ABP 206 ist kein echtes Alles-oder-nichts-Ereignis, weil Amgen sie in den USA ohnehin erst ab Oktober 2028 verkaufen darf, und der Senatsbeschluss zu austauschbaren Biosimilars wirkt für Amgen in beide Richtungen. Entscheidend bleibt: Die Aktie steht nahe dem Rekordhoch, kostet rund das 19- bis 20-Fache des Gewinns (mehr als üblich) und liegt über dem Durchschnittskursziel, während Steuerstreit und MariTide-Daten 2027 offen sind.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 29.12.: 476,59 $, 20,5 % über der steigenden 200-Tage-Linie (395,59 $, Steigung +2,7 %) und über der 50-Tage-Linie (463,62 $); 50- über 200-Tage-Linie. Wochen- und Tagestiefs steigen (Tagestiefe 15.12.: 464,08 $, 22.12.: 466,96 $). 1,8 % unter dem Rekordschluss 485,35 $ (4.12.). 3 Monate +12,5 %, 6 Monate +42,8 %, je klar besser als der Pharma-Sektor im Dashboard (+8,8 bzw. +15,3 Punkte). Schwankung 27,0 % im Jahr, unter dem eigenen Mittel (30,7 %). Intakter Aufwärtstrend, aber weit von der 200-Tage-Linie entfernt – Rücksetzer bis 435–464 $ jederzeit möglich. Unverändert 11.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "begruendung": "Forward-KGV 19,6 (Dashboard) gegen 14,2 im Pharma-Median des Dashboards; 24/7 Wall St. nannte 13–15 als übliches Niveau zu den Jahresenden 2021–2025. Konsens laufendes Jahr 23,48 $ je Aktie, Erste Group für 2027 25,06 $ (beides über MarketBeat-Textbaustein, Tier 4); auf 25,06 $ gerechnet KGV rund 19,0 (eigene Rechnung). Durchschnittsziel 438,37 $ (MarketBeat, Konsens Halten) bzw. 445,71 $ (24/7 Wall St., 21.12.) – beide 6–8 % unter dem Kurs; Spannweite der Einzelziele 415 $ (BMO) bis 550 $ (Wells Fargo, CICC). Gewinnwachstum mittleres einstelliges Prozent → PEG über 2. ABP 206 ändert die Bewertung nicht (Umsatz frühestens ab Oktober 2028). Teuer gemessen an der eigenen Geschichte; unverändert 7.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/23/erste-group-bank-has-positive-view-of-amgen-fy2027-earnings.html",
+    "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Unverändert seit 23.12.: Q3 2026 Umsatz 10,37 Mrd. $ (+8 %, mengengetrieben), neue Marken stark (Repatha +37 %, Evenity +39 %, Tezspire +43 %), Prolia/Xgeva −45/−47 % durch Biosimilars, Otezla ab 1.1.2027 mit Medicare-Preis. Nettoverschuldung 40,8 Mrd. $ (30.9.), rund 1,9 × EBITDA (Überschlag). Dividende für Q1 2027 auf 2,64 $ angehoben (+4,8 %, Amgen 8.12.). Belastungen bleiben: IRS-Steuerstreit 2010–2015 (8,7 Mrd. $ plus Zinsen und 2,0 Mrd. $ Strafen, abzüglich bis 3,1 Mrd. $ Anrechnung), Folgeforderungen angekündigt; zum Steuerstreit lief bereits eine Aktionärsklage, die Amgen mit 74 Mio. $ beilegt (Anhörung 2.3.2027). Tavneos-Rücknahmeverfahren offen. Neu: Amgen ist selbst großer Biosimilar-Anbieter (u. a. Pavblu, Wezlana; Kenntnisstand, heute nicht neu belegt) – automatische Austauschbarkeit hilft diesem Geschäft, schwächt aber den Schutz eigener Originalpräparate.",
+   "quellen": [
+    "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://www.amgen.com/newsroom/press-releases/2026/12/amgen-announces-2027-first-quarter-dividend",
+    "https://classactionledger.com/settlements/amgen-securities/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Seit 23.12. keine kursbewegende Firmenmeldung gefunden; Kurs seitdem +0,6 % (473,88 → 476,59 $). Schätzungen eher leicht steigend: Erste Group hebt 2027 von 25,00 auf 25,06 $ (16.12.), Prognose 2026 im November angehoben, Wells Fargo am 2.12. hochgestuft (Ziel 550 $), CICC neu mit 550 $; dagegen BMO 415 $ (Oktober) und Konsens nur Halten (MarketBeat: 13 Kaufen, 18 Halten, 3 Verkaufen). Kein neues Short-Seller-Material, keine neue Klage gefunden. Revisionsstatistik (30/90 Tage) für 2027 weiter nicht aus einer belastbaren Quelle. Unverändert 6.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/23/erste-group-bank-has-positive-view-of-amgen-fy2027-earnings.html",
+    "https://unusualwhales.com/news/amgen-upgraded-wells-fargo-target-raised-2026-12-02",
+    "data/verlauf.json"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Wenig zins- und konjunkturempfindlich; Preisdeal mit der US-Regierung schützt drei Jahre vor Pharma-Zöllen (Dashboard-Profil). Neu zu bewerten: Der Senat hat am 20.12. das Gesetzespaket H.R. 11321 verabschiedet (und schon am 11./12.12. das Einzelgesetz S. 1954), wonach Biosimilars automatisch als austauschbar gelten – Apotheken dürften dann ohne Rücksprache mit dem Arzt ersetzen, soweit Landesrecht es erlaubt; Unterschrift des Präsidenten steht aus. Für Amgen gemischt: Schnellere Erosion für eigene Präparate nach Patentablauf (Prolia/Xgeva laufen schon, Enbrel-Kopien sind in den USA nach bisherigem Kenntnisstand durch Patente bis 2029 blockiert – hier nicht neu geprüft), aber Rückenwind für Amgens Biosimilar-Sparte. Netto schätze ich das als leicht negativ für den Burggraben ein, ohne Zahlen belegen zu können. Pharma war 2026 ein starker Handel (Amgen +43 %), überfüllt-Risiko. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0638): Euro +10 % kostet rund 9 % Rendite. Unverändert 5.",
+   "quellen": [
+    "https://flcube.com/us-senate-passes-h-r-11321-default-biosimilar-interchangeability-and-a-priority-nonprescription-drug-designation-await-trumps-signature/",
+    "https://www.benzinga.com/news/health-care/26/12/64101785/mike-lee-biosimilar-red-tape-elimination-act-senate-passage",
+    "data/profile.json",
+    "data/fx.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Prüfgrund FDA-Entscheidung ABP 206 (Opdivo-Kopie) bis 31.12.: Für den Kurs nur ein kleines Ereignis. Zulassungen von Biosimilars mit angenommenem Antrag sind die Regel, und selbst mit Zulassung darf Amgen laut Vergleich mit Bristol Myers erst am 1.10.2028 starten; Opdivo setzte 2025 in den USA 5,9 Mrd. $ um, mehrere Konkurrenten entwickeln ebenfalls Kopien. Eine Verschiebung (z. B. Rückfragen zur Produktion) wäre ärgerlich, aber ohne Gewinnwirkung bis 2028. Bis 30.12. keine Meldung über eine Entscheidung gefunden. Die großen Ereignisse bleiben: (1) Urteil des Steuergerichts im IRS-Streit (laut 10-Q frühestens Ende 2026/Anfang 2027, noch kein Urteil gefunden) – im Extremfall rund 10 Mrd. $ plus Zinsen; (2) MariTide-Phase-3 (MARITIME-1/-2, 72 Wochen) 2027, kein genaues Datum, im Dezember nichts Neues; (3) Jahreszahlen mit Ausblick 2027 um den 2.2.2027 (Schätzung). Unverändert 4.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526475833/amgn-ex99_1.htm",
+    "https://biosimilarsrr.com/2026/09/16/first-opdivo-biosimilar-fda-application-submitted-by-amgen/",
+    "https://menafn.com/1112171895/FDA-Decision-Watch-All-Eyes-On-Amgen-Cogent-Heading-Into-2027",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+    "https://lifesciencedaily.news/maritide-approval-amgen-phase-3-timeline/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "ABP-206-Vergleich, Dividende, Quartalszahlen, Schulden und Steuerstreit aus Primärquellen (8-K, Pressemitteilungen, 10-Q; Tier 1). Gesetzeslage nur über Fach-Aggregatoren (FLCube, Benzinga; Tier 3), nicht über congress.gov selbst. Konsens und Kursziele über Tier-3/4-Seiten. Die Stocktwits-Originalmeldung aus data/webnews.json war nicht abrufbar (Syndizierung gelesen); Longbridge-Meldung nicht gelesen. Lücken: Revisionsstatistik 2027/2028, Short-Interest, genaue MariTide-Termine, Netto-Effekt der Biosimilar-Regel auf Amgen. Kurs im Dashboard (476,59 $) passt zur GuruFocus-Meldung vom 29.12. Unverändert 10.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526475833/amgn-ex99_1.htm",
+    "https://www.amgen.com/newsroom/press-releases/2026/12/amgen-announces-2027-first-quarter-dividend",
+    "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Amgen fängt den Verlust von Prolia/Xgeva an Biosimilars (Nachahmer biologischer Arzneien) mit einem breiten Portfolio wachsender Marken auf (Repatha, Evenity, Tezspire, Imdelltra, Uplizna), das Wachstum ist mengengetrieben. Mit ABP 206 (Opdivo) und der geplanten Keytruda-Kopie baut Amgen gleichzeitig ein Biosimilar-Geschäft für die Zeit nach 2028 aus – die geplante automatische Austauschbarkeit stärkt dieses Geschäft, beschleunigt aber auch den Umsatzverlust eigener Originalpräparate nach Patentablauf. Die große Option bleibt MariTide (Abnehmspritze mit monatlicher Gabe), Daten 2027, in einem Markt, in dem Lilly und Novo weit vorn liegen. Gegen das Modell: weitere Patentabläufe und Medicare-Preise, der langjährige IRS-Streit mit möglicher Milliardenbelastung und der Tavneos-Fall.",
+ "pre_mortem": [
+  "MariTide enttäuscht in Phase 3 (zu viel Übelkeit/Abbrüche oder Gewichtsverlust klar unter Tirzepatid); die Abnehm-Prämie fällt weg und das KGV sinkt Richtung 14–15",
+  "Steuergericht gibt der IRS weitgehend recht: Nachzahlung plus Zinsen über 10 Mrd. $, dazu Strafzuschläge und Folgeforderungen ab 2016",
+  "Ausblick 2027 Anfang Februar schwach (Prolia/Xgeva, Otezla-Medicare-Preis), dazu Rotation aus Pharma nach einem sehr starken Jahr"
+ ],
+ "bull_bedingungen": [
+  "MariTide-Phase-3 mit Gewichtsverlust auf Tirzepatid-Niveau und guter Verträglichkeit",
+  "Steuerurteil überwiegend zugunsten Amgens oder im Rahmen der Rückstellung",
+  "Ausblick 2027 mit zweistelligem Wachstum der neuen Marken und stabiler Marge"
+ ],
+ "gegenthese": "Amgen liefert seit acht Quartalen über Erwartung, das Wachstum kommt aus Menge statt Preis, die Dividende steigt verlässlich, und Wells Fargo sowie CICC sehen 550 $. Mit MariTide und einem wachsenden Biosimilar-Geschäft, das von der neuen Austauschbarkeitsregel profitiert, hat Amgen mehr Wachstumsquellen als ein KGV von 19 unterstellt.",
+ "kill_kriterien": [
+  "Steuerurteil zugunsten der IRS mit Belastung über 5 Mrd. $ (eigene Schwelle) → Szenarien neu rechnen",
+  "MariTide-Phase-3 (MARITIME-1/-2) mit Gewichtsverlust unter 15 % oder Abbruchrate wegen Nebenwirkungen über 10 % (eigene Schwellen)",
+  "Schlusskurs unter 435 $ (Wochentief 20.11.) → kurzfristiger Trend gebrochen",
+  "Positiv-Kipp: Schlusskurs über 488,53 $ (52-Wochen-Hoch) mit Ausblick 2027 über Konsens → Urteil neu prüfen"
+ ],
+ "bias_check": "Das Wort ‚FDA-Entscheidung‘ verleitet, ein binäres Ereignis zu sehen; bei ABP 206 ist es keins (Umsatz frühestens Oktober 2028), ich habe es deshalb nicht als Kursrisiko gewertet. Der Senatsbeschluss klingt nach ‚Biotech-Patentschutz geschwächt‘ – für Amgen als Originalhersteller und Biosimilar-Anbieter zugleich ist die Richtung aber nicht eindeutig; ich habe ihn nur leicht negativ gewichtet. Gefahr der Fortschreibung des starken Jahres (+43 %) ist weiter gegeben.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-02",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026",
+  "titel": "Amgen: Zahlen Q4 2026 und Ausblick 2027 nach US-Börsenschluss – Termin geschätzt (TheRightTrader), von Amgen nicht bestätigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 329.0,
+   "annahmen": {
+    "eps_vorwaerts": 23.5,
+    "multiple": "KGV 14 (unteres Ende der Jahresend-Spanne 2021–2025 laut 24/7 Wall St.: 13–15)",
+    "umsatz_wachstum": "+2 %",
+    "marge": "operative Marge leicht sinkend (Otezla-Medicare-Preis, MariTide-Kosten)",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "40,8 Mrd. $ (30.9.2026); bei verlorenem Steuerstreit +10 Mrd. $ oder mehr – im niedrigen KGV pauschal enthalten",
+    "rechnung": "23,50 × 14 = 329,00 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "MariTide enttäuscht oder Steuerurteil zugunsten der IRS; schwacher Ausblick 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 459.0,
+   "annahmen": {
+    "eps_vorwaerts": 25.5,
+    "multiple": "KGV 18 (heute rund 19–20)",
+    "umsatz_wachstum": "+4 %",
+    "marge": "stabil (Managementaussage: keine sinkende operative Marge 2027)",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "40,8 Mrd. $, sinkend; im KGV-Ansatz nicht gesondert angesetzt",
+    "rechnung": "25,50 × 18 = 459,00 $",
+    "hinweis": "In 12 Monaten preist der Markt den Gewinn 2028; 25,50 $ liegt rund 2 % über der Erste-Schätzung 2027 (25,06 $) – eigene Schätzung",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "MariTide solide, aber nicht überragend; Steuerstreit offen oder in Höhe der Rückstellung; leichte Bewertungsnormalisierung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 556.5,
+   "annahmen": {
+    "eps_vorwaerts": 26.5,
+    "multiple": "KGV 21",
+    "umsatz_wachstum": "+7 %",
+    "marge": "leicht steigend",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "sinkend; im KGV-Ansatz nicht gesondert angesetzt",
+    "rechnung": "26,50 × 21 = 556,50 $",
+    "hinweis": "nahe den Zielen von Wells Fargo und CICC (je 550 $)",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Starke MariTide-Daten, Steuerurteil für Amgen, Ausblick 2027 über Konsens.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, Lang & Schwarz in EUR; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft).",
+ "erwartete_haltedauer": "ca. 6–12 Monate bis TP1 (nach Ausführung)",
+ "dividende": {
+  "hinweis": "Quartalsdividende ab Q1 2027 2,64 $ (Stichtag 12.2., Zahlung 5.3.2027; vorher 2,52 $), also 10,56 $ im Jahr bzw. rund 2,2 % beim Kurs 476,59 $ (eigene Rechnung). US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten.",
+  "quelle": "https://www.amgen.com/newsroom/press-releases/2026/12/amgen-announces-2027-first-quarter-dividend"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526475833/amgn-ex99_1.htm",
+   "titel": "Amgen: Vergleich mit Bristol Myers Squibb zur Opdivo-Kopie ABP 206 (8-K-Anlage, 24.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Patentstreit beigelegt (Bedingungen vertraulich); US-Marktstart von ABP 206 am 1.10.2028, sofern zugelassen; Zulassungsantrag angenommen, FDA-Entscheidung bis Ende 2026 erwartet.",
+   "gegenargument": "Selbst bei Zulassung kommt in den nächsten 21 Monaten kein Umsatz; eine Verzögerung der FDA hätte deshalb kaum Folgen für den Gewinn."
+  },
+  {
+   "url": "https://biosimilarsrr.com/2026/09/16/first-opdivo-biosimilar-fda-application-submitted-by-amgen/",
+   "titel": "Biosimilars Review & Report: Erster Zulassungsantrag für eine Opdivo-Kopie (16.9.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Opdivo setzte 2025 in den USA netto 5,9 Mrd. $ um; mehrere Wettbewerber (u. a. Sandoz, Henlius) entwickeln ebenfalls Kopien; Amgen will auch eine Keytruda-Kopie (ABP 234) einreichen.",
+   "gegenargument": "Der Opdivo-Markt wird bis 2028 teils auf die Unterhaut-Form umgestellt und mehrere Kopien teilen sich den Rest – der Anteil für Amgen ist unsicher."
+  },
+  {
+   "url": "https://menafn.com/1112171895/FDA-Decision-Watch-All-Eyes-On-Amgen-Cogent-Heading-Into-2027",
+   "titel": "AsiaNet News/Stocktwits (über MENAFN): FDA Decision Watch – Amgen, Cogent (28.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Wiederholt die Amgen-Angaben: Entscheidung bis Jahresende, Marktstart 1.10.2028; Aktie 2026 rund 45 % im Plus.",
+   "gegenargument": "Keine eigene Recherche, nur Firmenangaben; die Überschrift macht aus einem Routine-Termin ein ‚Jahresend-Drama‘."
+  },
+  {
+   "url": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-all-eyes-on-amgen-cogent-heading-into-2027/cNdMk9GRa9o",
+   "titel": "Stocktwits: FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027 (28.12.2026; aus data/webnews.json – Originalseite nicht abrufbar, Inhalt über die MENAFN-Fassung gelesen)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "FDA-Entscheidung zu ABP 206 bis Jahresende erwartet; US-Start erst Oktober 2028.",
+   "gegenargument": "Für den Unternehmenswert kaum relevant; Zulassung gilt als Formsache, Umsatz erst ab 2028."
+  },
+  {
+   "url": "https://flcube.com/us-senate-passes-h-r-11321-default-biosimilar-interchangeability-and-a-priority-nonprescription-drug-designation-await-trumps-signature/",
+   "titel": "FLCube: US-Senat verabschiedet H.R. 11321 – Biosimilars automatisch austauschbar (20.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Gesetzespaket H.R. 11321 (Abschnitt 601): Zugelassene Biosimilars gelten künftig automatisch als austauschbar, ältere 60 Tage nach Inkrafttreten; Unterschrift des Präsidenten steht aus.",
+   "gegenargument": "Noch kein Gesetz; Apotheken dürfen nur ersetzen, soweit das Landesrecht es erlaubt – die Wirkung kommt schrittweise."
+  },
+  {
+   "url": "https://www.benzinga.com/news/health-care/26/12/64101785/mike-lee-biosimilar-red-tape-elimination-act-senate-passage",
+   "titel": "Benzinga: Senat verabschiedet Biosimilar Red Tape Elimination Act einstimmig (12.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Senat hatte schon Mitte Dezember ein eigenständiges Gesetz (S. 1954) mit demselben Kern verabschiedet; die Regel hat also breite Unterstützung.",
+   "gegenargument": "Ohne Unterschrift kein Inkrafttreten; Lobby der Originalhersteller kann Details noch verwässern."
+  },
+  {
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/12/amgen-announces-2027-first-quarter-dividend",
+   "titel": "Amgen: Dividende für das erste Quartal 2027 (8.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Quartalsdividende 2,64 $ (Stichtag 12.2.2027, Zahlung 5.3.2027), nach 2,52 $ bisher rund +4,8 % (eigene Rechnung).",
+   "gegenargument": "Die Erhöhung liegt unter dem Kursanstieg des Jahres; die Rendite sinkt auf rund 2,2 %."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/23/erste-group-bank-has-positive-view-of-amgen-fy2027-earnings.html",
+   "titel": "Defense World (MarketBeat-Textbaustein): Erste Group hebt Amgen-Schätzung 2027 leicht an (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Erste: Gewinn je Aktie 2027 25,06 $ (vorher 25,00 $); Konsens laufendes Jahr 23,48 $; MarketBeat-Konsens Halten (13 Kaufen, 18 Halten, 3 Verkaufen), Durchschnittsziel 438,37 $.",
+   "gegenargument": "Automatisch erzeugte Seite; eine einzelne Mini-Anhebung ist kein Revisionstrend – nur als Größenordnung genutzt."
+  },
+  {
+   "url": "https://classactionledger.com/settlements/amgen-securities/",
+   "titel": "Class Action Ledger: Amgen-Aktionärsklage, Vergleich 74 Mio. $ (abgerufen 30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Anleger warfen Amgen vor, die IRS-Forderungen 2020–2022 verschleiert zu haben; Vergleich über 74 Mio. $, Anhörung zur endgültigen Genehmigung am 2.3.2027.",
+   "gegenargument": "Betrag unwesentlich; zeigt aber, dass der Steuerstreit schon einmal zu spät offengelegt wurde."
+  },
+  {
+   "url": "https://lifesciencedaily.news/maritide-approval-amgen-phase-3-timeline/",
+   "titel": "Life Science Daily: MariTide – Zeitplan Phase 3 (5.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "MARITIME-1 (rund 3.500 Teilnehmer) und MARITIME-2 (999, mit Diabetes) laufen 72 Wochen gegen Placebo; Ergebnisse 2027, kein genaues Datum; Zulassungsantrag noch nicht gestellt.",
+   "gegenargument": "Sekundärseite ohne neue Information; Zeitplan nur grob – nur als Bestätigung, dass im Dezember nichts Neues kam."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm",
+   "titel": "Amgen/Soufflé: siRNA-Partnerschaft (8-K-Anlage, 21.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "500 Mio. $ vorab, 150–200 Mio. $ Beteiligung, bis 6,35 Mrd. $ Meilensteine (zusammen bis 7,1 Mrd. $) für RNA-Wirkstoffe, die außerhalb der Leber wirken; Abschluss nach Kartellprüfung.",
+   "gegenargument": "Über 89 % des Volumens sind bedingte Meilensteine; Plattform im Forschungsstadium, keine Angaben zur Gewinnwirkung."
+  },
+  {
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results",
+   "titel": "Amgen: Ergebnis drittes Quartal 2026 (3.11.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +8 % mengengetrieben, neue Marken stark, Prolia/Xgeva −45/−47 %; Prognose 2026 angehoben; Schulden 54,0 Mrd. $, Kasse 13,2 Mrd. $; MariTide-Phase-3 läuft.",
+   "gegenargument": "Freier Cashflow sinkt, keine Rückkäufe in Q3; Prognose klammert Sonderkosten aus."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/amgn-20260930.htm",
+   "titel": "Amgen: Quartalsbericht 10-Q zum 30.9.2026 – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "IRS fordert für 2010–2015 rund 8,7 Mrd. $ Steuer plus Zinsen und 2,0 Mrd. $ Strafen, Urteil frühestens Ende 2026/Anfang 2027; Folgeforderungen 2016–2018 angekündigt; Tavneos-Rücknahme droht; Otezla ab 2027 mit Medicare-Preis.",
+   "gegenargument": "Amgen hält die IRS-Position für unbegründet und kann bis zu 3,1 Mrd. $ bereits gezahlte Steuer anrechnen; Ausgang offen."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
+   "titel": "24/7 Wall St. via Yahoo: Amgen stock is up 45% and has passed Wall Street's average target (21.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Durchschnittsziel 445,71 $ unter Kurs, Konsens Halten; Forward-KGV 20 gegen 13–15 in den Vorjahren; MariTide-Phase-3 im ersten Halbjahr 2027; freier Cashflow −17 %.",
+   "gegenargument": "Bewertungsvergleich mit Jahren ohne Abnehm-Option greift zu kurz; Kursziele hinken Kursen oft hinterher."
+  },
+  {
+   "url": "https://unusualwhales.com/news/amgen-upgraded-wells-fargo-target-raised-2026-12-02",
+   "titel": "Unusual Whales: Wells Fargo stuft Amgen auf Übergewichten, Ziel 550 $ (2.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo sieht Uplizna, Repatha, Tezspire, Evenity und Imdelltra unterschätzt und die Biosimilar-Erosion bereits konservativ modelliert.",
+   "gegenargument": "Einzelstimme nach starkem Anstieg; Konsens bleibt bei Halten."
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amgen-amgn-q3-2026-earnings-call-transcript/",
+   "titel": "Motley Fool: Transkript Amgen-Telefonkonferenz Q3 2026 (4.11.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Keine sinkende operative Marge 2027 erwartet; Rückkäufe 2026 höchstens 3 Mrd. $; MariTide-Nebenwirkungen ‚meist mild‘, keine Zahlen.",
+   "gegenargument": "Managementaussagen ohne Zahlen zur Verträglichkeit; Transkript eines Drittanbieters."
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amgen-stock-fda-details-tavneos-withdrawal-case/70678162",
+   "titel": "Ad-hoc-News: FDA details Tavneos withdrawal case (16.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "FDA wirft manipulierte Endpunktdaten in der Zulassungsstudie vor; EU hat die Zulassung widerrufen, Kanada und Schweiz ziehen zurück; US-Entscheid offen.",
+   "gegenargument": "Tavneos ist für Amgens Umsatz klein; Kern (FDA-Vorschlag, Buchwert 2,2 Mrd. $) steht auch im 10-Q."
+  },
+  {
+   "url": "https://in.marketscreener.com/quote/stock/AMGEN-INC-4847/finances/",
+   "titel": "MarketScreener: Amgen Schätzungen (Stand 22.10.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Nettoverschuldung 2026e 41,4 Mrd. $, 2027e 35,3 Mrd. $; EBITDA 2026e 21,8 Mrd. $; freier Cashflow 2027e 14,9 Mrd. $.",
+   "gegenargument": "Zwei Monate alt, GAAP-EPS nicht mit bereinigter Prognose vergleichbar; nur Größenordnung."
+  },
+  {
+   "url": "https://therighttrader.com/earnings-calendar/amgn/q4-2026",
+   "titel": "TheRightTrader: Amgen Q4-2026-Termin (abgerufen 18.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Zahlen voraussichtlich 2.2.2027, Konsens Q4-EPS 5,50 $ (9 Analysten); acht Quartale in Folge über Konsens.",
+   "gegenargument": "Termin nicht ausdrücklich bestätigt; kleine Analystenzahl."
+  }
+ ],
+ "negativ_suche": [
+  "Amgen downgrade OR lawsuit OR \"tax court\" OR Tavneos December 2026 (30.12.; nur die bekannte Aktionärsklage zum Steuerstreit, Vergleich 74 Mio. $, und Tavneos-Klagewerbung; keine neue Herabstufung)",
+  "Amgen IRS Tax Court ruling transfer pricing Puerto Rico decision (30.12.; kein Urteil gefunden)",
+  "FDA approves Amgen nivolumab biosimilar / ABP 206 (30.12.; noch keine Entscheidung gemeldet)",
+  "Senate biosimilar interchangeability bill passed December 2026 (30.12.; H.R. 11321 am 20.12. im Senat, Unterschrift offen)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Volle Prüfung wegen der FDA-Frist für ABP 206; Ergebnis: Die Frist ist für den Kurs fast bedeutungslos, weil der Marktstart vertraglich erst im Oktober 2028 erfolgt. Der Senatsbeschluss vom 20.12. ist die wichtigere Neuigkeit, seine Wirkung auf Amgen kann ich aber nicht beziffern (Originalhersteller und Biosimilar-Anbieter zugleich). Score bleibt 55; Bear-Wahrscheinlichkeit um 1 Punkt erhöht, weil der Kurs näher am Rekordhoch und weiter über den Durchschnittszielen liegt. Konsenszahlen stammen weiter nur aus Tier-3/4-Quellen; der bereinigte Konsens 2028 fehlt, das Base-Ziel hängt an meiner KGV-Annahme 18 (bei KGV 19,6 wie heute läge es bei rund 500 $)."
+}

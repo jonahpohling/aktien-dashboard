@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "negativ",
-   "headline": "Chip-Exportgesetz tritt in Kraft: Nvidia, Micron und AMD geben nach",
-   "zusammenfassung": "Trump lässt das Gesetz zur Verschärfung der Exportkontrollen für KI-Chips nach China ohne Unterschrift zum 1. Januar Gesetz werden; Nvidia fiel am 28.12. vorbörslich um 2,5 %, Micron um 3,3 %, der Halbleiter-ETF von VanEck um 1,9 %. In Asien verloren SMIC 5,6 %, SK Hynix 2,4 % und Samsung 2,7 %, weil Trump vor Schäden für die Beziehungen zu China warnte.",
-   "stand": "2026-12-29"
+   "headline": "Chipwerte unter Druck: Micron fällt um 4,5 %, Sorge vor Chinas Vergeltung",
+   "zusammenfassung": "Am 29.12. gaben Chipaktien nach, weil das neue US-Gesetz gegen KI-Chip-Exporte nach China Vergeltung aus Peking befürchten lässt und Micron wegen langsamer steigender Speicherpreise 4,5 % verlor; Nvidia sank um 1,2 %. Der Nasdaq 100 fiel um 0,6 %, die Rendite zehnjähriger US-Anleihen stieg auf rund 5,06 % und belastet hoch bewertete Technologiewerte.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Tech",
    "stimmung": "negativ",
-   "headline": "Kuba-Schlag und Chipgesetz drücken Nasdaq zum Start der Jahresendwoche",
-   "zusammenfassung": "Nach dem US-Militärschlag gegen eine Werft und Militäranlage in Havanna und dem neuen Chip-Exportgesetz fielen die US-Indizes am 28.12.; der Nasdaq gab rund 0,8 % nach, der S&P 500 knapp 0,5 % auf etwa 7.397 Punkte. Tech- und Chipwerte führten die Verluste an, Tesla verlor rund 3 %; seit Jahresbeginn liegen S&P 500 und Nasdaq dennoch mehr als 8 % im Plus.",
-   "stand": "2026-12-29"
+   "headline": "Zweiter Verlusttag für Tech: Alphabet nach Hackerangriff auf Gemini-Code schwächer",
+   "zusammenfassung": "Die US-Börsen schlossen am 29.12. erneut leicht im Minus (S&P 500 −0,34 %, Nasdaq −0,61 %), belastet von den US-Angriffen auf Kuba, Chip-Exportlimits und steigenden Renditen. Alphabet verlor 1,6 %, nachdem ein Angreifer Code zweier Gemini-Modelle kopiert hatte; bereits am 28.12. gaben Meta, Microsoft, Apple und Oracle zwischen 0,6 und 1,9 % nach.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Green Energy",
    "stimmung": "gemischt",
-   "headline": "Solarwerte trotz hoher Margen im Jahrestief – Atomstrom-Betreiber gefragt",
-   "zusammenfassung": "First Solar schloss am 24.12. bei 149,78 $, rund 43 % unter Jahresbeginn, obwohl die Bruttomarge bei 58 % liegt; China kündigte am 26.12. an, Überkapazitäten bei Solar und Batterien 2027 zu bremsen, nannte aber keine Quoten. Constellation steigerte den Umsatz im 3. Quartal um 45 % auf 9,55 Mrd. $ dank Rechenzentrums-Nachfrage, die Aktie liegt 2026 dennoch rund 20 % im Minus.",
-   "stand": "2026-12-29"
+   "headline": "Energie-Jahresbilanz 2026: GE Vernova und Siemens Energy vorn, Solar und Atom-Startups hinten",
+   "zusammenfassung": "Rückblicke auf 2026 zeigen große Unterschiede: GE Vernova stieg rund 20 %, Siemens Energy 11 % und NextEra knapp 4 %, während First Solar etwa 45 % und Constellation rund 20 % verloren. Belastend wirkten Anleiherenditen über 5 %, das Auslaufen von Steuergutschriften für Hausdach-Solar und seit 4.12. geltende US-Zölle auf Polysilizium, Rückenwind kommt vom Strombedarf der KI-Rechenzentren.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "positiv",
-   "headline": "FDA-Zulassungen für Grail und Novo – Eli Lilly beendet das Jahr mit 25 % Plus",
-   "zusammenfassung": "Die FDA ließ in der Woche bis 26.12. Grails Galleri als ersten Bluttest zur Früherkennung vieler Krebsarten und Novo Nordisks Abnehmmittel CagriSema (Glemway) zu. Eli Lilly steigerte den Umsatz im 3. Quartal um 38,6 % auf 24,4 Mrd. $, getragen von 53 % mehr Absatzmenge bei 15 % niedrigeren Preisen; das mittlere Analystenziel liegt bei rund 1.531 $.",
-   "stand": "2026-12-29"
+   "stimmung": "gemischt",
+   "headline": "Lilly bleibt Favorit, Novo Nordisk und der Gesundheitssektor hinken hinterher",
+   "zusammenfassung": "Eli Lilly steigerte den Quartalsumsatz zuletzt um 38,6 % auf 24,4 Mrd. $ bei 53 % mehr Absatz und liegt 2026 rund 25 % im Plus, auch wenn die erzielten Preise um 15 % sanken. Novo Nordisk liegt dagegen rund 21 % im Minus; am 29.12. legten Moderna (+6,9 %) und Regeneron zu, während Intuitive Surgical, Stryker und Johnson & Johnson leicht nachgaben.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Milliarden-Lizenzdeals und Studiendaten prägen die Pharma-Woche vor J.P. Morgan",
-   "zusammenfassung": "Amgen geht mit Soufflé Therapeutics eine siRNA-Partnerschaft über bis zu 7,1 Mrd. $ ein (500 Mio. $ vorab), AbbVie lizenziert ein GLP-1/GIP-Mittel von Raynovent für bis zu 2,2 Mrd. $; AstraZeneca (Saphnelo) und Regeneron meldeten Phase-3-Erfolge, Novartis' Ianalumab verfehlte dagegen das Ziel. Pfizer gilt vor der J.P.-Morgan-Konferenz im Januar als Bewährungsprobe, nachdem der Konzern 2026 in Abnehmmittel, Zelltherapie, KI und Impfstoffe investierte.",
-   "stand": "2026-12-29"
+   "headline": "Jahresendspurt bei der FDA: Amgen wartet auf Opdivo-Kopie, Cogent muss nachbessern",
+   "zusammenfassung": "Amgen erwartet bis Jahresende die FDA-Entscheidung über ABP 206, eine Biosimilar-Kopie von Bristol Myers Squibbs Opdivo (Marktstart erst 2028), während Cogents Mittel Bezuclastinib wegen Lebersicherheits-Auflagen später kommt und Stifel die Umsatzerwartung auf 412 Mio. $ mehr als halbierte. Zudem beschloss der US-Senat am 20.12., Biosimilars künftig standardmäßig als austauschbar einzustufen, was den Patentschutz großer Biotech-Medikamente weiter schwächt.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cybersecurity-Rally im Dezember: Fortinet mit 40 % Plus an der Spitze",
-   "zusammenfassung": "Bis zum 24.12. stiegen im Dezember Fortinet um 40 %, Palo Alto um 24 %, Cloudflare um knapp 20 %, Zscaler um 11 % und CrowdStrike um 10 %, während der S&P-500-ETF nur 1 % zulegte. Auslöser war die NSA-Warnung vom 2.12. zum schnellen Umstieg auf quantensichere Verschlüsselung; OpenAI und Anthropic erklärten später, die Schwachstellen seien keine akute Gefahr.",
-   "stand": "2026-12-29"
+   "headline": "Cyber-Rally zum Jahresende: Fortinet im Dezember 40 % im Plus",
+   "zusammenfassung": "Cybersecurity-Aktien liefen im Dezember dem Markt weit davon: Fortinet stieg bis 24.12. um 40 %, Palo Alto um 24 % und Cloudflare um knapp 20 %, die Branchen-ETFs erreichten Rekordhochs. Anleger setzen auf höhere Abwehrbudgets wegen KI-gestützter Angriffe; die Zahl gemeldeter Schwachstellen hat sich im 3. Quartal verdreifacht, BofA sieht den Markt bis 2030 auf 412 Mrd. $ wachsen.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Defense",
-   "stimmung": "positiv",
-   "headline": "US-Schlag gegen Kuba hebt Rüstungswerte – Rheinmetall erholt sich",
-   "zusammenfassung": "Nach Trumps Angriff auf Militäranlagen in Havanna stiegen Lockheed Martin, RTX und Northrop Grumman am 28.12. vorbörslich um rund 1 %, während der Gesamtmarkt nachgab; Brent-Öl lag bei knapp 91 $. In Deutschland legte Rheinmetall um gut 3 % zu, Ondas sicherte sich einen Drohnenabwehr-Rahmenvertrag der US-Armee über bis zu 500 Mio. $.",
-   "stand": "2026-12-29"
+   "stimmung": "gemischt",
+   "headline": "Kuba-Schlag bringt wenig: US-Rüstungswerte kämpfen mit unsicherem Haushalt",
+   "zusammenfassung": "Die US-Angriffe auf Kuba bewegten Lockheed, Northrop und RTX kaum, weil ein einzelner Einsatz keine neuen Aufträge bringt und den Haushalt 2027 eher erschwert. L3Harris liegt trotz 53,2 Mrd. $ Auftragsbestand rund 7 % im Minus, da ab 3.1. ein demokratisch geführter Kongress kommt und der Übergangshaushalt nur bis 19.3. reicht; Rheinmetall legte am 29.12. um gut 1 % zu.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Robotik",
-   "stimmung": "negativ",
-   "headline": "Humanoide Roboter: China liefert 50.000 Stück, Agility-Aktie fällt vor CES",
-   "zusammenfassung": "Agility Robotics fiel am 28.12. um fast 11 % auf 15,86 $ und gab damit einen Teil der Rally vom Heiligabend ab; Anfang Januar soll auf der CES ein Prototyp des Digit 5 gezeigt werden. Laut Financial Times dürften chinesische Hersteller 2026 mehr als 50.000 humanoide Roboter ausliefern, während Teslas Optimus erst Ende 2027 frei verkauft werden soll.",
-   "stand": "2026-12-29"
+   "stimmung": "gemischt",
+   "headline": "Agility schwankt vor CES-Premiere, Humanoiden-Aktien bleiben nervös",
+   "zusammenfassung": "Agility Robotics fiel am 28.12. um fast 11 % auf 15,86 $, nachdem die Aktie zuvor in wenigen Tagen über 50 % gestiegen war und über allen Analystenzielen lag. Anleger warten auf die Vorführung des neuen Digit 5 auf der CES (6.–9.1.); Agility meldet über 300 Mio. $ an Mehrjahresaufträgen bei bislang kaum Umsatz und hohen Verlusten.",
+   "stand": "2026-12-30"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "gemischt",
-   "headline": "Raumfahrtwerte schließen schwaches Jahr – neue NASA-Mondaufträge als Lichtblick",
-   "zusammenfassung": "Nach dem SpaceX-Börsengang im Juni flossen Gelder aus anderen Raumfahrtwerten ab: AST SpaceMobile liegt 2026 rund 59 % im Minus, Intuitive Machines 37 %, Rocket Lab 19 % und Redwire 17 %, während SpaceX etwa 2 % zulegte. Voyager erhielt einen NASA-Auftrag über rund 160 Mio. $ für eine Mondmission 2029, und Rocket Lab beendete das Jahr mit dem 105. Electron-Start.",
-   "stand": "2026-12-29"
+   "headline": "Raumfahrtwerte nach SpaceX-Börsengang abgestraft – Analysten erwarten 2027 Erholung",
+   "zusammenfassung": "Seit dem SpaceX-Börsengang im Juni fielen AST SpaceMobile um 59 %, Intuitive Machines um 37 % und Rocket Lab um 19 %. Analysten erwarten laut einer Umfrage für alle großen Raumfahrtwerte bis Ende 2027 höhere Kurse und sehen Rocket Lab, BlackSky und Intuitive Machines 2027/28 bei positivem freiem Cashflow; SpaceX selbst kommt auf rund 2,1 Billionen $ Börsenwert.",
+   "stand": "2026-12-30"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "29.12.2026, 06:25 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "30.12.2026, 06:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

@@ -1,0 +1,270 @@
+{
+ "symbol": "BEP",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Kein besseres Urteil, jetzt nicht kaufen: Brookfield Renewable ist am 29.12. um 6,9 % auf 37,07 $ gesprungen und hat damit die Marke von 36,50 $ überschritten, aber die zweite Bedingung – stabile Zinsen – ist nicht erfüllt (zehnjährige US-Rendite auf rund 5,06 % gestiegen); der Sprung kam auf eine Rückkauf-Erlaubnis in dünnem Feiertagshandel, und die Aktie liegt jetzt über meinem fairen Wert.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Prüfgrund: Schluss 29.12. 37,07 $ (+6,9 % zum 28.12.; 34,67 $), über der Marke 36,50 $ und nur 2,8 % unter dem 52-Wochen-Hoch (38,12 $). Kurs 13,9 % über der leicht steigenden 200-Tage-Linie (32,54 $, Steigung +0,6 %) und über der 50-Tage-Linie (31,87 $); die 50-Tage-Linie liegt aber noch unter der 200-Tage-Linie. Tagestiefs steigen (33,44 → 34,47 → 34,61 $), Wochentiefs noch nicht (28,79 $ im November unter 31,01 $ vom Juli). 3 Monate +32 %, 36 Prozentpunkte besser als der Sektor. Abzüge: Der Sprung kam laut MarketBeat bei rund 70 % unter dem üblichen Volumen zustande, und die Schwankung liegt mit 35 % im Jahr deutlich über dem eigenen Jahresmittel (27 %).",
+   "quellen": [
+    "https://www.gurufocus.com/news/9274623/brookfield-renewable-partners-bep-jumps-69-gf-score-82100",
+    "https://www.marketbeat.com/instant-alerts/price-brookfield-renewable-partners-nyse-bep-shares-up-59-heres-what-happened-2026-12-29/"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 10,
+   "begruendung": "KGV ungeeignet (GAAP-Verlust durch Abschreibungen). Maßstab FFO (Funds from Operations, operativer Mittelzufluss nach Zinsen) je Aktie: 12 Monate bis 30.9.2026 2,18 $ → Kurs/FFO 17,0; mit meiner Schätzung 2027 von 2,45 $ rund 15,1. Vor dem Sprung lag das bei ~14 – die Aktie ist an einem Tag spürbar teurer geworden. Dividendenrendite sinkt auf 4,2 % (1,568 $ / 37,07 $). Das durchschnittliche Analystenziel liegt bei 37,70 $ (MarketBeat, 7 Kaufen/3 Halten), also nur 1,7 % über dem Kurs; BMO 39 $ (Kaufen, 28.12.), Morgan Stanley 49 $ (8.12.), UBS 34 $, JPMorgan 32 $ (Okt.). Mein Base-Wert 36,75 $ liegt knapp unter dem Kurs; GuruFocus sieht die Aktie gut 15 % über seinem Modellwert (32 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001533232/000117184326007095/exh_991.htm",
+    "https://www.marketbeat.com/instant-alerts/price-brookfield-renewable-partners-nyse-bep-shares-up-59-heres-what-happened-2026-12-29/",
+    "https://www.tipranks.com/news/company-announcements/brookfield-renewable-announces-normal-course-issuer-bids-starting-dec-31-2026",
+    "https://www.gurufocus.com/news/9274623/brookfield-renewable-partners-bep-jumps-69-gf-score-82100"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 12,
+   "begruendung": "Unverändert: rund 90 % der Erzeugung vertraglich gesichert (Ø 12 Jahre Restlaufzeit, oft inflationsgebunden), Wasserkraft als Kern, über 5 Mrd. $ Liquidität, Schulden ganz überwiegend festverzinst und auf Projektebene. Schwächen: Q3-Nettoverlust −314 Mio. $, Wachstum stark abhängig von Zukäufen und Anlagenverkäufen, Aktienzahl +3,4 % in einem Jahr, ATM-Programm über 400 Mio. $ (Januar 2026). GuruFocus bewertet die Finanzkraft schwach (2/10, Altman-Z 0,18) – bei einem Infrastrukturbetreiber mit Projektschulden ist das teils modellbedingt, zeigt aber die hohe Verschuldung. Absolute Nettoverschuldung und Fälligkeiten nicht selbst geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001533232/000117184326007095/exh_991.htm",
+    "https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/events/bep-q3-call-transcript.pdf",
+    "https://www.torys.com/work/2026/01/94ddf4ed-08aa-4d51-9094-ee6a31fa0c70",
+    "https://www.gurufocus.com/news/9274623/brookfield-renewable-partners-bep-jumps-69-gf-score-82100"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Neu seit 25.12.: Am 29.12. kündigte BEP Inc. ein Rückkaufprogramm (Normal Course Issuer Bid) über bis zu 35,9 Mio. Aktien an (10 % des Streubesitzes, rund 5 % aller Aktien), Laufzeit 31.12.2026–30.12.2027. Das ist eine Erlaubnis, keine Pflicht: Im abgelaufenen Programm wurden nur rund 6 Mio. Units gekauft (2,04 Mio. in Toronto, 3,95 Mio. in New York), gleichzeitig läuft ein ATM-Programm zur Ausgabe neuer Aktien. BMO bestätigte am 28.12. Kaufen mit Ziel 39 $. Seit der Umwandlung (Handel als BEP Inc. seit 24.12.) keine neuen Geschäftszahlen. Leerverkaufsquote und Insidergeschäfte nicht geprüft (Fintel nicht abrufbar).",
+   "quellen": [
+    "https://www.tipranks.com/news/company-announcements/brookfield-renewable-announces-normal-course-issuer-bids-starting-dec-31-2026",
+    "https://www.globenewswire.com/news-release/2026/12/22/3425849/0/en/brookfield-renewable-announces-completion-of-corporate-simplification.html",
+    "https://www.marketbeat.com/instant-alerts/price-brookfield-renewable-partners-nyse-bep-shares-up-59-heres-what-happened-2026-12-29/",
+    "https://www.torys.com/work/2026/01/94ddf4ed-08aa-4d51-9094-ee6a31fa0c70"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Zinsbedingung nicht erfüllt: Die zehnjährige US-Rendite stieg laut Trading Economics am 29.12. auf rund 5,06 % (höchster Stand seit gut drei Wochen), der Markt preist für 2027 mindestens zwei weitere Fed-Erhöhungen ein, die nächste Sitzung ist am 27.1. (Dashboard: Erhöhung erwartet). BEP wird wie ein Renditewert gehandelt und finanziert Wachstum mit Schulden und neuem Kapital – steigende Renditen drücken das Bewertungsmultiple. Dass die Aktie am selben Tag um 6,9 % stieg, an dem die Rendite stieg, spricht für einen Sondereffekt (Rückkauf, dünner Handel), nicht für eine neue Zinslage. Positiv: KI-Strombedarf (Rahmenverträge mit Microsoft und Google). Dashboard-Sektorstimmung „gemischt“ (Anleiherenditen über 5 % als Belastung genannt). Währung: Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://tradingeconomics.com/united-states/government-bond-yield/news/513848",
+    "https://bep.brookfield.com/press-releases/bep/brookfield-and-google-sign-hydro-framework-agreement-deliver-3000-mw-homegrown",
+    "data/termine.json",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Q4-Zahlen nicht angekündigt; Vorjahr am 30.1.2026, daher Schätzung 29.1.–5.2.2027 (rund 21 Handelstage). Davor Fed am 27.1. Sonderrisiken nach der Umwandlung zur Kapitalgesellschaft: Umschichtungen durch Indexaufnahmen (nicht bestätigt) oder Verkäufe früherer Partnership-Halter können den Kurs in beide Richtungen bewegen; der Rückkaufrahmen dämpft Rückschläge nur, wenn er auch genutzt wird.",
+   "quellen": [
+    "https://www.fool.com/earnings/call-transcripts/2026/01/30/brookfield-renewable-bep-earnings-transcript/",
+    "https://www.globenewswire.com/news-release/2026/12/22/3425849/0/en/brookfield-renewable-announces-completion-of-corporate-simplification.html",
+    "https://www.tipranks.com/news/company-announcements/brookfield-renewable-announces-normal-course-issuer-bids-starting-dec-31-2026",
+    "data/termine.json"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Rückkauf über TipRanks-Wiedergabe der Firmenmitteilung (Zahlen konkret), Kernzahlen aus 6-K zu Q3 (Tier 1), Umwandlung aus der Firmenmitteilung (GlobeNewswire). Zinsen nur über Trading Economics (Seitenleiste, Tier 3). Kurs und Volumen aus automatischen Meldungen (MarketBeat mit inneren Widersprüchen). Lücken: Leerverkaufsquote, absolute Verschuldung, Quellensteuer für BEP Inc. (25 % Kanada wahrscheinlich, nicht für das neue Papier bestätigt), neue ISIN und Handel in Deutschland, Q4-Termin. Kurshistorie bis 23.12. stammt von der alten LP-Unit (1:1-Tausch, fortschreibbar).",
+   "quellen": [
+    "https://www.tipranks.com/news/company-announcements/brookfield-renewable-announces-normal-course-issuer-bids-starting-dec-31-2026",
+    "https://www.sec.gov/Archives/edgar/data/0001533232/000117184326007095/exh_991.htm",
+    "https://www.globenewswire.com/news-release/2026/12/22/3425849/0/en/brookfield-renewable-announces-completion-of-corporate-simplification.html",
+    "https://tradingeconomics.com/united-states/government-bond-yield/news/513848"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Brookfield Renewable ist einer der weltgrößten Betreiber von Wasser-, Wind-, Solar- und Speicherkraftwerken mit langfristigen, oft inflationsgebundenen Abnahmeverträgen; die Rahmenverträge mit Microsoft und Google zeigen, dass große Stromkunden die Firma als verlässlichen Lieferanten sehen. Burggraben: Wasserkraftbestand, Kapitalzugang über die Brookfield-Gruppe und Erfahrung beim Kaufen, Sanieren und Weiterverkaufen von Anlagen. Dagegen sprechen die Abhängigkeit von günstigem Kapital, Gebühren an Brookfield als Manager und politische Risiken bei US-Förderungen. Die Umwandlung in eine Kapitalgesellschaft erweitert den Anlegerkreis, ändert aber nichts am Geschäft.",
+ "pre_mortem": [
+  "Die Fed erhöht im Januar und danach weiter, die zehnjährige Rendite steigt über 5,3 %, Renditewerte werden auf Kurs/FFO 10–11 abgewertet.",
+  "Anlagenverkäufe stocken, das FFO-Wachstum fällt unter 5 %, und neue Kapitalerhöhungen über das ATM-Programm drücken den Kurs.",
+  "Der Sprung vom 29.12. war ein Feiertagseffekt: Nach Neujahr verkaufen frühere Partnership-Halter, erwartete Indexkäufe bleiben aus."
+ ],
+ "bull_bedingungen": [
+  "Zinsgipfel: Die Fed signalisiert nach Januar keine weiteren Erhöhungen, die zehnjährige Rendite fällt unter 4,8 %",
+  "FFO je Aktie wächst wie angekündigt um 10 %+ ohne größere Verwässerung, der Rückkaufrahmen wird tatsächlich genutzt",
+  "Indexaufnahmen nach der Umwandlung und weitere große Stromverträge mit Rechenzentrumsbetreibern"
+ ],
+ "gegenthese": "Der Rückkaufrahmen über rund 5 % der Aktien zeigt, dass das Management die Aktie für unterbewertet hält, und die Umwandlung öffnet BEP für Indexfonds und Anleger, die keine Partnership-Anteile kaufen durften. Bei 90 % gesicherten, inflationsgebundenen Erlösen, 10 % FFO-Wachstum und 4,2 % Dividende ist Kurs/FFO 15 für diese Qualität nicht teuer.",
+ "kill_kriterien": [
+  "Schlusskurs unter 34,50 $ (Tagestiefs Mitte/Ende Dezember) → Sprung vom 29.12. abverkauft; unter 31,00 $ → Erholung gescheitert",
+  "Zehnjährige US-Rendite über 5,30 % (Hoch Ende September) oder Fed-Erhöhung mit Signal für weitere Schritte am 27.1.",
+  "FFO je Aktie 2026 unter 2,20 $, Senkung der Wachstumsziele bei den Q4-Zahlen (Ende Januar/Anfang Februar) oder neue Kapitalerhöhung über 5 %",
+  "Positiv: zehnjährige Rendite stabil unter 4,8 % und Schlusskurs über 38,12 $ (52-Wochen-Hoch) → Urteil neu prüfen"
+ ],
+ "bias_check": "Der Sprung um 6,9 % auf fast ein Jahreshoch wirkt wie eine Bestätigung (Recency); das alte Kill-Kriterium verlangte aber ausdrücklich stabile Zinsen, und diese Bedingung ist klar verfehlt. Ich habe die Rückkaufmeldung nicht als Kaufsignal gewertet, weil sie eine Erlaubnis ist und das Vorgängerprogramm nur zu einem kleinen Teil genutzt wurde. Umgekehrt könnte ich die Wirkung der Umwandlung (neue Käufergruppen) unterschätzen.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-29",
+  "typ": "Quartalszahlen",
+  "titel": "Q4/Gesamtjahr 2026 (Termin nicht angekündigt; Vorjahr 30.1.2026, Fenster 29.1.–5.2.2027 geschätzt)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 24.15,
+   "annahmen": {
+    "umsatz": "nicht angesetzt, Bewertung über FFO",
+    "eps": "FFO je Aktie 2027: 2,30 $ (nur rund 3 % Wachstum auf geschätzt 2,23 $ für 2026)",
+    "multiple": "Kurs/FFO 10,5 (Abwertung bei US-Renditen über 5,3 %)",
+    "nettoverschuldung": "im FFO über den Zinsaufwand enthalten",
+    "verwaesserung": "Aktienzahl +3 %/Jahr in der FFO-Rate je Aktie berücksichtigt",
+    "rechnung": "2,30 × 10,5 ≈ 24,15 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Weitere Zinserhöhungen, stockende Anlagenverkäufe, FFO-Wachstum nur rund 3 %, Kapitalerhöhung.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 36.75,
+   "annahmen": {
+    "umsatz": "nicht angesetzt, Bewertung über FFO",
+    "eps": "FFO je Aktie 2027: 2,45 $ (2026e ≈ 2,23 $ × 1,10)",
+    "multiple": "Kurs/FFO 15 (etwa Niveau vor dem Sprung)",
+    "nettoverschuldung": "im FFO enthalten",
+    "verwaesserung": "Aktienzahl etwa stabil (Ausgabe über ATM und Rückkäufe gleichen sich aus, Schätzung)",
+    "rechnung": "2,45 × 15 ≈ 36,75 $; Dividende 1,568 $ nicht enthalten",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Ziel von 10 % FFO-Wachstum wird erreicht, Zinsen bleiben hoch, steigen aber nicht deutlich weiter.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 45.9,
+   "annahmen": {
+    "umsatz": "nicht angesetzt, Bewertung über FFO",
+    "eps": "FFO je Aktie 2027: 2,55 $",
+    "multiple": "Kurs/FFO 18 (Aufwertung durch Indexnachfrage und Zinsgipfel)",
+    "nettoverschuldung": "im FFO enthalten",
+    "verwaesserung": "leicht sinkende Aktienzahl durch Rückkäufe",
+    "rechnung": "2,55 × 18 ≈ 45,90 $",
+    "eurusd": 1.0638
+   },
+   "ausloeser": "Zinsgipfel, Indexaufnahmen nach der Umwandlung, neue große Rechenzentrums-Verträge, FFO-Wachstum über 12 %.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Seit 24.12. als BEP Inc. (Class A Shares) an NYSE und TSX; ob und unter welcher neuen ISIN das Papier auf Tradegate/L&S liquide handelbar ist, ist nicht geprüft – vor einer Order im Depot prüfen. Bei geringem Umsatz in Deutschland Order nur zu US-Handelszeiten (15:30–22:00). Währungsrisiko USD.",
+ "erwartete_haltedauer": "9–15 Monate bis TP1 (Schätzung, zinsabhängig)",
+ "dividende": {
+  "betrag_jahr_usd": 1.568,
+  "quartal_usd": 0.392,
+  "rendite_pct_schaetzung": 4.2,
+  "hinweis": "0,392 $ je Quartal, 1,568 $ im Jahr = rund 4,2 % beim Kurs 37,07 $ (eigene Rechnung). Die letzte Ausschüttung erhält ein heutiger Käufer nicht mehr (Stichtag bereits vorbei; Zahltag laut MarketBeat 21.12., laut früherer Prüfung 31.12. – widersprüchlich). Ziel 5–9 % Dividendenwachstum pro Jahr. Steuer: BEP Inc. ist eine kanadische Kapitalgesellschaft, daher voraussichtlich 25 % kanadische Quellensteuer, von denen in Deutschland nur 15 % angerechnet werden; die übrigen 10 % müssen in Kanada zurückgefordert werden (allgemeine Regel, für BEP Inc. nicht einzeln bestätigt). Ohne Rückforderung beträgt die Gesamtbelastung rund 36 % statt 26,4 %. Nicht in den Szenarien enthalten.",
+  "quelle": "https://www.marketbeat.com/instant-alerts/price-brookfield-renewable-partners-nyse-bep-shares-up-59-heres-what-happened-2026-12-29/"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.tipranks.com/news/company-announcements/brookfield-renewable-announces-normal-course-issuer-bids-starting-dec-31-2026",
+   "titel": "TipRanks: Brookfield Renewable kündigt Rückkaufprogramme ab 31.12.2026 an (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BEP Inc. darf vom 31.12.2026 bis 30.12.2027 bis zu 35,9 Mio. Aktien (10 % des Streubesitzes) zurückkaufen; im Vorgängerprogramm wurden rund 6 Mio. Units gekauft. BMO: Kaufen, Ziel 39 $ (28.12.).",
+   "gegenargument": "Eine Erlaubnis, keine Pflicht; gleichzeitig läuft ein ATM-Programm zur Ausgabe neuer Aktien, netto kann die Aktienzahl trotzdem steigen."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9274623/brookfield-renewable-partners-bep-jumps-69-gf-score-82100",
+   "titel": "GuruFocus: BEP springt um 6,9 % (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Schluss 37,07 $ (+6,9 %), +19,6 % in einem Monat; GF-Modellwert 32 $, Finanzkraft-Rang 2/10.",
+   "gegenargument": "Automatischer Text ohne Ursachenangabe; Modellwert ist kein Analystenziel."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-brookfield-renewable-partners-nyse-bep-shares-up-59-heres-what-happened-2026-12-29/",
+   "titel": "MarketBeat: BEP-Aktie +5,9 % – was passiert ist (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Anstieg im Handelsverlauf bei rund 70 % unter dem üblichen Volumen, kein Anlass genannt; Durchschnittsziel 37,70 $ (7 Kaufen/3 Halten).",
+   "gegenargument": "Automatische Meldung mit inneren Widersprüchen (letzter Kurs über dem Tageshoch); nur als Warnsignal (dünner Handel) genutzt."
+  },
+  {
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/513848",
+   "titel": "Trading Economics: US-Staatsanleihen (Seitenleiste, 28./29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die zehnjährige US-Rendite stieg am 29.12. auf rund 5,06 %, höchster Stand seit gut drei Wochen; der Markt preist mindestens zwei Fed-Erhöhungen 2027 ein.",
+   "gegenargument": "Nur aus Kurzmeldungen der Seitenleiste; der Hauptartikel der Seite ist alt und widerspricht, die Zahl stimmt aber mit dem Prüfauftrag (~5,06 %) überein."
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425849/0/en/brookfield-renewable-announces-completion-of-corporate-simplification.html",
+   "titel": "GlobeNewswire/Brookfield: Abschluss der Umwandlung (22.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BEP und BEPC sind in BEP Inc. aufgegangen (Tausch 1:1), Handel unter „BEP“ an NYSE und TSX seit 24.12.",
+   "gegenargument": "Keine Angabe zu Indexaufnahme oder Quellensteuer; der Nutzen für deutsche Anleger bleibt offen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001533232/000117184326007095/exh_991.htm",
+   "titel": "SEC 6-K, Anlage 99.1: Brookfield Renewable Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "FFO je Unit 12 Monate 2,18 $ (+12 %), Ziele 10 %+ FFO-Wachstum und 5–9 % Dividendenwachstum bestätigt.",
+   "gegenargument": "Ein Teil des Wachstums stammt aus Gewinnen bei Anlagenverkäufen, die nicht jedes Jahr gleich hoch ausfallen."
+  },
+  {
+   "url": "https://www.torys.com/work/2026/01/94ddf4ed-08aa-4d51-9094-ee6a31fa0c70",
+   "titel": "Torys: ATM-Programm über bis zu 400 Mio. $ (Januar 2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Brookfield Renewable kann bis zu 400 Mio. $ neue Units über die Börse ausgeben.",
+   "gegenargument": "Kanzleimitteilung; ob das Programm für BEP Inc. fortgilt und wie viel genutzt wurde, ist offen."
+  },
+  {
+   "url": "https://bep.brookfield.com/press-releases/bep/brookfield-and-google-sign-hydro-framework-agreement-deliver-3000-mw-homegrown",
+   "titel": "Brookfield: Wasserkraft-Rahmenvertrag mit Google über bis zu 3.000 MW",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rahmenvertrag mit Google über bis zu 3.000 MW Wasserkraft; Einzelverträge folgen schrittweise.",
+   "gegenargument": "Rahmenvertrag mit „bis zu“-Menge; Preise und Laufzeiten der Einzelverträge sind nicht bekannt."
+  }
+ ],
+ "negativ_suche": [
+  "Brookfield Renewable downgrade OR \"equity offering\" OR lawsuit OR \"short seller\" December 2026 (30.12.): keine neue Abstufung, Klage oder Leerverkäufer-Studie; ATM-Programm 400 Mio. $ (Jan. 2026) und Kapitalerhöhung 650 Mio. $ (Nov. 2025) bekannt",
+  "Brookfield Renewable BEP shares December 29, 2026 (30.12.): Anstieg auf Rückkauf-Erlaubnis, kein weiterer Anlass; Volumen laut MarketBeat rund 70 % unter Durchschnitt",
+  "10-year Treasury yield December 29 2026 (30.12.): rund 5,06 %, höchster Stand seit gut drei Wochen, Markt erwartet weitere Fed-Erhöhungen",
+  "BEP Inc Class A shares Canadian withholding tax dividends non-resident (30.12.): keine Bestätigung für das neue Papier gefunden"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Die Szenarien habe ich gegenüber dem 25.12. kaum verändert; nur der Bear-Fall ist etwas tiefer (24,15 statt 24,70 $), damit die Spanne zur gestiegenen Schwankung passt. Das ist eine Kalibrierungsanpassung, keine neue Erkenntnis. Die FFO-Schätzungen für 2026/27 sind Fortschreibungen der Unternehmensziele. Die Zinsdaten stammen aus einer Tier-3-Quelle. Möglicherweise unterschätze ich die Nachfrage neuer Anlegergruppen nach der Umwandlung; Dividende (4,2 %) ist in den Kurszielen nicht enthalten, wodurch alle Szenarien etwas zu niedrig wirken."
+}
