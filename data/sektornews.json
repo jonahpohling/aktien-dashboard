@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "negativ",
-   "headline": "Chipwerte unter Druck: Micron fällt um 4,5 %, Sorge vor Chinas Vergeltung",
-   "zusammenfassung": "Am 29.12. gaben Chipaktien nach, weil das neue US-Gesetz gegen KI-Chip-Exporte nach China Vergeltung aus Peking befürchten lässt und Micron wegen langsamer steigender Speicherpreise 4,5 % verlor; Nvidia sank um 1,2 %. Der Nasdaq 100 fiel um 0,6 %, die Rendite zehnjähriger US-Anleihen stieg auf rund 5,06 % und belastet hoch bewertete Technologiewerte.",
-   "stand": "2026-12-30"
+   "headline": "Chipwerte unter Druck: Sorge vor KI-Regulierung und Exportregeln belastet Nvidia",
+   "zusammenfassung": "Am vorletzten Handelstag fiel der Nasdaq 100 um 0,7 %, weil Anleger strengere KI-Aufsicht und die neuen US-Regeln für Chipexporte nach China fürchten; das Fed-Protokoll deutete zudem höhere Zinsen 2027 an. Nvidia schließt 2026 mit rund 26 % Minus nach dem Rücktritt von Jensen Huang, während Micron um etwa 126 % und Broadcom um rund 14 % zulegten.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Tech",
-   "stimmung": "negativ",
-   "headline": "Zweiter Verlusttag für Tech: Alphabet nach Hackerangriff auf Gemini-Code schwächer",
-   "zusammenfassung": "Die US-Börsen schlossen am 29.12. erneut leicht im Minus (S&P 500 −0,34 %, Nasdaq −0,61 %), belastet von den US-Angriffen auf Kuba, Chip-Exportlimits und steigenden Renditen. Alphabet verlor 1,6 %, nachdem ein Angreifer Code zweier Gemini-Modelle kopiert hatte; bereits am 28.12. gaben Meta, Microsoft, Apple und Oracle zwischen 0,6 und 1,9 % nach.",
-   "stand": "2026-12-30"
+   "stimmung": "gemischt",
+   "headline": "Apple und Amazon drehen das Jahr – Techwerte zum Jahresende schwächer",
+   "zusammenfassung": "Apple (+26 %) und Amazon (+18 %) sind 2026 vom Ende an die Spitze der „Magnificent Seven“ gerückt, getragen vom iPhone-Zyklus (Umsatz +21 % auf 254 Mrd. $) und dem Cloudgeschäft AWS (+39 % im 3. Quartal). Am 30.12. gaben die großen Indizes aber um 0,7 bis 1 % nach, der Dow fiel wieder unter 50.000 Punkte.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Green Energy",
    "stimmung": "gemischt",
-   "headline": "Energie-Jahresbilanz 2026: GE Vernova und Siemens Energy vorn, Solar und Atom-Startups hinten",
-   "zusammenfassung": "Rückblicke auf 2026 zeigen große Unterschiede: GE Vernova stieg rund 20 %, Siemens Energy 11 % und NextEra knapp 4 %, während First Solar etwa 45 % und Constellation rund 20 % verloren. Belastend wirkten Anleiherenditen über 5 %, das Auslaufen von Steuergutschriften für Hausdach-Solar und seit 4.12. geltende US-Zölle auf Polysilizium, Rückenwind kommt vom Strombedarf der KI-Rechenzentren.",
-   "stand": "2026-12-30"
+   "headline": "Stromhunger der Rechenzentren trägt GE Vernova und Vistra – Atomwerte schwach",
+   "zusammenfassung": "GE Vernova meldet einen Auftragsbestand von 197 Mrd. $ und peilt zum Jahresende über 200 Mrd. $ an; Vistra hat rund 3,8 GW an 20-Jahres-Atomstromverträgen mit Meta und Amazon und erwartet 2027 ein bereinigtes EBITDA von 7,7 bis 8,5 Mrd. $. Kleinere Atomwerte wie Oklo fielen dagegen am 30.12. um rund 5 % und liegen 2026 etwa 73 % im Minus.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "gemischt",
-   "headline": "Lilly bleibt Favorit, Novo Nordisk und der Gesundheitssektor hinken hinterher",
-   "zusammenfassung": "Eli Lilly steigerte den Quartalsumsatz zuletzt um 38,6 % auf 24,4 Mrd. $ bei 53 % mehr Absatz und liegt 2026 rund 25 % im Plus, auch wenn die erzielten Preise um 15 % sanken. Novo Nordisk liegt dagegen rund 21 % im Minus; am 29.12. legten Moderna (+6,9 %) und Regeneron zu, während Intuitive Surgical, Stryker und Johnson & Johnson leicht nachgaben.",
-   "stand": "2026-12-30"
+   "stimmung": "positiv",
+   "headline": "Lilly geht mit Rekordwerten der Abnehmspritze Retatrutid ins Jahr 2027",
+   "zusammenfassung": "Retatrutid übertraf in einer direkten Vergleichsstudie Zepbound mit rund 29 % gegenüber 23,5 % Gewichtsverlust nach 80 Wochen; Lilly will das Mittel bis zum 1. Quartal 2027 zur Zulassung einreichen. Lilly hält über 60 % des US-Marktes für GLP-1-Mittel, der Quartalsumsatz stieg um 39 % auf rund 24 Mrd. $.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Jahresendspurt bei der FDA: Amgen wartet auf Opdivo-Kopie, Cogent muss nachbessern",
-   "zusammenfassung": "Amgen erwartet bis Jahresende die FDA-Entscheidung über ABP 206, eine Biosimilar-Kopie von Bristol Myers Squibbs Opdivo (Marktstart erst 2028), während Cogents Mittel Bezuclastinib wegen Lebersicherheits-Auflagen später kommt und Stifel die Umsatzerwartung auf 412 Mio. $ mehr als halbierte. Zudem beschloss der US-Senat am 20.12., Biosimilars künftig standardmäßig als austauschbar einzustufen, was den Patentschutz großer Biotech-Medikamente weiter schwächt.",
-   "stand": "2026-12-30"
+   "headline": "Vor der J.P.-Morgan-Konferenz: Pharmariesen setzen auf Zukäufe, Pipeline und KI",
+   "zusammenfassung": "Bristol Myers Squibb will Patentabläufe mit sechs möglichen Milliardenprodukten und Zulassungsdaten für 13 neue Wirkstoffe bis 2028 auffangen, kaufte Halia für 1,8 Mrd. $ und arbeitet mit den KI-Firmen Chai Discovery und Pathos AI; ein Todesfall in einer CAR-T-Studie verzögert Tests bis Anfang 2027. Pfizer lässt sich die Monatsspritze Berobenatid von Blackstone mit bis zu 1,5 Mrd. $ mitfinanzieren und zahlt Starna 330 Mio. $ vorab für Zelltherapien.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Cyber-Rally zum Jahresende: Fortinet im Dezember 40 % im Plus",
-   "zusammenfassung": "Cybersecurity-Aktien liefen im Dezember dem Markt weit davon: Fortinet stieg bis 24.12. um 40 %, Palo Alto um 24 % und Cloudflare um knapp 20 %, die Branchen-ETFs erreichten Rekordhochs. Anleger setzen auf höhere Abwehrbudgets wegen KI-gestützter Angriffe; die Zahl gemeldeter Schwachstellen hat sich im 3. Quartal verdreifacht, BofA sieht den Markt bis 2030 auf 412 Mrd. $ wachsen.",
-   "stand": "2026-12-30"
+   "headline": "Hackerwelle mit KI-Hilfe treibt CrowdStrike, Okta und Zscaler an",
+   "zusammenfassung": "Am 30.12. stiegen Okta um rund 7 %, CrowdStrike und Zscaler um über 4 % sowie Palo Alto und Fortinet um über 3 %. Auslöser war eine Serie von Angriffen – Wyoming rief als vierter US-Bundesstaat im Dezember den Notstand aus, die Website der französischen Nationalversammlung fiel aus – und Frankreichs Premier warnte vor KI-Angriffen im industriellen Maßstab.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Defense",
    "stimmung": "gemischt",
-   "headline": "Kuba-Schlag bringt wenig: US-Rüstungswerte kämpfen mit unsicherem Haushalt",
-   "zusammenfassung": "Die US-Angriffe auf Kuba bewegten Lockheed, Northrop und RTX kaum, weil ein einzelner Einsatz keine neuen Aufträge bringt und den Haushalt 2027 eher erschwert. L3Harris liegt trotz 53,2 Mrd. $ Auftragsbestand rund 7 % im Minus, da ab 3.1. ein demokratisch geführter Kongress kommt und der Übergangshaushalt nur bis 19.3. reicht; Rheinmetall legte am 29.12. um gut 1 % zu.",
-   "stand": "2026-12-30"
+   "headline": "Rekord-Auftragsbücher bei US-Rüstern, Hensoldt auf Jahreshoch, Rheinmetall schwach",
+   "zusammenfassung": "General Dynamics (220 Mrd. $) und Northrop (110 Mrd. $) melden Rekord-Auftragsbestände, Lockheed erhöhte die Dividende zum 24. Mal in Folge; L3Harris liegt dagegen trotz 53 Mrd. $ Auftragsbestand 2026 rund 7 % im Minus, auch wegen des künftigen demokratischen Kongresses. Hensoldt stieg auf rund 99 € (+36 % in einem Jahr), DZ Bank hob den fairen Wert auf 110 €, während Rheinmetall 2026 über 40 % verlor.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Robotik",
    "stimmung": "gemischt",
-   "headline": "Agility schwankt vor CES-Premiere, Humanoiden-Aktien bleiben nervös",
-   "zusammenfassung": "Agility Robotics fiel am 28.12. um fast 11 % auf 15,86 $, nachdem die Aktie zuvor in wenigen Tagen über 50 % gestiegen war und über allen Analystenzielen lag. Anleger warten auf die Vorführung des neuen Digit 5 auf der CES (6.–9.1.); Agility meldet über 300 Mio. $ an Mehrjahresaufträgen bei bislang kaum Umsatz und hohen Verlusten.",
-   "stand": "2026-12-30"
+   "headline": "Humanoide Roboter vor der CES: Agility schwankt, Tesla setzt auf Optimus",
+   "zusammenfassung": "Agility fiel nach dem Sprung an Heiligabend am 28.12. um knapp 11 % auf 15,86 $; auf der CES (6.–9.1.) soll ein Prototyp des Digit 5 gezeigt werden, für den über 300 Mio. $ an Bestellungen vorliegen. Tesla schließt 2026 mit rund 14 % Minus ab, Baird sieht Robotaxi-Ausbau und erste externe Optimus-Verkäufe als Treiber für 2027.",
+   "stand": "2026-12-31"
   },
   {
    "sector": "Raumfahrt",
-   "stimmung": "gemischt",
-   "headline": "Raumfahrtwerte nach SpaceX-Börsengang abgestraft – Analysten erwarten 2027 Erholung",
-   "zusammenfassung": "Seit dem SpaceX-Börsengang im Juni fielen AST SpaceMobile um 59 %, Intuitive Machines um 37 % und Rocket Lab um 19 %. Analysten erwarten laut einer Umfrage für alle großen Raumfahrtwerte bis Ende 2027 höhere Kurse und sehen Rocket Lab, BlackSky und Intuitive Machines 2027/28 bei positivem freiem Cashflow; SpaceX selbst kommt auf rund 2,1 Billionen $ Börsenwert.",
-   "stand": "2026-12-30"
+   "stimmung": "negativ",
+   "headline": "Raumfahrtwerte nach SpaceX-Börsengang deutlich im Minus – Analysten hoffen auf 2027",
+   "zusammenfassung": "Seit dem SpaceX-Börsengang im Juni verloren AST SpaceMobile rund 59 %, Intuitive Machines 37 % und Rocket Lab 19 %; SpaceX selbst beantragte zudem ein eigenes Mond-Funknetz mit 605 Satelliten. Laut einer Umfrage von S&P Global erwarten Analysten für alle sechs großen Raumfahrtwerte Ende 2027 höhere Kurse, etwa 252 $ für SpaceX und 90 $ für Rocket Lab.",
+   "stand": "2026-12-31"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "30.12.2026, 06:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "31.12.2026, 07:00 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

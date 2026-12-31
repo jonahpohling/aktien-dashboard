@@ -23,22 +23,22 @@
   {
    "symbol": "MP",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt. Am 23.12. stieg die Aktie vorbörslich um rund 6 % auf gut 43 $, weil ab 1.1.2027 Rüstungslieferanten keine Magnete mit Material aus China, Russland, Iran oder Nordkorea mehr liefern dürfen.",
-   "risiko": "Laut Berichten sollen Rüstungsfirmen in dringenden Fällen weiter Ausnahmen für chinesische Ware bekommen, was den Schutz aufweicht. Bis Handelsschluss am 23.12. gab die Aktie den Gewinn wieder ab (rund 40 $); Analysten erwarten für das 4. Quartal noch einen kleinen Verlust.",
+   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt. Zwischen dem 18. und 29.12. stieg die Aktie von rund 35 auf knapp 43 $, weil Anleger nach dem US-Gesetz zu Chip-Exporten einen chinesischen Exportstopp für Seltene Erden fürchten; ab 1.1.2027 dürfen Rüstungslieferanten zudem keine Magnete mit chinesischem Material mehr liefern.",
+   "risiko": "Bis zum 29.12. hat China keinen Exportstopp verkündet, und der Handelsfrieden beider Länder wurde bis 10.7.2027 verlängert. Laut Trefis brächte selbst ein Exportstopp MP wenig zusätzlichen Gewinn, solange der Marktpreis unter dem garantierten Mindestpreis bleibt; Ausnahmen für chinesische Ware in dringenden Rüstungsfällen weichen den Schutz auf.",
    "quelle1_titel": "Mining.com: MP Materials lands multi-billion Pentagon deal",
    "quelle1_url": "https://www.mining.com/mp-materials-lands-multi-billion-pentagon-deal/",
-   "quelle2_titel": "Benzinga: Why Is MP Materials Stock Trading Higher on Wednesday? (23.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64399114/why-is-mp-materials-stock-trading-higher-on-wednesday"
+   "quelle2_titel": "Trefis: MP Materials Stock Is Up $8 On China's Threat. What Would A Rare Earth Ban Really Pay? (30.12.2026)",
+   "quelle2_url": "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30"
   },
   {
    "symbol": "USAR",
    "thema": "US-Rohstoffpolitik",
-   "these": "Seltene-Erden-Werte stiegen am 28.12.2026, weil das neue US-Gesetz zu Chip-Exportkontrollen ohne Trumps Unterschrift in Kraft tritt und Anleger Vergeltung Chinas bei Rohstoffexporten fürchten; USA Rare Earth legte um 11 % auf 6,80 $ zu. Zudem dürfen US-Rüstungslieferanten ab 1.1.2027 keine in China verarbeiteten Seltene-Erden-Magnete mehr verwenden.",
-   "risiko": "Die Aktie liegt trotz der Erholung 2026 rund 43 % im Minus. Die Firma hat Mitte Dezember selbst gewarnt, dass ihr verkleinerter Investitionsplan gegen die Bedingungen der staatlichen CHIPS-Finanzierung (rund 1,58 Mrd. $) verstoßen könnte; geplante Kapitalerhöhungen würden Altaktionäre stark verwässern.",
+   "these": "Seltene-Erden-Werte stiegen Ende Dezember, weil Anleger nach dem neuen US-Gesetz zu Chip-Exportkontrollen Vergeltung Chinas bei Rohstoffexporten fürchten; USA Rare Earth legte binnen einer Woche um fast 30 % auf 7,24 $ (Schluss 29.12.) zu. Zudem dürfen US-Rüstungslieferanten ab 1.1.2027 keine in China verarbeiteten Seltene-Erden-Magnete mehr verwenden.",
+   "risiko": "Laut einer Pflichtmitteilung vom 14.12. könnte der verkleinerte Investitionsplan die Firma bei rund 1,6 Mrd. $ Finanzierung des US-Handelsministeriums in Verzug bringen. Geplant ist eine Kapitalerhöhung über 300 Mio. $ zu 5,42 $ je Aktie, und rund 101 Mio. Aktien waren Mitte Dezember leerverkauft.",
    "quelle1_titel": "Motley Fool: Why USA Rare Earth Stock Surged 19.7% This Week (26.12.2026)",
    "quelle1_url": "https://fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week",
-   "quelle2_titel": "24/7 Wall St.: Critical Metals Soars 25%, USA Rare Earth Jumps 11% as Fears of China Trade Retaliation Lift Rare-Earth Stocks (28.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/28/critical-metals-soars-25-usa-rare-earth-jumps-11-as-fears-of-china-trade-retaliation-lift-rare-earth-stocks/"
+   "quelle2_titel": "Forbes: USA Rare Earth Stock Surges 30% With $1.6 Billion At Risk (30.12.2026)",
+   "quelle2_url": "https://www.forbes.com/sites/jimosman/2026/12/30/usa-rare-earth-stock-surges-30-with-16-billion-at-risk/"
   },
   {
    "symbol": "UUUU",
@@ -74,11 +74,11 @@
    "symbol": "OKLO",
    "thema": "US-Atompolitik",
    "these": "Oklo nimmt am Programm des Energieministeriums für schnellere Reaktorgenehmigungen teil und baut seine Brennstoffbasis aus: Am 17.12.2026 erweiterte die Firma die Absichtserklärung mit Lightbridge um Brennstoff-Recycling, Tests im Versuchsreaktor Groves-1 und eine mögliche gemeinsame Brennstofffabrik in Idaho (Laufzeit bis Ende 2029).",
-   "risiko": "Noch kein Strom am Markt, langes Genehmigungsverfahren und mögliche Verwässerung durch neue Aktien; Rothschild & Co Redburn startete am 15.12. mit Verkaufen (Kursziel 12 $). Trotz der Erholung liegt die Aktie 2026 rund 71 % im Minus.",
+   "risiko": "Noch kein Strom am Markt: Der erste Reaktor Aurora in Idaho wird laut 24/7 Wall St. erst 2028/29 statt Ende 2027 erwartet. Am 30.12. fiel die Aktie um 5 % auf rund 19 $ und liegt 2026 damit rund 73 % im Minus; Verwässerung durch neue Aktien bleibt möglich.",
    "quelle1_titel": "US Department of Energy: One year after executive orders, nuclear renaissance in full swing",
    "quelle1_url": "https://www.energy.gov/ne/articles/one-year-after-executive-orders-us-nuclear-energy-renaissance-full-swing",
-   "quelle2_titel": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing (ANS Nuclear Newswire, 21.12.2026)",
-   "quelle2_url": "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/"
+   "quelle2_titel": "24/7 Wall St.: Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide (30.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/"
   },
   {
    "symbol": "NXT",
@@ -273,12 +273,12 @@
   {
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
-   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert. Am 24.12. sprang die Aktie um bis zu 22 % auf ein Viermonatshoch, getragen von bedingten mehrjährigen Digit-5-Bestellungen über mehr als 300 Mio. $, acht neuen Kundenstandorten und der Aufnahme in Morgan Stanleys Liste der 100 wichtigsten Humanoiden-Werte.",
-   "risiko": "Dem Börsenwert von rund 4 Mrd. $ stehen nur minimale Umsätze und hohe Verluste gegenüber. Die Bestellungen über mehr als 300 Mio. $ sind an Bedingungen geknüpft, und Insider haben im letzten Jahr Aktien für rund 10 Mio. $ verkauft.",
+   "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und hat bedingte mehrjährige Bestellungen für den Digit 5 über mehr als 300 Mio. $. Nächster Meilenstein ist die öffentliche Vorführung eines frühen Digit-5-Prototyps auf der CES (6.–9.1.2027); erste Kunden sollen ihn im 1. Halbjahr 2027 erhalten.",
+   "risiko": "Nach dem Sprung an Heiligabend fiel die Aktie am 28.12. um knapp 11 % auf 15,86 $ und hat in drei Tagen rund ein Viertel verloren. Die Firma schreibt Verluste, und die Bestellungen hängen an Vertrags- und Produktbedingungen.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "GuruFocus: AGLT Stock Jumps on $300M Digit 5 Robot Orders (24.12.2026)",
-   "quelle2_url": "https://www.gurufocus.com/news/9270770/aglt-stock-jumps-on-300m-digit-5-robot-orders"
+   "quelle2_titel": "TheStreet: Agility Robotics stock tumbles 11% ahead of a major January reveal",
+   "quelle2_url": "https://www.thestreet.com/investing/stocks/agility-robotics-stock-tumbles-11-ahead-of-a-major-january-reveal"
   },
   {
    "symbol": "OUST",
@@ -304,11 +304,11 @@
    "symbol": "LUNR",
    "thema": "Mondmissionen / NASA",
    "these": "Intuitive Machines wurde im November für das NASA-Programm CLPS 2 ausgewählt (10 Jahre, Obergrenze 10 Mrd. $ für alle Anbieter) und darf damit um Mond-Transportaufträge mitbieten. Der Auftragsbestand liegt bei rekordhohen 1,87 Mrd. $, der Umsatz im 3. Quartal bei 269 Mio. $ und damit über den Erwartungen.",
-   "risiko": "Die Aktie hat in sechs Monaten rund 64 % verloren, auch weil die Firma für rund 337 Mio. $ neue Aktien verkauft hat. Dazu kommen Auftragskürzungen von 95 Mio. $, Schwächen bei den internen Kontrollen und das Risiko der nächsten Mondlandung IM-3.",
+   "risiko": "Die Aktie liegt 2026 rund 43 % im Minus und etwa 80 % unter dem 52-Wochen-Hoch. SpaceX hat am 28.12. bei der FCC ein eigenes Mond-Kommunikationsnetz (Lunarlink, 605 Satelliten) beantragt und wird damit Konkurrent des NASA-gestützten Altus-Netzes; zudem übersteigen die Schulden (rund 555 Mio. $) die Barmittel (rund 464 Mio. $).",
    "quelle1_titel": "Benzinga/TradingView: Space Stock Tracker – Moon contracts, earnings and midterms",
    "quelle1_url": "https://www.tradingview.com/news/benzinga:1a3471129094b:0-space-stock-tracker-moon-contracts-earnings-and-midterms-rock-the-sector/",
-   "quelle2_titel": "24/7 Wall St.: Intuitive Machines cratered by 67% over 6 months (16.12.2026)",
-   "quelle2_url": "https://247wallst.com/investing/2026/12/16/intuitive-machines-cratered-by-67-over-6-months-this-respected-sell-side-firm-predicts-it-will-quadruple-and-then-some/"
+   "quelle2_titel": "24/7 Wall St.: Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf (30.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/"
   },
   {
    "symbol": "RDW",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "2026-12-30 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "2026-12-31 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

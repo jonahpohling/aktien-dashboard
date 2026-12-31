@@ -3,103 +3,105 @@
  "risikoklasse": "wachstum",
  "revisionen": "gemischt",
  "verwaesserungsrisiko": false,
- "urteil_kurz": "Jetzt nicht kaufen: Das Chip-Exportgesetz wird um den 1.1. Gesetz, allerdings ohne Trumps Unterschrift (er nannte es am 27./28.12. „schlecht und gefährlich“, legt aber kein Veto ein). China ist in Nvidias Prognose schon mit null angesetzt, das Gesetz ändert daran also wenig. Das Ausschlusskriterium bleibt: Die Ermittlungen der Behörden sind nicht abgeschlossen, ab dem 3.1. kontrollieren die Demokraten das Repräsentantenhaus und wollen genauer nachforschen, und die Aktie liegt bei 140,11 $ noch 29 % unter ihrer fallenden 200-Tage-Linie.",
+ "urteil_kurz": "Jetzt nicht kaufen: Das Chip-Exportgesetz tritt um den 1.1. ohne Trumps Unterschrift in Kraft, trifft Nvidia aber kaum, weil China schon mit null eingeplant ist. Das Ausschlusskriterium bleibt, denn die Ermittlungen der Behörden laufen weiter, Nvidia prüft intern zusätzlich einen Bestechungsverdacht, und die Aktie liegt bei 136,67 $ fast 31 % unter ihrer fallenden 200-Tage-Linie.",
  "teilscores": {
   "p1_trend": {
    "punkte": 2,
-   "begruendung": "Schluss 29.12.: 140,11 $ (−1,2 %), 29,1 % unter der fallenden 200-Tage-Linie (197,66 $; Steigung −1,9 %, 40-Wochen-Näherung) und unter der 50-Tage-Linie (164,22 $), die selbst unter der 200-Tage-Linie liegt. Das höhere Tagestief vom 22.12. (134,93 $ über dem Jahrestief 119,22 $ vom 15.12.) hält. Die Wochentiefs fallen aber weiter (214,12 → 125,32 $), und der Widerstand am höchsten Schluss der letzten 20 Tage (156,67 $) ist weit weg. 3 Monate −38,3 %, 13 Prozentpunkte schwächer als der KI-Sektor. Schwankung 84,7 % im Jahr gegen 47,7 % im Jahresmittel. Seit der letzten Prüfung bewegt sich die Aktie seitwärts zwischen 140 und 142 $. Unverändert 2.",
+   "begruendung": "Schluss 30.12.: 136,67 $ (−2,5 % zum 29.12.), 30,8 % unter der fallenden 200-Tage-Linie (197,43 $; eigene 40-Wochen-Näherung 199,55 $, Steigung −1,9 %) und unter der 50-Tage-Linie (162,61 $), die selbst unter der 200-Tage-Linie liegt. Das höhere Tagestief (134,93 $ am 22.12. über 119,22 $ am 15.12.) hält noch knapp, der Abstand beträgt nur gut 1 %. Die Wochentiefs fallen weiter. 3 Monate −40,2 %, 15 Prozentpunkte schwächer als der KI-Sektor. Schwankung 84,6 % im Jahr gegen 47,7 % im Jahresmittel, also steigende Schwankung im Abwärtstrend (Warnsignal). Unverändert 2.",
    "quellen": [
-    "data/_pruefstand_basis.json",
-    "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news"
+    "data/_pruefstand_basis.json"
    ]
   },
   "p2_bewertung": {
    "punkte": 12,
-   "begruendung": "KGV 15,05 und Forward-KGV 9,71 (Dashboard) gegen 42,8 bzw. 20,1 im Sektor-Median; Konsens-EPS GJ bis Jan. 2028 zuletzt 16,61 $ (TIKR, 11.12., nicht neu belegt), also rund das 8,4-Fache. Nvidia selbst erwartet für GJ 2028 rund 75 % Umsatzwachstum bei 72–73 % Bruttomarge (Q3: rund 75 %) (Motley Fool 29.12.). Neu und dämpfend: Jefferies beziffert das Risiko für den Rechenzentrumsumsatz 2027 auf bis zu 44 Mrd. $ (nur über ad-hoc-news.de, Konfidenz D, nur als Warnsignal). Laut Motley Fool (29.12.) hat Nvidia im Dezember frühe Lieferungen eines neuen Chipmodells mit China-Bestellungen über 35 Mrd. $ storniert und bürgt für bis zu 118 Mrd. $ an Leasing- und Finanzierungsverpflichtungen von Kunden, davon 105 Mrd. $ für einen OpenAI-Campus in Ohio. Dieses Ausfallrisiko steckt in keinem KGV. Auf dem Papier billig, aber ein Gipfel-KGV ist möglich. Ein Punkt weniger als zuletzt.",
+   "begruendung": "KGV 14,7 und Forward-KGV 9,5 (Dashboard) gegen 42,3 bzw. 19,9 im Sektor-Median. Konsens-EPS für das Geschäftsjahr bis Januar 2028 laut 24/7 Wall St. (28.12.) 16,62 $, vor 90 Tagen 15,68 $. Auf diesen Wert kostet die Aktie nur rund das 8,2-Fache. Nvidia erwartet rund 75 % Umsatzwachstum und für das laufende Quartal 130 Mrd. $ Umsatz. Dagegen stehen Bürgschaften für Kundenfinanzierungen bis 118 Mrd. $ (Motley Fool 29.12., nicht im Original geprüft) und ein Bericht über Stornierungen bei Händlern (siehe P4). Ein so niedriges KGV kann ein Gipfel-KGV sein, also ein Gewinn auf dem Höhepunkt kurz vor dem Rückgang. Unverändert 12.",
    "quellen": [
     "data/aktien.json",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-had-brutal-stretch-155131688.html",
-    "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news",
-    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nvidia-s-rating-cut-lands-as-jefferies-flags-44-billion-of-data-center-revenue-at-risk/70709825"
+    "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html",
+    "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news"
    ]
   },
   "p3_qualitaet_bilanz": {
-   "punkte": 9,
-   "begruendung": "Operativ sehr stark (10-Q Q3 GJ 2027): Umsatz 115,8 Mrd. $ (+103 %), Nettogewinn 65,3 Mrd. $, rund 97,7 Mrd. $ Barmittel gegen 32,4 Mrd. $ langfristige Schulden. Dagegen: 10-Q verspätet, wesentliche Kontrollschwächen, Offenlegungskontrollen nicht wirksam, mögliche wesentliche Strafen wegen Lieferungen eines Taiwan-Kunden; S&P senkte am 22.12. auf AA− mit negativem Ausblick (Reuters). Neu im Bild: Kundenbürgschaften bis 118 Mrd. $ (Motley Fool 29.12.). Ein Chief Compliance Officer wird noch gesucht. Hohe Kundenkonzentration. Unverändert 9.",
+   "punkte": 8,
+   "begruendung": "Operativ sehr stark (10-Q Q3 GJ 2027): Umsatz 115,8 Mrd. $ (+103 %), Nettogewinn 65,3 Mrd. $, rund 97,7 Mrd. $ Barmittel gegen 32,4 Mrd. $ langfristige Schulden. Dagegen: Das 10-Q kam verspätet, es gibt wesentliche Kontrollschwächen, und die Offenlegungskontrollen gelten als nicht wirksam. S&P senkte am 22.12. auf AA− mit negativem Ausblick. Seit dem 12.11. gibt es nur eine Interimschefin (Finanzchefin Colette Kress), Huang trat ohne Begründung zurück (8-K). Neu ist ein Bericht von Sunday Times und Bellingcat (über The Inference, 30.12.): Nvidia lässt durch einen früheren US-Staatsanwalt prüfen, ob ein sanktioniertes irisches Kartell einen leitenden Mitarbeiter für Zugang zu KI-Chips bestochen hat. Anklage gibt es keine, und bisher wurden keine Chips dem Kartell zugeordnet. Drei Kunden brachten zuletzt 14 %, 11 % und 11 % des Umsatzes. Ein Punkt weniger.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
     "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
-    "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news"
+    "https://theinference.org/article/cartel-allegedly-paid-a-nvidia-insider-100-000-for-ai-chips-as-washington-closes-the-doors",
+    "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Seit November überwiegend Kurszielsenkungen: Baird stuft auf Neutral ab (500 → 200 $), Evercore stuft ab (184 → 151 $), BofA 280 → 180 $, Wells Fargo 300 → 200 $, Citi 240 → 190 $, UBS 220 → 170 $, Oppenheimer 315 → 250 $ (Motley Fool 26.12., ohne Einzeldaten), Tigress 425 → 360 $ (23.12.). Eine neue Konsens-EPS-Revision konnte ich nicht belegen, daher ‚gemischt‘. Neu seit 27.12.: Die Kanzlei Portnoy kündigt am 29.12. eine weitere Untersuchung wegen möglichen Wertpapierbetrugs an (Kanzleiwerbung, Konfidenz E). Dazu kommen mindestens acht Sammelklagen mit Lead-Plaintiff-Frist 8.1.2027. Unverändert 2.",
+   "begruendung": "Die Gewinnschätzungen steigen weiter, laut 24/7 Wall St. (28.12.) gab es in 30 Tagen 41 Anhebungen und 4 Senkungen für das GJ 2028 (Tier 3, nicht selbst geprüft). Die Kursziele fallen dagegen seit November (Baird, Evercore, BofA, Wells Fargo, Citi, UBS, Oppenheimer). Neu und negativ: Laut einem Reuters-Bericht vom 29.12. sahen einige Nvidia-Händler mehr Stornierungen, belegt durch eine einzige ungenannte Quelle und ohne Zahlen (über 24/7 Wall St./Yahoo, Konfidenz D, nur als Warnsignal). Singapur klagte am 28.12. den früheren Kunden Megaspeed an (Server mit 576 Nvidia-H800 im Wert von rund 162 Mio. $). Dazu kommen mindestens acht Sammelklagen mit Lead-Plaintiff-Frist (Frist für Hauptkläger) am 8.1.2027. Weil Schätzungen steigen, Ziele und Nachrichten aber fallen, bleibt die Einstufung ‚gemischt‘. Unverändert 2.",
    "quellen": [
-    "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/",
-    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nvidia-s-rating-cut-lands-as-jefferies-flags-44-billion-of-data-center-revenue-at-risk/70709825",
-    "https://www.globenewswire.com/news-release/2026/12/29/3428048/0/en/nvidia-corp-nasdaq-nvda-investigation-alert-portnoy-law-firm-announces-investigation-into-nvidia-corp-concerning-potential-securities-fraud.html"
+    "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html",
+    "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 2,
-   "begruendung": "Antwort auf den Prüfgrund: Trump hat am 24.12. die Unterschrift angekündigt, sich aber am 27.12. per Social Media umentschieden. Er werde das Export Controls Modernization Act nicht unterschreiben, aber auch kein Veto einlegen; es sei ‚schlecht und gefährlich‘ und schade dem Verhältnis zu China (Export Compliance Daily 29.12.). Damit wird es nach Ablauf der Zehn-Tage-Frist um den 1.1.2027 ohne Unterschrift Gesetz (The Inference; ad-hoc-news nennt den 1.1. als Inkrafttreten). Inhalt unverändert: keine Blackwell-Klasse für China, H200-Klasse nur mit Vorab-Meldung an den Kongress und Mengendeckel, Standortprüfung exportierter Chips, Strafen bis zum Vierfachen des Geschäftswerts und 10 Jahre Verjährung, 150-Tage-Frist für Verbündete bei Ausrüstungskontrollen. Chinas Handelsministerium droht, Halbleiter-Lieferketten zu stören; laut Reuters (über The Inference) prüft Peking Beschränkungen bei Seltenen Erden, die ausgesetzten Maßnahmen bleiben wegen des Handelsfriedens bis 10.7.2027 aber ruhend. Die fehlende Unterschrift zeigt, dass das Weiße Haus China-Geschäft weiter will, das könnte den Vollzug weicher machen. Am Gesetzestext ändert das nichts. Am 29.12. fielen Chipwerte, Nvidia −1,2 %, die zehnjährige US-Rendite stieg auf rund 5,06 % (sektornews), und der Markt erwartet eine Fed-Erhöhung am 27.1. Dollar-Risiko bei EUR/USD 1,0638. Unverändert 2.",
+   "begruendung": "Zum Prüfgrund: Laut Kanzlei Troutman (30.12.) wird das Export Controls Modernization Act ohne Veto um den 1.1.2027 ohne Unterschrift Gesetz, am 30.12. war es das noch nicht. Teile gelten sofort, andere erst mit Durchführungsregeln. Höchststrafe je Verstoß 1,2 Mio. $ oder das Vierfache des Geschäftswerts, 10 Jahre Verjährung. Fernzugriff aus Problemländern braucht nach Regeln binnen 60 Tagen eine Lizenz. Binnen eines Jahres kommt eine Pflicht zur Standortprüfung exportierter Chips. China-Lieferungen eines Chips sind auf 50 % der US-Mengen gedeckelt, mit 15 Tagen Vorab-Meldung an den Kongress. Ein Taschenveto (Gesetz verfällt, wenn der Kongress vor Fristende vertagt) erwähnt keine Quelle. Für Nvidia ist das weitgehend eingepreist, weil China-Rechenzentren in der Prognose auf null stehen. Die höheren Strafen erhöhen aber das Risiko aus den laufenden Export-Ermittlungen für künftige Verstöße. Laut sektornews fiel der Nasdaq 100 am 30.12. um 0,7 %, und das Fed-Protokoll deutet höhere Zinsen 2027 an. Dollar-Risiko bei EUR/USD 1,0598. Unverändert 2.",
    "quellen": [
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
     "https://exportcompliancedaily.com/article/2026/12/29/trump-says-he-wont-sign-but-wont-veto-bad-and-dangerous-export-control-bill-2612280006?BC=bc_6b333d0abb6ec",
-    "https://theinference.org/article/trump-will-let-the-chip-export-law-become-law-unsigned-and-china-is-49-of-camtek-s-revenue",
-    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nvidia-s-rating-cut-lands-as-jefferies-flags-44-billion-of-data-center-revenue-at-risk/70709825",
     "data/sektornews.json",
     "data/termine.json"
    ]
   },
   "p6_ereignisrisiko": {
    "punkte": 5,
-   "begruendung": "Das Ereignis am 1.1. ist kein Ja-Nein-Risiko mehr: Das Gesetz tritt in Kraft, unterschrieben oder nicht, und ist weitgehend eingepreist (Kurs seit 24.12. zwischen 140 und 142 $). Ein Taschenveto (Gesetz verfällt, wenn der Kongress vor Fristende vertagt) hat keine der gelesenen Quellen erwähnt. Wichtiger ist der 3.1.2027: Dann übernehmen die Demokraten die Mehrheit im Repräsentantenhaus, und Rep. Meeks kündigte an, die Untersuchungen zu Huang, Megaspeed und der Exportpolitik auszuweiten (Yahoo Finance 2.12.). Nachrichten aus den Ermittlungen von SEC, Justiz- und Handelsministerium sind jederzeit möglich. Lead-Plaintiff-Frist 8.1.; Q4-Zahlen voraussichtlich Ende Februar (nicht angekündigt). Unverändert 5.",
+   "begruendung": "Das Gesetz am 1.1. ist kein Ja-Nein-Ereignis mehr. Ab 3.1. führen die Demokraten das Repräsentantenhaus und haben schärfere Untersuchungen zu Nvidia, Huang und Megaspeed angekündigt. Weitere Termine: Lead-Plaintiff-Frist am 8.1., Megaspeed-Verfahren in Singapur vertagt auf den 22.2.2027, Q4-Zahlen voraussichtlich Ende Februar (nicht angekündigt). Nachrichten aus den Ermittlungen von SEC, Justiz- und Handelsministerium und aus der internen Bestechungsprüfung sind jederzeit möglich. Keine Zahlen in den nächsten fünf Handelstagen. Unverändert 5.",
    "quellen": [
-    "https://exportcompliancedaily.com/article/2026/12/29/trump-says-he-wont-sign-but-wont-veto-bad-and-dangerous-export-control-bill-2612280006?BC=bc_6b333d0abb6ec",
-    "https://theinference.org/article/trump-will-let-the-chip-export-law-become-law-unsigned-and-china-is-49-of-camtek-s-revenue",
-    "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html"
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+    "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html",
+    "https://theinference.org/article/cartel-allegedly-paid-a-nvidia-insider-100-000-for-ai-chips-as-washington-closes-the-doors"
    ]
   },
   "p7_datenlage": {
    "punkte": 10,
-   "begruendung": "Trumps Kehrtwende über eine Fachpublikation (Export Compliance Daily, Tier 2) und zwei weitere Seiten übereinstimmend belegt. Unternehmensdaten aus dem 10-Q (Tier 1). Abzüge: Konsens-EPS zuletzt am 11.12. belegt. Jefferies-Schätzung (44 Mrd. $) und Stornierung über 35 Mrd. $ nur aus Sekundärquellen, ohne Primärbeleg. Den Gesetzestext und Trumps Originalbeitrag habe ich nicht selbst gelesen, das genaue Datum des Inkrafttretens nennen die Quellen nur ungefähr. Yahoo-Live-Blog vom 29.12. und weitere Seiten waren nicht abrufbar. Ein Punkt weniger.",
+   "begruendung": "Belastbar: 10-Q und 8-K (Tier 1), Gesetzesinhalt aus einer Kanzlei-Analyse (Troutman, 30.12., Tier 2), S&P-Abstufung über Reuters. Abzüge: Konsens und Revisionszahlen nur über 24/7 Wall St. (Tier 3). Händlerstornierungen nur aus einer Weitergabe eines Reuters-Berichts mit einer ungenannten Quelle. Der Bestechungsverdacht nur über The Inference als Zweitverwertung (Sunday Times und Bellingcat nicht selbst gelesen). Die Ursache des Rückgangs am 30.12. (−2,5 %) konnte ich nicht belegen. Zwei Dashboard-Artikel (247wallst 30.12., fourweekmba) konnte ich nicht abrufen. Unverändert 10.",
    "quellen": [
-    "https://exportcompliancedaily.com/article/2026/12/29/trump-says-he-wont-sign-but-wont-veto-bad-and-dangerous-export-control-bill-2612280006?BC=bc_6b333d0abb6ec",
     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-    "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news",
-    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nvidia-s-rating-cut-lands-as-jefferies-flags-44-billion-of-data-center-revenue-at-risk/70709825"
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+    "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html",
+    "https://theinference.org/article/cartel-allegedly-paid-a-nvidia-insider-100-000-for-ai-chips-as-washington-closes-the-doors"
    ]
   }
  },
  "ko_kriterien": [
-  "Ungeklärte behördliche Ermittlungen (SEC, Justiz- und Handelsministerium, mehrere Bundesstaaten) zu Exportkontrollen, Offenlegung und Huangs Verhalten. Laut 10-Q bestehen wesentliche Kontrollschwächen, die Offenlegungskontrollen sind nicht wirksam, das 10-Q kam verspätet. Stand 30.12.: kein Abschluss bekannt, S&P AA− mit negativem Ausblick (22.12.), ab 3.1.2027 kündigen die Demokraten schärfere Untersuchungen im Kongress an"
+  "Ungeklärte behördliche Ermittlungen (SEC, Justiz- und Handelsministerium, mehrere Bundesstaaten) zu Exportkontrollen, Offenlegung und Huangs Verhalten. Laut 10-Q gibt es wesentliche Kontrollschwächen, die Offenlegungskontrollen sind nicht wirksam, und das 10-Q kam verspätet. Stand 31.12.: Kein Abschluss bekannt, dazu eine interne Prüfung eines Bestechungsverdachts (Sunday Times und Bellingcat, 30.12.). S&P stuft auf AA− mit negativem Ausblick, und ab 3.1.2027 wollen die Demokraten im Kongress schärfer untersuchen."
  ],
- "ko_urteil": null,
- "langfrist": "Der technische Vorsprung bei KI-Chips, Netzwerktechnik und der Software CUDA bleibt groß, die Bilanz ist sehr stark. Nvidia erwartet für das Geschäftsjahr bis Januar 2028 rund 75 % Wachstum. Schmaler wird der Burggraben durch eigene Chips der Cloud-Anbieter, ein jetzt gesetzlich festgeschriebenes China-Verbot für Spitzenchips mit Standortprüfung und hohen Strafen sowie Preiszugeständnisse an Großkunden. Dazu kommt ein wachsendes Bilanzrisiko aus Bürgschaften für Kunden (bis 118 Mrd. $). Ob ein dauerhafter Governance-Abschlag bleibt, hängt an der Aufarbeitung der Megaspeed-Affäre, einem glaubwürdigen Compliance-Chef und einer Nachfolgeregelung.",
+ "langfrist": "Der technische Vorsprung bei KI-Chips, Netzwerktechnik und der Software CUDA bleibt groß, die Bilanz ist sehr stark, und Nvidia erwartet für das Geschäftsjahr bis Januar 2028 rund 75 % Wachstum. Schmaler wird der Burggraben durch eigene Chips der Cloud-Anbieter, ein jetzt gesetzlich festgeschriebenes China-Verbot für Spitzenchips mit Standortprüfung und hohen Strafen sowie Preiszugeständnisse an Großkunden. Dazu kommt ein Bilanzrisiko aus Bürgschaften für Kunden. Ob dauerhaft ein Governance-Abschlag bleibt, also ein Bewertungsabschlag wegen Mängeln in der Unternehmensführung, hängt an einem dauerhaften Chef, einem glaubwürdigen Kontrollsystem und dem Ausgang der Ermittlungen.",
  "pre_mortem": [
-  "Ermittlungen enden mit hohen Strafen, Lieferauflagen oder einer Korrektur früherer Abschlüsse; der neue demokratisch geführte Kongress verschärft die Gangart, Prüfer- oder Führungswechsel unter Druck",
-  "KI-Kunden (Neoclouds, OpenAI-Campus, SpaceX) bekommen keine Finanzierung mehr; Nvidia muss aus Bürgschaften einspringen, Umsatz und Marge 2027 fallen deutlich unter Konsens – das niedrige KGV war ein Gipfel-KGV",
-  "China reagiert auf das Gesetz mit Lieferketten- und Seltene-Erden-Maßnahmen, Standortprüfungen verzögern Lieferungen nach Südostasien und an den Golf; Fed erhöht weiter, der überfüllte KI-Sektor korrigiert"
+  "Ermittlungen enden mit hohen Strafen, Lieferauflagen oder einer Korrektur früherer Abschlüsse. Der neue demokratische Kongress verschärft die Gangart, der Bestechungsverdacht bestätigt sich, und die Chefsuche zieht sich hin.",
+  "KI-Kunden (Neoclouds, also kleinere KI-Rechenzentrumsanbieter, dazu OpenAI-Projekte) bekommen keine Finanzierung mehr. Die Stornierungen bei Händlern weiten sich aus, Nvidia muss aus Bürgschaften zahlen, und Umsatz und Marge 2027 fallen deutlich unter den Konsens. Dann war das niedrige KGV ein Gipfel-KGV.",
+  "China reagiert auf das Gesetz mit Lieferketten- und Seltene-Erden-Maßnahmen, die Standortprüfung verzögert Lieferungen nach Südostasien und an den Golf, die Fed erhöht weiter, und der überfüllte KI-Sektor korrigiert."
  ],
  "bull_bedingungen": [
-  "Ermittlungen enden mit überschaubaren Strafen ohne Lieferauflagen",
-  "KI-Investitionen der Großkunden bleiben 2027 hoch und finanzierbar, ohne dass Bürgschaften fällig werden",
-  "Kontrollschwächen sind bis zum Jahresabschluss behoben, PwC testiert ohne Einschränkung, und die Q4-Zahlen bestätigen rund 75 % Wachstum"
+  "Die Ermittlungen enden mit überschaubaren Strafen ohne Lieferauflagen, und der Bestechungsverdacht bleibt ein Einzelfall.",
+  "Die KI-Investitionen der Großkunden bleiben 2027 hoch und finanzierbar, ohne dass Bürgschaften fällig werden.",
+  "Ein glaubwürdiger dauerhafter Chef wird ernannt, die Kontrollschwächen sind behoben, und die Q4-Zahlen bestätigen rund 75 % Wachstum."
  ],
- "gegenthese": "Nvidia verdient über 60 Mrd. $ im Quartal, kostet rund das 8,5-Fache des erwarteten Gewinns, und China steht in der Prognose schon bei null. Das Gesetz nimmt also nur eine Hoffnung, keinen eingeplanten Umsatz, und Trumps Ablehnung zeigt, dass Washington den Vollzug eher weich handhaben will. Mit dem gehaltenen höheren Tief und einem verkraftbaren Vergleich mit den Behörden könnte die Aktie schnell 30–50 % steigen.",
+ "gegenthese": "Nvidia verdient über 60 Mrd. $ im Quartal und kostet rund das 8-Fache des erwarteten Gewinns. Die Analysten heben ihre Gewinnschätzungen weiter an, und das Gesetz nimmt nur China-Umsatz weg, der nie eingeplant war. Mit gehaltenem höheren Tief und einem verkraftbaren Vergleich mit den Behörden könnte die Aktie schnell 30–50 % steigen.",
  "kill_kriterien": [
-  "Vergleich mit Justiz- und Handelsministerium mit bezifferter, verkraftbarer Strafe ohne Lieferauflagen → K.-o. entfällt, Neubewertung",
-  "Schlusskurs über 157 $ (höchster Schluss 20 Tage 156,67 $) bei gehaltenem Tief über 134,93 $ → Trend neu prüfen",
-  "Schlusskurs unter 119 $ (Jahrestief 15.12.) → Abwärtstrend setzt sich fort, Bestand überdenken",
-  "Anklage gegen Nvidia oder Manager, Rücktritt von PwC, Inanspruchnahme von Kundenbürgschaften, Senkung der Q4-Prognose oder weitere Rating-Abstufung → Extremszenario wahrscheinlicher"
+  "Vergleich mit Justiz- und Handelsministerium mit bezifferter, verkraftbarer Strafe ohne Lieferauflagen → K.-o. entfällt, neu bewerten",
+  "Schlusskurs über 152 $ (höchster Schluss der letzten 20 Tage 151,72 $), während das Tief über 134,93 $ hält → Trend neu prüfen",
+  "Schlusskurs unter 134,93 $ (höheres Tief bricht), danach unter 119 $ (Jahrestief) → Abwärtstrend setzt sich fort, Bestand überdenken",
+  "Anklage gegen Nvidia oder Manager, Rücktritt von PwC, bestätigte größere Stornierungen, Inanspruchnahme von Bürgschaften oder Senkung der Q4-Prognose → Extremszenario wird wahrscheinlicher"
  ],
- "bias_check": "Gefahr, Trumps Kehrtwende als Entwarnung zu lesen: Das Gesetz kommt trotzdem, nur ohne Unterschrift. Positiv daran ist allenfalls ein möglicherweise weicher Vollzug, und das ist Spekulation. Das Urteil hängt bewusst am K.-o. der Ermittlungen und nicht am niedrigen KGV (kein Schnäppchen-Denken). Umgekehrt habe ich die unbestätigte Jefferies-Zahl nicht als Abwertungsgrund im Szenario verwendet, nur in P2 einen Punkt abgezogen, auch wegen der Bürgschaften.",
+ "bias_check": "Die steigenden Gewinnschätzungen und das KGV von 8 verleiten zum Schnäppchen-Denken. Das Urteil hängt bewusst am K.-o. der Ermittlungen. Umgekehrt sind die Berichte über Stornierungen und Bestechung dünn belegt. Ich habe sie nur als Warnsignal und mit einem Punkt Abzug in P3 eingerechnet, nicht in den Szenarien.",
  "naechstes_ereignis": {
   "datum": "2027-01-01",
   "typ": "Politik",
   "kurz": "Exportgesetz in Kraft",
-  "titel": "USA: Chip-Exportgesetz (Export Controls Modernization Act) wird ohne Unterschrift Gesetz – Trump legt kein Veto ein (Kehrtwende 27./28.12.); China droht mit Gegenmaßnahmen. Ab 3.1. demokratische Mehrheit im Repräsentantenhaus mit angekündigten Nvidia-Untersuchungen",
+  "titel": "USA: Export Controls Modernization Act wird ohne Unterschrift Gesetz (laut Troutman ‚on or around‘ 1.1.2027). Ab 3.1. demokratische Mehrheit im Repräsentantenhaus mit angekündigten Nvidia-Untersuchungen.",
   "binaer": false,
   "schaetzung": true
  },
@@ -114,11 +116,11 @@
     "umsatz": "deutlicher Rückgang (Stornierungen, Lieferauflagen, Kundenausfälle)",
     "marge": "Bruttomarge unter 65 %",
     "nettoverschuldung": "Nettoliquidität rund 65 Mrd. $ (97,7 − 32,4 Mrd. $, 10-Q), im KGV-Ansatz enthalten; Bürgschaften bis 118 Mrd. $ teilweise fällig",
-    "verwaesserung": "keine; rund 24 Mrd. Aktien, Rückkäufe ausgesetzt",
+    "verwaesserung": "keine; rund 24 Mrd. Aktien",
     "rechnung": "7,0 × 7,5 = 52,5 ≈ 52 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
-   "ausloeser": "Hohe Strafen mit Lieferauflagen, Korrektur von Abschlüssen oder Prüferwechsel, Führungschaos; KI-Kunden stornieren mangels Finanzierung, Bürgschaften werden fällig.",
+   "ausloeser": "Hohe Strafen mit Lieferauflagen, Korrektur von Abschlüssen oder Prüferwechsel, bestätigte Bestechung und Führungschaos. KI-Kunden stornieren mangels Finanzierung, und Bürgschaften werden fällig.",
    "schaetzung": true
   },
   {
@@ -133,9 +135,9 @@
     "nettoverschuldung": "Nettoliquidität rund 65 Mrd. $, im KGV-Ansatz enthalten",
     "verwaesserung": "keine; ca. −1 % Aktien durch Rückkäufe (im EPS)",
     "rechnung": "11,0 × 8 = 88 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
-   "ausloeser": "Gesetz streng vollzogen, Ermittlungen ziehen sich hin, Neocloud-Kunden kürzen (Jefferies-Risiko von bis zu 44 Mrd. $ tritt ein), Großkunden-Rabatte drücken die Marge, Fed-Erhöhung belastet den Sektor.",
+   "ausloeser": "Das Gesetz wird streng vollzogen, die Ermittlungen ziehen sich hin, Händler- und Neocloud-Stornierungen weiten sich aus, Rabatte für Großkunden drücken die Marge, und eine Fed-Erhöhung belastet den Sektor.",
    "schaetzung": true
   },
   {
@@ -144,15 +146,15 @@
    "kursziel": 150.0,
    "annahmen": {
     "eps_ntm": 15.0,
-    "multiple": "KGV 10 (heute rund 8,4 auf den Konsens bis Jan. 2028, Fünfjahresschnitt rund 35)",
+    "multiple": "KGV 10 (heute rund 8,2 auf den Konsens bis Jan. 2028)",
     "umsatz": "kräftig, aber unter Konsens; China-Rechenzentrum weiter null",
     "marge": "Bruttomarge 72–73 % laut Nvidia",
     "nettoverschuldung": "Nettoliquidität rund 65 Mrd. $, im KGV-Ansatz enthalten",
     "verwaesserung": "keine; ca. −1,5 % Aktien (im EPS)",
-    "rechnung": "15,0 × 10 = 150 $; EPS rund 10 % unter Konsens 16,61 $ (TIKR 11.12.) für Strafen, Kontrollkosten, Standortprüfung und Preisdruck",
-    "eurusd": 1.0638
+    "rechnung": "15,0 × 10 = 150 $; EPS rund 10 % unter dem Konsens von 16,62 $ (24/7 Wall St. 28.12.), abgezogen für Strafen, Kontrollkosten, Standortprüfung und Preisdruck",
+    "eurusd": 1.0598
    },
-   "ausloeser": "Überschaubare Strafen, KI-Nachfrage außerhalb Chinas hält, ein Vertrauensabschlag bleibt.",
+   "ausloeser": "Überschaubare Strafen, die KI-Nachfrage außerhalb Chinas hält, ein Vertrauensabschlag bleibt bis zur Ernennung eines dauerhaften Chefs.",
    "schaetzung": true
   },
   {
@@ -167,9 +169,9 @@
     "nettoverschuldung": "Nettoliquidität rund 65 Mrd. $, im KGV-Ansatz enthalten",
     "verwaesserung": "keine; ca. −2 % Aktien (im EPS)",
     "rechnung": "17,0 × 15 = 255 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
-   "ausloeser": "Weitgehende Entlastung in den Ermittlungen, weicher Vollzug des Gesetzes, KI-Investitionen steigen weiter, Bewertung normalisiert sich teilweise.",
+   "ausloeser": "Weitgehende Entlastung in den Ermittlungen, ein starker neuer Chef, weiter steigende KI-Investitionen, und die Bewertung normalisiert sich teilweise.",
    "schaetzung": true
   }
  ],
@@ -181,104 +183,92 @@
  },
  "quellenbewertung": [
   {
-   "url": "https://exportcompliancedaily.com/article/2026/12/29/trump-says-he-wont-sign-but-wont-veto-bad-and-dangerous-export-control-bill-2612280006?BC=bc_6b333d0abb6ec",
-   "titel": "Export Compliance Daily: Trump says he won't sign, but won't veto, 'bad and dangerous' export control bill (29.12.2026)",
+   "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+   "titel": "Troutman Pepper Locke: The Export Controls Modernization Act Is Not Just a Chip Law (30.12.2026)",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 8,
    "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "teilweise",
-   "kernaussage": "Trump kündigte am 27.12. an, das einstimmig beschlossene Gesetz weder zu unterschreiben noch zu blockieren. Er hält es für schädlich für das Verhältnis zu China und die Agrarexporte.",
-   "gegenargument": "Ohne Unterschrift gilt das Gesetz trotzdem. Die Ablehnung ändert den Text nicht, nur womöglich den Eifer beim Vollzug."
+   "kernaussage": "Ohne Veto wird das Gesetz um den 1.1.2027 ohne Unterschrift gültig. Es bringt höhere Strafen (das Vierfache des Geschäftswerts), 10 Jahre Verjährung, Lizenzpflicht für Fernzugriff, eine Pflicht zur Standortprüfung binnen eines Jahres und einen China-Deckel von 50 % der US-Mengen.",
+   "gegenargument": "Die Kanzlei nennt keine Firmen. Für Nvidia ist China ohnehin mit null eingeplant, und viele Pflichten hängen von späteren Regeln ab."
   },
   {
-   "url": "https://theinference.org/article/trump-will-let-the-chip-export-law-become-law-unsigned-and-china-is-49-of-camtek-s-revenue",
-   "titel": "The Inference: Trump will let the Export Controls Modernization Act become law around January 1 (29.12.2026)",
+   "url": "https://theinference.org/article/cartel-allegedly-paid-a-nvidia-insider-100-000-for-ai-chips-as-washington-closes-the-doors",
+   "titel": "The Inference: Nvidia investigates whether a sanctioned crime cartel bribed an employee (30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Laut Sunday Times und Bellingcat prüft Nvidia mit einem früheren US-Staatsanwalt, ob ein sanktioniertes Kartell einen Mitarbeiter für Chipzugang bestochen hat. Es gibt keine Anklage, und keine Chips sind zugeordnet.",
+   "gegenargument": "Ein einzelner Informant als Quelle. Dass Nvidia intern prüft, kann auch für funktionierende Kontrollen sprechen."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html",
+   "titel": "24/7 Wall St. via Yahoo: Nvidia stock is still down 25% in 2026, and now its distributors are seeing cancellations (30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ein Reuters-Bericht vom 29.12. stützt sich auf einen ungenannten Manager: Einige Nvidia-Händler sehen mehr Stornierungen, wegen Führungswechsel, US-Prüfungen und knapperer Finanzierung. Es gibt weder Zahlen noch Namen.",
+   "gegenargument": "Eine einzige anonyme Quelle. Nvidia hat die Prognose (130 Mrd. $) erst im November angehoben."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+   "titel": "24/7 Wall St.: NVIDIA fell nearly 24% in 2026 while its revenue nearly doubled (28.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS für das GJ 2028 liegt bei 16,62 $ (vor 90 Tagen 15,68 $), mit 41 Anhebungen und 4 Senkungen in 30 Tagen. Das durchschnittliche Kursziel beträgt 233 $, drei Kunden bringen 14/11/11 % des Umsatzes.",
+   "gegenargument": "Die Schätzungen reagieren träge auf Governance-Risiken. Kursziele sind seit Wochen auf dem Rückzug."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html",
+   "titel": "GuruFocus via Yahoo: Nvidia stock falls as Singapore charges former customer in $162 million chip case (28.12.2026)",
    "quelle_tier": 3,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 6,
    "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "teilweise",
-   "kernaussage": "Das Gesetz wird um den 1.1. automatisch gültig. Es bringt Strafen bis zum Vierfachen des Geschäftswerts, 10 Jahre Verjährung und eine 150-Tage-Frist für verbündete Ausrüsterländer. China prüft Maßnahmen bei Seltenen Erden.",
-   "gegenargument": "Unbekannte Seite ohne eigene Primärrecherche; Datum ‚um den 1.1.‘ nur ungefähr, Taschenveto-Frage nicht behandelt."
-  },
-  {
-   "url": "https://chipdispatch.com/articles/trump-reverses-on-chip-export-bill-calls-it-bad-and-dangerous",
-   "titel": "Chip Dispatch: Trump reverses on chip export bill, calls it 'bad and dangerous' (30.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Bestätigt die Kehrtwende. Das Gesetz verlangt Sicherungen wie die Standortprüfung nur für kontrollierte Chips, und Chinas Handelsministerium droht mit Störungen der Lieferketten.",
-   "gegenargument": "Aggregator ohne Quellenangabe zum genauen Datum; nur zur Bestätigung genutzt."
-  },
-  {
-   "url": "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news",
-   "titel": "Motley Fool: Breakfast News – Nvidia's road ahead (29.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Kurs 140,11 $ (−1,2 %). Nvidia erwartet ~75 % Wachstum im GJ 2028 bei 72–73 % Bruttomarge, bürgt für bis zu 118 Mrd. $ an Kundenfinanzierungen und hat China-Lieferungen eines neuen Modells mit über 35 Mrd. $ Bestellungen storniert.",
-   "gegenargument": "Meinungsportal. Die Zahlen stammen zwar überwiegend aus Nvidia-Unterlagen, ich habe sie aber nicht im Original geprüft. Die Stornierung betrifft Umsatz, der schon nicht in der Prognose stand."
-  },
-  {
-   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nvidia-s-rating-cut-lands-as-jefferies-flags-44-billion-of-data-center-revenue-at-risk/70709825",
-   "titel": "ad-hoc-news.de: Nvidia's rating cut lands as Jefferies flags 44 billion of data-center revenue at risk (29.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 4,
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "unklar",
-   "kernaussage": "Jefferies sieht bis zu 44 Mrd. $ Rechenzentrumsumsatz 2027 gefährdet; Gesetz gilt ab 1.1.; China/Hongkong im Q3 11,05 Mrd. $.",
-   "gegenargument": "Keine Methodik, Original nicht gelesen. Nur als Warnsignal genutzt, nicht für das Szenario."
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/",
-   "titel": "Motley Fool: Nvidia stock – Wall Street analysts are cutting price targets (26.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
    "relevanz": "mittel",
    "eingepreist": "ja",
-   "kernaussage": "Seit November senkten Baird (Abstufung, 500 → 200 $), Evercore (Abstufung, 184 → 151 $), BofA, Wells Fargo, Citi, UBS und Oppenheimer ihre Ziele.",
-   "gegenargument": "Keine Einzeldaten. Die meisten Häuser bleiben bei Kaufen, laut WSJ empfehlen nur 2 von 72 Analysten Verkaufen."
+   "kernaussage": "Singapur klagt Megaspeed wegen der Umleitung von 576 Servern mit Nvidia-H800 (rund 162 Mio. $) an, die Verhandlung ist am 22.2.2027.",
+   "gegenargument": "Nvidia ist nicht angeklagt, und Megaspeed bestreitet die Vorwürfe."
   },
   {
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html",
-   "titel": "Yahoo Finance: Nvidia shares fall after report of DOJ subpoenas as lawmakers prepare wider investigation (2.12.2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+   "titel": "NVIDIA 8-K: CEO-Wechsel (12.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Huang trat mit sofortiger Wirkung und ohne Begründung zurück. Finanzchefin Kress führt interimistisch, die Suche nach einem dauerhaften Chef läuft.",
+   "gegenargument": "Das ist seit sieben Wochen bekannt und im Kurs. Ein starker Nachfolger könnte ein positiver Auslöser sein."
+  },
+  {
+   "url": "https://exportcompliancedaily.com/article/2026/12/29/trump-says-he-wont-sign-but-wont-veto-bad-and-dangerous-export-control-bill-2612280006?BC=bc_6b333d0abb6ec",
+   "titel": "Export Compliance Daily: Trump says he won't sign, but won't veto (29.12.2026) – aus Vorprüfung",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
-   "qualitaet_punkte": 7,
+   "qualitaet_punkte": 8,
    "konfidenz": "B",
    "relevanz": "hoch",
-   "eingepreist": "teilweise",
-   "kernaussage": "Justizministerium mit Vorladungen (Nvidia als Zeuge). Rep. Meeks kündigt nach dem Mehrheitswechsel am 3.1. intensivere Untersuchungen an.",
-   "gegenargument": "Nvidia ist laut Bericht nicht Hauptziel. Politische Anhörungen müssen keine rechtlichen Folgen haben."
-  },
-  {
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428048/0/en/nvidia-corp-nasdaq-nvda-investigation-alert-portnoy-law-firm-announces-investigation-into-nvidia-corp-concerning-potential-securities-fraud.html",
-   "titel": "GlobeNewswire: Portnoy Law Firm announces investigation into NVIDIA (29.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 2,
-   "konfidenz": "E",
-   "relevanz": "gering",
    "eingepreist": "ja",
-   "kernaussage": "Eine weitere Kanzlei sucht Kläger wegen möglichen Wertpapierbetrugs.",
-   "gegenargument": "Reine Kanzleiwerbung ohne neue Fakten; nur Warnsignal."
+   "kernaussage": "Trump lässt das Gesetz ohne Unterschrift in Kraft treten und hält es für schädlich.",
+   "gegenargument": "Ein weicher Vollzug ist möglich, aber Spekulation."
   },
   {
    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-   "titel": "NVIDIA 10-Q Q3 GJ 2027 (verspätet eingereicht 9.12.2026) – aus früherer Prüfung",
+   "titel": "NVIDIA 10-Q Q3 GJ 2027 (verspätet 9.12.2026) – aus Vorprüfung",
    "quelle_tier": 1,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 9,
@@ -286,51 +276,39 @@
    "relevanz": "hoch",
    "eingepreist": "ja",
    "kernaussage": "Ermittlungen mehrerer Behörden, Offenlegungskontrollen nicht wirksam, mögliche wesentliche Strafen. Umsatz 115,8 Mrd. $, sehr hohe Barmittel.",
-   "gegenargument": "Bisher ist kein Verstoß festgestellt, und die Zahlen sind gegenüber der Mitteilung vom 17.11. unverändert."
+   "gegenargument": "Bisher ist kein Verstoß festgestellt."
   },
   {
    "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
-   "titel": "Star-Advertiser (Reuters): S&P downgrades Nvidia one notch (22.12.2026) – aus früherer Prüfung",
+   "titel": "Star-Advertiser (Reuters): S&P downgrades Nvidia (22.12.2026) – aus Vorprüfung",
    "quelle_tier": 2,
    "aussage_typ": "fakt",
    "qualitaet_punkte": 8,
    "konfidenz": "B",
    "relevanz": "hoch",
    "eingepreist": "ja",
-   "kernaussage": "AA → AA−, Ausblick negativ, wegen Governance, Export-Ermittlungen und Kontrollschwächen.",
+   "kernaussage": "AA → AA−, Ausblick negativ wegen Governance und Export-Ermittlungen.",
    "gegenargument": "AA− bleibt Spitzenbonität."
   },
   {
-   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "titel": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China (25.12.2026) – aus früherer Prüfung, durch Kehrtwende überholt",
-   "quelle_tier": 2,
+   "url": "https://fool.com/investing/breakfast-news/2026/12/29/breakfast-news",
+   "titel": "Motley Fool: Breakfast News (29.12.2026) – aus Vorprüfung",
+   "quelle_tier": 4,
    "aussage_typ": "fakt",
-   "qualitaet_punkte": 7,
-   "konfidenz": "B",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Inhalt des Gesetzes (Standortprüfung, Meldepflichten, Strafen); Frist 1.1.; China droht mit Gegenmaßnahmen.",
-   "gegenargument": "Die angekündigte Unterschrift ist überholt; Inhalt bleibt gültig."
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-had-brutal-stretch-155131688.html",
-   "titel": "TIKR (via Yahoo): Nvidia stock has had a brutal stretch (11.12.2026) – aus früherer Prüfung",
-   "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
    "qualitaet_punkte": 5,
    "konfidenz": "C",
    "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Konsens-EPS GJ bis Januar 2028: 16,61 $.",
-   "gegenargument": "Die Zahl ist fast drei Wochen alt und stammt aus der Zeit vor Zielsenkungen und Gesetz. Spätere Revisionen sind nicht belegt."
+   "eingepreist": "teilweise",
+   "kernaussage": "Bürgschaften für Kundenfinanzierungen bis 118 Mrd. $, stornierte China-Bestellungen über 35 Mrd. $.",
+   "gegenargument": "Meinungsportal, Zahlen nicht im Original geprüft."
   }
  ],
  "negativ_suche": [
-  "Trump signed Export Controls Modernization Act law December 29 OR December 30 2026 (30.12.; Kehrtwende: keine Unterschrift, kein Veto, Gesetz um 1.1.)",
-  "China commerce ministry countermeasures chip export law rare earths Nvidia December 29 2026 (30.12.; Drohung mit Lieferketten-Störung, Seltene Erden geprüft, Handelsfrieden bis 10.7.2027)",
-  "Nvidia price target cut OR downgrade analyst December 28 29 2026 (30.12.; Baird/Evercore-Abstufungen, Jefferies 44 Mrd. $ Risiko, Tigress-Senkung)",
-  "Nvidia stock December 29 2026 investigation SEC DOJ export probe news (30.12.; kein Abschluss, neue Kanzlei-Untersuchung Portnoy, Kongress ab 3.1.)"
+  "Nvidia investigation SEC Justice Department settlement OR probe news December 30 2026 (31.12.; kein Abschluss, neu: interne Prüfung Bestechungsverdacht Kinahan-Kartell)",
+  "Nvidia shares fall December 30 2026 downgrade OR lawsuit OR Megaspeed Singapore (31.12.; Megaspeed-Anklage 28.12., Händlerstornierungen laut Reuters-Bericht 29.12., Kanzlei-Werbung)",
+  "Nvidia Jensen Huang steps down CEO (31.12.; Rücktritt 12.11. laut 8-K, Interimschefin Kress, kein Nachfolger)",
+  "Export Controls Modernization Act becomes law January 1 2027 Nvidia (31.12.; um den 1.1. ohne Unterschrift, kein Taschenveto erwähnt)"
  ],
  "tipp_pruefung": null,
- "selbstkritik": "Der Prüfgrund ist beantwortet, aber anders als erwartet: Trump unterschreibt nicht und lässt das Gesetz trotzdem in Kraft treten. Das genaue Datum (1.1. oder kurz danach) und die Taschenveto-Frage stützen sich nur auf Sekundärquellen, den Gesetzestext habe ich nicht selbst gelesen. Neu bewertet habe ich vor allem die Kundenbürgschaften (118 Mrd. $) und die Jefferies-Zahl, Letztere nur als Warnsignal. Konsens-Revisionen fehlen weiter (stockanalysis.com nicht abrufbar). Score 42 statt 44, Szenarien bis auf 1 Prozentpunkt Bear↔Bull unverändert."
+ "selbstkritik": "Der Prüfgrund (Gesetz um den 1.1.) ist beantwortet: Für Nvidia bringt es kaum neue Belastung. Der K.-o. gilt weiter, weil kein Abschluss der Ermittlungen bekannt ist und neue Governance-Fragen hinzukamen. Schwach bleiben die Belege für Stornierungen und Bestechung (Zweitverwertungen, anonyme Quellen). Die Ursache des Kursrückgangs am 30.12. kenne ich nicht. Zwei Dashboard-Artikel waren nicht abrufbar. Score 41 statt 42, Szenarien unverändert, nur der Wechselkurs ist aktualisiert."
 }

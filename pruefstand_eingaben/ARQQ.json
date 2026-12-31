@@ -1,0 +1,264 @@
+{
+ "symbol": "ARQQ",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen und nicht hinterherlaufen: Arqit stieg seit dem 28.12. um 25 % auf 22,73 $ ohne jede Firmenmeldung, nur im Sog der Angst vor Hackern und Quantenrechnern; die Firma setzt rund 1 Mio. $ im Jahr um, wird mit dem rund 500-Fachen davon bewertet, verbrennt über 40 Mio. $ im Jahr und kann nach solchen Sprüngen neue Aktien über die Börse verkaufen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 30.12.: 22,73 $ (29.12.: 19,28 $; 28.12.: 18,17 $), +17,9 % an einem Tag und 28,3 % über der leicht fallenden 200-Tage-Linie (17,72 $, Steigung −0,6 %), deshalb Signal „Nicht hinterherlaufen“. Über der 50-Tage-Linie (16,37 $), die aber noch unter der 200-Tage-Linie liegt (Todeskreuz seit November). Tagestiefs steigen (9,95 → 13,97 → 17,65 $), Wochentiefs fallen noch (20,04 → 14,02 → 10,97 $). Widerstände dicht über dem Kurs: 24,36–24,62 $ (Wochenhochs Juni–Oktober) und 26,05 $ (Hoch 3.12., danach −46 % in neun Handelstagen). Schwankung 176 % im Jahr (Mittel 130 %); der Tagessprung entspricht rund 1,5 normalen Tagesschwankungen (σ ≈ 11 %).",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 1,
+   "begruendung": "Aktienzahl 23,72 Mio. (20-F, 30.9.); Börsenwert laut Dashboard 544 Mio. $ (≈ 23,9 Mio. Aktien), Kalkine nennt vor dem Sprung 477 Mio. $ bei 19,28 $ (≈ 24,7 Mio. Aktien) – möglicherweise Börsenverkäufe nach dem 30.9., nicht belegt. Bei 24,3 Mio. × 22,73 $ ≈ 552 Mio. $ minus geschätzt rund 40 Mio. $ Cash (50,8 Mio. $ am 30.9. minus ein Quartal Abfluss, eigene Schätzung) ≈ 512 Mio. $ Unternehmenswert – rund das 515-Fache des Jahresumsatzes von 0,99 Mio. $. Keine Umsatzprognose, kein belastbarer Analystenkonsens.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm",
+    "https://kalkine.com/news/technology/why-is-arqit-quantum-nasdaqarqq-up-about-19-as-q-day-encryption-fears-grow"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 2,
+   "begruendung": "Geschäftsjahr bis 30.9.2026 (Pressemitteilung 17.12., 20-F): Umsatz 0,99 Mio. $ (Vorjahr 0,53 Mio. $), operativer Verlust 54,9 Mio. $, operativer Mittelabfluss 41,5 Mio. $, Cash rund 51 Mio. $, keine Kredite. Reichweite: Firma ~20 Monate, das 20-F sichert nur mindestens 12 Monate ab dem 17.12. zu; ohne neue Aktien rechnerisch knapp 12 Monate ab heute (eigene Schätzung) – grenzwertig, aber kein Going-Concern-Hinweis und ein offenes Börsenverkaufsprogramm (geschätzt gut 80 Mio. $ Restvolumen, Vorprüfung, nicht neu bestätigt), daher kein K.-o. Aktienzahl in einem Jahr +55 %, Aktienvergütung 18,6 Mio. $ (fast das 19-Fache des Umsatzes). Umsatz fiel im zweiten Halbjahr.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm",
+    "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-138101/arqq-20260930x20f.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Seit dem 17.12. keine Firmenmitteilung; Kalkine bestätigt für den Sprung am 30.12. ausdrücklich keinen Firmenanlass – Auslöser waren Ängste vor dem Brechen heutiger Verschlüsselung („Q-Day“) nach dem Google-Gemini-Codediebstahl und dünner Feiertagshandel. Leerverkaufte Aktien 2,20 Mio. zum 15.12. (+7,7 %), laut MarketBeat 31,6 % des Streubesitzes, aber nur rund 1 Tag zum Eindecken (MarketBeat und Equibles übereinstimmend) – das löst den Widerspruch der Vorprüfung: Der Streubesitz ist klein (rund 7 Mio. Aktien). Hohe Quote heißt Eindeckungs-Potenzial, aber auch Skepsis. Insider verkauften in zwölf Monaten 36-mal (rund 3,5 Mio. $), kein Kauf (Kalkine). Keine Revisionsreihe belegt → ‚gemischt‘.",
+   "quellen": [
+    "https://kalkine.com/news/technology/why-is-arqit-quantum-nasdaqarqq-up-about-19-as-q-day-encryption-fears-grow",
+    "https://www.marketbeat.com/stocks/NASDAQ/ARQQ/short-interest",
+    "https://equibles.com/stocks/arqq/shortinterest"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Die Hackerwelle (Google-Codediebstahl 24./25.12., gemeldet 29.12.; Notstand in Wyoming) treibt Cyber- und Quanten-Sicherheitswerte; das ist Stimmung, kein Auftrag. Der Umstieg auf quantensichere Verfahren läuft vor allem über offene NIST-Standards großer Anbieter, in denen Arqit nicht vorkommt. Fed-Protokoll 30.12.: fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich angemessen – Gegenwind für Verlustfirmen. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0598).",
+   "quellen": [
+    "https://stocktitan.net/articles/stock-market-today-live-december-30-2026",
+    "https://startupfortune.com/cybersecurity-stocks-jump-again-as-google-code-theft-feeds-ai-fear/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 4,
+   "begruendung": "Kein angekündigter Termin in den nächsten fünf Handelstagen; Halbjahreszahlen voraussichtlich Mai 2027. Das Management stellt Zuschläge aus 14 Rüstungs- und Behördenausschreibungen ab Januar in Aussicht (ohne Beträge) – Kurssprünge in beide Richtungen möglich. Hauptrisiko nach dem Anstieg: Verkäufe über das Börsenprogramm, die erst Wochen später sichtbar werden. Vorbild: Nach dem Hoch vom 3.12. (26,05 $) fiel die Aktie binnen neun Handelstagen auf 13,97 $.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Geschäftszahlen aus Firmenmitteilung/20-F (Tier 1), Leerverkaufsbestand aus zwei Datenportalen mit Stichtag 15.12. Lücken: Börsenverkäufe nach dem 30.9. (Aktienzahl 23,7–24,7 Mio.), aktueller Cash, kein Analystenkonsens. Die SEC-Filing-Liste und stockanalysis.com waren heute nicht abrufbar; die Kursursache am 30.12. stützt sich auf Kalkine (Tier 4) und passt zum Sektorbild (StockTitan).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm",
+    "https://www.marketbeat.com/stocks/NASDAQ/ARQQ/short-interest"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "Arqit verkauft Software für symmetrischen Schlüsselaustausch und eine Bestandsaufnahme eingesetzter Verschlüsselung an Behörden, Militär und Telekom-Firmen; 15 umsatzbringende Verträge, darunter ein NATO-Konsortium. Der Markt für quantensichere Verschlüsselung wächst, wird aber überwiegend von Microsoft, Google, Cloudflare und Netzwerkausrüstern mit offenen NIST-Standards bedient. Nach fünf Börsenjahren liegt der Umsatz bei rund 1 Mio. $, der Verlust steigt; die SEC sanktionierte 2026 den Ex-Chef wegen überzogener Umsatzversprechen beim Börsengang.",
+ "pre_mortem": [
+  "Die Hacker-/Quanten-Stimmung kühlt im Januar ab, der Sprung wird wie nach dem 3.12. binnen Tagen abverkauft.",
+  "Arqit nutzt den hohen Kurs für Aktienverkäufe über die Börse; Ausschreibungen bringen nur kleine Beträge, der Umsatz bleibt unter 2 Mio. $.",
+  "Die Reichweite schrumpft unter zwölf Monate, eine größere Kapitalerhöhung zu tiefen Kursen folgt."
+ ],
+ "bull_bedingungen": [
+  "Zuschläge aus Rüstungsausschreibungen mit zusammen über 5 Mio. $ Jahresumsatz",
+  "Ein großer Telekom- oder Behördenvertrag als Referenz",
+  "Neues Kapital nur zu hohen Kursen",
+  "Anhaltende Quanten-Euphorie mit Eindeckung der Leerverkäufer (rund 32 % des Streubesitzes)"
+ ],
+ "gegenthese": "Arqit hat rund 40–50 Mio. $ Cash ohne Schulden, 14 laufende Ausschreibungen und kann nach dem Kursanstieg Kapital mit wenig Verwässerung aufnehmen. Fast ein Drittel des kleinen Streubesitzes ist leerverkauft – ein einzelner Zuschlag kann eine Eindeckungsrally auslösen.",
+ "kill_kriterien": [
+  "Zuschlag über mehr als 5 Mio. $ oder Umsatzprognose 2027 über 5 Mio. $ → Neubewertung nach oben",
+  "Schlusskurs über 26,05 $ (Hoch 3.12.) mit Firmenanlass → neu prüfen",
+  "Schlusskurs unter 17,65 $ (letztes Tagestief 23.12.) → Sprung gescheitert; unter 13,97 $ → Dezembertief gebrochen",
+  "Neue Aktienverkäufe über 10 % der Aktien (rund 2,4 Mio. Stück) oder Reichweite unter 12 Monaten laut Firma → K.-o."
+ ],
+ "bias_check": "Recency und Story: +25 % in zwei Tagen klingt nach Durchbruch, eine Firmennachricht gibt es aber nicht. Die hohe Leerverkaufsquote habe ich nicht positiv gewertet. Umgekehrt: Bei dieser Schwankung können Stimmungswellen lange laufen – das Urteil betrifft das Verhältnis von Preis zu Geschäft, nicht die nächste Woche.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 15,
+   "kursziel": 1.03,
+   "annahmen": {
+    "umsatz_mio": 1.0,
+    "multiple": "EV/Umsatz 20",
+    "cash_mio": 12,
+    "aktien_mio": 31,
+    "verwaesserung": "+28 % ggü. ~24,3 Mio. (Aktienverkäufe zu tiefen Kursen)",
+    "rechnung": "1,0 × 20 = 20 + 12 Cash = 32 Mio. $ / 31 Mio. Aktien ≈ 1,03 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Keine Zuschläge, Cash schmilzt, große Kapitalaufnahme zu sehr tiefen Kursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 3.89,
+   "annahmen": {
+    "umsatz_mio": 2,
+    "multiple": "EV/Umsatz 40",
+    "cash_mio": 25,
+    "aktien_mio": 27,
+    "verwaesserung": "+11 %",
+    "rechnung": "2 × 40 = 80 + 25 Cash = 105 Mio. $ / 27 Mio. Aktien ≈ 3,89 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Umsatz wächst langsam, das Thema kühlt ab, laufende Börsenverkäufe.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 9.62,
+   "annahmen": {
+    "umsatz_mio": 3.5,
+    "multiple": "EV/Umsatz 60",
+    "cash_mio": 40,
+    "aktien_mio": 26,
+    "verwaesserung": "+7 % (Börsenverkäufe zu mittleren Kursen finanzieren den Abfluss)",
+    "rechnung": "3,5 × 60 = 210 + 40 Cash = 250 Mio. $ / 26 Mio. Aktien ≈ 9,62 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Einige kleinere Zuschläge, Bewertung bleibt extrem hoch, aber Themenprämie schrumpft.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 17,
+   "kursziel": 27.86,
+   "annahmen": {
+    "umsatz_mio": 8,
+    "multiple": "EV/Umsatz 90",
+    "cash_mio": 60,
+    "aktien_mio": 28,
+    "verwaesserung": "+15 % (Kapitalaufnahme zu hohen Kursen)",
+    "rechnung": "8 × 90 = 720 + 60 Cash = 780 Mio. $ / 28 Mio. Aktien ≈ 27,86 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Durchbruch bei Rüstungsaufträgen, anhaltende Quanten-Euphorie, Leerverkäufer decken sich ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq); deutsche Handelsplätze nicht geprüft. Sehr marktenger Nebenwert mit kleinem Streubesitz, Spreads oft über 1 % – nur mit Limit und zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "keine (kein Kauf); für Bestand: Teilverkauf in Stärke prüfen",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://kalkine.com/news/technology/why-is-arqit-quantum-nasdaqarqq-up-about-19-as-q-day-encryption-fears-grow",
+   "titel": "Kalkine: Arqit steigt rund 19 % auf Q-Day-Ängste (30.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kurs am 30.12. früh rund 22,91 $, +26 % in zwei Tagen, ohne Firmenmeldung; Treiber Verschlüsselungsängste und dünner Feiertagshandel; Insider verkauften 36-mal in zwölf Monaten, kein Kauf.",
+   "gegenargument": "Ursachenangabe ist Deutung; Kursdaten decken sich aber mit dem Dashboard (Schluss 22,73 $)."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001859690/000110465926138108/tm2632083d1_ex99-1.htm",
+   "titel": "Arqit 6-K Ex. 99.1: Ergebnis Geschäftsjahr 2026 (17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 0,99 Mio. $, Cash rund 51 Mio. $, 15 umsatzbringende Verträge, 14 laufende Ausschreibungen, keine Zahlenprognose.",
+   "gegenargument": "Verdopplung der Vertragszahl kann der Anfang einer Umsatzkurve sein."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ARQQ/short-interest",
+   "titel": "MarketBeat: ARQQ Leerverkaufsbestand (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "2,20 Mio. Aktien leerverkauft, 31,6 % des Streubesitzes, rund 1 Tag zum Eindecken, +7,7 % gegenüber 30.11.",
+   "gegenargument": "Bei einem Tag zum Eindecken ist der Eindeckungsdruck begrenzt; Quote kann auch Absicherung sein."
+  },
+  {
+   "url": "https://equibles.com/stocks/arqq/shortinterest",
+   "titel": "Equibles: ARQQ Leerverkaufsverlauf (bis 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Leerverkaufsbestand seit Ende Oktober stabil bei rund 2,0–2,2 Mio. Aktien.",
+   "gegenargument": "Gleiche FINRA-Rohdaten wie MarketBeat."
+  },
+  {
+   "url": "https://www.webull.com/news/16029688859157504",
+   "titel": "Benzinga/Webull: Warum steigt Arqit am Donnerstag? (3.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Beim letzten Sprung (+39 % vorbörslich am 3.12.) erwarteten Analysten 2,48 Mio. $ Umsatz – tatsächlich wurden es 0,99 Mio. $.",
+   "gegenargument": "Altmeldung; dient nur als Vergleich für Sprünge ohne Geschäftsgrundlage."
+  },
+  {
+   "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "titel": "StockTitan: Börse am 30.12.2026 – S&P fällt, Cyber-Werte steigen",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Breiter Markt rund −1,2 %, Cyber-Werte nach dem Google-Codediebstahl im Plus; Fed-Protokoll: fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich angemessen.",
+   "gegenargument": "Nennt Arqit nicht; der Zusammenhang ist nur sektorweit."
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/18/arqit-arqq-q4-2026-earnings-call-transcript/",
+   "titel": "Motley Fool: Arqit Telefonkonferenz-Transkript (Tipp-Quelle 2, 17.12.2026) – nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Management nennt rund 20 Monate Reichweite und erwartet Zuschläge ab Januar.",
+   "gegenargument": "Eigennützige Managementaussagen ohne Beträge; 20-F sichert nur 12 Monate zu."
+  },
+  {
+   "url": "https://finviz.com/news/395588/todays-stolen-data-could-be-tomorrows-decrypted-data",
+   "titel": "Finviz/Equity Insider: Werbetext zur Quanten-Bedrohung (Tipp-Quelle 1) – nicht erneut gelesen",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 2,
+   "konfidenz": "E",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Bezahlter Werbetext über gestohlene Daten, die künftig entschlüsselt werden könnten.",
+   "gegenargument": "Promotion; nur Warnsignal, nicht positiv gewertet."
+  }
+ ],
+ "negativ_suche": [
+  "Arqit Quantum at-the-market offering prospectus supplement OR short seller OR lawsuit 2026 (31.12.): nur F-3 und 424B5 vom Januar 2026 (Börsenprogramm), kein neues Angebot, kein Leerverkäuferbericht, keine neue Klage",
+  "ARQQ short interest December 2026 percent of float (31.12.): 2,20 Mio. Aktien = 31,6 % des Streubesitzes zum 15.12.",
+  "Arqit Quantum 6-K December 2026 shares outstanding ATM sales (31.12.): keine neue Meldung nach dem 17.12. gefunden (EDGAR-Liste nicht abrufbar)",
+  "Arqit Quantum shares jump why December 2026 contract award (31.12.): kein Auftrag, Sprung ohne Firmenanlass"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Politischer Druck zum Umstieg auf quantensichere Verfahren ist belegt, und die Hackerwelle Ende Dezember verstärkt ihn. Dass Arqit messbar davon profitiert, belegt keine unabhängige Quelle: Umsatz 0,99 Mio. $, keine Prognose, Zuschläge ab Januar nur als Managementaussage ohne Beträge. Der Kurssprung vom 29./30.12. hat laut Kalkine keinen Firmenanlass. Die im Tipp genannten 20 Monate Reichweite stehen nur in der Telefonkonferenz; das 20-F sichert mindestens 12 Monate zu."
+ },
+ "selbstkritik": "Neu sind der Kurssprung auf 22,73 $ (ohne Firmenanlass), der Leerverkaufsbestand zum 15.12. und die geklärte Quote (31,6 % eines kleinen Streubesitzes). Am Geschäft hat sich nichts geändert; die Szenarien habe ich nur leicht angepasst (Aktienzahl, Bull-Multiple 90). Die Reichweite ist grenzwertig zum K.-o. – ich folge dem 20-F (mindestens 12 Monate) und dem offenen Börsenprogramm; wer strenger auslegt, käme zum selben Urteil. Unsicher bleibt, ob Arqit nach dem 30.9. bereits Aktien verkauft hat."
+}

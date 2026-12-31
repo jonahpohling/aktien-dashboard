@@ -1,0 +1,272 @@
+{
+ "symbol": "LAES",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: SEALSQ ist auf 1,93 $ gefallen – 36 % unter dem Ausgabepreis der Kapitalerhöhung vom 16.12. (3,00 $) und 24 % unter der fallenden 200-Tage-Linie; der neue Plan, 2027 rund 150 Mio. $ für Ausbau und Zukäufe auszugeben, lässt den Cash je Aktie auf geschätzt 1,55 $ schrumpfen, und die Aktie fiel sogar am 30.12., als andere Cyber-Werte stiegen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 30.12.: 1,93 $ (29.12.: 2,07 $; 24.12.: 2,36 $; Hoch 15.12.: 4,005 $). Damit 23,7 % unter der fallenden 200-Tage-Linie (2,53 $, Steigung −6,5 %) und jetzt auch unter der 50-Tage-Linie (2,04 $), die selbst unter der 200-Tage-Linie liegt. Seit dem Hoch acht Verlusttage aus elf, die Tagestiefs fallen (2,93 → 2,90 → 1,93 $). Die Kill-Marke 2,24 $ (Wochentief 18.9.) wurde am 28.12. unterschritten, am 30.12. auch 2,02 $. Sechs Monate −38 %, 105 Prozentpunkte schwächer als der Sektor; Schwankung 173 % pro Jahr (Mittel 123 %). Das Skript meldet technisch ein „fallendes Messer“. Nächste Marke: 1,74 $ (Schluss 30.11.), darunter erst das Novembertief 0,96 $.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 11,
+   "begruendung": "Aktienzahl weiter unsicher: 224,56 Mio. (Anfang Dezember, laut Fugazi/Euronext) + 26 Mio. neue Aktien + 24 Mio. vorfinanzierte Optionsscheine (6-K 17.12.) ≈ 274,6 Mio.; Stocktitan rechnet mit einem Börsenwert, der rund 258 Mio. Aktien entspricht (534 Mio. $ bei 2,07 $), MarketBeat nennt veraltete 193 Mio. Bei 274,6 Mio. × 1,93 $ ≈ 530 Mio. $ Börsenwert gegen geschätzt 580 Mio. $ Cash (CEO-Brief 18.12., Firmenschätzung) – der Unternehmenswert ist leicht negativ (−50 bis −80 Mio. $). Rechnerisch billig. Aber: Laut Plan vom 28.12. sollen 2027 rund 150 Mio. $ ausgegeben werden, danach verbleiben laut Firma rund 430 Mio. $ ≈ 1,57 $ je Aktie – ohne operative Verluste und weitere Zukäufe. Die Börse rechnet den Cash schon heute nur zu rund 90 % an; im November waren es rund 50 %.",
+   "quellen": [
+    "https://www.stocktitan.net/news/LAES/sealsq-announces-150-million-strategic-capital-allocation-for-2027-a4xh77lvnakp.html",
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63929031/sealsq-stock-draws-fugazi-scrutiny-over-stock-sales-uninvestable-at-any-price-above-zero"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 7,
+   "begruendung": "Keine Reichweitenfrage: rund 580 Mio. $ Cash (Firmenschätzung) bei rund 64 Mio. $ operativem Verlust im Jahr (32 Mio. $ im ersten Halbjahr, hochgerechnet) – kein K.-o. Schwach: Verwässerung ist der Normalzustand (Aktienzahl seit Ende 2024 +124,5 % bis Anfang Dezember laut Fugazi, danach +50 Mio. Stück); 153,4 Mio. Optionsscheine, davon 53,3 Mio. zu nun 5,60 $. Der 2027-Plan (100 Mio. $ US-Ausbau in Dallas, 50 Mio. $ für Beteiligungen und Zukäufe über SEALQuantum) ist laut Mitteilung „überwiegend aus Eigenkapital finanziert“ – gemeint ist vermutlich das 2026 eingesammelte Geld, neue Ausgaben sind aber nicht ausgeschlossen. Der operative Verlust ist etwa dreimal so hoch wie der Umsatz; WISeKey kontrolliert die Stimmrechte (Interessenkonflikt bei Geschäften im Konzern).",
+   "quellen": [
+    "https://www.stocktitan.net/news/LAES/sealsq-announces-150-million-strategic-capital-allocation-for-2027-a4xh77lvnakp.html",
+    "https://www.benzinga.com/markets/offerings/26/12/64194499/sealsq-stock-tanks-as-150-million-stock-offering-reignites-dilution-fears",
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Neu seit der letzten Vollprüfung: (1) 28.12. Kapitalplan 2027 über 150 Mio. $ (Firmenmitteilung) – die Aktie fiel an dem Tag um rund 7 %, der Markt liest das als Ausgabenprogramm und mögliche neue Verwässerung. (2) Leerverkaufte Aktien haben sich zum 15.12. auf 20,4 Mio. verdoppelt (10,6 % des Streubesitzes, 0,3 Tage zum Eindecken; MarketBeat/Equibles übereinstimmend). (3) Am 30.12. −6,8 % trotz Cyber-Rallye, ohne Firmenmeldung. Prognose: Jahr 2026 am unteren Rand (≥ 28,5 Mio. $ statt 27–36 Mio. $), Ziel 2027 45–55 Mio. $ (Firmenaussage, kein Konsens mit Verlauf belegt) – daher ‚gemischt‘. Leerverkäufer Fugazi (7.12.) bleibt unwiderlegt; die Firma antwortete nicht. Insider haben zuletzt nur verkauft.",
+   "quellen": [
+    "https://kalkine.com/news/technology/why-did-sealsq-nasdaqlaes-fall-68-on-its-usd-150-million-2027-spending-plan",
+    "https://www.marketbeat.com/stocks/NASDAQ/LAES/short-interest",
+    "https://equibles.com/stocks/laes/shortinterest",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63929031/sealsq-stock-draws-fugazi-scrutiny-over-stock-sales-uninvestable-at-any-price-above-zero"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Die Hackerwelle vom 29./30.12. (Google-Gemini-Codediebstahl, Notstand in Wyoming) hob große Cyber-Werte, nicht SEALSQ: Die Aktie fiel am 30.12. um 6,8 %, während Arqit um 18 % stieg – SEALSQ wird derzeit nach Verwässerung gehandelt, nicht nach Thema. Die Post-Quanten-Pflicht der US-Behörden bis 2030 ist real, ihr Umsatznutzen für SEALSQ aber unbelegt. Fed-Protokoll vom 30.12.: fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich angemessen – schlecht für Verlustfirmen. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0598). Seit 3.12. auch an der Euronext Growth Paris notiert.",
+   "quellen": [
+    "https://stocktitan.net/articles/stock-market-today-live-december-30-2026",
+    "https://www.sealsq.com/investors/news-releases"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Kein bestätigter Termin in den nächsten fünf Handelstagen; vorläufige Jahreszahlen kamen in früheren Jahren im Januar, ein Datum ist nicht angekündigt. Dauerrisiken: Die 24 Mio. vorfinanzierten Optionsscheine können jederzeit gewandelt und verkauft werden; Zukäufe aus dem 50-Mio.-$-Topf und die QuintessenceLabs-Absichtserklärung (teils in Aktien) können jederzeit kommen. Kein Delisting-Risiko, solange der Kurs über 1 $ liegt (Abstand 48 %).",
+   "quellen": [
+    "https://www.sealsq.com/investors/news-releases",
+    "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Belegt: Kapitalerhöhung (SEC-6-K), Liste der Firmenmitteilungen bis 28.12. (IR-Seite), Kapitalplan (Firmenmitteilung über Stocktitan, bestätigt durch TipRanks/Kalkine), Leerverkaufsbestand zum 15.12. (zwei Datenportale). Lücken: genaue Aktienzahl (258–275 Mio.), Cash nur als Firmenschätzung, kein Analystenkonsens mit Verlauf, Grund des Rückgangs am 30.12. unbekannt. Der Leerverkäufer-Bericht selbst war nicht abrufbar (nur Benzinga-Zusammenfassung). stockanalysis.com war nicht abrufbar.",
+   "quellen": [
+    "https://www.sealsq.com/investors/news-releases",
+    "https://www.marketbeat.com/stocks/NASDAQ/LAES/short-interest"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "SEALSQ baut Sicherheitschips mit quantensicherer Verschlüsselung; die Vereinbarung mit Texas Instruments (9.12.) zeigt technische Anerkennung, enthält aber keine belegte Mindestabnahme. In fünf Jahren entscheidet, ob aus dem großen Cash-Polster Serienumsätze werden oder ob das Geld in Werke, Zukäufe und Geschäfte im WISeKey-Geflecht fließt. Der neue Plan, 2027 rund ein Viertel des Cash auszugeben, ist ein Test: Gute Zukäufe würden die Bewertung stützen, teure den Cash-Boden aushöhlen. Bisher hat die Firma viel mehr Kapital eingesammelt (laut Fugazi 554 Mio. $ seit 2025) als Umsatz erzielt (2026: rund 29 Mio. $).",
+ "pre_mortem": [
+  "Das 150-Mio.-$-Programm und weitere Zukäufe (teils in Aktien) verbrauchen den Cash schneller als geplant; die Börse rechnet nur noch die Hälfte davon an wie im November (Tief 0,96 $).",
+  "Das Umsatzziel 2027 (45–55 Mio. $) wird wie 2026 an den unteren Rand gesenkt, der Post-Quanten-Chip QS7001 verzögert sich (Zertifizierung laut Fugazi erst 2027).",
+  "Neue Aktienausgabe oder Wandlung der vorfinanzierten Optionsscheine drückt den Kurs unter 1 $; dann droht zusätzlich ein Nasdaq-Delisting-Verfahren."
+ ],
+ "bull_bedingungen": [
+  "Umsatz 2027 klar über 55 Mio. $ mit Serienumsätzen aus Post-Quanten-Chips",
+  "Texas Instruments startet Produkte mit spürbaren Lizenzzahlungen",
+  "Zwölf Monate ohne neue Kapitalerhöhung, Zukäufe nur zu vernünftigen Preisen in bar",
+  "Neue Quanten-Begeisterung, die SEALSQ – anders als am 30.12. – mitnimmt"
+ ],
+ "gegenthese": "Bei 1,93 $ steht hinter jeder Aktie geschätzt rund 2,10 $ Cash; das Chipgeschäft samt TI-Lizenz gibt es gratis dazu, und Profis haben vor zwei Wochen zu 3,00 $ gekauft. Selbst nach dem 2027-Programm bleiben laut Firma 430 Mio. $, also kein Finanzierungsbedarf über Jahre.",
+ "kill_kriterien": [
+  "ERREICHT am 28./30.12.: Schluss unter 2,24 $ und 2,02 $ → Abwärtstrend bestätigt; nächste Marke 1,74 $ (Schluss 30.11.)",
+  "Neue Aktienausgabe oder Zukauf in Aktien über 5 % der Aktien (rund 14 Mio. Stück)",
+  "Vorläufiger Jahresumsatz 2026 unter 28,5 Mio. $ → Prognose verfehlt",
+  "Positiv: zwei Wochenschlüsse über 2,55 $ (200-Tage-Linie) und ein fester Auftrag mit Mindestmenge über 10 Mio. $ → neu prüfen"
+ ],
+ "bias_check": "Die Nähe des Kurses zum Cash je Aktie verleitet zum Schnäppchen-Denken; das trägt nur, wenn das Geld bei den Aktionären bleibt – der Plan vom 28.12. zeigt das Gegenteil. Umgekehrt habe ich den Rückgang am 30.12. nicht als Beleg für eine unbekannte schlechte Nachricht gewertet. Recency: Der Absturz nach dem 4-$-Hoch ist so stark, dass eine Gegenbewegung möglich ist; das ist aber kein Kaufgrund ohne Stabilisierung.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 12,
+   "kursziel": 0.23,
+   "annahmen": {
+    "umsatz_2027_mio": 30,
+    "multiple": "EV/Umsatz 0 (Geschäft ohne Wert angesetzt)",
+    "cash_mio": 300,
+    "cash_anrechnung_pct": 25,
+    "aktien_mio": 330,
+    "verwaesserung": "+20 % ggü. 274,6 Mio. (Zukäufe in Aktien, Wandlung der vorfinanzierten Optionsscheine, neue Platzierung)",
+    "rechnung": "300 × 25 % = 75 Mio. $ / 330 Mio. Aktien ≈ 0,23 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Cash fließt in teure Zukäufe und Konzerngeschäfte, Umsatzziel klar verfehlt, Kurs unter 1 $ mit Delisting-Verfahren.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 34,
+   "kursziel": 0.86,
+   "annahmen": {
+    "umsatz_2027_mio": 38,
+    "multiple": "EV/Umsatz 1",
+    "cash_mio": 400,
+    "cash_anrechnung_pct": 55,
+    "aktien_mio": 300,
+    "verwaesserung": "+9 % ggü. 274,6 Mio.",
+    "rechnung": "38 × 1 = 38 + 400 × 55 % = 220 → 258 Mio. $ / 300 Mio. Aktien ≈ 0,86 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Umsatz wieder am unteren Rand, das Ausgabenprogramm läuft, die Börse rechnet den Cash wie im November nur gut zur Hälfte an.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 40,
+   "kursziel": 1.95,
+   "annahmen": {
+    "umsatz_2027_mio": 50,
+    "multiple": "EV/Umsatz 4",
+    "cash_mio": 430,
+    "cash_anrechnung_pct": 85,
+    "aktien_mio": 290,
+    "verwaesserung": "+6 % ggü. 274,6 Mio. (Vergütung, kleinere Zukäufe in Aktien)",
+    "rechnung": "50 × 4 = 200 + 430 × 85 % = 365,5 → 565,5 Mio. $ / 290 Mio. Aktien ≈ 1,95 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Umsatzziel 2027 wird etwa erreicht, der Plan wird wie angekündigt umgesetzt (rund 430 Mio. $ Rest-Liquidität laut Firma).",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 14,
+   "kursziel": 5.78,
+   "annahmen": {
+    "umsatz_2027_mio": 70,
+    "multiple": "EV/Umsatz 20",
+    "cash_mio": 450,
+    "cash_anrechnung_pct": 100,
+    "aktien_mio": 320,
+    "verwaesserung": "+17 % (u. a. Ausübung von Optionsscheinen zu höheren Kursen)",
+    "rechnung": "70 × 20 = 1.400 + 450 = 1.850 Mio. $ / 320 Mio. Aktien ≈ 5,78 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Serienaufträge für Post-Quanten-Chips, TI-Umsätze, neue Quanten-Euphorie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq), seit 3.12.2026 zusätzlich an der Euronext Growth Paris in Euro notiert; deutsche Plätze (Tradegate/L&S) nicht geprüft. Bei rund 2 $ Kurs ist der prozentuale Spread oft über 1 % – Order nur mit Limit und zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "keine (kein Kauf); für Bestand: 6–12 Monate",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.stocktitan.net/news/LAES/sealsq-announces-150-million-strategic-capital-allocation-for-2027-a4xh77lvnakp.html",
+   "titel": "SEALSQ: 150 Mio. $ Kapitalplan 2027 (Firmenmitteilung, 28.12.2026, über Stocktitan)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "SEALSQ will 2027 rund 100 Mio. $ in den US-Ausbau (Dallas) und 50 Mio. $ in Quanten-Beteiligungen und Zukäufe stecken; danach sollen rund 430 Mio. $ Liquidität bleiben; der Plan sei überwiegend aus Eigenkapital finanziert.",
+   "gegenargument": "Gezielte Investitionen können Umsatz bringen; das Geld ist bereits eingesammelt, eine neue Ausgabe wird nicht angekündigt."
+  },
+  {
+   "url": "https://kalkine.com/news/technology/why-did-sealsq-nasdaqlaes-fall-68-on-its-usd-150-million-2027-spending-plan",
+   "titel": "Kalkine: SEALSQ fällt 6,8 % auf den 150-Mio.-$-Plan (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Aktie fiel am 28.12. von 2,36 auf rund 2,20 $; Anleger lesen die Eigenkapital-Finanzierung als Verwässerungssignal.",
+   "gegenargument": "Ursache des Rückgangs ist Deutung des Autors; am Tag fielen auch andere Quanten-Kleinwerte."
+  },
+  {
+   "url": "https://www.tipranks.com/news/company-announcements/sealsq-announces-planned-150-million-2027-capital-allocation",
+   "titel": "TipRanks: SEALSQ kündigt Kapitalplan 2027 an (28.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Bestätigt Aufteilung 100/50 Mio. $ und rund 430 Mio. $ Liquidität.",
+   "gegenargument": "Reine Wiedergabe der Firmenmitteilung, keine unabhängige Prüfung."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026130319/ea0315741-6k_sealsq.htm",
+   "titel": "SEALSQ 6-K: Kapitalerhöhung und Änderung der Optionsscheine (17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "50 Mio. Aktien bzw. vorfinanzierte Optionsscheine zu 3,00 $; Ausübungspreis von 53,3 Mio. Optionsscheinen von 9,25 auf 5,60 $ gesenkt.",
+   "gegenargument": "Die Finanzierung sichert die Firma für Jahre ab."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/LAES/short-interest",
+   "titel": "MarketBeat: LAES Leerverkaufsbestand (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "20,4 Mio. Aktien leerverkauft (+101 % ggü. 30.11.), 10,6 % des Streubesitzes, 0,3 Tage zum Eindecken; die genannte Aktienzahl (193 Mio.) ist veraltet.",
+   "gegenargument": "Ein Teil kann Absicherung von Käufern der Platzierung sein, kein reines Misstrauensvotum."
+  },
+  {
+   "url": "https://equibles.com/stocks/laes/shortinterest",
+   "titel": "Equibles: LAES Leerverkaufsverlauf (bis 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bestätigt den Anstieg von 6,2 Mio. (30.10.) über 10,1 Mio. (30.11.) auf 20,4 Mio. Aktien (15.12.).",
+   "gegenargument": "Gleiche FINRA-Rohdaten wie MarketBeat, keine unabhängige Bestätigung."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63929031/sealsq-stock-draws-fugazi-scrutiny-over-stock-sales-uninvestable-at-any-price-above-zero",
+   "titel": "Benzinga: Leerverkäufer Fugazi hält SEALSQ für nicht investierbar (7.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Fugazi (mit Short-Position) rechnet vor: 554 Mio. $ Kapital gegen 29 Mio. $ Umsatz seit 2025, Aktienzahl +124,5 %, Optionsscheine für weitere 153 Mio. Aktien; Chips nur in Musterstückzahlen.",
+   "gegenargument": "Interessenkonflikt des Leerverkäufers; die Zahlen zur Kapitalaufnahme sind aber aus Pflichtmeldungen ableitbar und unwiderlegt."
+  },
+  {
+   "url": "https://www.sealsq.com/investors/news-releases",
+   "titel": "SEALSQ Investor Relations: Liste der Mitteilungen (Stand 30.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nach dem 28.12. keine neue Firmenmitteilung; Euronext-Growth-Notierung seit 3.12., US-Tochter zieht nach Dallas.",
+   "gegenargument": "Fehlende Meldungen bedeuten nicht, dass nichts passiert (z. B. Wandlungen der Optionsscheine werden erst später sichtbar)."
+  }
+ ],
+ "negativ_suche": [
+  "SEALSQ shares fall below offering price December 2026 (31.12.): nur Berichte zur 150-Mio.-$-Platzierung vom 16.12. und zum Kapitalplan vom 28.12.",
+  "SEALSQ short seller Fugazi OR class action OR lawsuit OR warrants exercise dilution December 2026 (31.12.): Fugazi-Bericht 7.12. unwiderlegt, keine Klage gefunden",
+  "LAES SEALSQ short interest December 15 2026 (31.12.): Leerverkaufsbestand auf 20,4 Mio. Aktien verdoppelt",
+  "SEALSQ LAES news December 28/29/30 2026 (31.12.): Kapitalplan 2027 „überwiegend aus Eigenkapital finanziert“, Aktie −7 %"
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Belegt: Post-Quanten-Pflicht für US-Behörden bis 2030, TI-Vereinbarung vom 9.12., Kapitalerhöhung 150 Mio. $ zu 3,00 $ (6-K), Umsatzziele (Firmenaussage). Nicht belegt: dass daraus wesentliche SEALSQ-Umsätze folgen – TI ohne Mindestabnahme, Chips laut Leerverkäufer noch in Musterstückzahlen. Das im Tipp genannte Verwässerungsrisiko hat sich bestätigt: Kurs 3,00 $ → 1,93 $, Leerverkaufsbestand verdoppelt, und der Kapitalplan vom 28.12. kündigt Zukäufe an, die teilweise in Aktien bezahlt werden können."
+ },
+ "selbstkritik": "Neu gegenüber dem 29.12. sind der Kapitalplan (28.12.), der Leerverkaufsbestand zum 15.12. und der Rückgang auf 1,93 $. Den Plan werte ich negativ, obwohl er auch Wachstum bringen kann – ausschlaggebend ist, dass der Cash-Boden schrumpft. Die Aktienzahl (258–275 Mio.) bleibt die größte Unsicherheit; bei 258 Mio. läge der Cash je Aktie rund 6 % höher. ‚Gemischt‘ statt ‚negativ‘ bei den Revisionen ist eine Auslegung (keine Analystenreihe belegt); mit ‚negativ‘ würde das K.-o. ‚fallendes Messer‘ greifen – am Urteil ‚widersprochen‘ ändert das nichts. Den Tail (0,23 $) habe ich bewusst tief angesetzt: Er setzt voraus, dass die Börse nur ein Viertel des verbleibenden Cash anrechnet."
+}

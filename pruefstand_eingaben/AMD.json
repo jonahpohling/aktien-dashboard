@@ -1,0 +1,270 @@
+{
+ "symbol": "AMD",
+ "risikoklasse": "wachstum",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Noch nicht kaufen, sondern auf einen tieferen Kurs warten: Das Dashboard meldet ‚Einstieg denkbar‘, weil AMD nur 2 % über der steigenden 200-Tage-Linie liegt, und die Gewinnschätzungen steigen weiter. Die Aktie kostet aber rund das 27-Fache des Gewinns, den Analysten für 2027 erwarten, Kursziele werden gesenkt, und Bezugsrechte für OpenAI und Meta können den Gewinn je Aktie um bis zu ein Sechstel verwässern.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "begruendung": "Schluss 30.12.: 473,05 $, 2,3 % über der steigenden 200-Tage-Linie (462,31 $; eigene 40-Wochen-Näherung 447,60 $, Steigung +6 %), aber unter der 50-Tage-Linie (481,55 $), die noch über der 200-Tage-Linie liegt. Das bestehende Signal wechselt deshalb auf ‚Einstieg denkbar‘. Gegen einen sauberen Aufwärtstrend sprechen fallende Wochentiefs (476 → 466 → 424 $) und kein höheres Tagestief im Basis-Datensatz. 3 Monate −22,7 %, etwa gleichauf mit dem KI-Sektor (+2,5 Prozentpunkte), über 6 Monate +25,7 Prozentpunkte besser. Die Schwankung liegt mit 98,5 % im Jahr deutlich über dem Jahresmittel (67 %). Ein Punkt weniger, weil der Kurs unter der 50-Tage-Linie bleibt und sich der 200-Tage-Linie nähert.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 9,
+   "begruendung": "KGV 102,5 auf den ausgewiesenen Gewinn, Forward-KGV 31,4 (Dashboard) gegen 19,9 im Sektor-Median. Auf den Konsens-Gewinn 2027 von 17,65 $ (TIKR, 24.12.; vor drei Monaten 15,57 $) sind es rund 27, auf 2028 (25,48 $) rund 18,6. Der normalisierte Gewinn 2026 liegt bei 8,09 $, der Kurs setzt also mehr als eine Verdopplung 2027 voraus. Finanzchefin Hu stellte über 80 % Umsatzwachstum 2027 in Aussicht. Der Fünfjahresschnitt des Forward-KGV liegt bei 34 (TIKR). Nicht teuer, falls der Plan aufgeht, aber ohne Puffer, und mögliche neue Aktien für OpenAI und Meta sind noch nicht im Konsens-EPS. Unverändert 9.",
+   "quellen": [
+    "data/aktien.json",
+    "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more",
+    "https://www.fxleaders.com/news/2026/12/30/rack-scale-ambitions-collide-with-post-peak-digestion-as-amd-closes-2026-near-477/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "begruendung": "Q3 2026 (8-K): Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum 8,5 Mrd. $ (+97 %), bereinigte Bruttomarge 56 %, Barmittel 15,8 Mrd. $ gegen 7,1 Mrd. $ Schulden. Für Q4 sind rund 17 Mrd. $ Umsatz angekündigt. Abzüge: freier Cashflow im Quartal nur 0,55 Mrd. $ (−71 %), Lager von 7,9 auf 11,5 Mrd. $ gestiegen. Meta und OpenAI haben Bezugsrechte (Warrants, also Rechte auf neue Aktien zu 1 Cent) auf je bis zu 160 Mio. Aktien. Bei voller Ausübung besäßen sie rund 16 % von AMD, die letzte Stufe setzt einen Kurs von 600 $ voraus (TIKR). Starke Abhängigkeit von wenigen KI-Großkunden, deren Finanzierung (OpenAI) unsicher ist. Unverändert 13.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "begruendung": "Die Gewinnschätzung 2027 stieg in drei Monaten von 15,57 auf 17,65 $ (TIKR, 24.12.), deshalb ‚positiv‘. Kursziele werden dagegen gesenkt: Citi 800 → 720 $ (10.12., Kaufen), BofA 700 → 550 $ (14.12., Kaufen), Erste Group stufte am 27.11. auf Halten ab. Der Durchschnitt liegt bei rund 643 $, das niedrigste Ziel bei 500 $ (TIKR, FX Leaders). Der Hunterbrook-Vorwurf zu China-Geschäften ist weiter ungeklärt: Der Kongress veröffentlichte am 19.11. Lizenzanträge über 600.000 Chips, 300.000 davon genehmigt, warf AMD aber kein Fehlverhalten vor. AMD bestreitet, und ein Verfahren einer Behörde fand ich nicht. Short-Interest 2,7 % des Streubesitzes (30.11., Longbridge, nicht aktualisiert). Unverändert 6.",
+   "quellen": [
+    "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more",
+    "https://www.fxleaders.com/news/2026/12/30/rack-scale-ambitions-collide-with-post-peak-digestion-as-amd-closes-2026-near-477/",
+    "https://hntrbrk.com/breaking-news/amd-china-congress",
+    "https://www.nacionale.com/en/articles/did-amd-break-export-laws-hunterbrook-report-what-happens-next-commerce-entity-list",
+    "https://longbridge.com/news/308500107"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Das Exportgesetz wird um den 1.1.2027 ohne Unterschrift gültig (Troutman, 30.12.): China-Lieferungen eines Chips höchstens 50 % der US-Mengen, 15 Tage Vorab-Meldung, Lizenzpflicht für Fernzugriff binnen 60 Tagen, Strafen bis zum Vierfachen des Geschäftswerts. Für AMD direkt eher begrenzt, weil China-Umsatz mit Rechenzentrums-GPUs laut Finanzchefin im Q2/Q3 unwesentlich war. Die genehmigten MI325X-Lizenzen für ByteDance, Tencent und andere (Kongressdaten) werden aber schwerer nutzbar. Der Sektor schwächelt zum Jahresende (Nasdaq 100 −0,7 % am 30.12.), das Fed-Protokoll deutet höhere Zinsen 2027 an, und Intel erwartet eine PC-Schwäche bis Mitte 2027. Dollar-Risiko bei EUR/USD 1,0598. Unverändert 3.",
+   "quellen": [
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+    "https://hntrbrk.com/breaking-news/amd-china-congress",
+    "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Das Gesetz am 1.1. ist kein Ja-Nein-Ereignis mehr und weitgehend eingepreist. Am 10.1. laufen laut Vorprüfung die US-Regel zu Tochterfirmen gesperrter Unternehmen und der Handelsfrieden mit China aus. Q4-Zahlen Anfang Februar 2027 (Datum nicht bestätigt), also nicht in den nächsten fünf Handelstagen. Die Kursreaktionen auf Zahlen waren zuletzt groß (FX Leaders: Bewegungen vor allem durch Kurslücken nach Zahlen). Fed-Entscheid am 27.1. Ein Punkt mehr als zuletzt, weil die Gesetzesfrage geklärt ist.",
+   "quellen": [
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+    "https://www.fxleaders.com/news/2026/12/30/rack-scale-ambitions-collide-with-post-peak-digestion-as-amd-closes-2026-near-477/",
+    "data/termine.json",
+    "https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Quartalszahlen aus dem 8-K (Tier 1), Gesetz über eine Kanzlei-Analyse (Tier 2), Kongressdaten über Hunterbrook (selbst short, deshalb nur mit Vorbehalt). Abzüge: Konsens und Kursziele nur über TIKR und FX Leaders (Tier 3/4), die Bedingungen der Bezugsrechte nicht im Original gelesen, das Short-Interest ist einen Monat alt, und das genaue Datum der Q4-Zahlen fehlt. Nur 60 Tageskurse, 200-Tage-Linie als Näherung (Abweichung 3,3 %). Unverändert 9.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+    "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+    "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more",
+    "https://www.fxleaders.com/news/2026/12/30/rack-scale-ambitions-collide-with-post-peak-digestion-as-amd-closes-2026-near-477/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "AMD ist der einzige breite Zweitanbieter für KI-Beschleuniger neben Nvidia und hat mit Helios (Server-Racks) und MI450 Großkunden wie OpenAI, Meta und Anthropic gewonnen. Server-Prozessoren gewinnen weiter Marktanteile gegen Intel. Der Burggraben ist aber schmaler als bei Nvidia (Software ROCm), und die Großkundenverträge sind mit Bezugsrechten erkauft, die bei Erfolg den Gewinn je Aktie verwässern. In fünf Jahren spricht der KI-Markt für AMD, dagegen sprechen eigene Chips der Cloud-Anbieter und eine mögliche Investitionspause.",
+ "pre_mortem": [
+  "OpenAI oder andere Großkunden bekommen ihre Rechenzentren nicht finanziert und strecken MI450- und Helios-Abrufe. Die Q4-Prognose oder der Ausblick 2027 enttäuschen, und die Bewertung fällt auf Sektor-Niveau.",
+  "Die KI-Aktien insgesamt korrigieren (Fed-Erhöhungen, Investitionspause), dazu kommen eine PC-Schwäche und ein steigender Lagerbestand. Das Forward-KGV fällt von rund 27 auf unter 18.",
+  "Die Export-Ermittlungen weiten sich auf AMD aus (Hunterbrook-Vorwurf, Fernzugriffs-Regel) und kosten Asien-Kunden."
+ ],
+ "bull_bedingungen": [
+  "Helios und MI450 laufen ab dem ersten Halbjahr 2027 wie geplant an (über 80 % Umsatzwachstum 2027).",
+  "Die KI-Großkunden finanzieren ihre Projekte, und die Bezugsrechte werden nur teilweise ausgeübt.",
+  "Die Bewertung bleibt bei einem Forward-KGV um 30, also ohne Sektor-Abwertung."
+ ],
+ "gegenthese": "Die Gewinnschätzungen für 2027 steigen seit Monaten, und auf den Gewinn 2028 kostet AMD weniger als das 19-Fache, weniger als Nvidia vor einem Jahr. Wer an den KI-Ausbau glaubt, bekommt hier an der steigenden 200-Tage-Linie einen Einstieg 27 % unter dem Oktober-Hoch.",
+ "kill_kriterien": [
+  "Schlusskurs unter 447 $ (eigene 200-Tage-Linie) → Trendsignal kippt, neu bewerten",
+  "Senkung der Q4-Prognose (17 Mrd. $) oder ein Ausblick 2027 deutlich unter +80 % → Base-Szenario streichen",
+  "Ein OpenAI- oder Meta-Großauftrag wird gestrichen oder gestreckt → Bear wahrscheinlicher",
+  "Ein Verfahren einer Behörde wegen China-Lieferungen → K.-o. prüfen"
+ ],
+ "bias_check": "Das Signal ‚Einstieg denkbar‘ und die starke Jahresbilanz (+119 %) verleiten zum Kauf auf Momentum. Die steigenden Schätzungen sind ein echter positiver Beleg, aber sie stammen aus einer Zeit, in der viele Kursziele bereits gesenkt wurden. Die Verwässerung habe ich bewusst in die EPS-Annahmen eingerechnet.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-03",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 2026",
+  "titel": "AMD: Zahlen Q4 2026 (Anfang Februar laut TIKR/FX Leaders; genaues Datum geschätzt)",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 7,
+   "kursziel": 131.0,
+   "annahmen": {
+    "eps": "2028e 7,50 $ (unter dem normalisierten Gewinn 2026 von 8,09 $ laut TIKR)",
+    "multiple": "KGV 17,5",
+    "aktienanzahl": "~1,68 Mrd. (heute rund 1,66 Mrd. laut Börsenwert/Kurs)",
+    "nettoliquiditaet": "rund 8,7 Mrd. $ (15,8 − 7,1 Mrd. $, 8-K Q3), im KGV-Ansatz enthalten",
+    "rechnung": "7,50 × 17,5 = 131,25 ≈ 131 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Die KI-Investitionen brechen ein, Kunden treten von Zusagen zurück, dazu kommt ein Exportverfahren.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 266.0,
+   "annahmen": {
+    "eps": "2028e 14 $ (unter dem Konsens 2027 von 17,65 $)",
+    "multiple": "KGV 19 (Sektor-Median)",
+    "aktienanzahl": "~1,72 Mrd.",
+    "rechnung": "14 × 19 = 266 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Helios läuft langsamer an, Großkunden strecken Bestellungen, die Fernzugriffs-Regel trifft Asien-Kunden, und die Bewertung fällt auf Sektor-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 45,
+   "kursziel": 529.0,
+   "annahmen": {
+    "eps": "2028e 23 $ (Konsens 2028 laut TIKR 25,48 $, rund 10 % Abschlag für Verwässerung und Ausführungsrisiko)",
+    "multiple": "KGV 23",
+    "aktienanzahl": "~1,76 Mrd. (+6 % durch Bezugsrechte und Mitarbeiteraktien, im EPS enthalten)",
+    "rechnung": "23 × 23 = 529 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "Wachstum wie geplant, ein Teil der Bezugsrechte wird ausgeübt, die Bewertung sinkt etwas, und China bleibt für Rechenzentrumschips zu.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 840.0,
+   "annahmen": {
+    "eps": "2028e 28 $",
+    "multiple": "KGV 30 (unter dem Fünfjahresschnitt von 34)",
+    "aktienanzahl": "~1,85 Mrd. (+11 %, Bezugsrechte weitgehend ausgeübt)",
+    "rechnung": "28 × 30 = 840 $",
+    "eurusd": 1.0598
+   },
+   "ausloeser": "MI450 und Helios übertreffen den Plan, weitere Großkunden kommen hinzu, und der Markt bewertet AMD wie einen gleichwertigen Nvidia-Konkurrenten.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "6–12 Monate bis TP1",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.tikr.com/blog/amd-is-up-128-in-2026-take-profits-or-buy-more",
+   "titel": "TIKR: AMD Is Up 128% in 2026 – Take Profits, or Buy More? (24.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsens-EPS 2027 bei 17,65 $ (vor drei Monaten 15,57 $), 2028 bei 25,48 $. Citi senkte auf 720 $, BofA auf 550 $, Erste stufte auf Halten ab. Bezugsrechte von Meta und OpenAI auf zusammen bis zu 320 Mio. Aktien.",
+   "gegenargument": "Das Fazit ‚nachkaufen‘ ist Autorenmeinung, und die Schätzungen hängen an der Finanzierung weniger Großkunden."
+  },
+  {
+   "url": "https://www.fxleaders.com/news/2026/12/30/rack-scale-ambitions-collide-with-post-peak-digestion-as-amd-closes-2026-near-477/",
+   "titel": "FX Leaders: Rack-scale ambitions collide with post-peak digestion as AMD closes 2026 near $477 (30.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele im Schnitt 643–646 $ (Spanne 500–1.250 $), Q4-Zahlen Anfang Februar. Nach dem Anstieg droht eine Verdauungsphase.",
+   "gegenargument": "Broker-Blog ohne eigene Recherche, nur Wiedergabe bekannter Zahlen."
+  },
+  {
+   "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+   "titel": "Troutman Pepper Locke: Export Controls Modernization Act (30.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Das Gesetz tritt um den 1.1. ohne Unterschrift in Kraft, mit China-Deckel, Fernzugriffs-Lizenzpflicht, Standortprüfung und vierfachen Strafen.",
+   "gegenargument": "AMDs China-Rechenzentrumsumsatz ist laut Finanzchefin ohnehin unwesentlich."
+  },
+  {
+   "url": "https://hntrbrk.com/breaking-news/amd-china-congress",
+   "titel": "Hunterbrook: Congress releases AMD China export license data (19.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "AMD beantragte Exporte von 600.000 MI325X-Chips nach China, 300.000 wurden genehmigt (u. a. ByteDance, Tencent). Der Kongress warf kein Fehlverhalten vor.",
+   "gegenargument": "Die Daten selbst sind amtlich, aber Hunterbrook ist short. Genehmigte Lizenzen sind legal, und bis Mai war nichts geliefert."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+   "titel": "AMD 8-K Q3 2026 – aus Vorprüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 13,4 Mrd. $ (+45 %), Rechenzentrum 8,5 Mrd. $ (+97 %), Barmittel 15,8 Mrd. $, Schulden 7,1 Mrd. $.",
+   "gegenargument": "Der freie Cashflow fiel stark, und der Lagerbestand stieg."
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html",
+   "titel": "Yahoo Finance: Chip export bill stands to … (Dezember 2026) – aus Vorprüfung",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "AMD erhielt im November Lizenzen für MI308/MI325 an bestimmte chinesische Kunden. Das Gesetz bringt Meldepflicht und Mengendeckel.",
+   "gegenargument": "Diese Umsätze stehen nicht in der Prognose."
+  },
+  {
+   "url": "https://www.nacionale.com/en/articles/did-amd-break-export-laws-hunterbrook-report-what-happens-next-commerce-entity-list",
+   "titel": "Nacionale: Did AMD break export laws? (Dezember 2026) – aus Vorprüfung",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kein öffentliches Zeichen einer Untersuchung durch das Handelsministerium, AMD bestreitet die Vorwürfe.",
+   "gegenargument": "Unbekannte Seite, nur Warnsignal."
+  },
+  {
+   "url": "https://longbridge.com/news/308500107",
+   "titel": "Longbridge: AMD short interest (Stand 30.11.2026) – aus Vorprüfung",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "2,73 % des Streubesitzes leerverkauft, rund 1 Tag zur Deckung.",
+   "gegenargument": "Der Wert ist einen Monat alt."
+  }
+ ],
+ "negativ_suche": [
+  "AMD price target cut Citi Bank of America December 2026 OR Hunterbrook AMD class action (31.12.; Citi 720 $, BofA 550 $, keine eingereichte Sammelklage gefunden)",
+  "AMD Hunterbrook IEIT Commerce Department response December 2026 short interest (31.12.; kein Behördenverfahren, Kongressdaten 19.11.)",
+  "AMD stock news December 29 30 2026 (31.12.; Chipwerte schwach, keine AMD-spezifische Negativmeldung)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Prüfgrund (Signalwechsel) ist beantwortet: Technisch ist die Lage nicht schlecht, weil die 200-Tage-Linie steigt. Unter der 50-Tage-Linie und ohne höheres Tief ist sie aber kein klares Kaufsignal, und die Bewertung braucht die Verdopplung des Gewinns. Schwach: Konsens nur über TIKR, Bedingungen der Bezugsrechte nicht im Original geprüft, kein aktuelles Short-Interest, Q4-Termin geschätzt. Tail-Szenario von 140 auf 131 $ gesenkt (Gewinn 2026 normalisiert 8,09 $ als Untergrenze), sonst unverändert. Score 53 wie zuletzt."
+}

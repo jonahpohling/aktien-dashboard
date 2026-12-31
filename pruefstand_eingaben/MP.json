@@ -3,79 +3,77 @@
  "risikoklasse": "spekulativ",
  "revisionen": "negativ",
  "verwaesserungsrisiko": true,
- "urteil_kurz": "Jetzt nicht kaufen: Das Chip-Exportgesetz ist seit dem 27./28.12. ohne Trumps Unterschrift beschlossen und das Pentagon-Magnetverbot startet am 1.1., doch China hat bisher nur Gegenmaßnahmen angedroht, der Handelsfrieden gilt bis Juli 2027, die Gewinnschätzungen für 2027 sind stark gesunken – und die Aktie hat den Politik-Effekt mit +18 % in einer Woche schon eingepreist, liegt aber weiter 15 % unter ihrer fallenden 200-Tage-Linie.",
+ "urteil_kurz": "Jetzt nicht kaufen: Das Pentagon-Magnetverbot startet am 1.1. und China droht wegen des Chipgesetzes, hat bei Seltenen Erden aber nichts beschlossen; die Gewinnschätzung 2027 wurde auf rund ein Drittel gekürzt, ein Exportstopp brächte MP laut Trefis erst bei Marktpreisen über dem garantierten Mindestpreis Zusatzgewinn, und die Aktie liegt 16 % unter ihrer fallenden 200-Tage-Linie.",
  "teilscores": {
   "p1_trend": {
    "punkte": 5,
-   "begruendung": "Schluss 29.12.: 42,77 $ (28.12.: 42,09 $), rund +18 % in einer Woche. Über der 50-Tage-Linie (37,55 $), aber 15,1 % unter der fallenden 200-Tage-Linie (50,35 $, Steigung −4,0 %); 50-Tage-Linie unter 200-Tage-Linie (Death Cross seit Juli laut Benzinga). Laut Basisdaten kein höheres Tief: Tagestiefs 33,95 → 32,52 $ (16.12.), Wochentiefs 41,30 → 33,95 $. 3 Monate −5,9 %, 6 Monate −29,8 %, aber 30–33 Prozentpunkte stärker als der Rohstoffsektor im Dashboard. Nächster Widerstand 48,53 $ (60-Tage-Hoch), dann 50,35 $. Schwankung 68 % im Jahr über dem Jahresmittel (59 %). Etwas besser als am 27.12. (über der 50-Tage-Linie bestätigt), aber kein Trendwechsel.",
+   "begruendung": "Schluss 30.12.: 42,05 $ (29.12.: 42,77 $), leichter Rückgang mit dem Sektor. Über der 50-Tage-Linie (37,61 $), aber 16,4 % unter der fallenden 200-Tage-Linie (50,27 $, Steigung −4,0 %); 50-Tage- unter 200-Tage-Linie. Kein höheres Tief laut Basisdaten (Tagestiefs 33,95 → 35,30 → 32,52 $; Wochentiefs 41,30 → 33,95 $). 3 Monate −11 %, 6 Monate −31 %, aber 28–32 Prozentpunkte stärker als der Rohstoffsektor im Dashboard. Widerstände 42,77 $ (20-Tage-Hoch), 48,53 $, 50,27 $. Schwankung 68 % im Jahr über dem Jahresmittel (59 %). Erholung, kein Trendwechsel.",
    "quellen": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/64476679/whats-going-on-with-mp-materials-stock-on-tuesday"
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30"
    ]
   },
   "p2_bewertung": {
    "punkte": 5,
-   "begruendung": "Unverändert gegenüber der Prüfung vom 27.12., nur auf den neuen Kurs umgerechnet (eigene Näherung): rund 200 Mio. Aktien inkl. Pentagon-Vorzugsaktien und Optionsschein × 42,77 $ ≈ 8,6 Mrd. $, minus rund 0,4 Mrd. $ Nettogeld (30.9.) ≈ 8,2 Mrd. $ Unternehmenswert – rund das 17-Fache des für 2026 erwarteten Umsatzes (~470 Mio. $, frühere Prüfung). Konsens-Gewinn 2027 rund 0,28 $ je Aktie (TIKR) → rund 150-faches KGV; das Forward-KGV im Dashboard (494) zeigt nur, wie klein die Gewinnbasis ist. Der Kurs nimmt Magnethochlauf und Politik-Aufschlag vorweg.",
+   "begruendung": "Eigene Näherung: rund 200 Mio. Aktien inkl. Pentagon-Vorzugsaktien und Optionsschein (Trefis rechnet mit 178 Mio. Stammaktien) × 42,05 $ ≈ 8,4 Mrd. $, minus rund 0,4 Mrd. $ Nettogeld (1,34 Mrd. $ Cash, 0,94 Mrd. $ Schulden, 30.9.) ≈ 8,0 Mrd. $ Unternehmenswert – rund das 17-Fache des Umsatzes 2026 (~470 Mio. $, frühere Prüfung). Konsens-EPS 2027 rund 0,28–0,32 $ (TIKR, Fool 30.12.) → KGV 130–150. Trefis (30.12.): Ein Exportstopp bringt erst über 110 $/kg Zusatzgewinn – je 1 $/kg rund 4 Mio. $ vor Steuern; bei 150 $/kg rund 160 Mio. $ im Jahr, die den Kursanstieg seit 18.12. (~1,4 Mrd. $) erst in rund 9–12 Jahren verdienen würden.",
    "quellen": [
-    "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm",
-    "https://www.tikr.com/blog/mp-materials-just-dropped-14-in-a-month-as-washington-wavers-is-it-time-to-sell-or-load-up"
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+    "https://www.fool.com/investing/2026/12/30/is-mp-materials-the-best-way-to-play-americas-rare-earth-push-in-2027/",
+    "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
    ]
   },
   "p3_qualitaet_bilanz": {
    "punkte": 9,
-   "begruendung": "Unverändert (8-K Q3, nicht erneut gelesen): Umsatz Q3 147,7 Mio. $ (+176 %, davon 31,6 Mio. $ Einmalverkauf), NdPr-Absatz rund 1.020 t, bereinigtes EBITDA positiv, unter dem Strich Verlust (Dashboard: Marge −7,6 %). Geld und Anlagen 1,34 Mrd. $, Schulden 0,94 Mrd. $; Verschuldungsgrad 0,48, Current Ratio 6,75 (MarketBeat). Hohe Investitionen für die Magnetwerke; Reichweite deutlich über 12 Monate, kein K.-o. Verwässerung durch Pentagon-Vorzugsaktien/Optionsschein (Ausübung 30,03 $, im Geld) und möglichen weiteren Kapitalbedarf. Mindestpreis 110 $/kg NdPr über zehn Jahre stützt die Erlöse, solange der Marktpreis darunter liegt.",
+   "begruendung": "Q3 (8-K, Tier 1): Umsatz 147,7 Mio. $ (+176 %, davon 31,6 Mio. $ Einmalverkauf), unter dem Strich Verlust (Dashboard-Marge −7,6 %). Laut Trefis (30.12.) Januar–September: Kundenerlöse 347 Mio. $, Pentagon-Ausgleich 68 Mio. $, operativer Cashflow −8 Mio. $, Investitionen 420 Mio. $; Cash 1,34 Mrd. $ (Ende 2025: 1,83 Mrd. $), Schulden 0,94 Mrd. $ (Fool). Erzielter NdPr-Preis rund 99–100 $/kg, also unter dem Mindestpreis. Reichweite deutlich über 12 Monate, kein K.-o.; aber das große Magnetwerk (10X, 1,25 Mrd. $) startet erst Ende 2028 – weiterer Kapitalbedarf und Verwässerung (Pentagon-Optionsschein, Ausübung 30,03 $) möglich.",
    "quellen": [
     "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm",
-    "https://investors.mpmaterials.com/investor-news/news-details/2025/MP-Materials-Announces-Transformational-Public-Private-Partnership-with-the-Department-of-Defense-to-Accelerate-U-S--Rare-Earth-Magnet-Independence/default.aspx",
-    "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-shares-down-62-following-analyst-downgrade-2026-12-10/"
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+    "https://www.fool.com/investing/2026/12/30/is-mp-materials-the-best-way-to-play-americas-rare-earth-push-in-2027/"
    ]
   },
   "p4_revisionen_news": {
    "punkte": 2,
-   "begruendung": "Seit 27.12. keine Unternehmensmeldung, keine Kapitalerhöhung, kein neues Analystenurteil gefunden. Die Revisionen bleiben negativ: Gewinn je Aktie 2027 im Konsens von ~0,86 $ auf ~0,28 $ gesenkt (TIKR, Dezember), Kursziele gesenkt (DA Davidson 82 → 65 $ am 14.12., Morgan Stanley 66 → 58 $ am 10.12., Barclays 65 → 54 $). Konsensziel 67 $ bei 15 Analysten mit ‚Kaufen‘ (Benzinga 29.12.), Spanne 33–112 $ – die Ziele hinken den Gewinnschätzungen hinterher. Insider kauften im November rund 3,6 Mio. $ (u. a. Direktor 55.000 Aktien zu 36 $). Aktuelle Leerverkaufsquote nicht belegt. Der Kursanstieg der Woche beruht allein auf Politik, nicht auf neuen Firmenzahlen.",
+   "begruendung": "Revisionen negativ: EPS 2027 im Konsens von 0,86 $ auf 0,32 $ (Fool, 30.12.) bzw. 0,28 $ (TIKR) in drei Monaten gesenkt; Kursziele gesenkt (DA Davidson 82 → 65 $ am 14.12., Morgan Stanley 66 → 58 $ am 10.12., Barclays 65 → 54 $). Konsensziel 67 $ (Benzinga 29.12.) hinkt hinterher. Neu: Leerverkaufsquote laut Ortex am 29.12. 27,5 % des Streubesitzes, +2,4 Punkte in einer Woche – höchster Stand seit mindestens einem Jahr (Leerverkäufer setzen gegen die Rally). Insiderkäufe im November (~3,6 Mio. $) bleiben ein Plus. Keine Firmenmeldung, keine Kapitalerhöhung seit 27.12. gefunden.",
    "quellen": [
+    "https://www.fool.com/investing/2026/12/30/is-mp-materials-the-best-way-to-play-americas-rare-earth-push-in-2027/",
+    "https://ortex.news/articles/253520/biggest-short-interest-movers-december-29-2026-mp-materials-leads-the-builds-ppi",
     "https://www.benzinga.com/trading-ideas/movers/26/12/64476679/whats-going-on-with-mp-materials-stock-on-tuesday",
-    "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-shares-down-62-following-analyst-downgrade-2026-12-10/",
-    "https://www.tikr.com/blog/mp-materials-just-dropped-14-in-a-month-as-washington-wavers-is-it-time-to-sell-or-load-up"
+    "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-shares-down-62-following-analyst-downgrade-2026-12-10/"
    ]
   },
   "p5_makro_sektor": {
    "punkte": 5,
-   "begruendung": "Neu seit 27.12.: Trump ließ den Export Controls Modernization Act (u. a. Verbot von Blackwell-Chips für China) ohne Unterschrift Gesetz werden (angekündigt 27.12., wirksam laut TIKR 1.1.). China drohte ‚entschlossene Gegenmaßnahmen‘ an, hat aber bis 30.12. keine konkrete Maßnahme bei Seltenen Erden verkündet; Reuters berichtete zuvor, Peking erwäge Beschränkungen bis hin zum Exportverbot (Kalkine, Benzinga – unbestätigt). Dagegen: Chinas Handelsministerium bestätigte am 24.12. die Verlängerung des Handelsfriedens bis 10.7.2027 (Umsetzungsbekanntmachungen ‚zu gegebener Zeit‘); formell läuft die bisher veröffentlichte Aussetzung der Exportregeln nur bis 10.1.2027 (Benchmark, 10.11.). Pentagon-Regel DFARS ab 1.1.: Magnete mit Lieferkette aus China, Russland, Iran, Nordkorea in Rüstungsgütern verboten; Ausnahmen nur mit akzeptiertem Minderungsplan; die Industrie (AIA) erwartet ausreichende US-Kapazität erst ab 2028 – das stützt MP als fast einzigen Anbieter, aber Rüstung ist nur ein kleiner Teil der Magnetnachfrage. Dollarrisiko für Euro-Anleger.",
+   "begruendung": "Chipgesetz ab 1.1. wirksam. China drohte ‚entschlossene Gegenmaßnahmen‘ an; beschlossen sind bis 30.12. nur Exportkontrollen für bestimmte Roboter und Bauteile (ab 29.12.), Seltene Erden werden ‚erwogen‘ (Reuters-Exklusivmeldung 23.12., Seoul Economic Daily 30.12.). Gleichzeitig läuft die Aussetzung der Seltene-Erden-Regeln laut Handelsfrieden bis Juli 2027; formell endet die veröffentlichte Aussetzung am 10.1. DFARS ab 1.1.: Magnete mit Abbau, Raffination oder Trennung in China, Russland, Iran, Nordkorea in Rüstungsgütern verboten, die meisten Ausnahmen sollen enden – stützt MP, aber Rüstung ist ein kleiner Teil der Nachfrage und das große Magnetwerk kommt erst Ende 2028. Trefis: Nach drei der letzten fünf chinesischen Rohstoffbeschränkungen stand MP drei Monate später tiefer. Dollarrisiko.",
    "quellen": [
-    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
-    "https://kalkine.com/news/general-news/how-china-warned-of-resolute-countermeasures-over-the-new-us-chip-law",
-    "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
-    "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027",
-    "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
-    "https://www.benzinga.com/trading-ideas/movers/26/12/64476679/whats-going-on-with-mp-materials-stock-on-tuesday"
+    "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+    "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+    "https://thebostonreport.com/2026/12/23/pentagon-china-magnet-ban-jan-1/",
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30"
    ]
   },
   "p6_ereignisrisiko": {
    "punkte": 4,
-   "begruendung": "Prüfgrund 1.1.2027: Das DFARS-Verbot tritt planmäßig in Kraft (kein Aufschub gefunden), gleichzeitig wird das Chipgesetz wirksam. Beides ist bekannt und nach +18 % in einer Woche weitgehend eingepreist – Risiko ‚Sell the news‘. Echtes Doppelrisiko in den nächsten zwei Wochen: (a) Chinas Antwort auf das Chipgesetz (Exportbeschränkung → Kurssprung möglich), (b) ob China die am 10.1. auslaufende Aussetzung wie am 24.12. zugesagt formell bis 10.7.2027 verlängert (→ Politik-Aufschlag fällt weg). Q4-Zahlen etwa Ende Februar 2027 (nicht bestätigt), also nicht innerhalb von 5 Handelstagen.",
+   "begruendung": "Prüfgrund 1.1.2027: DFARS-Verbot und Chipgesetz treten planmäßig in Kraft (kein Aufschub gefunden) – bekannt und nach der Rally weitgehend eingepreist, ‚Sell the news‘-Risiko. Offene Doppelentscheidung in den nächsten zwei Wochen: Chinas Antwort aufs Chipgesetz (Seltene-Erden-Kontrollen → Kurssprung möglich) und die formelle Verlängerung der am 10.1. auslaufenden Aussetzung (→ Politik-Aufschlag fällt weg). Trefis hält einen Rückfall auf ~35 $ bis Ende März für plausibel; 9 von 13 früheren Zwei-Tages-Sprüngen über 16 % wurden binnen drei Monaten wieder abgegeben. Hohe Leerverkaufsquote verstärkt Bewegungen in beide Richtungen. Q4-Zahlen etwa Ende Februar (nicht bestätigt).",
    "quellen": [
-    "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
-    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
-    "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
-    "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027"
+    "https://thebostonreport.com/2026/12/23/pentagon-china-magnet-ban-jan-1/",
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+    "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act"
    ]
   },
   "p7_datenlage": {
    "punkte": 8,
-   "begruendung": "Gesetzesstatus aus drei unabhängigen Berichten (Benzinga, 24/7 Wall St., TIKR) übereinstimmend; Chinas Bestätigung des Handelsfriedens nur über Sekundärquelle mit Verweis auf China Daily; Bilanz aus Primärquelle, aber vom November. Gewinnschätzungen aus Sekundärquellen. Lücken: formelle chinesische Umsetzungsbekanntmachung, aktuelle Leerverkaufsquote, aktuelle Aktienzahl inkl. Pentagon-Anteile, Zahl der erteilten DFARS-Ausnahmen. Kein Datenwiderspruch zum Dashboard (Benzinga: 200-Tage-Linie 50,43 $, Dashboard 50,35 $).",
+   "begruendung": "Bilanz aus Primärquelle (Q3, November); Gewinnschätzungen aus zwei Sekundärquellen (TIKR, Fool) grob übereinstimmend; Leerverkaufsquote mit Datum (Ortex 29.12.); Politikstand aus mehreren unabhängigen Berichten (Reuters über CP24, Seoul Economic Daily, Boston Report). Lücken: formelle chinesische Umsetzungsbekanntmachung zur Verlängerung, aktuelle Aktienzahl inkl. Pentagon-Anteile, Zahl der DFARS-Ausnahmen, aktueller NdPr-Marktpreis. Kein Datenwiderspruch zum Dashboard.",
    "quellen": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/64476679/whats-going-on-with-mp-materials-stock-on-tuesday",
-    "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/",
-    "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
-    "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/"
+    "https://ortex.news/articles/253520/biggest-short-interest-movers-december-29-2026-mp-materials-leads-the-builds-ppi",
+    "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+    "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
    ]
   }
  },
  "ko_kriterien": [
-  "Fallendes Messer: Kurs 15,1 % unter der fallenden 200-Tage-Linie, kein höheres Tief in Tages- oder Wochenkursen, Gewinnschätzungen 2027 stark gesenkt (rund 0,86 → 0,28 $ je Aktie)."
+  "Fallendes Messer: Kurs 16,4 % unter der fallenden 200-Tage-Linie, kein höheres Tief in Tages- oder Wochenkursen, Gewinnschätzung 2027 stark gesenkt (0,86 → rund 0,30 $ je Aktie)."
  ],
  "ko_urteil": null,
- "langfrist": "MP ist die einzige große US-Kette von der Mine bis zum Magneten, mit zehn Jahren Mindestpreis von 110 $/kg und Abnahmegarantie des Pentagon für das neue Magnetwerk; ab 1.1.2027 dürfen Rüstungsgüter keine Magnete mit chinesischer Lieferkette mehr enthalten. Dieser Schutz ist politisch gemacht und schwankt mit dem Verhältnis zu China: Handelsfrieden und Ausnahmen schwächen ihn, Exportsperren stärken ihn. In fünf Jahren zählt, ob die Magnetwerke laufen und ohne Staatshilfe Geld verdienen.",
+ "langfrist": "MP ist die einzige große US-Kette von der Mine bis zum Magneten, mit zehn Jahren Mindestpreis von 110 $/kg (bis 2035), Abnahmegarantie des Pentagon für das neue Magnetwerk und einem Apple-Vertrag über 500 Mio. $; ab 1.1.2027 dürfen Rüstungsgüter keine Magnete mit chinesischer Lieferkette mehr enthalten. Das große Werk (10X, rund 10.000 t im Jahr) läuft aber erst ab Ende 2028, und der Schutz ist politisch gemacht: Handelsfrieden und Ausnahmen schwächen ihn, Exportsperren stärken ihn. In fünf Jahren zählt, ob die Magnetwerke ohne Staatshilfe Geld verdienen.",
  "pre_mortem": [
   "Der Handelsfrieden hält bis Juli 2027, China antwortet auf das Chipgesetz nur symbolisch, der Politik-Aufschlag der letzten Woche verschwindet und die Gewinnschätzungen sinken weiter",
   "Das Pentagon akzeptiert großzügig Minderungspläne, der Kongress stellt Mindestpreis oder Beteiligung infrage",
@@ -89,16 +87,16 @@
  ],
  "gegenthese": "Das Chipgesetz ist Gesetz, China hat öffentlich Gegenmaßnahmen angekündigt, und Seltene Erden sind Pekings wirksamster Hebel; MP ist der direkteste Profiteur und durch einen staatlichen Mindestpreis nach unten abgesichert. Bei Insiderkäufen um 36 $ und Konsenszielen um 67 $ kann schon eine einzige chinesische Bekanntmachung die Aktie über die 200-Tage-Linie treiben.",
  "kill_kriterien": [
-  "Schlusskurs unter 37,55 $ (50-Tage-Linie) → Erholung gescheitert; unter 32,52 $ (Tief 16.12.) → Abwärtstrend bestätigt",
-  "Positiv: Schlusskurs über 50,35 $ (200-Tage-Linie) mit höherem Wochentief und steigenden Gewinnschätzungen → Fallendes Messer aufgehoben, neu prüfen",
+  "Schlusskurs unter 37,61 $ (50-Tage-Linie) → Erholung gescheitert; unter 32,52 $ (Tief 16.12.) → Abwärtstrend bestätigt",
+  "Positiv: Schlusskurs über 50,27 $ (200-Tage-Linie) mit höherem Wochentief und steigenden Gewinnschätzungen → Fallendes Messer aufgehoben, neu prüfen",
   "Amtliche chinesische Exportbeschränkung für Seltene Erden gegen die USA oder keine formelle Verlängerung der Aussetzung bis 10.1. → neu bewerten (positiv)",
   "Neue Kapitalerhöhung oder Wandelanleihe über 10 % der Aktien → negativ"
  ],
- "bias_check": "Die Häufung von Schlagzeilen (Gesetz, China-Drohung, Taiwan-Warnung, Pentagon-Verbot) erzeugt Kaufdruck; ich habe deshalb geprüft, was tatsächlich beschlossen ist (Gesetz und DFARS: ja; chinesische Maßnahme: nein; Handelsfrieden: von China bestätigt). Recency-Gefahr: +18 % in einer Woche. Gegen Ankern an meinem ‚Widersprochen‘: P1 und P5 leicht angehoben, weil Kurs über der 50-Tage-Linie hält und das Gesetz wirklich gilt.",
+ "bias_check": "Viele Schlagzeilen (Gesetz, China-Drohung, Pentagon-Verbot) erzeugen Kaufdruck; ich habe geprüft, was beschlossen ist (Gesetz und DFARS ja, chinesische Seltene-Erden-Maßnahme nein). Die Trefis-Rechnung (Exportstopp lohnt erst über 110 $/kg) wirkt gegen die Story. Gegen Ankern an meinem ‚Widersprochen‘: Insiderkäufe, Mindestpreis und relative Stärke gehen weiter positiv ein; die steigende Leerverkaufsquote kann auch Treibstoff für einen Squeeze sein und geht daher nicht negativ in den Score ein, nur als Hinweis.",
  "naechstes_ereignis": {
-  "datum": "2027-01-01",
+  "datum": "2027-01-10",
   "typ": "Politik",
-  "titel": "Pentagon-Magnetverbot (DFARS) und Chip-Exportgesetz werden wirksam; bis 10.1.2027 formelle Entscheidung Chinas über die Verlängerung der Aussetzung seiner Exportregeln (am 24.12. bis 10.7.2027 zugesagt)",
+  "titel": "Formelles Ende der veröffentlichten Aussetzung chinesischer Seltene-Erden-Exportregeln (laut Handelsfrieden bis 10.7.2027 zugesagt); zuvor 1.1.2027: Pentagon-Magnetverbot (DFARS) und Chip-Exportgesetz wirksam",
   "binaer": false,
   "schaetzung": false
  },
@@ -113,9 +111,9 @@
     "nettoverschuldung": "Nettoschulden 0,3 Mrd. $",
     "verwaesserung": "215 Mio. Aktien (+7,5 % ggü. ~200 Mio. inkl. Pentagon; neue Aktien für Magnetwerke)",
     "rechnung": "0,50 × 7,0 = 3,50 − 0,30 = 3,20 Mrd. $ / 215 Mio. ≈ 14,90 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
-   "ausloeser": "Politik-Aufschlag verschwindet, Magnethochlauf scheitert, Kapitalerhöhung zu tiefen Kursen.",
+   "ausloeser": "Politik-Aufschlag verschwindet, Magnethochlauf verzögert sich, Kapitalerhöhung zu tiefen Kursen.",
    "schaetzung": true
   },
   {
@@ -128,7 +126,7 @@
     "nettoverschuldung": "Nettoschulden 0,2 Mrd. $",
     "verwaesserung": "205 Mio. Aktien (+2,5 %)",
     "rechnung": "0,60 × 8,5 = 5,10 − 0,20 = 4,90 Mrd. $ / 205 Mio. ≈ 23,90 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
    "ausloeser": "Handelsfrieden hält, China antwortet nur symbolisch, Schätzungen sinken weiter.",
    "schaetzung": true
@@ -143,7 +141,7 @@
     "nettoverschuldung": "Netto ~0",
     "verwaesserung": "200 Mio. Aktien, keine weitere über Pentagon-Anteile hinaus",
     "rechnung": "0,74 × 10,0 = 7,40 ± 0 = 7,40 Mrd. $ / 200 Mio. = 37,00 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
    "ausloeser": "Magnethochlauf planmäßig, aber Gewinn 2027 klein; Politik-Aufschlag schrumpft teilweise.",
    "schaetzung": true
@@ -158,7 +156,7 @@
     "nettoverschuldung": "Nettogeld 0,1 Mrd. $",
     "verwaesserung": "198 Mio. Aktien, keine",
     "rechnung": "0,92 × 13,0 = 11,96 + 0,10 = 12,06 Mrd. $ / 198 Mio. ≈ 60,90 $",
-    "eurusd": 1.0638
+    "eurusd": 1.0598
    },
    "ausloeser": "China beschränkt Exporte, Magnetumsätze steigen sichtbar, Schätzungen drehen nach oben.",
    "schaetzung": true
@@ -180,54 +178,6 @@
    "eingepreist": "ja",
    "kernaussage": "MP stieg am 29.12. um gut 3 % auf rund 43,50 $, weil das Chip-Exportgesetz ohne Trumps Unterschrift Gesetz wurde; Konsensziel 67 $ bei 15 Analysten, DA Davidson senkte am 14.12. auf 65 $.",
    "gegenargument": "Kursbewegung eines Tages, keine eigene Recherche; eine konkrete chinesische Maßnahme gibt es nicht."
-  },
-  {
-   "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/",
-   "titel": "24/7 Wall St.: USA Rare Earth up 43% in a week on China export fears (29.12.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Trump kündigte am 27.12. an, das Gesetz ohne Unterschrift wirksam werden zu lassen; China hat Vergeltung angedroht, aber keine Beschränkung verkündet; MP +20 % in einer Woche.",
-   "gegenargument": "Fasst vor allem fremde Meldungen zusammen; Kursanstieg ist reine Erwartung."
-  },
-  {
-   "url": "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it",
-   "titel": "TIKR: USA Rare Earth up 33% in a week – would a Chinese export ban really be that good? (29.12.2026)",
-   "quelle_tier": 3,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 6,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Gesetz wirksam ab 1.1.; ein chinesisches Exportverbot hülfe zuerst MP, weil MP schon NdPr in Menge verkauft (Q3 rund 1.020 t).",
-   "gegenargument": "Ein Exportverbot ist nur eine Möglichkeit; der Handelsfrieden bis Juli 2027 spricht dagegen."
-  },
-  {
-   "url": "https://kalkine.com/news/general-news/how-china-warned-of-resolute-countermeasures-over-the-new-us-chip-law",
-   "titel": "Kalkine: How China warned of 'resolute countermeasures' over the new US chip law (29.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "bericht_unbestaetigt",
-   "qualitaet_punkte": 4,
-   "konfidenz": "D",
-   "relevanz": "mittel",
-   "eingepreist": "teilweise",
-   "kernaussage": "Chinas Außenamtssprecherin kündigte entschlossene Gegenmaßnahmen ohne Details an; die veröffentlichte Aussetzung der erweiterten Exportregeln endet am 10.1.",
-   "gegenargument": "Werbefinanzierte Seite; Drohungen ohne Details sind in diesem Konflikt üblich und wurden oft nicht umgesetzt. Nur Warnsignal."
-  },
-  {
-   "url": "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
-   "titel": "The Oregon Group: US and China extend trade truce to July 10, 2027 (Dezember 2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "hoch",
-   "eingepreist": "ja",
-   "kernaussage": "Chinas Handelsministerium bestätigte am 24.12. die Verlängerung des Handelsfriedens bis 10.7.2027, die schärfsten Exportregeln bleiben ausgesetzt; Umsetzungsbekanntmachungen folgen.",
-   "gegenargument": "Bergbau-Marketingseite, verweist auf China Daily; die formelle Bekanntmachung habe ich nicht gesehen – sie kann sich verzögern oder durch Vergeltung fürs Chipgesetz überholt werden."
   },
   {
    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
@@ -252,30 +202,6 @@
    "eingepreist": "ja",
    "kernaussage": "Chinas Handelsministerium verlängerte am 9.11. die Aussetzung der Exportregeln vom Oktober 2025 bis 10.1.2027.",
    "gegenargument": "Älter als der Handelsfrieden vom 24.12.; entscheidend ist jetzt die formelle Verlängerung bis Juli."
-  },
-  {
-   "url": "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
-   "titel": "The Vanguard USA: Defense firms warn of Jan. 1 rare-earth magnet ban shortfall (aktualisiert 23.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "fakt",
-   "qualitaet_punkte": 5,
-   "konfidenz": "C",
-   "relevanz": "mittel",
-   "eingepreist": "ja",
-   "kernaussage": "Ab 1.1.2027 verbietet DFARS Magnete mit Lieferkette aus China u. a. in Rüstungsgütern; Ausnahmen nur mit akzeptiertem Minderungsplan; der Branchenverband AIA erwartet ausreichende US-Kapazität erst ab 2028.",
-   "gegenargument": "Autor unter Pseudonym; stützt sich aber auf den AIA-Bericht und den Regeltext. Rüstung ist nur ein kleiner Teil der Magnetnachfrage."
-  },
-  {
-   "url": "https://www.tekedia.com/rare-earth-stocks-rally-as-us-china-chip-restrictions-revive-fears-over-chinas-grip-on-critical-magnet-supplies/",
-   "titel": "Tekedia: Rare-earth stocks rally as US-China chip restrictions revive fears (29.12.2026)",
-   "quelle_tier": 4,
-   "aussage_typ": "meinung_spekulation",
-   "qualitaet_punkte": 4,
-   "konfidenz": "D",
-   "relevanz": "gering",
-   "eingepreist": "ja",
-   "kernaussage": "Am 28.12. stiegen USAR um 13 %, Critical Metals um 19 %, MP nur um 1,3 %; laut Reuters warten US-Firmen auf neue chinesische Magnet-Exportlizenzen.",
-   "gegenargument": "Kein eigener Erkenntnisgewinn; nur Bestätigung der Kursbewegung."
   },
   {
    "url": "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-shares-down-62-following-analyst-downgrade-2026-12-10/",
@@ -326,27 +252,87 @@
    "gegenargument": "Politische Zusage; Kongress und künftige Regierungen können sie infrage stellen."
   },
   {
-   "url": "https://www.tipranks.com/news/the-fly/mp-materials-downgraded-to-equal-weight-from-overweight-at-morgan-stanley",
-   "titel": "TipRanks/The Fly: MP downgraded to Equal Weight at Morgan Stanley (vermutlich 13.3.2024)",
+   "url": "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+   "titel": "Trefis: MP Materials up $8 on China's threat – what would a rare earth ban really pay? (30.12.2026)",
    "quelle_tier": 3,
-   "aussage_typ": "analystenmeinung",
-   "qualitaet_punkte": 2,
-   "konfidenz": "E",
-   "relevanz": "gering",
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Ein chinesischer Exportstopp bringt MP erst bei NdPr-Preisen über 110 $/kg Zusatzgewinn (rund 4 Mio. $ je 1 $/kg); der Kursgewinn seit 18.12. entspräche bei 150 $/kg rund 9–12 Jahresgewinnen; Rückfall auf ~35 $ plausibel.",
+   "gegenargument": "Richtet sich der Pentagon-Referenzpreis nach Preisen in China, könnte MP mehr verdienen; Preisspitzen bei Exportstopps können extrem ausfallen."
+  },
+  {
+   "url": "https://ortex.news/articles/253520/biggest-short-interest-movers-december-29-2026-mp-materials-leads-the-builds-ppi",
+   "titel": "Ortex: Biggest short-interest movers, 29.12.2026 – MP leads the builds",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Leerverkaufsquote MP 27,5 % des Streubesitzes (29.12.), +2,4 Punkte in einer Woche, höchster Stand seit mindestens einem Jahr; 3,0 Tage Deckung.",
+   "gegenargument": "Ortex schätzt aus Leihedaten, keine offizielle Börsenmeldung; hohe Quote kann auch einen Squeeze befeuern."
+  },
+  {
+   "url": "https://www.fool.com/investing/2026/12/30/is-mp-materials-the-best-way-to-play-americas-rare-earth-push-in-2027/",
+   "titel": "Motley Fool: Is MP Materials the best way to play America's rare-earth push in 2027? (30.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
    "eingepreist": "ja",
-   "kernaussage": "Alte Herabstufung aus 2024, tauchte in der Negativ-Suche auf.",
-   "gegenargument": "Veraltet, ohne Bedeutung für heute; nicht ins Urteil eingegangen."
+   "kernaussage": "EPS-Schätzung 2027 von 0,86 auf 0,32 $ gesenkt; Cash 1,34 Mrd. $ (Ende 2025: 1,83); 10X-Magnetwerk (1,25 Mrd. $) startet Ende 2028; erzielter Preis ~100 $/kg.",
+   "gegenargument": "Werbefinanzierte Seite; Fakten decken sich aber mit 8-K und TIKR."
+  },
+  {
+   "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+   "titel": "Seoul Economic Daily: China weighs rare earths, robots, law to counter U.S. chip act (30.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "China hat ab 29.12. nur Exportkontrollen für Roboter-Bauteile verhängt; Seltene Erden werden erwogen; deren Aussetzung läuft im Handelsfrieden bis Juli.",
+   "gegenargument": "Erwägungen sind keine Entscheidung; geht nicht positiv ein."
+  },
+  {
+   "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "titel": "CP24/Reuters: China weighs broader rare earth export curbs, sources say (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Laut Insidern erwägt Peking breitere Exportbeschränkungen bis hin zum Verbot.",
+   "gegenargument": "‚Laut Insidern‘; am 24.12. bestätigte China den Handelsfrieden bis Juli."
+  },
+  {
+   "url": "https://thebostonreport.com/2026/12/23/pentagon-china-magnet-ban-jan-1/",
+   "titel": "The Boston Report: Pentagon's China magnet ban starts Jan. 1 (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "DFARS ab 1.1. erfasst auch Abbau, Raffination und Trennung; die meisten Ausnahmen sollen enden; MPs großes Magnetwerk startet Ende 2028.",
+   "gegenargument": "Stützt sich auf eine Beratungsfirmen-Zusammenfassung; Rüstung ist nur ein kleiner Teil der Nachfrage."
   }
  ],
  "negativ_suche": [
-  "MP Materials downgrade OR \"price target\" OR offering OR convertible OR \"short interest\" late December 2026 – keine neue Kapitalerhöhung, keine Klage; nur bekannte Zielsenkungen (Morgan Stanley 10.12., DA Davidson 14.12.); Treffer zu Wandelanleihe und Morgan-Stanley-Herabstufung sind aus 2024",
-  "China commerce ministry response Export Controls Modernization Act law rare earth December 30 2026 – nur angedrohte Gegenmaßnahmen, keine konkrete Exportbeschränkung",
-  "MOFCOM announcement suspension rare earth export controls extended July 10 2027 – Zusage vom 24.12., formelle Bekanntmachung nicht gefunden",
-  "Pentagon DFARS rare earth magnet ban January 1 2027 waivers contractors latest – Industrie warnt vor Engpässen, Ausnahmen nur mit Minderungsplan"
+  "MP Materials short interest OR downgrade OR offering OR lawsuit December 2026 – keine Kapitalerhöhung, keine Klage; Zielsenkungen 10.–14.12. bekannt; neu: Leerverkaufsquote 27,5 % (Ortex 29.12.), Jahreshoch",
+  "China rare earth export response chip law countermeasures December 31 2026 MOFCOM – nur Roboter-Exportkontrollen beschlossen, Seltene Erden erwogen",
+  "Pentagon DFARS magnet ban January 1 2027 waiver delay – kein Aufschub",
+  "MP Materials stock December 30 2026 China rare earth – Trefis: Exportstopp lohnt erst über 110 $/kg"
  ],
  "tipp_pruefung": {
   "these_status": "bestaetigt",
-  "kommentar": "Die Fakten stimmen: Pentagon ist Großaktionär, Mindestpreis 110 $/kg über zehn Jahre, das DFARS-Verbot greift am 1.1.2027 (kein Aufschub gefunden), Ausnahmen nur mit Minderungsplan. Der Risiko-Teil stimmt ebenfalls. Neu seit dem Tipp: Das Chipgesetz ist ohne Trumps Unterschrift Gesetz, China droht ohne Konkretes, hat aber am 24.12. den Handelsfrieden bis 10.7.2027 bestätigt. Als Beschreibung bestätigt, als Kaufgrund nicht: Der Politik-Effekt ist nach +18 % in einer Woche eingepreist, die Gewinnschätzungen fallen."
+  "kommentar": "Die Fakten der These sind über Tier-1- und mehrere unabhängige Quellen belegt: Pentagon ist Großaktionär, Mindestpreis 110 $/kg bis 2035, Kurs 35,11 $ (18.12.) → 42,77 $ (29.12.), DFARS-Verbot ab 1.1.2027 ohne Aufschub. Auch der Risiko-Teil stimmt: kein chinesischer Exportstopp bis 30.12., Handelsfrieden bis 10.7.2027, und Trefis (Tipp-Quelle 2, heute gelesen) rechnet vor, dass ein Stopp erst über 110 $/kg Zusatzgewinn bringt. Als Beschreibung bestätigt, als Kaufgrund nicht: Gewinnschätzungen fallen, Leerverkäufer bauen Positionen auf."
  },
- "selbstkritik": "Umsatz 2027 und Multiplikatoren sind eigene Schätzungen; Bilanz und Gewinnschätzungen nicht erneut aus Primärquellen gelesen. Die chinesische Bestätigung des Handelsfriedens kenne ich nur aus Sekundärquellen. Das Urteil hängt am Fallenden-Messer-Kriterium; bricht MP über 48,50 $ mit höherem Tief, kann es schnell kippen. Szenarien gegenüber 27.12. nur leicht verschoben (Base 37 statt 35 $, Bull 19 statt 16 %), weil das Gesetz in Kraft ist, Chinas Reaktion aber offen."
+ "selbstkritik": "Umsatz 2027 und Multiplikatoren sind eigene Schätzungen; Szenarien seit 29.12. unverändert (nur EUR/USD), weil der 30.12. nur Kursrauschen brachte. Die Trefis-Rechnung zum Mindestpreis habe ich nicht im Vertragstext geprüft. Das Urteil hängt am Fallenden-Messer-Kriterium; ein Ausbruch über 48,53 $ mit höherem Tief würde es schnell kippen. Die Leerverkaufsquote ist ein Schätzwert (Ortex)."
 }
