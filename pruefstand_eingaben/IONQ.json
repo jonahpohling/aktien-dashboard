@@ -1,0 +1,303 @@
+{
+ "symbol": "IONQ",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Die Aufnahme in den S&P MidCap 400 ist seit dem 29.12. im Kurs, die Pflichtkäufe der Indexfonds sind mit dem Jahresschluss vorbei – IonQ macht weiter hohe operative Verluste, wächst vor allem durch Zukäufe und liegt rund 19 % unter der fallenden 200-Tage-Linie.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 5,
+   "begruendung": "Schluss 31.12.: 32,49 $ (30.12.: 33,92 $, also −4,2 % am letzten Handelstag vor der Indexaufnahme). 19,4 % unter der fallenden 200-Tage-Linie (40,31 $, Steigung −2,0 %), aber über der 50-Tage-Linie (29,90 $). Tagestiefs steigen (20,72 → 28,40 → 29,57 $), Wochentiefs nicht. 3 Monate −26 %, 6 Monate −44 %, 44 Prozentpunkte schwächer als der Sektor im Dashboard. Schwankung 112 % im Jahr, über dem eigenen Mittel (99 %). Kein fallendes Messer (höhere Tagestiefs), aber keine Trendwende; Widerstand 36,72 $ und 38,37 $.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 6,
+   "begruendung": "Rund 468 Mio. Aktien (464,96 Mio. am 18.12. laut SEC-Prospekt plus 3,45 Mio. Privatplatzierung) × 32,49 $ ≈ 15,2 Mrd. $ Börsenwert, minus rund 3,5 Mrd. $ Liquidität (pro forma ~3,7 Mrd. $ nach der Kapitalerhöhung laut Kalkine, abzüglich Verbrauch; Schätzung) ≈ 11,7 Mrd. $ Unternehmenswert – etwa das 13-Fache des Konsensumsatzes 2027 von 875 Mio. $ (TIKR, 14.12.). Ein großer Teil des Umsatzes ist margenschwache Chipfertigung (SkyWater). Das KGV von 46 beruht auf einem Buchgewinn aus Optionsscheinen (896 Mio. $) und ist nicht aussagekräftig.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526506084/ionq-20261222.htm",
+    "https://www.tikr.com/blog/bank-of-america-cut-its-ionq-target-to-42-from-50-it-still-sees-45-upside",
+    "https://kalkine.ca/news/technology/what-has-ionq-nyseionq-climbing-474-in-the-closing-days-of-2026"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 8,
+   "begruendung": "Q3 2026: Umsatz 173,8 Mio. $ (+336 %, überwiegend zugekauft), operativer Verlust 433 Mio. $, bereinigter EBITDA-Verlust 134 Mio. $ (Vorjahr 49 Mio. $) – der Verlust wächst also. Liquidität nach der 2-Mrd.-$-Kapitalerhöhung vom Oktober reicht mehrere Jahre (kein K.-o.). Verwässerung läuft: 2-Mrd.-$-Platzierung im Oktober, Elisity-Kauf in Aktien (~1,15 Mrd. $), 3,45 Mio. Aktien privat am 21.12., dazu Optionsscheine. Offene Aufträge (RPO) 1,2 Mrd. $ laut Firma.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526506084/ionq-20261222.htm",
+    "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 4,
+   "begruendung": "Umsatzschätzungen steigen (Konsens 2027 von 814 auf 875 Mio. $ seit Ende September, BofA 950 Mio. $), Kursziele fallen aber: BofA am 14.12. von 50 auf 42 $, Durchschnittsziel laut TIKR 54 $ (vor einem Jahr 72 $); MarketBeat nennt 59,50 $ (11 Kaufen, 3 Halten). Leerverkaufte Aktien am 15.12. 54,8 Mio. (Vorperiode 59,2 Mio.), 1,5 Tage zum Eindecken – die frühere Angabe von 30,2 Mio. war falsch. Insider: nur kleiner Verkauf eines Direktors (2.406 Aktien, 10.12.). Neue Firmenmeldungen seit 29.12.: keine gefunden. Insgesamt ‚gemischt‘.",
+   "quellen": [
+    "https://www.tikr.com/blog/bank-of-america-cut-its-ionq-target-to-42-from-50-it-still-sees-45-upside",
+    "https://www.marketbeat.com/instant-alerts/consensus-ionq-inc-nyse-ionq-stock-now-rated-moderate-buy-by-sell-side-analysts-2026-12-29/",
+    "https://equibles.com/stocks/ionq/shortinterest"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Quantenwerte laufen gemeinsam nach Schlagzeilen (18.12. alle hoch, 23.12. alle runter); die Verschlüsselungs-Warnungen sind von Anfang Dezember und eingepreist. Das US-Chip-Exportgesetz belastete am 22.–28.12. Tech-Werte. Lange Duration, daher zinsempfindlich – Berichte über mögliche weitere Zinserhöhungen sind Gegenwind. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0544).",
+   "quellen": [
+    "https://kalkine.ca/news/technology/what-has-ionq-nyseionq-climbing-474-in-the-closing-days-of-2026",
+    "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Prüfgrund beantwortet: Die Aufnahme gilt ab Handelsbeginn 4.1.; Indexfonds mussten bis zum Schlusskurs des letzten Handelstags davor kaufen – das war der 31.12. (1.1. Feiertag, 2./3.1. Wochenende). Der Sprung kam am 29.12. (Schluss 32,05 $, intraday bis +14 %), am 31.12. fiel die Aktie schon 4,2 %. Ab dem 4.1. fehlt dieser Pflichtkäufer; eine Gegenbewegung ist häufig, für IonQ aber nicht belegt. Nächster harter Termin: Q4-Zahlen um den 24.2.2027 (Schätzung von Kalkine, nicht angekündigt).",
+   "quellen": [
+    "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+    "https://finviz.com/news/436804/ionq-stock-surges-on-sp-midcap-400-inclusion",
+    "https://kalkine.ca/news/technology/what-has-ionq-nyseionq-climbing-474-in-the-closing-days-of-2026"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "begruendung": "Indexaufnahme (S&P-Meldung, Tier 1), Aktienzahl und Privatplatzierung (SEC, Tier 1), Leerverkaufsquote mit Stichtag 15.12. (Datenportal), Konsens und Kursziele (TIKR, MarketBeat, Tier 3). Lücken: aktueller Kassenstand nach Elisity, Zweck der Privatplatzierung vom 21.12., Termin der Q4-Zahlen. Die Tipp-Quellen (GuruFocus, Motley Fool) konnte ich nicht abrufen.",
+   "quellen": [
+    "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+    "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526506084/ionq-20261222.htm",
+    "https://equibles.com/stocks/ionq/shortinterest"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "IonQ ist mit Ionenfallen-Rechnern technisch einer der führenden Anbieter und hat offene Aufträge über 1,2 Mrd. $, hat sich aber per Zukauf (SkyWater, Elisity) zu einem Mischkonzern aus Quanten, Chipfertigung und Sicherheitssoftware umgebaut. Ob Quantenrechner bis 2030 wirtschaftlich relevant werden, ist offen; IBM, Google und Quantinuum sind starke Konkurrenten. Die laufende Ausgabe neuer Aktien verwässert Altaktionäre dauerhaft; die Indexaufnahme verbessert nur die Handelbarkeit.",
+ "pre_mortem": [
+  "Nach dem 4.1. fehlen die Indexkäufer, die Quanten-Stimmung kippt, der Kurs fällt unter 28,40 $ und später Richtung 20 $",
+  "Q4-Umsatz verfehlt den Ausblick (505–515 Mio. $), das Wachstum ohne Zukäufe erweist sich als gering",
+  "Weitere Zukäufe und Privatplatzierungen in Aktien verwässern die Altaktionäre"
+ ],
+ "bull_bedingungen": [
+  "Q4 erfüllt den Ausblick, Umsatz 2027 über 950 Mio. $",
+  "Deutlich sinkende operative Verluste",
+  "Keine neue Verwässerung über 2 % im Jahr",
+  "Erneute Quanten-Euphorie"
+ ],
+ "gegenthese": "Mit rund 3,5 Mrd. $ Liquidität, steigenden Umsatzschätzungen und 1,2 Mrd. $ offenen Aufträgen ist IonQ der solideste reine Quantenwert; die Indexaufnahme erweitert dauerhaft den Kreis institutioneller Käufer. Leerverkäufer reduzieren ihre Positionen, und das Analystenziel (54–60 $) liegt weit über dem Kurs.",
+ "kill_kriterien": [
+  "Schlusskurs über 40,30 $ (200-Tage-Linie) mit höherem Wochentief → Neubewertung",
+  "Schlusskurs unter 28,40 $ (Tief 14.12.) → Erholung gescheitert; unter 20,28 $ (52-Wochen-Tief)",
+  "Neue Kapitalerhöhung oder Zukauf in Aktien über 5 % der Aktien",
+  "Q4-Umsatz unter 186 Mio. $"
+ ],
+ "bias_check": "Eine Indexaufnahme klingt nach Qualitätssiegel; sie folgt aber mechanisch dem Börsenwert, und die Pflichtkäufe sind seit dem 31.12. erledigt. Den Sprung vom 29.12. werte ich nicht als Trendwende. Gegenrichtung: Nach einem Jahr mit −28 % und fallenden Leerverkaufsquoten kann die Stimmung zu schlecht sein.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-24",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4-Zahlen (geschätzt)",
+  "binaer": false,
+  "quelle": "https://kalkine.ca/news/technology/what-has-ionq-nyseionq-climbing-474-in-the-closing-days-of-2026"
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 10,
+   "kursziel": 7.69,
+   "annahmen": {
+    "umsatz": "0,60 Mrd. $ (2027)",
+    "marge": "operativer Verlust bleibt über 1 Mrd. $ im Jahr",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 3",
+    "nettoverschuldung": "Netto-Liquidität ~2,2 Mrd. $ (hoher Verbrauch, Zukäufe)",
+    "verwaesserung": "Aktien ~520 Mio. (+11 % gegenüber ~468 Mio.)",
+    "rechnung": "0,60 × 3 = 1,80 + 2,2 = 4,0 Mrd. $ / 520 Mio. ≈ 7,69 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Quanten-Hype bricht ein, Verluste bleiben hoch, weitere Verwässerung zu tiefen Kursen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 17.05,
+   "annahmen": {
+    "umsatz": "0,75 Mrd. $ (2027, unter Konsens 0,875)",
+    "marge": "bereinigter EBITDA-Verlust ~0,5 Mrd. $",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 7",
+    "nettoverschuldung": "Netto-Liquidität ~2,9 Mrd. $",
+    "verwaesserung": "Aktien ~478 Mio. (+2 %)",
+    "rechnung": "0,75 × 7 = 5,25 + 2,9 = 8,15 Mrd. $ / 478 Mio. ≈ 17,05 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Umsatz unter Konsens, Index-Effekt verpufft, Bewertung sinkt Richtung Hardware-Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 38,
+   "kursziel": 30.25,
+   "annahmen": {
+    "umsatz": "0,875 Mrd. $ (2027, Konsens laut TIKR 14.12.)",
+    "marge": "bereinigter EBITDA-Verlust ~0,4 Mrd. $",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 13 (heute ~13,4)",
+    "nettoverschuldung": "Netto-Liquidität ~3,0 Mrd. $",
+    "verwaesserung": "Aktien ~475 Mio. (+1,5 %)",
+    "rechnung": "0,875 × 13 = 11,4 + 3,0 = 14,4 Mrd. $ / 475 Mio. ≈ 30,25 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Konsens wird erreicht, Bewertung etwa wie heute, etwas Verwässerung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 63.8,
+   "annahmen": {
+    "umsatz": "1,0 Mrd. $ (2027)",
+    "marge": "Verluste sinken deutlich",
+    "eps": "negativ",
+    "multiple": "EV/Umsatz 27",
+    "nettoverschuldung": "Netto-Liquidität ~3,0 Mrd. $",
+    "verwaesserung": "Aktien ~470 Mio.",
+    "rechnung": "1,0 × 27 = 27,0 + 3,0 = 30,0 Mrd. $ / 470 Mio. ≈ 63,80 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Technische Durchbrüche, große Regierungs- und Bankaufträge, neue Quanten-Euphorie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (NYSE); in Deutschland über Tradegate/L&S handelbar, Spread bei diesem liquiden Wert meist gering (nicht einzeln geprüft) – Order bevorzugt zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+   "titel": "S&P Dow Jones Indices: IonQ to join S&P MidCap 400 (28.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "IonQ ersetzt vor Börsenbeginn am 4.1.2027 Equitable Holdings im S&P MidCap 400, weil Equitable übernommen wird.",
+   "gegenargument": "Indexaufnahmen erzeugen einmalige, vorweggenommene Käufe; am Unternehmenswert ändert sich nichts."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526506084/ionq-20261222.htm",
+   "titel": "IonQ Form 424B7: Weiterverkauf von 3.450.179 Aktien (22.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ein ungenannter Aktionär darf 3,45 Mio. privat ausgegebene Aktien verkaufen; 464,96 Mio. Aktien ausstehend am 18.12.",
+   "gegenargument": "0,7 % aller Aktien – mengenmäßig gering."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
+   "titel": "IonQ: Ergebnis Q3 2026 (8-K-Anlage)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 173,8 Mio. $ (+336 %), operativer Verlust 433 Mio. $, Jahresausblick 505–515 Mio. $.",
+   "gegenargument": "Zwei Monate alt; Wachstum überwiegend durch Zukäufe."
+  },
+  {
+   "url": "https://finviz.com/news/436804/ionq-stock-surges-on-sp-midcap-400-inclusion",
+   "titel": "Schaeffer's/Finviz: IonQ stock surges on S&P MidCap 400 inclusion (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Intraday +14 % auf 33,71 $; 54,8 Mio. Aktien leerverkauft (11,9 % des Streubesitzes), rund zwei Tage zum Eindecken.",
+   "gegenargument": "Der Tagesgewinn schrumpfte bis Schluss auf rund 8 %; Leerverkaufsdaten ohne Stichtag."
+  },
+  {
+   "url": "https://equibles.com/stocks/ionq/shortinterest",
+   "titel": "Equibles: IONQ Short Interest (Stichtag 15.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "54,82 Mio. Aktien leerverkauft am 15.12. (30.11.: 59,25 Mio.), 1,5 Tage zum Eindecken.",
+   "gegenargument": "Rückgang kann schlicht Gewinnmitnahme der Leerverkäufer nach dem Novembertief sein."
+  },
+  {
+   "url": "https://www.tikr.com/blog/bank-of-america-cut-its-ionq-target-to-42-from-50-it-still-sees-45-upside",
+   "titel": "TIKR: Bank of America cut its IonQ target to $42 from $50 (14.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "BofA senkt Ziel auf 42 $ (Kaufen); Konsensumsatz 2027 875 Mio. $ (Ende Sept. 814 Mio. $), Durchschnittsziel 54 $ nach 72 $ vor einem Jahr.",
+   "gegenargument": "Steigende Umsatzschätzungen stammen vor allem aus Zukäufen, nicht aus organischem Wachstum."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/consensus-ionq-inc-nyse-ionq-stock-now-rated-moderate-buy-by-sell-side-analysts-2026-12-29/",
+   "titel": "MarketBeat: IonQ Konsens ‚Moderate Buy‘ (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "11 Kaufen, 3 Halten, Ø-Ziel 59,50 $; Direktor verkaufte am 10.12. 2.406 Aktien.",
+   "gegenargument": "Automatisch erzeugt, enthält teils veraltete Ziele (z. B. BofA 50 $ statt 42 $)."
+  },
+  {
+   "url": "https://kalkine.ca/news/technology/what-has-ionq-nyseionq-climbing-474-in-the-closing-days-of-2026",
+   "titel": "Kalkine: What has IonQ climbing 4.74% in the closing days of 2026 (30.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Anstieg vor allem Branchenstimmung; Q3-Kennzahlen, pro forma ~3,7 Mrd. $ Liquidität, Elisity-Kauf ~1,15 Mrd. $ in Aktien, nächste Zahlen geschätzt 24.2.2027.",
+   "gegenargument": "Werbefinanziertes Portal; die Zahlen decken sich aber mit Firmenangaben."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/",
+   "titel": "24/7 Wall St.: What IonQ joining the S&P MidCap 400 means for the stock (30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Indexkäufe sind einmalig und enden mit dem Stichtag; bereinigter EBITDA-Verlust stieg auf 134 Mio. $, GAAP-Gewinn nur durch Optionsschein-Buchgewinn.",
+   "gegenargument": "Aufnahme kann langfristig mehr institutionelle Anleger anziehen."
+  },
+  {
+   "url": "https://finance.yahoo.com/news/ionq-stock-falls-2-5-162257975.html",
+   "titel": "Yahoo Finance: IonQ stock falls on short-seller report and legal probe (15.02.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Wolfpack Research warf IonQ im Februar 2026 fragwürdige Umsatz- und Auftragsdarstellung vor; eine Kanzlei prüfte Klagen.",
+   "gegenargument": "Zehn Monate alt, von IonQ bestritten, seither keine Behördenmaßnahme bekannt; nur Warnsignal."
+  }
+ ],
+ "negativ_suche": [
+  "IonQ downgrade OR \"short seller\" OR lawsuit OR dilution December 2026 (01.01.2027): nur Wolfpack-Bericht und Kanzlei-Prüfung vom Februar 2026, nichts Neues",
+  "IonQ shares fall December 31 2026 quantum stocks (01.01.2027): −4,2 % am 31.12., keine Firmenmeldung; Rückgänge 22.–28.12. wegen Weiterverkauf und Chip-Exportgesetz",
+  "IonQ price target analyst December 2026 Form 4 insider sale (01.01.2027): BofA senkt Ziel 14.12. von 50 auf 42 $, nur kleiner Direktorenverkauf",
+  "IonQ short interest December 15 2026 (01.01.2027): 54,8 Mio. Aktien, leicht gesunken"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten stimmen: Aufnahme in den S&P MidCap 400 vor Handelsbeginn am 4.1.2027 (S&P-Meldung, Tier 1), Kurssprung am 29.12. (intraday bis +14 %, Schluss +8,4 % auf 32,05 $), Q3-Umsatz +336 % auf 173,8 Mio. $, 3,45 Mio. Aktien zum Weiterverkauf (SEC). Als Kaufgrund taugt die These nicht: Die Pflichtkäufe der Indexfonds fielen auf den Schlusskurs vom 31.12. und sind vorbei (an dem Tag −4,2 %); die Verschlüsselungs-Warnungen sind von Anfang Dezember und eingepreist; das Wachstum ist überwiegend zugekauft. Die Tipp-Quellen (GuruFocus, Motley Fool) konnte ich nicht abrufen."
+ },
+ "selbstkritik": "Kassenstand (~3,5 Mrd. $) und Netto-Liquidität in den Szenarien sind geschätzt; der Zweck der Privatplatzierung vom 21.12. ist unbekannt. Ob nach dem 4.1. eine Gegenbewegung kommt, ist eine Erfahrungsregel ohne IonQ-Beleg. Die Kalibrierung (x ≈ 0,94) liegt am unteren Rand."
+}

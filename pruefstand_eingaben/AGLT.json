@@ -1,0 +1,305 @@
+{
+ "symbol": "AGLT",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Agility hat praktisch keinen Umsatz, ist mit rund 4 Mrd. $ (inklusive Mitarbeiteroptionen) sehr teuer, und direkt nach der CES-Vorführung am 6.1. dürfen Altaktionäre voraussichtlich ab 8. oder 11.1. rund 160 Mio. gesperrte Aktien verkaufen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 4,
+   "begruendung": "Schluss 31.12.: 13,97 $ (30.12.: 13,30 $, −9,6 %). Seit dem Hoch von 17,86 $ (24.12.) −22 % in vier Handelstagen, danach kleine Erholung. Noch 39 % über der 50-Tage-Linie (10,04 $) und weit über dem Novembertief (5,39 $), aber das jüngste Tagestief (13,30 $) liegt unter dem vom 23.12. (14,54 $) – die Reihe steigender Tiefs ist gebrochen. Erst 68 Tageskurse seit Börsenstart, keine echte 200-Tage-Linie; Schwankung 142 % im Jahr. Unterstützungen erst um 12 $ und 10,04 $.",
+   "quellen": [
+    "https://www.ibtimes.com.au/agility-robotics-shares-fall-humanoid-robot-rally-1882448"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 1,
+   "begruendung": "242,1 Mio. Aktien (10-Q-Deckblatt, 12.11.) × 13,97 $ ≈ 3,4 Mrd. $; zusätzlich übernommene Mitarbeiteroptionen auf 49,6 Mio. Aktien, ~11,3 Mio. neue RSU und 4,2 Mio. Optionsscheine zu 11,50 $ (SEC) – voll verwässert rund 305 Mio. Aktien ≈ 4,3 Mrd. $. Umsatz neun Monate 2026: 0,36 Mio. $, Konsens 2027 ~12,6 Mio. $ → über 300-faches Umsatzvielfaches. Der Kurs liegt über allen Kurszielen (Citi 12 $, BTIG 12 $, JPMorgan 11 $, TD Cowen 15 $; Median 12 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119801/ea0311936-10q_agility.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119809/ea031195901ex99-3.htm",
+    "https://www.quiverquant.com/news/Why+Agility+Robotics+%28AGLT%29+Stock+Is+Down+Today"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 4,
+   "begruendung": "Operative Firma (SEC-Anlage zum 30.9.): Cash 64,9 Mio. $, operativer Mittelabfluss 131,6 Mio. $ in neun Monaten, Nettoverlust 458,7 Mio. $ (großteils Bewertungseffekte), keine Bankschulden. Aus Fusion und Finanzierung im November rund 334 Mio. $ netto → grob ~0,35 Mrd. $ Cash Ende 2026 (Schätzung). Bei ~180–220 Mio. $ Verbrauch pro Jahr (2026: ~183 Mio. $ Ausgaben laut Firma) reicht das rund 1,5–2 Jahre – kein K.-o., aber eine Kapitalerhöhung vor der Serienreife von Digit 5 (Ende 2027) ist wahrscheinlich. Die über 300 Mio. $ Bestellungen hängen an Meilensteinen, Kunden werden nicht genannt. Mitarbeiteroptionen von rund 25 % der Aktienzahl sind eine große Verwässerungsquelle.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119809/ea031195901ex99-3.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000143774926040038/ex_1059412.htm",
+    "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Seit 29.12. keine Firmenmeldung; Kursrückgang am 30.12. (−10 % bei doppeltem Volumen) laut Berichten Gewinnmitnahmen, schwächerer Gesamtmarkt und Zinssorgen. Insider: DCVC verkaufte in sechs Monaten 1 Mio. Aktien (~10,1 Mio. $), zuletzt 400.000 am 17.12. zu 12,57 $; keine Käufe. Leerverkaufte Aktien 4,57 Mio. am 15.12. (laut Kalkine). Analysten: drei Kaufen-Einstufungen mit Zielen 12–15 $, JPMorgan 11 $; keine Schätzungsänderungen gefunden → ‚gemischt‘.",
+   "quellen": [
+    "https://www.ibtimes.com.au/agility-robotics-shares-fall-humanoid-robot-rally-1882448",
+    "https://www.quiverquant.com/news/Why+Agility+Robotics+%28AGLT%29+Stock+Is+Down+Today",
+    "https://kalkine.ca/news/artificial-intelligence/is-agility-robotics-nasdaqaglt-losing-steam-after-a-fast-december-climb",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000110465926139762/tm2632494-1_4seq1.xml"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 3,
+   "begruendung": "Humanoide Roboter sind ein stimmungsgetriebenes Modethema; finanzstarke Konkurrenz (Tesla Optimus, Figure, Unitree und chinesische Anbieter). Ohne Gewinne sehr zinsempfindlich – laut Bericht vom 31.12. deuten Fed-Protokolle weitere Zinserhöhungen an. Dollar-Risiko für Euro-Anleger (EUR/USD 1,0544).",
+   "quellen": [
+    "https://www.ibtimes.com.au/agility-robotics-shares-fall-humanoid-robot-rally-1882448"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 1,
+   "begruendung": "Prüfgrund beantwortet: Die Weltpremiere des Digit-5-Prototyps ist am 6.1.2027 um 10:30 Uhr Pazifikzeit am Stand 10502 (North Hall) angekündigt, Vorführungen bis 9.1. (Firmenmeldung, Tier 1) – in 3 Handelstagen. Gezeigt wird ein Prototyp, Kundenzugang erst im 1. Halbjahr, allgemeine Verfügbarkeit Ende 2027: Gefahr ‚Gerücht kaufen, Nachricht verkaufen‘. Zusätzlich endet die Verkaufssperre vorzeitig, sobald der Durchschnittskurs an 15 Handelstagen ≥ 12 $ lag. Auch 30.12. und 31.12. lagen über 12 $; gezählt sind damit 9 Tage seit dem 18.12. (evtl. 10 mit dem 17.12.) – bleibt der Kurs über 12 $, fällt der 15. Tag auf den 8. oder 11.1. (eigene Zählung aus Schlusskursen). Dann werden rund 160 Mio. Aktien frei (~2/3 aller Aktien).",
+   "quellen": [
+    "https://finviz.com/news/433526/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+    "https://www.techi.com/agility-robotics-stock-lock-up-early-release/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "begruendung": "Finanzzahlen der operativen Firma, Aktienzahl, Optionen und Sperrfrist-Regel aus SEC-Dokumenten (Tier 1), CES-Programm aus der Firmenmeldung, Insiderverkäufe aus Form 4. Lücken: aktueller Kassenstand, Ausübungspreise der Mitarbeiteroptionen, Kunden der Bestellungen, Tages-VWAP für die 12-$-Zählung. Die TheStreet- und eine Kalkine-Seite aus den Dashboard-News waren nicht abrufbar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119809/ea031195901ex99-3.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+    "https://finviz.com/news/433526/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "ko_urteil": null,
+ "langfrist": "Agility hat mit Digit einen der wenigen humanoiden Roboter im zahlenden Einsatz (GXO, Schaeffler, Toyota Kanada, ab 2027 AGCO) und starke Geldgeber wie Amazon und DCVC. Dagegen stehen ein unerprobtes Mietmodell, finanzstarke Konkurrenz, hoher Kapitalbedarf bis zur Serienreife von Digit 5 (Ende 2027) und Bestellungen, die an Meilensteinen hängen. In fünf Jahren entscheidet, ob aus 40 Interessenten Serienaufträge mit Gewinn werden.",
+ "pre_mortem": [
+  "Die Sperrfrist endet um den 8./11.1. vorzeitig, Altaktionäre und Sponsoren verkaufen in die CES-Aufmerksamkeit",
+  "Die CES-Vorführung enttäuscht oder Digit 5 verzögert sich, die bedingten Bestellungen werden kaum abgerufen",
+  "Kapitalerhöhung 2027, weil der Verbrauch mit dem Fertigungsstart steigt, dazu Verwässerung durch Mitarbeiteroptionen"
+ ],
+ "bull_bedingungen": [
+  "Digit 5 überzeugt auf der CES und startet im 1. Halbjahr 2027 pünktlich bei Kunden",
+  "Unabhängige Großkunden bestellen fest; Umsatz 2027 deutlich über 12,6 Mio. $",
+  "Altaktionäre verkaufen nach Ende der Sperre nur zögerlich",
+  "Keine größere Kapitalerhöhung vor 2028"
+ ],
+ "gegenthese": "Agility ist der einzige reine US-Humanoiden-Wert an der Börse; Knappheit plus Modethema können den Kurs bei einer starken CES weit über die Analystenziele treiben. Großaktionäre wie Amazon haben bisher nicht verkauft und könnten als strategische Investoren dabeibleiben.",
+ "kill_kriterien": [
+  "Fester Auftrag eines unabhängigen Kunden mit Betrag und Liefertermin oder eine Umsatzprognose 2027 über 50 Mio. $ → Neubewertung nach oben",
+  "Vorzeitiges Ende der Verkaufssperre (voraussichtlich 8. oder 11.1.2027) mit größeren Verkäufen von Altaktionären, oder Kapitalerhöhung → noch negativer",
+  "Schlusskurs unter 12,00 $ → Rally gebrochen; unter 10,04 $ (50-Tage-Linie) → Rückfall auf Niveau vor dem Dezember-Anstieg",
+  "Verschiebung von Digit 5 über das 1. Halbjahr 2027 hinaus"
+ ],
+ "bias_check": "Nach −22 % seit Heiligabend kann der Kurs wie eine Chance wirken; er liegt aber noch über allen Kurszielen. Neu gerechnet habe ich mit der voll verwässerten Aktienzahl – das macht die Bewertung noch ungünstiger und könnte mich zu negativ stimmen, falls viele Optionen hohe Ausübungspreise haben. Gegenrichtung: Momentum-Themen laufen oft länger, als die Bewertung erlaubt.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-08",
+  "typ": "Lock-up",
+  "kurz": "Mögliches vorzeitiges Ende der Verkaufssperre für ~160 Mio. Aktien (8. oder 11.1., eigene Zählung)",
+  "binaer": true,
+  "quelle": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm"
+ },
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 17,
+   "kursziel": 1.9,
+   "annahmen": {
+    "umsatz": "~3 Mio. $ (2027)",
+    "marge": "Verlust ~200 Mio. $",
+    "eps": "deutlich negativ",
+    "multiple": "Eigenkapitalwert 0,6 Mrd. $ (Notfinanzierung)",
+    "nettoverschuldung": "Cash weitgehend verbraucht",
+    "verwaesserung": "~320 Mio. Aktien inkl. Optionen und Notkapitalerhöhung",
+    "rechnung": "0,6 Mrd. $ / 320 Mio. ≈ 1,90 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Digit 5 verzögert sich, Notfinanzierung, massive Verkäufe nach Ende der Sperrfrist.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 30,
+   "kursziel": 4.5,
+   "annahmen": {
+    "umsatz": "~8 Mio. $ (2027)",
+    "marge": "Verlust ~200 Mio. $",
+    "eps": "deutlich negativ",
+    "multiple": "Eigenkapitalwert 1,3 Mrd. $ (≈ Niveau Novembertief inkl. Cash)",
+    "nettoverschuldung": "Netto-Cash ~0,2 Mrd. $ enthalten",
+    "verwaesserung": "~290 Mio. Aktien (verwässert nach Treasury-Methode)",
+    "rechnung": "1,3 Mrd. $ / 290 Mio. ≈ 4,50 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Langsamer Hochlauf, das Thema kühlt ab, das vorzeitige Sperrfrist-Ende drückt den Kurs.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 9.1,
+   "annahmen": {
+    "umsatz": "~15 Mio. $ (2027, nahe Konsens 12,6 Mio. $)",
+    "marge": "Verlust ~180 Mio. $",
+    "eps": "negativ",
+    "multiple": "Eigenkapitalwert 2,6 Mrd. $",
+    "nettoverschuldung": "Netto-Cash ~0,25 Mrd. $ enthalten",
+    "verwaesserung": "~285 Mio. Aktien (verwässert nach Treasury-Methode)",
+    "rechnung": "2,6 Mrd. $ / 285 Mio. ≈ 9,10 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Digit 5 startet etwa im Plan, Umsatz nahe Konsens, Altaktionäre verkaufen teilweise; Bewertung nahe den Analystenzielen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 26.3,
+   "annahmen": {
+    "umsatz": "~50 Mio. $ (2027)",
+    "marge": "Verlust ~150 Mio. $",
+    "eps": "negativ",
+    "multiple": "Eigenkapitalwert 7,5 Mrd. $",
+    "nettoverschuldung": "Netto-Cash ~0,3 Mrd. $ enthalten",
+    "verwaesserung": "~285 Mio. Aktien (verwässert nach Treasury-Methode)",
+    "rechnung": "7,5 Mrd. $ / 285 Mio. ≈ 26,30 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Starke CES, Digit 5 pünktlich, große Aufträge unabhängiger Kunden, Humanoiden-Euphorie hält an.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Nebenwert (Nasdaq), seit 5.11. gelistet; Handel in Deutschland über Tradegate/L&S nicht einzeln geprüft, Spread bei so jungen Werten oft über 1 % – Order nur zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "6–12 Monate",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119809/ea031195901ex99-3.htm",
+   "titel": "Agility Robotics: Zwischenabschluss der operativen Firma zum 30.9.2026 (8-K/A Anlage 99.3)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Cash 64,9 Mio. $, Umsatz 0,36 Mio. $ und operativer Mittelabfluss 131,6 Mio. $ in neun Monaten; ~334 Mio. $ Nettozufluss im November; Optionen auf 49,6 Mio. Aktien und ~11,3 Mio. RSU übernommen.",
+   "gegenargument": "Ausübungspreise der Optionen nicht genannt; voll verwässerte Zahl daher Obergrenze."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026119801/ea0311936-10q_agility.htm",
+   "titel": "Agility Robotics (ehem. Churchill Capital XI): 10-Q Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "242,09 Mio. Aktien am 12.11.2026; 4,19 Mio. Optionsscheine zu 11,50 $.",
+   "gegenargument": "Finanzzahlen betreffen nur die SPAC-Hülle, nicht das operative Geschäft."
+  },
+  {
+   "url": "https://finviz.com/news/433526/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+   "titel": "Agility Robotics to Showcase Digit 5 at CES 2027 (GlobeNewswire, 15.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Weltpremiere eines Digit-5-Prototyps am 6.1., 10:30 Uhr PT, Stand 10502; früher Kundenzugang 1. Hj. 2027, allgemeine Verfügbarkeit Ende 2027.",
+   "gegenargument": "Ein Messe-Prototyp sagt wenig über Serienreife, Kosten und Aufträge."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026120832/ea0312345-s1a1_agility.htm",
+   "titel": "Agility Robotics S-1/A (Weiterverkaufsprospekt, Nov. 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Sperre bis 180 Tage nach Abschluss oder bis der Durchschnittskurs an 15 Handelstagen ≥ 12 $ liegt; bis zu 160,8 Mio. Aktien zum Weiterverkauf registriert.",
+   "gegenargument": "Ob Altaktionäre tatsächlich verkaufen, ist offen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000143774926040038/ex_1059412.htm",
+   "titel": "Agility Robotics 8-K Anlage: Business Update (16.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Über 300 Mio. $ mehrjährige Bestellungen für Digit 5, abhängig von Meilensteinen; 40 Interessenten, acht neue Standorte 2026.",
+   "gegenargument": "Kunden und Zahlungsbedingungen fehlen; ‚committed‘ heißt hier nicht unbedingt verbindlich."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000110465926139762/tm2632494-1_4seq1.xml",
+   "titel": "Form 4 DCVC (Verkauf 17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Der Großaktionär verkaufte am ersten Tag über 12 $ 400.000 Aktien zu durchschnittlich 12,57 $.",
+   "gegenargument": "Nur ein kleiner Teil des Bestands."
+  },
+  {
+   "url": "https://www.ibtimes.com.au/agility-robotics-shares-fall-humanoid-robot-rally-1882448",
+   "titel": "IBTimes Australia: Agility Robotics stock sinks 10% as humanoid rally unravels (31.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Am 30.12. −10,3 % auf 13,20 $ bei doppeltem Volumen, ohne Firmennachricht; Gründe Gewinnmitnahmen, Zinssorgen, Konkurrenz durch Optimus.",
+   "gegenargument": "Schlusskurs weicht leicht vom Dashboard (13,30 $) ab; Ursachen sind Deutung, nicht belegt."
+  },
+  {
+   "url": "https://www.quiverquant.com/news/Why+Agility+Robotics+%28AGLT%29+Stock+Is+Down+Today",
+   "titel": "Quiver Quant: Why Agility Robotics stock is down today (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kursziele Citi 12 $, BTIG 12 $, TD Cowen 15 $, JPMorgan 11 $ (Median 12 $); DCVC verkaufte in sechs Monaten 1 Mio. Aktien (~10,1 Mio. $).",
+   "gegenargument": "KI-erzeugter Text; Ziele stammen aus November/Anfang Dezember, vor dem Kurssprung."
+  },
+  {
+   "url": "https://kalkine.ca/news/artificial-intelligence/is-agility-robotics-nasdaqaglt-losing-steam-after-a-fast-december-climb",
+   "titel": "Kalkine: Is Agility Robotics losing steam after a fast December climb? (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "4,57 Mio. Aktien leerverkauft am 15.12.; Weiterverkauf von bis zu 20,1 Mio. zu 10 $ ausgegebenen Aktien registriert.",
+   "gegenargument": "Werbefinanziertes Portal; Leerverkaufszahl nicht anderweitig bestätigt – nur Warnsignal."
+  },
+  {
+   "url": "https://www.techi.com/agility-robotics-stock-lock-up-early-release/",
+   "titel": "TECHi: Agility Robotics stock lock-up early release (24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Verkäufe könnten ab 8. oder 11.1. möglich werden; ~161 Mio. Aktien gesperrt, ~36 Mio. bereits frei.",
+   "gegenargument": "Zählung ohne Tages-VWAP; deckt sich aber mit meiner Zählung und beruft sich auf SEC-Dokumente."
+  }
+ ],
+ "negativ_suche": [
+  "Agility Robotics short seller OR downgrade OR offering OR lawsuit (01.01.2027): keine Leerverkäufer-Studie, keine Klage, keine neue Platzierung gefunden",
+  "Agility Robotics lock-up early release shares January 2027 (01.01.2027): nur TECHi und SEC-Prospekt; Zählung weiter auf Kurs für 8./11.1.",
+  "Agility Robotics stock drops December 30 humanoid (01.01.2027): −10,3 % am 30.12. ohne Firmennachricht, Gewinnmitnahmen und Zinssorgen",
+  "\"Agility Robotics\" AGLT shares December 31 2026 (01.01.2027): SEC-Anlage zeigt Optionen auf 49,6 Mio. Aktien plus RSU – deutliche zusätzliche Verwässerung"
+ ],
+ "tipp_pruefung": {
+  "these_status": "bestaetigt",
+  "kommentar": "Die Fakten der These sind über Tier-1-Quellen belegt: Börsenstart 5.11., über 300 Mio. $ bedingte Mehrjahresbestellungen (8-K 16.12.), Weltpremiere des Digit-5-Prototyps am 6.1.2027 auf der CES (Firmenmeldung 15.12.), früher Kundenzugang im 1. Halbjahr 2027. Ein Kaufgrund folgt daraus nicht: Der CES-Termin ist seit zwei Wochen bekannt, gezeigt wird nur ein Prototyp, und zeitgleich droht das vorzeitige Ende der Verkaufssperre für rund 160 Mio. Aktien. Das im Tipp genannte Risiko (Verluste, bedingte Bestellungen) ist eher untertrieben – die voll verwässerte Aktienzahl liegt rund ein Viertel über der ausgewiesenen."
+ },
+ "selbstkritik": "Die Zählung der 12-$-Tage nutzt Schlusskurse statt Tages-VWAP, ein Tag darunter verschiebt das Datum. Ausübungspreise der Mitarbeiteroptionen kenne ich nicht; die verwässerte Aktienzahl (~285–305 Mio.) ist daher eine Spanne, und die Eigenkapitalwerte der Szenarien sind Setzungen ohne belastbare Umsatzbasis. Kassenstand Ende 2026 geschätzt."
+}

@@ -1,0 +1,343 @@
+{
+ "symbol": "RTX",
+ "risikoklasse": "qualitaet",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur kleine Position: RTX ist operativ stark und weniger vom US-Haushalt abhängig als reine Rüstungswerte, kostet mit rund dem 26-Fachen des Gewinns 2027 aber schon viel – und seit dem gescheiterten Verteidigungsgesetz und dem neuen demokratischen Kongress ist der US-Etat 2027 unsicherer geworden.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Schluss 31.12.: 207,66 $, 6,4 % über der seitwärts laufenden 200-Tage-Linie (195,22 $, Steigung −0,1 %) und 3,7 % über der 50-Tage-Linie (200,22 $), die über der 200-Tage-Linie liegt. Seit dem Tief am 17.12. (196,59 $) bis 24.12. auf 211,38 $ gestiegen, danach leicht nachgegeben. Wochentiefs steigen (183,97 → 188,81 $), Tagestiefs nicht (196,59 $ unter 203,16 $ vom 7.12.). Widerstände 211,38 $ (Hoch der letzten 60 Tage), 222,12 $ und 226,88 $ (52-Wochen-Hoch). 3 Monate +12,2 % (2,2 Prozentpunkte schwächer als der Defense-Sektor), 6 Monate +12,7 % (wie der Sektor). Schwankung 25,0 % im Jahr, unter dem Jahresmittel (26,6 %). Flacher, intakter Aufwärtstrend ohne neues Kaufsignal.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Bereinigtes EPS 2027 laut Konsens 8,09 $ (Yahoo, Stand 22.12.; heute nicht erneut abrufbar) → KGV rund 25,7 beim Kurs 207,66 $, klar über dem Dashboard-Sektor-Median (Forward 20,8). Dashboard-Forward-KGV 26,7 impliziert rund 7,77 $ – ähnlich. Das Gewinnwachstum 2027 ist mit rund 5 % gering, weil 2026 eine einmalige Zollerstattung (0,25 $ je Aktie) enthält; bereinigt rund 8–9 % (eigene Rechnung) → PEG um 3. Free-Cashflow-Rendite rund 3,3 % (Prognose 9,0–9,2 Mrd. $ zu 280 Mrd. $ Börsenwert), dazu rund 28 Mrd. $ Nettoschulden. Durchschnittsziel der Analysten zuletzt belegt bei 227,78 $ (StockAnalysis, Stand Oktober – veraltet). Voll bewertet.",
+   "quellen": [
+    "https://finance.yahoo.com/quote/rtx/analysis",
+    "https://www.morningstar.com/news/pr-newswire/20261020ne75574/rtx-reports-q3-2026-results",
+    "https://www.newsquawk.com/headlines/rtx-rtx-says-it-expects-2027-sales-earnings-and-free-cash-flow-growth-with-underlying-operating-profit-growth-and-margin-expansion-across-all-three-segments-adjusted-for-nonrecurring-items",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 13,
+   "max": 20,
+   "begruendung": "Q3 2026 (Mitteilung 20.10.): Umsatz 25,0 Mrd. $ (+11 %, organisch +12 %), bereinigtes EPS 2,26 $ (davon 0,25 $ Zollerstattung), Free Cashflow 2,1 Mrd. $, Auftragsbestand 340 Mrd. $ (164 Mrd. $ Rüstung, also mehr als die Hälfte zivil). Margen: Collins 21,3 %, Raytheon 14,1 %, Pratt & Whitney nur 10,5 %. Schulden rund 37,4 Mrd. $ bei 9,2 Mrd. $ Kasse → Nettoverschuldung rund 28 Mrd. $ (eigene Rechnung), etwa 1,8-faches EBITDA (Schätzung). Keine Verwässerung erkennbar, aber auch keine Rückkäufe 2026. Neu und leicht positiv: Airbus-Chef Faury sagte am 12.12., Pratt habe die revidierten Lieferzusagen 2026 erfüllt und Triebwerke begrenzten die Auslieferungen nicht mehr; die Probleme durch stillstehende Flugzeuge seien aber erst gegen Ende 2027 gelöst, und der Streit mit Airbus über frühere Zuteilungen ist offen.",
+   "quellen": [
+    "https://www.morningstar.com/news/pr-newswire/20261020ne75574/rtx-reports-q3-2026-results",
+    "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets/amp"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Prognose 2026 am 20.10. angehoben (EPS 7,65–7,75 $, Free Cashflow 9,0–9,2 Mrd. $). Konsens 2027 stieg in 90 Tagen von 7,86 auf 8,09 $, in 30 Tagen unverändert (Yahoo 22.12.); Zacks-Konsens 2026 im Monat bis 8.12. praktisch unverändert (+0,01 %), Zacks-Rang 1. Seit der letzten Prüfung (23.12.) keine neuen Kurszieländerungen gefunden; Kursgewinne am 28.12. nach dem US-Angriff auf Kuba verpufften (Schluss −0,5 %). Aufträge im Dezember (Patriot für Deutschland 1,9 Mrd. $, COMLOG 2,42 Mrd. €, Tomahawk-Teile über GM Defense) sind gemessen am Bestand klein. Leerverkaufsquote 1,34 % des Streubesitzes, 4,1 Tage zur Eindeckung, aber +16,7 % gegenüber Mitte November (FINRA-Stand 30.11.).",
+   "quellen": [
+    "https://finance.yahoo.com/quote/rtx/analysis",
+    "https://swingtradebot.com/news-articles/23233152-rtx-rtx-stock-sinks-market-gains",
+    "https://www.marketbeat.com/stocks/NYSE/RTX/short-interest/",
+    "https://www.macroaxis.com/in-the-news/RTX",
+    "https://kalkine.com/news/industrials/rtx-nysertx-stock-trading-up-today-as-patriot-awards-and-munitions-demand-extend-the-defense-rebound",
+    "https://www.rtx.com/news/news-center/2026/12/17/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-int"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Verschlechtert seit 23.12.: Das Verteidigungs-Rahmengesetz 2027 (1,15 Bio. $, darin 39 Mrd. $ für Munitionsnachschub) scheiterte am 20.12. im Senat (56:42) – erstmals seit 65 Jahren kein NDAA. Ab 3.1. stellen die Demokraten in beiden Kammern die Mehrheit; angekündigt sind ein abgespecktes Gesetz ohne neue Programme und Kürzungen an der Gesamtsumme. Der Haushalt läuft per Übergangsgesetz bis 19.3.2027 auf Vorjahresniveau. Für RTX abgemildert: gut die Hälfte des Auftragsbestands ist zivil, Europa bestellt Patriot unabhängig vom US-Etat, und Munition hat überparteilichen Rückhalt. Sektorstimmung laut Dashboard negativ (Rheinmetall halbiert, L3Harris im Minus). Dollarrisiko: Euro +10 % kostet rund 9 % Rendite in Euro.",
+   "quellen": [
+    "https://washingtontimes.com/news/2026/dec/20/defense-policy-bill-stalled-65-year-streak",
+    "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/",
+    "https://www.executivegov.com/articles/senate-fy27-ndaa-vote-democratic-congress-shift",
+    "https://maritime-executive.com/article/congress-may-not-pass-ndaa-before-year-s-end-teeing-up-cuts-next-year",
+    "data/sektornews.json"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Jahreszahlen 2026 und Prognose 2027 Ende Januar erwartet (Vorjahr 27.1.; Termin noch nicht angekündigt) – rund 17 Handelstage, kein Halbe-Tranche-Fall. Bekannte Belastungen für die Prognose 2027: keine Wiederholung der Zollerstattung, rund 100 Mio. $ Pensionsaufwand. Kein binäres Ereignis; danach Ablauf des Übergangshaushalts am 19.3.",
+   "quellen": [
+    "https://www.newsquawk.com/headlines/rtx-rtx-says-it-expects-2027-sales-earnings-and-free-cash-flow-growth-with-underlying-operating-profit-growth-and-margin-expansion-across-all-three-segments-adjusted-for-nonrecurring-items",
+    "https://kalkine.com/news/industrials/rtx-nysertx-stock-trading-up-today-as-patriot-awards-and-munitions-demand-extend-the-defense-rebound",
+    "https://ndaa.ai/fy27-ndaa"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Geschäftszahlen aus der Unternehmensmitteilung (Tier 1), Haushaltslage aus Washington Times und Fortune (Tier 2), Triebwerkslage aus AeroTime (Fachpresse, Airbus-Chef zitiert). Schwach: Der Konsens konnte heute nicht aktualisiert werden (Yahoo- und StockAnalysis-Seiten gesperrt bzw. veraltet), Kursziele nur mit Oktober-Stand, Leerverkaufsdaten von Ende November. Datencheck der Basis: ok.",
+   "quellen": [
+    "https://www.morningstar.com/news/pr-newswire/20261020ne75574/rtx-reports-q3-2026-results",
+    "https://washingtontimes.com/news/2026/dec/20/defense-policy-bill-stalled-65-year-streak",
+    "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets/amp",
+    "data/_pruefstand_basis.json"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "RTX vereint Raytheon (Patriot, Standard Missile, Tomahawk – mehrjährige Munitionsverträge bis zu sieben Jahren), Collins (Flugzeugsysteme mit über 20 % Marge) und Pratt & Whitney (GTF- und F135-Triebwerke mit jahrzehntelangem Ersatzteilgeschäft). Der Burggraben ist breit: Zulassungen, installierte Triebwerksbasis und Staatskunden. Dagegen sprechen die Triebwerksprobleme, die Pratt-Margen und das Verhältnis zu Airbus noch bis Ende 2027 belasten, und eine Bewertung, die bereits einen langen Rüstungs- und Luftfahrt-Aufschwung voraussetzt. Die zivile Hälfte macht RTX weniger abhängig von einem Spar-Kongress als reine Rüstungswerte.",
+ "pre_mortem": [
+  "Der demokratische Kongress kürzt den Etat 2027 deutlich oder es bleibt ganzjährig beim Übergangshaushalt; gleichzeitig Entspannung im Iran-Konflikt – Rüstungswerte werden von KGV 25 auf unter 20 abgewertet",
+  "Neue Triebwerksbefunde oder ein teurer Vergleich mit Airbus kosten Milliarden, Pratt verfehlt die Margenziele",
+  "Rezession trifft Luftverkehr, Collins und das Ersatzteilgeschäft"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 Ende Januar über Konsens (bereinigtes EPS über 8,10 $) und Free Cashflow über 10 Mrd. $",
+  "Etat 2027 bis zum Frühjahr mit voller Munitionsfinanzierung, dazu weitere europäische Patriot-Aufträge",
+  "Stillstände durch Triebwerksprobleme sinken 2027 sichtbar, keine neue Sonderbelastung"
+ ],
+ "gegenthese": "RTX hat 340 Mrd. $ Auftragsbestand, wächst organisch zweistellig und ist zur Hälfte zivil – das macht den Konzern robuster gegen einen Spar-Kongress als Lockheed oder Huntington Ingalls. Pratt liefert laut Airbus wieder wie zugesagt, und ein KGV um 25 ist für diese Sichtbarkeit nicht überzogen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 188,80 $ (Wochentief 6.11.) → Aufwärtstrend gebrochen, Kurs unter der 200-Tage-Linie",
+  "Prognose 2027 mit bereinigtem EPS in der Mitte unter 7,80 $ oder Free Cashflow unter 8,5 Mrd. $ (eigene Schwellen)",
+  "Neue Triebwerks-Sonderbelastung über 1 Mrd. $ oder Airbus-Vergleich in Milliardenhöhe",
+  "Positiv-Kipp: Schlusskurs über 222,12 $ (Wochenhoch August) mit Prognose über Konsens → Urteil neu prüfen"
+ ],
+ "bias_check": "Recency: Die Dezember-Rally nach dem Tief vom 17.12. und der Kuba-Angriff könnten Stärke vortäuschen – der Kuba-Effekt verpuffte am selben Tag, RTX läuft 3 Monate schwächer als der Sektor. Umgekehrt darf das NDAA-Scheitern nicht überbewertet werden: Es ist ein Rahmengesetz ohne Geld, und RTX ist zur Hälfte zivil. Das Urteil stützt sich vor allem auf die hohe Bewertung, nicht auf die Haushalts-Schlagzeilen.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-26",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q4 2026 (geschätzt)",
+  "titel": "RTX: Jahreszahlen 2026 und Prognose 2027 – Termin geschätzt (Vorjahr 27.1.2026), noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true,
+  "quelle": "https://www.rtx.com/news/news-center/2026/01/06/rtx-to-release-fourth-quarter-earnings-results-on-january-27-2026"
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 25,
+   "kursziel": 155.8,
+   "annahmen": {
+    "umsatz": "+4 % 2027 (Etatstau, zivile Abkühlung)",
+    "marge": "Pratt-Marge stagniert um 10 %",
+    "eps": "7,60 $ (unter Konsens 8,09 $)",
+    "multiple": "KGV 20,5 (Sektor-Median, Rüstungsprämie weg)",
+    "verwaesserung": "keine (keine Kapitalmaßnahmen bekannt)",
+    "nettoverschuldung": "rund 28 Mrd. $, im KGV-Ansatz über Zinsen enthalten",
+    "rechnung": "7,60 × 20,5 = 155,80 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Demokratischer Kongress kürzt den Etat, Iran-Entspannung, dazu neue Triebwerkskosten und eine vorsichtige Prognose 2027.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 52,
+   "kursziel": 206.55,
+   "annahmen": {
+    "umsatz": "+8 % 2027 (Konsens rund 105 Mrd. $, Yahoo 22.12.)",
+    "marge": "leichte Margensteigerung in allen Sparten (Firmenaussage 10.11.)",
+    "eps": "8,10 $ (≈ Konsens)",
+    "multiple": "KGV 25,5 (etwa heutiges Niveau)",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "rund 28 Mrd. $, im KGV-Ansatz enthalten",
+    "rechnung": "8,10 × 25,5 = 206,55 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Prognose 2027 im Rahmen, Etat verspätet, aber ohne Kürzung bei Munition, Triebwerkslage bessert sich langsam.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 255.0,
+   "annahmen": {
+    "umsatz": "+10 % 2027",
+    "marge": "Pratt über 12 %, Raytheon über 14 %",
+    "eps": "8,50 $",
+    "multiple": "KGV 30 (Rüstungs- und Luftfahrtprämie)",
+    "verwaesserung": "keine",
+    "nettoverschuldung": "rund 28 Mrd. $, im KGV-Ansatz enthalten",
+    "rechnung": "8,50 × 30 = 255,00 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Prognose klar über Konsens, voller Etat mit Munitionsmitteln, weitere NATO-Großaufträge, Triebwerksstillstände sinken schnell.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE; in Deutschland auf Xetra, Tradegate und L&S handelbar; Spread bei diesem Large Cap meist gering (nicht einzeln geprüft) – bevorzugt zu US-Handelszeiten (15:30–22:00) ordern.",
+ "erwartete_haltedauer": "12–24 Monate (Schätzung)",
+ "dividende": {
+  "quartal_usd": 0.73,
+  "betrag_jahr_usd": 2.92,
+  "rendite_pct_schaetzung": 1.4,
+  "hinweis": "Rund 0,73 $ je Quartal (eigene Rechnung aus 984 Mio. $ Dividende im Q3 bei rund 1.352 Mio. Aktien), also rund 1,4 % beim Kurs 207,66 $ (Kalkine nennt ebenfalls rund 1,4 %). US-Quellensteuer 15 % mit W-8BEN anrechenbar, Rest abgeltungsteuerpflichtig. Nicht in den Szenarien enthalten.",
+  "quelle": "https://www.morningstar.com/news/pr-newswire/20261020ne75574/rtx-reports-q3-2026-results",
+  "schaetzung": true
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.morningstar.com/news/pr-newswire/20261020ne75574/rtx-reports-q3-2026-results",
+   "titel": "RTX Reports Q3 2026 Results (PR Newswire über Morningstar, 20.10.2026) – aus der Prüfung vom 23.12.",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +11 %, bereinigtes EPS 2,26 $ inkl. 0,25 $ Zollerstattung, Auftragsbestand 340 Mrd. $, Prognose 2026 angehoben, Schulden rund 37 Mrd. $.",
+   "gegenargument": "Zweieinhalb Monate alt; ein Teil des Gewinnsprungs ist einmalig."
+  },
+  {
+   "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets/amp",
+   "titel": "AeroTime: Airbus-Chef – Pratt-&-Whitney-Lieferungen begrenzen Auslieferungsziele nicht mehr (Interview 12.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Pratt erfüllte die revidierten Triebwerkszusagen 2026 und soll sie 2027 halten; die Folgen der Stillstände sind aber erst gegen Ende 2027 gelöst, der Streit über frühere Zuteilungen ist offen.",
+   "gegenargument": "Aussage des Kunden in laufenden Verhandlungen; keine Zahl zu stillstehenden Flugzeugen."
+  },
+  {
+   "url": "https://finance.yahoo.com/quote/rtx/analysis",
+   "titel": "Yahoo Finance: RTX-Analystenschätzungen (Stand 22.12.2026, aus der Prüfung vom 23.12.; heute nicht abrufbar)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS 2027 8,09 $ (vor 90 Tagen 7,86 $), Umsatz 2027 rund 105 Mrd. $.",
+   "gegenargument": "Neun Tage alt und Tier 3; kann mit der Prognose Ende Januar springen."
+  },
+  {
+   "url": "https://www.marketbeat.com/stocks/NYSE/RTX/short-interest/",
+   "titel": "MarketBeat: RTX-Leerverkaufsdaten (FINRA-Stand 30.11.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "18,0 Mio. Aktien leerverkauft, 1,34 % des Streubesitzes, 4,1 Tage zur Eindeckung, +16,7 % gegenüber 13.11.",
+   "gegenargument": "Niedriges Niveau; Anstieg kann Absicherung statt Wette gegen RTX sein."
+  },
+  {
+   "url": "https://swingtradebot.com/news-articles/23233152-rtx-rtx-stock-sinks-market-gains",
+   "titel": "SwingTradeBot/Zacks: RTX fällt, während der Markt steigt (8.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Zacks-Konsens 2026: EPS 7,73 $, Umsatz 97,5 Mrd. $; Revision im Monat +0,01 %, Zacks-Rang 1.",
+   "gegenargument": "Automatisch erzeugter Text; Rang-Systeme haben begrenzte Aussagekraft."
+  },
+  {
+   "url": "https://kalkine.com/news/industrials/rtx-nysertx-stock-trading-up-today-as-patriot-awards-and-munitions-demand-extend-the-defense-rebound",
+   "titel": "Kalkine: RTX steigt nach Patriot-Aufträgen (21.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Listet Dezember-Aufträge (Patriot, Tomahawk-Teile über GM Defense, 134 Mio. $ Radar) und nennt den NDAA-Stillstand als Unsicherheit.",
+   "gegenargument": "Sekundäre Zusammenfassung ohne eigene Recherche; nur als Bestätigung genutzt."
+  },
+  {
+   "url": "https://www.macroaxis.com/in-the-news/RTX",
+   "titel": "Macroaxis: RTX-Nachrichtenübersicht (Stand 29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "RTX schloss am 28.12. nach dem Kuba-Angriff 0,5 % tiefer bei 210,25 $; sonst nur Überschriften.",
+   "gegenargument": "Nur Schlagzeilen, nicht urteilstragend."
+  },
+  {
+   "url": "https://www.rtx.com/news/news-center/2026/12/17/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-int",
+   "titel": "RTX: Raytheon erhält 1,9 Mrd. $ für Patriot auf Lkw für Deutschland (17.12.2026) – aus der Prüfung vom 23.12.",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Deutschland bestellt neue Patriot-Feuereinheiten plus Modernisierung.",
+   "gegenargument": "Rund 2 % eines Jahresumsatzes, über Jahre verteilt."
+  },
+  {
+   "url": "https://www.newsquawk.com/headlines/rtx-rtx-says-it-expects-2027-sales-earnings-and-free-cash-flow-growth-with-underlying-operating-profit-growth-and-margin-expansion-across-all-three-segments-adjusted-for-nonrecurring-items",
+   "titel": "Newsquawk: RTX erwartet 2027 Wachstum bei Umsatz, Gewinn und Cashflow (10.11.2026) – aus der Prüfung vom 23.12.",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Margen sollen 2027 in allen Sparten steigen; Gegenwind aus fehlender Zollerstattung und Pensionen.",
+   "gegenargument": "Nur Schlagzeile, eigennützige Managementaussage."
+  },
+  {
+   "url": "https://washingtontimes.com/news/2026/dec/20/defense-policy-bill-stalled-65-year-streak",
+   "titel": "Washington Times: Verteidigungs-Rahmengesetz (NDAA 2027) scheitert – 65-Jahres-Serie gerissen (20.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Senat verfehlte am 20.12. mit 56:42 die nötigen 60 Stimmen; ab 3.1.2027 führen die Demokraten beide Kammern, der künftige Ausschusschef Adam Smith plant im Januar nur ein 'abgespecktes' Gesetz ohne neue Programme; mehrjährige Rahmenverträge brauchen neue Ermächtigungen, und der Ausbau der Munitionsfertigung ist laut L3Harris zum Jahresende gefährdet.",
+   "gegenargument": "Das Rahmengesetz bewilligt selbst kein Geld; die Finanzierung läuft per Übergangsgesetz bis 19.3. weiter, und ein Nachfolgegesetz im Frühjahr ist wahrscheinlich."
+  },
+  {
+   "url": "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/",
+   "titel": "Fortune: Kongress scheitert am 1,15-Billionen-Dollar-Verteidigungsgesetz (20.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Das gescheiterte Gesetz sah 60 Mrd. $ für Schiffbau, 57 Mrd. $ für Flugzeuge und 39 Mrd. $ für Munitionsnachschub vor; Streitpunkt war die Begrenzung offensiver Einsätze gegen Iran; Demokraten wollen das Gesetz nach dem 3.1. neu einbringen.",
+   "gegenargument": "Die Posten sind überparteilich weitgehend unstrittig; gestritten wird über Iran und die Gesamtsumme, nicht über Munition oder U-Boote."
+  },
+  {
+   "url": "https://www.executivegov.com/articles/senate-fy27-ndaa-vote-democratic-congress-shift",
+   "titel": "ExecutiveGov: Senatsvotum überlässt NDAA 2027 dem demokratischen Kongress (21.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Demokraten verlangen die Duckworth-Kaine-Klausel gegen offensive Iran-Einsätze, Trump droht mit Veto; das Haus lehnte das Gesetz im Dezember dreimal ab.",
+   "gegenargument": "Veto-Drohungen sind Verhandlungstaktik; frühere Haushaltsstreits endeten meist mit Kompromissen nahe dem Vorjahresniveau."
+  },
+  {
+   "url": "https://maritime-executive.com/article/congress-may-not-pass-ndaa-before-year-s-end-teeing-up-cuts-next-year",
+   "titel": "Maritime Executive: NDAA-Scheitern bereitet Kürzungen im nächsten Jahr vor (16.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Der Demokrat Garamendi kündigte gegenüber Politico an, zuerst die Gesamtsumme zu kürzen; das geplante Schlachtschiff (18–23 Mrd. $ je Rumpf) gilt als Kürzungskandidat.",
+   "gegenargument": "Einzelstimme eines Abgeordneten; die Demokraten haben Schiffbau und Munition bislang mitgetragen."
+  }
+ ],
+ "negativ_suche": [
+  "RTX Pratt Whitney GTF downgrade OR lawsuit OR charge late December 2026 (01.01.2027; keine neue Abstufung, Klage oder Belastung gefunden; Airbus-Streit offen, Stillstände laut Airbus erst Ende 2027 gelöst)",
+  "RTX short interest December 2026 (01.01.2027; 1,34 % des Streubesitzes, aber +16,7 % gegenüber Mitte November)",
+  "RTX analyst price target raised OR lowered late December 2026 2027 EPS estimate (01.01.2027; keine Dezember-Kurszieländerung gefunden, Daten veraltet)",
+  "NDAA defense bill Senate vote December 30 OR December 31 2026 (01.01.2027; NDAA am 20.12. gescheitert, bis 31.12. keine Rückkehr des Kongresses, ab 3.1. demokratische Mehrheit in beiden Kammern, Garamendi will die Gesamtsumme kürzen)"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Der Konsens für 2027 stammt vom 22.12. und konnte heute nicht erneuert werden; Kursziele liegen nur mit Oktober-Stand vor. Wie stark das NDAA-Scheitern RTX trifft, ist schwer zu beziffern – ich habe P5 um einen Punkt gesenkt, ohne zu wissen, ob Munitions-Mehrjahresverträge tatsächlich ins Stocken geraten."
+}

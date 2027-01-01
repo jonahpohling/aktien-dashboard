@@ -204,11 +204,11 @@
    "symbol": "QBTS",
    "thema": "Quantencomputer",
    "these": "D-Wave hat mit QuantumCT erstmals einen Kunden für einen Rechner nach dem Gate-Modell gewonnen (15 Mio. $, Aufbau in New Haven) und will mit Davidson Technologies eine Firma mit über 100 Mio. $ erwartetem Jahresumsatz übernehmen (vereinbart am 8.12.). Rückenwind kommt von der Warnung der US-Sicherheitsbehörden zur Verschlüsselung.",
-   "risiko": "Die Umsätze sind im Verhältnis zur Bewertung klein und zuletzt um 45 % geschrumpft; das bisherige Annealing-Verfahren taugt nicht zum Knacken oder Schützen von Verschlüsselung. Die Übernahme muss erst abgeschlossen und integriert werden.",
+   "risiko": "Die Umsätze sind im Verhältnis zur Bewertung klein und zuletzt um 45 % geschrumpft; am letzten Handelstag 2026 (31.12.) fiel die Aktie laut 24/7 Wall St. um rund 5 % und schloss das Jahr etwa 68 % im Minus. Die Übernahme von Davidson muss erst abgeschlossen und integriert werden.",
    "quelle1_titel": "The Motley Fool: Why D-Wave Quantum stock popped today",
    "quelle1_url": "https://fool.com/investing/2026/12/03/why-d-wave-quantum-stock-popped-today",
-   "quelle2_titel": "Benzinga: Quantum Stock Tracker – NSA Encryption Warning Sets Off a Month of Rallies (18.12.2026)",
-   "quelle2_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64310897/quantum-stock-tracker-nsa-encryption-warning-sets-off-a-month-of-rallies"
+   "quelle2_titel": "24/7 Wall St.: D-Wave Quantum Is Down 5% Today and 68% in 2026 as Quantum Stocks Cool (31.12.2026)",
+   "quelle2_url": "https://247wallst.com/investing/2026/12/31/d-wave-quantum-is-down-5-today-and-68-in-2026-as-quantum-stocks-cool-what-will-it-take-to-get-qbts-stock-back-to-10"
   },
   {
    "symbol": "ALVO",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "2026-12-31 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "2027-01-01 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

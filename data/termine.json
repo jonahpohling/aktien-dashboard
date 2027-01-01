@@ -1,16 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-30",
-   "zeit": "",
-   "typ": "Markt",
-   "titel": "AST SpaceMobile: Start weiterer BlueBird-Satelliten",
-   "symbol": "ASTS",
-   "hinweis": "Voraussichtlich; Starttermine können sich kurzfristig verschieben.",
-   "quelle_titel": "Advanced Television: Dec 30th for AST SpaceMobile launch",
-   "quelle_url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
-  },
-  {
    "datum": "2026-12-31",
    "zeit": "",
    "typ": "Politik",
@@ -212,6 +202,16 @@
   },
   {
    "datum": "2027-01-27",
+   "zeit": "13:30",
+   "typ": "Quartalszahlen",
+   "titel": "GE Vernova: Zahlen zum 4. Quartal 2026 (Webcast)",
+   "symbol": "GEV",
+   "hinweis": "Webcast 7:30–8:30 Uhr New York; Zahlen vorab vor US-Börsenöffnung",
+   "quelle_titel": "GE Vernova Investor Relations: 4th Quarter 2026 Earnings Webcast",
+   "quelle_url": "https://www.gevernova.com/investors/events/4th-quarter-2026-earnings-webcast"
+  },
+  {
+   "datum": "2027-01-27",
    "zeit": "20:00",
    "typ": "Notenbank",
    "titel": "USA: Zinsentscheid der Fed (Sitzung 26.–27.1.)",
@@ -234,7 +234,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "2026-12-31 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "2027-01-01 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

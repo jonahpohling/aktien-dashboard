@@ -1,0 +1,362 @@
+{
+ "symbol": "REGN",
+ "risikoklasse": "qualitaet",
+ "revisionen": "positiv",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Nur eine kleine Position oder einen Rücksetzer abwarten: Regeneron verdient stark und hat viel Geld in der Kasse, die Aktie ist aber in sechs Monaten um rund 70 % gestiegen, notiert über dem durchschnittlichen Analystenziel, und am 29.1. kommen die Jahreszahlen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 11,
+   "begruendung": "Schluss 31.12.: 1.026,73 $, 30,9 % über der steigenden 200-Tage-Linie (784,35 $, Steigung +2,9 %) und über der 50-Tage-Linie (964,22 $); 50- über 200-Tage-Linie. Tagestiefs steigen (920,69 → 969,60 → 1.010,46 $), Wochentiefs nicht durchgehend (Oktober-Rücksetzer auf 734 $). Relative Stärke zum Sektor +33,6 (3 Monate) bzw. +42,5 Prozentpunkte (6 Monate). Abzug: Abstand zur 200-Tage-Linie ungewöhnlich groß (überdehnter Trend), Schwankung 37,2 % über dem Jahresmittel 33,6 %; Kurs 3,9 % unter dem 52-Wochen-Hoch 1.068 $, seit dem 8.12. seitwärts (1.001–1.060 $). Unverändert 11.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ],
+   "max": 15
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "KGV auf den Gewinn der letzten zwölf Monate 22,7 (Dashboard; Trefis 29.12.: rund 22, etwa auf S&P-500-Niveau), unter dem Pharma-Median 26,6. Auf 2027 nannte ein Seeking-Alpha-Beitrag (16.12., Tier 4) einen Konsens von 72,65 $ je Aktie → KGV rund 14; ohne die Nettokasse von rund 163 $ je Aktie rund 12. Das Dashboard-Forward-KGV 12,74 entspräche rund 81 $ Gewinn und ist mit keiner Quelle belegt (unsicher). Abzüge: Der Gewinnsprung 2026 beruht großteils auf dem Wegfall der Sanofi-Rückzahlung (einmaliger Niveausprung); Q4 enthält zusätzlich 1 Mrd. $ Sanofi-Einmalzahlung (Trefis); 2027 steigen Forschungs- und Steuerkosten. Der durchschnittliche Analystenzielkurs (945,89 $, MarketBeat-Syndikat 23.12.) liegt rund 8 % unter dem Kurs; einzelne Häuser sehen 1.100–1.290 $ (Canaccord 1.290 $, 23.12.). Fair bis leicht günstig, aber kein Abschlag mehr. Unverändert 12.",
+   "quellen": [
+    "https://www.newsminimalist.com/articles/regenerons-rally-is-justified-but-wall-street-remains-cautious-3697d05f",
+    "https://www.dailypolitical.com/2026/12/23/regeneron-pharmaceuticals-nasdaqregn-given-new-1290-00-price-target-at-canaccord-genuity-group.html",
+    "https://www.trefis.com/stock/regn/articles/639852/buying-regeneron-near-its-high-is-not-paying-up/2026-12-29",
+    "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000034/regn-20260930.htm"
+   ],
+   "max": 20
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 16,
+   "begruendung": "Keine neuen Zahlen seit Q3 2026 (30.10.): Umsatz 5,12 Mrd. $ (+36 %), bereinigtes EPS 20,07 $, Dupixent weltweit 6,5 Mrd. $ (+35 %), Eylea HD USA 699 Mio. $ (+62 %), Libtayo 550 Mio. $ (+51 %). Kasse und Wertpapiere 18,86 Mrd. $ gegen 1,99 Mrd. $ langfristige Schulden → Nettokasse rund 16,9 Mrd. $ (30.9.), dazu 1 Mrd. $ Sanofi-Vorauszahlung im Q4. Rückkäufe 2,36 Mrd. $ in neun Monaten; rund 103,4 Mio. Aktien. Seit Mitte November neu zugelassen bzw. empfohlen: Livsayis (cemdisiran) in den USA bei Myasthenia gravis (18.11.), Dupixent in Japan bei Nesselsucht kleiner Kinder (18.12.), EU-Empfehlung für garetosmab bei FOP (11.12.). Abzüge: altes Eylea USA −41 %, US-Augenmittelgeschäft gesamt rund −1 %; Free Cashflow in neun Monaten unter Vorjahr; starke Abhängigkeit von Dupixent über Sanofi. Unverändert 16.",
+   "quellen": [
+    "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results",
+    "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000034/regn-20260930.htm",
+    "https://investor.regeneron.com/news/press-releases"
+   ],
+   "max": 20
+  },
+  "p4_revisionen_news": {
+   "punkte": 7,
+   "begruendung": "Seit der letzten vollen Prüfung (23.12.): Canaccord hebt das Ziel auf 1.290 $ (Kaufen, 23.12.); Konsens laut MarketBeat 21 Kaufen / 7 Halten, Durchschnittsziel 945,89 $; Gewinnerwartung laufendes Jahr 59,73 $. Keine neue Firmenmeldung nach dem 22.12. (IR-Seite, Stand 31.12.). Insiderverkäufe rund 28,5 Mio. $ im letzten Quartal, zuletzt klein und nach 10b5-1-Plan (McCourt 15.12., rund 0,6 Mio. $). Keine neue Herabstufung, kein Short-Seller-Bericht, keine neue Klage gefunden (die gefundenen Sammelklagen betreffen 2024 bzw. Fianlimab 2026). Revisionsstatistik 2027 weiter ohne frische Quelle (Yahoo/stockanalysis heute nicht abrufbar). Unverändert 7.",
+   "quellen": [
+    "https://www.dailypolitical.com/2026/12/23/regeneron-pharmaceuticals-nasdaqregn-given-new-1290-00-price-target-at-canaccord-genuity-group.html",
+    "https://investor.regeneron.com/news/press-releases",
+    "https://www.courthousenews.com/wp-content/uploads/2026/07/regeneron-new-york-investors-class-action.pdf"
+   ],
+   "max": 10
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Wenig zins- und konjunkturabhängig. Neu geprüft (Lücke der Vorprüfung): Regeneron hat am 23.4.2026 einen Preisdeal mit der US-Regierung geschlossen – Meistbegünstigungspreise (Preise wie im günstigsten vergleichbaren Ausland) für alle Medicaid-Programme und für alle neuen Medikamente, Praluent-Preis über TrumpRx von 537 $ auf 225 $, Zusage von 27 Mrd. $ US-Investitionen bis 2029. Das mindert das Zoll- und Politikrisiko, begrenzt aber die Preise künftiger Einführungen (Pipeline-Wert). Pharmawerte sind 2026 stark gelaufen. Dollar-Risiko bei EUR/USD 1,0544 (Euro +10 % kostet rund 9 % Rendite). Unverändert 5.",
+   "quellen": [
+    "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-announces-deal-with-regeneron-to-bring-most-favored-nation-pricing-to-american-patients/",
+    "data/fx.json"
+   ],
+   "max": 10
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Prüfgrund: 11.1.2027 Vortrag auf der J.P.-Morgan-Konferenz (in 6 Handelstagen, nicht binär; Ausblick 2027 möglich, steht in data/termine.json). Neu bestätigt: Jahreszahlen Q4/2026 am 29.1.2027 (Firmenmitteilung 17.12.) – Prüfstein ist, ob Eylea HD wie angekündigt rund 10 % zum Vorquartal wächst und altes Eylea nur im niedrigen bis mittleren Zehnerprozentbereich fällt. Nach den Q3-Zahlen bewegte sich die Aktie 13 %, sonst höchstens rund 5 % (Trefis). Offen: FDA-Entscheidung zur Eylea-HD-Fertigspritze (keine Meldung gefunden), Patentprüfung ’036 mit Entscheidung bis Anfang März 2027, FDA-Termin Odronextamab im Februar. Optionsmarkt preist für Dezember 2027 eine Spanne von rund 747–1.480 $ ein (Trefis, implizite Schwankung rund 35 %). Unverändert 6.",
+   "quellen": [
+    "https://www.globenewswire.com/news-release/2026/12/17/3424061/0/en/regeneron-to-report-fourth-quarter-and-full-year-2026-financial-and-operating-results-and-host-conference-call-and-webcast-on-january-29-2027.html",
+    "https://www.trefis.com/stock/regn/articles/640219/where-could-regeneron-stock-be-in-a-year/2026-12-30",
+    "https://www.investing.com/news/transcripts/regeneron-at-jefferies-conference-growth-patents-and-pipeline-93CH-5033320"
+   ],
+   "max": 10
+  },
+  "p7_datenlage": {
+   "punkte": 10,
+   "begruendung": "Quartalszahlen, Bilanz, Aktienzahl, Zahlentermin, Preisdeal und Zulassungen aus Primärquellen (Mitteilungen, 10-Q, Weißes Haus; Tier 1). Schwach: Gewinnkonsens 2027 weiter widersprüchlich (Seeking Alpha 72,65 $, Dashboard-Forward-KGV implizit rund 81 $) und nur Tier 3/4; Kursziele und Insiderverkäufe nur aus MarketBeat-Syndikaten. stockanalysis.com und Yahoo-Schätzungen waren heute nicht abrufbar. Lücken: Short-Interest, frischer Konsens 2027, Stand Eylea-HD-Fertigspritze. Unverändert 10.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000034/regn-20260930.htm",
+    "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-announces-deal-with-regeneron-to-bring-most-favored-nation-pricing-to-american-patients/"
+   ],
+   "max": 15
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Regeneron hat drei tragende Säulen: Dupixent (über Sanofi, wächst rund 35 %, Patentschutz etwa bis 2031), Eylea HD (ersetzt das von Nachahmern bedrängte alte Eylea) und Krebsmittel (Libtayo, bispezifische Antikörper). Seit Q2 2026 fließt der volle Dupixent-Gewinnanteil, die Kasse von rund 17–20 Mrd. $ erlaubt Rückkäufe und Zukäufe. Die Pipeline ist breit (Faktor-XI-Gerinnungshemmer, Abnehmmittel olatorepatide, Gen-Editing, PNH, Myasthenie), hatte 2026 aber auch einen Fehlschlag (Fianlimab im Melanom). In fünf Jahren entscheidet sich, ob die neuen Produkte das Dupixent-Patentende ab etwa 2031 auffangen; der Burggraben ist die eigene Antikörper-Plattform, nicht ein einzelnes Patent.",
+ "pre_mortem": [
+  "Patentprüfung zu Eylea (’036) fällt gegen Regeneron aus, Nachahmer von Eylea HD rücken näher; gleichzeitig enttäuscht der Ausblick 2027 wegen stark steigender Forschungskosten",
+  "Der Markt erkennt, dass der Gewinnsprung 2026 überwiegend ein einmaliger Effekt des Sanofi-Vertrags war, und bewertet die Aktie wieder mit dem KGV vom Frühjahr (rund 13–14 auf deutlich niedrigere Gewinne)",
+  "Wichtige Pipeline-Studie scheitert erneut (wie Fianlimab im Mai), und die Meistbegünstigungszusage drückt die Preise neuer Medikamente so stark, dass die Pipeline weniger wert ist als gedacht"
+ ],
+ "bull_bedingungen": [
+  "Ausblick 2027 bestätigt einen bereinigten Gewinn von mindestens rund 72 $ je Aktie",
+  "Eylea HD wächst weiter zweistellig und das Patent ’036 hält",
+  "Mindestens ein großer Pipeline-Erfolg (z. B. Abnehmmittel oder Faktor-XI) wird klar sichtbar"
+ ],
+ "gegenthese": "Regeneron ist trotz der Rally auf den Gewinn 2027 nur mit rund 14 bewertet, ohne Nettokasse eher 12 – billiger als der Sektor, bei fast 20 Mrd. $ Kasse und Dupixent-Wachstum von über 30 %. Mehrere große Häuser sehen Kursziele von 1.100–1.243 $, und die drei neuen Produkte von 2026 sind kaum in den Schätzungen enthalten.",
+ "kill_kriterien": [
+  "Schlusskurs unter 960 $ (unter der 50-Tage-Linie 964 $) → kurzfristiger Trend gebrochen",
+  "Entscheidung im Patentverfahren ’036 (bis Anfang März 2027) gegen Regeneron",
+  "Ausblick 2027 (J.P.-Morgan-Konferenz 11.1. oder Zahlen 29.1.) mit Kosten, die den Gewinnkonsens 2027 unter rund 65 $ drücken, oder Eylea HD im Q4 klar unter dem angekündigten Wachstum von rund 10 % zum Vorquartal (eigene Schwellen)",
+  "Positiv-Kipp: Rücksetzer in die Zone 940–970 $ bei intaktem Aufwärtstrend und bestätigtem Ausblick → Urteil neu prüfen"
+ ],
+ "bias_check": "Starkes Recency-Risiko: Die Aktie hat sich vom Juni-Tief (rund 601 $) fast verdoppelt, Nachrichtenlage und neue Kursziele sind fast alle positiv – genau dann ist die Versuchung groß, den Trend fortzuschreiben. Ich habe deshalb den Einmaleffekt aus dem Sanofi-Vertrag und das unter dem Kurs liegende Durchschnittsziel bewusst stark gewichtet. Gegenrichtung: Möglicherweise bestrafe ich die Aktie nur wegen des Anstiegs, obwohl die Bewertung auf Gewinnbasis nicht teuer ist.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-29",
+  "typ": "Quartalszahlen",
+  "kurz": "Q4 und Gesamtjahr 2026 (vor US-Börsenbeginn, Telefonkonferenz 8:30 Uhr US-Ostküste)",
+  "binaer": false,
+  "quelle": "https://www.globenewswire.com/news-release/2026/12/17/3424061/0/en/regeneron-to-report-fourth-quarter-and-full-year-2026-financial-and-operating-results-and-host-conference-call-and-webcast-on-january-29-2027.html"
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 630.0,
+   "annahmen": {
+    "eps_ntm": 60.0,
+    "multiple": "KGV 10,5 (Niveau nach dem Fianlimab-Rückschlag im Mai, damals auf niedrigere Gewinne)",
+    "umsatz_wachstum": "0 bis +3 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "Nettokasse rund 16,9 Mrd. $ (30.9.2026), Zinserträge im EPS enthalten",
+    "rechnung": "60,00 × 10,5 = 630 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Patent ’036 fällt, Eylea-Erosion beschleunigt sich, Ausblick 2027 mit stark steigenden Kosten, Pipeline-Rückschlag.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 50,
+   "kursziel": 1015.0,
+   "annahmen": {
+    "eps_ntm": 70.0,
+    "multiple": "KGV 14,5 (heute rund 14,2 auf den Seeking-Alpha-Konsens 2027)",
+    "umsatz_wachstum": "+5 bis +8 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "Nettokasse, im KGV-Ansatz enthalten",
+    "rechnung": "70,00 × 14,5 = 1.015 $",
+    "hinweis": "EPS leicht unter dem einzigen gefundenen Konsens 2027 (72,65 $, Tier 4), wegen höherer Forschungs- und Steuerkosten",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Dupixent wächst weiter, Eylea HD gleicht die Eylea-Verluste aus, Ausblick 2027 im Rahmen.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 28,
+   "kursziel": 1292.0,
+   "annahmen": {
+    "eps_ntm": 76.0,
+    "multiple": "KGV 17",
+    "umsatz_wachstum": "+10 %",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "76,00 × 17 = 1.292 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Ausblick 2027 über Konsens, Eylea-HD-Patent hält, Fertigspritze zugelassen, Pipeline-Erfolg (Abnehmmittel, Faktor XI).",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424061/0/en/regeneron-to-report-fourth-quarter-and-full-year-2026-financial-and-operating-results-and-host-conference-call-and-webcast-on-january-29-2027.html",
+   "titel": "Regeneron: Zahlen Q4 und Gesamtjahr 2026 am 29.1.2027 (17.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Regeneron legt die Jahreszahlen am 29.1.2027 vor und erläutert sie in einer Telefonkonferenz.",
+   "gegenargument": "Termin allein sagt nichts über den Inhalt; der Ausblick kann schon am 11.1. auf der J.P.-Morgan-Konferenz kommen."
+  },
+  {
+   "url": "https://investor.regeneron.com/news/press-releases",
+   "titel": "Regeneron Investor Relations: Pressemitteilungen (Stand 31.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Seit dem 22.12. keine neue Mitteilung; zuvor Zulassung von Livsayis (18.11.), Dupixent Japan (18.12.), EU-Empfehlung garetosmab (11.12.).",
+   "gegenargument": "Keine Meldung zur Eylea-HD-Fertigspritze – ob die FDA entschieden hat, bleibt offen."
+  },
+  {
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-announces-deal-with-regeneron-to-bring-most-favored-nation-pricing-to-american-patients/",
+   "titel": "Weißes Haus: Preisdeal mit Regeneron (23.4.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Meistbegünstigungspreise für Medicaid und alle neuen Medikamente, Praluent über TrumpRx für 225 $, 27 Mrd. $ US-Investitionen bis 2029.",
+   "gegenargument": "Regierungsmitteilung mit politischer Färbung; finanzielle Wirkung auf Regeneron nicht beziffert, Zollschutz nicht genannt."
+  },
+  {
+   "url": "https://www.dailypolitical.com/2026/12/23/regeneron-pharmaceuticals-nasdaqregn-given-new-1290-00-price-target-at-canaccord-genuity-group.html",
+   "titel": "MarketBeat-Syndikat: Canaccord hebt Ziel auf 1.290 $ (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Canaccord 1.290 $ (Kaufen); Konsens 21 Kaufen/7 Halten, Durchschnittsziel 945,89 $; Insiderverkäufe rund 28,5 Mio. $ im Quartal, zuletzt nach Plan.",
+   "gegenargument": "Automatisch erzeugter Text; Kursziele folgen oft dem Kurs – geht nicht positiv ein, nur als Größenordnung."
+  },
+  {
+   "url": "https://www.trefis.com/stock/regn/articles/640219/where-could-regeneron-stock-be-in-a-year/2026-12-30",
+   "titel": "Trefis: Wo könnte Regeneron in einem Jahr stehen? (30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Optionsmarkt preist für Dezember 2027 rund 747–1.480 $ ein; Prüfstein der Q4-Zahlen ist Eylea HD (+10 % zum Vorquartal angekündigt) gegen die Erosion des alten Eylea.",
+   "gegenargument": "Optionsspannen sind keine Prognose; Trefis wirbt für eigene Produkte."
+  },
+  {
+   "url": "https://www.trefis.com/stock/regn/articles/639852/buying-regeneron-near-its-high-is-not-paying-up/2026-12-29",
+   "titel": "Trefis: Regeneron nahe Hoch zu kaufen ist nicht überteuert (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "KGV rund 22 auf den Vorjahresgewinn; Q4-Umsatz rund 6 Mrd. $ erwartet, darin 1 Mrd. $ Sanofi-Einmalzahlung; Wachstumssprung überzeichnet den Grundtrend.",
+   "gegenargument": "Titel wirbt für den Kauf, der Text nennt selbst die Einmaleffekte – innerer Widerspruch."
+  },
+  {
+   "url": "https://globenewswire.com/news-release/2026/12/22/3425853/0/en/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-w.html",
+   "titel": "Regeneron: Cemdi-poze-Studie in PNH erreicht Hauptziele (22.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die Kombination aus siRNA und Antikörper war in 26 Wochen nicht schlechter als Eculizumab bei Transfusionen und Blutzerfall; Zulassungsantrag 2027.",
+   "gegenargument": "Kleiner Markt, nur Nichtunterlegenheit, ein Todesfall durch Meningokokken und mehr schwere Infektionen; Ravulizumab als heutiger Standard nur explorativ verglichen."
+  },
+  {
+   "url": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results",
+   "titel": "Regeneron: Ergebnis Q3 2026 (Pressemitteilung, 30.10.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +36 % auf 5,12 Mrd. $, bereinigtes EPS 20,07 $, Kasse 18,86 Mrd. $, Schulden 1,99 Mrd. $, Sanofi-Erweiterung mit 1 Mrd. $ Vorauszahlung.",
+   "gegenargument": "Wachstum ist durch den Wegfall der Sanofi-Rückzahlung aufgebläht; altes Eylea −41 %."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000034/regn-20260930.htm",
+   "titel": "Regeneron: Quartalsbericht 10-Q Q3 2026 (SEC) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rund 103,4 Mio. Aktien (22.10.), Rückkäufe 2,36 Mrd. $ in neun Monaten.",
+   "gegenargument": "Rechtsstreit- und Risikoteil nicht gelesen (Seite abgeschnitten)."
+  },
+  {
+   "url": "https://finviz.com/news/412718/regenerons-sanofi-windfall-drives-a-195-beat-but-the-retinal-franchise-is-still-treading-water",
+   "titel": "Earnings Whispers: Sanofi-Effekt treibt Q3, Augenmittel treten auf der Stelle (30.10.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Der Gewinnsprung beruht wesentlich auf dem Ende der Sanofi-Rückzahlung und Einmaleffekten; US-Augenmittel gesamt −1 %, 2027 steigen Forschung und Steuerquote.",
+   "gegenargument": "Der Wegfall der Rückzahlung ist dauerhaft, also kein reiner Einmaleffekt; der Artikel widerspricht sich darin selbst."
+  },
+  {
+   "url": "https://www.investing.com/news/transcripts/regeneron-at-jefferies-conference-growth-patents-and-pipeline-93CH-5033320",
+   "titel": "Investing.com: Regeneron auf der Jefferies-Konferenz (17.11.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Patentprüfung ’036 mit Entscheidung bis Anfang März 2027, Fertigspritze bis Jahresende erwartet, Forschungskosten 2027 +mittlere Zehnerprozente, Zukäufe möglich.",
+   "gegenargument": "Managementaussagen sind eigennützig; ob weitere Patente Eylea HD wirklich bis in die 2030er schützen, ist offen."
+  },
+  {
+   "url": "https://www.courthousenews.com/wp-content/uploads/2026/07/regeneron-new-york-investors-class-action.pdf",
+   "titel": "Klageschrift: Sammelklage von Aktionären wegen Fianlimab (Juli 2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Klage wegen angeblich zu optimistischer Aussagen zur Melanom-Studie, die am 15.5.2026 scheiterte (Kurs −9,8 %).",
+   "gegenargument": "Solche Klagen folgen fast jedem Kurssturz; finanziell für einen Konzern mit 100 Mrd. $ Börsenwert meist unwesentlich."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9255188/regn-price-target-raised-by-wells-fargo-to-1140",
+   "titel": "GuruFocus: Wells Fargo hebt Ziel auf 1.140 $ (Dezember 2026) – nur Suchauszug – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Wells Fargo hebt das Ziel trotz neutraler Einstufung über den Kurs.",
+   "gegenargument": "Kursziele folgen oft dem Kurs; neutrale Einstufung bleibt."
+  },
+  {
+   "url": "https://www.newsminimalist.com/articles/regenerons-rally-is-justified-but-wall-street-remains-cautious-3697d05f",
+   "titel": "News Minimalist/Seeking Alpha: Rally ist verdient (16.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens-EPS 2027 72,65 $, fairer Wert 1.160–1.240 $ bei KGV 15–16.",
+   "gegenargument": "Meinungsbeitrag eines Privatautors über einen Aggregator; Konsenszahl nicht anderweitig bestätigt – geht nur als Annahme, nicht positiv ein."
+  },
+  {
+   "url": "https://finance.yahoo.com/quote/REGN/analysis",
+   "titel": "Yahoo Finance: Regeneron-Schätzungen (Stand 23.10.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "EPS 2026 58,85 $ (vor 90 Tagen 45,85 $), 9 Anhebungen gegen 1 Senkung in 30 Tagen; Wachstum 2027 nur +6,6 %.",
+   "gegenargument": "Zwei Monate alt und vor den Q3-Zahlen; 2027 seither vermutlich höher."
+  },
+  {
+   "url": "https://www.trefis.com/stock/regn/articles/631354/what-could-send-regeneron-stock-higher-in-the-next-six-months/2026-12-04",
+   "titel": "Trefis: Was die Aktie in sechs Monaten bewegen kann (4.12.2026) – aus früherer Prüfung (23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Termine: Fertigspritze bis Jahresende, Q4 mit Sanofi-Vorauszahlung im Januar, Odronextamab im Februar; Erinnerung an −26 % von Januar bis Juni 2026.",
+   "gegenargument": "Allgemeine Liste ohne Bewertung der Wahrscheinlichkeiten."
+  }
+ ],
+ "negativ_suche": [
+  "Regeneron downgrade OR \"cut to\" OR lawsuit OR \"short seller\" December 2026 (01.01.2027; nur alte Sammelklagen – Eylea-Kreditkartengebühren 2024/25 und Fianlimab 2026 –, keine neue Herabstufung, kein Short-Seller-Bericht)",
+  "Regeneron Eylea HD prefilled syringe FDA approval December 2026 (01.01.2027; nur frühere Ablehnungen wegen Abfüllwerk, keine neue Entscheidung gefunden)",
+  "Regeneron Alvotech inter partes review patent aflibercept PTAB decision 2027 (01.01.2027; nur ältere Verfahrensberichte, keine Entscheidung)",
+  "Regeneron announces December 28–31 2026 (01.01.2027; keine neue Firmenmeldung, nur Zahlentermin 29.1. und Trefis-Artikel)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,94 $ (zuletzt zahlbar 3.12.2026 laut Q3-Mitteilung), beim Kurs 1.026,73 $ rund 0,4 % im Jahr (eigene Rechnung). US-Quellensteuer 15 % (mit W-8BEN) anrechenbar. In den Szenarien nicht enthalten.",
+  "quelle": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results"
+ },
+ "selbstkritik": "Seit der letzten vollen Prüfung kam wenig Neues: Zahlentermin, ein weiteres Kursziel und der schon im April geschlossene Preisdeal, den ich erst jetzt geprüft habe. Der wichtigste Bewertungsbaustein – der Gewinnkonsens 2027 – bleibt schwach belegt und widersprüchlich, weil Schätzungsseiten heute nicht abrufbar waren; Kursziele stammen aus automatisch erzeugten Syndikat-Texten.",
+ "handelbarkeit": "Xetra, Tradegate, L&S; Spread meist unter 0,3 % (Erfahrungswert, nicht einzeln geprüft); hoher Stückpreis (rund 975 €) erschwert kleine Einsätze",
+ "erwartete_haltedauer": "9–18 Monate (Schätzung)"
+}
