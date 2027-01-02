@@ -1,0 +1,285 @@
+{
+ "symbol": "TMO",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Thermo Fisher läuft operativ gut und Analysten heben ihre Ziele an, aber die Aktie steht nach +55 % in sechs Monaten am Rekordhoch, 23 % über der 200-Tage-Linie und kostet rund das 27-Fache des erwarteten Gewinns – Rücksetzer Richtung 610–670 $ abwarten.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 10,
+   "max": 15,
+   "begruendung": "Schluss 31.12.: 720,36 $, 1,3 % unter dem 52-Wochen-Hoch (729,65 $; neues Hoch am 24.12. laut MarketBeat-Netzwerk), über der 50-Tage-Linie (698,21 $) und 23,3 % über der steigenden 200-Tage-Linie (584,30 $, Steigung +3,3 %). Wochentiefs steigen (464,27 → 609,37 → 669,54 $), die letzten Tagestiefs nicht (676,96 → 662,67 $). Sechs Monate +55 %, 40 Prozentpunkte besser als der Sektor; drei Monate +10 %. Klarer Aufwärtstrend, aber stark überdehnt.",
+   "quellen": [
+    "https://www.thelincolnianonline.com/2026/12/24/thermo-fisher-scientific-nysetmo-sets-new-12-month-high-time-to-buy.html"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 6,
+   "max": 20,
+   "begruendung": "Forward-KGV laut Dashboard 26,7 (Sektor-Median 24,3), stockanalysis 26,0 bei PEG 2,6 (Stand 14.11.). Konsens-EPS 2026 25,26–25,28 $ (stockanalysis, MarketBeat-Netzwerk); ein Konsens für 2027 ist frei nicht verfügbar – bei rund 9 % Wachstum wären es etwa 27,60 $ (eigene Schätzung) → KGV rund 26 auf 2027. Vor gut einem Jahr lag das Forward-KGV bei 21. Durchschnittsziel 719–723 $ laut MarketBeat-Netzwerk (Dezember), 755 $ laut stockanalysis (19.11.) – also etwa beim Kurs. Der Kurs unterstellt eine anhaltende Erholung der Pharma-Forschungsausgaben; ein Sicherheitsabschlag ist nicht vorhanden.",
+   "quellen": [
+    "https://stockanalysis.com/stocks/tmo/statistics",
+    "https://stockanalysis.com/stocks/tmo/forecast/",
+    "https://www.defenseworld.net/2026/12/11/thermo-fisher-scientific-nysetmo-given-new-780-00-price-target-at-hsbc.html",
+    "https://www.thelincolnianonline.com/2026/12/24/thermo-fisher-scientific-nysetmo-sets-new-12-month-high-time-to-buy.html"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "Q3 2026 (8-K 21.10.): Umsatz 12,14 Mrd. $ (+9 %, organisch +6 %), bereinigtes EPS 6,68 $ (+15 %), bereinigte operative Marge 24,5 %. Freier Cashflow 7,6 Mrd. $ in zwölf Monaten, Schulden 41,4 Mrd. $, Nettoverschuldung 35,3 Mrd. $, Schulden/EBITDA 3,3, Aktienzahl −1,9 % im Jahr (stockanalysis, 14.11.). Schwächen: Diagnostik schrumpft, Life Sciences Solutions nur +1 % organisch, Verschuldung durch Zukäufe (Clario) relativ hoch.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000097745/000009774526000173/q32026earnings8kex99_1.htm",
+    "https://stockanalysis.com/stocks/tmo/statistics"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Prognose 2026 am 21.10. angehoben (EPS 25,13–25,43 $). Im Dezember Zielanhebungen: HSBC 740 → 780 $ (Kaufen, 10./11.12.), JPMorgan 820 → 850 $ (Overweight, um den 7.12.); Wells Fargo neu mit 850 $. CEO Casper stellte am 19.11. ein 2027 in Aussicht, das innerhalb der Spanne von 3–6 % organischem Wachstum stärker als 2026 (rund 4 %) ausfallen soll; Pharma/Biotech (rund 60 % des Umsatzes) wachsen hoch einstellig, China zweistellig. Dagegen: DZ Bank stufte im Oktober auf Halten ab, Insider verkauften im Quartal 42.831 Aktien für rund 30 Mio. $ (CEO am 7.12. nach 10b5-1-Plan, Form 4 nicht selbst geprüft). Short-Interest niedrig (1,3 % des Streubesitzes, 2 Tage). Ein gemessener Revisionstrend für den Gewinn 2027 fehlt.",
+   "quellen": [
+    "https://www.defenseworld.net/2026/12/11/thermo-fisher-scientific-nysetmo-given-new-780-00-price-target-at-hsbc.html",
+    "https://www.thecerbatgem.com/2026/12/10/thermo-fisher-scientific-nysetmo-price-target-raised-to-850-00.html",
+    "https://uk.investing.com/news/stock-market-news/thermo-fisher-at-ubs-2026-ceo-call-series-growth-outlook-brightens-93CH-4993598",
+    "https://www.thelincolnianonline.com/2026/12/24/thermo-fisher-scientific-nysetmo-sets-new-12-month-high-time-to-buy.html",
+    "https://stockanalysis.com/stocks/tmo/statistics"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Rückenwind: Pharma-Ausgaben erholen sich (laut CEO ‚nicht am Höhepunkt‘), Rückverlagerung von Produktion in die USA, China wächst. Gegenwind: Forschungsgelder von Hochschulen und Behörden stagnierten und sollten 2026 leicht sinken; Medicare-Preissenkungen (seit 1.1.2027 für 15 Mittel) und die Patentklippe 2031/32 (Barclays rund 120 Mrd. $, laut Dashboard-Sektornews) können die Forschungsbudgets der Kunden mittelfristig dämpfen. Neue US-Zölle zum 1.1.2027 betreffen nur Möbel/Küchenschränke. Hoch bewertete Defensivwerte sind zinsempfindlich; Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://uk.investing.com/news/stock-market-news/thermo-fisher-at-ubs-2026-ceo-call-series-growth-outlook-brightens-93CH-4993598",
+    "https://newsweek.com/major-tax-and-tariff-changes-coming-january-1-12889613",
+    "https://www.cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 7,
+   "max": 10,
+   "begruendung": "Auftritt von CEO Casper auf der J.P. Morgan Healthcare Conference am 12.1.2027, 12:45 Uhr ET (Business Wire, 28.12.) – mögliche erste Aussagen zu 2027. Jahreszahlen mit Prognose 2027 voraussichtlich Ende Januar/Anfang Februar (Vorjahr 29.1.2026, Termin 2027 nicht angekündigt; laut CEO ‚Anfang Februar‘), also über fünf Handelstage entfernt. Die Prognose 2027 entscheidet, ob das hohe KGV hält. Kein binäres Ereignis bekannt.",
+   "quellen": [
+    "https://www.businesswire.com/news/home/20261228846917/en/Thermo-Fisher-Scientific-to-Present-at-the-J.P.-Morgan-2027-Healthcare-Conference",
+    "https://www.businesswire.com/news/home/20251226000857/en/Thermo-Fisher-Scientific-to-Hold-Earnings-Conference-Call-on-Thursday-January-29-2026/",
+    "https://uk.investing.com/news/stock-market-news/thermo-fisher-at-ubs-2026-ceo-call-series-growth-outlook-brightens-93CH-4993598"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Quartalszahlen aus dem 8-K und Konferenztermin aus Business Wire (Tier 1), Kennzahlen von stockanalysis (Stand 14.11.). Schwach: Kein Gewinnkonsens 2027 frei verfügbar (stockanalysis Pro, Chartmill/Barchart leer), Kursziele und Insiderdaten nur aus automatisch erzeugten MarketBeat-Ablegern (Tier 4), Durchschnittsziel je nach Quelle 719–755 $; die CEO-Aussagen zu 2027 stammen aus einer Investing.com-Zusammenfassung mit möglicher Jahresverwechslung.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000097745/000009774526000173/q32026earnings8kex99_1.htm",
+    "https://stockanalysis.com/stocks/tmo/statistics",
+    "https://stockanalysis.com/stocks/tmo/forecast/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Thermo Fisher ist der größte Anbieter von Laborgeräten, Verbrauchsmaterial und Auftragsdiensten für Pharma und Forschung; Größe, Breite des Sortiments und eingebettete Verbrauchsmaterialien schaffen Wechselkosten und einen soliden Burggraben. Das Management hat Zukäufe (zuletzt Clario) verlässlich integriert und Prognosen meist eingehalten; das Ziel von 7 % organischem Wachstum 2028 steht. Gegen das Modell sprechen die Abhängigkeit von Pharma-Forschungsbudgets – die durch Medicare-Preissenkungen und die Patentklippe 2031/32 unter Druck kommen können – und von staatlicher Forschungsförderung sowie die durch Zukäufe gestiegene Verschuldung. In fünf Jahren dürfte das Geschäft größer sein; die Frage ist der heutige Preis.",
+ "pre_mortem": [
+  "Prognose 2027 mit nur 3–4 % organischem Wachstum enttäuscht die nach der Rally hohen Erwartungen; das KGV fällt zurück Richtung 20",
+  "Pharma-Kunden kürzen Investitionen (Medicare-Preise, Patentabläufe), US-Forschungsförderung wird weiter gekürzt",
+  "Steigende Zinsen und Rotation aus hoch bewerteten Qualitätswerten"
+ ],
+ "bull_bedingungen": [
+  "Prognose 2027 mit mindestens 5 % organischem Wachstum und zweistelligem Gewinnwachstum",
+  "Weiter starke Bioprocessing- und Pharma-Dienste-Nachfrage",
+  "Markt hält das KGV um 30"
+ ],
+ "gegenthese": "Thermo Fisher hat die Prognose angehoben, Margen und Cashflow verbessert, der CEO stellt ein stärkeres 2027 in Aussicht und die Banken heben ihre Ziele auf bis zu 850 $ an; der Aufwärtstrend ist intakt und Qualität rechtfertigt eine Prämie. Wer auf einen Rücksetzer bis 614 $ wartet, verpasst womöglich den Rest der Erholung.",
+ "kill_kriterien": [
+  "Schlusskurs unter 651,98 $ (60-Tage-Tief) → Trendbruch, Urteil neu prüfen",
+  "Prognose 2027 mit organischem Wachstum unter 3 % oder bereinigtem EPS-Wachstum unter 7 % (eigene Schwelle)",
+  "Positiv-Kipp für den Einstieg: Rücksetzer in die Zone 610–670 $ (Wochen-Tiefs 11.9./20.11.) bei bestätigter Prognose"
+ ],
+ "bias_check": "Rekordhoch und +55 % in sechs Monaten sind klassische Recency-Fallen, die vielen Zielanhebungen verstärken den Herdeneffekt (Kursziele folgen oft dem Kurs). Die operative Stärke ist belegt, aber im Kurs; deshalb streng bei der Bewertung. Umgekehrt: Bei Qualitätswerten im echten Aufwärtstrend ist ‚zu teuer‘ oft zu früh – deshalb ‚eingeschränkt‘, nicht ‚widersprochen‘.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-28",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "Thermo Fisher: Q4- und Jahreszahlen 2026 mit Prognose 2027 – Termin geschätzt (Vorjahr 29.1.2026), noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 27,
+   "kursziel": 494.0,
+   "annahmen": {
+    "eps_2027": 26.0,
+    "multiple": "KGV 19 (Niveau vor der Rally, Forward-KGV Nov. 2025: 21)",
+    "umsatz_wachstum": "+3 % organisch",
+    "verwaesserung": "keine (Rückkäufe, Aktienzahl −1,9 %)",
+    "nettoverschuldung": "35,3 Mrd. $, im KGV-Ansatz nicht gesondert abgezogen",
+    "rechnung": "26,00 × 19 = 494,00 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Schwache Prognose 2027, Pharma- und Hochschulbudgets bleiben knapp, Rotation aus teuren Qualitätswerten.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 51,
+   "kursziel": 717.6,
+   "annahmen": {
+    "eps_2027": 27.6,
+    "multiple": "KGV 26 (heute 26,7 auf die nächsten 12 Monate)",
+    "umsatz_wachstum": "+4–5 % organisch",
+    "verwaesserung": "keine (Rückkäufe)",
+    "nettoverschuldung": "35,3 Mrd. $, im KGV-Ansatz nicht gesondert abgezogen",
+    "rechnung": "27,60 × 26 = 717,60 $",
+    "hinweis": "EPS 2027 geschätzt: Konsens 2026 (25,28 $) plus rund 9 %; kein freier Konsenswert für 2027 gefunden",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Prognose 2027 mit rund 9–10 % Gewinnwachstum, das KGV bleibt etwa auf heutigem Niveau.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 892.8,
+   "annahmen": {
+    "eps_2027": 28.8,
+    "multiple": "KGV 31",
+    "umsatz_wachstum": "+6–7 % organisch",
+    "verwaesserung": "keine (Rückkäufe)",
+    "rechnung": "28,80 × 31 = 892,80 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Kräftige Erholung der Pharma-Ausgaben, Prognose über Erwartung, Markt zahlt eine Wachstumsprämie.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000097745/000009774526000173/q32026earnings8kex99_1.htm",
+   "titel": "Thermo Fisher: Third Quarter 2026 Results (8-K, 21.10.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +9 % (organisch +6 %), bereinigtes EPS +15 % auf 6,68 $, Marge 24,5 %, Prognose 2026 angehoben.",
+   "gegenargument": "Ein Teil des Gewinns ist einmalig (Zollrückerstattung); Diagnostik schrumpft."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261228846917/en/Thermo-Fisher-Scientific-to-Present-at-the-J.P.-Morgan-2027-Healthcare-Conference",
+   "titel": "Business Wire: Thermo Fisher to present at the J.P. Morgan 2027 Healthcare Conference (28.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "unklar",
+   "kernaussage": "CEO Casper präsentiert am 12.1.2027 um 12:45 Uhr ET; kein Hinweis auf vorläufige Zahlen oder Prognose.",
+   "gegenargument": "Ein Auftritt ist kein Ereignis; Kursrelevanz nur, falls dort Aussagen zu 2027 fallen."
+  },
+  {
+   "url": "https://uk.investing.com/news/stock-market-news/thermo-fisher-at-ubs-2026-ceo-call-series-growth-outlook-brightens-93CH-4993598",
+   "titel": "Investing.com: Thermo Fisher at UBS 2026 CEO Call Series (19.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "CEO: 2027 innerhalb von 3–6 % organisch, aber stärker als 2026 (rund 4 %); Ziel 7 % für 2028 bleibt; Pharma/Biotech hoch einstellig, China zweistellig, Hochschulen schwach.",
+   "gegenargument": "Managementaussage, zudem mischt die Zusammenfassung Jahreszahlen 2025/2026 – Periodenzuordnung unsicher."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/tmo/statistics",
+   "titel": "stockanalysis.com: Thermo Fisher Statistics (Stand 14.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Forward-KGV 26, PEG 2,6, Nettoverschuldung 35,3 Mrd. $, freier Cashflow 7,6 Mrd. $, Short-Quote 1,3 %.",
+   "gegenargument": "Sieben Wochen alt; seither ist der Kurs weiter gestiegen."
+  },
+  {
+   "url": "https://stockanalysis.com/stocks/tmo/forecast/",
+   "titel": "stockanalysis.com: Thermo Fisher Forecast (Stand 19.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens Kaufen, Durchschnittsziel 755 $ (590–830 $), EPS 2026 25,28 $, Umsatz 48,0 Mrd. $.",
+   "gegenargument": "Werte für 2027 gesperrt; Zielspanne weicht von anderen Zählungen (719–723 $) ab."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/11/thermo-fisher-scientific-nysetmo-given-new-780-00-price-target-at-hsbc.html",
+   "titel": "Defense World (MarketBeat-Netzwerk): HSBC raises TMO target to 780 $ (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "HSBC hebt das Ziel von 740 auf 780 $ (Kaufen); Durchschnittsziel 718,84 $, 23 Kauf/3 Halten.",
+   "gegenargument": "Automatisch erzeugter Text; Zielanhebungen folgen oft nur dem Kurs – nur als Warnsignal für Herdenverhalten gewertet."
+  },
+  {
+   "url": "https://www.thecerbatgem.com/2026/12/10/thermo-fisher-scientific-nysetmo-price-target-raised-to-850-00.html",
+   "titel": "The Cerbat Gem (MarketBeat-Netzwerk): JPMorgan raises TMO target to 850 $ (10.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan hebt das Ziel von 820 auf 850 $ (Overweight).",
+   "gegenargument": "Automatisch erzeugter Text, Datum des Research unklar; keine positive Gewichtung."
+  },
+  {
+   "url": "https://www.thelincolnianonline.com/2026/12/24/thermo-fisher-scientific-nysetmo-sets-new-12-month-high-time-to-buy.html",
+   "titel": "The Lincolnian (MarketBeat-Netzwerk): Thermo Fisher sets new 12-month high (24.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Neues Jahreshoch 727,71 $ am 24.12.; Insiderverkäufe 42.831 Aktien (rund 30 Mio. $) im Quartal, CEO am 7.12. nach Plan; Dividende 0,47 $ je Quartal.",
+   "gegenargument": "Werbefinanzierter Textgenerator, Form 4 nicht selbst geprüft – nur als Warnsignal."
+  },
+  {
+   "url": "https://newsweek.com/major-tax-and-tariff-changes-coming-january-1-12889613",
+   "titel": "Newsweek: Major tax and tariff changes coming January 1 (29.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Neue Zölle zum 1.1.2027 nur auf Polstermöbel und Küchenschränke; nichts zu Laborgeräten.",
+   "gegenargument": "Neue Zollankündigungen bleiben jederzeit möglich."
+  }
+ ],
+ "negativ_suche": [
+  "Thermo Fisher lawsuit OR \"short seller\" OR \"guidance cut\" OR risk NIH funding academic government 2027 outlook (2.1.2027; keine Klage/kein Short-Report gefunden; ein ‚Short Sell‘-PDF einer unbekannten Seite ohne Datum verworfen; Risiko Hochschul-/Behördenbudgets bestätigt)",
+  "Thermo Fisher TMO stock downgrade OR \"price target\" December 2026 record high (2.1.2027; DZ-Bank-Abstufung Oktober, im Dezember nur Zielanhebungen; Insiderverkäufe nach Plan)",
+  "Thermo Fisher 2027 EPS estimate consensus (2.1.2027; kein frei zugänglicher Konsens für 2027)"
+ ],
+ "tipp_pruefung": null,
+ "dividende": {
+  "hinweis": "Quartalsdividende 0,47 $ (1,88 $ im Jahr, rund 0,3 % Rendite), nächste Zahlung 15.1.2027. US-Quellensteuer 15 % bei W-8BEN, anrechenbar. Für die Anlageentscheidung unerheblich, nicht in den Szenarien enthalten.",
+  "quelle": "https://www.thelincolnianonline.com/2026/12/24/thermo-fisher-scientific-nysetmo-sets-new-12-month-high-time-to-buy.html"
+ },
+ "selbstkritik": "Der Gewinn 2027 ist weiterhin meine Schätzung (25,28 $ + rund 9 %), nicht der Konsens. Die Dezember-Zielanhebungen stammen nur aus automatisch erzeugten Tier-4-Texten und fließen nicht positiv ein; die leichte Anhebung von P4 stützt sich auf die (managementeigene) Aussage zu 2027. Der Termin der Q4-Zahlen ist geschätzt; liegt er später (laut CEO ‚Anfang Februar‘), verschiebt sich nur die Gültigkeit.",
+ "handelbarkeit": "Xetra, Tradegate und L&S handelbar; Spread meist unter 0,2 % (Erfahrungswert, nicht einzeln geprüft); hoher Stückpreis (~683 €)",
+ "erwartete_haltedauer": "12–24 Monate (Schätzung)",
+ "datenluecken": [
+  "Gewinnkonsens 2027 in Dollar und Revisionstrend",
+  "Bestätigter Termin der Q4-Zahlen",
+  "Form 4 der Insiderverkäufe nicht selbst geprüft"
+ ]
+}

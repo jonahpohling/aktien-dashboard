@@ -1,0 +1,244 @@
+{
+ "symbol": "LHX",
+ "risikoklasse": "qualitaet",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen, nur deutlich tiefer: L3Harris ist mit rund 21-fachem erwartetem Gewinn fair bewertet und baut das gefragte Raketenmotoren-Geschäft aus, aber der Kurs liegt unter der fallenden 200-Tage-Linie, das US-Verteidigungsgesetz ist im Dezember erstmals seit 65 Jahren gescheitert, der Haushalt ist nur bis 19.3. gesichert und Ende Januar kommen die Jahreszahlen.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 31.12.: 273,50 $, 4,5 % unter der fallenden 200-Tage-Linie (286,33 $, Steigung −2,8 %; eigene 40-Wochen-Näherung 288,86 $), aber über der 50-Tage-Linie (265,65 $); die 50-Tage-Linie liegt noch unter der 200-Tage-Linie. Wochentiefs steigen (235,51 $ im Oktober → 248,74 $ im November), Tagestiefs zuletzt auch (256,42 → 273,31 $). Drei Monate +14,7 % (0,3 Punkte besser als der Sektor), sechs Monate −10,3 % (23 Punkte schwächer). Schwankung 30,9 % im Jahr, im eigenen Mittel. Seit Mitte Dezember seitwärts knapp unter einer Widerstandszone von 276–279 $; darüber 286–289 $.",
+   "quellen": []
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "begruendung": "KGV 25,5 (Sektor-Median 33,8), erwartetes KGV 20,8 (Sektor 20,8) – im Rüstungsvergleich durchschnittlich. Gewinnprognose 2026 (GAAP 12,25–12,35 $) → KGV rund 22; bereinigtes KGV rund 24 nahe dem 13-Jahres-Median, rund 14-facher freier Cashflow (24/7 Wall St., 29.12.). Nettoschulden rund 8,5 Mrd. $ (11,0 Mrd. Schulden, 2,5 Mrd. Cash). Der Kurs setzt etwa 7–9 % Gewinnwachstum voraus – passt zum organischen Wachstum von 9 % im dritten Quartal. Mittleres Analystenziel 323,24 $ (24 Analysten, 15 Kaufen, 9 Halten, keine Verkaufen; 24/7 Wall St.).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "begruendung": "Drittes Quartal (8-K 29.10.): Umsatz 6,06 Mrd. $ (+7 %, organisch +9 %), operative Marge 13,0 % (+2 Punkte), freier Cashflow 1,26 Mrd. $, Rekord-Auftragsbestand 53,2 Mrd. $, davon aber nur rund 31 Mrd. $ finanziert; die großen Raketenmotor-Aufträge (THAAD, PAC-3) sind noch nicht endgültig bepreist. Schulden 11,0 Mrd. $ bei 2,5 Mrd. $ Cash – tragbar. Schwächen: Cashflow-Ziel 2028 von 3,5 auf 3,0 Mrd. $ gesenkt, Rückkäufe auf 598 Mio. $ in neun Monaten halbiert, Pentagon hält Vorzugsaktien an der Raketensparte. Neu: Spatenstich für den Ausbau des Raketenmotoren-Werks in Virginia (über 1 Mrd. $, dreifache Munitionsfertigung, 18.12.) – Wachstum, aber auch hohe Investitionen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/",
+    "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 5,
+   "begruendung": "Gemischt. Positiv: Laut 24/7 Wall St. im letzten Monat 8 Erhöhungen und 3 Senkungen der Gewinnschätzungen 2027 (nicht in einer Primärdatenbank geprüft); Gewinnprognose 2026 im Oktober angehoben; Obergrenze eines Funkgeräte-Rahmenvertrags für Auslandskunden um 6 Mrd. $ auf 9,8 Mrd. $ bis 2031 erhöht (Rahmen, kein fester Auftrag; Simply Wall St via Yahoo, 25.12.). Negativ: Cashflow-Ziel 2028 gesenkt; TD Cowen hält ‚Trump-Programme‘ wie Golden Dome nach den Zwischenwahlen für gefährdet; seit 2.12. prüft der Generalinspekteur des Verkehrsministeriums auf Bitten von Minister Duffy die Rolle von L3Harris beim landesweiten Flugsicherungs-Ausfall (Bloomberg-Schlagzeile: rund 20.000 Flugausfälle) – Ergebnis offen. Keine Insiderkäufe bekannt.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/",
+    "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-l3harris-200926483.html",
+    "https://www.bloomberg.com/news/articles/2026-12-02/duffy-says-more-oversight-of-l3harris-needed-after-faa-outage"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Schlechter als am 24.12. bewertet: Der Senat ließ das Verteidigungs-Rahmengesetz 2027 (NDAA, 1,15 Bio. $) am 20./21.12. mit 56:42 scheitern (60 nötig), weil Demokraten eine Begrenzung des Iran-Kriegs verlangen; damit reißt eine 65-jährige Serie. Ab 3.1. kontrollieren die Demokraten den Kongress; Senator Coons erwartet einen Haushalt ‚näher an einer Billion als an 1,5 Billionen‘. Mehrjahresverträge für Waffensysteme, an denen L3Harris beteiligt ist, hängen am NDAA; die Raketensparte nennt das ‚besorgniserregend‘ (Defense News). Finanzierung nur per Übergangsgesetz bis 19.3. Für Euro-Anleger zählt zusätzlich der Dollar (EUR/USD 1,0544).",
+   "quellen": [
+    "https://www.militarytimes.com/2026/12/21/defense-bill-stalls-in-senate/",
+    "https://ndaa.ai/answers",
+    "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+    "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 6,
+   "begruendung": "Keine Zahlen in den nächsten fünf Handelstagen. Jahreszahlen 2026 mit erstem Ausblick 2027 voraussichtlich Do., 28.1.2027 (24/7 Wall St.; Vorjahr 29.1.; Termin noch nicht angekündigt). Dazu ohne festes Datum: neuer NDAA-Anlauf im Januar, Haushaltsfrist 19.3., Prüfbericht zum Flugsicherungs-Ausfall, Börsengang der Raketensparte (Ziel Mitte 2027; Verschiebung im Juli 2026 kostete rund 11 % an einem Tag).",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/",
+    "https://www.militarytimes.com/2026/12/21/defense-bill-stalls-in-senate/"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Zahlen, Prognose, Schulden und Cashflow aus der Quartalsmitteilung (8-K, Tier 1); NDAA-Scheitern durch Military Times und mehrere AP-Lokalsender bestätigt. Dashboard-Kennzahlen stimmig (273,50/10,74 = 25,5). Schwach: Schätzungsrevisionen und Analystenziele nur über 24/7 Wall St.; Bloomberg-Artikel zur FAA-Prüfung nur als Schlagzeile; Termin der Jahreszahlen offen; Handelbarkeit in Deutschland nicht geprüft.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+    "https://www.militarytimes.com/2026/12/21/defense-bill-stalls-in-senate/"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "L3Harris ist nach der Aerojet-Übernahme einer von nur zwei großen US-Herstellern fester Raketenmotoren und baut die Kapazität stark aus (Virginia: dreifache Munitionsfertigung, Javelin-Motoren ab Mitte 2027 automatisiert) – ein Engpassgeschäft mit hohen Eintrittsbarrieren. Dazu kommen Funkgeräte, Satelliten und Sensoren mit langen Staatsverträgen. Gegen das Modell sprechen die Abhängigkeit von einem politisch umkämpften US-Haushalt, Festpreisrisiken bei noch nicht bepreisten Großaufträgen und eine Kapitalallokation, die Rückkäufe zugunsten hoher Investitionen zurückstellt.",
+ "pre_mortem": [
+  "Der demokratische Kongress kürzt den Verteidigungshaushalt 2027 deutlich unter den Antrag und koppelt ihn an Iran-Auflagen; Übergangsgesetze ziehen sich, Mehrjahresverträge und neue Aufträge verzögern sich",
+  "Der Ausblick 2027 am 28.1. enttäuscht (Margendruck aus Festpreisverträgen und Anlaufkosten der Raketenwerke), Analysten senken Ziele",
+  "Die Prüfung zum Flugsicherungs-Ausfall findet Vertragsverletzungen; der Börsengang der Raketensparte wird erneut verschoben"
+ ],
+ "bull_bedingungen": [
+  "NDAA und Haushalt 2027 kommen bis März mit viel Geld für Raketen und Munition",
+  "Ausblick 2027 mit 7–9 % organischem Wachstum und stabiler Marge",
+  "Erfolgreicher Börsengang der Raketensparte zu hoher Bewertung"
+ ],
+ "gegenthese": "Mit 53 Mrd. $ Auftragsbestand, Raketenmotoren als Engpassprodukt und einer zweimal angehobenen Prognose ist ein erwartetes KGV um 21 für einen Qualitätswert eher günstig; Munition gilt auch bei einem kleineren Haushalt als vorrangig, und das mittlere Analystenziel liegt rund 18 % über dem Kurs. Die Aktie hat das Scheitern des NDAA am 21.12. praktisch ohne Kursverlust verkraftet – die politischen Sorgen scheinen weitgehend eingepreist.",
+ "kill_kriterien": [
+  "Zwei Wochenschlüsse über 290 $ (über der 200-Tage-Linie) → Trendwende, Urteil neu prüfen",
+  "Schlusskurs unter 248 $ (Wochentief November) → Erholung gescheitert; unter 232 $ (52-Wochen-Tief) → Abwärtstrend",
+  "Ausblick 2027 am 28.1. mit Umsatz- oder Margenrückgang",
+  "Haushalt 2027 deutlich unter 1 Bio. $ oder Munitions-Mehrjahresverträge gestrichen; Prüfbericht zum Flugausfall mit Vertragsverletzung"
+ ],
+ "bias_check": "Die Story ‚Raketen werden immer gebraucht‘ ist stark; ich habe geprüft, dass die Großaufträge nur teilweise finanziert und noch nicht bepreist sind und dass der 6-Mrd.-$-Funkvertrag nur eine Obergrenze ist. Umgekehrt wollte ich das NDAA-Scheitern nicht überbewerten, weil der Kurs darauf kaum reagierte – es kostet daher in P5 zwei Punkte, nicht mehr. Die Schätzungsrevisionen stammen aus einer einzigen Tier-3-Quelle.",
+ "naechstes_ereignis": {
+  "datum": "2027-01-28",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen (voraussichtlich)",
+  "titel": "L3Harris: Q4-/Jahreszahlen 2026 und Ausblick 2027 – laut 24/7 Wall St. voraussichtlich 28.1. (Vorjahr 29.1.), noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 192.0,
+   "annahmen": {
+    "eps_2028": 12.8,
+    "kgv": 15.0,
+    "rechnung": "12,80 $ (kaum Wachstum ggü. 2026-Prognose 12,25–12,35 $) × KGV 15 = 192 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Haushalt 2027 deutlich gekürzt und an Iran-Auflagen geknüpft, schwacher Ausblick, Rüstungswerte weiter abgewertet.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 48,
+   "kursziel": 284.0,
+   "annahmen": {
+    "eps_2028": 14.2,
+    "kgv": 20.0,
+    "rechnung": "In 12 Monaten preist der Markt den Gewinn 2028: 13,15 $ für 2027 (Kurs ÷ erwartetes KGV im Dashboard: 273,50 / 20,8) + 8 % ≈ 14,20 $ × KGV 20 (heutiges erwartetes KGV) = 284 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Haushalt mit Verzögerung, aber stabil für Munition; Ausblick 2027 im Rahmen, Raketensparte wächst zweistellig.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 23,
+   "kursziel": 360.0,
+   "annahmen": {
+    "eps_2028": 15.0,
+    "kgv": 24.0,
+    "rechnung": "15,00 $ × KGV 24 = 360 $ (nahe am Bank-of-America-Ziel 375 $ vom November)",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "NDAA und Haushalt nahe am Antrag, starker Ausblick, erfolgreicher Börsengang der Raketensparte.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "NYSE-Wert (USD); an deutschen Plätzen (u. a. Tradegate, L&S) üblicherweise handelbar, Spread heute nicht geprüft – Order am besten zu US-Handelszeiten (15:30–22:00) mit Limit.",
+ "erwartete_haltedauer": "6–12 Monate bis zum Base-Ziel (Schätzung)",
+ "dividende": {
+  "betrag_jahr": 5.0,
+  "waehrung": "USD",
+  "rendite_pct": 1.8,
+  "hinweis": "1,25 $ je Quartal (zuletzt gezahlt 18.12.2026, laut Defense World); US-Quellensteuer 15 % mit W-8BEN anrechenbar. In den Szenarien nicht enthalten."
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0000202058/000020205826000084/exhibit991q3cy26earnings.htm",
+   "titel": "L3Harris 8-K: Ergebnisse drittes Quartal 2026 (29.10.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz +7 % (organisch +9 %), freier Cashflow 1,26 Mrd. $, Auftragsbestand 53,2 Mrd. $, Gewinnprognose 2026 angehoben, Schulden 11 Mrd. $.",
+   "gegenargument": "Über zwei Monate alt; die Rekordaufträge für Raketenmotoren sind noch nicht endgültig bepreist."
+  },
+  {
+   "url": "https://www.militarytimes.com/2026/12/21/defense-bill-stalls-in-senate/",
+   "titel": "Military Times: Verteidigungsgesetz scheitert im Senat (21.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "kernaussage": "Der Senat lehnte die Debatte über das 1,15-Bio.-$-NDAA mit 56:42 ab, weil Demokraten eine Begrenzung des Iran-Kriegs verlangen; ab 3.1. führt ein demokratischer Kongress, ein neuer Anlauf ist für Januar geplant.",
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "gegenargument": "Das NDAA regelt Befugnisse, nicht das Geld; die Finanzierung läuft per Übergangsgesetz weiter, und ein Gesetz im Frühjahr ist wahrscheinlich."
+  },
+  {
+   "url": "https://ndaa.ai/answers",
+   "titel": "NDAA-Tracker: Stand FY2027 (29.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Haus lehnte die Kompromissfassung am 16.12. ab (205:216), Senat verweigerte am 20.12. die Debatte; ohne Gesetz bis 3.1. verfallen beide Entwürfe.",
+   "gegenargument": "Unbekannter Betreiber, widersprüchliche Gesetzesnummern; nur zur Bestätigung der Military-Times-Fakten genutzt."
+  },
+  {
+   "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+   "titel": "Defense News: L3Harris beginnt 1-Mrd.-$-Ausbau des Raketenmotoren-Werks, während das Gesetz feststeckt (18.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Ausbau in Virginia verdreifacht die Munitionsfertigung; Mehrjahresverträge für fünf Waffensysteme hängen am NDAA, die Raketensparte nennt das fehlende Gesetz ‚besorgniserregend‘.",
+   "gegenargument": "Die Investition zeigt Vertrauen in die Nachfrage; das Pentagon bleibt ‚optimistisch‘ für ein Gesetz."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/29/l3harris-has-a-53-billion-backlog-and-a-51-billion-market-cap-buy-the-dip/",
+   "titel": "24/7 Wall St.: L3Harris – 53 Mrd. $ Auftragsbestand bei 51 Mrd. $ Börsenwert (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Nur 31 Mrd. $ des Bestands finanziert; 24 Analysten, Ziel 323,24 $, 8 Erhöhungen und 3 Senkungen der Gewinnschätzung 2027 im letzten Monat; Zahlen voraussichtlich 28.1.; Coons erwartet Haushalt ‚näher an einer Billion‘.",
+   "gegenargument": "SEO-nahe Finanzseite mit ‚Buy the dip‘-Rahmung; Revisionszahlen nicht unabhängig geprüft."
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-l3harris-200926483.html",
+   "titel": "Simply Wall St via Yahoo: Funkgeräte-Rahmenvertrag um 6 Mrd. $ erweitert (25.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Obergrenze eines Rahmenvertrags für Auslandskunden steigt auf 9,8 Mrd. $ bis 2031; erfolgreicher Staustrahl-Test für PrSM Increment 4.",
+   "gegenargument": "Obergrenze, kein fester Auftrag; widersprüchliche Bestandszahlen im Text. Nicht positiv gewertet."
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/duffy-says-more-oversight-of-l3harris-needed-after-faa-outage",
+   "titel": "Bloomberg: L3Harris wegen FAA-Router-Ausfall mit 20.000 Flugausfällen in der Kritik (2.12.2026, nur Schlagzeile)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Verkehrsminister Duffy verlangt mehr Aufsicht über L3Harris nach dem Flugsicherungs-Ausfall; Generalinspekteur prüft.",
+   "gegenargument": "Artikel nicht lesbar (Bezahlschranke); die Schuldfrage ist offen, und das FAA-Geschäft ist im Konzern klein."
+  }
+ ],
+ "negativ_suche": [
+  "L3Harris downgrade OR \"price target cut\" OR lawsuit OR \"inspector general\" FAA December 2026 (2.1.2027) – Prüfung durch den Generalinspekteur seit 2.12. (Bloomberg-Schlagzeile: 20.000 Flugausfälle); gefundene Morgan-Stanley-Senkung auf 260 $ stammt von 2024 (nicht verwendet); Diskriminierungsklage einer Ex-Managerin (Bloomberg Law, Datum unklar)",
+  "NDAA fails Senate cloture December 20 2026 first time defense authorization lapse (2.1.2027) – Verteidigungsgesetz gescheitert, 65-Jahres-Serie gerissen",
+  "L3Harris news late December 2026 (2.1.2027) – Mehrjahresverträge wegen fehlendem NDAA gefährdet"
+ ],
+ "tipp_pruefung": null,
+ "datenluecken": [
+  "Bereinigter Gewinn je Aktie und Konsens 2027/2028 aus einer Primärdatenbank (nur aus Dashboard-Forward-KGV und 24/7 Wall St.)",
+  "Bestätigter Termin der Jahreszahlen (Ankündigung im Vorjahr am 30.12.)",
+  "Inhalt des Bloomberg-Artikels zur FAA-Prüfung (Bezahlschranke) und Stand der Prüfung",
+  "Handelbarkeit und Spread in Deutschland",
+  "Nicht gefunden: admiralmarkets-Artikel ‚Defence Stocks and the $1.5 Trillion US Budget Fight‘ (webnews.json)"
+ ],
+ "selbstkritik": "Das Base-Ziel sinkt von 290 auf 284 $, weil ich jetzt bewusst den Gewinn 2028 mit dem heutigen Multiple ansetze und das gescheiterte NDAA eine Prämie verhindert; diese Differenz ist klein, verschiebt aber das Kauflimit unter die Bewertungsgrenze von rund 248 $ – das bisherige Limit 250,50 $ (knapp über dem Novembertief) liegt damit knapp darüber. Die Aussage zu Schätzungsrevisionen stammt aus nur einer Tier-3-Quelle. Politische Risiken (Iran-Auflagen, demokratischer Kongress) sind schwer zu gewichten; der Markt hat sie bisher gelassen aufgenommen."
+}

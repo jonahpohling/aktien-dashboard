@@ -38625,6 +38625,2497 @@
    "kurs_datum": "2026-12-31",
    "signal_alt": "Abwarten",
    "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NVDA",
+   "urteil": "widersprochen",
+   "pruefscore": 41,
+   "kauflimit": null,
+   "tp1": 149.0,
+   "invalidierung": 111.5,
+   "p": {
+    "tail": 13,
+    "bear": 34,
+    "base": 39,
+    "bull": 14
+   },
+   "ziele": {
+    "tail": 52.0,
+    "bear": 88.0,
+    "base": 150.0,
+    "bull": 255.0
+   },
+   "kurs": 134.85,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "PLTR",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 59,
+   "kauflimit": 144.5,
+   "tp1": 195.5,
+   "invalidierung": 104.0,
+   "p": {
+    "bear": 31,
+    "base": 46,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 93.5,
+    "base": 197.0,
+    "bull": 278.0
+   },
+   "kurs": 210.54,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AMD",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 53,
+   "kauflimit": 204.5,
+   "tp1": 509.0,
+   "invalidierung": 177.0,
+   "p": {
+    "tail": 7,
+    "bear": 28,
+    "base": 45,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 131.0,
+    "bear": 266.0,
+    "base": 529.0,
+    "bull": 840.0
+   },
+   "kurs": 466.37,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AVGO",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 64,
+   "kauflimit": 320.5,
+   "tp1": 396.5,
+   "invalidierung": 290.5,
+   "p": {
+    "bear": 24,
+    "base": 50,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 195,
+    "base": 420,
+    "bull": 638
+   },
+   "kurs": 386.85,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TSM",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 62,
+   "kauflimit": 298.5,
+   "tp1": 369.0,
+   "invalidierung": 271.0,
+   "p": {
+    "bear": 24,
+    "base": 51,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 176.0,
+    "base": 371.0,
+    "bull": 556.5
+   },
+   "kurs": 339.09,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "MSFT",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 60,
+   "kauflimit": 425.5,
+   "tp1": 479.5,
+   "invalidierung": 403.0,
+   "p": {
+    "bear": 29,
+    "base": 50,
+    "bull": 21
+   },
+   "ziele": {
+    "bear": 346.5,
+    "base": 505.0,
+    "bull": 637.5
+   },
+   "kurs": 457.31,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AAPL",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 285.5,
+   "tp1": 327.0,
+   "invalidierung": 274.5,
+   "p": {
+    "bear": 29,
+    "base": 49,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 244.5,
+    "base": 333.0,
+    "bull": 396.0
+   },
+   "kurs": 337.33,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "GOOGL",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 55,
+   "kauflimit": null,
+   "tp1": 290.5,
+   "invalidierung": null,
+   "p": {
+    "bear": 30,
+    "base": 48,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 184,
+    "base": 317,
+    "bull": 413.6
+   },
+   "kurs": 281.25,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AMZN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 63,
+   "kauflimit": 228.0,
+   "tp1": 260.5,
+   "invalidierung": 214.5,
+   "p": {
+    "bear": 27,
+    "base": 48,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 171.0,
+    "base": 262.5,
+    "bull": 396.0
+   },
+   "kurs": 270.02,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "META",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 52,
+   "kauflimit": 565.5,
+   "tp1": 744.5,
+   "invalidierung": 527.0,
+   "p": {
+    "bear": 24,
+    "base": 48,
+    "bull": 28
+   },
+   "ziele": {
+    "bear": 450,
+    "base": 750,
+    "bull": 990
+   },
+   "kurs": 703.13,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NEE",
+   "urteil": "widersprochen",
+   "pruefscore": 48,
+   "kauflimit": null,
+   "tp1": 84.15,
+   "invalidierung": 80.3,
+   "p": {
+    "bear": 28,
+    "base": 49,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 63.8,
+    "base": 84.8,
+    "bull": 102.4
+   },
+   "kurs": 82.25,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "FSLR",
+   "urteil": "widersprochen",
+   "pruefscore": 45,
+   "kauflimit": null,
+   "tp1": 154.5,
+   "invalidierung": 129.0,
+   "p": {
+    "bear": 32,
+    "base": 43,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 96.0,
+    "base": 161.0,
+    "bull": 250.0
+   },
+   "kurs": 147.05,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ENPH",
+   "urteil": "widersprochen",
+   "pruefscore": 38,
+   "kauflimit": null,
+   "tp1": 20.55,
+   "invalidierung": 17.8,
+   "p": {
+    "bear": 36,
+    "base": 45,
+    "bull": 19
+   },
+   "ziele": {
+    "bear": 10.0,
+    "base": 20.7,
+    "bull": 42.5
+   },
+   "kurs": 21.42,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "GEV",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 50,
+   "kauflimit": 626.0,
+   "tp1": 766.0,
+   "invalidierung": 564.5,
+   "p": {
+    "bear": 30,
+    "base": 48,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 370,
+    "base": 772,
+    "bull": 1290
+   },
+   "kurs": 796.68,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CEG",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": null,
+   "tp1": 275.5,
+   "invalidierung": null,
+   "p": {
+    "bear": 23,
+    "base": 49,
+    "bull": 28
+   },
+   "ziele": {
+    "bear": 130.0,
+    "base": 280.0,
+    "bull": 402.5
+   },
+   "kurs": 267.2,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LLY",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 68,
+   "kauflimit": 1154.5,
+   "tp1": 1418.0,
+   "invalidierung": 1097.0,
+   "p": {
+    "bear": 27,
+    "base": 49,
+    "bull": 24
+   },
+   "ziele": {
+    "bear": 960,
+    "base": 1456,
+    "bull": 1920
+   },
+   "kurs": 1326.73,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ISRG",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 53,
+   "kauflimit": 369.5,
+   "tp1": 426.5,
+   "invalidierung": 348.0,
+   "p": {
+    "bear": 28,
+    "base": 50,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 282.5,
+    "base": 429.55,
+    "bull": 546.0
+   },
+   "kurs": 430.44,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NVO",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": 34.65,
+   "tp1": 39.3,
+   "invalidierung": 33.0,
+   "p": {
+    "bear": 33,
+    "base": 47,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 29.0,
+    "base": 39.6,
+    "bull": 58.4
+   },
+   "kurs": 39.7,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ABBV",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 65,
+   "kauflimit": 250.5,
+   "tp1": 293.5,
+   "invalidierung": 242.5,
+   "p": {
+    "bear": 23,
+    "base": 51,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 221.2,
+    "base": 297.5,
+    "bull": 345.8
+   },
+   "kurs": 290.78,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "VRTX",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 55,
+   "kauflimit": 448.5,
+   "tp1": 513.5,
+   "invalidierung": 424.5,
+   "p": {
+    "bear": 21,
+    "base": 52,
+    "bull": 27
+   },
+   "ziele": {
+    "bear": 360.0,
+    "base": 517.4,
+    "bull": 666.5
+   },
+   "kurs": 512.51,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CRWD",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 52,
+   "kauflimit": 210.5,
+   "tp1": 264.5,
+   "invalidierung": 189.5,
+   "p": {
+    "bear": 30,
+    "base": 44,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 115,
+    "base": 267,
+    "bull": 400
+   },
+   "kurs": 269.57,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "PANW",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": null,
+   "tp1": 441.5,
+   "invalidierung": 392.5,
+   "p": {
+    "bear": 30,
+    "base": 48,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 178,
+    "base": 445,
+    "bull": 632
+   },
+   "kurs": 514.17,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "FTNT",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 51,
+   "kauflimit": 119.5,
+   "tp1": 172.5,
+   "invalidierung": 69.05,
+   "p": {
+    "bear": 29,
+    "base": 47,
+    "bull": 24
+   },
+   "ziele": {
+    "bear": 82.0,
+    "base": 175.5,
+    "bull": 290.0
+   },
+   "kurs": 213.67,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NET",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 246.5,
+   "tp1": 311.5,
+   "invalidierung": 218.0,
+   "p": {
+    "bear": 28,
+    "base": 50,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 126,
+    "base": 314,
+    "bull": 573
+   },
+   "kurs": 410.41,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "S",
+   "urteil": "widersprochen",
+   "pruefscore": 47,
+   "kauflimit": null,
+   "tp1": 34.35,
+   "invalidierung": 24.6,
+   "p": {
+    "tail": 10,
+    "bear": 25,
+    "base": 43,
+    "bull": 22
+   },
+   "ziele": {
+    "tail": 12.57,
+    "bear": 20.58,
+    "base": 34.61,
+    "bull": 56.78
+   },
+   "kurs": 39.29,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LMT",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 60,
+   "kauflimit": 506.5,
+   "tp1": 619.5,
+   "invalidierung": 478.5,
+   "p": {
+    "bear": 27,
+    "base": 51,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 427.75,
+    "base": 627.0,
+    "bull": 805.0
+   },
+   "kurs": 628.87,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RTX",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 172.0,
+   "tp1": 204.5,
+   "invalidierung": 163.5,
+   "p": {
+    "bear": 25,
+    "base": 52,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 155.8,
+    "base": 206.55,
+    "bull": 255.0
+   },
+   "kurs": 207.66,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NOC",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 499.5,
+   "tp1": 565.5,
+   "invalidierung": 476.5,
+   "p": {
+    "bear": 27,
+    "base": 50,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 420.0,
+    "base": 573.5,
+    "bull": 709.5
+   },
+   "kurs": 586.22,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "GD",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 66,
+   "kauflimit": 329.0,
+   "tp1": 383.0,
+   "invalidierung": 297.5,
+   "p": {
+    "bear": 28,
+    "base": 47,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 281,
+    "base": 386,
+    "bull": 460
+   },
+   "kurs": 380.81,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RHM",
+   "urteil": "widersprochen",
+   "pruefscore": 47,
+   "kauflimit": null,
+   "tp1": 877.5,
+   "invalidierung": 783.5,
+   "p": {
+    "bear": 33,
+    "base": 45,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 451,
+    "base": 884,
+    "bull": 1283
+   },
+   "kurs": 863.0,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "HAG",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 58,
+   "kauflimit": 73.8,
+   "tp1": 92.7,
+   "invalidierung": 61.1,
+   "p": {
+    "bear": 27,
+    "base": 48,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 48.7,
+    "base": 93.4,
+    "bull": 136.8
+   },
+   "kurs": 98.78,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "R3NK",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 58,
+   "kauflimit": 34.3,
+   "tp1": 42.7,
+   "invalidierung": 28.7,
+   "p": {
+    "bear": 27,
+    "base": 47,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 24.0,
+    "base": 43.0,
+    "bull": 59.5
+   },
+   "kurs": 40.4,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "MP",
+   "urteil": "widersprochen",
+   "pruefscore": 38,
+   "kauflimit": null,
+   "tp1": 36.7,
+   "invalidierung": 37.55,
+   "p": {
+    "tail": 13,
+    "bear": 29,
+    "base": 39,
+    "bull": 19
+   },
+   "ziele": {
+    "tail": 14.9,
+    "bear": 23.9,
+    "base": 37.0,
+    "bull": 60.9
+   },
+   "kurs": 42.14,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "USAR",
+   "urteil": "widersprochen",
+   "pruefscore": 26,
+   "kauflimit": null,
+   "tp1": 5.38,
+   "invalidierung": 5.35,
+   "p": {
+    "tail": 14,
+    "bear": 30,
+    "base": 37,
+    "bull": 19
+   },
+   "ziele": {
+    "tail": 0.34,
+    "bear": 1.8,
+    "base": 5.36,
+    "bull": 13.83
+   },
+   "kurs": 6.45,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "UUUU",
+   "urteil": "widersprochen",
+   "pruefscore": 35,
+   "kauflimit": null,
+   "tp1": 5.06,
+   "invalidierung": 5.72,
+   "p": {
+    "tail": 15,
+    "bear": 30,
+    "base": 37,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 1.0,
+    "bear": 2.35,
+    "base": 5.1,
+    "bull": 10.0
+   },
+   "kurs": 6.56,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ALOY",
+   "urteil": "widersprochen",
+   "pruefscore": 29,
+   "kauflimit": null,
+   "tp1": 3.57,
+   "invalidierung": 4.35,
+   "p": {
+    "tail": 20,
+    "bear": 29,
+    "base": 35,
+    "bull": 16
+   },
+   "ziele": {
+    "tail": 0.6,
+    "bear": 1.5,
+    "base": 3.6,
+    "bull": 9.0
+   },
+   "kurs": 5.22,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LEU",
+   "urteil": "widersprochen",
+   "pruefscore": 38,
+   "kauflimit": null,
+   "tp1": 68.5,
+   "invalidierung": 61.15,
+   "p": {
+    "tail": 15,
+    "bear": 31,
+    "base": 36,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 21.0,
+    "bear": 39.0,
+    "base": 69.0,
+    "bull": 135.0
+   },
+   "kurs": 75.8,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "OKLO",
+   "urteil": "widersprochen",
+   "pruefscore": 44,
+   "kauflimit": null,
+   "tp1": 19.85,
+   "invalidierung": 15.95,
+   "p": {
+    "tail": 12,
+    "bear": 34,
+    "base": 36,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 6.5,
+    "bear": 11.4,
+    "base": 20.0,
+    "bull": 49.5
+   },
+   "kurs": 19.24,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NXT",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 52,
+   "kauflimit": null,
+   "tp1": 78.15,
+   "invalidierung": null,
+   "p": {
+    "bear": 28,
+    "base": 52,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 32.2,
+    "base": 78.6,
+    "bull": 134.6
+   },
+   "kurs": 75.36,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LAES",
+   "urteil": "widersprochen",
+   "pruefscore": 40,
+   "kauflimit": null,
+   "tp1": 1.94,
+   "invalidierung": 1.51,
+   "p": {
+    "tail": 12,
+    "bear": 34,
+    "base": 40,
+    "bull": 14
+   },
+   "ziele": {
+    "tail": 0.23,
+    "bear": 0.86,
+    "base": 1.95,
+    "bull": 5.78
+   },
+   "kurs": 2.0,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ARQQ",
+   "urteil": "widersprochen",
+   "pruefscore": 26,
+   "kauflimit": null,
+   "tp1": 9.55,
+   "invalidierung": 17.8,
+   "p": {
+    "tail": 15,
+    "bear": 33,
+    "base": 35,
+    "bull": 17
+   },
+   "ziele": {
+    "tail": 1.03,
+    "bear": 3.89,
+    "base": 9.62,
+    "bull": 27.86
+   },
+   "kurs": 23.39,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ARM",
+   "urteil": "widersprochen",
+   "pruefscore": 30,
+   "kauflimit": null,
+   "tp1": 175.5,
+   "invalidierung": 133.5,
+   "p": {
+    "bear": 35,
+    "base": 43,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 72.0,
+    "base": 177.0,
+    "bull": 402.0
+   },
+   "kurs": 171.56,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "MU",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 789.0,
+   "invalidierung": 579.0,
+   "p": {
+    "tail": 11,
+    "bear": 30,
+    "base": 41,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 230.0,
+    "bear": 480.0,
+    "base": 795.0,
+    "bull": 1400.0
+   },
+   "kurs": 680.03,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ASML",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 1403.5,
+   "invalidierung": 1198.5,
+   "p": {
+    "bear": 34,
+    "base": 49,
+    "bull": 17
+   },
+   "ziele": {
+    "bear": 831,
+    "base": 1547,
+    "bull": 2315
+   },
+   "kurs": 1354.29,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ORCL",
+   "urteil": "widersprochen",
+   "pruefscore": 42,
+   "kauflimit": null,
+   "tp1": 118.0,
+   "invalidierung": 85.55,
+   "p": {
+    "tail": 10,
+    "bear": 29,
+    "base": 42,
+    "bull": 19
+   },
+   "ziele": {
+    "tail": 46,
+    "bear": 76,
+    "base": 119,
+    "bull": 190
+   },
+   "kurs": 111.04,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CRM",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 164.5,
+   "invalidierung": 143.5,
+   "p": {
+    "bear": 30,
+    "base": 47,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 112.0,
+    "base": 163.0,
+    "bull": 240.0
+   },
+   "kurs": 152.53,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ADBE",
+   "urteil": "widersprochen",
+   "pruefscore": 53,
+   "kauflimit": null,
+   "tp1": 219.0,
+   "invalidierung": 184.5,
+   "p": {
+    "bear": 35,
+    "base": 45,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 169.0,
+    "base": 225.0,
+    "bull": 333.5
+   },
+   "kurs": 202.2,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "VST",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 58,
+   "kauflimit": 116.0,
+   "tp1": 146.0,
+   "invalidierung": 104.5,
+   "p": {
+    "bear": 22,
+    "base": 52,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 72.0,
+    "base": 154.0,
+    "bull": 224.25
+   },
+   "kurs": 138.68,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "BEP",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 58,
+   "kauflimit": 31.8,
+   "tp1": 35.95,
+   "invalidierung": 29.55,
+   "p": {
+    "bear": 28,
+    "base": 50,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 24.15,
+    "base": 36.75,
+    "bull": 45.9
+   },
+   "kurs": 36.9,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ENR",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 62,
+   "kauflimit": 119.0,
+   "tp1": 144.5,
+   "invalidierung": 108.5,
+   "p": {
+    "bear": 22,
+    "base": 49,
+    "bull": 29
+   },
+   "ziele": {
+    "bear": 72.0,
+    "base": 153.0,
+    "bull": 222.0
+   },
+   "kurs": 139.96,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "JNJ",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 225.5,
+   "tp1": 256.5,
+   "invalidierung": 193.0,
+   "p": {
+    "bear": 28,
+    "base": 50,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 192.0,
+    "base": 258.4,
+    "bull": 319.5
+   },
+   "kurs": 257.09,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "MRK",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": 114.0,
+   "tp1": 134.0,
+   "invalidierung": 99.5,
+   "p": {
+    "bear": 27,
+    "base": 50,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 96.6,
+    "base": 133.5,
+    "bull": 173.9
+   },
+   "kurs": 137.39,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TMO",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 59,
+   "kauflimit": 614.0,
+   "tp1": 698.5,
+   "invalidierung": 583.5,
+   "p": {
+    "bear": 27,
+    "base": 51,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 494.0,
+    "base": 717.6,
+    "bull": 892.8
+   },
+   "kurs": 720.36,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ZS",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": null,
+   "tp1": 300.5,
+   "invalidierung": 229.0,
+   "p": {
+    "tail": 8,
+    "bear": 28,
+    "base": 41,
+    "bull": 23
+   },
+   "ziele": {
+    "tail": 119,
+    "bear": 130,
+    "base": 303,
+    "bull": 454
+   },
+   "kurs": 301.12,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "OKTA",
+   "urteil": "widersprochen",
+   "pruefscore": 48,
+   "kauflimit": null,
+   "tp1": 196.5,
+   "invalidierung": 182.0,
+   "p": {
+    "bear": 21,
+    "base": 53,
+    "bull": 26
+   },
+   "ziele": {
+    "bear": 75.6,
+    "base": 198.0,
+    "bull": 320.1
+   },
+   "kurs": 248.97,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CHKP",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 61,
+   "kauflimit": 153.0,
+   "tp1": 180.5,
+   "invalidierung": 144.0,
+   "p": {
+    "bear": 28,
+    "base": 50,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 120.0,
+    "base": 182.0,
+    "bull": 245.0
+   },
+   "kurs": 192.57,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LHX",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 59,
+   "kauflimit": 237.5,
+   "tp1": 286.5,
+   "invalidierung": 225.5,
+   "p": {
+    "bear": 29,
+    "base": 48,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 192.0,
+    "base": 284.0,
+    "bull": 360.0
+   },
+   "kurs": 273.5,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "HII",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 60,
+   "kauflimit": 281.5,
+   "tp1": 327.5,
+   "invalidierung": 264.0,
+   "p": {
+    "bear": 24,
+    "base": 52,
+    "bull": 24
+   },
+   "ziele": {
+    "bear": 210.0,
+    "base": 328.0,
+    "bull": 438.75
+   },
+   "kurs": 319.66,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LDOS",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 62,
+   "kauflimit": 123.5,
+   "tp1": 143.0,
+   "invalidierung": 117.0,
+   "p": {
+    "bear": 25,
+    "base": 55,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 95.0,
+    "base": 145.0,
+    "bull": 184.6
+   },
+   "kurs": 140.02,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "KTOS",
+   "urteil": "widersprochen",
+   "pruefscore": 39,
+   "kauflimit": null,
+   "tp1": 30.75,
+   "invalidierung": 27.2,
+   "p": {
+    "tail": 12,
+    "bear": 28,
+    "base": 40,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 14.55,
+    "bear": 21.95,
+    "base": 31.0,
+    "bull": 46.3
+   },
+   "kurs": 31.8,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ONDS",
+   "urteil": "widersprochen",
+   "pruefscore": 42,
+   "kauflimit": null,
+   "tp1": 4.46,
+   "invalidierung": 3.47,
+   "p": {
+    "tail": 13,
+    "bear": 31,
+    "base": 37,
+    "bull": 19
+   },
+   "ziele": {
+    "tail": 0.65,
+    "bear": 2.1,
+    "base": 4.49,
+    "bull": 8.64
+   },
+   "kurs": 4.83,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TKMS",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 58,
+   "kauflimit": 65.9,
+   "tp1": 84.85,
+   "invalidierung": 61.45,
+   "p": {
+    "bear": 26,
+    "base": 46,
+    "bull": 28
+   },
+   "ziele": {
+    "bear": 48.1,
+    "base": 85.3,
+    "bull": 116.7
+   },
+   "kurs": 90.0,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "GFS",
+   "urteil": "widersprochen",
+   "pruefscore": 44,
+   "kauflimit": null,
+   "tp1": 40.8,
+   "invalidierung": 32.4,
+   "p": {
+    "bear": 30,
+    "base": 48,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 17.5,
+    "base": 45.0,
+    "bull": 70.0
+   },
+   "kurs": 37.54,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AZN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 56,
+   "kauflimit": 161.5,
+   "tp1": 185.5,
+   "invalidierung": 154.0,
+   "p": {
+    "bear": 31,
+    "base": 48,
+    "bull": 21
+   },
+   "ziele": {
+    "bear": 137.2,
+    "base": 185.3,
+    "bull": 237.8
+   },
+   "kurs": 175.45,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "NVS",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": null,
+   "tp1": 144.5,
+   "invalidierung": null,
+   "p": {
+    "bear": 29,
+    "base": 51,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 115.0,
+    "base": 145.5,
+    "bull": 185.4
+   },
+   "kurs": 149.72,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "PFE",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 25.8,
+   "invalidierung": 24.5,
+   "p": {
+    "bear": 32,
+    "base": 49,
+    "bull": 19
+   },
+   "ziele": {
+    "bear": 20.0,
+    "base": 26.0,
+    "bull": 33.4
+   },
+   "kurs": 26.41,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AMGN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 55,
+   "kauflimit": 396.5,
+   "tp1": 455.5,
+   "invalidierung": 378.0,
+   "p": {
+    "bear": 28,
+    "base": 47,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 329.0,
+    "base": 459.0,
+    "bull": 556.5
+   },
+   "kurs": 470.33,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "GILD",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 63,
+   "kauflimit": 144.0,
+   "tp1": 164.0,
+   "invalidierung": 137.0,
+   "p": {
+    "bear": 22,
+    "base": 53,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 117.0,
+    "base": 166.65,
+    "bull": 208.65
+   },
+   "kurs": 163.84,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "REGN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 67,
+   "kauflimit": 786.5,
+   "tp1": 1007.5,
+   "invalidierung": 739.5,
+   "p": {
+    "bear": 22,
+    "base": 50,
+    "bull": 28
+   },
+   "ziele": {
+    "bear": 630.0,
+    "base": 1015.0,
+    "bull": 1292.0
+   },
+   "kurs": 1026.73,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "BMY",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 56.0,
+   "invalidierung": 52.25,
+   "p": {
+    "bear": 31,
+    "base": 47,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 36.4,
+    "base": 56.4,
+    "bull": 72.6
+   },
+   "kurs": 55.3,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "BAYN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 59,
+   "kauflimit": 44.1,
+   "tp1": 57.15,
+   "invalidierung": 35.2,
+   "p": {
+    "bear": 27,
+    "base": 50,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 34.4,
+    "base": 57.5,
+    "bull": 72.9
+   },
+   "kurs": 55.74,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RXRX",
+   "urteil": "widersprochen",
+   "pruefscore": 43,
+   "kauflimit": null,
+   "tp1": 2.59,
+   "invalidierung": 2.34,
+   "p": {
+    "tail": 12,
+    "bear": 30,
+    "base": 40,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 0.56,
+    "bear": 1.31,
+    "base": 2.61,
+    "bull": 6.74
+   },
+   "kurs": 2.875,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "SDGR",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 53,
+   "kauflimit": 15.1,
+   "tp1": 23.6,
+   "invalidierung": 9.95,
+   "p": {
+    "tail": 12,
+    "bear": 27,
+    "base": 41,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 7.5,
+    "bear": 13.4,
+    "base": 23.7,
+    "bull": 43.5
+   },
+   "kurs": 24.06,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TEM",
+   "urteil": "widersprochen",
+   "pruefscore": 37,
+   "kauflimit": null,
+   "tp1": 57.05,
+   "invalidierung": 55.1,
+   "p": {
+    "tail": 10,
+    "bear": 27,
+    "base": 41,
+    "bull": 22
+   },
+   "ziele": {
+    "tail": 15,
+    "bear": 31,
+    "base": 57.5,
+    "bull": 99.5
+   },
+   "kurs": 64.15,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "HUT",
+   "urteil": "widersprochen",
+   "pruefscore": 35,
+   "kauflimit": null,
+   "tp1": 59.6,
+   "invalidierung": 39.8,
+   "p": {
+    "tail": 14,
+    "bear": 31,
+    "base": 37,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 13.9,
+    "bear": 39.0,
+    "base": 68.9,
+    "bull": 142.5
+   },
+   "kurs": 51.89,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "IONQ",
+   "urteil": "widersprochen",
+   "pruefscore": 40,
+   "kauflimit": null,
+   "tp1": 29.95,
+   "invalidierung": 27.25,
+   "p": {
+    "tail": 11,
+    "bear": 31,
+    "base": 37,
+    "bull": 21
+   },
+   "ziele": {
+    "tail": 7.31,
+    "bear": 16.42,
+    "base": 29.84,
+    "bull": 63.62
+   },
+   "kurs": 32.49,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "QBTS",
+   "urteil": "widersprochen",
+   "pruefscore": 29,
+   "kauflimit": null,
+   "tp1": 7.05,
+   "invalidierung": 5.62,
+   "p": {
+    "tail": 18,
+    "bear": 32,
+    "base": 36,
+    "bull": 14
+   },
+   "ziele": {
+    "tail": 1.45,
+    "bear": 3.69,
+    "base": 6.99,
+    "bull": 15.6
+   },
+   "kurs": 8.45,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ALVO",
+   "urteil": "widersprochen",
+   "pruefscore": 27,
+   "kauflimit": null,
+   "tp1": 3.37,
+   "invalidierung": 2.73,
+   "p": {
+    "tail": 21,
+    "bear": 31,
+    "base": 31,
+    "bull": 17
+   },
+   "ziele": {
+    "tail": 0.25,
+    "bear": 0.95,
+    "base": 3.4,
+    "bull": 6.7
+   },
+   "kurs": 3.17,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CNMD",
+   "urteil": "widersprochen",
+   "pruefscore": 49,
+   "kauflimit": null,
+   "tp1": 42.0,
+   "invalidierung": 35.75,
+   "p": {
+    "bear": 30,
+    "base": 50,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 24.0,
+    "base": 42.3,
+    "bull": 61.36
+   },
+   "kurs": 39.95,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "IREN",
+   "urteil": "widersprochen",
+   "pruefscore": 32,
+   "kauflimit": null,
+   "tp1": 15.4,
+   "invalidierung": 9.93,
+   "p": {
+    "tail": 20,
+    "bear": 31,
+    "base": 32,
+    "bull": 17
+   },
+   "ziele": {
+    "tail": 2.69,
+    "bear": 7.06,
+    "base": 15.5,
+    "bull": 36.6
+   },
+   "kurs": 12.63,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RGTI",
+   "urteil": "widersprochen",
+   "pruefscore": 33,
+   "kauflimit": null,
+   "tp1": 9.33,
+   "invalidierung": 6.11,
+   "p": {
+    "tail": 15,
+    "bear": 30,
+    "base": 35,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 2.7,
+    "bear": 5.2,
+    "base": 9.4,
+    "bull": 19.2
+   },
+   "kurs": 9.9,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "FFIV",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 51,
+   "kauflimit": 306.5,
+   "tp1": 414.5,
+   "invalidierung": 232.0,
+   "p": {
+    "bear": 31,
+    "base": 47,
+    "bull": 22
+   },
+   "ziele": {
+    "bear": 235,
+    "base": 410,
+    "bull": 565
+   },
+   "kurs": 466.28,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LIVN",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 65,
+   "kauflimit": 78.2,
+   "tp1": 99.6,
+   "invalidierung": 74.6,
+   "p": {
+    "bear": 27,
+    "base": 49,
+    "bull": 24
+   },
+   "ziele": {
+    "bear": 66.0,
+    "base": 104.0,
+    "bull": 145.0
+   },
+   "kurs": 94.9,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TSLA",
+   "urteil": "widersprochen",
+   "pruefscore": 40,
+   "kauflimit": null,
+   "tp1": 363.0,
+   "invalidierung": 350.5,
+   "p": {
+    "bear": 33,
+    "base": 47,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 186.0,
+    "base": 365.5,
+    "bull": 598.0
+   },
+   "kurs": 389.99,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "SIE",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 63,
+   "kauflimit": 205.5,
+   "tp1": 264.0,
+   "invalidierung": 194.5,
+   "p": {
+    "bear": 23,
+    "base": 52,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 181.0,
+    "base": 267.0,
+    "bull": 341.0
+   },
+   "kurs": 266.65,
+   "kurs_datum": "2026-12-30",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ROK",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 57,
+   "kauflimit": 350.5,
+   "tp1": 404.5,
+   "invalidierung": 326.0,
+   "p": {
+    "bear": 27,
+    "base": 50,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 283.5,
+    "base": 408.0,
+    "bull": 527.0
+   },
+   "kurs": 390.72,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "EMR",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 63,
+   "kauflimit": 146.0,
+   "tp1": 164.5,
+   "invalidierung": 138.0,
+   "p": {
+    "bear": 23,
+    "base": 53,
+    "bull": 24
+   },
+   "ziele": {
+    "bear": 117.3,
+    "base": 169.85,
+    "bull": 217.3
+   },
+   "kurs": 159.45,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "TER",
+   "urteil": "widersprochen",
+   "pruefscore": 45,
+   "kauflimit": null,
+   "tp1": 218.5,
+   "invalidierung": 185.5,
+   "p": {
+    "bear": 21,
+    "base": 52,
+    "bull": 27
+   },
+   "ziele": {
+    "bear": 80.0,
+    "base": 220.0,
+    "bull": 420.0
+   },
+   "kurs": 215.25,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "SYM",
+   "urteil": "widersprochen",
+   "pruefscore": 37,
+   "kauflimit": null,
+   "tp1": 28.5,
+   "invalidierung": 27.85,
+   "p": {
+    "bear": 33,
+    "base": 47,
+    "bull": 20
+   },
+   "ziele": {
+    "bear": 14.8,
+    "base": 28.7,
+    "bull": 48.9
+   },
+   "kurs": 30.72,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ZBRA",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 62,
+   "kauflimit": 262.0,
+   "tp1": 332.0,
+   "invalidierung": 216.5,
+   "p": {
+    "bear": 27,
+    "base": 48,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 216.0,
+    "base": 348.75,
+    "bull": 450.0
+   },
+   "kurs": 323.3,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Auf Rücksetzer warten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "CGNX",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 56,
+   "kauflimit": 38.8,
+   "tp1": 49.05,
+   "invalidierung": 35.4,
+   "p": {
+    "bear": 25,
+    "base": 52,
+    "bull": 23
+   },
+   "ziele": {
+    "bear": 27.2,
+    "base": 49.4,
+    "bull": 81.7
+   },
+   "kurs": 47.77,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "AGLT",
+   "urteil": "widersprochen",
+   "pruefscore": 24,
+   "kauflimit": null,
+   "tp1": 9.03,
+   "invalidierung": 8.13,
+   "p": {
+    "tail": 18,
+    "bear": 32,
+    "base": 31,
+    "bull": 19
+   },
+   "ziele": {
+    "tail": 1.9,
+    "bear": 4.5,
+    "base": 9.1,
+    "bull": 26.3
+   },
+   "kurs": 13.97,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "voll"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "OUST",
+   "urteil": "widersprochen",
+   "pruefscore": 48,
+   "kauflimit": null,
+   "tp1": 27.7,
+   "invalidierung": 21.9,
+   "p": {
+    "tail": 10,
+    "bear": 28,
+    "base": 38,
+    "bull": 24
+   },
+   "ziele": {
+    "tail": 6.3,
+    "bear": 17.1,
+    "base": 27.9,
+    "bull": 48.8
+   },
+   "kurs": 26.85,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "PRCT",
+   "urteil": "widersprochen",
+   "pruefscore": 48,
+   "kauflimit": null,
+   "tp1": 27.0,
+   "invalidierung": 22.9,
+   "p": {
+    "tail": 11,
+    "bear": 30,
+    "base": 39,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 11.0,
+    "bear": 18.7,
+    "base": 27.2,
+    "bull": 40.0
+   },
+   "kurs": 30.13,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "SPCX",
+   "urteil": "widersprochen",
+   "pruefscore": 47,
+   "kauflimit": null,
+   "tp1": 149.0,
+   "invalidierung": 136.0,
+   "p": {
+    "tail": 7,
+    "bear": 25,
+    "base": 43,
+    "bull": 25
+   },
+   "ziele": {
+    "tail": 28.0,
+    "bear": 67.9,
+    "base": 150.0,
+    "bull": 239.7
+   },
+   "kurs": 152.34,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": null,
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RKLB",
+   "urteil": "widersprochen",
+   "pruefscore": 43,
+   "kauflimit": null,
+   "tp1": 54.6,
+   "invalidierung": 44.8,
+   "p": {
+    "tail": 13,
+    "bear": 29,
+    "base": 38,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 16,
+    "bear": 29.5,
+    "base": 55,
+    "bull": 94
+   },
+   "kurs": 51.95,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ASTS",
+   "urteil": "widersprochen",
+   "pruefscore": 24,
+   "kauflimit": null,
+   "tp1": 21.0,
+   "invalidierung": 19.95,
+   "p": {
+    "tail": 14,
+    "bear": 36,
+    "base": 36,
+    "bull": 14
+   },
+   "ziele": {
+    "tail": 2.71,
+    "bear": 8.89,
+    "base": 21.16,
+    "bull": 54.59
+   },
+   "kurs": 24.83,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "ECHO",
+   "urteil": "eingeschraenkt",
+   "pruefscore": 54,
+   "kauflimit": null,
+   "tp1": 102.0,
+   "invalidierung": null,
+   "p": {
+    "tail": 8,
+    "bear": 25,
+    "base": 45,
+    "bull": 22
+   },
+   "ziele": {
+    "tail": 35.7,
+    "bear": 68.0,
+    "base": 110.1,
+    "bull": 187.0
+   },
+   "kurs": 98.9,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Einstieg denkbar",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "IRDM",
+   "urteil": "widersprochen",
+   "pruefscore": 22,
+   "kauflimit": null,
+   "tp1": 49.05,
+   "invalidierung": 44.85,
+   "p": {
+    "bear": 30,
+    "base": 45,
+    "bull": 25
+   },
+   "ziele": {
+    "bear": 45.0,
+    "base": 49.4,
+    "bull": 53.0
+   },
+   "kurs": 48.46,
+   "kurs_datum": "2026-12-16",
+   "signal_alt": "Nicht hinterherlaufen",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "VSAT",
+   "urteil": "widersprochen",
+   "pruefscore": 39,
+   "kauflimit": null,
+   "tp1": 61.55,
+   "invalidierung": 49.8,
+   "p": {
+    "tail": 10,
+    "bear": 25,
+    "base": 45,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 19.8,
+    "bear": 36.0,
+    "base": 62.0,
+    "bull": 100.7
+   },
+   "kurs": 58.7,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "PL",
+   "urteil": "widersprochen",
+   "pruefscore": 44,
+   "kauflimit": null,
+   "tp1": 12.1,
+   "invalidierung": 9.56,
+   "p": {
+    "tail": 10,
+    "bear": 28,
+    "base": 39,
+    "bull": 23
+   },
+   "ziele": {
+    "tail": 3.24,
+    "bear": 7.34,
+    "base": 12.2,
+    "bull": 19.2
+   },
+   "kurs": 11.53,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "FLY",
+   "urteil": "widersprochen",
+   "pruefscore": 43,
+   "kauflimit": null,
+   "tp1": 19.3,
+   "invalidierung": 15.2,
+   "p": {
+    "tail": 10,
+    "bear": 28,
+    "base": 40,
+    "bull": 22
+   },
+   "ziele": {
+    "tail": 3.81,
+    "bear": 8.72,
+    "base": 19.44,
+    "bull": 39.3
+   },
+   "kurs": 18.28,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "LUNR",
+   "urteil": "widersprochen",
+   "pruefscore": 39,
+   "kauflimit": null,
+   "tp1": 9.33,
+   "invalidierung": 7.53,
+   "p": {
+    "tail": 14,
+    "bear": 31,
+    "base": 37,
+    "bull": 18
+   },
+   "ziele": {
+    "tail": 2.0,
+    "bear": 4.3,
+    "base": 9.4,
+    "bull": 20.4
+   },
+   "kurs": 8.94,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "RDW",
+   "urteil": "widersprochen",
+   "pruefscore": 43,
+   "kauflimit": null,
+   "tp1": 6.15,
+   "invalidierung": 4.9,
+   "p": {
+    "tail": 12,
+    "bear": 30,
+    "base": 38,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 1.85,
+    "bear": 3.65,
+    "base": 6.2,
+    "bull": 13.0
+   },
+   "kurs": 5.97,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
+  },
+  {
+   "stand": "2027-01-02",
+   "symbol": "VOYG",
+   "urteil": "widersprochen",
+   "pruefscore": 38,
+   "kauflimit": null,
+   "tp1": 22.35,
+   "invalidierung": 16.3,
+   "p": {
+    "tail": 12,
+    "bear": 29,
+    "base": 39,
+    "bull": 20
+   },
+   "ziele": {
+    "tail": 4.3,
+    "bear": 12.1,
+    "base": 22.5,
+    "bull": 45.7
+   },
+   "kurs": 21.29,
+   "kurs_datum": "2026-12-31",
+   "signal_alt": "Abwarten",
+   "tiefe": "delta"
   }
  ],
  "meta": [

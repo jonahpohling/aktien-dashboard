@@ -23,12 +23,12 @@
   {
    "symbol": "MP",
    "thema": "US-Rohstoffpolitik",
-   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt. Zwischen dem 18. und 29.12. stieg die Aktie von rund 35 auf knapp 43 $, weil Anleger nach dem US-Gesetz zu Chip-Exporten einen chinesischen Exportstopp für Seltene Erden fürchten; ab 1.1.2027 dürfen Rüstungslieferanten zudem keine Magnete mit chinesischem Material mehr liefern.",
-   "risiko": "Bis zum 29.12. hat China keinen Exportstopp verkündet, und der Handelsfrieden beider Länder wurde bis 10.7.2027 verlängert. Laut Trefis brächte selbst ein Exportstopp MP wenig zusätzlichen Gewinn, solange der Marktpreis unter dem garantierten Mindestpreis bleibt; Ausnahmen für chinesische Ware in dringenden Rüstungsfällen weichen den Schutz auf.",
+   "these": "Das Pentagon ist größter Aktionär des einzigen großen US-Produzenten Seltener Erden und garantiert über zehn Jahre einen Mindestpreis von 110 $ je Kilogramm für das wichtigste Produkt. Seit 1.1.2027 gilt die neue Beschaffungsregel DFARS: Rüstungslieferanten dürfen keine Magnete mehr liefern, deren Rohstoff in China abgebaut, raffiniert oder getrennt wurde – MarketBeat sieht MP wegen Größe und Pentagon-Partnerschaft als wichtigsten Nutznießer (Umsatz im 3. Quartal +175 %).",
+   "risiko": "China hat bisher keinen Exportstopp verkündet, und die Regel enthält Ausnahmen für dringende Rüstungsfälle, die den Schutz aufweichen. Das größere neue Magnetwerk soll erst Ende 2028 anlaufen; solange der Marktpreis unter dem garantierten Mindestpreis bleibt, bringt Knappheit MP nur begrenzt zusätzlichen Gewinn.",
    "quelle1_titel": "Mining.com: MP Materials lands multi-billion Pentagon deal",
    "quelle1_url": "https://www.mining.com/mp-materials-lands-multi-billion-pentagon-deal/",
-   "quelle2_titel": "Trefis: MP Materials Stock Is Up $8 On China's Threat. What Would A Rare Earth Ban Really Pay? (30.12.2026)",
-   "quelle2_url": "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30"
+   "quelle2_titel": "MarketBeat: New DFARS Rules in 2027: How MP, USAR, UUUU Stocks Are Positioned (01.01.2027)",
+   "quelle2_url": "https://marketbeat.com/articles/new-pentagon-rules-could-give-these-3-rare-earth-stocks-a-boost/?amp="
   },
   {
    "symbol": "USAR",
@@ -274,11 +274,11 @@
    "symbol": "AGLT",
    "thema": "Humanoide Roboter",
    "these": "Agility ist seit dem 5.11. als erster reiner Hersteller humanoider Roboter in den USA an der Nasdaq notiert und hat bedingte mehrjährige Bestellungen für den Digit 5 über mehr als 300 Mio. $. Nächster Meilenstein ist die öffentliche Vorführung eines frühen Digit-5-Prototyps auf der CES (6.–9.1.2027); erste Kunden sollen ihn im 1. Halbjahr 2027 erhalten.",
-   "risiko": "Nach dem Sprung an Heiligabend fiel die Aktie am 28.12. um knapp 11 % auf 15,86 $ und hat in drei Tagen rund ein Viertel verloren. Die Firma schreibt Verluste, und die Bestellungen hängen an Vertrags- und Produktbedingungen.",
+   "risiko": "Laut TECHi könnte die Haltefrist für rund 161 Mio. Aktien von Gründern und Frühinvestoren (etwa das 4,5-Fache der frei gehandelten Stücke) wegen der Kursrally schon um den 8.1.2027 statt am 3.5. enden, was Verkaufsdruck bringen kann. Die Firma setzte in neun Monaten nur 0,36 Mio. $ um, verbrauchte 132 Mio. $ und die Bestellungen hängen an Vertragsbedingungen.",
    "quelle1_titel": "Advisor Perspectives (Bloomberg): Nvidia-backed humanoid maker Agility goes public",
    "quelle1_url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
-   "quelle2_titel": "TheStreet: Agility Robotics stock tumbles 11% ahead of a major January reveal",
-   "quelle2_url": "https://www.thestreet.com/investing/stocks/agility-robotics-stock-tumbles-11-ahead-of-a-major-january-reveal"
+   "quelle2_titel": "TECHi: Agility Robotics rally could unlock 161 million shares in January (24.12.2026)",
+   "quelle2_url": "https://www.techi.com/agility-robotics-stock-lock-up-early-release/"
   },
   {
    "symbol": "OUST",
@@ -334,7 +334,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "2027-01-01 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
+   "value": "2027-01-02 per Websuche; These und Risiko sind Zusammenfassungen der genannten Quellen, keine Anlageberatung"
   }
  ]
 }

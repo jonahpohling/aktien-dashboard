@@ -1,16 +1,6 @@
 {
  "rows": [
   {
-   "datum": "2026-12-31",
-   "zeit": "",
-   "typ": "Politik",
-   "titel": "FDA-Entscheidung: Amgen, Biosimilar ABP 206 (Kopie von Opdivo)",
-   "symbol": "AMGN",
-   "hinweis": "Voraussichtlich bis Jahresende laut Amgen; kein genauer PDUFA-Termin genannt, US-Marktstart erst für Oktober 2028 geplant.",
-   "quelle_titel": "Stocktwits: FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027 (28.12.2026)",
-   "quelle_url": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-all-eyes-on-amgen-cogent-heading-into-2027/cNdMk9GRa9o"
-  },
-  {
    "datum": "2027-01-01",
    "zeit": "",
    "typ": "Politik",
@@ -82,6 +72,16 @@
   },
   {
    "datum": "2027-01-08",
+   "zeit": "",
+   "typ": "Markt",
+   "titel": "Agility Robotics: Mögliches vorzeitiges Ende der Haltefrist für rund 161 Mio. Aktien",
+   "symbol": "AGLT",
+   "hinweis": "Voraussichtlich 8. oder 11.1., falls der Kurs über 12 $ bleibt (Sonderregel nach dem Börsengang); ursprünglich 3.5.2027. Kann Verkaufsdruck bringen.",
+   "quelle_titel": "TECHi: Agility Robotics rally could unlock 161 million shares in January",
+   "quelle_url": "https://www.techi.com/agility-robotics-stock-lock-up-early-release/"
+  },
+  {
+   "datum": "2027-01-08",
    "zeit": "14:30",
    "typ": "Konjunktur",
    "titel": "USA: Arbeitsmarktbericht (Nonfarm Payrolls) für Dezember",
@@ -99,6 +99,16 @@
    "hinweis": "Wichtigste Investorenkonferenz der Pharma- und Biotechbranche in San Francisco; oft Anlass für Übernahmen und Prognosen.",
    "quelle_titel": "Moving Minds: JP Morgan Healthcare Conference – 2027 Dates",
    "quelle_url": "https://movingminds.io/jp-morgan-healthcare-conference/"
+  },
+  {
+   "datum": "2027-01-11",
+   "zeit": "19:30",
+   "typ": "Markt",
+   "titel": "Tempus AI: Präsentation auf der J.P. Morgan Healthcare Conference",
+   "symbol": "TEM",
+   "hinweis": "Vortrag von Chef Eric Lefkofsky (10:30 Uhr Ortszeit San Francisco) mit Fragerunde, Webcast auf der Investor-Seite.",
+   "quelle_titel": "Business Wire: Tempus to Present at the 2027 J.P. Morgan Healthcare Conference",
+   "quelle_url": "https://www.businesswire.com/news/home/20261228169689/en/Tempus-to-Present-at-the-2027-J.P.-Morgan-Healthcare-Conference"
   },
   {
    "datum": "2027-01-11",
@@ -234,7 +244,7 @@
  "meta": [
   {
    "label": "Recherchiert",
-   "value": "2027-01-01 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
+   "value": "2027-01-02 per Websuche; Zeiten in deutscher Zeit, soweit bekannt"
   }
  ]
 }

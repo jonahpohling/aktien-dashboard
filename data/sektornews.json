@@ -3,71 +3,71 @@
   {
    "sector": "KI",
    "stimmung": "negativ",
-   "headline": "Nvidia beendet 2026 mit Minus – Speicherchips waren die Gewinner des Jahres",
-   "zusammenfassung": "Nvidia schloss am 31.12. bei 134,85 $ (−1,3 %), belastet von der Anklage gegen den Chip-Großkunden Megaspeed in Singapur, dem neuen US-Exportkontrollgesetz und Fed-Protokollen, die vor sinkenden KI-Ausgaben warnen. Über das Jahr lag Micron mit rund +166 % vorn, Nvidia mit etwa −24 % hinten unter den großen Chipwerten.",
-   "stand": "2027-01-01"
+   "headline": "Nvidia beendet 2026 mit minus 28 Prozent – Exportverbot für Blackwell-Chips nach China droht",
+   "zusammenfassung": "Nvidia schloss das Jahr am 31.12. rund 28 % im Minus und verlor etwa 1,3 Billionen Dollar Börsenwert, vor allem wegen eines Einbruchs von über 41 % im vierten Quartal nach Governance-Vorwürfen und Regulierungsdruck. Zusätzlich soll ein US-Gesetz den Verkauf der modernsten Blackwell-Chips nach China verbieten, während TSMC laut Berichten 2027 rund 80 Mrd. Dollar investieren will.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Tech",
    "stimmung": "gemischt",
-   "headline": "Apple krönt sich zum Jahressieger der Big Tech – KI-Ausgaben steigen weiter",
-   "zusammenfassung": "Apple beendete 2026 mit rund 24 % Plus bei 337,33 $ und einem Börsenwert von 4,9 Bio. $, während vier der „Glorreichen Sieben“ im Minus schlossen. Für 2027 rechnen Analysten bei Alphabet, Amazon, Meta, Microsoft und Oracle mit zusammen etwa 1,2 Bio. $ Investitionen, vor allem in KI-Rechenzentren, was freie Mittel und Aktienrückkäufe schmälert.",
-   "stand": "2027-01-01"
+   "headline": "Amazon als einziger Hyperscaler vor dem Nasdaq-100 – Oracle verliert 43 Prozent",
+   "zusammenfassung": "Amazon stieg 2026 um 17 % auf 270 Dollar und schlug als einziger der großen Cloud-Anbieter den Nasdaq-100 (+7,8 %), getragen von 39 % Wachstum bei AWS; Microsoft (−5,4 %) und Alphabet (−10,1 %) lagen hinten, Oracle fiel um 43 %. Google Cloud wuchs im dritten Quartal um 103 % auf 30,7 Mrd. Dollar, während Oracle mit stark negativem freien Cashflow und über 134 Mrd. Dollar Schulden kämpft.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Green Energy",
-   "stimmung": "gemischt",
-   "headline": "Strombedarf der Rechenzentren stützt Netzausrüster, Atom-Spekulation bricht ein",
-   "zusammenfassung": "GE Vernova sitzt laut Motley Fool auf einem Auftragsbestand von rund 197 Mrd. $, Vistra hat etwa 3,8 GW langfristige Atomstromverträge mit Meta und Amazon. Im Jahresrückblick lagen dagegen spekulative Atom- und Speicherwerte tief im Minus (Oklo rund −78 %, NuScale rund −85 %), während Öl- und Gaswerte gewannen.",
-   "stand": "2027-01-01"
+   "stimmung": "positiv",
+   "headline": "Strombedarf der Rechenzentren stützt GE Vernova, Vistra und Siemens Energy",
+   "zusammenfassung": "GE Vernova meldete zuletzt 197 Mrd. Dollar Auftragsbestand und erwartet über 200 Mrd. zum Jahresende, Vistra hat rund 3,8 GW langfristige Atomstrom-Verträge mit Meta und Amazon. Siemens Energy bestätigte seine Ziele für 2027 (14–16 % Umsatzwachstum, rund 5 Mrd. Euro Gewinn) bei einem Rekord-Auftragsbestand von 164 Mrd. Euro; Zahlen folgen am 11. Februar.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Healthcare",
-   "stimmung": "positiv",
-   "headline": "Abnehmmittel treiben Lilly – Dividendenerhöhungen zum Jahreswechsel",
-   "zusammenfassung": "Eli Lilly erhöht die Quartalsdividende um 15 % auf 1,99 $, getragen von Zepbound (+49 % auf 5,3 Mrd. $) und Mounjaro (+65 % auf 10,7 Mrd. $ im 3. Quartal); Abbott hebt um gut 6 % an. Lilly steht zum Jahresende mit gut 40 % Plus an der Spitze der großen Pharma- und Gesundheitswerte, Johnson & Johnson legte rund 13 % zu.",
-   "stand": "2027-01-01"
+   "stimmung": "gemischt",
+   "headline": "Preiskampf bei Abnehmspritzen: Wegovy-Listenpreis halbiert, Medicare-Preise gelten",
+   "zusammenfassung": "Seit dem 1. Januar gelten die ausgehandelten Medicare-Preise für 15 Medikamente, darunter Ozempic und Wegovy, und Novo Nordisk halbiert den US-Listenpreis von Wegovy; Eli Lilly senkt den Listenpreis von Trulicity um 40 %. Novo bringt zudem mit Glemway eine neue Abnehmspritze auf den Markt, die in einer Phase-3-Studie im Schnitt 20,4 % Gewichtsverlust erreichte.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Pharma",
    "stimmung": "gemischt",
-   "headline": "Pharma vor dem J.P.-Morgan-Treffen: Zulassungen, Patentklippe und Preisdruck",
-   "zusammenfassung": "2026 brachte trotz vieler Ablehnungen wichtige Zulassungen wie Lillys Abnehmpille Foundayo (184 Mio. $ Umsatz im 3. Quartal) und das Pankreaskrebsmittel Rasonque. Bristol Myers will den Patentablauf mit sechs möglichen Milliardenprodukten und 13 neuen Wirkstoffen bis 2028 auffangen, Amgen wartet zum Jahreswechsel auf die FDA-Entscheidung zu seiner Opdivo-Kopie (US-Start laut Vergleich ab 1.10.2028).",
-   "stand": "2027-01-01"
+   "headline": "Medicare-Preissenkungen starten, Patentklippe von 120 Milliarden Dollar rückt näher",
+   "zusammenfassung": "Seit Jahresbeginn gelten die neuen Medicare-Verhandlungspreise für 15 Medikamente, bei Pomalyst etwa 60 % unter Listenpreis. Barclays schätzt, dass 2031 und 2032 zusammen rund 120 Mrd. Dollar Umsatz den Patentschutz verlieren, während die Pharmariesen mit etwa 16-fachen Gewinnen bewertet sind; KI-Partnerschaften wie AstraZeneca mit Tempus (200 Mio. Dollar bis 2031) sollen Studien gezielter machen.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Cybersecurity",
    "stimmung": "positiv",
-   "headline": "Welle von KI-Hackerangriffen beschert Cyberaktien 61 Mrd. $ Börsenwert",
-   "zusammenfassung": "Am 30.12. gewannen acht Cybersecurity-Firmen zusammen rund 61 Mrd. $ an Wert, während Dow und S&P 500 den dritten Tag fielen; Okta stieg um 7 %, SentinelOne um 12 %, CrowdStrike und Zscaler um über 4 %. Auslöser waren u. a. der Notstand in Wyoming nach vier Angriffen auf staatliche Systeme und ein Google-Bericht über kopierten Code von Gemini-Modellen.",
-   "stand": "2027-01-01"
+   "headline": "Gemini-Datendiebstahl treibt Cyberaktien – Palo Alto mit 184 Prozent Jahresplus",
+   "zusammenfassung": "Nachdem Alphabet den Diebstahl von Code seiner Gemini-KI-Modelle meldete, stiegen Okta um 14 %, CrowdStrike um 8 % und Palo Alto um 7 %. Palo Alto beendete 2026 nach einer Übernahmeserie (u. a. CyberArk für rund 25 Mrd. Dollar) mit etwa 184 % Plus, die hohe Bewertung gilt aber als Risiko.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Defense",
-   "stimmung": "negativ",
-   "headline": "Rüstungswerte schwach zum Jahresende – Rheinmetall halbiert, L3Harris im Minus",
-   "zusammenfassung": "Rheinmetall fiel 2026 um rund die Hälfte und war damit schwächster DAX-Wert, obwohl der Umsatz in neun Monaten auf 8,4 Mrd. € stieg und die operative Marge auf 14,1 % zulegte. L3Harris liegt trotz 53 Mrd. $ Auftragsbestand rund 7 % im Minus, weil der US-Verteidigungshaushalt nur per Übergangsgesetz bis 19. März läuft und bald ein demokratischer Kongress mitentscheidet.",
-   "stand": "2027-01-01"
+   "stimmung": "gemischt",
+   "headline": "US-Rüstungskonzerne mit Rekord-Auftragsbüchern, Rheinmetall halbiert sich 2026",
+   "zusammenfassung": "Lockheed Martin (292 Mrd. Dollar), RTX (340 Mrd.) und Northrop (110 Mrd.) gehen mit großen Auftragsbeständen ins Jahr, das geplante US-Verteidigungsbudget von 1,5 Billionen Dollar ist aber noch nicht beschlossen – bis 19. März gilt ein Übergangshaushalt. Rheinmetall verlor 2026 rund die Hälfte seines Börsenwerts nach dem Verlust des F126-Fregattenprojekts, während Hensoldt und TKMS über 20 % zulegten.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Robotik",
-   "stimmung": "gemischt",
-   "headline": "Humanoide Roboter: Rekordinvestitionen, aber Agility-Aktie kühlt vor der CES ab",
-   "zusammenfassung": "Physical AI zog 2026 Rekordsummen an (chinesische Startups 13,2 Mrd. $, US-Startups 12,1 Mrd. $ bis September), wobei China rund 97 % der im ersten Halbjahr ausgelieferten Humanoiden baute. Agility Robotics verlor nach dem Sprung an Heiligabend am 28.12. rund 11 %, die Vorstellung des Digit-5-Prototyps auf der CES Anfang Januar gilt als nächster Test.",
-   "stand": "2027-01-01"
+   "stimmung": "positiv",
+   "headline": "Humanoide Roboter im Fokus der CES 2027 – Samsung, LG und Hyundai wollen aufholen",
+   "zusammenfassung": "Auf der CES vom 6. bis 9. Januar zeigen Samsung, LG und Hyundai neue humanoide Roboter für Fabriken, Lager und Haushalte, während chinesische Hersteller bereits 55 % der weltweiten Auslieferungen stellen. Agility Robotics hat über 300 Mio. Dollar an mehrjährigen Aufträgen für seinen Roboter Digit, Teslas Optimus soll erst Ende 2027 an Kunden gehen.",
+   "stand": "2027-01-02"
   },
   {
    "sector": "Raumfahrt",
    "stimmung": "negativ",
-   "headline": "Raumfahrtaktien verlieren nach dem SpaceX-Börsengang – Analysten hoffen auf 2027",
-   "zusammenfassung": "Nach dem SpaceX-Börsengang im Juni fielen die meisten Raumfahrtwerte im zweiten Halbjahr deutlich: AST SpaceMobile rund 59 %, Intuitive Machines 37 % und Rocket Lab 19 %. In einer S&P-Global-Umfrage erwarten Analysten für alle sechs großen Raumfahrtaktien Ende 2027 höhere Kurse; Rocket Lab gilt dank früherer positiver Cashflows als Favorit.",
-   "stand": "2027-01-01"
+   "headline": "Raumfahrtaktien nach SpaceX-Börsengang tief im Minus – Analysten hoffen auf 2027",
+   "zusammenfassung": "Nach dem SpaceX-Börsengang im Juni fielen AST SpaceMobile im zweiten Halbjahr um 59 %, Intuitive Machines um 37 % und Rocket Lab um 19 %; mehrere Werte liegen 63–81 % unter ihren Mai-Hochs. Analysten erwarten dennoch für 2027 steigende Kurse, wobei einige Firmen wie Firefly und AST SpaceMobile weniger als zwei Jahre Barreserven haben.",
+   "stand": "2027-01-02"
   }
  ],
  "meta": [
   {
    "label": "Geschrieben",
-   "value": "01.01.2027, 05:52 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
+   "value": "02.01.2027, 05:50 (Berlin), aus den Artikeln der Nachrichten-Datei zusammengefasst"
   },
   {
    "label": "Hinweis",

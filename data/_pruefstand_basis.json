@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "eurusd": 1.0544,
  "eurusd_datum": "2026-12-31",
  "rows": [
@@ -2854,12 +2854,7 @@
     "hinweise": [],
     "luecken": []
    },
-   "naechstes_ereignis": {
-    "datum": "2027-01-01",
-    "typ": "Politik",
-    "titel": "Novo Nordisk: Niedrigere US-Listenpreise für Wegovy, Ozempic und Rybelsus (675 $ im Monat)",
-    "tage": 0
-   },
+   "naechstes_ereignis": null,
    "fallendes_messer_technisch": false
   },
   {
@@ -5286,12 +5281,7 @@
      "pe"
     ]
    },
-   "naechstes_ereignis": {
-    "datum": "2027-01-01",
-    "typ": "Politik",
-    "titel": "Pentagon: Verbot von Magneten aus chinesischen Seltenen Erden in Rüstungsgütern tritt in Kraft",
-    "tage": 0
-   },
+   "naechstes_ereignis": null,
    "fallendes_messer_technisch": true
   },
   {
@@ -11481,7 +11471,12 @@
      "pe"
     ]
    },
-   "naechstes_ereignis": null,
+   "naechstes_ereignis": {
+    "datum": "2027-01-11",
+    "typ": "Markt",
+    "titel": "Tempus AI: Präsentation auf der J.P. Morgan Healthcare Conference",
+    "tage": 6
+   },
    "fallendes_messer_technisch": false
   },
   {

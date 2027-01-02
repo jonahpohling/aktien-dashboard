@@ -1,0 +1,324 @@
+{
+ "symbol": "SYM",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Symbotic ist in der letzten Dezemberwoche ohne erkennbare Firmennachricht um rund 10 % auf 30,72 $ gefallen und steht knapp über dem Jahrestief, 30 % unter einer fallenden 200-Tage-Linie; die SEC-Untersuchung ist offen, Walmart bringt 87 % des Umsatzes, und die Zahlen kommen voraussichtlich Anfang Februar.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 1,
+   "max": 15,
+   "begruendung": "Schluss 31.12.: 30,72 $, 29,8 % unter der fallenden 200-Tage-Linie (43,73 $, Steigung −3,9 %) und unter der 50-Tage-Linie (35,92 $), die selbst unter der 200-Tage-Linie liegt (Death Cross: kurzfristiger Schnitt unter dem langfristigen). Seit der letzten vollen Prüfung (Schluss 24.12.: 34,07 $) vier Verlusttage in Folge: 33,23 → 32,71 → 32,13 → 30,72 $ (−9,8 %), zuletzt −4,4 % am 31.12. Der Schluss liegt nur 1,3 % über dem 52-Wochen-Tief (30,33 $) und unter dem bisher tiefsten Schluss des Dezembers (30,73 $ am 14.12.) – tiefere Tiefs auf Tages- und Wochenbasis. 3 Monate −28,8 %, 6 Monate −26,3 %, 17,1 bzw. 16,4 Prozentpunkte schwächer als der Robotik-Sektor im Dashboard. Schwankung 60,9 % im Jahr (Jahresmittel 57,9 %). Keine Stabilisierung erkennbar.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://www.gurufocus.com/news/9277158/symbotic-sym-down-44-gf-value-5353-vs-3072"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 7,
+   "max": 20,
+   "begruendung": "Börsenwert laut Dashboard 18,6 Mrd. $ (rund 606 Mio. Aktien aller Klassen, eigene Rechnung), Kasse rund 2,0 Mrd. $ ohne Finanzschulden → Unternehmenswert rund 16,6 Mrd. $. Das ist das 5,9-Fache des Umsatzes 2026 (2,80 Mrd. $) und rund das 4,8-Fache von 3,45 Mrd. $ in den nächsten zwölf Monaten (eigene Annahme aus der Q1-Prognose) sowie rund das 47-Fache des bereinigten EBITDA 2026 (354 Mio. $). Forward-KGV 37,6 (Dashboard) bzw. 39 laut TIKR, der tiefste Wert seit drei Jahren, aber weiter über dem Sektor-Median (25,4). Durch den Kursrückgang etwas günstiger als am 24.12.; für einen Anlagenbauer mit 22–25 % Bruttomarge und einem dominierenden Kunden bleibt es eine Wachstumsbewertung. Ein Teil der Kasse dürfte Kundenanzahlungen sein (Höhe nicht geprüft).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000049/sym-20260926.htm",
+    "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock",
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 9,
+   "max": 20,
+   "begruendung": "Unverändert zur Prüfung vom 26.12. (keine neuen Finanzzahlen): Umsatz 2026 2,80 Mrd. $ (+25 %), erstes Gewinnjahr (133 Mio. $), freier Cashflow 596 Mio. $, Kasse 2,0 Mrd. $, interne Kontrollen laut Prüfer wirksam. Dagegen: Walmart rund 87 % des Umsatzes und 47 % des Auftragsbestands (22,3 Mrd. $), gut die Hälfte des Bestands beim SoftBank-Gemeinschaftsunternehmen Exol, an dem Symbotic 35 % hält; neu begonnene Anlagen gesunken (14 → 10). Neu: Technikchef-Wechsel am 3.12. (Teddy Ort folgt auf James Kuffner) – interner Nachfolger, kein Warnsignal für sich. Verwässerung: Kapitalerhöhung Dezember 2025 (6,5 Mio. Aktien zu 55 $).",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000049/sym-20260926.htm",
+    "https://kalkine.com.au/news/technology/does-a-chief-technology-officer-change-explain-symbotic-nasdaqsym-shares-falling-660-today"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "max": 10,
+   "begruendung": "Gemischt. Positiv: Direktor Stephen Pagliuca kaufte am 11.12. 100.000 Aktien für rund 3,2 Mio. $ (Ø 31,96 $, nicht nach Plan, Form 4 vom 14.12.) – ein Insiderkauf mit eigenem Geld; laut TIKR stiegen die normalisierten Gewinnschätzungen in 90 Tagen (GJ 2027: 0,77 → 0,82 $; GJ 2028: 0,95 → 1,09 $). Negativ: Nach Q4 Kursziele gesenkt (Goldman 42 → 33 $ mit ‚Verkaufen‘, KeyBanc 70 → 58 $, Craig Hallum auf 50 $), MarketBeat-Konsens nur ‚Halten‘ (7 Kaufen, 4 Halten, 2 Verkaufen, Ziel 58,33 $); Direktor Charles Kane verkaufte am 1.12. 25.000 Aktien ohne Plan; am 30.12. wurde eine Form 144 (angekündigter Insider-/Großaktionärsverkauf) eingereicht, Absender und Umfang nicht ermittelt; GuruFocus beziffert die Netto-Insiderverkäufe der letzten zwölf Monate auf 587 Mio. $ (überwiegend SoftBank-Transaktionen, nicht einzeln geprüft). SoftBank-Termingeschäft über bis zu 9,9 Mio. Aktien (9.12.). Für den Rückgang 28.–31.12. fand ich weder eine Unternehmensmeldung noch einen neuen Short-Report, Walmart-Nachricht oder Analystenabstufung. Aktuelle Leerverkaufsquote nicht gefunden (letzter Primärwert veraltet).",
+   "quellen": [
+    "https://massive.com/quote/sym/insider-trading",
+    "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock",
+    "https://www.marketbeat.com/instant-alerts/analyst-symbotic-nasdaq-sym-stock-price-target-lowered-at-keycorp-2026-11-25/",
+    "https://www.gurufocus.com/news/9277158/symbotic-sym-down-44-gf-value-5353-vs-3072",
+    "https://ca.investing.com/news/stock-market-news/form-144-symbotic-inc-for-30-december-93CH-5032494",
+    "https://247wallst.com/investing/2026/12/14/softbank-just-set-up-a-311-million-deal-against-its-symbotic-stake/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "max": 10,
+   "begruendung": "Robotik-Stimmung laut sektornews.json positiv, aber getragen von humanoiden Robotern auf der CES (6.–9.1.) – für Symbotics Lagerautomatisierung kaum relevant. Zinsen: nach zwei Fed-Erhöhungen seit September erwartet der Markt am 27.1. eine weitere (termine.json) – belastet hoch bewertete Wachstumswerte. Kundenseite hängt an den Investitionsbudgets von Handelsketten, vor allem Walmart. Zum Jahresende sind Verkäufe zur Verlustrealisierung bei einem Jahresverlierer (−48 % seit Jahresbeginn laut GuruFocus) plausibel, aber nicht belegt. Dollar-Risiko: Euro +10 % kostet rund 9 % Rendite in Euro (EUR/USD 1,0544).",
+   "quellen": [
+    "data/sektornews.json",
+    "data/termine.json",
+    "https://www.gurufocus.com/news/9277158/symbotic-sym-down-44-gf-value-5353-vs-3072"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Zahlen Q1 GJ 2027 laut TIKR ‚Anfang Februar‘, Termin nicht angekündigt; im Vorjahr am 4.2. – Schätzung 3.2.2027 (rund 22 Handelstage), kein Halbe-Tranche-Fall. Dort wird der Walmart-Zusatzbestand (laut TIKR Auftragsbestand Richtung 29 Mrd. $) sichtbar, entscheidend sind aber Marge und Zahl neu begonnener Anlagen. Offene Ereignisse ohne Termin: SEC-Untersuchung, Sammelklage (Anträge zur Zulassung laut 10-K bis 18.1.2027), weitere SoftBank-Transaktionen bzw. die unbekannte Form 144 vom 30.12.",
+   "quellen": [
+    "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock",
+    "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000049/sym-20260926.htm",
+    "https://www.globenewswire.com/news-release/2026/02/04/3232454/0/en/Symbotic-Reports-First-Quarter-Fiscal-Year-2026-Results.html",
+    "https://ca.investing.com/news/stock-market-news/form-144-symbotic-inc-for-30-december-93CH-5032494"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 8,
+   "max": 15,
+   "begruendung": "Kern weiterhin aus Tier 1 (8-K, 10-K, Form 4 über Datenportal). Schwach: Die Ursache des Rückgangs 28.–31.12. ist nicht geklärt – keine Tier-1/2-Quelle nennt einen Grund, GuruFocus meldet den Rückgang ohne Ursache. Absender der Form 144 vom 30.12. nicht ermittelt, aktuelle Leerverkaufsquote fehlt, Konsensdaten nur aus Aggregatoren mit teils widersprüchlichen Werten (TIKR-Ziel 56 $, MarketBeat 58 $, stockanalysis-Stand Oktober). Datencheck ‚ok‘; implizites Gewinnwachstum +289 % erklärt sich durch das erste Gewinnjahr mit kleinem Class-A-Anteil.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "https://www.gurufocus.com/news/9277158/symbotic-sym-down-44-gf-value-5353-vs-3072",
+    "https://ca.investing.com/news/stock-market-news/form-144-symbotic-inc-for-30-december-93CH-5032494"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte Vorwürfe: Seit November 2026 laufende Untersuchung der SEC-Abteilung für Durchsetzung (freiwillige Dokumentenanfrage, laut 10-K), nach früheren Bilanzkorrekturen; Sammelklage teilweise zugelassen – Stand unverändert"
+ ],
+ "langfrist": "Symbotic hat eine technische Führungsrolle bei vollautomatischen Lagern für Handelsketten und mit Walmart einen Kunden, der über Jahre Milliarden investiert; der Auftragsbestand von 22 Mrd. $ (plus knapp 7 Mrd. $ aus der Walmart-Erweiterung) sichert Umsatz für viele Jahre. Der Burggraben ist aber eng an Walmart gebunden, das Preise mitbestimmt und zugleich Aktionär ist; gut die Hälfte des Bestands hängt an der Finanzierung des SoftBank-Gemeinschaftsunternehmens Exol, während SoftBank seine Beteiligung absichert. In fünf Jahren entscheidet, ob Symbotic außerhalb von Walmart und Exol wächst und die Bruttomarge deutlich über 25 % hebt.",
+ "pre_mortem": [
+  "SEC-Untersuchung oder Sammelklage bringen neue Probleme bei der Umsatzbuchung ans Licht; das Umsatzmultiple fällt auf 2–3",
+  "SoftBank zieht sich weiter zurück, Exol kann Aufträge nicht finanzieren, der Auftragsbestand wird um Milliarden gekürzt",
+  "Q1-Zahlen im Februar mit stagnierender Marge und weniger neu begonnenen Anlagen; Bruch des Jahrestiefs löst weitere Verkäufe aus"
+ ],
+ "bull_bedingungen": [
+  "SEC-Untersuchung endet ohne Maßnahmen",
+  "Umsatzwachstum 2027 über 25 % bei steigender Bruttomarge",
+  "Exol erhält gesicherte Finanzierung und startet sichtbar mehr Anlagen",
+  "Ein neuer Großkunde außerhalb von Walmart und Exol"
+ ],
+ "gegenthese": "Symbotic verdient inzwischen Geld, hat rund 2 Mrd. $ Kasse ohne Schulden und einen zusätzlichen Walmart-Auftrag über knapp 7 Mrd. $; ein Direktor hat im Dezember für 3,2 Mio. $ zu rund 32 $ gekauft, und die Gewinnschätzungen sind in 90 Tagen gestiegen. Der Dezember-Rückgang ohne Nachricht kann Jahresend-Verkäufe zur Steueroptimierung spiegeln, die im Januar wegfallen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 30,33 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort, Prüfung wiederholen",
+  "Mehrere Schlusskurse über 43,75 $ (200-Tage-Linie) → Abwärtstrend gebrochen, Urteil neu prüfen",
+  "SEC leitet ein förmliches Verfahren ein oder Symbotic muss erneut Abschlüsse korrigieren",
+  "Form 144/Form 4 zeigt Verkäufe von mehr als 5 Mio. Aktien durch SoftBank oder Walmart, oder Kürzung des Exol-Auftragsbestands"
+ ],
+ "bias_check": "Gefahr 1: einen Kursrückgang ohne Nachricht als Bestätigung des negativen Urteils zu lesen – die Ursache ist offen, daher bewerte ich ihn nur technisch. Gefahr 2: Der Insiderkauf (3,2 Mio. $) ist ein starkes Bild, aber ein einzelner Kauf eines neuen Direktors, und der Kurs liegt inzwischen 4 % unter seinem Kaufpreis. Das Urteil stützt sich auf Tier-1-Fakten (SEC-Untersuchung, Kundenkonzentration) und den Trend.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-03",
+  "typ": "Quartalszahlen",
+  "kurz": "Zahlen Q1 GJ 2027 (Termin geschätzt)",
+  "titel": "Symbotic: Zahlen Q1 Geschäftsjahr 2027 (Okt.–Dez.), laut TIKR ‚Anfang Februar‘, Vorjahr 4.2.2026 – noch nicht angekündigt",
+  "binaer": false,
+  "schaetzung": true,
+  "quelle": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock"
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 14.8,
+   "annahmen": {
+    "umsatz": "3,2 Mrd. $ in 12 Monaten (+14 %, Walmart bremst, Exol stockt)",
+    "marge_eps": "bereinigte EBITDA-Marge um 12 %, kaum Gewinn je Class-A-Aktie",
+    "multiple": "EV/Umsatz 2,2 (Vertrauensabschlag wegen SEC und Klagen)",
+    "nettoschulden": "Nettokasse rund 2,0 Mrd. $",
+    "aktien_mio": 610,
+    "verwaesserung": "ca. 1 % (Vergütung)",
+    "rechnung": "3,2 × 2,2 = 7,04 Mrd. $ + 2,0 = 9,04 Mrd. $ / 610 Mio. ≈ 14,80 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "SEC-Untersuchung weitet sich aus oder Exol-Bestand wird gekürzt, Wachstum fällt deutlich unter 20 %.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 28.7,
+   "annahmen": {
+    "umsatz": "3,45 Mrd. $ in 12 Monaten (+23 %, Q1-Prognose 815 Mio. $ mit leichtem Anstieg hochgerechnet)",
+    "marge_eps": "bereinigte EBITDA-Marge 13–14 %",
+    "multiple": "EV/Umsatz 4,5 (heute rund 4,8 auf diese Basis)",
+    "nettoschulden": "Nettokasse rund 2,0 Mrd. $",
+    "aktien_mio": 610,
+    "verwaesserung": "ca. 1 %",
+    "rechnung": "3,45 × 4,5 = 15,53 Mrd. $ + 2,0 = 17,53 Mrd. $ / 610 Mio. ≈ 28,70 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Zahlen im Rahmen der Prognose, SEC-Untersuchung schwebt weiter, SoftBank-Transaktionen drücken.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 48.9,
+   "annahmen": {
+    "umsatz": "3,7 Mrd. $ in 12 Monaten (+32 %)",
+    "marge_eps": "bereinigte EBITDA-Marge über 15 %, Bruttomarge über 26 %",
+    "multiple": "EV/Umsatz 7,5 (Wachstumsprämie wie Mitte 2026)",
+    "nettoschulden": "Nettokasse rund 2,0 Mrd. $",
+    "aktien_mio": 608,
+    "verwaesserung": "ca. 0,5 %",
+    "rechnung": "3,7 × 7,5 = 27,75 Mrd. $ + 2,0 = 29,75 Mrd. $ / 608 Mio. ≈ 48,90 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "SEC-Untersuchung eingestellt, Exol finanziert, neuer Großkunde, Leerverkäufer müssen eindecken.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Nasdaq; in Deutschland über Tradegate, L&S und Regionalbörsen handelbar, Spread nicht geprüft – Order möglichst zu US-Handelszeiten (15:30–22:00).",
+ "erwartete_haltedauer": "Kein Einstieg; frühestens nach den Q1-Zahlen (Anfang Februar) und einer Klärung der SEC-Untersuchung neu prüfen",
+ "dividende": null,
+ "datenluecken": [
+  "Ursache des Kursrückgangs 28.–31.12.2026 (keine Meldung gefunden)",
+  "Absender und Umfang der Form 144 vom 30.12.2026 (EDGAR nicht direkt geprüft)",
+  "Aktuelle Leerverkaufsquote (nur veraltete Werte gefunden)",
+  "Konsens und Kursziele nach Ende November mit Einzeldaten",
+  "Anteil der Kundenanzahlungen an der Kasse",
+  "Gegenstand und Stand der SEC-Untersuchung"
+ ],
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000049/sym-20260926.htm",
+   "titel": "Symbotic: Jahresbericht 10-K Geschäftsjahr 2026 (November 2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Walmart 87 % des Umsatzes und 47 % des Bestands von 22,3 Mrd. $, Exol 11,5 Mrd. $; SEC-Durchsetzungsabteilung fordert seit November Unterlagen an; Sammelklage teilweise zugelassen.",
+   "gegenargument": "Eine freiwillige Dokumentenanfrage ist kein förmliches Verfahren und endet oft folgenlos."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm",
+   "titel": "Symbotic: Ergebnis Q4 und Geschäftsjahr 2026 (8-K-Anlage, 23.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Umsatz 2026 2,80 Mrd. $ (+25 %), freier Cashflow 596 Mio. $, Kasse 2,0 Mrd. $; Q1-Prognose 805–825 Mio. $ Umsatz.",
+   "gegenargument": "Bereinigte Kennzahlen klammern Aktienvergütung aus; der Gewinn für Class-A-Aktionäre ist klein."
+  },
+  {
+   "url": "https://massive.com/quote/sym/insider-trading",
+   "titel": "Massive: Insidergeschäfte Symbotic (Form-4-Daten, Stand 1.1.2027)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Direktor Pagliuca kaufte Mitte Dezember 100.000 Aktien für rund 3,2 Mio. $ ohne Plan; Direktor Kane verkaufte am 1.12. 25.000 Aktien zu 39,70 $ ohne Plan.",
+   "gegenargument": "Ein einzelner Kauf eines neuen Direktors ist kein breites Signal; die Seite nennt für den Kauf widersprüchliche Tage (7.12. bzw. 11.12.)."
+  },
+  {
+   "url": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock",
+   "titel": "TIKR: Symbotic 57 % unter Januarhoch, Direktor kauft für 3,2 Mio. $ (16.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Kauf zu Ø 31,96 $ am 11.12.; Gewinnschätzungen GJ 2027/28 in 90 Tagen leicht gestiegen, Durchschnittsziel 56,15 $; Zahlen Anfang Februar.",
+   "gegenargument": "Blog ohne eigene Recherche; Kursziele stammen teils aus der Zeit vor dem Kursrutsch."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9277158/symbotic-sym-down-44-gf-value-5353-vs-3072",
+   "titel": "GuruFocus: Symbotic −4,4 % auf 30,72 $ (31.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Rückgang am 31.12. ohne genannte Ursache, −9,8 % in einer Woche und −23 % in einem Monat; Netto-Insiderverkäufe 587 Mio. $ in zwölf Monaten.",
+   "gegenargument": "Automatisch erzeugter Text; die Insidersumme enthält vermutlich SoftBank-Transaktionen und sagt wenig über das Management."
+  },
+  {
+   "url": "https://ca.investing.com/news/stock-market-news/form-144-symbotic-inc-for-30-december-93CH-5032494",
+   "titel": "Investing.com: Form 144 Symbotic vom 30.12.2026",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Am 30.12. wurde ein angekündigter Aktienverkauf (Form 144) eingereicht; Absender und Umfang nennt die Seite nicht.",
+   "gegenargument": "Form 144 kann auch kleine, planmäßige Verkäufe betreffen; nur als Warnsignal verwendet."
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-symbotic-nasdaq-sym-stock-price-target-lowered-at-keycorp-2026-11-25/",
+   "titel": "MarketBeat: KeyCorp senkt Kursziel für Symbotic (25.11.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "KeyBanc 70 → 58 $, Goldman senkt bei ‚Verkaufen‘, Konsens ‚Halten‘ (7/4/2) mit Ziel 58,33 $.",
+   "gegenargument": "Kursziele liegen fast doppelt so hoch wie der Kurs – Analysten sind mehrheitlich positiver als der Markt."
+  },
+  {
+   "url": "https://kalkine.com.au/news/technology/does-a-chief-technology-officer-change-explain-symbotic-nasdaqsym-shares-falling-660-today",
+   "titel": "Kalkine: Technikchef-Wechsel und Kursrückgang bei Symbotic (11.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Teddy Ort wurde am 3.12. Technikchef, James Kuffner wechselt in eine Fellow-Rolle; Kursrückgang am 10.12. ohne Firmennachricht.",
+   "gegenargument": "Interne Nachfolge, kein Hinweis auf Konflikt."
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/14/softbank-just-set-up-a-311-million-deal-against-its-symbotic-stake/",
+   "titel": "24/7 Wall St.: SoftBank schließt Termingeschäft über Symbotic-Aktien (14.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "SoftBank-Tochter sichert bis zu 9,9 Mio. Aktien per vorausbezahltem Termingeschäft ab (13D/A vom 11.12.).",
+   "gegenargument": "Kein direkter Verkauf; die Absicherungsverkäufe der Bank können schon gelaufen sein."
+  },
+  {
+   "url": "https://www.asktraders.com/analysis/research-firm-questions-over-half-of-symbotics-22-3bn-backlog/",
+   "titel": "AskTraders: Short-Seller The Bear Cave stellt Exol-Auftragsbestand infrage (17.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Exol habe in drei Jahren nur rund 285 Mio. $ Umsatz gebracht; SoftBank schulde noch einen Großteil seiner Zusage.",
+   "gegenargument": "Short-Seller verdienen an fallenden Kursen; nur als Warnsignal verwendet, Original nicht gelesen."
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/02/04/3232454/0/en/Symbotic-Reports-First-Quarter-Fiscal-Year-2026-Results.html",
+   "titel": "Symbotic: Zahlen Q1 Geschäftsjahr 2026 (4.2.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Vorjahrestermin der Q1-Zahlen als Anhaltspunkt für den nächsten Termin.",
+   "gegenargument": "Der Termin 2027 ist noch nicht angekündigt."
+  }
+ ],
+ "negativ_suche": [
+  "Symbotic stock falls December 2026 (2.1.2027) – keine Unternehmensmeldung zum Rückgang 28.–31.12. gefunden; nur Technikchef-Wechsel (3.12.) und Direktorenkauf (11.12.)",
+  "Symbotic short seller OR downgrade OR lawsuit OR SoftBank sale December 29 2026 (2.1.2027) – kein neuer Short-Report nach Bear Cave (17.12.), keine neue Abstufung, SoftBank-Termingeschäft bekannt",
+  "Symbotic SEC investigation class action deadline January 2027 (2.1.2027) – nur ältere Klage-/Vorladungsberichte (2024/25), nichts Neues",
+  "\"Symbotic\" stock week December 28 2026 OR \"December 30, 2026\" (2.1.2027) – Form 144 vom 30.12. (Absender unbekannt)",
+  "Symbotic Walmart OR Exol OR GreenBox news December 2026 (2.1.2027) – keine neue Walmart- oder Exol-Meldung",
+  "Symbotic price target cut analyst December 2026 short interest (2.1.2027) – Kursziel­senkungen nur aus November (Goldman 33 $, KeyBanc 58 $, Craig Hallum 50 $); aktuelle Leerverkaufsquote nicht gefunden"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Die Ursache des Rückgangs um knapp 10 % bleibt offen – ich habe keine Meldung, keinen Short-Report und keine Walmart-Nachricht gefunden; die Form 144 vom 30.12. und Jahresend-Verkäufe sind mögliche, aber unbelegte Erklärungen. Das K.-o. wegen der SEC-Untersuchung bleibt eine Ermessensentscheidung; ohne es wäre das Urteil mit 37 Punkten ebenfalls ‚widersprochen‘. Die Kasse rechne ich voll als Nettokasse, obwohl ein Teil Kundenanzahlungen sein dürfte – das macht die Ziele eher zu hoch. Base-Ziel liegt jetzt unter dem Kurs, weil ich das Multiple leicht unter dem heutigen ansetze."
+}

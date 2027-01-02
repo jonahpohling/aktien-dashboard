@@ -1,0 +1,312 @@
+{
+ "symbol": "ENR",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Höchstens eine kleine Position mit Limit deutlich unter dem Kurs: Siemens Energy (Markenname Omterra) hält an den Zielen 2027 fest und kauft ab 4.1. weiter eigene Aktien zurück, die Aktie steht aber noch unter der fallenden 200-Tage-Linie, und erst die Zahlen am 11.2. zeigen, ob die Nachfrage nach Gasturbinen hält.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 7,
+   "max": 15,
+   "begruendung": "Schluss 30.12. (Xetra): 139,96 €, 5,9 % unter der fallenden 200-Tage-Linie (148,79 €, Steigung −2,4 %), aber 10 % über der 50-Tage-Linie (126,98 €); die 50-Tage- liegt noch unter der 200-Tage-Linie. Die Tagestiefs steigen (112,46 € am 25.11. → 123,02 € am 11.12.), seit dem 11.12. rund +14 %; am 29.12. Schluss 140,34 € (20-Tage-Hoch), am 30.12. knapp darunter. Wochentiefs fallen noch (147,44 → 140,20 → 118,10 €). Widerstände direkt darüber bei 145,42 €, 147,44 € und der 200-Tage-Linie 148,79 €. 3 Monate −1,9 %, 6 Monate −17,1 %; relativ zum Sektor +3,3 bzw. 0,0 Prozentpunkte. Schwankung 59 % im Jahr gegenüber 42 % im 1-Jahres-Mittel – hoch. Gegenüber 24.12. leicht verbessert (+2,3 %, Abstand zur 200-Tage-Linie von −8 % auf −6 %), daher +1.",
+   "quellen": [
+    "data/_pruefstand_basis.json",
+    "data/verlauf.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 12,
+   "max": 20,
+   "begruendung": "Ausblick GJ 2027 (bis 30.9.2027): Nettogewinn rund 5 Mrd. €, Marge vor Sondereffekten 14–16 %, vergleichbares Umsatzwachstum 14–16 %. Bei rund 840 Mio. Aktien (Börsenwert 117,59 Mrd. € ÷ 139,96 €, eigene Rechnung) sind das rund 5,95 € je Aktie, KGV rund 23,5 auf die Firmenprognose; Dashboard-Forward-KGV 21,4 (Sektor-Median 20,4) unterstellt den höheren Konsens – laut Börsen-Zeitung lag der Gewinnkonsens für 2027 bei rund 5,5 Mrd. € und damit über der Prognose. Für 12–14 % Umsatzwachstum p. a. bis 2030 und das Margenziel 20–22 % ist das nicht teuer. Abzüge: Zyklus-Risiko bei Gasturbinen; der Einmalertrag aus der verfallenen Reservierung im Q1 ist nicht wiederkehrend.",
+   "quellen": [
+    "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+    "data/aktien.json"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 15,
+   "max": 20,
+   "begruendung": "GJ 2026 (Primärquelle): Umsatz 44,2 Mrd. € (+15,5 % vergleichbar), Auftragseingang 68,1 Mrd. € (Book-to-bill 1,54), Auftragsbestand 164 Mrd. € (laut Firma rund 85 % des Umsatzes 2027 gedeckt), Ergebnis vor Sondereffekten 5,49 Mrd. €, Nettogewinn 4,13 Mrd. €, Free Cashflow vor Steuern 8,8 Mrd. €; Gamesa im Q4 erstmals leicht positiv (23 Mio. €). Dividende 2,30 €. Neu: Die dritte Rückkauf-Tranche ist am 22.12. abgeschlossen (rund 2,0 Mrd. €, 15,43 Mio. Aktien zu durchschnittlich 129,58 €, laut MAR-Pflichtmitteilung über aktiencheck); eine weitere Tranche über bis zu 1 Mrd. € (höchstens 43 Mio. Aktien) soll vom 4.1. bis spätestens 30.6.2027 laufen – die Aktienzahl sinkt weiter. Abzüge: Nettoliquidität nicht aus Primärquelle belegt; Verkauf der Industrie-Sparte TI (knapp 6 Mrd. € Umsatz) 2027 geplant, Preis offen.",
+   "quellen": [
+    "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+    "https://aktiencheck.de/artikel/omterra-aktie-ex-siemens-energy-2-milliarden-rueckkauf-beendet-naechste",
+    "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-der-industriesparte-ti-vermeiden/100273440.html"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 6,
+   "max": 10,
+   "begruendung": "Gemischt mit leicht positiver Tendenz. Positiv: Prognose 2027 im Analystengespräch am 21.12. bestätigt (laut Börse Express, nicht in Primärquelle geprüft); Rückkauf nahtlos fortgesetzt; JPMorgan (Übergewichten, 250 €) und Jefferies (Kaufen, 210 €) bestätigten am 21.12.; Anfang Dezember Hochstufungen durch Citi (162 €) und Redburn (165 €), jeweils mit gesenktem Ziel. Konsensziel laut Portalen 190–198 € (9 bis 28 Analysten je nach Quelle). Negativ: Barclays Untergewichten 119 € (14.12.), Bernstein 210 → 180 € (10.12.), Goldman 212 → 200 € (November); Gewinnprognose 2027 unter Konsens und Auftragseingang Q4 unter Erwartung (Börsen-Zeitung, 19.11.). Seit 24.12. keine neue Herabstufung gefunden. Leerverkaufsquote und Directors' Dealings nicht geprüft.",
+   "quellen": [
+    "https://www.boerse-express.com/news/articles/siemens-energy-aktie-margenziel-ist-ein-jahr-vorgerueckt-974576",
+    "https://www.boerse-express.com/news/articles/siemens-energy-aktie-konzern-haelt-kurs-fuer-2027-973711",
+    "https://aktiencheck.de/artikel/omterra-aktie-prognose-letzter-handelstag-2026-konsens-198-euro-30-12-2026",
+    "https://www.kapitalmarktexperten.de/siemens-energy-aktie-nvidia-fuehrungskrise-als-bremse/",
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "max": 10,
+   "begruendung": "Sektorstimmung im Dashboard positiv (Strombedarf der Rechenzentren, GE Vernova mit 197 Mrd. $ Auftragsbestand). Zugleich hängt die Aktie an der KI-Stimmung: dpa-AFX nannte Anfang Dezember die Nvidia-Führungskrise als Belastung, Börsen-Zeitung („KI-Skepsis bremst Siemens Energy aus“, 19.11.). KI-Sektor im Dashboard negativ (Nvidia −28 % 2026). Zinsen: Fed-Sitzung 27.1. mit erwarteter weiterer Erhöhung; Eurozone-Inflation 6.1. Handel in Euro, aber großer Dollar-Umsatzanteil: ein 10 % stärkerer Euro drückt die Euro-Gewinne. Strukturell intakt: Netzausbau und Strombedarf.",
+   "quellen": [
+    "data/sektornews.json",
+    "data/termine.json",
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+    "https://www.kapitalmarktexperten.de/siemens-energy-aktie-nvidia-fuehrungskrise-als-bremse/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 8,
+   "max": 10,
+   "begruendung": "Nächste Quartalszahlen (Q1 GJ 2027) am 11.2.2027 laut MarketScreener-Kalender und mehreren Portalen, rund 29 Handelstage entfernt – kein Fünf-Tage-Fall. Dort zeigt sich, ob der Auftragseingang bei Gasturbinen trotz der verfallenen Reservierung hält, und der Einmalertrag wird sichtbar. Hauptversammlung laut Börsenportal 25.2.2027 (nicht in Primärquelle geprüft). Ohne Termin: Verkauf der Industrie-Sparte TI (Gespräche ab Anfang 2027). Der Rückkauf ab 4.1. stützt die Nachfrage nach der Aktie.",
+   "quellen": [
+    "https://de.marketscreener.com/kurs/aktie/SIEMENS-ENERGY-AG-113013151/termine/",
+    "https://www.boerse-express.com/news/articles/siemens-energy-aktie-buller-rechnet-mit-starkem-jahresauftakt-973929"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 9,
+   "max": 15,
+   "begruendung": "Kernzahlen aus der Ergebnismitteilung (Tier 1) und Börsen-Zeitung (Tier 2); Kurse im Dashboard plausibel (Datencheck ok). Die neuen Nachrichten seit 24.12. (Rückkauf, Bestätigung des Ausblicks, Kursziele) stammen aber fast nur aus Börsenportalen mit KI-erstellten Texten (Tier 4); die Rückkauf-Angaben beruhen laut Portal auf einer MAR-Pflichtmitteilung, die ich nicht selbst lesen konnte (IR-Seite omterra.com nicht freigegeben). Namensfrage: Markenname Omterra, Kürzel ENR und ISIN unverändert; Suchen müssen beide Namen abdecken. Lücken: Nettoliquidität, Leerverkaufsquote, Schätzungsrevisionen mit Datum, Primärbeleg für Termin und Rückkauf. Daher −1 gegenüber 24.12.",
+   "quellen": [
+    "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+    "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+    "https://aktiencheck.de/artikel/omterra-aktie-ex-siemens-energy-2-milliarden-rueckkauf-beendet-naechste"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Siemens Energy (Markenname Omterra) ist einer von drei großen Gasturbinen-Herstellern weltweit und ein führender Netztechnik-Anbieter; Auftragsbestand 164 Mrd. € und Servicegeschäft mit langen Laufzeiten geben mehrere Jahre Sichtbarkeit, der Burggraben aus installierter Basis und Fertigungskapazität ist breit. Das Ziel 20–22 % Marge bis 2030 setzt voraus, dass Turbinen-Preise hoch bleiben und Gamesa nicht wieder Verluste schreibt. Gegen das Modell sprechen der Turbinen-Zyklus (neue Kapazitäten bei GE Vernova und Mitsubishi) und die Abhängigkeit von Rechenzentrums-Investitionen. Kapitalallokation aktionärsfreundlich: Dividende verdreifacht, Rückkäufe bis 9 Mrd. € bis 2030, die letzte Tranche zu durchschnittlich 129,58 € – unter dem heutigen Kurs.",
+ "pre_mortem": [
+  "KI-Rechenzentrums-Investitionen werden 2027 gekürzt, weitere Kunden lassen Turbinen-Reservierungen verfallen, der Markt bewertet Gas Services wieder als Zykliker mit KGV um 15",
+  "Gamesa rutscht erneut in hohe Verluste und frisst den Gewinnzuwachs; die Firma verfehlt die ohnehin unter Konsens liegende Prognose von rund 5 Mrd. €",
+  "Breiter Rücklauf von Energie- und KI-Werten nach weiteren Zinserhöhungen; bei 59 % Jahresschwankung sind −50 % ohne Firmennachricht möglich"
+ ],
+ "bull_bedingungen": [
+  "Q1-Zahlen am 11.2.2027 mit starkem Auftragseingang und Bestätigung oder Anhebung des Ausblicks",
+  "Rechenzentrums- und Netz-Nachfrage bleibt hoch, Turbinen-Preise halten",
+  "TI-Verkauf zu einem guten Preis, Gamesa mindestens ausgeglichen"
+ ],
+ "gegenthese": "Eine Firma, die 2027 rund 10 Mrd. € freien Cashflow vor Steuern erwartet und eigene Aktien in Milliardenhöhe zurückkauft, kostet rund 118 Mrd. €, der Auftragsbestand deckt 85 % des Umsatzes 2027 und der Kurs liegt rund 27 % unter dem Jahreshoch. Wer auf 119 € wartet, verpasst womöglich den Ausbruch über die 200-Tage-Linie.",
+ "kill_kriterien": [
+  "Schlusskurs unter 123 € (Tagestief 11.12.) → Serie höherer Tiefs gebrochen, Urteil Richtung widersprochen",
+  "Schlusskurs über 149 € (200-Tage-Linie) mit anschließendem höheren Tief → Trendwende, Urteil Richtung bestätigt neu prüfen",
+  "Weitere verfallene Turbinen-Reservierungen oder Auftragseingang Gas Services im Q1 (11.2.2027) deutlich unter Vorjahr",
+  "Senkung des Ausblicks 2027 (Umsatzwachstum 14–16 %, Marge 14–16 %, Nettogewinn rund 5 Mrd. €)"
+ ],
+ "bias_check": "Recency-Gefahr: +14 % seit dem 11.12. verführen zum Hinterherkaufen; ich habe die Technik nur um einen Punkt angehoben, weil die Aktie am Widerstand um 140 € steht und die 200-Tage-Linie noch fällt. Die frischen positiven Nachrichten (Rückkauf, Bestätigung, JPMorgan) stammen fast ausschließlich aus KI-erstellten Börsenportalen mit Konfidenz C/D und fließen nur vorsichtig ein. Die Börsen-Zeitung erinnert daran, dass Prognose und Auftragseingang im November unter den Erwartungen lagen.",
+ "naechstes_ereignis": {
+  "datum": "2027-02-11",
+  "typ": "Quartalszahlen",
+  "kurz": "Q1 GJ 2027",
+  "titel": "Siemens Energy (Omterra): Zahlen zum 1. Quartal GJ 2027 (Termin laut MarketScreener-Kalender und Börsenportalen, nicht auf IR-Seite geprüft)",
+  "binaer": false,
+  "schaetzung": false
+ },
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 22,
+   "kursziel": 72.0,
+   "annahmen": {
+    "nettogewinn_mrd_eur": 4.0,
+    "aktien_mio": 830,
+    "eps": 4.82,
+    "multiple": "KGV 15 (Gasturbinen-Zyklus dreht, Bewertung wie ein klassischer Anlagenbauer)",
+    "rechnung": "4,0 Mrd. € / 830 Mio. Aktien = 4,82 € × 15 ≈ 72 €",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Weitere Reservierungen verfallen, Rechenzentrums-Investitionen werden gekürzt, Gamesa schreibt wieder Verluste und der Gewinn bleibt unter der Prognose von rund 5 Mrd. €.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 49,
+   "kursziel": 153.0,
+   "annahmen": {
+    "nettogewinn_mrd_eur": 6.0,
+    "aktien_mio": 825,
+    "eps": 7.27,
+    "multiple": "KGV 21 auf den Gewinn GJ 2028 (heute rund 23,5 auf die Prognose 2027)",
+    "rechnung": "6,0 Mrd. € / 825 Mio. Aktien (Rückkäufe: rund 840 Mio. heute, bis 1 Mrd. € ≈ 7 Mio. Aktien bis Juni 2027) = 7,27 € × 21 ≈ 153 €",
+    "hinweis": "Gewinn 2028 = Prognose 2027 (rund 5 Mrd. €) plus rund 20 % Margenausweitung Richtung Ziel 2030",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Prognose 2027 wird erreicht, Margen steigen planmäßig, TI-Verkauf ohne Überraschung.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 222.0,
+   "annahmen": {
+    "nettogewinn_mrd_eur": 7.0,
+    "aktien_mio": 820,
+    "eps": 8.54,
+    "multiple": "KGV 26 (Prämie wie im Frühjahr 2026 beim Hoch von 191 €)",
+    "rechnung": "7,0 Mrd. € / 820 Mio. Aktien = 8,54 € × 26 ≈ 222 €",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Starker Auftragseingang und Prognoseanhebung im Februar, anhaltender Strom- und Rechenzentrums-Boom, Markt bewertet die Firma wieder als Wachstumswert.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "DAX-Wert, Handel in Euro auf Xetra, Tradegate und L&S; Spread typischerweise unter 0,1 % (Erfahrungswert, nicht einzeln geprüft). Kürzel ENR und ISIN DE000ENER6Y0 trotz Markenname Omterra unverändert; im Depot kann der Name als „Omterra“ erscheinen.",
+ "erwartete_haltedauer": "6–12 Monate (Schätzung); Richtung entscheidet sich wohl erst mit den Q1-Zahlen am 11.2.2027",
+ "dividende": {
+  "hinweis": "Vorgeschlagen 2,30 € je Aktie für GJ 2026 (Vorjahr 0,70 €), rund 1,6 % Rendite beim Kurs 139,96 €; Auszahlung nach der Hauptversammlung (laut Börsenportal 25.2.2027, nicht in Primärquelle geprüft). Deutsche Abgeltungsteuer. Nicht in den Szenarien enthalten.",
+  "quelle": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+ },
+ "quellenbewertung": [
+  {
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+   "titel": "Siemens Energy: Earnings Release Q4 GJ 2026 – Rekordjahr, Margenziel 20–22 % bis 2030 (11.11.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "GJ 2026 mit 44,2 Mrd. € Umsatz, 4,13 Mrd. € Nettogewinn und 8,8 Mrd. € freiem Cashflow vor Steuern; für 2027 rund 5 Mrd. € Nettogewinn, 14–16 % Wachstum und rund 10 Mrd. € Cashflow erwartet.",
+   "gegenargument": "Prognosen sind eigennützig; die Nettoliquidität nennt die Mitteilung nicht."
+  },
+  {
+   "url": "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus",
+   "titel": "Börsen-Zeitung: KI-Skepsis bremst Siemens Energy aus (19.11.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Gewinnziel 2027 (rund 5 Mrd. €) lag unter dem Konsens von rund 5,5 Mrd. €, der Auftragseingang im Q4 (14,8 Mrd. €) unter der Erwartung; 21 von 28 Analysten raten dennoch zum Kauf, mittleres Ziel rund 193 €.",
+   "gegenargument": "Der Artikel ist sechs Wochen alt; seitdem hat sich die Aktie von rund 112 € deutlich erholt, die Enttäuschung ist eingepreist."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/omterra-aktie-ex-siemens-energy-2-milliarden-rueckkauf-beendet-naechste",
+   "titel": "aktiencheck: Omterra – 2-Milliarden-Rückkauf beendet, nächste Tranche ab 4.1. (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Tranche 3 brachte vom 24.9. bis 22.12. rund 2,0 Mrd. € für 15,43 Mio. Aktien zu durchschnittlich 129,58 €; die nächste über bis zu 1 Mrd. € (max. 43 Mio. Aktien) läuft vom 4.1. bis spätestens 30.6.2027.",
+   "gegenargument": "Portaltext, die MAR-Mitteilung selbst habe ich nicht gelesen; Rückkäufe waren angekündigt und sind eingepreist, und die Aktien können auch für Vergütungsprogramme statt zur Einziehung verwendet werden."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-der-naechste-rueckkauf-steht-974040",
+   "titel": "Börse Express: Der nächste Rückkauf steht (23.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "kernaussage": "Bestätigt unabhängig vom aktiencheck-Text die neue Rückkauf-Tranche über bis zu 1 Mrd. € ab frühestens 4.1. bis spätestens 30.6.2027.",
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "gegenargument": "Beide Portale schreiben dieselbe Pflichtmitteilung um – das zählt als eine Quelle."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-konzern-haelt-kurs-fuer-2027-973711",
+   "titel": "Börse Express: Siemens Energy – Konzern hält Kurs für 2027 (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Prognose 2027 unverändert (14–16 % Wachstum, 14–16 % Marge, rund 5 Mrd. € Gewinn); Auftragsbestand deckt rund 85 % des Umsatzes 2027; Q1-Zahlen am 11.2.",
+   "gegenargument": "KI-erstellter Text ohne Datum des bestätigenden Ereignisses; eine Bestätigung ist keine Anhebung, und die Prognose liegt unter dem Konsens."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-buller-rechnet-mit-starkem-jahresauftakt-973929",
+   "titel": "Börse Express: Siemens Energy – Buller rechnet mit starkem Jahresauftakt (22.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "JPMorgan-Analyst Phil Buller erwartet einen starken Start ins GJ 2027 und hält an 250 € fest; Jefferies Kaufen mit 210 €.",
+   "gegenargument": "Keine Zahl zum Auftragseingang, KI-erstellter Text; JPMorgan hält seit Monaten das höchste Ziel – fließt nicht positiv ein."
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-margenziel-ist-ein-jahr-vorgerueckt-974576",
+   "titel": "Börse Express: Siemens Energy – Margenziel ist ein Jahr vorgerückt (26.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Die Marge von 14–16 % für GJ 2027 war ursprünglich erst für 2028 vorgesehen und wurde am 21.12. im Analystengespräch bestätigt; Durchschnittsziel 189,82 € von 28 Analysten.",
+   "gegenargument": "Die Deutung „vorgerückt“ stammt vom KI-Autor; die Zahl selbst ist seit November bekannt."
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/omterra-aktie-prognose-letzter-handelstag-2026-konsens-198-euro-30-12-2026",
+   "titel": "aktiencheck: Omterra – letzter Handelstag 2026, Konsens 198 Euro (30.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Konsensziel rund 198 € von neun Analysten (Spanne 119–250 €); JPMorgan 250 € und Jefferies 210 € am 21.12. bestätigt, Barclays Untergewichten 119 €.",
+   "gegenargument": "Kleine, nicht offengelegte Stichprobe; je nach Portal liegt der Konsens zwischen 189 und 213 €."
+  },
+  {
+   "url": "https://www.kapitalmarktexperten.de/siemens-energy-aktie-nvidia-fuehrungskrise-als-bremse/",
+   "titel": "kapitalmarktexperten: Siemens Energy – Nvidia-Führungskrise als Bremse? (08.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Redburn (165 €) und Citi (162 €) stuften auf Kaufen hoch, senkten aber die Ziele; dpa-AFX nannte die Nvidia-Krise als Belastung für KI-nahe Werte.",
+   "gegenargument": "KI-erstellt, Daten nur relativ angegeben, Zusammenhang mit Nvidia nicht belegt – nur als Warnsignal."
+  },
+  {
+   "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-der-industriesparte-ti-vermeiden/100273440.html",
+   "titel": "Handelsblatt: Omterra will Zerschlagung der Industriesparte TI vermeiden (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "unternehmensaussage",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "Die Industrie-Sparte TI (knapp 6 Mrd. € Umsatz) soll als Ganzes verkauft werden; Gespräche mit 5–10 Interessenten ab Anfang 2027, Käufer möglichst bis zum Sommer.",
+   "gegenargument": "Der Preis ist offen; Bedingungen zu Arbeitsplätzen können den Erlös drücken."
+  },
+  {
+   "url": "https://de.marketscreener.com/kurs/aktie/SIEMENS-ENERGY-AG-113013151/termine/",
+   "titel": "MarketScreener: Termine Siemens Energy AG",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "unklar",
+   "kernaussage": "Q1-Zahlen GJ 2027 am 11.2.2027, Q2 am 13.5.2027.",
+   "gegenargument": "Kalenderportal, nicht die IR-Seite selbst."
+  }
+ ],
+ "negativ_suche": [
+  "Siemens Energy Omterra downgrade OR Leerverkauf OR Klage OR Gewinnwarnung OR Stornierung Gasturbinen Dezember 2026 (02.01.2027) – keine neue Herabstufung, Klage oder Gewinnwarnung seit 24.12.; bekannte Belastungen: verfallene Turbinen-Reservierung (Dezember), Barclays Untergewichten 119 €, Bernstein-Senkung auf 180 €",
+  "Omterra Siemens Energy Aktie Dezember 2026 Analyst Kursziel (02.01.2027) – Spanne 119–250 €, Kursziel-Senkungen bei Citi/Redburn trotz Hochstufung",
+  "KI-Skepsis Siemens Energy (Börsen-Zeitung, gelesen 02.01.2027) – Gewinnprognose 2027 unter Konsens, Auftragseingang Q4 unter Erwartung",
+  "Nvidia-Führungskrise als Bremse für Siemens Energy (02.01.2027) – nur als Stimmungsrisiko belegt"
+ ],
+ "datenluecken": [
+  "Nettoliquidität zum 30.9.2026 (nicht aus Primärquelle gelesen)",
+  "Leerverkaufsquote, Directors' Dealings",
+  "Schätzungsrevisionen 30/90 Tage mit Datum",
+  "MAR-Mitteilung zum Rückkauf und IR-Finanzkalender (omterra.com) nicht abrufbar",
+  "Termin der Hauptversammlung 2027 nicht in Primärquelle bestätigt"
+ ],
+ "selbstkritik": "Score 62 (vorher 61): +1 Technik (Aktie nähert sich der 200-Tage-Linie bei steigenden Tagestiefs), +1 Nachrichten (Rückkauf fortgesetzt, Prognose bestätigt, keine neuen Senkungen), −1 Datenlage (neue Fakten fast nur aus Tier-4-Portalen). Die Szenarien sind eigene Gewinnannahmen; der Konsens liegt über der Firmenprognose, das kann im Februar Enttäuschungspotenzial bergen. Das Kauflimit bei rund 119 € liegt 15 % unter dem Kurs und wird bei normaler Schwankung wohl nicht ausgeführt – das ist gewollt, denn die Bewertungsgrenze aus dem Base-Ziel lässt keinen höheren Einstieg mit 20 % Sicherheitsmarge zu."
+}

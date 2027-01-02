@@ -1,0 +1,301 @@
+{
+ "symbol": "ALOY",
+ "risikoklasse": "spekulativ",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": true,
+ "urteil_kurz": "Nicht kaufen: Der Kurs hat sich seit dem Tief Mitte Dezember um rund zwei Drittel erholt, aber nur im Sog aller Seltene-Erden-Werte (US-Chipgesetz, Chinas Drohung mit Exportverbot, Pentagon-Magnetverbot seit 1.1.) – REalloys selbst macht kaum Umsatz, hat seine Aktienzahl 2026 um rund die Hälfte erhöht und den Short-Seller-Bericht zu Chef und Projekt nie beantwortet.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 2,
+   "begruendung": "Schluss 31.12.: 5,22 $, +63 % vom 52-Wochen-Tief (3,13–3,22 $ am 15./16.12.), knapp über der 50-Tage-Linie (5,08 $), aber 43 % unter der fallenden 200-Tage-Linie (9,19 $; eigene 40-Wochen-Näherung 9,91 $, Steigung −8 %). Am 29.12. bis 5,83 $ (+15 % im Handel, Benzinga), danach bis Jahresende wieder 10 % tiefer – der Ausbruch hat nicht gehalten. Kein höheres Wochentief, Tagestiefs zuletzt tiefer (3,87 → 3,77 → 3,21 $). Drei Monate −36 %, sechs Monate −66 %. Schwankung 111 % im Jahr.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64479851/realloys-stock-extends-rally-as-critical-minerals-momentum-builds"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "Rund 70 Mio. Aktien (69,67 Mio. am 8.11. laut 10-Q, 69,97 Mio. laut Prospekt 17.12.) × 5,22 $ ≈ 365 Mio. $ Börsenwert (Dashboard 0,364 Mrd.); minus geschätzt rund 105 Mio. $ Cash zum Jahresende (116 Mio. $ am 30.9. abzüglich eines Quartals Abfluss; Schätzung) → Unternehmenswert rund 260 Mio. $. Dem stehen 1,9 Mio. $ Umsatz in neun Monaten gegenüber; die Metallanlage soll 2027 anlaufen, nennenswerte Rüstungsumsätze erwartet selbst der Bull-Analyst erst ab 2028. Seit dem Tief ist der Unternehmenswert um rund 110 Mio. $ gestiegen, ohne Firmennachricht. Analystenziele 8 $ (Needham, 4.12.) und 10 $ (B. Riley, 23.11.) – beide Häuser sind typische Small-Cap-Banken, ein Bankmandat ist nicht ausgeschlossen.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+    "https://www.defenseworld.net/2026/12/26/realloys-nasdaqaloy-shares-up-3-2-time-to-buy.html",
+    "https://www.gurufocus.com/news/9239834/realloys-aloy-gets-buy-rating-and-8-target-as-coverage-restarts"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 5,
+   "begruendung": "10-Q (30.9.2026, selbst gelesen): Cash 116,2 Mio. $, keine Finanzschulden, operativer Abfluss 23,4 Mio. $ und Investitionen 8,5 Mio. $ in neun Monaten (zusammen rund 43 Mio. $ aufs Jahr gerechnet); das Management sieht keine wesentlichen Zweifel am Fortbestand. Cash-Reichweite bei aktuellem Tempo gut zwei Jahre, inklusive der Zusagen an den Saskatchewan Research Council (zeit- und aufwandsabhängig, nicht als Schuld gebucht) grob 18–24 Monate (eigene Schätzung) – kein K.-o. Aber: Das Geld kam fast vollständig aus neuen Aktien (142,5 Mio. $ in neun Monaten), die Aktienzahl stieg seit 9/2025 um rund 50 %, Aktienvergütung 139 Mio. $ in neun Monaten (das 70-Fache des Umsatzes), dazu Beratungsaktien an Castra Holdings (Mauritius). Der frühere Prüfer (VMCPA) hatte in die Berichte 2024/2025 einen Hinweis auf Zweifel am Fortbestand aufgenommen; Prüferwechsel zu Grassi & Co. im April 2026, laut 8-K ohne Meinungsverschiedenheiten.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526001435/realloys8k030626.htm"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 2,
+   "begruendung": "Keine Firmennachricht zur Dezember-Rally (Benzinga 29.12.: ‚keine Angebote oder neuen Aufträge erwähnt‘); letzte 8-K am 13.11. (Quartalszahlen), keine Kapitalerhöhung gefunden (Quantisnow-Liste, Stand 2.1.). Analysten: B. Riley Kaufen/10 $ (23.11.), Needham Kaufen/8 $ (4.12.), Zacks Halten, Weiss ‚Sell (D−)‘ (12.12.); erwarteter Verlust je Aktie 2026 −2,96 $ laut MarketBeat; eine Schätzungsreihe gibt es nicht. Leerverkäufe zuletzt belegt 24,2 % des Streubesitzes (30.11., Vorprüfung) – verstärkt Sprünge in beide Richtungen. Short-Report von Pelican Way (29.7.: ‚stereotype Bergbau-Promotion‘, Hauptlagerstätte 2015 für 20.024 $ aus einer Insolvenz gekauft, frühere Firmen der Gruppe endeten in Pleiten) weiter ohne gefundene Antwort.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64479851/realloys-stock-extends-rally-as-critical-minerals-momentum-builds",
+    "https://quantisnow.com/company/ALOY/8-k",
+    "https://www.defenseworld.net/2026/12/26/realloys-nasdaqaloy-shares-up-3-2-time-to-buy.html",
+    "https://thebearcave.substack.com/p/the-bear-cave-337"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 5,
+   "begruendung": "Politischer Rückenwind ist echt: Seit 1.1.2027 dürfen Magnete in Rüstungsgütern nicht mehr aus in China, Russland, Iran oder Nordkorea abgebauten, raffinierten oder verarbeiteten Seltenen Erden stammen (DFARS 252.225-7052 bzw. 225.7018); Ausnahmen nur noch mit genehmigtem Ausstiegsplan (Dekret 14415). China erwägt laut Reuters (23.12.) ein weitgehendes Exportverbot als Antwort auf das US-Chipgesetz. Aber: Der Branchenverband AIA erwartet nennenswerte konforme Kapazität erst ab 2028, plus 12–24 Monate Qualifizierung – die Nachfrage landet zuerst bei MP Materials und USA Rare Earth; REalloys wird in keiner der gelesenen Quellen zur Magnetregel genannt. Die Kursbewegung ist themengetrieben und kann bei einer Einigung mit China schnell kippen. Dollar-Risiko für Euro-Anleger.",
+   "quellen": [
+    "https://www.manufacturingmag.com/article/is-your-motor-supplier-ready-for-the-january-dfars-magnet-rule",
+    "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
+    "https://news.bgov.com/us-law-week/china-mulls-rare-earth-curbs-over-us-chip-bill-reuters-says-2"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 5,
+   "begruendung": "Kein Firmentermin in den nächsten fünf Handelstagen; Jahreszahlen voraussichtlich März 2027 (erstmals vom neuen Prüfer Grassi testiert). Branchentermine mit Sprungrisiko in beide Richtungen: Chinas Antwort auf das US-Chipgesetz und der Stichtag 10.1. im Handelsstreit (laut Benzinga/Kalkine; eine andere Quelle nennt den 10.11.2026 als Ende der ausgesetzten Exportkontrollen – widersprüchlich), erste Ausnahmeentscheidungen zur Magnetregel. Offen ohne Datum: Anlauf der Metallanlage in Saskatchewan, verbindlicher Army-Pachtvertrag in Tooele, mögliche Kapitalerhöhung nach der Erholung.",
+   "quellen": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64479851/realloys-stock-extends-rally-as-critical-minerals-momentum-builds",
+    "https://www.manufacturingmag.com/article/is-your-motor-supplier-ready-for-the-january-dfars-magnet-rule"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 7,
+   "begruendung": "Cash, Abfluss, Aktienzahl und Prüferwechsel direkt aus SEC-Dokumenten (Tier 1); Magnetregel aus zwei unabhängigen Fachquellen; Grund der Kursbewegung aus Benzinga (Tier 3). Lücken: EDGAR-Übersicht nicht abrufbar (Filing-Liste nur über Quantisnow), aktuelle Leerverkaufsquote (Stichtag 15.12.) nicht abrufbar, Short-Report nur aus Zusammenfassungen, Bankbeziehungen der Analysten unklar, Handelbarkeit in Deutschland unklar.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526001435/realloys8k030626.htm"
+   ]
+  }
+ },
+ "ko_kriterien": [
+  "Ungeklärte Vorwürfe: Short-Report von Pelican Way (29.7.2026) zur Vorgeschichte der Gründergruppe und zum Wert des Hauptprojekts; keine Widerlegung gefunden",
+  "Fallendes Messer (technisch): 43 % unter fallender 200-Tage-Linie, tiefere Tiefs; die Dezember-Erholung ist branchengetrieben und hat noch kein höheres Wochentief gebildet"
+ ],
+ "langfrist": "REalloys will Seltene Erden aus Kanada (Saskatchewan Research Council) und Grönland (Tanbreez-Abnahme) zu Metallen und Legierungen für US-Rüstungsmagneten verarbeiten; die seit 1.1.2027 verschärfte Pentagon-Regel schafft politisch gewollte Nachfrage nach China-freien Lieferketten. Belegt ist bisher nur eine kleine Anlage in Ohio mit wenigen Mio. $ Umsatz; die Metallanlage soll 2027 anlaufen, größere Projekte (Tooele) frühestens 2028 und brauchen Hunderte Mio. $. Gegen das Modell sprechen Governance (Stimmrechtsmehrheit des CEO, hohe Aktienvergütung, Beratungsaktien), die unbeantworteten Vorwürfe des Short-Reports und viel stärker finanzierte Wettbewerber wie MP Materials und USA Rare Earth.",
+ "pre_mortem": [
+  "USA und China einigen sich im Chip- und Rohstoffstreit, die Seltene-Erden-Rally kehrt sich um, REalloys fällt auf neue Tiefs",
+  "Kapitalerhöhung zu 2–3 $, weil Metallanlage und SRC-Zusagen das Geld schneller verbrauchen und keine Staatsfinanzierung kommt",
+  "Die Vorwürfe des Short-Reports erhärten sich (z. B. Behördenanfrage oder Prüfervorbehalt im ersten Grassi-Testat), das Vertrauen bricht weg"
+ ],
+ "bull_bedingungen": [
+  "Metallanlage läuft 2027 wie geplant an und liefert an Rüstungskunden",
+  "Verbindliche EXIM- oder Pentagon-Finanzierung",
+  "China verhängt tatsächlich ein Exportverbot und die Magnetregel wird ohne breite Ausnahmen durchgesetzt",
+  "Glaubwürdige Antwort auf den Short-Report"
+ ],
+ "gegenthese": "Mit rund 105 Mio. $ geschätztem Cash ohne Schulden ist fast ein Drittel des Börsenwerts durch Geld gedeckt, die Reichweite liegt über 18 Monaten, und seit 1.1.2027 brauchen Rüstungshersteller Magnete ohne China-Bezug, während China mit einem Exportverbot droht. Zwei Analysten sehen 8–10 $, und bei einer Leerverkaufsquote um 24 % kann jede echte Nachricht eine Eindeckungsrally auslösen.",
+ "kill_kriterien": [
+  "Schlusskurs unter 3,79 $ (Wochentief 20.11.) → Erholung verpufft; unter 3,13 $ (52-Wochen-Tief) → Abwärtstrend setzt sich fort",
+  "Neue Kapitalerhöhung, ATM-Programm oder weitere Aktien für Berater",
+  "Prüfervorbehalt oder Fortbestandshinweis im Jahresabschluss 2026 (März)",
+  "Positiv: verbindliche Staatsfinanzierung, Anlauf der Metallanlage mit Rüstungskunden und Stellungnahme zum Short-Report → neu prüfen"
+ ],
+ "bias_check": "Eine Erholung um zwei Drittel in zwei Wochen und eine neue Pentagon-Regel ab 1.1. laden zur Story ein (Recency, Angst etwas zu verpassen). Ich habe gezielt gesucht, ob REalloys in den Quellen zur Magnetregel vorkommt – es taucht nicht auf. Umgekehrt habe ich die Cash-Reichweite ehrlich als ausreichend gewertet (kein K.-o.), obwohl das Geld aus Verwässerung stammt. Die Beratungsaktien sind ein Warnsignal für mögliche bezahlte Werbung, aber kein Beweis.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "tail",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 0.6,
+   "annahmen": {
+    "cash_in_12m_mio": 40,
+    "ev_mio": 20,
+    "aktien_mio": 100,
+    "verwaesserung": "+30 Mio. Aktien (Kapitalerhöhung zu sehr tiefem Kurs)",
+    "rechnung": "(20 + 40) / 100 Mio. = 0,60 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Vorwürfe erhärten sich oder Finanzierung scheitert; Notfinanzierung, Delisting-Gefahr unter 1 $.",
+   "schaetzung": true
+  },
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 29,
+   "kursziel": 1.5,
+   "annahmen": {
+    "cash_in_12m_mio": 60,
+    "ev_mio": 75,
+    "aktien_mio": 90,
+    "verwaesserung": "+20 Mio. Aktien",
+    "rechnung": "(75 + 60) / 90 Mio. = 1,50 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Einigung USA–China, Rally kehrt sich um, Projekte verzögern sich, Kapitalerhöhung mit Abschlag.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 35,
+   "kursziel": 3.6,
+   "annahmen": {
+    "cash_in_12m_mio": 75,
+    "ev_mio": 230,
+    "aktien_mio": 85,
+    "verwaesserung": "+15 Mio. Aktien (Kapitalerhöhung plus Aktienvergütung)",
+    "rechnung": "(230 + 75) / 85 Mio. = 3,59 → 3,60 $",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Metallanlage läuft langsam an, die Magnetregel stützt das Thema, aber ohne verbindliche Großfinanzierung; Geldabfluss und Verwässerung drücken den Wert je Aktie.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 16,
+   "kursziel": 9.0,
+   "annahmen": {
+    "cash_in_12m_mio": 90,
+    "ev_mio": 685,
+    "aktien_mio": 86,
+    "verwaesserung": "+16 Mio. Aktien",
+    "rechnung": "(685 + 90) / 86 Mio. = 9,01 → 9,00 $ (entspricht dem MarketBeat-Mittel der Analystenziele)",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "China verbietet Exporte, Staatsfinanzierung und Pachtvertrag werden verbindlich, Rüstungskunden unterschreiben, Leerverkäufer decken ein.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "US-Wert (Nasdaq, Micro Cap); Handel an deutschen Plätzen nicht geprüft, vermutlich dünn mit breitem Spread (> 1 %) – falls überhaupt, nur zu US-Handelszeiten (15:30–22:00) und mit Limit.",
+ "erwartete_haltedauer": "nicht sinnvoll schätzbar (kein Kauflimit)",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567900/000162828026073547/aloy-20260930.htm",
+   "titel": "REalloys Form 10-Q, Quartal bis 30.9.2026 (SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "116,2 Mio. $ Cash, keine Finanzschulden, operativer Abfluss 23,4 Mio. $ und Investitionen 8,5 Mio. $ in neun Monaten, 142,5 Mio. $ aus Aktienverkäufen, 1,9 Mio. $ Umsatz, 139 Mio. $ Aktienvergütung; Management sieht keine wesentlichen Fortbestandszweifel.",
+   "gegenargument": "Stand 30.9.; die Reichweite hängt an den Baukosten der Metallanlage, die erst 2027 voll anfallen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567900/000118518526001435/realloys8k030626.htm",
+   "titel": "REalloys 8-K: Prüferwechsel (20.4.2026, SEC)",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Victor Mokuolo CPA entlassen, Grassi & Co. beauftragt; keine Meinungsverschiedenheiten, aber die Prüfberichte 2024/2025 enthielten einen Hinweis auf Zweifel am Fortbestand.",
+   "gegenargument": "Der Fortbestandshinweis betraf die Zeit vor den Kapitalerhöhungen 2026; ein Wechsel zu einer größeren Prüfgesellschaft kann ein Qualitätsgewinn sein."
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64479851/realloys-stock-extends-rally-as-critical-minerals-momentum-builds",
+   "titel": "Benzinga: REalloys setzt Rally fort (29.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "+15 % auf 5,83 $ ohne Firmennachricht, getrieben vom in Kraft getretenen US-Exportkontrollgesetz und dem Reuters-Bericht über ein mögliches chinesisches Exportverbot; 200-Tage-Linie bei 9,26 $ nicht zurückerobert.",
+   "gegenargument": "Bis zum Jahresschluss fiel die Aktie wieder auf 5,22 $ – der Schub hielt nicht."
+  },
+  {
+   "url": "https://news.bgov.com/us-law-week/china-mulls-rare-earth-curbs-over-us-chip-bill-reuters-says-2",
+   "titel": "Bloomberg Government: China erwägt Seltene-Erden-Beschränkungen wegen US-Chipgesetz, laut Reuters (23.12.2026)",
+   "quelle_tier": 2,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "China prüft laut Insidern breitere Exportbeschränkungen bis hin zu einem Verbot als Antwort auf das US-Chipgesetz.",
+   "gegenargument": "Nur Überlegungen laut Quellen; nur die Schlagzeile gelesen; ein Verbot träfe zuerst Magnethersteller, nicht zwingend REalloys positiv."
+  },
+  {
+   "url": "https://www.manufacturingmag.com/article/is-your-motor-supplier-ready-for-the-january-dfars-magnet-rule",
+   "titel": "Manufacturing: Was sich mit der DFARS-Magnetregel am 1.1.2027 ändert",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Ab 1.1.2027 gilt das Verbot für die ganze Kette vom Abbau bis zum Magneten; Ausnahmen nur mit genehmigtem Ausstiegsplan; inländische Kapazität (MP, USA Rare Earth) noch im Hochlauf; REalloys nicht erwähnt.",
+   "gegenargument": "Die Regel ist seit Jahren bekannt und im Sektor eingepreist; Ausnahmen über Ausstiegspläne können die Wirkung abschwächen."
+  },
+  {
+   "url": "https://thevanguardusa.com/7280/industry-energy/rare-earth-magnet-ban-dfars-contractors/",
+   "titel": "The Vanguard: Rüstungsindustrie warnt vor Lücke beim Magnetverbot (10.10., aktualisiert 23.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Der Branchenverband AIA erwartet konforme Kapazität erst ab 2028 plus 12–24 Monate Qualifizierung und fordert Ausnahmen über den 1.1.2027 hinaus.",
+   "gegenargument": "Knappheit stützt Preise für Anbieter außerhalb Chinas – aber nur für die, die schon liefern können."
+  },
+  {
+   "url": "https://www.defenseworld.net/2026/12/26/realloys-nasdaqaloy-shares-up-3-2-time-to-buy.html",
+   "titel": "Defense World: REalloys +3,2 % (26.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "B. Riley Kaufen/10 $, Needham Kaufen/8 $, Weiss ‚Sell (D−)‘; Konsens-Ziel 9 $; erwarteter Verlust je Aktie 2026 −2,96 $; Institutionen halten nur 3,6 %.",
+   "gegenargument": "Automatisierter Text aus MarketBeat-Daten; die Ziele stammen von Häusern, die bei Small Caps oft auch Kapitalmaßnahmen begleiten."
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9239834/realloys-aloy-gets-buy-rating-and-8-target-as-coverage-restarts",
+   "titel": "GuruFocus: REalloys mit Kaufen und Ziel 8 $ (4.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Analyst erwartet nennenswerte Rüstungs- und Industrieumsätze erst ab 2028.",
+   "gegenargument": "Firma nicht genannt, Bankbeziehung unklar; bestätigt eher, dass 2027 kaum Umsatz kommt."
+  },
+  {
+   "url": "https://quantisnow.com/company/ALOY/8-k",
+   "titel": "Quantisnow: Liste der 8-K von REalloys (abgerufen 2.1.2027)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Letzte 8-K am 13.11.2026 (Quartalszahlen); keine 8-K im Dezember, also keine gemeldete Kapitalerhöhung oder neue wesentliche Verträge.",
+   "gegenargument": "Sekundärliste; Prospekte (424B) und Form 4 sind dort nicht enthalten."
+  },
+  {
+   "url": "https://thebearcave.substack.com/p/the-bear-cave-337",
+   "titel": "The Bear Cave #337: Zusammenfassung des Pelican-Way-Short-Reports (2.8.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Pelican Way nennt REalloys eine typische Bergbau-Promotion: Hauptlagerstätte 2015 für 20.024 $ aus einer Insolvenz erworben, frühere Firmen der Gruppe endeten in Pleiten oder leeren Börsenmänteln.",
+   "gegenargument": "Leerverkäufer mit eigenem Interesse, keine Behördenanfrage bekannt; nur als Warnsignal verwendet."
+  }
+ ],
+ "negativ_suche": [
+  "REalloys dilution offering OR \"at-the-market\" OR S-3 OR \"short seller\" OR lawsuit ALOY 2026 (2.1.2027) – keine neue Kapitalerhöhung gefunden; keine Klage gefunden",
+  "REalloys \"certifying accountant\" 8-K auditor change (2.1.2027) – Prüferwechsel April 2026, frühere Prüfberichte mit Fortbestandshinweis",
+  "REalloys Pelican Way short report response Leavitt (2.1.2027) – keine Firmenantwort gefunden",
+  "REalloys 8-K OR \"Form 4\" OR 424B filing December 2026 (2.1.2027) – keine 8-K seit 13.11."
+ ],
+ "tipp_pruefung": {
+  "these_status": "unbestaetigt",
+  "kommentar": "Teil 1 der These (Standort auf einer Militärbasis) ist belegt, aber schwach: Die Army hat REalloys im Juni 2026 nur eine bedingte Flächenzusage in Tooele gegeben, die Firma trägt alle Kosten, Betrieb frühestens 2028. Teil 2 (Verbot chinesischer Seltener Erden in Rüstungsgütern ab 2027) ist belegt: Seit 1.1.2027 gilt die verschärfte DFARS-Regel für die ganze Kette vom Abbau bis zum Magneten. Dass gerade REalloys daraus Umsatz macht, belegt keine Tier-1/2-Quelle: In den Fachartikeln zur Regel werden nur MP Materials und USA Rare Earth als inländische Kapazität genannt, die Branche erwartet konforme Mengen erst ab 2028, und REalloys hat 2026 nur 1,9 Mio. $ (neun Monate) umgesetzt. Die Quellen in tipps.json (Bloomberg Law zu Army-Standorten, Yahoo zu Tanbreez) stützen nur den politischen Rahmen, nicht das Geschäft. Kapitalbedarf: Die Cash-Reichweite (gut 18 Monate, Schätzung) ist kein K.-o., wurde aber durch rund 50 % mehr Aktien erkauft; für die Großprojekte ist weiteres Kapital nötig."
+ },
+ "datenluecken": [
+  "Vollständige SEC-Meldungsliste inkl. Prospekte und Form 4 seit 24.12. (EDGAR-Übersicht nicht abrufbar)",
+  "Aktuelle Leerverkaufsquote (Stichtag 15.12.; MarketBeat nicht abrufbar)",
+  "Cash zum 31.12. und Baukosten-Plan der Metallanlage",
+  "Firmenantwort auf den Short-Report; Original des Reports",
+  "Bankbeziehungen von Needham und B. Riley zu REalloys",
+  "Nicht gelesen: tipps.json-Quellen (Bloomberg Law, Yahoo/Tanbreez) in dieser Prüfung; webnews.json enthält keine Rohstoff-Artikel",
+  "Handelbarkeit und Spread in Deutschland"
+ ],
+ "selbstkritik": "Die Cash-Reichweite habe ich aus dem 10-Q hochgerechnet; die SRC-Zusagen sind nicht als Schuld gebucht und könnten schneller fällig werden. Das Datum des China-Stichtags (10.1.) ist widersprüchlich belegt. Den Short-Report kenne ich weiterhin nur aus Zusammenfassungen. Die Szenarien sind grobe Schätzungen für ein Unternehmen ohne nennenswerten Umsatz; Base und Bull habe ich gegenüber der Vorprüfung leicht angehoben, weil die Magnetregel jetzt tatsächlich gilt und der Kurs seither gestiegen ist (Recency-Gefahr, bewusst nur leicht). Die für Bestände ausgewiesene Verkaufsmarke (Base-Ziel 3,60 $) liegt unter dem Kurs und unter der Stopp-Marke – das heißt: Für gehaltene Stücke ist die Erholung eher eine Gelegenheit zum Reduzieren als ein Kursziel."
+}

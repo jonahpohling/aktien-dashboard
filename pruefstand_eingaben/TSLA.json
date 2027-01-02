@@ -1,0 +1,283 @@
+{
+ "symbol": "TSLA",
+ "risikoklasse": "wachstum",
+ "revisionen": "gemischt",
+ "verwaesserungsrisiko": false,
+ "urteil_kurz": "Jetzt nicht kaufen: Tesla kostet rund das 180-Fache des für 2027 erwarteten Gewinns und liegt nur knapp 3 % über einer fallenden 200-Tage-Linie; die Auslieferungszahlen für das 4. Quartal (Erwartung laut Tesla rund 482.000 Autos) waren bei Redaktionsschluss noch nicht veröffentlicht, die erste Börsenreaktion kommt erst am Montag.",
+ "teilscores": {
+  "p1_trend": {
+   "punkte": 6,
+   "begruendung": "Schluss 31.12.: 389,99 $ (30.12.: 387,54 $), 2,97 % über der leicht fallenden 200-Tage-Linie (378,75 $; eigene 40-Wochen-Näherung 376,64 $, Steigung −0,8 %) und über der 50-Tage-Linie (384,74 $), die über der 200-Tage-Linie liegt – daher das Signal ‚Einstieg denkbar‘. Ein Kurs knapp über einer fallenden Linie ist ein Test, kein Kaufsignal. Das jüngste Tagestief (384,24 $ am 29.12.) liegt über dem vom 10.12. (347,87 $), auf Wochenbasis aber keine höheren Tiefs (354,72 → 345,82 $). Widerstandsband 399,81–407,76 $ nicht überwunden. 3 Monate +10,1 %, 21,8 Prozentpunkte besser als der Robotik-Sektor im Dashboard. Schwankung 56,5 % im Jahr über dem eigenen Jahresmittel (47,8 %). Unverändert 6.",
+   "quellen": [
+    "data/_pruefstand_basis.json"
+   ]
+  },
+  "p2_bewertung": {
+   "punkte": 3,
+   "begruendung": "KGV 428,5 und Forward-KGV 183,1 (Dashboard, 31.12.) – daraus ein erwarteter Gewinn je Aktie von rund 2,13 $, gegen einen Sektor-Median von 32,2 bzw. 25,4. Börsenwert rund 1,54 Bio. $ bei zuletzt rund 104 Mrd. $ Umsatz (+8,3 %) und 3,1 % Nettomarge. Tesla-eigener Analystenkonsens für 2027: 1.955.047 Auslieferungen (+8 % gegenüber 1.805.986 für 2026, Tesla-IR 29.12.). Mit Autos allein ist der Preis nicht zu erklären; er setzt großen Erfolg bei Robotaxi, Fahrassistenz-Abos und Optimus voraus. Unverändert 3.",
+   "quellen": [
+    "data/aktien.json",
+    "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+    "https://fourweekmba.com/ai-stifel-cuts-tesla-target-to-426-just-above-its-dec-3-high/"
+   ]
+  },
+  "p3_qualitaet_bilanz": {
+   "punkte": 10,
+   "begruendung": "Bilanz sehr stark (Q3: rund 45,4 Mrd. $ Cash und Anlagen laut Vorprüfung über Electrek; 10-Q weiter nicht selbst geöffnet). Q3: Umsatz 28,05 Mrd. $, operative Marge 2,6 %, freier Cashflow 1,53 Mrd. $; Gewinn der letzten 12 Monate −36,7 %. Neu aus der Q3-Auslieferungsmeldung (SEC 8-K, Tier 1): Q3-Produktion 464.391 bei 486.532 Auslieferungen – Tesla hat Lager abgebaut; laut TradingKey (31.12.) ist der Bestand nahe null, das Q4 hängt also an der Produktion (Tesla nannte Batterie-Engpässe). Model S/X eingestellt, Cybertruck läuft 2027 aus, Abhängigkeit von Model 3/Y (Konsens Q4: 475.961 von 481.871). Unverändert 10.",
+   "quellen": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm",
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262365871-tesla-stock-holds-381-51-pivot-q4-delivery-record-2030-cars-away-company-consensus-481871-483901-january-2-report-december-31-2026-tradingkey",
+    "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+    "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+   ]
+  },
+  "p4_revisionen_news": {
+   "punkte": 3,
+   "begruendung": "Tesla-IR-Konsens (29.12., 28 Schätzungen, jetzt direkt auf der IR-Seite gelesen): Q4 481.871 Autos (Median 484.831), Speicher 16,8 GWh; Bloomberg-Umfrage 481.711 (Yahoo 30.12.), Visible Alpha ~479.000 (laut Reuters über Shattered), termine.json nennt ~477.000 (Stand 20.12.) – die Erwartung ist also im Dezember gestiegen. Für einen Jahresrekord sind 483.901 nötig. Bankschätzungen 482.500 (Piper) bis 510.000 (Goldman). Kursziele zuletzt gemischt (Stifel 426 $, Piper 490 $). Insider verkauften im Dezember rund 13 Mio. $, keine Käufe. Negativ: NHTSA-Türprüfung (Engineering Analysis EA26008, 28.12.) umfasst rund 3,70 Mio. Fahrzeuge; ein Rückruf ist noch nicht verlangt (ArenaEV 31.12. – die Überschrift ‚NHTSA will Rückruf‘ übertreibt). Seit 31.12. keine neue Abstufung gefunden. Unverändert 3.",
+   "quellen": [
+    "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+    "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+    "https://shattered.io/tesla-q4-deliveries-479000-europe-offsets-china-us-declines-dec-30/",
+    "https://m.arenaev.com/nhtsa_wants_37_million_teslas_recalled_over_door_handles-amp-6463.php",
+    "https://fourweekmba.com/ai-tesla-insiders-sold-13-1m-in-early-december-down-51/"
+   ]
+  },
+  "p5_makro_sektor": {
+   "punkte": 4,
+   "begruendung": "Die Fed hat zuletzt erhöht, das Protokoll deutet weitere Erhöhungen 2027 an (sektornews 31.12.); am 31.12. fielen Technologiewerte wegen steigender Anleiherenditen und Ölpreise (Iran-Sorgen, laut 24/7 Wall St. mit Bezug auf das WSJ). Für eine Aktie mit weit in der Zukunft liegenden Gewinnen belastend. China-Inlandsabsatz 2026 überwiegend rückläufig, US-Absatz 2026 laut Cox Automotive rückläufig, Europa wächst von schwacher Basis (Reuters über Shattered, 30.12.). Chinesische Konkurrenz, Robotaxi unter Aufsicht. Dollar-Risiko bei EUR/USD 1,0544: ein um 10 % stärkerer Euro kostet rund 9 % Rendite. Unverändert 4.",
+   "quellen": [
+    "data/sektornews.json",
+    "https://shattered.io/tesla-q4-deliveries-479000-europe-offsets-china-us-declines-dec-30/",
+    "https://247wallst.com/investing/2026/12/31/ionq-is-down-4-today-but-up-24-in-a-month-ahead-of-its-sp-midcap-index-addition-what-will-it-take-to-get-ionq-stock-back-to-40/",
+    "https://techcrunch.com/2026/09/04/feds-launch-investigation-into-teslas-cybercab-deployment/"
+   ]
+  },
+  "p6_ereignisrisiko": {
+   "punkte": 3,
+   "begruendung": "Prüfgrund: Die Q4-Auslieferungen waren bei meiner Recherche (Stand 2.1., Treffer bis etwa 02:00 UTC) noch nicht veröffentlicht – weder auf Tesla-IR noch bei Reuters/Yahoo; Tesla hat den Termin nicht bestätigt (2.1. oder 4.1.). Handelbar ist die Zahl erst am Montag, 4.1. Messlatte: Konsens 481.871, Rekord ab 483.901; im Q3 lag Tesla rund 5 % über den Erwartungen, im Q2 rund 21 % (Yahoo), im Q4 2025 darunter (418.227 gegen 422.850). Die Bandbreite der Banken (482.500–510.000) zeigt, dass eine Zahl am Konsens schon enttäuschen kann. Dazu jederzeit ein mögliches Ergebnis der NHTSA-Türprüfung; Q4-Zahlen voraussichtlich Ende Januar. Unverändert 3.",
+   "quellen": [
+    "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+    "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+    "https://ca.finance.yahoo.com/news/tesla-misses-q4-delivery-estimates-144408589.html",
+    "https://leverageshares.com/us/insights/tesla-q4-2026-deliveries/",
+    "data/termine.json"
+   ]
+  },
+  "p7_datenlage": {
+   "punkte": 11,
+   "begruendung": "Besser als gestern: Tesla-Konsens direkt auf Tesla-IR gelesen (Tier 1), Q3-Produktion und -Auslieferungen aus der SEC-Anlage (Tier 1), Bloomberg-Konsens über Yahoo, NHTSA-Stand (Engineering Analysis, kein Rückruf verlangt) über ArenaEV. Europa-Zulassungen (ACEA) und EU-Freigabe aus der Vorprüfung. Lücken: die eigentliche Q4-Zahl (noch nicht veröffentlicht), Q3-Bilanz weiter nicht aus dem 10-Q, China-Dezemberzahlen nur qualitativ, der Fox-Business-Artikel aus dem Dashboard (Optimus) war nicht abrufbar. +1.",
+   "quellen": [
+    "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm",
+    "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+    "https://m.arenaev.com/nhtsa_wants_37_million_teslas_recalled_over_door_handles-amp-6463.php"
+   ]
+  }
+ },
+ "ko_kriterien": [],
+ "langfrist": "Tesla hat Kostenvorteile in der Fertigung, ein großes Ladenetz, eine starke Software- und Datenbasis für autonomes Fahren und ein wachsendes Speichergeschäft (2027 laut Konsens 73,9 GWh). Der Burggraben im Autogeschäft wird schmaler: Chinesische Hersteller sind billiger, die Modellpalette schrumpft auf Model 3/Y, und die Marge ist auf rund 3 % gefallen. Die Bewertung hängt an Robotaxi und Optimus. Gelingt beides in großem Maßstab, ist Tesla ein anderes Unternehmen. Bleibt es bei Pilotprojekten, ist die Aktie um ein Vielfaches zu teuer.",
+ "pre_mortem": [
+  "Auslieferungen am Konsens oder darunter (ohne Lager als Puffer), schwache Q4-Marge Ende Januar, Robotaxi und Optimus verzögern sich – das Forward-KGV fällt von rund 180 auf unter 100.",
+  "Die NHTSA verlangt nach der Engineering Analysis einen Rückruf für rund 3,7 Mio. Fahrzeuge, dazu Unfälle oder Klagen beim autonomen Fahren und strengere Aufsicht.",
+  "Weitere Zinserhöhungen und ein Ende der KI- und Robotik-Begeisterung treffen die Bewertungsprämie, Insider verkaufen weiter."
+ ],
+ "bull_bedingungen": [
+  "Q4-Auslieferungen deutlich über 495.000 und steigende Marge in den Q4-Zahlen Ende Januar.",
+  "Robotaxi wird 2027 in mehreren Städten ohne Sicherheitsfahrer ausgebaut.",
+  "Erste externe Optimus-Verkäufe mit nennenswertem Umsatz (Musk nennt Ende 2027).",
+  "Fahrassistenz-Abos in Europa starten schnell. Vier unabhängige Bedingungen – das Bull-Szenario ist unwahrscheinlicher, als es wirkt."
+ ],
+ "gegenthese": "Tesla wird als Plattform für autonomes Fahren, Roboter und Speicher bewertet, nicht als Autobauer; ein Rekordjahr bei den Auslieferungen nach zwei Rückgangsjahren, die EU-Freigabe der Fahrassistenz und ein wachsendes Speichergeschäft (Konsens 2027: 73,9 GWh) zeigen Fortschritt. Ein Wert über 495.000 könnte die Aktie über das Widerstandsband um 400–408 $ treiben.",
+ "kill_kriterien": [
+  "Schlusskurs über 408 $ (Widerstandsband) bei steigender 200-Tage-Linie → Trend neu bewerten",
+  "Q4-Auslieferungen über 495.000 und Q4-Marge deutlich über 3 % → P2/P4 neu prüfen",
+  "Schlusskurs unter 345 $ (Tiefs November/Dezember) → Abwärtstrend, Bestand überdenken",
+  "Rückrufforderung der NHTSA aus EA26008 mit hohen Kosten oder Robotaxi-Stopp → Bear wahrscheinlicher"
+ ],
+ "bias_check": "Die Rekord-Schlagzeile und das Signal ‚Einstieg denkbar‘ verleiten zum Kauf auf eine Geschichte. Das Urteil hängt an Bewertung und Trend, nicht an der Zahl vom 2.1.; auch ein Rekord ändert das KGV von rund 180 kaum. Umgekehrt habe ich die NHTSA-Prüfung nicht höher gewichtet, weil noch kein Rückruf verlangt ist.",
+ "naechstes_ereignis": null,
+ "szenarien": [
+  {
+   "name": "bear",
+   "wahrscheinlichkeit": 33,
+   "kursziel": 186.0,
+   "annahmen": {
+    "eps_2027": 1.55,
+    "umsatz_wachstum": "0 %",
+    "marge": "operative Marge ~3 %, dazu Rückrufkosten",
+    "multiple": "KGV 120",
+    "rechnung": "1,55 × 120 = 186 $",
+    "verwaesserung": "im KGV-Ansatz enthalten; mögliche Aktienpakete für Musk nicht gesondert eingerechnet",
+    "nettoliquiditaet": "rund 45 Mrd. $ Cash (Q3) ≈ 13 $ je Aktie, im KGV enthalten",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Auslieferungen am oder unter dem Konsens, schwache Q4-Zahlen, ein Türrückruf, Robotaxi verzögert sich, steigende Zinsen lassen die Bewertungsprämie schmelzen.",
+   "schaetzung": true
+  },
+  {
+   "name": "base",
+   "wahrscheinlichkeit": 47,
+   "kursziel": 365.5,
+   "annahmen": {
+    "eps_2027": 2.15,
+    "herleitung_eps": "389,99 $ ÷ Forward-KGV 183,1 = 2,13 $ (Dashboard, 31.12.), gerundet 2,15 $",
+    "umsatz_wachstum": "+8 % (Tesla-Konsens 2027: 1.955.047 Auslieferungen, +8 %)",
+    "multiple": "KGV 170",
+    "rechnung": "2,15 × 170 = 365,50 $",
+    "verwaesserung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Auslieferungen im Rahmen, die EU-Fahrassistenz startet langsam, Robotaxi wächst schrittweise, die hohe Bewertung sinkt leicht.",
+   "schaetzung": true
+  },
+  {
+   "name": "bull",
+   "wahrscheinlichkeit": 20,
+   "kursziel": 598.0,
+   "annahmen": {
+    "eps_2027": 2.6,
+    "umsatz_wachstum": "+15 %",
+    "multiple": "KGV 230",
+    "rechnung": "2,60 × 230 = 598 $",
+    "verwaesserung": "im KGV-Ansatz enthalten",
+    "eurusd": 1.0544
+   },
+   "ausloeser": "Auslieferungen über den Bankschätzungen, schneller Abo-Erfolg in Europa, Robotaxi in mehreren Städten und Optimus-Bestellungen.",
+   "schaetzung": true
+  }
+ ],
+ "kalibrierung_begruendung": null,
+ "handelbarkeit": "Xetra, Tradegate, L&S; sehr liquide, Spread meist unter 0,1 % (Erfahrungswert, nicht einzeln geprüft)",
+ "erwartete_haltedauer": "kein Kauf; für Bestand: 6–12 Monate bis TP1",
+ "dividende": null,
+ "quellenbewertung": [
+  {
+   "url": "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+   "titel": "Tesla IR: Q4 2026 Delivery Consensus (29.12.2026)",
+   "quelle_tier": 1,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "hoch",
+   "eingepreist": "ja",
+   "kernaussage": "Von Tesla gesammelter Konsens aus 28 Schätzungen: 481.871 Autos im Q4 (Median 484.831, davon Model 3/Y 475.961), 16,8 GWh Speicher; 2026 gesamt 1.805.986, 2027 1.955.047 Autos und 73,9 GWh.",
+   "gegenargument": "Das sind Erwartungen, keine Ergebnisse; ein Konsens, den das Unternehmen selbst zusammenstellt, kann die Latte bequem legen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm",
+   "titel": "Tesla 8-K Anlage 99.1: Produktion, Auslieferungen Q3 2026",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Q3: 486.532 Auslieferungen bei 464.391 produzierten Autos und 13,7 GWh Speicher – Tesla hat also Lager abgebaut.",
+   "gegenargument": "Ein Quartal alt; Lagerabbau kann auch bewusst vor Jahresende gesteuert sein."
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
+   "titel": "Yahoo Finance: Tesla is on the cusp of record annual sales after 2 years of declines (30.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "analystenmeinung",
+   "qualitaet_punkte": 7,
+   "konfidenz": "B",
+   "relevanz": "hoch",
+   "eingepreist": "teilweise",
+   "kernaussage": "Bloomberg-Umfrage: 481.711 Autos im Q4 (+15 %), 2026 1.804.666 (+10 %), knapp unter dem Rekord von 2023; Tesla lag im Q3 rund 5 % und im Q2 rund 21 % über den Erwartungen.",
+   "gegenargument": "Ein Rekord um wenige Tausend Autos ist eine Schlagzeile, für den Unternehmenswert aber nahezu bedeutungslos."
+  },
+  {
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262365871-tesla-stock-holds-381-51-pivot-q4-delivery-record-2030-cars-away-company-consensus-481871-483901-january-2-report-december-31-2026-tradingkey",
+   "titel": "TradingKey: Tesla stock holds 381.51 with the delivery record 2,030 cars away (31.12.2026)",
+   "quelle_tier": 3,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 6,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Konsens stieg von rund 477.000 (20.12.) auf 481.871; Bankschätzungen 482.500–510.000; Lager nahe null, das Q4 hängt an der Produktion; Termin nicht bestätigt.",
+   "gegenargument": "Technische Marken des Portals sind Meinung; Lageraussage nicht mit Primärquelle belegt."
+  },
+  {
+   "url": "https://m.arenaev.com/nhtsa_wants_37_million_teslas_recalled_over_door_handles-amp-6463.php",
+   "titel": "ArenaEV: NHTSA wants 3.7 million Teslas recalled over door handles (31.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "mittel",
+   "eingepreist": "teilweise",
+   "kernaussage": "NHTSA hat die Türprüfung am 28.12. zur Engineering Analysis EA26008 hochgestuft, betroffen rund 3.702.444 Fahrzeuge aus fünf Modellreihen; ein Rückruf ist noch nicht verlangt.",
+   "gegenargument": "Die Überschrift übertreibt; Ausgang und Kosten offen, oft lösbar per Nachrüstung."
+  },
+  {
+   "url": "https://shattered.io/tesla-q4-deliveries-479000-europe-offsets-china-us-declines-dec-30/",
+   "titel": "Shattered (nach Reuters): Tesla Q4 deliveries 479,000 expected, Europe offsets China, US declines (31.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "bericht_unbestaetigt",
+   "qualitaet_punkte": 4,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Visible Alpha erwartet rund 479.000; China-Inlandsabsatz 2026 meist rückläufig, US-Absatz laut Cox rückläufig, Europa wächst.",
+   "gegenargument": "Nacherzählung ohne Zahlen; nur Warnsignal, fließt nicht positiv ein."
+  },
+  {
+   "url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/",
+   "titel": "Motley Fool: Humanoid robots will take over CES 2027 – 1 stock to buy, 1 to avoid (01.01.2027)",
+   "quelle_tier": 4,
+   "aussage_typ": "meinung_spekulation",
+   "qualitaet_punkte": 3,
+   "konfidenz": "D",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Der Autor würde Tesla meiden, weil der Kurs schon viel Wert für Robotik und autonomes Fahren enthält; Optimus-Auslieferungen erst Ende 2027 für 20.000–30.000 $.",
+   "gegenargument": "Meinungsbeitrag; der Fool hält selbst Tesla-Positionen."
+  },
+  {
+   "url": "https://leverageshares.com/us/insights/tesla-q4-2026-deliveries/",
+   "titel": "Leverage Shares: Tesla Q4 2026 deliveries – report date and past quarters (08.12.2026)",
+   "quelle_tier": 4,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 5,
+   "konfidenz": "C",
+   "relevanz": "gering",
+   "eingepreist": "ja",
+   "kernaussage": "Tesla meldet meist am zweiten Tag nach Quartalsende, also am 2.1. oder 4.1.; Auslieferungen nach neun Monaten 1.324.681.",
+   "gegenargument": "Anbieter von Hebelprodukten, Interessenlage; Zahlen decken sich aber mit Tesla-Angaben."
+  },
+  {
+   "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
+   "titel": "ACEA: Neuzulassungen November 2026 – aus Vorprüfung",
+   "quelle_tier": 1,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 9,
+   "konfidenz": "A",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "Tesla in Europa im November +70,7 % auf 38.923, BYD davor.",
+   "gegenargument": "Schwaches Vorjahr als Basis."
+  },
+  {
+   "url": "https://news.bgov.com/artificial-intelligence/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
+   "titel": "Bloomberg Government: EU-Freigabe der Fahrassistenz (15.12.2026) – aus Vorprüfung",
+   "quelle_tier": 2,
+   "aussage_typ": "fakt",
+   "qualitaet_punkte": 8,
+   "konfidenz": "B",
+   "relevanz": "mittel",
+   "eingepreist": "ja",
+   "kernaussage": "EU-weite Anerkennung der niederländischen Zulassung der Fahrassistenz.",
+   "gegenargument": "Kein Starttermin und kein Preis, mit Auflagen."
+  }
+ ],
+ "negativ_suche": [
+  "Tesla downgrade OR recall OR lawsuit OR NHTSA OR \"price target cut\" December 31 2026 January 2027 (02.01.2027): NHTSA-Türprüfung EA26008 mit ~3,7 Mio. Fahrzeugen bestätigt, Rückruf noch nicht verlangt; keine neue Abstufung seit 31.12.",
+  "Tesla Q4 2026 deliveries beat OR miss estimates reported (02.01.2027): Q4-2026-Zahl noch nicht veröffentlicht; Treffer ‚misses‘ betrifft Q4 2025 (418.227 gegen 422.850)",
+  "Tesla China December 2026 insurance registrations (02.01.2027): keine belastbaren Dezember-Zahlen 2026 gefunden, nur Vorjahres-Treffer",
+  "Tesla Q4 deliveries Reuters January 2 2027 (02.01.2027): Reuters laut Shattered: China-Inland und US-Absatz 2026 rückläufig"
+ ],
+ "tipp_pruefung": null,
+ "selbstkritik": "Die wichtigste Zahl des Tages (Q4-Auslieferungen) lag bei Redaktionsschluss noch nicht vor; das Urteil ist bewusst von ihr unabhängig, weil die Bewertung dominiert. Nach Veröffentlichung (spätestens 4.1.) ist eine neue volle Prüfung nötig. Szenario-Kursziele unverändert, Bear-Wahrscheinlichkeit wegen Rückrufrisiko und Zinsumfeld leicht erhöht (33/47/20). Q3-Bilanz weiter nur aus Sekundärquelle; Fox-Business-Artikel aus dem Dashboard nicht abrufbar. Hinweis Datenlage: Die Eingabedatei von TSLA fehlt in Commit 0e56b59 (dort gelöscht); Ausgangspunkt war die Datei aus 32410a1 (31.12.)."
+}
